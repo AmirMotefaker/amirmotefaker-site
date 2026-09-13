@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { founder, type Locale } from "@/content/founder-site";
 import { brandRegistry } from "@/content/brand-registry";
+import { getProductLogo } from "@/content/product-logo-registry";
 import ThemeToggle from "@/components/founder/ThemeToggle";
 import AuthAction from "@/components/founder/AuthAction";
 import LocaleSwitch from "@/components/founder/LocaleSwitch";
@@ -79,7 +80,9 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
                 <div className={styles.megaGrid}>
                   {brandRegistry.map((product, index) => (
                     <Link key={product.slug} href={`/${locale}/products/${product.slug}`} className={styles.megaProduct}>
-                      <span className={styles.megaIndex}>{fa ? localeDigits(String(index + 1).padStart(2, "0"), locale) : String(index + 1).padStart(2, "0")}</span>
+                      <span className={styles.megaLogo}>
+                        {getProductLogo(product.slug) ? <img src={getProductLogo(product.slug)} alt="" /> : <span>{fa ? localeDigits(String(index + 1).padStart(2, "0"), locale) : String(index + 1).padStart(2, "0")}</span>}
+                      </span>
                       <span className={styles.megaProductCopy}>
                         <strong>{productName(product)}</strong>
                         <small dir={secondaryDirection}>{productSecondary(product)}</small>
@@ -109,7 +112,7 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
                 {navigation.slice(1).map(item => <Link key={item.href} href={item.href}>{item.label}</Link>)}
                 <AuthAction locale={locale} variant="mobile" />
               </nav>
-              <div className={styles.mobileProducts}>{brandRegistry.map(product => <Link key={product.slug} href={`/${locale}/products/${product.slug}`}><strong>{productName(product)}</strong><small dir={secondaryDirection}>{productSecondary(product)}</small></Link>)}</div>
+              <div className={styles.mobileProducts}>{brandRegistry.map(product => <Link key={product.slug} href={`/${locale}/products/${product.slug}`}><span className={styles.mobileProductLogo}>{getProductLogo(product.slug) ? <img src={getProductLogo(product.slug)} alt="" /> : null}</span><span><strong>{productName(product)}</strong><small dir={secondaryDirection}>{productSecondary(product)}</small></span></Link>)}</div>
               <div className={styles.mobileTheme}><ThemeToggle locale={locale}/></div>
               <div className={styles.mobileUtilities}><LocaleSwitch locale={locale} ariaLabel={l.languageSwitch}>{l.languageSwitch}</LocaleSwitch></div>
             </div>
@@ -147,8 +150,11 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
             <div className={styles.footerProductGrid}>
               {brandRegistry.map(product => (
                 <Link key={product.slug} href={`/${locale}/products/${product.slug}`} className={styles.footerProductLink}>
-                  <strong>{productName(product)}</strong>
-                  <small dir={secondaryDirection}>{productSecondary(product)}</small>
+                  <span className={styles.footerProductLogo}>{getProductLogo(product.slug) ? <img src={getProductLogo(product.slug)} alt="" /> : null}</span>
+                  <span>
+                    <strong>{productName(product)}</strong>
+                    <small dir={secondaryDirection}>{productSecondary(product)}</small>
+                  </span>
                 </Link>
               ))}
             </div>

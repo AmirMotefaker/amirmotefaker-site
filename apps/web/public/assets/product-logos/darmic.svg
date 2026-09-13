@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Darmic">
+  <rect width="512" height="512" rx="120" fill="#123b35"/>
+  <circle cx="256" cy="256" r="166" fill="#f7f8f6" opacity="0.08"/>
+  <path d="M172 130h88c97 0 152 50 152 126s-55 126-152 126h-88V130zm76 66v120h18c48 0 73-20 73-60s-25-60-73-60h-18z" fill="#f7f8f6"/>
+  <path d="M256 88v52M230 114h52" stroke="#69b8a8" stroke-width="18" stroke-linecap="round"/>
+</svg>
