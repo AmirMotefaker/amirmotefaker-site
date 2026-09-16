@@ -46,7 +46,15 @@ export type LegacyPage = LegacyPageIndexItem & {
   menu_order: number;
 };
 
-const root = path.join(process.cwd(), "content", "legacy", "wordpress");
+const corpusCandidates = [
+  path.join(process.cwd(), "content", "legacy", "wordpress"),
+  path.join(process.cwd(), "apps", "web", "content", "legacy", "wordpress"),
+];
+
+const root =
+  corpusCandidates.find((candidate) =>
+    fs.existsSync(path.join(candidate, "post-index.json")),
+  ) ?? corpusCandidates[0];
 
 function readJson<T>(filePath: string, fallback: T): T {
   try {

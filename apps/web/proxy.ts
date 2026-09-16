@@ -1,10 +1,6 @@
-import { clerkMiddleware } from "@clerk/nextjs/server";
 import { NextResponse } from "next/server";
-
-const clerkProxy = clerkMiddleware();
-type ProxyArgs = Parameters<typeof clerkProxy>;
-
-function compatibilityRedirect(request: ProxyArgs[0]) {
+type ProxyRequest = Parameters<typeof NextResponse.next>[0] extends never ? never : import("next/server").NextRequest;
+function compatibilityRedirect(request: ProxyRequest) {
   const pathname = request.nextUrl.pathname;
 
   // Legacy WordPress news links were historically rendered with an already
@@ -32,8 +28,7 @@ function compatibilityRedirect(request: ProxyArgs[0]) {
   return null;
 }
 
-export default function proxy(...args: ProxyArgs) {
-  const [request] = args;
+export default function proxy(request: ProxyRequest) {
   const redirect = compatibilityRedirect(request);
 
   if (redirect) {
@@ -46,8 +41,7 @@ export default function proxy(...args: ProxyArgs) {
   if (process.env.NEWS_ROUTING_SMOKE === "1") {
     return NextResponse.next();
   }
-
-  return clerkProxy(...args);
+  return NextResponse.next();
 }
 
 export const config = {
