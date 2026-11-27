@@ -1,49 +1,86 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
-import { getLegacyPosts, normalizeLegacySlug } from "@/lib/legacy-wordpress";
+import { getNewsPage, getNewsCount, getNewsCategories } from "@/lib/news";
 import { formatSiteDate, formatSiteNumber } from "@/lib/locale-format";
 import type { Locale } from "@/content/founder-site";
 import { canonicalProductPortfolio } from "@/content/canonical-product-portfolio";
 import { getProductDisplayName } from "@/content/product-portfolio";
+import NewsSearchTrigger from "@/components/news/NewsSearchTrigger";
 import styles from "./NewsExperience.module.css";
 
-const PAGE_SIZE = 12;
 const base = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
-const newsSlug = (slug: string) => normalizeLegacySlug(slug);
 
-export async function generateMetadata({
-  params,
-  searchParams,
-}: {
-  params: Promise<{ locale: string }>;
-  searchParams: Promise<{ page?: string }>;
-}): Promise<Metadata> {
+const labels = {
+  fa: {
+    eyebrow: "تحریریه فناوری",
+    title: "اخبار فناوری و هوش مصنوعی",
+    lead: "آرشیو زنده هوش مصنوعی، نرم‌افزار، محصولات دیجیتال و روندهایی که آینده ساخت محصول را شکل می‌دهند.",
+    autoUpdate: "به‌روزرسانی خودکار روزانه",
+    autoUpdateHint: "هر روز ۵ خبر تاپ فناوری و هوش مصنوعی",
+    search: "جستجو در آرشیو…",
+    total: "مطلب",
+    subjects: "موضوع",
+    searchButton: "جستجو",
+    close: "بستن",
+    searchPlaceholder: "عنوان یا کلیدواژه…",
+    noResult: "نتیجه‌ای پیدا نشد.",
+    readingTime: "دقیقه مطالعه",
+    view: "خواندن خبر",
+    latest: "تازه‌ترین مطالب",
+    page: "صفحه",
+    prev: "قبلی",
+    next: "بعدی",
+    first: "اول",
+    fromNewsToProduct: "از خبر به محصول",
+    fromNewsToProductLead: "خبرهای فناوری را می‌توان در امتداد همان حوزه‌هایی دید که در آن محصول ساخته می‌شود.",
+    relatedProducts: "پیوند با پرتفوی",
+    daily: "خبر روز",
+    archive: "آرشیو",
+  },
+  en: {
+    eyebrow: "TECH NEWSROOM",
+    title: "Technology & AI News",
+    lead: "A living archive of AI, software, digital products and the trends shaping how products get built.",
+    autoUpdate: "Updated automatically every day",
+    autoUpdateHint: "Top 5 technology and AI stories each morning",
+    search: "Search the archive…",
+    total: "stories",
+    subjects: "topics",
+    searchButton: "Search",
+    close: "Close",
+    searchPlaceholder: "Title or keyword…",
+    noResult: "No results found.",
+    readingTime: "min read",
+    view: "Read story",
+    latest: "Latest stories",
+    page: "Page",
+    prev: "Previous",
+    next: "Next",
+    first: "First",
+    fromNewsToProduct: "From news to product",
+    fromNewsToProductLead: "Technology news maps onto the exact spaces where products are being built.",
+    relatedProducts: "Portfolio link",
+    daily: "Daily pick",
+    archive: "Archive",
+  },
+} as const;
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale: raw } = await params;
-  const query = await searchParams;
   const locale: Locale = raw === "en" ? "en" : "fa";
   const fa = locale === "fa";
-  const requestedPage = Math.max(1, Number(query.page || "1") || 1);
-  const totalPages = Math.max(1, Math.ceil(getLegacyPosts().length / PAGE_SIZE));
-  const page = Math.min(requestedPage, totalPages);
-  const suffix = page > 1 ? `?page=${page}` : "";
-  const url = `${base}/${locale}/news${suffix}`;
-  const titleBase = fa ? "اخبار فناوری و هوش مصنوعی | امیر متفکر" : "Technology & AI News | Amir Motefaker";
-  const title = page > 1 ? `${titleBase} — ${fa ? "صفحه" : "Page"} ${formatSiteNumber(page, locale)}` : titleBase;
+  const url = `${base}/${locale}/news`;
+  const title = fa ? "اخبار فناوری و هوش مصنوعی | امیر متفکر" : "Technology & AI News | Amir Motefaker";
   const description = fa
-    ? "آرشیو اخبار و نوشته‌های فناوری امیر متفکر؛ شامل هوش مصنوعی، نرم‌افزار، محصولات دیجیتال، ابزارها و روندهای فناوری."
-    : "Amir Motefaker's technology news archive covering AI, software, digital products, tools and technology trends.";
+    ? `آرشیو ${formatSiteNumber(getNewsCount(), locale)} خبر و نوشته فناوری امیر متفکر؛ هوش مصنوعی، نرم‌افزار، محصولات دیجیتال و روندهای فناوری — به‌روزرسانی خودکار روزانه.`
+    : `An archive of ${getNewsCount()} technology and AI stories from Amir Motefaker — software, digital products and technology trends, updated automatically every day.`;
 
   return {
     title,
     description,
     alternates: {
       canonical: url,
-      languages: {
-        "fa-IR": `${base}/fa/news${suffix}`,
-        "en-US": `${base}/en/news${suffix}`,
-        "x-default": `${base}/en/news${suffix}`,
-      },
+      languages: { "fa-IR": `${base}/fa/news`, "en-US": `${base}/en/news`, "x-default": `${base}/en/news` },
       types: { "application/rss+xml": `${base}/feed.xml` },
     },
     openGraph: {
@@ -59,128 +96,149 @@ export async function generateMetadata({
   };
 }
 
-export default async function Page({
-  params,
-  searchParams,
-}: {
-  params: Promise<{ locale: string }>;
-  searchParams: Promise<{ page?: string }>;
-}) {
+export default async function NewsPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale: raw } = await params;
-  const query = await searchParams;
   const locale: Locale = raw === "en" ? "en" : "fa";
-  const fa = locale === "fa";
-  const posts = [...getLegacyPosts()].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
-  const requestedPage = Math.max(1, Number(query.page || "1") || 1);
-  const totalPages = Math.max(1, Math.ceil(posts.length / PAGE_SIZE));
-  const currentPage = Math.min(requestedPage, totalPages);
-  const start = (currentPage - 1) * PAGE_SIZE;
-  const visible = posts.slice(start, start + PAGE_SIZE);
-  const canonicalSuffix = currentPage > 1 ? `?page=${currentPage}` : "";
-  const personId = `${base}/${locale}/#person`;
-  const [lead, ...rest] = visible;
-  const side = rest.slice(0, 2);
-  const cards = rest.slice(2);
+  const fa = locale === "en" ? false : true;
+  const l = labels[locale];
+  const { posts, totalPages, total } = getNewsPage(1);
+  const [lead, ...rest] = posts;
+  const categories = getNewsCategories().slice(0, 8);
+  const personId = `${base}/${locale}#person`;
 
   const collectionJsonLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     "@id": `${base}/${locale}/news#collection`,
-    name: fa ? "اخبار فناوری و هوش مصنوعی" : "Technology & AI News",
-    url: `${base}/${locale}/news${canonicalSuffix}`,
+    name: l.title,
+    url: `${base}/${locale}/news`,
     inLanguage: fa ? "fa-IR" : "en-US",
     creator: { "@id": personId },
-    isPartOf: { "@id": `${base}/${locale}/#website` },
+    isPartOf: { "@id": `${base}/${locale}#website` },
     mainEntity: {
       "@type": "ItemList",
-      numberOfItems: posts.length,
-      itemListElement: visible.map((post, index) => ({
+      numberOfItems: total,
+      itemListElement: posts.map((post, index) => ({
         "@type": "ListItem",
-        position: start + index + 1,
-        url: `${base}/${locale}/news/${newsSlug(post.slug)}`,
+        position: index + 1,
+        url: `${base}/${locale}/news/${post.slug}`,
         name: post.title,
       })),
     },
   };
 
   return (
-    <>
+    <main className={styles.newsroom}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionJsonLd) }} />
-      <main className={styles.page}>
-        <section className={`wrap ${styles.hero}`}>
-          <div className={styles.heroCopy}>
-            <span>{fa ? "تحریریه فناوری" : "TECHNOLOGY EDITORIAL"}</span>
-            <h1>{fa ? "اخبار فناوری، هوش مصنوعی و دنیای محصول" : "Technology, AI & Product News"}</h1>
-            <p>{fa ? "آرشیو زنده‌ای از خبرها و نوشته‌های فناوری؛ از هوش مصنوعی و نرم‌افزار تا محصولات دیجیتال، ابزارها و روندهایی که آینده ساخت محصول را شکل می‌دهند." : "A living archive of technology coverage spanning AI, software, digital products, tools and the trends shaping how products are built."}</p>
-          </div>
-          <div className={styles.heroMeta}>
-            <article><span>{fa ? "تعداد مطالب" : "Articles"}</span><strong>{formatSiteNumber(posts.length, locale)}</strong></article>
-            <article><span>{fa ? "صفحه فعلی" : "Current page"}</span><strong>{formatSiteNumber(currentPage, locale)} / {formatSiteNumber(totalPages, locale)}</strong></article>
-          </div>
-        </section>
 
-        {lead ? (
-          <section className={`wrap ${styles.featured}`}>
-            <Link href={`/${locale}/news/${newsSlug(lead.slug)}`} className={styles.lead}>
-              {lead.featured_image ? <Image src={lead.featured_image} alt={lead.title} width={1440} height={810} unoptimized /> : null}
-              <div className={styles.leadCopy}>
-                <time dateTime={lead.date}>{formatSiteDate(lead.date, locale)}</time>
-                <h2>{lead.title}</h2>
-                <p>{lead.excerpt_text}</p>
-              </div>
-            </Link>
-            <div className={styles.side}>
-              {side.map((post) => (
-                <Link key={post.id} href={`/${locale}/news/${newsSlug(post.slug)}`} className={styles.sideCard}>
-                  <time dateTime={post.date}>{formatSiteDate(post.date, locale)}</time>
-                  <h3>{post.title}</h3>
-                  <p>{post.excerpt_text}</p>
-                </Link>
-              ))}
+      <section className={styles.hero}>
+        <div className={`wrap ${styles.heroInner}`}>
+          <div className={styles.heroCopy}>
+            <span className={styles.eyebrow}>{l.eyebrow}</span>
+            <h1>{l.title}</h1>
+            <p>{l.lead}</p>
+            <NewsSearchTrigger locale={locale} />
+          </div>
+          <aside className={styles.heroStats}>
+            <div>
+              <strong>{formatSiteNumber(total, locale)}</strong>
+              <span>{l.total}</span>
             </div>
-          </section>
+            <div>
+              <strong>{formatSiteNumber(categories.length, locale)}+</strong>
+              <span>{l.subjects}</span>
+            </div>
+            <div className={styles.liveBadge}>
+              <i />
+              <div>
+                <strong>{l.autoUpdate}</strong>
+                <span>{l.autoUpdateHint}</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section className={`wrap ${styles.body}`}>
+        {lead ? (
+          <article className={styles.lead}>
+            <Link href={`/${locale}/news/${lead.slug}`} className={styles.leadLink}>
+              <div className={styles.leadMeta}>
+                {lead.origin === "daily" ? <span className={styles.dailyChip}>{l.daily}</span> : null}
+                <time dateTime={lead.date}>{formatSiteDate(lead.date, locale)}</time>
+                <span>
+                  {formatSiteNumber(lead.readingMinutes, locale)} {l.readingTime}
+                </span>
+                {lead.categories.slice(0, 2).map((c) => (
+                  <span key={c.slug} className={styles.catChip}>
+                    {c.name}
+                  </span>
+                ))}
+              </div>
+              <h2>{lead.title}</h2>
+              <p>{lead.excerptEn && !fa ? lead.excerptEn : lead.excerpt}</p>
+              <span className={styles.readCta}>
+                {l.view} <b aria-hidden>↗</b>
+              </span>
+            </Link>
+          </article>
         ) : null}
 
-        <section className="wrap">
-          <div className={styles.toolbar}>
-            <h2>{fa ? "تازه‌ترین مطالب" : "Latest stories"}</h2>
-            <div><span>{fa ? "صفحه" : "Page"} {formatSiteNumber(currentPage, locale)}</span><span>•</span><span>{formatSiteNumber(posts.length, locale)} {fa ? "مطلب" : "articles"}</span></div>
-          </div>
-
-          <div className={styles.grid}>
-            {cards.map((post) => (
-              <Link key={post.id} href={`/${locale}/news/${newsSlug(post.slug)}`} className={styles.card}>
-                <div className={styles.cover}>
-                  {post.featured_image ? <Image src={post.featured_image} alt={post.title} width={960} height={540} unoptimized /> : null}
-                </div>
-                <div className={styles.body}>
+        <div className={styles.grid}>
+          {rest.map((post) => (
+            <article key={post.id} className={styles.card}>
+              <Link href={`/${locale}/news/${post.slug}`} className={styles.cardLink}>
+                <div className={styles.cardMeta}>
                   <time dateTime={post.date}>{formatSiteDate(post.date, locale)}</time>
-                  <h3>{post.title}</h3>
-                  <p>{post.excerpt_text}</p>
-                  <div className={styles.tax}>{post.categories.slice(0, 3).map((category) => <span key={category.id}>{category.name}</span>)}</div>
+                  <span>
+                    {formatSiteNumber(post.readingMinutes, locale)} {l.readingTime}
+                  </span>
                 </div>
+                <h3>{post.title}</h3>
+                <p>{post.excerptEn && !fa ? post.excerptEn : post.excerpt}</p>
+                <div className={styles.cardTags}>
+                  {post.categories.slice(0, 2).map((c) => (
+                    <span key={c.slug}>{c.name}</span>
+                  ))}
+                  {post.origin === "daily" ? <span className={styles.dailyChip}>{l.daily}</span> : null}
+                </div>
+              </Link>
+            </article>
+          ))}
+        </div>
+
+        {totalPages > 1 ? (
+          <nav className={styles.pagination} aria-label={l.page}>
+            {Array.from({ length: totalPages })
+              .map((_, i) => i + 1)
+              .filter((n) => n === 1 || n === 2 || n === 3 || n === totalPages || Math.abs(n - 1) <= 1)
+              .map((n, i, arr) => (
+                <span key={n} className={styles.paginationWrap}>
+                  {i > 0 && arr[i - 1] !== n - 1 ? <b className={styles.dots}>…</b> : null}
+                  <Link
+                    href={n === 1 ? `/${locale}/news` : `/${locale}/news/page/${n}`}
+                    aria-current={n === 1 ? "page" : undefined}
+                    className={n === 1 ? styles.activePage : undefined}
+                  >
+                    {formatSiteNumber(n, locale)}
+                  </Link>
+                </span>
+              ))}
+          </nav>
+        ) : null}
+
+        <aside className={styles.portfolioLink}>
+          <span>{l.fromNewsToProduct}</span>
+          <p>{l.fromNewsToProductLead}</p>
+          <div className={styles.portfolioChips}>
+            {canonicalProductPortfolio.map((product) => (
+              <Link key={product.slug} href={`/${locale}/products/${product.slug}`}>
+                {getProductDisplayName(product, locale)}
               </Link>
             ))}
           </div>
-
-          {currentPage === 1 ? (
-            <aside className={styles.portfolio} aria-labelledby="portfolio-topics-heading">
-              <span>{fa ? "موضوعات پرتفوی" : "PORTFOLIO TOPICS"}</span>
-              <h2 id="portfolio-topics-heading">{fa ? "از خبر به محصول" : "From coverage to product"}</h2>
-              <p>{fa ? "خبرهای فناوری را می‌توان در امتداد محصولاتی دید که در همان حوزه ساخته و توسعه داده می‌شوند." : "Technology coverage connects directly to products being built in the same domains."}</p>
-              <div className={styles.portfolioLinks}>
-                {canonicalProductPortfolio.map((product) => <Link key={product.slug} href={`/${locale}/products/${product.slug}`}>{getProductDisplayName(product, locale)}</Link>)}
-              </div>
-            </aside>
-          ) : null}
-
-          {totalPages > 1 ? (
-            <nav className={styles.pagination} aria-label={fa ? "صفحه‌بندی اخبار فناوری" : "Technology news pagination"}>
-              {Array.from({ length: totalPages }, (_, index) => index + 1).map((page) => page === currentPage ? <span key={page} aria-current="page">{formatSiteNumber(page, locale)}</span> : <Link key={page} href={`/${locale}/news?page=${page}`}>{formatSiteNumber(page, locale)}</Link>)}
-            </nav>
-          ) : null}
-        </section>
-      </main>
-    </>
+        </aside>
+      </section>
+    </main>
   );
 }

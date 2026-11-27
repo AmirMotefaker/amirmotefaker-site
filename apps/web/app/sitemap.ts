@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { finalPublicProductPortfolio } from "@/content/final-public-product-portfolio";
-import { getLegacyPosts, normalizeLegacySlug } from "@/lib/legacy-wordpress";
+import { getNewsIndex } from "@/lib/news";
 
 const base = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
 const locales = ["fa", "en"] as const;
@@ -28,6 +28,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["/contact", 0.65, "monthly"],
   ] as const;
 
+  const posts = getNewsIndex();
+
   for (const locale of locales) {
     for (const [path, priority, changeFrequency] of corePages) {
       routes.push({
@@ -48,16 +50,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       });
     }
 
-    for (const post of getLegacyPosts()) {
-      const path = `/news/${encodeURIComponent(normalizeLegacySlug(post.slug))}`;
+    for (const post of posts) {
+      const path = `/news/${post.slug}`;
       routes.push({
         url: `${base}/${locale}${path}`,
         lastModified: new Date(post.modified || post.date),
-        changeFrequency: "monthly",
-        priority: 0.72,
+        changeFrequency: post.origin === "daily" ? "weekly" : "monthly",
+        priority: post.origin === "daily" ? 0.8 : 0.72,
         alternates: alternates(path),
       });
     }
+
+    // Only page 1 of the archive is canonical for crawlers; deep pages are
+    // reachable via on-page pagination and blocked from indexing.
   }
 
   return routes;

@@ -5,6 +5,7 @@ import { Vazirmatn } from "next/font/google";
 import "@fontsource-variable/space-grotesk/wght.css";
 import "@fontsource-variable/jetbrains-mono/wght.css";
 import "./globals.css";
+import "./foundation-v14.css";
 import "./experience-v2.css";
 import "./founder-v13-polish.css";
 import ThemeBoot from "@/components/founder/ThemeBoot";

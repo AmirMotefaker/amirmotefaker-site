@@ -19,6 +19,21 @@ function compatibilityRedirect(request: ProxyArgs[0]) {
     return NextResponse.redirect(url, 308);
   }
 
+  // The archive is now fully static (no searchParams rendering). Map legacy
+  // `?page=N` pagination onto the static /news/page/N route segments so
+  // historical inbound links keep resolving with a permanent redirect.
+  const archivePageMatch = pathname.match(/^\/(fa|en)\/news\/?$/);
+  if (archivePageMatch) {
+    const requested = request.nextUrl.searchParams.get("page");
+    const parsed = requested ? Number(requested) : NaN;
+    if (requested && Number.isFinite(parsed) && parsed >= 2) {
+      const url = request.nextUrl.clone();
+      url.pathname = `/${archivePageMatch[1]}/news/page/${parsed}`;
+      url.search = "";
+      return NextResponse.redirect(url, 308);
+    }
+  }
+
   const match = pathname.match(/^\/(fa|en)\/products\/tasvin\/?$/);
 
   if (match) {

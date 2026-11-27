@@ -3,8 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "build": "next build",
-    "dev": "next dev",
+    "build": "node scripts/build-news.mjs && node scripts/verify-news-routes.mjs && next build",
+    "dev": "node scripts/build-news.mjs && next dev",
+    "test:news-routes": "node scripts/verify-news-routes.mjs",
     "start": "next start",
     "lint": "eslint . --max-warnings=0",
     "lint:fix": "eslint . --fix",

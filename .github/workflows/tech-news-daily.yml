@@ -1,0 +1,71 @@
+name: Daily Tech News
+
+# Automated daily technology & AI editor for AmirMotefaker.ir
+# Runs at 05:30 UTC = 09:00 Asia/Tehran, every day.
+# 1. automation/tech-news/Update-TopTechNews.ps1 gathers the top 5 tech/AI
+#    stories from trusted feeds and writes apps/web/content/news/daily/<date>.json
+# 2. The commit triggers the existing deploy pipeline (OpenNext → Cloudflare).
+
+on:
+  schedule:
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Re-publish even if today's file already exists"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-tech-news
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: Publish top 5 technology & AI stories
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup PowerShell
+        uses: actions/setup-pwsh@v1
+
+      - name: Update daily news
+        shell: pwsh
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL }}
+          NEWS_MODEL: ${{ secrets.NEWS_MODEL }}
+        run: |
+          $model = if ($env:NEWS_MODEL) { $env:NEWS_MODEL } else { "gpt-4o-mini" }
+          $baseUrl = if ($env:OPENAI_BASE_URL) { $env:OPENAI_BASE_URL } else { "https://api.openai.com/v1" }
+          $force = if ('${{ inputs.force }}' -eq 'true') { $true } else { $false }
+          $push = $false # commit manually below so we control the message + pull first
+
+          ./automation/tech-news/Update-TopTechNews.ps1 -Count 5 -Model $model -OpenAiBaseUrl $baseUrl -Force:$force
+
+          if (-not (Test-Path "apps/web/content/news/daily/$(Get-Date -AsUTC -Format 'yyyy-MM-dd').json")) {
+            Write-Host "::notice::No daily file produced today; nothing to commit."
+          }
+
+      - name: Commit and push
+        shell: pwsh
+        run: |
+          $today = Get-Date -AsUTC -Format "yyyy-MM-dd"
+          $newsFile = "apps/web/content/news/daily/$today.json"
+          if (-not (Test-Path $newsFile)) {
+            Write-Host "No file to commit."
+            return
+          }
+          git config user.name "amirmotefaker-bot"
+          git config user.email "bot@amirmotefaker.ir"
+          git pull --rebase origin main
+          git add $newsFile "automation/tech-news/state/published.json"
+          git commit -m "news(daily): top 5 technology & AI stories for $today [auto]"
+          git push

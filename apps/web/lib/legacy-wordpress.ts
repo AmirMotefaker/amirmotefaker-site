@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import legacyPagesBundle from "@/content/news/generated/legacy-pages.json";
 
 export type LegacyTaxonomy = {
   id: number;
@@ -88,17 +89,32 @@ export function getLegacyPostBySlug(slug: string) {
   return readJson<LegacyPost | null>(path.join(root, "posts", `${item.id}.json`), null);
 }
 
-export function getLegacyPages() {
-  return readJson<LegacyPageIndexItem[]>(path.join(root, "page-index.json"), []);
+/**
+ * WordPress pages are bundled at build time (scripts/build-news.mjs →
+ * content/news/generated/legacy-pages.json) and imported as an ES module, so
+ * every /pages/ route works on the Cloudflare Workers runtime without a
+ * filesystem. Post access below is kept for build-time tooling only.
+ */
+type LegacyPageBundleItem = LegacyPage & { content_html: string };
+
+const legacyPages = legacyPagesBundle as unknown as LegacyPageBundleItem[];
+
+export function getLegacyPages(): LegacyPageIndexItem[] {
+  return legacyPages.map((page) => ({
+    id: page.id,
+    slug: page.slug,
+    title: page.title,
+    modified: page.modified,
+    excerpt_text: page.excerpt_text,
+    featured_image: page.featured_image,
+  }));
 }
 
-export function getLegacyPageBySlug(slug: string) {
+export function getLegacyPageBySlug(slug: string): LegacyPageBundleItem | null {
   const normalizedSlug = normalizeLegacySlug(slug);
-  const item = getLegacyPages().find((page) => normalizeLegacySlug(page.slug) === normalizedSlug);
-  if (!item) return null;
-  return readJson<LegacyPage | null>(path.join(root, "pages", `${item.id}.json`), null);
+  return legacyPages.find((page) => normalizeLegacySlug(page.slug) === normalizedSlug) ?? null;
 }
 
-export function getLegacyPageById(id: number) {
-  return readJson<LegacyPage | null>(path.join(root, "pages", `${id}.json`), null);
+export function getLegacyPageById(id: number): LegacyPageBundleItem | null {
+  return legacyPages.find((page) => page.id === id) ?? null;
 }

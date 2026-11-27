@@ -1,0 +1,146 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { getNewsPage, getNewsCount } from "@/lib/news";
+import { formatSiteDate, formatSiteNumber } from "@/lib/locale-format";
+import type { Locale } from "@/content/founder-site";
+import NewsSearchTrigger from "@/components/news/NewsSearchTrigger";
+import styles from "../../NewsExperience.module.css";
+
+const base = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
+
+const labels = {
+  fa: {
+    title: "اخبار فناوری و هوش مصنوعی",
+    page: "صفحه",
+    readingTime: "دقیقه مطالعه",
+    prev: "قبلی",
+    next: "بعدی",
+    daily: "خبر روز",
+    newsroom: "تحریریه فناوری",
+  },
+  en: {
+    title: "Technology & AI News",
+    page: "Page",
+    readingTime: "min read",
+    prev: "Previous",
+    next: "Next",
+    daily: "Daily pick",
+    newsroom: "TECH NEWSROOM",
+  },
+} as const;
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  const totalPages = Math.max(1, Math.ceil(getNewsCount() / 12));
+  const params: { locale: string; page: string }[] = [];
+  for (const locale of ["fa", "en"]) {
+    for (let page = 2; page <= totalPages; page += 1) {
+      params.push({ locale, page: String(page) });
+    }
+  }
+  return params;
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string; page: string }>;
+}): Promise<Metadata> {
+  const { locale: raw, page: rawPage } = await params;
+  const locale: Locale = raw === "en" ? "en" : "fa";
+  const fa = locale === "en" ? false : true;
+  const { page } = getNewsPage(Math.max(2, Number(rawPage) || 2));
+  const url = `${base}/${locale}/news/page/${page}`;
+  const title = `${labels[locale].title} — ${fa ? "صفحه" : "Page"} ${formatSiteNumber(page, locale)}`;
+  return {
+    title,
+    alternates: {
+      canonical: url,
+      languages: {
+        "fa-IR": `${base}/fa/news/page/${page}`,
+        "en-US": `${base}/en/news/page/${page}`,
+        "x-default": `${base}/en/news/page/${page}`,
+      },
+    },
+    robots: { index: false, follow: true },
+  };
+}
+
+export default async function NewsListPage({ params }: { params: Promise<{ locale: string; page: string }> }) {
+  const { locale: raw, page: rawPage } = await params;
+  const locale: Locale = raw === "en" ? "en" : "fa";
+  const fa = locale === "en" ? false : true;
+  const l = labels[locale];
+  const requested = Math.max(2, Number(rawPage) || 2);
+  const { posts, page, totalPages } = getNewsPage(requested);
+  if (page !== requested || requested < 2) notFound();
+
+  const pageHref = (n: number) => (n === 1 ? `/${locale}/news` : `/${locale}/news/page/${n}`);
+  const windowPages = [...new Set([1, 2, page - 1, page, page + 1, totalPages])]
+    .filter((n) => n >= 1 && n <= totalPages)
+    .sort((a, b) => a - b);
+
+  return (
+    <main className={styles.newsroom}>
+      <section className={styles.hero}>
+        <div className={`wrap ${styles.heroInner}`}>
+          <div className={styles.heroCopy}>
+            <span className={styles.eyebrow}>{l.newsroom}</span>
+            <h1>
+              {l.title} <small>{`${fa ? "صفحه" : "Page"} ${formatSiteNumber(page, locale)}`}</small>
+            </h1>
+            <NewsSearchTrigger locale={locale} />
+          </div>
+        </div>
+      </section>
+
+      <section className={`wrap ${styles.body}`}>
+        <div className={styles.grid}>
+          {posts.map((post) => (
+            <article key={post.id} className={styles.card}>
+              <Link href={`/${locale}/news/${post.slug}`} className={styles.cardLink}>
+                <div className={styles.cardMeta}>
+                  <time dateTime={post.date}>{formatSiteDate(post.date, locale)}</time>
+                  <span>
+                    {formatSiteNumber(post.readingMinutes, locale)} {l.readingTime}
+                  </span>
+                </div>
+                <h3>{fa ? post.title : post.titleEn || post.title}</h3>
+                <p>{fa ? post.excerpt : post.excerptEn || post.excerpt}</p>
+                <div className={styles.cardTags}>
+                  {post.categories.slice(0, 2).map((c) => (
+                    <span key={c.slug}>{c.name}</span>
+                  ))}
+                  {post.origin === "daily" ? <span className={styles.dailyChip}>{l.daily}</span> : null}
+                </div>
+              </Link>
+            </article>
+          ))}
+        </div>
+
+        <nav className={styles.pagination} aria-label={l.title}>
+          {page > 1 ? (
+            <Link href={pageHref(page - 1)} className={styles.pageNav}>
+              ‹ {l.prev}
+            </Link>
+          ) : null}
+          {windowPages.map((n, i, arr) => (
+            <span key={n} className={styles.paginationWrap}>
+              {i > 0 && arr[i - 1] !== n - 1 ? <b className={styles.dots}>…</b> : null}
+              <Link href={pageHref(n)} aria-current={n === page ? "page" : undefined} className={n === page ? styles.activePage : undefined}>
+                {formatSiteNumber(n, locale)}
+              </Link>
+            </span>
+          ))}
+          {page < totalPages ? (
+            <Link href={pageHref(page + 1)} className={styles.pageNav}>
+              {l.next} ›
+            </Link>
+          ) : null}
+        </nav>
+      </section>
+    </main>
+  );
+}

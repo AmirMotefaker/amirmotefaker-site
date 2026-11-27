@@ -1,181 +1,253 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
-import Image from "next/image";
 import Link from "next/link";
-import { getLegacyPostBySlug, getLegacyPosts, normalizeLegacySlug } from "@/lib/legacy-wordpress";
-import { formatSiteDate } from "@/lib/locale-format";
+import { notFound } from "next/navigation";
+import { getNewsBySlug, getNewsIndex, getRelatedNews, normalizeLegacySlug } from "@/lib/news";
+import { formatSiteDate, formatSiteNumber } from "@/lib/locale-format";
 import type { Locale } from "@/content/founder-site";
 import { getProductDisplayName } from "@/content/product-portfolio";
 import { getRelatedNewsProducts } from "@/content/news-authority";
+import styles from "../NewsExperience.module.css";
 
 const base = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
 
+const labels = {
+  fa: {
+    home: "خانه",
+    news: "اخبار فناوری",
+    readingTime: "دقیقه مطالعه",
+    source: "منبع خبر",
+    related: "مطالب مرتبط",
+    portfolioLink: "پیوند با پرتفوی محصولات",
+    back: "بازگشت به آرشیو",
+    editorNote: "جمع‌بندی تحریریه",
+    prev: "مطلب تازه‌تر",
+    next: "مطلب پیشین",
+    daily: "خبر روز",
+  },
+  en: {
+    home: "Home",
+    news: "Technology News",
+    readingTime: "min read",
+    source: "Source",
+    related: "Related stories",
+    portfolioLink: "Linked portfolio products",
+    back: "Back to archive",
+    editorNote: "Editorial summary",
+    prev: "Newer story",
+    next: "Older story",
+    daily: "Daily pick",
+  },
+} as const;
+
 /**
- * Pre-render every indexed legacy article for the fast path, while still
- * accepting equivalent percent-encoded legacy URLs at runtime. The runtime
- * bundle explicitly traces the WordPress JSON corpus in next.config.ts.
+ * Every article is pre-rendered at build time. dynamicParams = false means
+ * unmatched slugs 404 immediately — no runtime filesystem access, which is
+ * exactly what makes this safe on the Cloudflare Workers runtime.
  */
-export const dynamicParams = true;
+export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return getLegacyPosts().flatMap((post) => {
-    const slug = normalizeLegacySlug(post.slug);
-    return [
-      { locale: "fa", slug },
-      { locale: "en", slug },
-    ];
-  });
+  return getNewsIndex().flatMap((post) => [
+    { locale: "fa", slug: post.slug },
+    { locale: "en", slug: post.slug },
+  ]);
+}
+
+function resolve(raw: string) {
+  return normalizeLegacySlug(raw);
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; slug: string }> }): Promise<Metadata> {
-  const { locale: raw, slug } = await params;
-  const locale: Locale = raw === "en" ? "en" : "fa";
-  const post = getLegacyPostBySlug(slug);
+  const { locale: rawLocale, slug: rawSlug } = await params;
+  const locale: Locale = rawLocale === "en" ? "en" : "fa";
+  const fa = locale === "en" ? false : true;
+  const post = getNewsBySlug(resolve(rawSlug));
   if (!post) return {};
-
-  const fa = locale === "fa";
-  const canonicalSlug = encodeURIComponent(normalizeLegacySlug(post.slug));
-  const url = `${base}/${locale}/news/${canonicalSlug}`;
-  const description = post.excerpt_text || (fa ? "خبر و نوشته فناوری در AmirMotefaker.ir" : "Technology article on AmirMotefaker.ir");
+  const url = `${base}/${locale}/news/${post.slug}`;
+  const title = fa ? `${post.title} | اخبار فناوری امیر متفکر` : `${post.titleEn || post.title} | Amir Motefaker Tech News`;
+  const description = (fa ? post.excerpt : post.excerptEn) || post.excerpt || post.title;
 
   return {
-    title: `${post.title} | ${fa ? "اخبار فناوری امیر متفکر" : "Amir Motefaker Technology News"}`,
+    title,
     description,
     authors: [{ name: fa ? "امیر متفکر" : "Amir Motefaker", url: `${base}/${locale}/about` }],
-    creator: fa ? "امیر متفکر" : "Amir Motefaker",
     alternates: {
       canonical: url,
       languages: {
-        "fa-IR": `${base}/fa/news/${canonicalSlug}`,
-        "en-US": `${base}/en/news/${canonicalSlug}`,
-        "x-default": `${base}/en/news/${canonicalSlug}`,
+        "fa-IR": `${base}/fa/news/${post.slug}`,
+        "en-US": `${base}/en/news/${post.slug}`,
+        "x-default": `${base}/en/news/${post.slug}`,
       },
     },
     openGraph: {
       type: "article",
       url,
-      title: post.title,
+      title: fa ? post.title : post.titleEn || post.title,
       description,
+      siteName: fa ? "امیر متفکر" : "Amir Motefaker",
+      locale: fa ? "fa_IR" : "en_US",
       publishedTime: post.date,
       modifiedTime: post.modified || post.date,
-      authors: [`${base}/${locale}/about`],
-      section: post.categories[0]?.name,
-      tags: post.categories.map((category) => category.name),
-      images: post.featured_image ? [{ url: post.featured_image, alt: post.title }] : undefined,
-      locale: fa ? "fa_IR" : "en_US",
-      alternateLocale: fa ? ["en_US"] : ["fa_IR"],
+      images: [{ url: "/assets/profile/amir-motefaker.png", width: 1024, height: 1024, alt: fa ? post.title : post.titleEn || post.title }],
     },
-    twitter: {
-      card: post.featured_image ? "summary_large_image" : "summary",
-      title: post.title,
-      description,
-      images: post.featured_image ? [post.featured_image] : undefined,
-    },
+    twitter: { card: "summary_large_image", title: fa ? post.title : post.titleEn || post.title, description },
   };
 }
 
-export default async function Page({ params }: { params: Promise<{ locale: string; slug: string }> }) {
-  const { locale: raw, slug } = await params;
-  const locale: Locale = raw === "en" ? "en" : "fa";
-  const post = getLegacyPostBySlug(slug);
+export default async function NewsArticlePage({ params }: { params: Promise<{ locale: string; slug: string }> }) {
+  const { locale: rawLocale, slug: rawSlug } = await params;
+  const locale: Locale = rawLocale === "en" ? "en" : "fa";
+  const fa = locale === "en" ? false : true;
+  const l = labels[locale];
+  const post = getNewsBySlug(resolve(rawSlug));
   if (!post) notFound();
 
-  const fa = locale === "fa";
-  const articleUrl = `${base}/${locale}/news/${encodeURIComponent(normalizeLegacySlug(post.slug))}`;
-  const personId = `${base}/${locale}/#person`;
-  const websiteId = `${base}/${locale}/#website`;
-  const articleId = `${articleUrl}#article`;
-  const categoryNames = post.categories.map((category) => category.name);
-  const relatedProducts = getRelatedNewsProducts({
-    title: post.title,
-    excerpt: post.excerpt_text,
-    categories: categoryNames,
-  });
+  const index = getNewsIndex();
+  const position = index.findIndex((p) => p.slug === post.slug);
+  const newer = position > 0 ? index[position - 1] : null;
+  const older = position >= 0 && position < index.length - 1 ? index[position + 1] : null;
+  const related = getRelatedNews(post.slug, 3);
+  const relatedProducts = getRelatedNewsProducts({ title: post.title, excerpt: post.excerpt, categories: post.categories.map((c) => c.name) }, 2);
 
-  const articleJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "NewsArticle",
-    "@id": articleId,
-    url: articleUrl,
-    headline: post.title,
-    description: post.excerpt_text,
-    datePublished: post.date,
-    dateModified: post.modified || post.date,
-    inLanguage: fa ? "fa-IR" : "en-US",
-    mainEntityOfPage: { "@id": articleUrl },
-    isPartOf: { "@id": websiteId },
-    image: post.featured_image ? { "@type": "ImageObject", url: post.featured_image } : undefined,
-    author: { "@id": personId },
-    publisher: { "@id": personId },
-    articleSection: categoryNames,
-    keywords: categoryNames,
-    about: relatedProducts.map((product) => ({
-      "@type": "SoftwareApplication",
-      "@id": `${base}/${locale}/products/${product.slug}#product`,
-      name: getProductDisplayName(product, locale),
-      url: `${base}/${locale}/products/${product.slug}`,
-      applicationCategory: product.category,
-      sameAs: product.domain ? [`https://${product.domain.toLowerCase()}`] : undefined,
-    })),
-  };
+  const url = `${base}/${locale}/news/${post.slug}`;
+  const headline = fa ? post.title : post.titleEn || post.title;
+  const description = (fa ? post.excerpt : post.excerptEn) || post.excerpt;
+  const bodyHtml = fa ? post.bodyHtml : post.bodyHtmlEn || post.bodyHtml;
 
-  const breadcrumbJsonLd = {
+  const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: fa ? "خانه" : "Home", item: `${base}/${locale}` },
-      { "@type": "ListItem", position: 2, name: fa ? "اخبار فناوری" : "Technology News", item: `${base}/${locale}/news` },
-      { "@type": "ListItem", position: 3, name: post.title, item: articleUrl },
+    "@graph": [
+      {
+        "@type": "NewsArticle",
+        "@id": `${url}#article`,
+        headline,
+        description,
+        inLanguage: fa ? "fa-IR" : "en-US",
+        datePublished: post.date,
+        dateModified: post.modified || post.date,
+        articleSection: post.categories[0]?.name,
+        keywords: post.tags.map((t) => t.name).join(", "),
+        wordCount: post.readingMinutes * 200,
+        timeRequired: `PT${post.readingMinutes}M`,
+        image: [`${base}/assets/profile/amir-motefaker.png`],
+        mainEntityOfPage: { "@id": url },
+        author: { "@id": `${base}/${locale}#person` },
+        publisher: { "@id": `${base}/${locale}#person` },
+        isPartOf: { "@id": `${base}/${locale}/news#collection` },
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${url}#breadcrumb`,
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: l.home, item: `${base}/${locale}` },
+          { "@type": "ListItem", position: 2, name: l.news, item: `${base}/${locale}/news` },
+          { "@type": "ListItem", position: 3, name: post.categories[0]?.name || headline, item: url },
+        ],
+      },
     ],
   };
 
   return (
-    <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
-      <main className="inner-page">
-        <article className="wrap article-wrap">
-          <header className="article-head">
-            <span className="sec-tag">{fa ? "اخبار فناوری" : "TECHNOLOGY NEWS"}</span>
-            <h1>{post.title}</h1>
-            <div className="article-meta">
-              <time dateTime={post.date}>{formatSiteDate(post.date, locale)}</time>
-              {post.categories.map((category) => <span key={category.id}>{category.name}</span>)}
+    <main className={styles.article}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+
+      <div className={`wrap ${styles.articleInner}`}>
+        <nav className={styles.breadcrumb} aria-label="Breadcrumb">
+          <Link href={`/${locale}`}>{l.home}</Link>
+          <span>/</span>
+          <Link href={`/${locale}/news`}>{l.news}</Link>
+          {post.categories[0] ? (
+            <>
+              <span>/</span>
+              <b>{post.categories[0].name}</b>
+            </>
+          ) : null}
+        </nav>
+
+        <header className={styles.articleHeader}>
+          <div className={styles.articleMeta}>
+            {post.origin === "daily" ? <span className={styles.dailyChip}>{l.daily}</span> : null}
+            <time dateTime={post.date}>{formatSiteDate(post.date, locale)}</time>
+            <span>
+              {formatSiteNumber(post.readingMinutes, locale)} {l.readingTime}
+            </span>
+            {post.categories.slice(0, 3).map((c) => (
+              <span key={c.slug} className={styles.catChip}>
+                {c.name}
+              </span>
+            ))}
+          </div>
+          <h1>{headline}</h1>
+          {description && description !== headline ? <p className={styles.standfirst}>{description}</p> : null}
+          {post.origin === "daily" && post.sourceUrl ? (
+            <a className={styles.sourceLine} href={post.sourceUrl} target="_blank" rel="noopener noreferrer nofollow">
+              {l.source}: {post.sourceName || new URL(post.sourceUrl).hostname} ↗
+            </a>
+          ) : null}
+        </header>
+
+        {post.origin === "daily" ? <div className={styles.editorNote}>{l.editorNote}</div> : null}
+
+        <article
+          className={styles.articleBody}
+          lang={fa ? "fa" : "en"}
+          dir={fa ? "rtl" : "ltr"}
+          dangerouslySetInnerHTML={{ __html: bodyHtml }}
+        />
+
+        {post.tags.length ? (
+          <div className={styles.tagRow}>
+            {post.tags.slice(0, 8).map((t) => (
+              <span key={t.slug}>#{t.name}</span>
+            ))}
+          </div>
+        ) : null}
+
+        {relatedProducts.length ? (
+          <aside className={styles.relatedProducts}>
+            <span>{l.portfolioLink}</span>
+            <div>
+              {relatedProducts.map((product) => (
+                <Link key={product.slug} href={`/${locale}/products/${product.slug}`}>
+                  {getProductDisplayName(product, locale)} ↗
+                </Link>
+              ))}
             </div>
-          </header>
+          </aside>
+        ) : null}
 
-          {post.featured_image ? (
-            <Image className="article-featured" src={post.featured_image} alt={post.title} width={1400} height={788} unoptimized priority />
+        {related.length ? (
+          <section className={styles.relatedNews}>
+            <h2>{l.related}</h2>
+            <div>
+              {related.map((item) => (
+                <Link key={item.id} href={`/${locale}/news/${item.slug}`} className={styles.relatedCard}>
+                  <time dateTime={item.date}>{formatSiteDate(item.date, locale)}</time>
+                  <h3>{fa ? item.title : item.titleEn || item.title}</h3>
+                  <p>{fa ? item.excerpt : item.excerptEn || item.excerpt}</p>
+                </Link>
+              ))}
+            </div>
+          </section>
+        ) : null}
+
+        <nav className={styles.articleNav}>
+          {newer ? (
+            <Link href={`/${locale}/news/${newer.slug}`}>
+              <small>{l.prev}</small>
+              <span>{fa ? newer.title : newer.titleEn || newer.title}</span>
+            </Link>
+          ) : (
+            <span />
+          )}
+          {older ? (
+            <Link href={`/${locale}/news/${older.slug}`} className={styles.articleNavNext}>
+              <small>{l.next}</small>
+              <span>{fa ? older.title : older.titleEn || older.title}</span>
+            </Link>
           ) : null}
-
-          <div className="wp-content" dangerouslySetInnerHTML={{ __html: post.content_html }} />
-
-          {relatedProducts.length > 0 ? (
-            <aside className="prose-card" aria-labelledby="related-portfolio-heading">
-              <span className="sec-tag">{fa ? "ارتباط با پرتفوی" : "PORTFOLIO CONTEXT"}</span>
-              <h2 id="related-portfolio-heading">{fa ? "محصولات مرتبط با این موضوع" : "Related products in the portfolio"}</h2>
-              <p>
-                {fa
-                  ? "این ارتباط بر اساس موضوع و دسته‌بندی همین مطلب است و به معنی ادعای مشارکت محصول در خبر نیست."
-                  : "These links are based on the article topic and taxonomy; they do not imply that the products participated in the reported event."}
-              </p>
-              <div className="footer-links">
-                {relatedProducts.map((product) => (
-                  <Link key={product.slug} href={`/${locale}/products/${product.slug}`}>
-                    {getProductDisplayName(product, locale)} ↗
-                  </Link>
-                ))}
-              </div>
-            </aside>
-          ) : null}
-
-          <nav className="article-meta" aria-label={fa ? "مسیرهای مرتبط" : "Related navigation"}>
-            <Link href={`/${locale}/news`}>{fa ? "بازگشت به اخبار فناوری" : "Back to Technology News"}</Link>
-            <Link href={`/${locale}/products`}>{fa ? "مشاهده محصولات" : "Explore products"}</Link>
-            <Link href={`/${locale}/about`}>{fa ? "درباره امیر متفکر" : "About Amir Motefaker"}</Link>
-          </nav>
-        </article>
-      </main>
-    </>
+        </nav>
+      </div>
+    </main>
   );
 }

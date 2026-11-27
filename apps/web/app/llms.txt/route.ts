@@ -1,5 +1,6 @@
 import { finalPublicProductPortfolio } from "@/content/final-public-product-portfolio";
 import { getProductDisplayName } from "@/content/product-portfolio";
+import { getLatestNews, getNewsCount } from "@/lib/news";
 
 const base = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
 
@@ -14,6 +15,12 @@ export function GET() {
     return [
       `- ${faName} / ${enName}: ${base}/fa/products/${product.slug} | ${base}/en/products/${product.slug}${official ? ` | Official: ${official}` : ""}`,
     ];
+  });
+
+  const newsLines = getLatestNews(15).map((post) => {
+    const date = post.date.slice(0, 10);
+    const origin = post.origin === "daily" ? "daily-auto" : "archive";
+    return `- ${date} [${origin}] ${post.title}: ${base}/fa/news/${post.slug}`;
   });
 
   const body = [
@@ -37,6 +44,13 @@ export function GET() {
     "",
     "## Product entities",
     ...productLines,
+    "",
+    "## Technology News (editorial archive)",
+    `- Archive: ${base}/fa/news | ${base}/en/news`,
+    `- Total stories: ${getNewsCount()} (Persian-first, bilingual chrome)`,
+    `- Update policy: top 5 technology/AI stories are added automatically every day.`,
+    "Latest headlines:",
+    ...newsLines,
     "",
     "## Discovery feeds",
     `- Sitemap: ${base}/sitemap.xml`,

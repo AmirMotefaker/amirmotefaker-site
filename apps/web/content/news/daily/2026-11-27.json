@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-27",
+  "generatedAt": "2026-11-27T06:00:00Z",
+  "source": "automation/tech-news/Update-TopTechNews.ps1",
+  "items": [
+    {
+      "id": "daily-20261127-01",
+      "slug": "daily-2026-11-27-congress-ai-regulation-stalls-on-committee-turf-fights",
+      "title": "تنظیم‌گری هوش مصنوعی در کنگره آمریکا درگیر جنگ‌های اراضی کمیته‌ها شد",
+      "titleEn": "Congress AI Regulation Push Stalls on Committee Turf Fights",
+      "excerpt": "ماه‌ها جلسه استماع در کنگره آمریکا هنوز به هیچ لایحه اجماعی درباره هوش مصنوعی مرزی (Frontier AI) نرسیده است؛ نزاع کمیته‌ها بر سر رهبری، سرنوشت قانون‌گذاری را نامعلوم کرده است.",
+      "excerptEn": "Months of hearings have produced no consensus frontier-AI bill in the US Congress, as committees fight over who leads the file.",
+      "bodyHtml": "<p>ماه‌ها جلسه استماع در کنگره آمریکا هنوز به هیچ لایحه اجماعی درباره هوش مصنوعی مرزی (Frontier AI) نرسیده است؛ نزاع کمیته‌ها بر سر رهبری، سرنوشت قانون‌گذاری را نامعلوم کرده است.</p><p>بر اساس گزارش نیویورک‌تایمز، طرح سناتور روبن گالگو (S. 918) پیشنهاد می‌کند یک کمیته منتخب سنا برای هوش مصنوعی با اختیار احضار تشکیل شود و نسخه بازنویسی‌شده لایحه FRONTIER در مجلس نمایندگان نیز دفتر «امنیت هوش مصنوعی» در وزارت تجارت اضافه کرده است.</p><p>مسئله اصلی ساختاری است: چند کمیته موازی مدعی صلاحیت موضوع هوش مصنوعی هستند و تا زمانی که تقسیم اختیارات روشن نشود، احتمال عبور یک لایحه جامع در سال جاری کم ارزیابی می‌شود.</p>",
+      "bodyHtmlEn": "<p>Months of congressional hearings have still not produced a consensus frontier-AI bill, as committees fight over who leads the file, the New York Times reports.</p><p>Sen. Ruben Gallego's S. 918 would create a Senate select committee on AI with subpoena power, while a revised House FRONTIER Act would add an Office of AI Security at the Commerce Department.</p><p>The core problem is structural: multiple committees claim jurisdiction over AI, and until authority is clearly divided, a comprehensive bill this year is considered unlikely.</p>",
+      "publishedAt": "2026-11-27T06:00:00Z",
+      "sourceName": "نیویورک تایمز",
+      "sourceUrl": "https://aiweekly.co/ai-news-today/edition/2026-11-27",
+      "categories": [{ "name": "هوش مصنوعی" }, { "name": "سیاست‌گذاری" }],
+      "tags": ["AI Regulation", "US Congress", "FRONTIER Act", "Policy"]
+    },
+    {
+      "id": "daily-20261127-02",
+      "slug": "daily-2026-11-27-google-will-make-ai-agents-use-its-mcp-servers",
+      "title": "گوگل به ایجنت‌های هوش مصنوعی اجباری می‌کند از سرورهای MCP آن استفاده کنند",
+      "titleEn": "Google Will Make AI Agents Use Its MCP Servers",
+      "excerpt": "گوگل سرورهای MCP هشت‌گانه Workspace را عمومی کرد و اعلام کرد از فوریه ۲۰۲۷ هر ابزار «مبتنی بر ایجنت هوش مصنوعی» باید از طریق همین سرورها به Gmail و Drive و Calendar متصل شود.",
+      "excerptEn": "Google flipped its eight Workspace MCP servers to general availability, and from February 2027 AI-agent-driven tools must reach Gmail, Drive and Calendar through those servers.",
+      "bodyHtml": "<p>گوگل هشت سرور MCP (Model Context Protocol) مخصوص Workspace را رسماً در دسترس عمومی قرار داد و به جمع سرورهای MCP در حال گسترش اکوسیستم هوش مصنوعی افزود.</p><p>نکته مهم، بند جدید شرایط API است: از ۱ فوریه ۲۰۲۷ هر ابزاری که «توسط ایجنت هوش مصنوعی هدایت» می‌شود، برای دسترسی به Gmail و Drive و Calendar باید از همین سرورها استفاده کند؛ در غیر این صورت با سقف سهمیه لایه استاندارد و حتی تعلیق حساب روبه‌رو می‌شود.</p><p>سرور Gmail در این مجموعه هنوز امکان ارسال ایمیل ندارد که نشان می‌دهد گوگل هنوز محاسبات امنیتی خود را کامل نکرده است؛ اما پیام کلی روشن است: پروتکل MCP به لایه استاندارد اتصال ایجنت‌ها به سرویس‌های ابری تبدیل می‌شود.</p>",
+      "bodyHtmlEn": "<p>Google flipped its eight Workspace MCP (Model Context Protocol) servers to general availability on November 24, adding them to the fast-growing MCP ecosystem.</p><p>The bigger news is a new API term: from February 1, 2027, any tool 'driven by an AI Agent' must reach Gmail, Drive and Calendar through those servers, or face Standard-tier quota caps and account suspension.</p><p>Notably, the Gmail server still cannot send email, suggesting Google is still working through security trade-offs — but the direction is clear: MCP is becoming the standard connective layer between agents and cloud services.</p>",
+      "publishedAt": "2026-11-27T06:00:00Z",
+      "sourceName": "تک‌استک‌آپس",
+      "sourceUrl": "https://aiweekly.co/ai-news-today/edition/2026-11-27",
+      "categories": [{ "name": "هوش مصنوعی" }, { "name": "ابزارها" }],
+      "tags": ["Google", "MCP", "AI Agents", "Gmail", "API"]
+    },
+    {
+      "id": "daily-20261127-03",
+      "slug": "daily-2026-11-27-os-omni-benchmark-top-agents-collapse-on-ios-tasks",
+      "title": "بنچمارک OS-Omni: ایجنت‌های برتر در لینوکس عالی‌اند اما در iOS به ۱۸.۸٪ سقوط می‌کنند",
+      "titleEn": "OS-Omni Benchmark: Top Agents Succeed on Linux but Collapse to 18.8% on iOS",
+      "excerpt": "بنچمارک جدید OS-Omni با ۳۰۰ وظیفه در شش سیستم‌عامل نشان می‌دهد شکاف عملکرد ایجنت‌ها بین محیط‌های باز و بسته عظیم است؛ جمنای ۴ آرگون در لینوکس حتی از انسان جلو زد.",
+      "excerptEn": "OS-Omni, a 300-task benchmark spanning six operating systems, shows a massive performance gap between open and closed platforms; Gemini 4 Argon even beat humans on Linux.",
+      "bodyHtml": "<p>بنچمارک OS-Omni با ۳۰۰ وظیفه عملیاتی در ویندوز، اوبونتو، مک‌اواس، iOS، اندروید و وب منتشر شد و به‌طور میانگین ۶۷.۵ گام تعاملی برای هر وظیفه می‌طلبد — در مقابل ۱۵ گام در بنچمارک قبلی OSWorld.</p><p>نتایج نشان می‌دهد Claude Opus 5.5 با ۶۸.۵٪ عملکرد کلی در صدر مدل‌ها قرار دارد (انسان: ۷۷.۳٪)، اما جمنای ۴ آرگون در لینوکس با ۹۵.۸٪ حتی از انسان (۷۴.۶٪) بهتر عمل کرد و سپس در وظایف iOS به تنها ۱۸.۸٪ فرو ریخت.</p><p>پیام سردبیری: برای ساخت محصولات ایجنت‌محور، انتخاب سیستم‌عامل هدف از خود انتخاب مدل مهم‌تر است؛ پلتفرم‌های بسته مانع جدی عمل‌کرد ایجنت‌ها هستند.</p>",
+      "bodyHtmlEn": "<p>OS-Omni, a 300-task Hugging Face benchmark spanning Windows, Ubuntu, macOS, iOS, Android and Web, averaged 67.5 interaction steps per task versus OSWorld's 15.</p><p>Claude Opus 5.5 led models at 68.5% overall versus 77.3% for humans, but Gemini 4 Argon beat humans on Linux (95.8% vs 74.6%) — then collapsed to 18.8% on iOS tasks.</p><p>Editorial takeaway: for agent-driven products, choosing the target operating system matters as much as choosing the model; closed platforms remain a hard wall for agent performance.</p>",
+      "publishedAt": "2026-11-27T06:00:00Z",
+      "sourceName": "هاگینگ‌فیس",
+      "sourceUrl": "https://aiweekly.co/ai-news-today/edition/2026-11-27",
+      "categories": [{ "name": "هوش مصنوعی" }, { "name": "پژوهش" }],
+      "tags": ["Benchmarks", "AI Agents", "Gemini", "Claude", "Research"]
+    },
+    {
+      "id": "daily-20261127-04",
+      "slug": "daily-2026-11-27-citi-jpmorgan-shop-ai-data-center-loan-portfolios",
+      "title": "سیتی و جی‌پی‌مورگان پرتفوی وام‌های دیتاسنتر هوش مصنوعی را به سرمایه‌گذاران عرضه می‌کنند",
+      "titleEn": "Citi and JPMorgan Shop AI Data-Center Loan Portfolios to Investors",
+      "excerpt": "دو بانک بزرگ آمریکا پرتفوی وام‌های دیتاسنترهای هوش مصنوعی را از طریق انتقال ریسک مصنوعی به بازار عرضه می‌کنند؛ انتشار اوراق مرتبط با AI حتی خزانه‌داری آمریکا را کنار زده است.",
+      "excerptEn": "Citi and JPMorgan are marketing portfolios of AI data-center loans to investors via synthetic risk transfers, as AI-related issuance has 'crowded out Treasurys'.",
+      "bodyHtml": "<p>به گزارش سیمافور، سیتی و جی‌پی‌مورگان در حال عرضه پرتفوی وام‌های مرتبط با دیتاسنترهای هوش مصنوعی به سرمایه‌گذاران هستند — گاهی از طریق ابزارهای انتقال ریسک مصنوعی که وام‌ها در ترازنامه می‌مانند اما ریسک زیان منتقل می‌شود.</p><p>این موج در شرایطی رخ می‌دهد که انتشار اوراق مرتبط با هوش مصنوعی به گفته بازار، «خزانه‌داری آمریکا را کنار زده» است و نشانه‌هایی از خستگی سرمایه‌گذاران دیده می‌شود.</p><p>نکته کلیدی برای اکوسیستم استارتاپی: تورم هزینه زیرساخت هوش مصنوعی از فاز جذب سرمایه سهامی وارد فاز بدهی بانکی شده و ریسک‌های آن در حال توزیع در سطح سیستم مالی جهانی است.</p>",
+      "bodyHtmlEn": "<p>Citi and JPMorgan are marketing portfolios of AI data-center loans to investors, in some cases via synthetic risk transfers that keep the loans on-balance-sheet while shifting loss risk, Semafor reports.</p><p>The push lands as AI-related issuance has 'crowded out Treasurys' and investors are starting to signal fatigue with the sheer volume of paper.</p><p>The takeaway for the startup ecosystem: the AI infrastructure cost boom has moved from equity fundraising into bank debt, and its risks are now being distributed across the global financial system.</p>",
+      "publishedAt": "2026-11-27T06:00:00Z",
+      "sourceName": "سیمافور",
+      "sourceUrl": "https://aiweekly.co/ai-news-today/edition/2026-11-27",
+      "categories": [{ "name": "هوش مصنوعی" }, { "name": "فناوری مالی" }],
+      "tags": ["FinTech", "AI Infrastructure", "JPMorgan", "Citi", "Debt"]
+    },
+    {
+      "id": "daily-20261127-05",
+      "slug": "daily-2026-11-27-nvidia-blackwell-ai-chips-found-at-chinese-data-center",
+      "title": "تراشه‌های پیشرفته بلک‌ول انویدیا در یک دیتاسنتر چینی شناسایی شدند",
+      "titleEn": "Nvidia's Advanced Blackwell AI Chips Found at Chinese Data Center",
+      "excerpt": "تراشه‌های قدرتمند Blackwell انویدیا برخلاف محدودیت‌های صادراتی آمریکا در یک دیتاسنتر چینی مرتبط با «آلیس هوانگ» کشف شده‌اند؛ پرسش جدی درباره اثربخشی کنترل صادرات تراشه مطرح است.",
+      "excerptEn": "Nvidia's powerful Blackwell AI chips have been discovered at a Chinese data center tied to Alice Huang, despite US export controls.",
+      "bodyHtml": "<p>به گزارش گیزمودو، تراشه‌های قدرتمند Blackwell انویدیا در یک دیتاسنتر چینی مرتبط با آلیس هوانگ در حال استفاده شناسایی شده‌اند — تراشه‌هایی که طبق قوانین کنترل صادرات آمریکا نباید به چین برسند.</p><p>این کشف نشان می‌دهد مسیرهای غیررسمی تأمین تراشه — از دلالی در کشور ثالث تا شرکت‌های پوسته — همچنان فعال‌اند و اجرای تحریم‌ها در مقیاس جهانی به‌سختی ممکن است.</p><p>پیام سردبیری: جنگ تراشه از فاز «قانون‌گذاری» وارد فاز «اجرا» شده است؛ برای هر محصولی که به سخت‌افزار پیشرفته وابسته است، ریسک زنجیره تأمین باید در سطح طراحی محصول جدی گرفته شود.</p>",
+      "bodyHtmlEn": "<p>Nvidia's powerful Blackwell AI chips have been discovered in use at a Chinese data center tied to Alice Huang, Gizmodo reports — chips that US export controls say should never have reached China.</p><p>The find shows that unofficial chip supply routes — from third-country brokerages to shell companies — remain active, and enforcing sanctions at global scale is proving extremely hard.</p><p>Editorial takeaway: the chip war has moved from the 'legislation' phase to the 'enforcement' phase; any product that depends on frontier hardware must treat supply-chain risk as a first-class design constraint.</p>",
+      "publishedAt": "2026-11-27T06:00:00Z",
+      "sourceName": "گیزمودو",
+      "sourceUrl": "https://gizmodo.com/nvidias-advanced-ai-chips-being-used-at-chinese-data-center-tied-to-alice-huang-2000846169",
+      "categories": [{ "name": "هوش مصنوعی" }, { "name": "سخت‌افزار" }],
+      "tags": ["Nvidia", "Blackwell", "Export Controls", "Chips", "China"]
+    }
+  ]
+}
