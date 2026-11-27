@@ -48,8 +48,12 @@ export const dynamicParams = false;
 
 export function generateStaticParams() {
   return getNewsIndex().flatMap((post) => [
-    { locale: "fa", slug: post.slug },
-    { locale: "en", slug: post.slug },
+    // Slugs are percent-encoded so the prerender-manifest keys match the wire
+    // format of incoming requests (the server looks the path up exactly as it
+    // is received, i.e. percent-encoded). The news lib's normalizeLegacySlug
+    // decodes params again before the data lookup.
+    { locale: "fa", slug: encodeURIComponent(post.slug) },
+    { locale: "en", slug: encodeURIComponent(post.slug) },
   ]);
 }
 

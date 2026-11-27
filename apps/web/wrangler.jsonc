@@ -1,8 +1,11 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "main": ".open-next/worker.js",
-  "name": "amirmotefaker-pr94-preview",
+  "name": "amirmotefaker-recovery-pr113",
   "workers_dev": true,
+  "vars": {
+    "NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY": "pk_test_ZXhhbXBsZS5jbGVyay5hY2NvdW50cy5kZXYk"
+  },
   "compatibility_date": "2026-09-03",
   "compatibility_flags": [
     "global_fetch_strictly_public"
@@ -14,7 +17,7 @@
   "services": [
     {
       "binding": "WORKER_SELF_REFERENCE",
-      "service": "amirmotefaker-pr94-preview"
+      "service": "amirmotefaker-recovery-pr113"
     }
   ],
   "images": {
