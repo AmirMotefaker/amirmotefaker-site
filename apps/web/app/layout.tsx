@@ -1,4 +1,3 @@
-import { ClerkProvider } from "@clerk/nextjs";
 import type { Metadata } from "next";
 import type { CSSProperties } from "react";
 import { Vazirmatn } from "next/font/google";
@@ -91,10 +90,8 @@ export default function RootLayout({
       style={fontStyle}
     >
       <body>
-        <ClerkProvider>
-          <ThemeBoot />
-          {children}
-        </ClerkProvider>
+        <ThemeBoot />
+        {children}
       </body>
     </html>
   );

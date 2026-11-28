@@ -10,9 +10,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const fa = locale === "fa";
 
   return {
-    title: fa ? "ورود | امیر متفکر" : "Sign in | Amir Motefaker",
-    description: fa ? "ورود امن به حساب کاربری امیر متفکر." : "Secure sign in to your Amir Motefaker account.",
-    alternates: { canonical: `${base}/${locale}/sign-in` },
+    title: fa ? "امیر متفکر" : "Amir Motefaker",
+    description: fa ? "وب‌سایت رسمی امیر متفکر." : "Official website of Amir Motefaker.",
+    alternates: { canonical: `${base}/${locale}` },
     robots: { index: false, follow: true },
   };
 }
@@ -20,5 +20,5 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function LoginPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale: raw } = await params;
   const locale: Locale = raw === "en" ? "en" : "fa";
-  redirect(`/${locale}/sign-in`);
+  redirect(`/${locale}`);
 }
