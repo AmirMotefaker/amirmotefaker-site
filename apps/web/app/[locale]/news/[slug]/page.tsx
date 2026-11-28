@@ -193,6 +193,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
           <div className={styles.articleMeta}>
             {post.origin === "daily" ? <span className={styles.dailyChip}>{l.daily}</span> : null}
             <time dateTime={post.date}>{formatSiteDate(post.date, locale)}</time>
+            <span className={styles.metaDivider} aria-hidden="true" />
             <span>
               {formatSiteNumber(post.readingMinutes, locale)} {l.readingTime}
             </span>
@@ -202,8 +203,11 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
               </span>
             ))}
           </div>
+
           <h1>{headline}</h1>
+
           {description && description !== headline ? <p className={styles.standfirst}>{description}</p> : null}
+
           {typeof post.rating === "number" && post.rating >= 1 ? (
             <div className={styles.articleRating}>
               <span className={styles.articleRatingLabel}>{l.editorRating}</span>
@@ -221,17 +225,18 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
               <b className={styles.articleRatingValue}>
                 {formatSiteNumber(post.rating, locale)} <small>{l.editorRatingOutOf}</small>
               </b>
-              {post.ratingNote ? <p className={styles.articleRatingNote}>{post.ratingNote}</p> : null}
             </div>
           ) : null}
+          {typeof post.rating === "number" && post.rating >= 1 && post.ratingNote ? (
+            <p className={styles.articleRatingNote}>{post.ratingNote}</p>
+          ) : null}
+
           {post.origin === "daily" && post.sourceUrl ? (
             <a className={styles.sourceLine} href={post.sourceUrl} target="_blank" rel="noopener noreferrer nofollow">
               {l.source}: {post.sourceName || new URL(post.sourceUrl).hostname} ↗
             </a>
           ) : null}
         </header>
-
-        {post.origin === "daily" ? <div className={styles.editorNote}>{l.editorNote}</div> : null}
 
         <article
           className={styles.articleBody}
@@ -243,7 +248,9 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
         {post.tags.length ? (
           <div className={styles.tagRow}>
             {post.tags.slice(0, 8).map((t) => (
-              <span key={t.slug}>#{t.name}</span>
+              <span key={t.slug}>
+                <bdi>#{t.name}</bdi>
+              </span>
             ))}
           </div>
         ) : null}
@@ -292,6 +299,10 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
             </Link>
           ) : null}
         </nav>
+
+        <div className={styles.articleBack}>
+          <Link href={`/${locale}/news`}>{l.back} ↖</Link>
+        </div>
       </div>
     </main>
   );

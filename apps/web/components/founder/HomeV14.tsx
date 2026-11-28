@@ -247,31 +247,42 @@ export default function HomeV14({ locale }: { locale: Locale }) {
             <p className={styles.sectionLead}>{t.portfolioLead}</p>
           </div>
         </div>
-        <div className={`wrap ${styles.bento}`}>
-          {products.map((product, index) => (
-            <Link
-              key={product.slug}
-              href={`/${locale}/products/${product.slug}`}
-              className={`${styles.bentoCard} ${index % 5 === 0 ? styles.bentoWide : ""}`}
-            >
-              <div className={styles.bentoTop}>
-                <span className={styles.bentoIndex}>{localeDigits(String(index + 1).padStart(2, "0"), locale)}</span>
-                <span className={styles.bentoStatus} data-status={product.status}>
-                  {lifecycle(product.status, locale)}
+        <div className={`wrap ${styles.board}`}>
+          {products.map((product, index) => {
+            const name = getProductDisplayName(product, locale);
+            const monogram = name.trim().charAt(0);
+            return (
+              <Link
+                key={product.slug}
+                href={`/${locale}/products/${product.slug}`}
+                className={styles.boardCard}
+                data-status={product.status}
+              >
+                <span className={styles.boardMonogram} data-hue={index % 6}>
+                  {monogram}
                 </span>
-              </div>
-              <h3>{getProductDisplayName(product, locale)}</h3>
-              {product.domain ? <small className="ltr">{product.domain}</small> : null}
-              <p>{fa ? product.shortDescriptionFa : product.shortDescriptionEn}</p>
-              <span className={styles.bentoCta}>
-                {getProductCategory(product, locale)} · {t.caseStudy} <b aria-hidden>↖</b>
-              </span>
-            </Link>
-          ))}
-        </div>
-        <div className={`wrap ${styles.allRow}`}>
-          <Link href={`/${locale}/products`}>
-            {t.allProducts} <b aria-hidden>↖</b>
+                <span className={styles.boardTitleRow}>
+                  <strong className={styles.boardName}>{name}</strong>
+                  <small className={styles.boardNameAlt} dir={fa ? "ltr" : "rtl"}>{fa ? product.name : name}</small>
+                </span>
+                <span className={styles.boardDomain} dir="ltr">{product.domain}</span>
+                <p className={styles.boardDesc}>{fa ? product.shortDescriptionFa : product.shortDescriptionEn}</p>
+                <span className={styles.boardFoot}>
+                  <span className={styles.boardCategory}>{getProductCategory(product, locale)}</span>
+                  <span className={styles.boardStatus} data-status={product.status}>
+                    <i />
+                    {lifecycle(product.status, locale)}
+                  </span>
+                </span>
+              </Link>
+            );
+          })}
+          <Link href={`/${locale}/products`} className={`${styles.boardCard} ${styles.boardCta}`}>
+            <span className={styles.boardCtaPlus}>+</span>
+            <strong className={styles.boardCtaTitle}>{t.allProducts}</strong>
+            <span className={styles.boardCtaSub}>
+              {fa ? `${localeDigits("11", locale)} محصول مستقل · صفحه اختصاصی هر محصول` : "11 independent products · dedicated case study each"}
+            </span>
           </Link>
         </div>
       </section>

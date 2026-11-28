@@ -39,8 +39,9 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
   const l = labels[locale];
   const fa = locale === "fa";
   const title = fa ? founder.titleFa : founder.titleEn;
+  // "خانه" (Home) is intentionally NOT in the header nav: the founder brand
+  // (avatar + name, top corner of every page) is the universal home link.
   const navigation = [
-    { href: `/${locale}`, label: l.home },
     { href: `/${locale}/news`, label: l.news },
     { href: `/${locale}/notes`, label: l.notes },
     { href: `/${locale}/thesis`, label: l.thesis },
@@ -48,6 +49,7 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
     { href: `/${locale}/about`, label: l.about },
     { href: `/${locale}/contact`, label: l.contact },
   ];
+  const footerNavigation = [{ href: `/${locale}`, label: l.home }, ...navigation];
   const productName = (p: (typeof brandRegistry)[number]) => fa ? p.nameFa : p.name;
   const productSecondary = (p: (typeof brandRegistry)[number]) => fa ? p.name : p.nameFa;
   const secondaryDirection = fa ? "ltr" : "rtl";
@@ -104,9 +106,8 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
             <summary aria-label={l.menu}><span className={styles.menuIcon}><i/><i/><i/></span></summary>
             <div className={styles.mobilePanel}>
               <nav>
-                <Link href={`/${locale}`}>{l.home}</Link>
                 <Link href={`/${locale}/products`}>{l.products}</Link>
-                {navigation.slice(1).map(item => <Link key={item.href} href={item.href}>{item.label}</Link>)}
+                {navigation.map(item => <Link key={item.href} href={item.href}>{item.label}</Link>)}
                 <AuthAction locale={locale} variant="mobile" />
               </nav>
               <div className={styles.mobileProducts}>{brandRegistry.map(product => <Link key={product.slug} href={`/${locale}/products/${product.slug}`}><strong>{productName(product)}</strong><small dir={secondaryDirection}>{productSecondary(product)}</small></Link>)}</div>
@@ -133,7 +134,7 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
           <div className={styles.footerNavBlock}>
             <h3>{l.quickLinks}</h3>
             <div className={styles.footerNavLinks}>
-              {navigation.map(item => <Link key={item.href} href={item.href}>{item.label}<span>↗</span></Link>)}
+              {footerNavigation.map(item => <Link key={item.href} href={item.href}>{item.label}<span>↗</span></Link>)}
               <Link href={`/${locale}/products`}>{l.products}<span>↗</span></Link>
               <AuthAction locale={locale} variant="footer" />
             </div>

@@ -334,135 +334,202 @@
   margin: 10px 0 0;
 }
 
-/* --------------------------------------------------------------- bento */
+/* ------------------------------------------------------- portfolio board */
 
-.bento {
+.board {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 14px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
 }
 
-.bentoCard {
-  grid-column: span 2;
+.boardCard {
+  position: relative;
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding: 20px;
+  gap: 8px;
+  padding: 22px 20px 18px;
   border: 1px solid var(--v14-line);
   border-radius: var(--v14-radius);
   background: linear-gradient(180deg, var(--v14-surface-2), var(--v14-surface));
-  min-height: 190px;
-  transition: transform 0.4s var(--v14-ease), border-color 0.4s var(--v14-ease), box-shadow 0.4s var(--v14-ease);
-  position: relative;
+  min-height: 208px;
   overflow: hidden;
+  transition: transform 0.35s var(--v14-ease), border-color 0.35s var(--v14-ease), box-shadow 0.35s var(--v14-ease);
 }
 
-.bentoCard::after {
+.boardCard::before {
   content: "";
   position: absolute;
-  inset-inline: 12%;
+  inset-inline: 0;
   top: 0;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--v14-line-strong), transparent);
+  height: 2px;
+  background: var(--board-accent, var(--v14-grad));
+  opacity: 0.75;
 }
 
-.bentoCard:hover {
+.boardCard:hover {
   transform: translateY(-5px);
   border-color: var(--v14-line-strong);
   box-shadow: var(--v14-shadow);
 }
 
-.bentoWide {
-  grid-column: span 4;
-  background:
-    radial-gradient(420px 180px at 10% 0%, var(--v14-grad-soft), transparent 70%),
-    linear-gradient(180deg, var(--v14-surface-2), var(--v14-surface));
-}
+.boardCard[data-status="development"] { --board-accent: linear-gradient(90deg, var(--v14-amber), #fb7185); }
+.boardCard[data-status="discovery"] { --board-accent: linear-gradient(90deg, var(--v14-accent-2), var(--v14-accent-3)); }
+.boardCard[data-status="concept"] { --board-accent: linear-gradient(90deg, var(--v14-accent-3), var(--v14-accent-2)); }
+.boardCard[data-status="to-confirm"] { --board-accent: linear-gradient(90deg, var(--v14-dim), var(--v14-faint)); }
+.boardCard[data-status="live"] { --board-accent: linear-gradient(90deg, var(--v14-accent), var(--v14-accent-2)); }
 
-.bentoTop {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.bentoIndex {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  color: var(--v14-faint);
-}
-
-.bentoStatus {
-  font-family: var(--font-mono);
-  font-size: 10.5px;
-  letter-spacing: 0.08em;
-  padding: 3px 10px;
-  border-radius: 999px;
-  border: 1px solid var(--v14-line);
-  color: var(--v14-dim);
-}
-
-.bentoStatus[data-status="live"] {
-  color: var(--v14-accent);
-  border-color: color-mix(in srgb, var(--v14-accent) 45%, transparent);
-}
-
-.bentoStatus[data-status="development"] {
-  color: var(--v14-accent-2);
-  border-color: color-mix(in srgb, var(--v14-accent-2) 45%, transparent);
-}
-
-.bentoCard h3 {
-  font-size: 19px;
+.boardMonogram {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  font-size: 21px;
   font-weight: 800;
-  margin: 0;
+  color: #ffffff;
+  margin-bottom: 4px;
+  direction: rtl;
 }
 
-.bentoCard small {
+.boardMonogram[data-hue="0"] { background: linear-gradient(135deg, #46e3c8, #1a9e8f); }
+.boardMonogram[data-hue="1"] { background: linear-gradient(135deg, #7c8cff, #435bf0); }
+.boardMonogram[data-hue="2"] { background: linear-gradient(135deg, #a78bfa, #6d47e8); }
+.boardMonogram[data-hue="3"] { background: linear-gradient(135deg, #fbbf24, #f0772a); }
+.boardMonogram[data-hue="4"] { background: linear-gradient(135deg, #49c6ff, #2187d8); }
+.boardMonogram[data-hue="5"] { background: linear-gradient(135deg, #fb7185, #d8436a); }
+
+.boardTitleRow {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.boardName {
+  font-size: 18.5px;
+  font-weight: 800;
+  color: var(--v14-text);
+}
+
+.boardNameAlt {
   color: var(--v14-faint);
   font-size: 12px;
+  font-weight: 500;
+  font-family: var(--font-mono);
+  unicode-bidi: isolate;
 }
 
-.bentoCard p {
+.boardDomain {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--v14-accent-2);
+  unicode-bidi: isolate;
+  width: fit-content;
+}
+
+.boardDesc {
   color: var(--v14-dim);
-  font-size: 13.5px;
+  font-size: 13px;
   line-height: 1.85;
   margin: 0;
   flex: 1;
   display: -webkit-box;
-  -webkit-line-clamp: 3;
+  -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
 
-.bentoCta {
-  font-size: 12.5px;
-  font-weight: 700;
+.boardFoot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border-top: 1px solid var(--v14-line);
+  padding-top: 10px;
+  margin-top: auto;
+}
+
+.boardCategory {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--v14-dim);
+  background: var(--v14-grad-soft);
+  border: 1px solid var(--v14-line);
+  padding: 3px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 60%;
+}
+
+.boardStatus {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  font-family: var(--font-mono);
+  color: var(--v14-dim);
+  white-space: nowrap;
+}
+
+.boardStatus i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--v14-faint);
+}
+
+.boardStatus[data-status="live"] { color: var(--v14-accent); }
+.boardStatus[data-status="live"] i {
+  background: var(--v14-accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--v14-accent) 22%, transparent);
+}
+
+.boardStatus[data-status="development"] { color: var(--v14-amber); }
+.boardStatus[data-status="development"] i { background: var(--v14-amber); }
+
+.boardStatus[data-status="discovery"] { color: var(--v14-accent-2); }
+.boardStatus[data-status="discovery"] i { background: var(--v14-accent-2); }
+
+.boardStatus[data-status="concept"] { color: var(--v14-accent-3); }
+.boardStatus[data-status="concept"] i { background: var(--v14-accent-3); }
+
+/* CTA tile: closes the 12-slot grid */
+.boardCta {
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+  border-style: dashed;
+  border-color: var(--v14-line-strong);
+  background: var(--v14-grad-soft);
+  text-align: start;
+}
+
+.boardCta::before { display: none; }
+
+.boardCta:hover {
+  border-style: solid;
+  border-color: var(--v14-accent);
+}
+
+.boardCtaPlus {
+  font-size: 30px;
+  font-weight: 300;
+  line-height: 1;
   color: var(--v14-accent);
 }
 
-.allRow {
-  margin-top: 18px;
-  display: flex;
-  justify-content: center;
-}
-
-.allRow a {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 12px 26px;
-  border-radius: 999px;
-  border: 1px dashed var(--v14-line-strong);
-  color: var(--v14-dim);
-  font-size: 14px;
-  font-weight: 600;
-  transition: all 0.3s var(--v14-ease);
-}
-
-.allRow a:hover {
-  border-style: solid;
-  border-color: var(--v14-accent);
+.boardCtaTitle {
+  font-size: 16.5px;
+  font-weight: 800;
   color: var(--v14-text);
+}
+
+.boardCtaSub {
+  font-size: 12px;
+  color: var(--v14-dim);
+  line-height: 1.8;
 }
 
 /* ---------------------------------------------------------------- news */
@@ -691,8 +758,7 @@
 
 @media (max-width: 1000px) {
   .heroInner { grid-template-columns: 1fr; }
-  .bento { grid-template-columns: repeat(2, 1fr); }
-  .bentoCard, .bentoWide { grid-column: span 1; }
+  .board { grid-template-columns: repeat(2, 1fr); }
   .metrics { grid-template-columns: repeat(2, 1fr); }
   .metrics > div { border-inline-end: 1px solid var(--v14-line); }
   .newsGrid { grid-template-columns: repeat(2, 1fr); }
@@ -701,14 +767,14 @@
 }
 
 @media (max-width: 640px) {
-  .bento { grid-template-columns: 1fr; }
+  .board { grid-template-columns: 1fr; }
   .newsGrid { grid-template-columns: 1fr; }
   .thesisGrid, .proofGrid { grid-template-columns: 1fr; }
   .metrics { grid-template-columns: 1fr 1fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .bentoCard,
+  .boardCard,
   .newsCard,
   .primaryAction,
   .secondaryAction,
