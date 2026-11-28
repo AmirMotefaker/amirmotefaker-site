@@ -4,6 +4,26 @@ import { NextResponse } from "next/server";
 const clerkProxy = clerkMiddleware();
 type ProxyArgs = Parameters<typeof clerkProxy>;
 
+/*
+ * Clerk is only activated when a REAL publishable key is configured.
+ * The placeholder key (pk_test_ + base64("example.clerk.accounts.dev")) makes
+ * clerkMiddleware hijack every browser visit with a dev-browser handshake
+ * redirect to an invalid FAPI host ("Invalid host" / host_invalid) and the
+ * whole site appears down. Public pages don't use auth at all, so when no
+ * real key exists we serve the site directly.
+ */
+function isRealClerkKey(key: string | undefined): boolean {
+  if (!key) return false;
+  const prefix = key.startsWith("pk_live_") ? "pk_live_" : key.startsWith("pk_test_") ? "pk_test_" : "";
+  if (!prefix) return false;
+  try {
+    const domain = atob(key.slice(prefix.length));
+    return domain.endsWith(".clerk.accounts.dev") && !domain.startsWith("example.");
+  } catch {
+    return false;
+  }
+}
+
 function compatibilityRedirect(request: ProxyArgs[0]) {
   const pathname = request.nextUrl.pathname;
 
@@ -59,6 +79,13 @@ export default function proxy(...args: ProxyArgs) {
   // bypass Clerk there so the test never depends on external auth credentials
   // or network availability. This flag is never set in production.
   if (process.env.NEWS_ROUTING_SMOKE === "1") {
+    return NextResponse.next();
+  }
+
+  // No real Clerk instance is configured — serve the public site without auth.
+  // (With the placeholder key, clerkMiddleware redirects every browser visit
+  // to an invalid handshake host and breaks the entire site.)
+  if (!isRealClerkKey(process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY)) {
     return NextResponse.next();
   }
 
