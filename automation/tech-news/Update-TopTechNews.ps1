@@ -191,7 +191,7 @@ function Get-Score {
 
 function Convert-ToSlug {
     param([string]$Text)
-    $slug = $Text.ToLowerInvariant() -replace "[‘’'\"«»“”]", "" -replace "[^a-z0-9\u0600-\u06FF]+", "-" -replace "^-+|-+$", "" -replace "-{2,}", "-"
+    $slug = $Text.ToLowerInvariant() -replace '[‘’''"«»“”]', '' -replace "[^a-z0-9\u0600-\u06FF]+", "-" -replace "^-+|-+$", "" -replace "-{2,}", "-"
     if ($slug.Length -gt 70) { $slug = $slug.Substring(0, 70) }
     return $slug
 }
@@ -237,7 +237,7 @@ Never invent facts beyond the provided item. Keep company/product names in Latin
             -Body $payload -TimeoutSec 90
 
         $raw = $response.choices[0].message.content
-        if ($raw -match "```json") { $raw = ($raw -split "```")[1] -replace "^json", "" }
+        if ($raw -match '```json') { $raw = ($raw -split '```')[1] -replace '^json', '' }
         return ($raw | ConvertFrom-Json)
     } catch {
         Write-Warning "[editor] LLM unavailable for '$($story.Title)': $($_.Exception.Message)"
