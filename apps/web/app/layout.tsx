@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default: "امیر متفکر | کارآفرین، علاقه‌مند به فناوری",
-    template: "%s | امیر متفکر، کارآفرین و علاقه‌مند به فناوری",
+    template: "%s | امیر متفکر",
   },
   description:
     "Amir Motefaker — entrepreneur and technology enthusiast building technology products and digital ventures across AI, FinTech, education, health, tourism and digital infrastructure. (کارآفرین، علاقه‌مند به فناوری)",
