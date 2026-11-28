@@ -116,6 +116,15 @@ function Save-State($state) {
     $state | ConvertTo-Json -Depth 6 | Set-Content $stateFile -Encoding UTF8
 }
 
+function Get-TextNode {
+    # Safely flatten XML child node(s) to inner text (StrictMode-safe, array-safe).
+    param($element, [string]$name)
+    if ($null -eq $element) { return "" }
+    $nodes = @($element.SelectNodes($name))
+    $parts = foreach ($n in $nodes) { $n.InnerText }
+    return ((@($parts) -join " ").Trim())
+}
+
 function Get-Feeds {
     param($feedList)
     $stories = @()
@@ -125,38 +134,43 @@ function Get-Feeds {
             $response = Invoke-WebRequest -Uri $feed.Url -UseBasicParsing -TimeoutSec 30 `
                 -Headers @{ "User-Agent" = "AmirMotefakerNewsBot/1.0 (+https://amirmotefaker.ir)" }
             [xml]$xml = $response.Content
+            $root = $xml.DocumentElement
             $entries = @()
-            if ($xml.feed -and $xml.feed.entry) {
+            if ($root -and $root.Name -eq "feed") {
                 # Atom
-                $entries = $xml.feed.entry | ForEach-Object {
-                    $link = $_.link | Where-Object { $_.rel -eq "alternate" -or -not $_.rel } | Select-Object -First 1
+                $entries = @($root.SelectNodes("entry")) | ForEach-Object {
+                    $links = @($_.SelectNodes("link"))
+                    $link = $links | Where-Object { $_.GetAttribute("rel") -eq "alternate" } | Select-Object -First 1
+                    if (-not $link) { $link = $links | Select-Object -First 1 }
                     [pscustomobject]@{
-                        Title   = [string]$_.title
-                        Url     = [string]$link.href
-                        Guid    = [string]$_.id
-                        Summary = ([string]($_.summary ?? $_.content)) -replace "<[^>]+>", " "
-                        Date    = [datetimeoffset]::Parse([string]$_.updated)
+                        Title   = Get-TextNode $_ "title"
+                        Url     = if ($link) { [string]$link.GetAttribute("href") } else { "" }
+                        Guid    = Get-TextNode $_ "id"
+                        Summary = ((Get-TextNode $_ "summary"), (Get-TextNode $_ "content")) -join " "
+                        Date    = try { [datetimeoffset]::Parse((Get-TextNode $_ "updated")) }
+                                  catch { try { [datetimeoffset]::Parse((Get-TextNode $_ "published")) } catch { [datetimeoffset]::UtcNow } }
                     }
                 }
-            } elseif ($xml.rss -and $xml.rss.channel.item) {
+            } elseif ($root -and $root.Name -eq "rss") {
                 # RSS 2.0
-                $entries = $xml.rss.channel.item | ForEach-Object {
+                $entries = @($root.SelectNodes("channel/item")) | ForEach-Object {
                     [pscustomobject]@{
-                        Title   = [string]$_.title
-                        Url     = [string]$_.link
-                        Guid    = [string]$_.guid
-                        Summary = ([string]($_.description)) -replace "<[^>]+>", " "
-                        Date    = try { [datetimeoffset]::Parse([string]$_.pubDate) } catch { [datetimeoffset]::UtcNow }
+                        Title   = Get-TextNode $_ "title"
+                        Url     = Get-TextNode $_ "link"
+                        Guid    = Get-TextNode $_ "guid"
+                        Summary = Get-TextNode $_ "description"
+                        Date    = try { [datetimeoffset]::Parse((Get-TextNode $_ "pubDate")) } catch { [datetimeoffset]::UtcNow }
                     }
                 }
             }
             foreach ($entry in $entries) {
+                $summaryPlain = ([string]$entry.Summary) -replace "<[^>]+>", " "
                 if (-not $entry.Url -or -not $entry.Title) { continue }
                 $stories += [pscustomobject]@{
                     Title    = ($entry.Title -replace "\s+", " ").Trim()
-                    Url      = $entry.Url.Trim()
-                    Guid     = $entry.Guid
-                    Summary  = ($entry.Summary -replace "\s+", " ").Trim()
+                    Url      = ([string]$entry.Url).Trim()
+                    Guid     = [string]$entry.Guid
+                    Summary  = ($summaryPlain -replace "\s+", " ").Trim()
                     Date     = $entry.Date
                     Source   = $feed.Name
                     SourceFa = $faSourceNames[$feed.Name]

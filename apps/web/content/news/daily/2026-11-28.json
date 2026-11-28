@@ -1,20 +1,120 @@
 {
   "date": "2026-11-28",
-  "generatedAt": "2026-11-28T05:42:11Z",
+  "generatedAt": "2026-11-28T05:48:19Z",
   "source": "automation/tech-news/Update-TopTechNews.ps1",
   "items": [
     {
       "id": "daily-20261128-01",
-      "slug": "daily-2026-11-28-system-xml-xmlelement",
-      "title": "System.Xml.XmlElement",
-      "titleEn": "System.Xml.XmlElement",
-      "excerpt": "این خبر از د ورج گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
-      "excerptEn": "System.Xml.XmlElement",
-      "bodyHtml": "<p>این خبر از د ورج گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
-      "bodyHtmlEn": "<p>System.Xml.XmlElement</p>",
-      "publishedAt": "2026-11-28T05:42:11Z",
-      "sourceName": "د ورج",
-      "sourceUrl": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
+      "slug": "daily-2026-11-28-anthropics-dario-amodei-calls-accusations-of-surrendering-human-contro",
+      "title": "داریو آمودی از انتروپیک، اتهام واگذاری کنترل انسان به هوش مصنوعی را «پوچ» خواند",
+      "titleEn": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
+      "excerpt": "داریو آمودی، مدیرعامل انتروپیک، اتهام رقبا مبنی بر اینکه او واگذاری اختیار انسانی به هوش مصنوعی را می‌پذیرد، رد کرد؛ در حالی که شرکت‌های پیشروی هوش مصنوعی به‌طور فزاینده‌ای تحقیق و توسعه مدل‌های خود را خودکار می‌کنند.",
+      "excerptEn": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
+      "bodyHtml": "<p>داریو آمودی، مدیرعامل انتروپیک، اتهام رقبا مبنی بر اینکه او واگذاری اختیار انسانی به هوش مصنوعی را می‌پذیرد، رد کرد؛ در حالی که شرکت‌های پیشروی هوش مصنوعی به‌طور فزاینده‌ای تحقیق و توسعه مدل‌های خود را خودکار می‌کنند.</p>",
+      "bodyHtmlEn": "<p>Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.</p>",
+      "publishedAt": "2026-11-28T05:48:19Z",
+      "sourceName": "تک‌کرانچ",
+      "sourceUrl": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "technology",
+        "AI"
+      ]
+    },
+    {
+      "id": "daily-20261128-02",
+      "slug": "daily-2026-11-28-anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups",
+      "title": "سهام انتروپیک زیر قیمت عرضه اولیه سقوط کرد؛ زنگ خطر برای استارتاپ‌های هوش مصنوعی",
+      "titleEn": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
+      "excerpt": "افت سهام انتروپیک به زیر قیمت عرضه اولیه، نگرانی جدی درباره ارزیابی‌های بالای استارتاپ‌های هوش مصنوعی و آینده تامین مالی این حوزه ایجاد کرده است.",
+      "excerptEn": "Anthropic’s post-IPO slump could put pressure on AI startup valuations.",
+      "bodyHtml": "<p>افت سهام انتروپیک به زیر قیمت عرضه اولیه، نگرانی جدی درباره ارزیابی‌های بالای استارتاپ‌های هوش مصنوعی و آینده تامین مالی این حوزه ایجاد کرده است.</p>",
+      "bodyHtmlEn": "<p>Anthropic’s post-IPO slump could put pressure on AI startup valuations.</p>",
+      "publishedAt": "2026-11-28T05:48:19Z",
+      "sourceName": "تک‌کرانچ",
+      "sourceUrl": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "technology",
+        "AI"
+      ]
+    },
+    {
+      "id": "daily-20261128-03",
+      "slug": "daily-2026-11-28-even-the-best-ai-agents-struggle-with-everyday-life",
+      "title": "حتی بهترین ایجنت‌های هوش مصنوعی در کارهای روزمره زندگی ناتوان‌اند",
+      "titleEn": "Even the best AI agents struggle with everyday life",
+      "excerpt": "ارزیابی‌های تازه نشان می‌دهد ایجنت‌های هوش مصنوعی حتی با وجود پیشرفت‌های چشمگیر در محیط‌های آزمایشی، در انجام وظایف ساده و روزمره همچنان با خطای بالایی روبه‌رو هستند.",
+      "excerptEn": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems.",
+      "bodyHtml": "<p>ارزیابی‌های تازه نشان می‌دهد ایجنت‌های هوش مصنوعی حتی با وجود پیشرفت‌های چشمگیر در محیط‌های آزمایشی، در انجام وظایف ساده و روزمره همچنان با خطای بالایی روبه‌رو هستند.</p>",
+      "bodyHtmlEn": "<p>As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems.</p>",
+      "publishedAt": "2026-11-28T05:48:19Z",
+      "sourceName": "تک‌کرانچ",
+      "sourceUrl": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "technology",
+        "AI"
+      ]
+    },
+    {
+      "id": "daily-20261128-04",
+      "slug": "daily-2026-11-28-nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
+      "title": "انویدیا ارسال تراشه‌ها به جنوب‌شرق آسیا را متوقف کرد",
+      "titleEn": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "excerpt": "انویدیا در پی نگرانی‌های نظارتی درباره احتمال قاچاق تراشه‌های پیشرفته به بازارهای محدودشده، ارسال محصولات خود به جنوب‌شرق آسیا را موقتاً متوقف کرده است.",
+      "excerptEn": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+      "bodyHtml": "<p>انویدیا در پی نگرانی‌های نظارتی درباره احتمال قاچاق تراشه‌های پیشرفته به بازارهای محدودشده، ارسال محصولات خود به جنوب‌شرق آسیا را موقتاً متوقف کرده است.</p>",
+      "bodyHtmlEn": "<p>Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.</p>",
+      "publishedAt": "2026-11-28T05:48:19Z",
+      "sourceName": "تک‌کرانچ",
+      "sourceUrl": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "technology",
+        "AI"
+      ]
+    },
+    {
+      "id": "daily-20261128-05",
+      "slug": "daily-2026-11-28-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue",
+      "title": "گرند تف اتو شش نشان می‌دهد چرا «سرعت‌بخشی» همیشه فضیلت نیست",
+      "titleEn": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+      "excerpt": "موفقیت پرشکوف گرند تف اتو شش یادآوری می‌کند که تمرکز صرف بر کارایی و بهینه‌سازی همیشه به تجربه‌ای بهتر برای کاربر منجر نمی‌شود.",
+      "excerptEn": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
+      "bodyHtml": "<p>موفقیت پرشکوف گرند تف اتو شش یادآوری می‌کند که تمرکز صرف بر کارایی و بهینه‌سازی همیشه به تجربه‌ای بهتر برای کاربر منجر نمی‌شود.</p>",
+      "bodyHtmlEn": "<p>On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.</p>",
+      "publishedAt": "2026-11-28T05:48:19Z",
+      "sourceName": "تک‌کرانچ",
+      "sourceUrl": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
       "categories": [
         {
           "name": "هوش مصنوعی"
