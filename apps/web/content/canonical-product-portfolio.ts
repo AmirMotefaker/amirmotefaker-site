@@ -235,7 +235,7 @@ const tasviaProduct: Product | undefined = legacySettlementProduct
       ...legacySettlementProduct,
       slug: "tasvia",
       name: "Tasvin",
-      domain: "",
+      domain: "Tasvin.ir",
       industry: "FinTech",
       category: "Business Settlement Platform",
       positioning: "FinTech settlement infrastructure for SMEs",

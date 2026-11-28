@@ -9,10 +9,30 @@ import styles from "../../NewsExperience.module.css";
 
 const base = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
 
+/** Render editorial rating stars (1..5, half steps) for a news item. */
+function RatingStars({ value, locale }: { value: number; locale: Locale }) {
+  const full = Math.floor(value);
+  const half = value - full >= 0.5;
+  const aria = `${value} / 5`;
+  return (
+    <span className={styles.ratingBadge} role="img" aria-label={aria} title={aria} dir="ltr">
+      <b className={styles.ratingValue}>{formatSiteNumber(value, locale)}</b>
+      <span className={styles.ratingStars} aria-hidden>
+        {Array.from({ length: 5 }, (_, i) => (
+          <i key={i} className={i < full ? styles.starFull : i === full && half ? styles.starHalf : styles.starEmpty}>
+            ★
+          </i>
+        ))}
+      </span>
+    </span>
+  );
+}
+
 const labels = {
   fa: {
     title: "اخبار فناوری و هوش مصنوعی",
     page: "صفحه",
+    ofPages: "از",
     readingTime: "دقیقه مطالعه",
     prev: "قبلی",
     next: "بعدی",
@@ -22,6 +42,7 @@ const labels = {
   en: {
     title: "Technology & AI News",
     page: "Page",
+    ofPages: "of",
     readingTime: "min read",
     prev: "Previous",
     next: "Next",
@@ -106,6 +127,7 @@ export default async function NewsListPage({ params }: { params: Promise<{ local
                   <span>
                     {formatSiteNumber(post.readingMinutes, locale)} {l.readingTime}
                   </span>
+                  {typeof post.rating === "number" && post.rating >= 1 ? <RatingStars value={post.rating} locale={locale} /> : null}
                 </div>
                 <h3>{fa ? post.title : post.titleEn || post.title}</h3>
                 <p>{fa ? post.excerpt : post.excerptEn || post.excerpt}</p>
@@ -121,11 +143,16 @@ export default async function NewsListPage({ params }: { params: Promise<{ local
         </div>
 
         <nav className={styles.pagination} aria-label={l.title}>
-          {page > 1 ? (
-            <Link href={pageHref(page - 1)} className={styles.pageNav}>
-              ‹ {l.prev}
-            </Link>
-          ) : null}
+          <Link
+            href={pageHref(Math.max(1, page - 1))}
+            className={`${styles.pageNav} ${page <= 1 ? styles.pageNavDisabled : ""}`}
+            aria-disabled={page <= 1}
+          >
+            <span aria-hidden>‹</span> {l.prev}
+          </Link>
+          <span className={styles.pageIndicator}>
+            {l.page} <b>{formatSiteNumber(page, locale)}</b> {l.ofPages} <b>{formatSiteNumber(totalPages, locale)}</b>
+          </span>
           {windowPages.map((n, i, arr) => (
             <span key={n} className={styles.paginationWrap}>
               {i > 0 && arr[i - 1] !== n - 1 ? <b className={styles.dots}>…</b> : null}
@@ -134,11 +161,13 @@ export default async function NewsListPage({ params }: { params: Promise<{ local
               </Link>
             </span>
           ))}
-          {page < totalPages ? (
-            <Link href={pageHref(page + 1)} className={styles.pageNav}>
-              {l.next} ›
-            </Link>
-          ) : null}
+          <Link
+            href={pageHref(Math.min(totalPages, page + 1))}
+            className={`${styles.pageNav} ${page >= totalPages ? styles.pageNavDisabled : ""}`}
+            aria-disabled={page >= totalPages}
+          >
+            {l.next} <span aria-hidden>›</span>
+          </Link>
         </nav>
       </section>
     </main>

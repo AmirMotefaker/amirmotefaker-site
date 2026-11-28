@@ -55,3 +55,21 @@ GitHub Actions also runs Foundation Gate and Preview Validation.
 Repository work does not authorize production deployment. Production mutation requires a separate release gate after verified backups, isolated staging restore, redirect and SEO validation, visual/accessibility/performance QA and rollback rehearsal.
 
 Never commit credentials, private source documents, unsanitized database exports or production secrets.
+
+## Changelog
+
+See [CHANGELOG.md](./CHANGELOG.md) for the complete, detailed log of the v14 launch, the
+production news-archive recovery, the Clerk outage post-mortem and the v15 experience
+upgrade (fonts, slogan, verified metrics, editorial ratings, analytical articles).
+
+## Operations quick reference
+
+- **Daily news automation:** `.github/workflows/tech-news-daily.yml` — top 5 tech/AI
+  stories every day at 05:30 UTC (09:00 Asia/Tehran), then auto-deploy.
+  Requires repo secrets: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`
+  (optional: `OPENAI_API_KEY`, `OPENAI_BASE_URL`, `NEWS_MODEL` for full LLM
+  editorial quality).
+- **Deploy manually:** `cd apps/web && npm run deploy` (OpenNext → Cloudflare Workers).
+- **Fonts:** Persian = Estedad (self-hosted, OFL), English = Space Grotesk.
+- **Editorial ratings:** every daily news item ships `rating` (1–5) and
+  `ratingNote`; legacy archive items display ratings only when present.

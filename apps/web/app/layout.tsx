@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { CSSProperties } from "react";
-import { Vazirmatn } from "next/font/google";
+import localFont from "next/font/local";
 import "@fontsource-variable/space-grotesk/wght.css";
 import "@fontsource-variable/jetbrains-mono/wght.css";
 import "./globals.css";
@@ -9,10 +9,16 @@ import "./experience-v2.css";
 import "./founder-v13-polish.css";
 import ThemeBoot from "@/components/founder/ThemeBoot";
 
-const vazirmatn = Vazirmatn({
-  subsets: ["arabic"],
-  variable: "--font-vazirmatn",
+/*
+ * Persian: Estedad — a modern, geometric Persian/Latin variable font
+ * (SIL OFL 1.1, https://github.com/aminabedi68/Estedad).
+ * English: Space Grotesk (via @fontsource-variable).
+ */
+const estedad = localFont({
+  src: "./fonts/Estedad-VF.ttf",
+  variable: "--font-estedad",
   display: "swap",
+  weight: "100 900",
 });
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
@@ -20,16 +26,18 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Amir Motefaker, Tech-savvy",
-    template: "%s | Amir Motefaker, Tech-savvy",
+    default: "امیر متفکر | کارآفرین، علاقه‌مند به فناوری",
+    template: "%s | امیر متفکر، کارآفرین و علاقه‌مند به فناوری",
   },
   description:
-    "Amir Motefaker, Tech-savvy — technology products and digital ventures across AI, FinTech, education, health, tourism and digital infrastructure.",
+    "Amir Motefaker — entrepreneur and technology enthusiast building technology products and digital ventures across AI, FinTech, education, health, tourism and digital infrastructure. (کارآفرین، علاقه‌مند به فناوری)",
   keywords: [
     "Amir Motefaker",
     "امیر متفکر",
     "Technology",
-    "Tech-savvy",
+    "کارآفرین",
+    "علاقه‌مند به فناوری",
+    "Tech Enthusiast",
     "AI",
     "هوش مصنوعی",
     "FinTech",
@@ -42,8 +50,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: siteUrl,
-    siteName: "Amir Motefaker, Tech-savvy",
-    title: "Amir Motefaker, Tech-savvy",
+    siteName: "امیر متفکر | Amir Motefaker",
+    title: "Amir Motefaker | Entrepreneur & Tech Enthusiast",
     description:
       "Technology products and digital ventures across AI, FinTech, education, health, tourism and digital infrastructure.",
     images: [
@@ -57,7 +65,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Amir Motefaker, Tech-savvy",
+    title: "Amir Motefaker | Entrepreneur & Tech Enthusiast",
     description:
       "Technology products, digital ventures and technology news.",
     images: ["/assets/profile/amir-motefaker.png"],
@@ -79,14 +87,14 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const fontStyle = { "--font-fa": "var(--font-vazirmatn)" } as CSSProperties;
+  const fontStyle = { "--font-fa": "var(--font-estedad)" } as CSSProperties;
 
   return (
     <html
       lang="fa"
       dir="rtl"
       suppressHydrationWarning
-      className={vazirmatn.variable}
+      className={estedad.variable}
       style={fontStyle}
     >
       <body>

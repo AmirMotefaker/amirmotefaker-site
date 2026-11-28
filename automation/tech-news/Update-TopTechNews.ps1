@@ -217,20 +217,23 @@ function Escape-Html {
 
 function Invoke-Editor {
     param($story, [string]$apiKey, [string]$baseUrl, [string]$model)
-    # Ask an OpenAI-compatible model for a strict bilingual editorial card.
+    # Ask an OpenAI-compatible model for a strict bilingual ANALYTICAL editorial card.
     $system = @'
-You are the bilingual (Persian/English) technology editor of amirmotefaker.ir.
+You are the bilingual (Persian/English) technology editor of amirmotefaker.ir — an
+entrepreneur and technology enthusiast writing analytical, founder-perspective pieces.
 Given one raw news item, return STRICT JSON only (no markdown fences) with:
 {
   "titleFa": "<Persian headline, <= 110 chars, precise, no clickbait>",
   "titleEn": "<English headline, <= 110 chars>",
-  "excerptFa": "<Persian summary, 2 sentences>",
-  "excerptEn": "<English summary, 2 sentences>",
-  "bodyHtmlFa": "<Persian editorial body: 3-5 <p> paragraphs, plain <p> tags only, facts only, numbers kept as digits>",
-  "bodyHtmlEn": "<English editorial body: 3-5 <p> paragraphs>",
+  "excerptFa": "<Persian analytical summary, 2 sentences, says why it matters>",
+  "excerptEn": "<English analytical summary, 2 sentences, says why it matters>",
+  "bodyHtmlFa": "<Persian FULL ANALYTICAL article (400-600 words): open with the news hook in one <p>, then 2-4 <h2> section headings, each followed by 1-2 <p> of analysis (what it means, who wins/loses, context), end with a section titled جمع‌بندی تحریریه giving practical editorial advice for product builders. Allowed tags: <p>, <h2>, <strong>, <em>, <a href>. Numbers as digits. No markdown, no fences>",
+  "bodyHtmlEn": "<English FULL ANALYTICAL article (400-600 words), same structure as the Persian version, section heading for the closing part: Editorial takeaway>",
+  "ratingNote": "<Persian, one sentence: why this story matters to technology entrepreneurs and product builders>",
   "tags": ["3-6 short topical tags in English"]
 }
-Never invent facts beyond the provided item. Keep company/product names in Latin script.
+Rules: analysis may interpret but NEVER invent facts, numbers or quotes beyond the provided item.
+Keep company/product names in Latin script. Voice: experienced founder analyzing the news, not a newsreader.
 '@
     $user = "SOURCE: $($story.Source)`nDATE: $($story.Date.ToString('yyyy-MM-dd'))`nTITLE: $($story.Title)`nSUMMARY: $($story.Summary)"
 
@@ -259,6 +262,20 @@ Never invent facts beyond the provided item. Keep company/product names in Latin
     }
 }
 
+<#
+.SYNOPSIS
+    Map the feed-selection score to a 1..5 editorial rating (half steps).
+.DESCRIPTION
+    The news pipeline scores each candidate story by source weight,
+    recency and keyword relevance. Map that score onto a compact
+    1..5 editorial rating so every published item carries a rating.
+#>
+function Convert-RatingFromScore {
+    param([double]$Score)
+    $clamped = [math]::Min(5, [math]::Max(1, [math]::Round(($Score / 4.0) * 2, 1) / 2))
+    return [math]::Round($clamped * 2, 0) / 2
+}
+
 function New-DailyItem {
     param($story, [int]$position, [string]$apiKey, [string]$baseUrl, [string]$model)
 
@@ -283,6 +300,8 @@ function New-DailyItem {
             excerptEn   = [string]$edited.excerptEn
             bodyHtml    = $faBody
             bodyHtmlEn  = $enBody
+            rating      = (Convert-RatingFromScore -Score $story.Score)
+            ratingNote  = [string]$edited.ratingNote
             publishedAt = ([datetimeoffset]::UtcNow.ToString("yyyy-MM-ddTHH:mm:ssZ"))
             sourceName = $story.SourceFa
             sourceUrl  = $story.Url
@@ -308,6 +327,8 @@ function New-DailyItem {
         excerptEn   = $summaryEn
         bodyHtml    = "<p>$leadFa</p>"
         bodyHtmlEn  = "<p>$(Escape-Html $summaryEn)</p>"
+        rating      = (Convert-RatingFromScore -Score $story.Score)
+        ratingNote  = $null
         publishedAt = ([datetimeoffset]::UtcNow.ToString("yyyy-MM-ddTHH:mm:ssZ"))
         sourceName = $story.SourceFa
         sourceUrl  = $story.Url

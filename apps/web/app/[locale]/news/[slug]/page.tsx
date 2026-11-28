@@ -20,6 +20,8 @@ const labels = {
     portfolioLink: "پیوند با پرتفوی محصولات",
     back: "بازگشت به آرشیو",
     editorNote: "جمع‌بندی تحریریه",
+    editorRating: "امتیاز تحریریه",
+    editorRatingOutOf: "از ۵",
     prev: "مطلب تازه‌تر",
     next: "مطلب پیشین",
     daily: "خبر روز",
@@ -33,6 +35,8 @@ const labels = {
     portfolioLink: "Linked portfolio products",
     back: "Back to archive",
     editorNote: "Editorial summary",
+    editorRating: "Editorial rating",
+    editorRatingOutOf: "out of 5",
     prev: "Newer story",
     next: "Older story",
     daily: "Daily pick",
@@ -139,6 +143,23 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
         publisher: { "@id": `${base}/${locale}#person` },
         isPartOf: { "@id": `${base}/${locale}/news#collection` },
       },
+      ...(typeof post.rating === "number" && post.rating >= 1
+        ? [
+            {
+              "@type": "Review",
+              "@id": `${url}#editorial-rating`,
+              itemReviewed: { "@id": `${url}#article` },
+              reviewRating: {
+                "@type": "Rating",
+                ratingValue: post.rating,
+                bestRating: 5,
+                worstRating: 1,
+              },
+              author: { "@id": `${base}/${locale}#person` },
+              ...(post.ratingNote ? { reviewBody: post.ratingNote } : {}),
+            },
+          ]
+        : []),
       {
         "@type": "BreadcrumbList",
         "@id": `${url}#breadcrumb`,
@@ -183,6 +204,26 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
           </div>
           <h1>{headline}</h1>
           {description && description !== headline ? <p className={styles.standfirst}>{description}</p> : null}
+          {typeof post.rating === "number" && post.rating >= 1 ? (
+            <div className={styles.articleRating}>
+              <span className={styles.articleRatingLabel}>{l.editorRating}</span>
+              <span className={styles.ratingStars} aria-hidden dir="ltr">
+                {Array.from({ length: 5 }, (_, i) => {
+                  const full = Math.floor(post.rating as number);
+                  const half = (post.rating as number) - full >= 0.5;
+                  return (
+                    <i key={i} className={i < full ? styles.starFull : i === full && half ? styles.starHalf : styles.starEmpty}>
+                      ★
+                    </i>
+                  );
+                })}
+              </span>
+              <b className={styles.articleRatingValue}>
+                {formatSiteNumber(post.rating, locale)} <small>{l.editorRatingOutOf}</small>
+              </b>
+              {post.ratingNote ? <p className={styles.articleRatingNote}>{post.ratingNote}</p> : null}
+            </div>
+          ) : null}
           {post.origin === "daily" && post.sourceUrl ? (
             <a className={styles.sourceLine} href={post.sourceUrl} target="_blank" rel="noopener noreferrer nofollow">
               {l.source}: {post.sourceName || new URL(post.sourceUrl).hostname} ↗

@@ -705,3 +705,114 @@
     animation: none;
   }
 }
+
+/* ============================================ editorial rating + pagination v2 */
+
+.ratingBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 9px 3px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 184, 0, 0.28);
+  background: rgba(255, 184, 0, 0.07);
+  line-height: 1;
+}
+
+.ratingValue {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #ffb400;
+}
+
+.ratingStars {
+  display: inline-flex;
+  gap: 1px;
+  font-size: 10px;
+  letter-spacing: 0.5px;
+}
+
+.starFull {
+  color: #ffb400;
+  font-style: normal;
+}
+
+.starHalf {
+  color: #ffb400;
+  font-style: normal;
+  opacity: 0.45;
+}
+
+.starEmpty {
+  color: rgba(255, 184, 0, 0.22);
+  font-style: normal;
+}
+
+.pageIndicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 16px;
+  height: 38px;
+  border-radius: 12px;
+  border: 1px dashed var(--v14-line-strong);
+  color: var(--v14-faint);
+  font-size: 12px;
+}
+
+.pageIndicator b {
+  color: var(--v14-text);
+  font-weight: 700;
+}
+
+.pageNavDisabled {
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+/* article rating block */
+.articleRating {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 14px 0 4px;
+  padding: 12px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 184, 0, 0.22);
+  background: linear-gradient(120deg, rgba(255, 184, 0, 0.07), rgba(255, 184, 0, 0.02));
+}
+
+.articleRatingLabel {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  color: var(--v14-dim);
+}
+
+.articleRating .ratingStars {
+  font-size: 15px;
+}
+
+.articleRatingValue {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  color: #ffb400;
+}
+
+.articleRatingValue small {
+  font-size: 10.5px;
+  color: var(--v14-faint);
+  font-weight: 400;
+}
+
+.articleRatingNote {
+  flex-basis: 100%;
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--v14-dim);
+  margin: 2px 0 0;
+  border-top: 1px dashed var(--v14-line);
+  padding-top: 8px;
+}

@@ -3,7 +3,7 @@ import type { Locale } from "@/content/founder-site";
 import { getVerifiedEvidence } from "@/content/evidence-registry";
 import { getProductCategory, getProductDisplayName, type Product } from "@/content/product-portfolio";
 import { finalPublicProductPortfolio as products } from "@/content/final-public-product-portfolio";
-import { primaryExperience, historicalResumeExperience, salesRepresentations, historicalMilestones } from "@/content/founder";
+import { primaryExperience, historicalResumeExperience, salesRepresentations, historicalMilestones, selectedAchievements } from "@/content/founder";
 import { formatSiteDate, formatSiteNumber, localeDigits } from "@/lib/locale-format";
 import { getLatestNews, getNewsCount } from "@/lib/news";
 import styles from "./HomeV14.module.css";
@@ -75,6 +75,17 @@ export default function HomeV14({ locale }: { locale: Locale }) {
     statsYears: fa ? "سال در فناوری" : "years in technology",
     statsNews: fa ? "خبر در آرشیو" : "stories in the archive",
     statsVerified: fa ? "سابقه ثبت‌شده" : "verified records",
+    metricsEyebrow: fa ? "شاخص‌های تجربه کاری" : "TRACK RECORD",
+    metricsTitle: fa ? "تجربه‌ای که با عدد ثابت می‌شود." : "Experience, proven by numbers.",
+    metricsLead: fa
+      ? "خلاصه‌ای از تجربه‌ها و دستاوردهای مستند در بیش از سه دهه فعالیت حرفه‌ای در فناوری؛ از رشد فروش و نرخ تبدیل تا پرتفوی ۱۱ محصول مستقل."
+      : "A summary of documented experience and achievements across 30+ years in technology — from sales growth and conversion to an 11-product portfolio.",
+    metricsYearsLabel: fa ? "سال تجربه حرفه‌ای در فناوری" : "years in technology",
+    metricsProductsLabel: fa ? "محصول مستقل فعال" : "independent products",
+    metricsNewsLabel: fa ? "خبر و تحلیل در آرشیو" : "news stories archived",
+    metricsImpactLabel: fa ? "دستاورد مستند در حرفه" : "documented achievements",
+    metricsImpactEyebrow: fa ? "دستاوردهای قابل استناد" : "VERIFIED OUTCOMES",
+    metricsSource: fa ? "منبع: LinkedIn ۲۰۲۶" : "Source: LinkedIn 2026",
     portfolioEyebrow: fa ? "اکوسیستم محصولات" : "PRODUCT ECOSYSTEM",
     portfolioTitle: fa ? "یازده محصول مستقل؛ یک نگاه مشترک به ساخت فناوری." : "Eleven independent products. One product-building philosophy.",
     portfolioLead: fa
@@ -126,7 +137,7 @@ export default function HomeV14({ locale }: { locale: Locale }) {
               <i className={styles.identityDot} />
               {t.identity}
             </span>
-            <p className={styles.heroName}>{t.name} — {fa ? "«" : "“"}{fa ? "علاقه‌مند به فناوری" : "Tech-savvy"}{fa ? "»" : "”"}</p>
+            <p className={styles.heroName}>{t.name} — {fa ? "«" : "“"}{fa ? "کارآفرین، علاقه‌مند به فناوری" : "Entrepreneur & Tech Enthusiast"}{fa ? "»" : "”"}</p>
             <h1 className={styles.headline}>{t.headline}</h1>
             <p className={styles.heroLead}>{t.lead}</p>
             <div className={styles.heroActions}>
@@ -185,6 +196,45 @@ export default function HomeV14({ locale }: { locale: Locale }) {
             <strong>{formatSiteNumber(verified, locale)}+</strong>
             <span>{t.statsVerified}</span>
           </div>
+        </div>
+      </section>
+
+      {/* ----------------------------------------------- VERIFIED METRICS */}
+      <section className={`${styles.section} ${styles.metricsSection}`} aria-labelledby="metrics-title">
+        <div className={`wrap ${styles.sectionIntro}`}>
+          <span className={styles.eyebrow}>{t.metricsEyebrow}</span>
+          <div>
+            <h2 id="metrics-title" className={styles.sectionTitle}>{t.metricsTitle}</h2>
+            <p className={styles.sectionLead}>{t.metricsLead}</p>
+          </div>
+        </div>
+        <div className={`wrap ${styles.metricsGrid}`}>
+          <article className={styles.metricCard}>
+            <strong>{fa ? "۳۰+" : "30+"}</strong>
+            <span>{t.metricsYearsLabel}</span>
+          </article>
+          <article className={styles.metricCard}>
+            <strong>{localeDigits("11", locale)}</strong>
+            <span>{t.metricsProductsLabel}</span>
+          </article>
+          <article className={styles.metricCard}>
+            <strong>{formatSiteNumber(newsCount, locale)}+</strong>
+            <span>{t.metricsNewsLabel}</span>
+          </article>
+          <article className={styles.metricCard}>
+            <strong>{localeDigits(String(selectedAchievements.length), locale)}+</strong>
+            <span>{t.metricsImpactLabel}</span>
+          </article>
+        </div>
+        <div className={`wrap ${styles.achievementsRow}`} role="list" aria-label={t.metricsImpactEyebrow}>
+          {selectedAchievements.map((achievement) => (
+            <article key={achievement.titleEn} className={styles.achievementCard} role="listitem">
+              <strong>{localeDigits(achievement.value, locale)}</strong>
+              <h3>{fa ? achievement.titleFa : achievement.titleEn}</h3>
+              <p>{fa ? achievement.detailFa : achievement.detailEn}</p>
+              <em>{t.metricsSource}</em>
+            </article>
+          ))}
         </div>
       </section>
 

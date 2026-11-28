@@ -3,8 +3,8 @@ export type Locale = "fa" | "en";
 export const founder = {
   nameFa: "امیر متفکر",
   nameEn: "Amir Motefaker",
-  titleFa: "امیر متفکر، علاقه‌مند به فناوری",
-  titleEn: "Amir Motefaker, Tech-savvy",
+  titleFa: "امیر متفکر، کارآفرین و علاقه‌مند به فناوری",
+  titleEn: "Amir Motefaker, Entrepreneur & Tech Enthusiast",
   email: "info@amirmotefaker.ir",
   phone: "09127893644",
   phoneHref: "+989127893644",

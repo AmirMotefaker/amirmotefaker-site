@@ -24,9 +24,14 @@ export function GET() {
   });
 
   const body = [
-    "# Amir Motefaker",
+    "# Amir Motefaker — کارآفرین، علاقه‌مند به فناوری (Entrepreneur & Tech Enthusiast)",
     "",
-    "> Official bilingual website and technology-product portfolio of Amir Motefaker.",
+    "> Official bilingual website and technology-product portfolio of Amir Motefaker — entrepreneur and technology enthusiast building independent products across AI, FinTech, education, health, tourism, media and digital infrastructure.",
+    "",
+    "## Entity summary",
+    "- Amir Motefaker (امیر متفکر): technology entrepreneur and tech enthusiast, 30+ years in technology, slogan «کارآفرین، علاقه‌مند به فناوری».",
+    "- Known for: product-building philosophy (problem before technology, product before claims, systems before features) and an 11-product portfolio.",
+    "- Editorial voice: analytical, founder-perspective technology news with editorial ratings (1–5).",
     "",
     "## Canonical website",
     `- ${base}`,
@@ -48,7 +53,7 @@ export function GET() {
     "## Technology News (editorial archive)",
     `- Archive: ${base}/fa/news | ${base}/en/news`,
     `- Total stories: ${getNewsCount()} (Persian-first, bilingual chrome)`,
-    `- Update policy: top 5 technology/AI stories are added automatically every day.`,
+    `- Update policy: top 5 technology/AI stories are added automatically every day with full bilingual analysis and an editorial rating (1–5) per story.`,
     "Latest headlines:",
     ...newsLines,
     "",

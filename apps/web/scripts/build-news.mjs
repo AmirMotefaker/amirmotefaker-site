@@ -204,6 +204,18 @@ function normalizeLegacySlugSafe(slug) {
   return normalized.replace(/^https?:\/\/[^/]+\//, "");
 }
 
+/* ------------------------------------------------- editor rating helpers */
+
+/**
+ * Editorial rating: 1..5 with optional half steps (e.g. 4.5).
+ * Ratings below 1 are clamped to null (not shown).
+ */
+function normalizeRating(value) {
+  const n = Number(value);
+  if (!Number.isFinite(n) || n < 1) return null;
+  return Math.round(Math.min(5, Math.max(1, n)) * 2) / 2;
+}
+
 /* -------------------------------------------------------------- daily set */
 
 function loadDaily() {
@@ -235,6 +247,8 @@ function loadDaily() {
           categories: [{ id: 9000, name: "اخبار روزانه", slug: "daily" }, ...((raw.categories || []).map((c) => ({ id: c.id ?? 9001, name: c.name, slug: normalizeSlug(c.slug || slugify(c.name)) })))],
           tags: (raw.tags || []).map((t) => ({ id: 0, name: t, slug: slugify(t) })),
           readingMinutes: readingMinutes(textOf(raw.bodyHtml || raw.excerpt || raw.title)),
+          rating: normalizeRating(raw.rating),
+          ratingNote: raw.ratingNote ? String(raw.ratingNote).trim().slice(0, 300) : null,
           hasBody: true,
         });
       }
@@ -315,6 +329,8 @@ function main() {
     categories: post.categories,
     tags: post.tags,
     readingMinutes: post.readingMinutes,
+    rating: post.rating ?? null,
+    ratingNote: post.ratingNote ?? null,
     hasBody: post.hasBody,
   }));
   writeJson(path.join(outDir, "index.json"), index);
@@ -337,6 +353,8 @@ function main() {
       categories: post.categories,
       tags: post.tags,
       readingMinutes: post.readingMinutes,
+      rating: post.rating ?? null,
+      ratingNote: post.ratingNote ?? null,
     });
   }
 

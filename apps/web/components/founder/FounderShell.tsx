@@ -14,7 +14,7 @@ const labels = {
   fa: {
     home: "خانه", about: "درباره", products: "محصولات", thesis: "نگاه من", notes: "یادداشت‌ها",
     timeline: "مسیر حرفه‌ای", news: "اخبار فناوری", contact: "تماس با ما", login: "ورود",
-    sitemap: "نقشه سایت", interest: "علاقه‌مند به فناوری",
+    sitemap: "نقشه سایت", interest: "کارآفرین، علاقه‌مند به فناوری",
     footerText: "ساخت و توسعه محصولات دیجیتال با تمرکز بر مسئله واقعی، تجربه کاربر و استفاده عملی از فناوری.",
     quickLinks: "دسترسی سریع", productLinks: "پرتفوی محصولات", contactBlock: "ارتباط", rights: "تمام حقوق محفوظ است.",
     languageSwitch: "تغییر زبان", menu: "منو", soon: "به‌زودی", portfolioCount: "محصول مستقل",
@@ -23,7 +23,7 @@ const labels = {
   en: {
     home: "Home", about: "About", products: "Products", thesis: "Thesis", notes: "Notes",
     timeline: "Journey", news: "Technology News", contact: "Contact", login: "Sign in",
-    sitemap: "Sitemap", interest: "Tech-savvy",
+    sitemap: "Sitemap", interest: "Entrepreneur & Tech Enthusiast",
     footerText: "Building and developing digital products around real problems, user experience and practical technology.",
     quickLinks: "Quick Links", productLinks: "Product Portfolio", contactBlock: "Contact", rights: "All rights reserved.",
     languageSwitch: "Change language", menu: "Menu", soon: "Coming soon", portfolioCount: "independent products",

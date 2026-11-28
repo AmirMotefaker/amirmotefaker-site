@@ -32,6 +32,8 @@ export type NewsIndexItem = {
   categories: NewsCategory[];
   tags: NewsTag[];
   readingMinutes: number;
+  rating?: number | null;
+  ratingNote?: string | null;
   hasBody: boolean;
 };
 

@@ -10,6 +10,25 @@ import styles from "./NewsExperience.module.css";
 
 const base = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
 
+/** Render editorial rating stars (1..5, half steps) for a news item. */
+function RatingStars({ value, locale }: { value: number; locale: Locale }) {
+  const full = Math.floor(value);
+  const half = value - full >= 0.5;
+  const aria = `${value} / 5`;
+  return (
+    <span className={styles.ratingBadge} role="img" aria-label={aria} title={aria} dir="ltr">
+      <b className={styles.ratingValue}>{formatSiteNumber(value, locale)}</b>
+      <span className={styles.ratingStars} aria-hidden>
+        {Array.from({ length: 5 }, (_, i) => (
+          <i key={i} className={i < full ? styles.starFull : i === full && half ? styles.starHalf : styles.starEmpty}>
+            ★
+          </i>
+        ))}
+      </span>
+    </span>
+  );
+}
+
 const labels = {
   fa: {
     eyebrow: "تحریریه فناوری",
@@ -169,6 +188,7 @@ export default async function NewsPage({ params }: { params: Promise<{ locale: s
                 <span>
                   {formatSiteNumber(lead.readingMinutes, locale)} {l.readingTime}
                 </span>
+                {typeof lead.rating === "number" && lead.rating >= 1 ? <RatingStars value={lead.rating} locale={locale} /> : null}
                 {lead.categories.slice(0, 2).map((c) => (
                   <span key={c.slug} className={styles.catChip}>
                     {c.name}
@@ -193,6 +213,7 @@ export default async function NewsPage({ params }: { params: Promise<{ locale: s
                   <span>
                     {formatSiteNumber(post.readingMinutes, locale)} {l.readingTime}
                   </span>
+                  {typeof post.rating === "number" && post.rating >= 1 ? <RatingStars value={post.rating} locale={locale} /> : null}
                 </div>
                 <h3>{post.title}</h3>
                 <p>{post.excerptEn && !fa ? post.excerptEn : post.excerpt}</p>
