@@ -17,7 +17,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale: raw } = await params;
   const locale = resolveLocale(raw);
   const fa = locale === "fa";
-  const title = fa ? "امیر متفکر | کارآفرین، علاقه‌مند به فناوری" : "Amir Motefaker | Entrepreneur & Tech Enthusiast";
+  const title = fa
+    ? { absolute: "امیر متفکر | کارآفرین، علاقه‌مند به فناوری" }
+    : { absolute: "Amir Motefaker | Entrepreneur & Tech Enthusiast" };
   const description = fa
     ? "وب‌سایت رسمی امیر متفکر؛ کارآفرین و سازنده محصولات فناوری با بیش از ۳۰ سال حضور در فناوری و پرتفویی شامل رستیار، پرایم‌سیستم، لینک‌رسان، فارسیو، فهمیو، زبدینو، ایده‌جو، تسویا، وایران، دارمیک و فیلم‌ترک."
     : "Official website of Amir Motefaker, an entrepreneur and technology product builder with 30+ years in technology and an 11-product portfolio spanning AI, FinTech, education, health, tourism, media and digital infrastructure.";
