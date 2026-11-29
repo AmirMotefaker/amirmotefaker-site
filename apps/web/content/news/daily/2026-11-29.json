@@ -1,0 +1,142 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T14:29:38Z",
+  "source": "automation/tech-news/Update-TopTechNews.ps1",
+  "items": [
+    {
+      "id": "daily-20261129-01",
+      "slug": "daily-2026-11-29-anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "titleEn": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "excerpt": "این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
+      "excerptEn": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "bodyHtml": "<p>این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
+      "bodyHtmlEn": "<p>Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.</p>",
+      "rating": 3.0,
+      "ratingNote": null,
+      "publishedAt": "2026-11-29T14:29:38Z",
+      "sourceName": "تک‌کرانچ",
+      "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "technology",
+        "AI"
+      ]
+    },
+    {
+      "id": "daily-20261129-02",
+      "slug": "daily-2026-11-29-ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling",
+      "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
+      "titleEn": "AI data centers are becoming harder to build, and neoclouds are feeling it",
+      "excerpt": "این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
+      "excerptEn": "⁠Nvidia has made clear⁠ it won&#8217;t backstop an AI data center until it&#8217;s nearly ready to run, and that&#8217;s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished building matter more than a pitch deck. ⁠Anita Verma-Lallian⁠ has been selling exactly that. [&#8230;]",
+      "bodyHtml": "<p>این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
+      "bodyHtmlEn": "<p>⁠Nvidia has made clear⁠ it won&amp;#8217;t backstop an AI data center until it&amp;#8217;s nearly ready to run, and that&amp;#8217;s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished building matter more than a pitch deck. ⁠Anita Verma-Lallian⁠ has been selling exactly that. [&amp;#8230;]</p>",
+      "rating": 2.0,
+      "ratingNote": null,
+      "publishedAt": "2026-11-29T14:29:38Z",
+      "sourceName": "تک‌کرانچ",
+      "sourceUrl": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "technology",
+        "AI"
+      ]
+    },
+    {
+      "id": "daily-20261129-03",
+      "slug": "daily-2026-11-29-openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "titleEn": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "excerpt": "این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
+      "excerptEn": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "bodyHtml": "<p>این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
+      "bodyHtmlEn": "<p>After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.</p>",
+      "rating": 2.0,
+      "ratingNote": null,
+      "publishedAt": "2026-11-29T14:29:38Z",
+      "sourceName": "تک‌کرانچ",
+      "sourceUrl": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "technology",
+        "AI"
+      ]
+    },
+    {
+      "id": "daily-20261129-04",
+      "slug": "daily-2026-11-29-openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-cha",
+      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+      "titleEn": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+      "excerpt": "این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
+      "excerptEn": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
+      "bodyHtml": "<p>این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
+      "bodyHtmlEn": "<p>OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.</p>",
+      "rating": 2.0,
+      "ratingNote": null,
+      "publishedAt": "2026-11-29T14:29:38Z",
+      "sourceName": "تک‌کرانچ",
+      "sourceUrl": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "technology",
+        "AI"
+      ]
+    },
+    {
+      "id": "daily-20261129-05",
+      "slug": "daily-2026-11-29-sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-na",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "titleEn": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "excerpt": "این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
+      "excerptEn": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "bodyHtml": "<p>این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
+      "bodyHtmlEn": "<p>Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.</p>",
+      "rating": 2.0,
+      "ratingNote": null,
+      "publishedAt": "2026-11-29T14:29:38Z",
+      "sourceName": "تک‌کرانچ",
+      "sourceUrl": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "technology",
+        "AI"
+      ]
+    }
+  ]
+}
