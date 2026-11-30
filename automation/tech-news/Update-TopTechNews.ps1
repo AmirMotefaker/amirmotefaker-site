@@ -245,7 +245,6 @@ Keep company/product names in Latin script. Voice: experienced founder analyzing
                 @{ role = "system"; content = $system }
                 @{ role = "user"; content = $user }
             )
-            response_format = @{ type = "json_object" }
         } | ConvertTo-Json -Depth 6
 
         $response = Invoke-WebRequest -Method Post -Uri "$($baseUrl)/chat/completions" `
@@ -270,15 +269,26 @@ Keep company/product names in Latin script. Voice: experienced founder analyzing
         if ($raw -match '```json') { $raw = ($raw -split '```')[1] -replace '^json', '' }
         return ($raw | ConvertFrom-Json)
     } catch {
+        # StrictMode-safe extraction of an HTTP error body, if any.
         $detail = ""
-        if ($_.Exception.Response) {
+        $responseProp = $_.Exception.PSObject.Properties["Response"]
+        if ($null -ne $responseProp -and $null -ne $responseProp.Value) {
             try {
-                $reader = New-Object System.IO.StreamReader($_.Exception.Response.GetResponseStream())
-                $detail = $reader.ReadToEnd()
-                if ($detail.Length -gt 400) { $detail = $detail.Substring(0, 400) }
-            } catch { }
+                $stream = $responseProp.Value.GetResponseStream()
+                if ($null -ne $stream) {
+                    $reader = New-Object System.IO.StreamReader($stream)
+                    $detail = $reader.ReadToEnd()
+                    if ($detail.Length -gt 400) { $detail = $detail.Substring(0, 400) }
+                }
+            } catch {
+                $inner = $_.Exception.Message
+                if ($inner.Length -gt 200) { $inner = $inner.Substring(0, 200) }
+                $detail = "<body unavailable: $inner>"
+            }
         }
-        Write-Warning "[editor] LLM unavailable for '$($story.Title)': $($_.Exception.Message) $detail"
+        $msg = $_.Exception.Message
+        if ($msg.Length -gt 300) { $msg = $msg.Substring(0, 300) }
+        Write-Warning "[editor] LLM unavailable for '$($story.Title)': $msg $detail"
         return $null
     }
 }
