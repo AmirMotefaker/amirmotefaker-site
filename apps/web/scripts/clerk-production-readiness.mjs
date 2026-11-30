@@ -1,25 +1,53 @@
-import { existsSync, readFileSync } from "node:fs";
-import { resolve } from "node:path";
+import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
+import { resolve, extname } from "node:path";
+
+/**
+ * Auth readiness gate (post-Clerk era).
+ *
+ * Clerk authentication was intentionally removed from the site
+ * (see commit b23b4c5). The site is fully public — no sign-in, no accounts.
+ * This gate now asserts the Clerk-free state stays clean:
+ *   1. No @clerk packages in package.json
+ *   2. No Clerk imports anywhere under app/, components/, lib/
+ *   3. No placeholder/example publishable keys in source
+ *   4. The legacy Supabase auth files remain removed
+ */
 
 const root = process.cwd();
-const read = (path) => readFileSync(resolve(root, path), "utf8");
 const assert = (condition, message) => {
   if (!condition) throw new Error(message);
 };
 
-const requiredFiles = [
-  "app/[locale]/sign-in/[[...sign-in]]/page.tsx",
-  "app/[locale]/sign-up/[[...sign-up]]/page.tsx",
-  "app/[locale]/login/page.tsx",
-  "components/founder/AuthAction.tsx",
-  "proxy.ts",
-  ".env.example",
-];
+// 1. No Clerk packages
+const pkg = JSON.parse(readFileSync(resolve(root, "package.json"), "utf8"));
+const deps = { ...pkg.dependencies, ...pkg.devDependencies };
+const clerkPackages = Object.keys(deps).filter((d) => d.toLowerCase().includes("clerk"));
+assert(clerkPackages.length === 0, `Clerk packages still declared: ${clerkPackages.join(", ")}`);
 
-for (const file of requiredFiles) {
-  assert(existsSync(resolve(root, file)), `Missing required Clerk file: ${file}`);
-}
+// 2/3. Scan source for Clerk imports or placeholder keys
+const scanDirs = ["app", "components", "lib"];
+const codeExts = new Set([".ts", ".tsx", ".js", ".jsx", ".mjs", ".css"]);
+const offenders = [];
+const walk = (dir) => {
+  for (const entry of readdirSync(resolve(root, dir))) {
+    const full = resolve(root, dir, entry);
+    if (statSync(full).isDirectory()) {
+      walk(`${dir}/${entry}`);
+    } else if (codeExts.has(extname(entry))) {
+      const text = readFileSync(full, "utf8");
+      if (/from\s+["']@clerk/.test(text) || /example\.clerk\.accounts\.dev/.test(text)) {
+        offenders.push(dir + "/" + entry);
+      }
+    }
+  }
+};
+for (const dir of scanDirs) walk(dir);
+assert(
+  offenders.length === 0,
+  `Clerk imports or placeholder keys found in: ${offenders.join(", ")}`
+);
 
+// 4. Legacy Supabase auth files stay removed
 const removedLegacyFiles = [
   "app/api/auth/request-code/route.ts",
   "app/api/auth/verify-code/route.ts",
@@ -27,47 +55,8 @@ const removedLegacyFiles = [
   "components/auth/EmailOtpAuth.tsx",
   "lib/auth/supabase-rest.ts",
 ];
-
 for (const file of removedLegacyFiles) {
   assert(!existsSync(resolve(root, file)), `Legacy Supabase auth file still exists: ${file}`);
 }
 
-const envExample = read(".env.example");
-for (const name of [
-  "NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY",
-  "CLERK_SECRET_KEY",
-  "NEXT_PUBLIC_CLERK_SIGN_IN_URL",
-  "NEXT_PUBLIC_CLERK_SIGN_UP_URL",
-]) {
-  assert(envExample.includes(`${name}=`), `Missing env contract: ${name}`);
-}
-assert(!/sk_(live|test)_[A-Za-z0-9_-]{10,}/.test(envExample), "A Clerk secret value must never be committed to .env.example");
-
-const login = read("app/[locale]/login/page.tsx");
-assert(login.includes("redirect("), "Legacy /login route must redirect to Clerk sign-in");
-assert(login.includes("/${locale}/sign-in"), "Legacy /login redirect must preserve locale");
-
-const signIn = read("app/[locale]/sign-in/[[...sign-in]]/page.tsx");
-const signUp = read("app/[locale]/sign-up/[[...sign-up]]/page.tsx");
-assert(signIn.includes("<SignIn"), "Sign-in page must render Clerk SignIn");
-assert(signIn.includes("signUpUrl={`/${locale}/sign-up`}"), "Sign-in page must preserve locale when linking to sign-up");
-assert(signUp.includes("<SignUp"), "Sign-up page must render Clerk SignUp");
-assert(signUp.includes("signInUrl={`/${locale}/sign-in`}"), "Sign-up page must preserve locale when linking to sign-in");
-
-const shell = read("components/founder/AuthAction.tsx");
-assert(shell.includes("useAuth"), "AuthAction must read Clerk session state");
-assert(shell.includes("isSignedIn"), "AuthAction must branch on Clerk signed-in state");
-assert(shell.includes("UserButton"), "Authenticated users must receive Clerk UserButton");
-
-const layout = read("app/layout.tsx");
-assert(layout.includes("ClerkProvider"), "Root layout must include ClerkProvider");
-
-const packageJson = JSON.parse(read("package.json"));
-assert(packageJson.dependencies?.["@clerk/nextjs"], "@clerk/nextjs dependency is required");
-
-console.log("✓ Clerk routes present");
-console.log("✓ Legacy Supabase auth removed");
-console.log("✓ Legacy login redirect preserved per locale");
-console.log("✓ Clerk session-aware navigation present");
-console.log("✓ Clerk environment contract present without committed secret values");
-console.log("✓ Clerk production readiness static gate PASS");
+console.log("auth-readiness: PASS — site is Clerk-free and fully public.");

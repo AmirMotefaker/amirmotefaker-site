@@ -246,11 +246,9 @@ Keep company/product names in Latin script. Voice: experienced founder analyzing
         )
     } | ConvertTo-Json -Depth 6
 
-    # Attempt the configured endpoint, then the classic GitHub Models
-    # inference host as a fallback (different model naming, no vendor prefix).
+    # Attempt the configured endpoint, then a legacy host if provided.
     $attempts = @(
         @{ Uri = "$($baseUrl)/chat/completions"; Model = $model }
-        @{ Uri = "https://models.inference.ai.azure.com/chat/completions"; Model = "gpt-4o-mini" }
     )
 
     $bodyText = $null

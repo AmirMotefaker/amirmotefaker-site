@@ -5,13 +5,11 @@ name: Daily Analytical Note
 # Every day at 05:00 UTC (08:30 Asia/Tehran) this workflow:
 #   1. Reviews the day's output of authoritative publishers
 #      (McKinsey, Kantar, Interbrand, Brand Finance, Forbes, ...)
-#   2. Uses GitHub Models (free, openai/gpt-4o-mini) to write ONE original
-#      bilingual analytical note — founder perspective, not translation
+#   2. Requires an AI key (secrets OPENAI_API_KEY + OPENAI_BASE_URL +
+#      NOTE_MODEL — any OpenAI-compatible free-tier provider such as Groq,
+#      Cerebras or Mistral) to write ONE original bilingual analytical note
 #   3. Commits apps/web/content/notes/daily/<date>.json
 #   4. Calls the ArvanCloud deploy pipeline so the note goes live immediately
-#
-# AI costs nothing: GitHub Models is included with the repository's own
-# GITHUB_TOKEN — no external API key or payment needed.
 
 on:
   schedule:
@@ -46,11 +44,11 @@ jobs:
         with:
           node-version: 22
 
-      - name: Generate daily note (GitHub Models — free)
+      - name: Generate daily note
         env:
-          OPENAI_API_KEY: ${{ secrets.GITHUB_TOKEN }}
-          OPENAI_BASE_URL: https://models.github.ai/inference
-          NOTE_MODEL: openai/gpt-4o-mini
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL }}
+          NOTE_MODEL: ${{ secrets.NOTE_MODEL }}
           FORCE: ${{ inputs.force == true && '1' || '0' }}
         run: node automation/daily-note/fetch-note.mjs
 

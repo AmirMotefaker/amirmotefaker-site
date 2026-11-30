@@ -4,8 +4,10 @@ name: Daily Tech News
 # Runs at 05:30 UTC = 09:00 Asia/Tehran, every day.
 # 1. automation/tech-news/Update-TopTechNews.ps1 gathers the top 5 tech/AI
 #    stories from trusted feeds and writes apps/web/content/news/daily/<date>.json
-# 2. Each story gets a FULL bilingual analytical editorial rewrite via
-#    GitHub Models (free tier, no API key needed) — detailed, founder-perspective.
+# 2. When an AI key is configured (secrets OPENAI_API_KEY + OPENAI_BASE_URL +
+#    NEWS_MODEL — any OpenAI-compatible free-tier provider such as Groq,
+#    Cerebras or Mistral), each story gets a full bilingual analytical
+#    editorial rewrite. Without a key, faithful summaries are published.
 # 3. The ArvanCloud deploy pipeline makes everything live within minutes.
 
 on:
@@ -44,12 +46,16 @@ jobs:
       - name: Update daily news
         shell: pwsh
         env:
-          OPENAI_API_KEY: ${{ secrets.GITHUB_TOKEN }}
-          OPENAI_BASE_URL: https://models.github.ai/inference
-          NEWS_MODEL: openai/gpt-4o-mini
+          # Any OpenAI-compatible free-tier provider works, e.g.:
+          #   Groq:     OPENAI_BASE_URL=https://api.groq.com/openai/v1  NEWS_MODEL=llama-3.3-70b-versatile
+          #   Cerebras: OPENAI_BASE_URL=https://api.cerebras.ai/v1       NEWS_MODEL=llama-3.3-70b
+          #   Mistral:  OPENAI_BASE_URL=https://api.mistral.ai/v1        NEWS_MODEL=mistral-small-latest
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL }}
+          NEWS_MODEL: ${{ secrets.NEWS_MODEL }}
         run: |
-          $model = if ($env:NEWS_MODEL) { $env:NEWS_MODEL } else { "gpt-4o-mini" }
-          $baseUrl = if ($env:OPENAI_BASE_URL) { $env:OPENAI_BASE_URL } else { "https://models.github.ai/inference" }
+          $model = if ($env:NEWS_MODEL) { $env:NEWS_MODEL } else { "" }
+          $baseUrl = if ($env:OPENAI_BASE_URL) { $env:OPENAI_BASE_URL } else { "" }
           $force = if ('${{ inputs.force }}' -eq 'true') { $true } else { $false }
           # Push-triggered verification runs always re-publish.
           if ('${{ github.event_name }}' -eq 'push') { $force = $true }
