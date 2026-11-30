@@ -1,0 +1,142 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T15:51:20Z",
+  "source": "automation/tech-news/Update-TopTechNews.ps1",
+  "items": [
+    {
+      "id": "daily-20261130-01",
+      "slug": "daily-2026-11-30-amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsof",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "titleEn": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "excerpt": "این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
+      "excerptEn": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word [&#8230;]",
+      "bodyHtml": "<p>این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
+      "bodyHtmlEn": "<p>Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word [&amp;#8230;]</p>",
+      "rating": 4.0,
+      "ratingNote": null,
+      "publishedAt": "2026-11-30T15:51:19Z",
+      "sourceName": "تک‌کرانچ",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "technology",
+        "AI"
+      ]
+    },
+    {
+      "id": "daily-20261130-02",
+      "slug": "daily-2026-11-30-openai-says-apple-is-trying-to-crush-its-hardware-ambitions",
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "titleEn": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "excerpt": "این خبر از آرس تکنیکا گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
+      "excerptEn": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+      "bodyHtml": "<p>این خبر از آرس تکنیکا گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
+      "bodyHtmlEn": "<p>The former AI partners are trading accusations as they prepare to compete in hardware.</p>",
+      "rating": 3.0,
+      "ratingNote": null,
+      "publishedAt": "2026-11-30T15:51:19Z",
+      "sourceName": "آرس تکنیکا",
+      "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "technology",
+        "AI"
+      ]
+    },
+    {
+      "id": "daily-20261130-03",
+      "slug": "daily-2026-11-30-greater-zurich-a-frontier-lab-for-physical-ai",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "titleEn": "Greater Zurich: A frontier lab for physical AI",
+      "excerpt": "این خبر از ام‌آی‌تی تکنالوجی ریویو گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
+      "excerptEn": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without&#8230;",
+      "bodyHtml": "<p>این خبر از ام‌آی‌تی تکنالوجی ریویو گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
+      "bodyHtmlEn": "<p>Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without&amp;#8230;</p>",
+      "rating": 3.0,
+      "ratingNote": null,
+      "publishedAt": "2026-11-30T15:51:19Z",
+      "sourceName": "ام‌آی‌تی تکنالوجی ریویو",
+      "sourceUrl": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "technology",
+        "AI"
+      ]
+    },
+    {
+      "id": "daily-20261130-04",
+      "slug": "daily-2026-11-30-taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to",
+      "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
+      "titleEn": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
+      "excerpt": "این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
+      "excerptEn": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
+      "bodyHtml": "<p>این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
+      "bodyHtmlEn": "<p>Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.</p>",
+      "rating": 3.0,
+      "ratingNote": null,
+      "publishedAt": "2026-11-30T15:51:19Z",
+      "sourceName": "تک‌کرانچ",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "technology",
+        "AI"
+      ]
+    },
+    {
+      "id": "daily-20261130-05",
+      "slug": "daily-2026-11-30-this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-spa",
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "titleEn": "This startup uses AI to predict building and bridge collapses from space",
+      "excerpt": "این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
+      "excerptEn": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
+      "bodyHtml": "<p>این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
+      "bodyHtmlEn": "<p>Caelus Space uses AI and satellite images to detect tiny structural shifts</p>",
+      "rating": 3.0,
+      "ratingNote": null,
+      "publishedAt": "2026-11-30T15:51:20Z",
+      "sourceName": "تک‌کرانچ",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "technology",
+        "AI"
+      ]
+    }
+  ]
+}
