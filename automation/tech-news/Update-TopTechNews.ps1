@@ -248,16 +248,37 @@ Keep company/product names in Latin script. Voice: experienced founder analyzing
             response_format = @{ type = "json_object" }
         } | ConvertTo-Json -Depth 6
 
-        $response = Invoke-RestMethod -Method Post -Uri "$($baseUrl)/chat/completions" `
+        $response = Invoke-WebRequest -Method Post -Uri "$($baseUrl)/chat/completions" `
             -Headers @{ Authorization = "Bearer $apiKey" } `
             -ContentType "application/json; charset=utf-8" `
-            -Body $payload -TimeoutSec 90
+            -Body $payload -TimeoutSec 120 -UseBasicParsing
 
-        $raw = $response.choices[0].message.content
+        $bodyText = $response.Content
+        if ($null -eq $bodyText -or $bodyText.Length -eq 0) {
+            Write-Warning "[editor] Empty HTTP response (status $($response.StatusCode)) for '$($story.Title)'"
+            return $null
+        }
+        $parsed = $bodyText | ConvertFrom-Json
+        if (-not $parsed.choices -or -not $parsed.choices[0].message.content) {
+            $snippet = $bodyText
+            if ($snippet.Length -gt 400) { $snippet = $snippet.Substring(0, 400) }
+            Write-Warning "[editor] Unexpected LLM response (HTTP $($response.StatusCode)) for '$($story.Title)': $snippet"
+            return $null
+        }
+
+        $raw = $parsed.choices[0].message.content
         if ($raw -match '```json') { $raw = ($raw -split '```')[1] -replace '^json', '' }
         return ($raw | ConvertFrom-Json)
     } catch {
-        Write-Warning "[editor] LLM unavailable for '$($story.Title)': $($_.Exception.Message)"
+        $detail = ""
+        if ($_.Exception.Response) {
+            try {
+                $reader = New-Object System.IO.StreamReader($_.Exception.Response.GetResponseStream())
+                $detail = $reader.ReadToEnd()
+                if ($detail.Length -gt 400) { $detail = $detail.Substring(0, 400) }
+            } catch { }
+        }
+        Write-Warning "[editor] LLM unavailable for '$($story.Title)': $($_.Exception.Message) $detail"
         return $null
     }
 }
