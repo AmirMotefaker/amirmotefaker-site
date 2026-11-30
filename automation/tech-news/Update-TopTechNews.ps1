@@ -237,60 +237,72 @@ Keep company/product names in Latin script. Voice: experienced founder analyzing
 '@
     $user = "SOURCE: $($story.Source)`nDATE: $($story.Date.ToString('yyyy-MM-dd'))`nTITLE: $($story.Title)`nSUMMARY: $($story.Summary)"
 
-    try {
-        $payload = @{
-            model       = $model
-            temperature = 0.2
-            messages    = @(
-                @{ role = "system"; content = $system }
-                @{ role = "user"; content = $user }
-            )
-        } | ConvertTo-Json -Depth 6
+    $payload = @{
+        model       = $model
+        temperature = 0.2
+        messages    = @(
+            @{ role = "system"; content = $system }
+            @{ role = "user"; content = $user }
+        )
+    } | ConvertTo-Json -Depth 6
 
-        $response = Invoke-WebRequest -Method Post -Uri "$($baseUrl)/chat/completions" `
-            -Headers @{ Authorization = "Bearer $apiKey" } `
-            -ContentType "application/json; charset=utf-8" `
-            -Body $payload -TimeoutSec 120 -UseBasicParsing
+    # Attempt the configured endpoint, then the classic GitHub Models
+    # inference host as a fallback (different model naming, no vendor prefix).
+    $attempts = @(
+        @{ Uri = "$($baseUrl)/chat/completions"; Model = $model }
+        @{ Uri = "https://models.inference.ai.azure.com/chat/completions"; Model = "gpt-4o-mini" }
+    )
 
-        $bodyText = $response.Content
-        if ($null -eq $bodyText -or $bodyText.Length -eq 0) {
-            Write-Warning "[editor] Empty HTTP response (status $($response.StatusCode)) for '$($story.Title)'"
-            return $null
-        }
-        $parsed = $bodyText | ConvertFrom-Json
-        if (-not $parsed.choices -or -not $parsed.choices[0].message.content) {
-            $snippet = $bodyText
-            if ($snippet.Length -gt 400) { $snippet = $snippet.Substring(0, 400) }
-            Write-Warning "[editor] Unexpected LLM response (HTTP $($response.StatusCode)) for '$($story.Title)': $snippet"
-            return $null
-        }
-
-        $raw = $parsed.choices[0].message.content
-        if ($raw -match '```json') { $raw = ($raw -split '```')[1] -replace '^json', '' }
-        return ($raw | ConvertFrom-Json)
-    } catch {
-        # StrictMode-safe extraction of an HTTP error body, if any.
-        $detail = ""
-        $responseProp = $_.Exception.PSObject.Properties["Response"]
-        if ($null -ne $responseProp -and $null -ne $responseProp.Value) {
-            try {
-                $stream = $responseProp.Value.GetResponseStream()
-                if ($null -ne $stream) {
-                    $reader = New-Object System.IO.StreamReader($stream)
-                    $detail = $reader.ReadToEnd()
-                    if ($detail.Length -gt 400) { $detail = $detail.Substring(0, 400) }
-                }
-            } catch {
-                $inner = $_.Exception.Message
-                if ($inner.Length -gt 200) { $inner = $inner.Substring(0, 200) }
-                $detail = "<body unavailable: $inner>"
+    $bodyText = $null
+    $failureLog = @()
+    foreach ($attempt in $attempts) {
+        $attemptPayload = $payload -replace ('"model":\s*"' + [regex]::Escape($model) + '"'), ('"model": "' + $attempt.Model + '"')
+        try {
+            $response = Invoke-WebRequest -Method Post -Uri $attempt.Uri `
+                -Headers @{ Authorization = "Bearer $apiKey" } `
+                -ContentType "application/json; charset=utf-8" `
+                -Body $attemptPayload -TimeoutSec 120 -UseBasicParsing
+            $bodyText = [string]$response.Content
+            if ($bodyText.Length -eq 0) {
+                $failureLog += "$($attempt.Uri): empty HTTP $($response.StatusCode)"
+                $bodyText = $null
+                continue
             }
+            $parsed = $null
+            try { $parsed = $bodyText | ConvertFrom-Json } catch { }
+            if ($null -eq $parsed -or -not $parsed.choices -or -not $parsed.choices[0].message.content) {
+                $snippet = $bodyText
+                if ($snippet.Length -gt 200) { $snippet = $snippet.Substring(0, 200) }
+                $failureLog += "$($attempt.Uri): HTTP $($response.StatusCode) body: $snippet"
+                $bodyText = $null
+                continue
+            }
+            $raw = $parsed.choices[0].message.content
+            if ($raw -match '```json') { $raw = ($raw -split '```')[1] -replace '^json', '' }
+            return ($raw | ConvertFrom-Json)
+        } catch {
+            $detail = ""
+            $responseProp = $_.Exception.PSObject.Properties["Response"]
+            if ($null -ne $responseProp -and $null -ne $responseProp.Value) {
+                try {
+                    $stream = $responseProp.Value.GetResponseStream()
+                    if ($null -ne $stream) {
+                        $reader = New-Object System.IO.StreamReader($stream)
+                        $detail = $reader.ReadToEnd()
+                        if ($detail.Length -gt 200) { $detail = $detail.Substring(0, 200) }
+                    }
+                } catch { }
+            }
+            $msg = $_.Exception.Message
+            if ($msg.Length -gt 200) { $msg = $msg.Substring(0, 200) }
+            $failureLog += "$($attempt.Uri): $msg $detail"
         }
-        $msg = $_.Exception.Message
-        if ($msg.Length -gt 300) { $msg = $msg.Substring(0, 300) }
-        Write-Warning "[editor] LLM unavailable for '$($story.Title)': $msg $detail"
-        return $null
     }
+
+    $joined = ($failureLog -join " || ")
+    if ($joined.Length -gt 500) { $joined = $joined.Substring(0, 500) }
+    Write-Warning "[editor] LLM unavailable for '$($story.Title)': $joined"
+    return $null
 }
 
 <#
