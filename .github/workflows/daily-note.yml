@@ -1,0 +1,77 @@
+name: Daily Analytical Note
+
+# یادداشت روزانه — یک مقاله تحلیلی دوزبانه در روز
+#
+# Every day at 05:00 UTC (08:30 Asia/Tehran) this workflow:
+#   1. Reviews the day's output of authoritative publishers
+#      (McKinsey, Kantar, Interbrand, Brand Finance, Forbes, ...)
+#   2. Uses GitHub Models (free, openai/gpt-4o-mini) to write ONE original
+#      bilingual analytical note — founder perspective, not translation
+#   3. Commits apps/web/content/notes/daily/<date>.json
+#   4. Calls the ArvanCloud deploy pipeline so the note goes live immediately
+#
+# AI costs nothing: GitHub Models is included with the repository's own
+# GITHUB_TOKEN — no external API key or payment needed.
+
+on:
+  schedule:
+    - cron: "0 5 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Re-publish even if today's note already exists"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-note
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: Analyze reference reports → publish daily note
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Generate daily note (GitHub Models — free)
+        env:
+          OPENAI_API_KEY: ${{ secrets.GITHUB_TOKEN }}
+          OPENAI_BASE_URL: https://models.github.ai/inference
+          NOTE_MODEL: openai/gpt-4o-mini
+          FORCE: ${{ inputs.force == true && '1' || '0' }}
+        run: node automation/daily-note/fetch-note.mjs
+
+      - name: Commit and push
+        run: |
+          today=$(date -u +%F)
+          noteFile="apps/web/content/notes/daily/$today.json"
+          if [ ! -f "$noteFile" ]; then
+            echo "No note file produced today; nothing to commit."
+            exit 0
+          fi
+          git config user.name "amirmotefaker-bot"
+          git config user.email "bot@amirmotefaker.ir"
+          git pull --rebase origin main
+          git add "$noteFile" automation/daily-note/state/published.json
+          git commit -m "note(daily): analytical note from reference reports for $today [auto]"
+          git push
+
+  deploy:
+    name: Deploy site to ArvanCloud
+    needs: publish
+    if: always() && needs.publish.result == 'success'
+    uses: ./.github/workflows/deploy-arvan.yml
+    secrets: inherit
