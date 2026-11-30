@@ -1,5 +1,7 @@
 import type { MetadataRoute } from "next";
 
+export const dynamic = "force-static";
+
 const base = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
 const disallow = ["/api/", "/fa/login", "/en/login", "/fa/sign-in", "/en/sign-in", "/fa/sign-up", "/en/sign-up"];
 

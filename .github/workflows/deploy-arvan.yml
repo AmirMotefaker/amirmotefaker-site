@@ -1,0 +1,89 @@
+name: Deploy to ArvanCloud
+
+# Builds the site as a fully static export and uploads it to the
+# amirmotefaker-site bucket on ArvanCloud Object Storage (ir-thr-at1),
+# which serves amirmotefaker.ir through the ArvanCloud CDN.
+#
+# Triggers:
+#   - every push to main that touches the web app or automation
+#   - manual dispatch
+#   - workflow_call from daily-news / daily-note pipelines
+#
+# Required repository secrets:
+#   ARVAN_S3_ACCESS_KEY / ARVAN_S3_SECRET_KEY  — Arvan Object Storage S3 keys
+#   (پنل آروان → فضای ابری → کلیدهای S3)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "apps/web/**"
+      - "automation/**"
+      - ".github/workflows/deploy-arvan.yml"
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-arvan
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Build static export → upload to Arvan S3
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: apps/web/package-lock.json
+
+      - name: Install dependencies
+        working-directory: apps/web
+        run: npm ci
+
+      - name: Build static export
+        working-directory: apps/web
+        run: npm run build:static
+
+      - name: Check S3 credentials
+        id: creds
+        env:
+          HAS_KEY: ${{ secrets.ARVAN_S3_ACCESS_KEY }}
+        run: |
+          if [ -z "$HAS_KEY" ]; then
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::ARVAN_S3_ACCESS_KEY / ARVAN_S3_SECRET_KEY secrets are not set — upload skipped. Add them from Arvan panel → فضای ابری (Object Storage) → کلیدهای S3."
+          else
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Sync out/ → Arvan Object Storage (amirmotefaker-site)
+        if: steps.creds.outputs.present == 'true'
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.ARVAN_S3_ACCESS_KEY }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.ARVAN_S3_SECRET_KEY }}
+        run: |
+          aws s3 sync "apps/web/out/" "s3://amirmotefaker-site/" \
+            --endpoint-url "https://s3.ir-thr-at1.arvanstorage.ir" \
+            --delete \
+            --exact-timestamps \
+            --no-progress
+
+      - name: Verify deployment
+        if: steps.creds.outputs.present == 'true'
+        run: |
+          sleep 20
+          for path in "" "fa/" "en/" "fa/notes/" "fa/contact/" "sitemap.xml"; do
+            url="https://www.amirmotefaker.ir/$path"
+            code=$(curl -s -o /dev/null -w "%{http_code}" -A "amir-deploy-check" "$url")
+            echo "$url → $code"
+          done

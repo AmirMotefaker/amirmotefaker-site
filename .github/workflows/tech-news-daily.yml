@@ -4,7 +4,9 @@ name: Daily Tech News
 # Runs at 05:30 UTC = 09:00 Asia/Tehran, every day.
 # 1. automation/tech-news/Update-TopTechNews.ps1 gathers the top 5 tech/AI
 #    stories from trusted feeds and writes apps/web/content/news/daily/<date>.json
-# 2. The commit triggers the existing deploy pipeline (OpenNext → Cloudflare).
+# 2. Each story gets a FULL bilingual analytical editorial rewrite via
+#    GitHub Models (free tier, no API key needed) — detailed, founder-perspective.
+# 3. The ArvanCloud deploy pipeline makes everything live within minutes.
 
 on:
   schedule:
@@ -39,12 +41,12 @@ jobs:
       - name: Update daily news
         shell: pwsh
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL }}
-          NEWS_MODEL: ${{ secrets.NEWS_MODEL }}
+          OPENAI_API_KEY: ${{ secrets.GITHUB_TOKEN }}
+          OPENAI_BASE_URL: https://models.github.ai/inference
+          NEWS_MODEL: openai/gpt-4o-mini
         run: |
           $model = if ($env:NEWS_MODEL) { $env:NEWS_MODEL } else { "gpt-4o-mini" }
-          $baseUrl = if ($env:OPENAI_BASE_URL) { $env:OPENAI_BASE_URL } else { "https://api.openai.com/v1" }
+          $baseUrl = if ($env:OPENAI_BASE_URL) { $env:OPENAI_BASE_URL } else { "https://models.github.ai/inference" }
           $force = if ('${{ inputs.force }}' -eq 'true') { $true } else { $false }
           $push = $false # commit manually below so we control the message + pull first
 
@@ -71,31 +73,8 @@ jobs:
           git push
 
   deploy:
-    name: Deploy site to Cloudflare Workers
+    name: Deploy site to ArvanCloud
     needs: publish
     if: always() && needs.publish.result == 'success'
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-        with:
-          ref: main
-
-      - name: Setup Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-          cache-dependency-path: apps/web/package-lock.json
-
-      - name: Install dependencies
-        working-directory: apps/web
-        run: npm ci
-
-      - name: Build and deploy
-        working-directory: apps/web
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY: pk_test_ZXhhbXBsZS5jbGVyay5hY2NvdW50cy5kZXYk
-        run: npm run deploy
+    uses: ./.github/workflows/deploy-arvan.yml
+    secrets: inherit

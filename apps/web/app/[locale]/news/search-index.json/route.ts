@@ -7,6 +7,11 @@ import { getNewsIndex } from "@/lib/news";
  */
 export const dynamic = "force-static";
 
+export function generateStaticParams() {
+  // Static export: prerender the index for both locales.
+  return [{ locale: "fa" }, { locale: "en" }];
+}
+
 export async function GET() {
   const body = JSON.stringify(
     getNewsIndex().map((post) => ({

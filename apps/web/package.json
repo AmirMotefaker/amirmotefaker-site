@@ -14,7 +14,8 @@
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "deploy": "opennextjs-cloudflare build && node scripts/decode-cache-names.mjs && opennextjs-cloudflare deploy",
     "upload": "opennextjs-cloudflare build && opennextjs-cloudflare upload",
-    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts"
+    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts",
+    "build:static": "node scripts/build-news.mjs && NEXT_BUILD_MODE=export node scripts/verify-news-routes.mjs && NEXT_BUILD_MODE=export next build"
   },
   "dependencies": {
     "@clerk/localizations": "^4.15.8",
