@@ -51,6 +51,8 @@ jobs:
           $model = if ($env:NEWS_MODEL) { $env:NEWS_MODEL } else { "gpt-4o-mini" }
           $baseUrl = if ($env:OPENAI_BASE_URL) { $env:OPENAI_BASE_URL } else { "https://models.github.ai/inference" }
           $force = if ('${{ inputs.force }}' -eq 'true') { $true } else { $false }
+          # Push-triggered verification runs always re-publish.
+          if ('${{ github.event_name }}' -eq 'push') { $force = $true }
           $push = $false # commit manually below so we control the message + pull first
 
           ./automation/tech-news/Update-TopTechNews.ps1 -Count 5 -Model $model -OpenAiBaseUrl $baseUrl -Force:$force
