@@ -11,6 +11,9 @@ name: Daily Tech News
 on:
   schedule:
     - cron: "30 5 * * *"
+  push:
+    branches: [main]
+    paths: [".ci-trigger-news"]
   workflow_dispatch:
     inputs:
       force:
