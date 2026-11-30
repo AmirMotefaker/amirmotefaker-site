@@ -1,7 +1,8 @@
 import Link from "next/link";
 import type { Locale } from "@/content/founder-site";
 import { noteCategoryLabels, publishedNotes } from "@/content/notes";
-import { localeDigits } from "@/lib/locale-format";
+import { getDailyNotes } from "@/lib/daily-notes";
+import { formatSiteDate, localeDigits } from "@/lib/locale-format";
 import styles from "./KnowledgePage.module.css";
 
 const noteTypes = {
@@ -21,17 +22,46 @@ const noteTypes = {
 
 export default function NotesPageV1({ locale }: { locale: Locale }) {
   const fa = locale === "fa";
+  const dailyNotes = getDailyNotes();
   return (
     <main className={styles.page}>
       <section className={styles.hero}>
         <div className="wrap">
           <span className={styles.eyebrow}>{fa ? "یادداشت‌ها" : "NOTES"}</span>
           <h1>{fa ? "تصمیم‌ها، آزمایش‌ها و چیزهایی که در مسیر ساختن یاد می‌گیرم." : "Decisions, experiments and lessons from building."}</h1>
-          <p className={styles.lead}>{fa ? "این بخش محل انتشار تجربه دست‌اول از ساخت محصول، هوش مصنوعی، بازار و تصمیم‌هایی است که پشت پروژه‌ها قرار دارند. هدف آن ثبت دانشی است که از ساختن به‌دست می‌آید، نه بازنشر خبرهای عمومی." : "Notes captures first-hand product decisions, AI fieldwork, market observations and lessons behind the portfolio. It is not a generic technology news feed; its job is to document knowledge earned through building."}</p>
+          <p className={styles.lead}>{fa ? "این بخش دو لایه دارد: یادداشت‌های روزانه تحلیلی که هر روز از گزارش‌های مرجع جهانی کسب‌وکار، بازاریابی و کارآفرینی بازخوانی و تحلیل می‌شوند، و یادداشت‌های دست‌اول از تجربه ساخت محصول. هدف هر دو، ثبت دانشی است که از ساختن و تحلیل به‌دست می‌آید." : "This section has two layers: daily analytical notes re-read from the world's reference business, marketing and entrepreneurship reports, and first-hand notes from building products. Both exist to document knowledge earned through building and analysis."}</p>
           <div className={styles.actions}>
             <Link href={`/${locale}/thesis`} className="btn btn-primary">{fa ? "نگاه من به ساخت محصول" : "Read the thesis"}</Link>
             <Link href={`/${locale}/products`} className="btn btn-ghost">{fa ? "مشاهده محصولات" : "Explore products"}</Link>
           </div>
+        </div>
+      </section>
+
+      <section className={styles.section}>
+        <div className="wrap">
+          <div className={styles.sectionIntro}>
+            <h2>{fa ? "یادداشت‌های روزانه تحلیلی" : "Daily analytical notes"}</h2>
+            <p>{fa ? "هر روز یک گزارش برتر از منابع مرجع مانند McKinsey، Kantar، Interbrand، Brand Finance و Forbes بررسی، تحلیل و به‌صورت یک یادداشت حرفه‌ای دوزبانه منتشر می‌شود؛ با تحلیل مستقل تحریریه، نه ترجمه." : "Every day, one top report from reference sources such as McKinsey, Kantar, Interbrand, Brand Finance and Forbes is reviewed and analyzed, then published as a professional bilingual note — independent editorial analysis, not translation."}</p>
+          </div>
+          {dailyNotes.length > 0 ? (
+            <div className={styles.grid}>
+              {dailyNotes.slice(0, 12).map((note) => (
+                <Link href={`/${locale}/notes/${note.slug}`} className={styles.card} key={note.slug} style={{ display: "block" }}>
+                  <span className={styles.cardIndex}>{fa ? formatSiteDate(note.publishedAt, locale) : note.date}</span>
+                  <h3>{fa ? note.titleFa : note.titleEn}</h3>
+                  <p>{fa ? note.excerptFa : note.excerptEn}</p>
+                  <em style={{ fontStyle: "normal", fontSize: 12, fontFamily: "var(--font-mono)", color: "var(--purple)", display: "inline-block", marginTop: 12 }}>
+                    {note.sourcePublisher}
+                  </em>
+                </Link>
+              ))}
+            </div>
+          ) : (
+            <div className={styles.cta}>
+              <h2>{fa ? "اولین یادداشت روزانه به‌زودی منتشر می‌شود." : "The first daily note is coming soon."}</h2>
+              <p>{fa ? "خط تولید یادداشت روزانه آماده است و هر روز یک گزارش مرجع را تحلیل می‌کند." : "The daily note pipeline is ready and analyzes one reference report every day."}</p>
+            </div>
+          )}
         </div>
       </section>
 
@@ -73,19 +103,6 @@ export default function NotesPageV1({ locale }: { locale: Locale }) {
               <p>{fa ? "این وضعیت عمداً خالی است؛ صفحه با مقاله ساختگی، بازنویسی خبر یا محتوای پرکننده پر نمی‌شود." : "This state is intentionally empty. The page will not be filled with fabricated articles, rewritten news or placeholder content."}</p>
             </div>
           )}
-        </div>
-      </section>
-
-      <section className={styles.section}>
-        <div className="wrap">
-          <div className={styles.sectionIntro}>
-            <h2>{fa ? "آرشیو قدیمی خبرها چه می‌شود؟" : "What happens to the legacy news archive?"}</h2>
-            <p>{fa ? "محتوای قدیمی برای حفظ سابقه و ارزش جست‌وجو باقی می‌ماند، اما از نظر تحریریه با یادداشت‌های جدید یکی نیست. خبرهای قدیمی آرشیو هستند و یادداشت‌ها محتوای دست‌اول جدیدند." : "Legacy content remains available for historical and search continuity, but it is editorially distinct from Notes. Old technology posts are an archive; Notes is the new first-hand publishing layer."}</p>
-          </div>
-          <div className={styles.cta}>
-            <h2>{fa ? "یادداشت‌ها باید با تجربه واقعی رشد کنند." : "Notes should grow from real operating experience."}</h2>
-            <p>{fa ? "هر مطلب جدید باید زاویه دست‌اول، مالک محتوا، تاریخ، ارتباط با محصول یا دیدگاه و منبع برای واقعیت‌های بیرونی داشته باشد." : "Every new note needs a first-hand angle, content owner, date, product or thesis relationship, and sources for external facts."}</p>
-          </div>
         </div>
       </section>
     </main>

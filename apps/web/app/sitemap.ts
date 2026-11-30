@@ -1,6 +1,9 @@
 import type { MetadataRoute } from "next";
+export const dynamic = "force-static";
+
 import { finalPublicProductPortfolio } from "@/content/final-public-product-portfolio";
 import { getNewsIndex } from "@/lib/news";
+import { getDailyNotes } from "@/lib/daily-notes";
 
 const base = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
 const locales = ["fa", "en"] as const;
@@ -63,6 +66,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // Only page 1 of the archive is canonical for crawlers; deep pages are
     // reachable via on-page pagination and blocked from indexing.
+  }
+
+  for (const note of getDailyNotes()) {
+    const path = `/notes/${note.slug}`;
+    for (const locale of locales) {
+      routes.push({
+        url: `${base}/${locale}${path}`,
+        lastModified: new Date(note.publishedAt),
+        changeFrequency: "monthly",
+        priority: 0.8,
+        alternates: alternates(path),
+      });
+    }
   }
 
   return routes;
