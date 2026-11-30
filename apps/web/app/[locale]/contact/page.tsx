@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import ContactPageV6 from "@/components/founder/ContactPageV6";
+import ContactPageV7 from "@/components/founder/ContactPageV7";
 import type { Locale } from "@/content/founder-site";
 
 const base = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
@@ -38,5 +38,5 @@ export default async function Page({
   const { locale: raw } = await params;
   const locale: Locale = raw === "en" ? "en" : "fa";
 
-  return <ContactPageV6 locale={locale} />;
+  return <ContactPageV7 locale={locale} />;
 }

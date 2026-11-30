@@ -1,0 +1,228 @@
+/* Professional contact page — direct channels, conversation routes,
+   verified social networks with brand logos, product shortcuts. */
+
+.page {
+  position: relative;
+  z-index: 2;
+  padding-bottom: 40px;
+}
+
+/* ---------------- hero ---------------- */
+
+.hero {
+  border-bottom: 1px solid var(--border);
+  background:
+    radial-gradient(70vw 40vh at 85% 0%, rgba(79, 124, 255, 0.13), transparent 65%),
+    radial-gradient(55vw 34vh at 10% 15%, rgba(157, 92, 255, 0.1), transparent 60%),
+    var(--bg);
+  padding: 64px 0 52px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--text-dim);
+  padding: 7px 14px;
+  border: 1px solid var(--border-strong);
+  border-radius: 100px;
+  margin-bottom: 26px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.hero h1 {
+  font-size: clamp(28px, 4.6vw, 44px);
+  font-weight: 800;
+  line-height: 1.4;
+  max-width: 760px;
+  margin-bottom: 18px;
+}
+
+.lead {
+  font-size: 16.5px;
+  line-height: 1.9;
+  color: var(--text-dim);
+  max-width: 680px;
+  margin-bottom: 30px;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 40px;
+}
+
+/* ---------------- direct channels ---------------- */
+
+.channelRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+}
+
+.channel {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px 22px;
+  background: var(--surface);
+  transition: all 0.3s var(--ease);
+}
+
+a.channel:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+  background: var(--surface-2);
+}
+
+.channelLabel {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--text-faint);
+}
+
+.channel strong {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.7;
+  word-break: break-word;
+}
+
+/* ---------------- panels ---------------- */
+
+.panel {
+  margin-top: 56px;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 40px 44px;
+  background: var(--surface);
+}
+
+.sectionEyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  color: var(--purple);
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 14px;
+}
+
+.panel h2 {
+  font-size: clamp(20px, 3vw, 27px);
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.panel > p {
+  color: var(--text-dim);
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 30px;
+  max-width: 640px;
+}
+
+/* ---------------- inquiry grid ---------------- */
+
+.inquiryGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 18px;
+}
+
+.inquiryCard {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.02);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: all 0.3s var(--ease);
+}
+
+.inquiryCard:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-3px);
+}
+
+.inquiryCard span {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--cyan);
+}
+
+.inquiryCard h3 {
+  font-size: 16.5px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.inquiryCard p {
+  font-size: 13.5px;
+  color: var(--text-dim);
+  line-height: 1.85;
+  flex-grow: 1;
+}
+
+.textLink {
+  font-size: 13.5px;
+  color: var(--text);
+  align-self: flex-start;
+  border-bottom: 1px solid var(--border-strong);
+  padding-bottom: 2px;
+  transition: color 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+
+.textLink:hover {
+  color: var(--cyan);
+  border-color: var(--cyan);
+}
+
+/* ---------------- links rows ---------------- */
+
+.networks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.productLink {
+  font-size: 14px;
+  padding: 10px 18px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text-dim);
+  transition: all 0.3s var(--ease);
+}
+
+.productLink:hover {
+  color: var(--text);
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+}
+
+/* ---------------- responsive ---------------- */
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 44px 0 40px;
+  }
+
+  .panel {
+    margin-top: 40px;
+    padding: 28px 22px;
+    border-radius: 18px;
+  }
+}

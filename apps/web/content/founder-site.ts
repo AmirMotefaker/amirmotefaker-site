@@ -15,7 +15,13 @@ export const founder = {
   github: "https://github.com/AmirMotefaker",
   kaggle: "https://www.kaggle.com/amirmotefaker",
   x: "https://x.com/AmirMotefaker",
-  linkedin: "https://linkedin.com/in/amirmotefaker"
+  linkedin: "https://linkedin.com/in/amirmotefaker",
+  instagram: "https://www.instagram.com/amirmotefaker.ir",
+  telegram: "https://t.me/AmirMotefaker",
+  whatsapp: "https://wa.me/989127893644",
+  bale: "https://ble.ir/amir_motefaker",
+  rubika: "https://rubika.ir/@AmirMotefaker",
+  soroush: "https://splus.ir/AmirMotefaker"
 };
 
 export const storyFa = [

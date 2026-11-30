@@ -13,6 +13,18 @@ function resolveLocale(raw: string): Locale {
   notFound();
 }
 
+/**
+ * Both locales are fully prerendered. This covers every static page under
+ * [locale] for the static-export build (ArvanCloud Object Storage hosting);
+ * leaf segments with their own generateStaticParams (news, notes, products)
+ * build on top of it.
+ */
+export function generateStaticParams() {
+  return [{ locale: "fa" }, { locale: "en" }];
+}
+
+export const dynamicParams = false;
+
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale: raw } = await params;
   const locale = resolveLocale(raw);
@@ -78,7 +90,18 @@ export default async function LocaleLayout({ children, params }: { children: Rea
           ? "امیر متفکر، کارآفرین و سازنده مجموعه‌ای از محصولات مستقل فناوری در حوزه‌های هوش مصنوعی، فناوری مالی، آموزش، سلامت، گردشگری، رسانه و زیرساخت دیجیتال است."
           : "Amir Motefaker is an entrepreneur and builder of independent technology products across AI, FinTech, education, health, tourism, media and digital infrastructure.",
         jobTitle: fa ? "کارآفرین و سازنده محصولات فناوری" : "Entrepreneur and Technology Product Builder",
-        sameAs: [founder.github, founder.linkedin, founder.x, founder.kaggle].filter(Boolean),
+        sameAs: [
+          founder.github,
+          founder.linkedin,
+          founder.x,
+          founder.kaggle,
+          founder.instagram,
+          founder.telegram,
+          founder.whatsapp,
+          founder.bale,
+          founder.rubika,
+          founder.soroush,
+        ].filter(Boolean),
         knowsAbout,
         owns: productRefs,
         subjectOf: productRefs,
