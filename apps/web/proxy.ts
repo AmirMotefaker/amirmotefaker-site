@@ -1,6 +1,6 @@
-import { NextResponse } from "next/server";
+import { NextResponse, type NextRequest } from "next/server";
 
-type ProxyArgs = [Request & { nextUrl: URL; clone?: () => Request }, unknown];
+type ProxyArgs = [NextRequest, unknown];
 
 /*
  * Post-Clerk proxy: authentication was intentionally removed from the site

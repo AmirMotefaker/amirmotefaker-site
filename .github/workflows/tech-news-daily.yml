@@ -78,9 +78,9 @@ jobs:
           }
           git config user.name "amirmotefaker-bot"
           git config user.email "bot@amirmotefaker.ir"
-          git pull --rebase origin main
           git add $newsFile "automation/tech-news/state/published.json"
-          git commit -m "news(daily): top 5 technology & AI stories for $today [auto]"
+          git pull --rebase --autostash origin main
+          git commit -m "news(daily): top 5 technology & AI stories for $today [auto]" || echo "nothing to commit"
           git push
 
   deploy:
