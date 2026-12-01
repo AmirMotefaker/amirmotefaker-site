@@ -1,0 +1,73 @@
+name: AI Probe
+
+# One-shot diagnostic: asks the configured OpenAI-compatible provider which
+# models actually exist, then tests a 1-token chat completion against the
+# most promising candidates. Output (model ids only) is printed to the log.
+# Secrets are never echoed — the Authorization header stays masked.
+
+on:
+  push:
+    branches: [main]
+    paths: [".ci-trigger-ai-probe"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ai-probe
+  cancel-in-progress: true
+
+jobs:
+  probe:
+    name: Query provider /models + smoke-test chat
+    runs-on: ubuntu-latest
+    steps:
+      - name: List models
+        env:
+          KEY: ${{ secrets.OPENAI_API_KEY }}
+          BASE: ${{ secrets.OPENAI_BASE_URL }}
+        run: |
+          echo "== GET $BASE/models =="
+          curl -s -m 30 -w "\nHTTP:%{http_code}\n" \
+            -H "Authorization: Bearer $KEY" \
+            -H "User-Agent: ci-probe" \
+            "$BASE/models" -o /tmp/models.json
+          HTTP=$(curl -s -m 30 -o /dev/null -w "%{http_code}" -H "Authorization: Bearer $KEY" "$BASE/models")
+          echo "models endpoint HTTP: $HTTP"
+          if [ "$HTTP" = "200" ]; then
+            echo "== available model ids =="
+            python3 - <<'EOF'
+            import json
+            d = json.load(open('/tmp/models.json'))
+            ids = sorted(m.get('id','') for m in d.get('data', []))
+            print("\n".join(ids) if ids else "(empty list)")
+            open('/tmp/ids.txt','w').write("\n".join(ids))
+            EOF
+          else
+            cat /tmp/models.json | head -c 500
+          fi
+
+      - name: Smoke-test chat completions
+        env:
+          KEY: ${{ secrets.OPENAI_API_KEY }}
+          BASE: ${{ secrets.OPENAI_BASE_URL }}
+        run: |
+          CANDIDATES="${NEWS_MODEL} ${NOTE_MODEL} llama-3.3-70b-versatile llama-3.1-8b-instant openai/gpt-oss-120b openai/gpt-oss-20b moonshotai/kimi-k2-instruct qwen/qwen3-32b gemma2-9b-it"
+          for M in $CANDIDATES; do
+            [ -z "$M" ] && continue
+            CODE=$(curl -s -m 60 -o /tmp/resp.json -w "%{http_code}" \
+              -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+              -H "User-Agent: ci-probe" \
+              "$BASE/chat/completions" \
+              -d "{\"model\":\"$M\",\"messages\":[{\"role\":\"user\",\"content\":\"say OK\"}],\"max_tokens\":5}")
+            OK=$(python3 -c "
+import json
+try:
+    d=json.load(open('/tmp/resp.json'))
+    c=d.get('choices',[{}])[0].get('message',{}).get('content','')
+    print('yes:'+c.strip()[:20]) if c else print('no-shape')
+except Exception: print('no-json')" 2>/dev/null)
+            echo "MODEL $M → HTTP $CODE → works: $OK"
+            rm -f /tmp/resp.json
+          done
