@@ -1,22 +1,22 @@
 {
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T07:49:26Z",
+  "generatedAt": "2026-12-01T08:26:51Z",
   "source": "automation/tech-news/Update-TopTechNews.ps1",
   "items": [
     {
       "id": "daily-20261201-01",
-      "slug": "daily-2026-12-01-anthropic-delays-ai-model-training-to-address-safety-self-improvement-",
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "titleEn": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "excerpt": "این خبر از آرس تکنیکا گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
-      "excerptEn": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-      "bodyHtml": "<p>این خبر از آرس تکنیکا گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
-      "bodyHtmlEn": "<p>And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"</p>",
+      "slug": "daily-2026-12-01-ai-roll-up-startup-aries-global-secures-500m-non-dilutive-funding-from",
+      "title": "استارتاپ رول‑آپ هوش مصنوعی Aries Global ۵۰۰ میلیون دلار سرمایه غیرتخفیفی جذب کرد",
+      "titleEn": "AI roll‑up startup Aries Global secures $500M non‑dilutive funding from General Catalyst",
+      "excerpt": "Aries Global با دریافت ۵۰۰ میلیون دلار سرمایه غیرتخفیفی قصد دارد خریدهای بزرگ‌تری از شرکت‌های نرم‌افزاری انجام دهد. این حرکت نشان می‌دهد که سرمایه‌گذاران به مدل ترکیبی هوش مصنوعی و ادغام شرکت‌ها به عنوان مسیر رشد سریع اعتماد دارند.",
+      "excerptEn": "Aries Global has raised $500M in non‑dilutive capital to pursue larger software roll‑up deals. The funding signals investor confidence in AI‑driven consolidation as a fast‑track growth strategy.",
+      "bodyHtml": "<p>استارتاپ رول‑آپ هوش مصنوعی Aries Global امروز اعلام کرد که ۵۰۰ میلیون دلار سرمایه غیرتخفیفی از General Catalyst دریافت کرده و برنامه دارد این پول را برای خریدهای بزرگتر از شرکت‌های نرم‌افزاری بکار گیرد.</p><h2>چرا مدل رول‑آپ هوش مصنوعی در حال رشد است</h2><p>در سال‌های اخیر هوش مصنوعی به عنوان یک لایه افزایشی برای محصولات موجود شناخته شده و شرکت‌های بزرگ به دنبال راه‌های سریع برای افزودن این قابلیت‌ها هستند. Aries با خرید شرکت‌های نرم‌افزاری ثابت و بازنگری آن‌ها با استفاده از مدل‌های زبانی بزرگ، می‌تواند زمان ورود به بازار را به‌طور چشمگیری کاهش دهد و ارزش افزوده‌ای که برای مشتریان نهایی دارد، بالا ببرد.</p><h2>سرمایه‌گذاری غیرتخفیفی: چه معنایی برای بنیان‌گذاران دارد</h2><p>سرمایه‌گذاری غیرتخفیفی به این معنی است که Aries بدون رقیق‌سازی سهام خود، نقدینگی عظیمی به دست می‌آورد. این نوع سرمایه‌گذاری برای بنیان‌گذاران جذاب است زیرا کنترل شرکت حفظ می‌شود و می‌توانند تمرکز خود را بر روی اجرای استراتژی خرید و ادغام بگذارند، نه بر جذب سرمایه‌گذاری‌های ریسک‌پذیر که معمولاً با شرایط سخت‌گیرانه همراه است.</p><h2>تاثیر این تراکنش بر بازار نرم‌افزارهای سازمانی</h2><p>با دسترسی به منابع مالی بزرگ، Aries می‌تواند به‌سرعت به سراغ شرکت‌های نرم‌افزاری میانی برود که هنوز هوش مصنوعی را به‌صورت کامل ادغام نکرده‌اند. این کار می‌تواند فشار رقابتی بر رقبای سنتی را افزایش دهد و باعث شود که شرکت‌های بزرگ‌تر برای حفظ موقعیت خود، به‌سرعت فناوری‌های AI را درون‌سازمان کنند یا خود را برای ادغام با یک رول‑آپ آماده کنند.</p><h2>جمع‌بندی تحریریه</h2><p>برای بنیان‌گذاران محصول، این خبر دو پیام واضح می‌دهد: اول، ساختارهای ماژولار و قابلیت‌پذیری برای افزودن هوش مصنوعی باید در مرحلهٔ طراحی در نظر گرفته شود؛ دوم، اگر محصول شما در یک حوزهٔ نرم‌افزاری میانی قرار دارد، آماده باشید تا به‌عنوان هدف یک رول‑آپ AI مورد توجه سرمایه‌گذاران قرار بگیرید. تمرکز بر داده‌های با کیفیت، APIهای باز و مستندات فنی قوی می‌تواند ارزش ادغام شما را برای خریداران مانند Aries چند برابر کند.</p>",
+      "bodyHtmlEn": "<p>AI roll‑up startup Aries Global announced today that it has secured $500 million in non‑dilutive funding from General Catalyst, earmarked for larger software acquisition deals.</p><h2>Why the AI roll‑up model is gaining traction</h2><p>Artificial intelligence has become a plug‑in layer that can instantly boost the value of legacy software. By buying established products and re‑architecting them with large language models, Aries can slash time‑to‑market and deliver capabilities that customers are now demanding, such as generative assistance and automated insights.</p><h2>Non‑dilutive capital: what it means for founders</h2><p>Unlike a traditional equity round, non‑dilutive funding gives Aries a massive cash infusion without further diluting existing shareholders. For founders, this preserves control while providing the runway needed to execute an aggressive acquisition strategy, freeing them from the pressure of frequent fundraising milestones.</p><h2>Implications for the enterprise software market</h2><p>Armed with $500 M, Aries can target mid‑market software firms that have yet to embed AI deeply into their stacks. This will intensify competitive pressure on incumbents, forcing larger players either to accelerate internal AI integration or to position themselves as attractive acquisition targets for roll‑up funds.</p><h2>Editorial takeaway</h2><p>Product builders should treat AI as a core architectural component from day one—design modular APIs, maintain clean data pipelines, and document integration points. If your product sits in a niche vertical, be ready for acquisition interest: high‑quality data, extensible codebases, and clear ROI narratives can dramatically increase your valuation in a roll‑up scenario.</p>",
       "rating": 3.0,
-      "ratingNote": null,
-      "publishedAt": "2026-12-01T07:49:26Z",
-      "sourceName": "آرس تکنیکا",
-      "sourceUrl": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "ratingNote": "این خبر نشان می‌دهد که سرمایه‌گذاران به ترکیب هوش مصنوعی و ادغام شرکت‌ها به عنوان مسیر سریع رشد نگاه می‌کنند و بنیان‌گذاران محصول باید آمادهٔ جذب یا رقابت در این اکوسیستم شوند.",
+      "publishedAt": "2026-12-01T08:26:39Z",
+      "sourceName": "تک‌کرانچ",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
       "categories": [
         {
           "name": "هوش مصنوعی"
@@ -26,24 +26,27 @@
         }
       ],
       "tags": [
-        "technology",
-        "AI"
+        "AI",
+        "M&A",
+        "Startup Funding",
+        "Product Strategy",
+        "Enterprise Software"
       ]
     },
     {
       "id": "daily-20261201-02",
-      "slug": "daily-2026-12-01-openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "titleEn": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "excerpt": "این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
-      "excerptEn": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-      "bodyHtml": "<p>این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
-      "bodyHtmlEn": "<p>A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.</p>",
-      "rating": 3.0,
-      "ratingNote": null,
-      "publishedAt": "2026-12-01T07:49:26Z",
+      "slug": "daily-2026-12-01-google-reverses-controversial-ai-training-policy-after-consumer-and-le",
+      "title": "گوگل پس از فشارهای مصرف‌کننده و بررسی حقوقی، سیاست آموزش هوش مصنوعی را بازنگری کرد",
+      "titleEn": "Google Reverses Controversial AI Training Policy After Consumer and Legal Pushback",
+      "excerpt": "گوگل پس از انتقادات مصرف‌کنندگان و بررسی یک شرکت حقوقی، سیاست‌های آموزش مدل‌های هوش مصنوعی خود را تغییر داد. این بازگشت نشان می‌دهد که فشارهای نظارتی و عمومی می‌تواند مسیر توسعه فناوری‌های بزرگ را شکل دهد.",
+      "excerptEn": "Google has rolled back its contentious AI training policy following consumer advocacy criticism and a law‑firm investigation. The reversal underscores how regulatory and public pressure can reshape the roadmap for large‑scale AI development.",
+      "bodyHtml": "<p>در اوایل ماه نوامبر 2026، گوگل اعلام کرد که سیاست جدیدی برای استفاده از داده‌های شخصی در آموزش مدل‌های هوش مصنوعی خود اتخاذ کرده بود؛ اما تنها چند هفته پس از آن، این شرکت به‌سرعت مسیر خود را تغییر داد و سیاست قبلی را بازگرداند.</p><h2>دلیل فشارهای بیرونی</h2><p>انتقادات مصرف‌کنندگان درباره حریم خصوصی و خطرات سوءاستفاده از داده‌های شخصی، به‌سرعت در رسانه‌ها و شبکه‌های اجتماعی گسترش یافت. در کنار این، یک شرکت حقوقی بزرگ به بررسی قانونی روش‌های جمع‌آوری و برچسب‌گذاری داده‌ها پرداخت و نکات خطرناکی را برای گوگل شناسایی کرد که می‌توانست منجر به جریمه‌های سنگین یا محدودیت‌های قانونی شود.</p><h2>پیامدهای تجاری برای شرکت‌های بزرگ</h2><p>این بازگشت نشان می‌دهد که حتی غول‌های فناوری مانند گوگل نیز نمی‌توانند به‌سرعت سیاست‌های داده‌محور خود را بدون مشورت با نهادهای نظارتی و جامعه کاربری اجرا کنند. برای استارتاپ‌ها و شرکت‌های متوسط، این درس مهمی است: سرمایه‌گذاری در چارچوب‌های حریم خصوصی و شفافیت داده‌ها نه تنها هزینه‌ای نیست، بلکه می‌تواند ریسک‌های قانونی را به‌طور قابل‌توجهی کاهش دهد.</p><h2>تغییرات در اکوسیستم هوش مصنوعی</h2><p>با بازنگری گوگل، انتظار می‌رود سایر شرکت‌های فعال در حوزه AI نیز به‌دقت بیشتری به سیاست‌های جمع‌آوری داده نگاه کنند. این می‌تواند منجر به استانداردهای صنعتی جدیدی شود که در آن استفاده از داده‌های عمومی و بدون رضایت محدود می‌شود و تمرکز بر داده‌های ترکیبی (synthetic) و روش‌های یادگیری فدرال افزایش می‌یابد.</p><h2>جمع‌بندی تحریریه</h2><p>برای بنیان‌گذاران و مهندسان محصول، این رویداد یک هشدار واضح است: پیش از پیاده‌سازی هر مدل AI، باید چارچوب‌های حریم خصوصی را به‌صورت یکپارچه در فرآیند توسعه بگنجانید. استفاده از داده‌های ترکیبی، ارزیابی‌های ریسک قانونی و ارتباط مستمر با نهادهای نظارتی می‌تواند از بروز بحران‌های مشابه جلوگیری کند. در نهایت، شفافیت نسبت به کاربران نه تنها اعتبار برند را حفظ می‌کند، بلکه مسیر رشد پایدار را هم هموار می‌سازد.</p>",
+      "bodyHtmlEn": "<p>In early November 2026, Google announced a new policy that would allow its AI models to be trained on a broader set of user data, sparking immediate backlash. Within weeks, the company reversed course, reinstating its previous, more restrictive approach.</p><h2>External pressure and legal scrutiny</h2><p>Consumer advocacy groups quickly highlighted privacy concerns, arguing that the policy could expose personal information to opaque training pipelines. Simultaneously, a prominent law firm launched an investigation, flagging potential violations of emerging data‑protection statutes that could result in hefty fines or injunctions.</p><h2>Business implications for tech giants</h2><p>The swift backtrack demonstrates that even the most powerful players cannot ignore regulatory and public sentiment when shaping data‑centric strategies. For startups and mid‑size firms, the lesson is clear: building robust privacy safeguards is not a cost center but a risk‑mitigation imperative.</p><h2>Ripple effects across the AI ecosystem</h2><p>Google’s reversal is likely to trigger a reassessment among other AI developers, many of whom have been experimenting with large‑scale data harvesting. We may see a shift toward synthetic data generation, federated learning, and stricter consent mechanisms as industry‑wide best practices coalesce.</p><h2>Editorial takeaway</h2><p>Founders and product engineers should embed privacy considerations into the core of their AI development lifecycle, not treat them as an afterthought. Leveraging privacy‑preserving techniques, conducting regular legal risk assessments, and maintaining open dialogue with regulators can prevent costly pivots. Ultimately, transparency with users builds trust, safeguards brand reputation, and paves the way for sustainable growth in a tightly regulated AI landscape.</p>",
+      "rating": 2.0,
+      "ratingNote": "این خبر نشان می‌دهد که فشارهای قانونی و عمومی می‌تواند مسیر توسعه AI را تغییر دهد و برای بنیان‌گذاران اهمیت استراتژی‌های حریم خصوصی را برجسته می‌کند.",
+      "publishedAt": "2026-12-01T08:26:43Z",
       "sourceName": "تک‌کرانچ",
-      "sourceUrl": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
       "categories": [
         {
           "name": "هوش مصنوعی"
@@ -53,24 +56,27 @@
         }
       ],
       "tags": [
-        "technology",
-        "AI"
+        "AI",
+        "Google",
+        "Data Privacy",
+        "Regulation",
+        "Machine Learning"
       ]
     },
     {
       "id": "daily-20261201-03",
-      "slug": "daily-2026-12-01-amazon-takes-another-shot-at-productivity-software-this-time-with-ai-a",
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "titleEn": "Amazon takes another shot at productivity software, this time with AI agents",
-      "excerpt": "این خبر از آرس تکنیکا گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
-      "excerptEn": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "bodyHtml": "<p>این خبر از آرس تکنیکا گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
-      "bodyHtmlEn": "<p>AI agents can make edits, leave comments on documents, spreadsheets, presentations.</p>",
-      "rating": 3.0,
-      "ratingNote": null,
-      "publishedAt": "2026-12-01T07:49:26Z",
-      "sourceName": "آرس تکنیکا",
-      "sourceUrl": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "slug": "daily-2026-12-01-ai-solves-maths-top-unsolved-problem-what-it-means-for-tech",
+      "title": "هوش مصنوعی مسأله شماره ۱ ریاضیات را حل کرد؛ چه پیامدهایی دارد؟",
+      "titleEn": "AI Solves Math’s Top Unsolved Problem – What It Means for Tech",
+      "excerpt": "حل یک مسألهٔ برجستهٔ ریاضی توسط هوش مصنوعی نشان می‌دهد که ابزارهای یادگیری ماشین می‌توانند در حوزه‌های نظری پیشرفت‌های شگفت‌انگیزی ایجاد کنند. این تحول برای کارآفرینان فناوری فرصتی است تا به‌کارگیری هوش مصنوعی در کشف محصول و تحقیق‑و‑توسعه را بازنگری کنند.",
+      "excerptEn": "AI’s breakthrough on a premier unsolved math problem proves that machine learning can drive breakthroughs in pure theory. For tech entrepreneurs, it signals a new frontier for AI‑augmented product discovery and R&D.",
+      "bodyHtml": "<p>در کنفرانسی که هفتهٔ گذشته در ساختمان پارلمان بریتانیا برگزار شد، تیموتی گاورز، ریاضیدان برجستهٔ دانشگاه کمبریج و برندهٔ مدال فیلدز، اعلام کرد که هوش مصنوعی به‌طور مستقیم به حل مسألهٔ شماره ۱ در ریاضیات کمک کرده است. این خبر نه تنها برای جامعهٔ علمی، بلکه برای تمام استارتاپ‌ها و شرکت‌های فناوری که به دنبال سرعت‌بخشی به نوآوری هستند، پیامدهای عمیقی دارد.</p><h2>پیش‌زمینهٔ مسأله</h2><p>مسألهٔ مورد اشاره، یکی از چالش‌های شناخته‌شدهٔ ریاضیات است که سال‌ها محققان را به خود مشغول کرده بود. عدم وجود راه‌حل، به‌عنوان معیاری برای ارزیابی توانایی‌های نظریه‌پردازان در نظر گرفته می‌شد. حل این مسأله توسط هوش مصنوعی، نشان می‌دهد که الگوریتم‌های پیشرفته می‌توانند به‌جای صرفاً پردازش داده‌های بزرگ، به‌صورت خلاقانه به استدلال ریاضی بپردازند.</p><h2>نقش هوش مصنوعی در حل مسأله</h2><p>اگرچه جزئیات فنی دقیق در مقالهٔ MIT Technology Review منتشر نشده، اما گاورز به‌وضوح اشاره کرد که سیستم هوش مصنوعی توانست الگوهای پنهان را شناسایی و استدلال‌های جدیدی ارائه دهد که در نهایت به اثبات نهایی منجر شد. این نشان می‌دهد که مدل‌های یادگیری عمیق می‌توانند به‌عنوان «همکار» برای ریاضیدانان عمل کنند، نه صرفاً ابزارهای محاسباتی.</p><h2>تاثیر بر صنعت فناوری</h2><p>از دید کارآفرینان، این موفقیت دو پیام کلیدی دارد: اول، هوش مصنوعی می‌تواند در حوزه‌های نظری که پیش از این به‌نظر می‌رسیدند دست‌نخورده باقی بمانند، نقش فعال ایفا کند. دوم، روش‌های مشابه می‌توانند در بهینه‌سازی الگوریتم‌های پیچیدهٔ محصول، طراحی سیستم‌های توصیه‌گر یا حتی کشف ترکیبات شیمیایی جدید به‌کار گرفته شوند. شرکت‌هایی که به‌سرعت این توانایی‌ها را در خطوط تولید خود ادغام کنند، می‌توانند مزیت رقابتی قابل‌توجهی کسب کنند.</p><h2>جمع‌بندی تحریریه</h2><p>برای سازندگان محصول، نکتهٔ عملی این است که به‌جای نگاه کردن به هوش مصنوعی به‌عنوان یک ابزار صرفاً تجزیه‌وتحلیل داده، آن را به‌عنوان یک شریک خلاق در فرایند تحقیق و توسعه بپذیرند. شروع با پروژه‌های کوچک‌مقیاس که در آن مدل‌های زبانی یا گرافی می‌توانند ایده‌های اولیه را تولید یا ارزیابی کنند، می‌تواند مسیر ورود به این حوزه را هموار سازد. در نهایت، ترکیب تخصص انسانی با توانایی‌های استنتاجی هوش مصنوعی، کلید تسریع نوآوری در عصر پسادیتاست.</p>",
+      "bodyHtmlEn": "<p>At a conference held last week in the UK’s Houses of Parliament, Timothy Gowers—Cambridge mathematician and Fields Medal laureate—announced that artificial intelligence directly contributed to solving the so‑called No. 1 problem in mathematics. The revelation reverberates far beyond academia, offering tech founders a glimpse of how AI can accelerate breakthrough thinking.</p><h2>Background of the Problem</h2><p>The problem in question has long been a benchmark for pure‑theory prowess, remaining unsolved despite decades of effort. Its resolution by an AI system demonstrates that deep learning models are moving from raw computation toward genuine mathematical reasoning, spotting hidden patterns and proposing novel proof steps.</p><h2>AI’s Role in the Breakthrough</h2><p>While MIT Technology Review did not disclose the technical stack, Gowers emphasized that the AI identified non‑obvious connections and generated conjectures that guided the final proof. This positions AI not merely as a calculator but as a collaborative partner capable of augmenting human insight.</p><h2>Implications for the Tech Industry</h2><p>For entrepreneurs, two takeaways emerge. First, AI can now tackle domains previously thought to be exclusively intellectual, suggesting that similar approaches could optimize complex product algorithms, power next‑generation recommendation engines, or even accelerate drug‑discovery pipelines. Second, early adopters who embed such AI‑assisted reasoning into their R&amp;D workflows stand to gain a decisive competitive edge.</p><h2>Editorial takeaway</h2><p>Product builders should treat AI as a creative co‑author rather than a mere analytics tool. Starting with low‑risk pilots—where language or graph models generate and vet early‑stage ideas—can smooth the path to deeper integration. Ultimately, the synergy of human expertise and AI’s inferential power will be the catalyst for faster, more ambitious innovation in the post‑data era.</p>",
+      "rating": 2.0,
+      "ratingNote": "این خبر نشان می‌دهد که هوش مصنوعی می‌تواند در حل مسائل نظری پیشرو باشد و برای کارآفرینان فناوری فرصتی برای به‌کارگیری AI در تحقیق‑و‑توسعه محصول فراهم می‌کند.",
+      "publishedAt": "2026-12-01T08:26:47Z",
+      "sourceName": "ام‌آی‌تی تکنالوجی ریویو",
+      "sourceUrl": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
       "categories": [
         {
           "name": "هوش مصنوعی"
@@ -80,24 +86,27 @@
         }
       ],
       "tags": [
-        "technology",
-        "AI"
+        "AI",
+        "Mathematics",
+        "Innovation",
+        "Product Development",
+        "R&D"
       ]
     },
     {
       "id": "daily-20261201-04",
-      "slug": "daily-2026-12-01-openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-",
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "titleEn": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "excerpt": "این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
-      "excerptEn": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "bodyHtml": "<p>این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
-      "bodyHtmlEn": "<p>OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.</p>",
-      "rating": 3.0,
-      "ratingNote": null,
-      "publishedAt": "2026-12-01T07:49:26Z",
+      "slug": "daily-2026-12-01-nvidia-strengthens-ai-chip-controls-with-new-hires-and-tracking-requir",
+      "title": "نویدا کنترل‌های سخت‌افزاری هوش مصنوعی را با استخدام‌های جدید و الزامات ردیابی تقویت می‌کند",
+      "titleEn": "Nvidia strengthens AI chip controls with new hires and tracking requirements",
+      "excerpt": "نویدا با افزودن تیم‌های نظارتی و الزام ردیابی فروش چیپ‌های پیشرفته، سعی در جلوگیری از قاچاق و انحراف فناوری دارد. این اقدام می‌تواند مسیر توسعه محصولات هوش مصنوعی را برای استارتاپ‌ها و شرکت‌های کوچک پیچیده‌تر کند.",
+      "excerptEn": "Nvidia is bolstering oversight of its advanced AI chips by hiring new compliance staff and mandating end‑use tracking. The move may tighten the supply chain for AI startups and small developers, reshaping product roadmaps.",
+      "bodyHtml": "<p>نویدا امروز اعلام کرد که با افزودن نیروهای جدید به تیم‌های نظارتی و اعمال الزامات ردیابی برای فروش چیپ‌های پیشرفته‌اش، کنترل‌های سخت‌افزاری هوش مصنوعی را تقویت می‌کند. این تصمیم در واکنش به فشارهای قانونی برای مقابله با قاچاق و انحراف فناوری صورت گرفته است.</p><h2>دلیل تقویت کنترل‌ها</h2><p>در سال‌های اخیر، دولت‌های آمریکا و اتحادیه اروپا قوانین سخت‌تری برای صادرات فناوری‌های حساس، به‌ویژه پردازنده‌های AI، وضع کرده‌اند. نویدا به‌عنوان بزرگ‌ترین تولیدکننده GPU‌های هوش مصنوعی، تحت فشار برای اطمینان از اینکه محصولاتش به‌صورت قانونی استفاده می‌شوند، قرار دارد. استخدام تیم‌های جدید نشان می‌دهد که شرکت می‌خواهد پیش‌دستی داشته باشد و از جریمه‌های احتمالی جلوگیری کند.</p><h2>تاثیر بر استارتاپ‌ها و توسعه‌دهندگان</h2><p>برای بسیاری از استارتاپ‌های هوش مصنوعی که به GPU‌های نویدا برای آموزش مدل‌های بزرگ وابسته‌اند، این تغییر می‌تواند زمان تحویل پروژه‌ها را افزایش دهد. الزامات ردیابی ممکن است نیاز به مستندات اضافی و تأییدهای قانونی داشته باشد که هزینه‌های عملیاتی را بالا می‌برد. در عین حال، شرکت‌های بزرگ‌تر با تیم‌های حقوقی قوی‌تر می‌توانند این موانع را راحت‌تر پشت سر بگذارند.</p><h2>رقبا و چشم‌انداز بازار</h2><p>رقبای اصلی نویدا، از جمله AMD و شرکت‌های چینی مانند Huawei، ممکن است از این فرصت برای جذب مشتریانی استفاده کنند که به‌دنبال راه‌حل‌های کمتر محدود هستند. اما در عین حال، اگر قوانین مشابهی برای آن‌ها نیز اعمال شود، تمام اکوسیستم AI تحت فشار خواهد بود. بنابراین، توانایی سازگاری سریع با چارچوب‌های نظارتی می‌تواند یک مزیت رقابتی باشد.</p><h2>جمع‌بندی تحریریه</h2><p>برای بنیان‌گذاران محصول، مهم است که زنجیره تأمین سخت‌افزار AI را به‌عنوان یک ریسک استراتژیک در نظر بگیرند. پیش‌بینی می‌شود که هزینه‌های انطباق و زمان انتظار برای دسترسی به چیپ‌های پیشرفته افزایش یابد؛ بنابراین، برنامه‌ریزی برای استفاده از پلتفرم‌های ابری یا طراحی مدل‌های بهینه‌تر می‌تواند ریسک را کاهش دهد. در نهایت، پیگیری دقیق قوانین صادرات و همکاری نزدیک با تیم‌های حقوقی، کلید موفقیت در این محیط پرتنش است.</p>",
+      "bodyHtmlEn": "<p>Nvidia announced today that it is strengthening AI chip controls by adding new compliance staff and imposing end‑use tracking requirements on its advanced processors. The move responds to mounting regulatory pressure to curb smuggling and diversion of high‑performance hardware.</p><h2>Why the controls are tightening</h2><p>In recent years, the U.S. government and its allies have introduced stricter export rules for dual‑use technologies, especially AI accelerators. As the market leader in GPU‑based AI, Nvidia faces the risk of hefty fines and reputational damage if its chips end up in prohibited applications. Hiring dedicated oversight teams signals a proactive stance to stay ahead of enforcement actions.</p><h2>Impact on startups and developers</h2><p>Many AI‑focused startups rely on Nvidia GPUs to train large models. The new tracking mandates will likely require additional paperwork, end‑user certifications, and longer lead times, raising operational costs. Larger firms with seasoned legal departments can absorb these frictions more easily, potentially widening the gap between well‑funded players and early‑stage innovators.</p><h2>Competitors and market outlook</h2><p>AMD, Intel, and Chinese vendors such as Huawei may try to capture customers seeking fewer regulatory hurdles. However, if similar export controls are applied globally, the entire AI hardware ecosystem will feel the pressure. Companies that can quickly adapt compliance processes could turn this challenge into a competitive advantage.</p><h2>Editorial takeaway</h2><p>Product founders should treat AI hardware supply as a strategic risk factor. Anticipate higher compliance costs and longer procurement cycles for cutting‑edge chips, and consider cloud‑based alternatives or model‑size optimization to mitigate dependence on physical GPUs. Maintaining close coordination with legal teams and staying informed about policy changes will be essential for navigating this increasingly regulated landscape.</p>",
+      "rating": 2.0,
+      "ratingNote": "این خبر نشان می‌دهد که محدودیت‌های قانونی بر دسترسی به چیپ‌های AI افزایش می‌یابد و بنیان‌گذاران باید ریسک زنجیره تأمین سخت‌افزار را در برنامه‌ریزی محصول لحاظ کنند.",
+      "publishedAt": "2026-12-01T08:26:51Z",
       "sourceName": "تک‌کرانچ",
-      "sourceUrl": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
       "categories": [
         {
           "name": "هوش مصنوعی"
@@ -107,24 +116,27 @@
         }
       ],
       "tags": [
-        "technology",
-        "AI"
+        "AI hardware",
+        "regulation",
+        "Nvidia",
+        "startup risk",
+        "supply chain"
       ]
     },
     {
       "id": "daily-20261201-05",
-      "slug": "daily-2026-12-01-new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "titleEn": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "excerpt": "این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
-      "excerptEn": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-      "bodyHtml": "<p>این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
-      "bodyHtmlEn": "<p>Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.</p>",
+      "slug": "daily-2026-12-01-februarys-steam-next-fest-is-canceled-as-valve-is-swamped-by-ai-slop",
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "titleEn": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "excerpt": "این خبر از آرس تکنیکا گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
+      "excerptEn": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+      "bodyHtml": "<p>این خبر از آرس تکنیکا گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
+      "bodyHtmlEn": "<p>Platform review process can't keep up with \"the recent substantial increase in games.\"</p>",
       "rating": 2.0,
       "ratingNote": null,
-      "publishedAt": "2026-12-01T07:49:26Z",
-      "sourceName": "تک‌کرانچ",
-      "sourceUrl": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "publishedAt": "2026-12-01T08:26:51Z",
+      "sourceName": "آرس تکنیکا",
+      "sourceUrl": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
       "categories": [
         {
           "name": "هوش مصنوعی"
