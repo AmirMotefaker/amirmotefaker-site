@@ -36,8 +36,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - name: Checkout
+      # Always deploy the tip of main. When called from the daily news/note
+      # pipelines the run's own head SHA predates their content commit —
+      # checking out the run SHA deploys yesterday's tree. main is
+      # single-branch and the caller just pushed to it, so this is always
+      # the freshest published content.
+      - name: Checkout (tip of main)
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Setup Node
         uses: actions/setup-node@v4
