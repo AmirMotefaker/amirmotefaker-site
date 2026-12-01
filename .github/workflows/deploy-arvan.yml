@@ -66,6 +66,32 @@ jobs:
             echo "present=true" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Ensure public-read bucket policy
+        if: steps.creds.outputs.present == 'true'
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.ARVAN_S3_ACCESS_KEY }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.ARVAN_S3_SECRET_KEY }}
+        run: |
+          # Objects uploaded by `aws s3 sync` carry owner-private ACLs. The
+          # bucket therefore needs a policy granting s3:GetObject to everyone,
+          # or the CDN origin gets 403s and the whole site goes dark. Applying
+          # it on every deploy makes the pipeline self-healing.
+          cat > /tmp/policy.json <<'POLICY'
+          {
+            "Version": "2012-10-17",
+            "Statement": [{
+              "Sid": "PublicReadGetObject",
+              "Effect": "Allow",
+              "Principal": {"AWS": ["*"]},
+              "Action": ["s3:GetObject"],
+              "Resource": ["arn:aws:s3:::amirmotefaker-site/*"]
+            }]
+          }
+          POLICY
+          aws --endpoint-url "https://s3.ir-thr-at1.arvanstorage.ir" \
+            s3api put-bucket-policy --bucket amirmotefaker-site --policy file:///tmp/policy.json
+          echo "bucket policy ensured (public GetObject)"
+
       - name: Sync out/ → Arvan Object Storage (amirmotefaker-site)
         if: steps.creds.outputs.present == 'true'
         env:
