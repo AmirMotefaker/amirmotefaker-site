@@ -218,6 +218,18 @@ function Escape-Html {
 function Invoke-Editor {
     param($story, [string]$apiKey, [string]$baseUrl, [string]$model)
     # Ask an OpenAI-compatible model for a strict bilingual ANALYTICAL editorial card.
+    # Up to 3 passes: transient provider errors (429/5xx/short JSON) are common on
+    # free tiers, and one failed call should never sink a whole story.
+    for ($pass = 1; $pass -le 3; $pass++) {
+        $result = Invoke-EditorSinglePass -story $story -apiKey $apiKey -baseUrl $baseUrl -model $model
+        if ($null -ne $result) { return $result }
+        if ($pass -lt 3) { Start-Sleep -Seconds (5 * $pass) }
+    }
+    return $null
+}
+
+function Invoke-EditorSinglePass {
+    param($story, [string]$apiKey, [string]$baseUrl, [string]$model)
     $system = @'
 You are the bilingual (Persian/English) technology editor of amirmotefaker.ir — an
 entrepreneur and technology enthusiast writing analytical, founder-perspective pieces.
