@@ -80,10 +80,10 @@ jobs:
           #    files upload (first run uploads everything; later runs are small)
           #  - 40 parallel requests keep the long-RTT link saturated
           #  - adaptive retries survive throttling/500s from the endpoint
-          aws s3 sync "apps/web/out/" "s3://amirmotefaker-site/" \
+          # --max-concurrent-requests is a GLOBAL aws option (before "s3")
+          aws --max-concurrent-requests 40 s3 sync "apps/web/out/" "s3://amirmotefaker-site/" \
             --endpoint-url "https://s3.ir-thr-at1.arvanstorage.ir" \
             --delete \
-            --max-concurrent-requests 40 \
             --no-progress \
             --only-show-errors
           echo "sync complete — $(find apps/web/out -type f | wc -l) source files"
