@@ -1,7 +1,60 @@
-# CHANGELOG — AmirMotefaker.ir (November 27–28, 2026)
+# CHANGELOG — AmirMotefaker.ir (November 27 – December 1, 2026)
 
-Full log of the v14 redesign completion, news pipeline recovery and the
-v15 experience upgrade, executed end-to-end by the site's AI agent.
+Full log of the v14 redesign completion, news pipeline recovery, the
+v15 experience upgrade and the ArvanCloud migration, executed end-to-end
+by the site's AI agent.
+
+## 2026-12-01 — Automation activated: Groq AI editorial + Arvan S3 deploy live
+
+### Secrets configured (repository level)
+- `OPENAI_API_KEY` / `OPENAI_BASE_URL` / `NEWS_MODEL` / `NOTE_MODEL` →
+  **Groq** free tier (`https://api.groq.com/openai/v1`, `llama-3.3-70b-versatile`)
+  powering both daily editors (news + note). OpenRouter is filtered in Iran,
+  GitHub Models retired 2026-07-30 — Groq is the replacement.
+- `ARVAN_S3_ACCESS_KEY` / `ARVAN_S3_SECRET_KEY` → ArvanCloud Object Storage
+  keys (bucket `amirmotefaker-site`, region `ir-thr-at1`), enabling the
+  deploy workflow to sync the static export to production.
+
+### Pipeline changes
+- `daily-note.yml`: added `push` trigger on `.ci-trigger-note` (mirrors the
+  news pipeline's `.ci-trigger-news`) so both editors can be re-run without
+  the Actions dispatch permission.
+- 2026-11-30 items had shipped with the no-key fallback body; with the Groq
+  key in place, 2026-12-01 onward both pipelines publish full bilingual
+  analytical content.
+
+## 2026-11-29/30 — Production migration to ArvanCloud (outage resolved)
+
+### Outage root cause
+- Cloudflare account suspended/deleted (Worker returned NXDOMAIN) and the
+  Render service suspended (HTTP 503, `x-render-routing: suspend`) — the
+  site was fully offline. Code and the 900+ story archive were safe in this
+  repository.
+
+### Migration
+- New deploy pipeline `deploy-arvan.yml`: `npm run build:static` → `aws s3 sync
+  out/ s3://amirmotefaker-site/ --endpoint-url https://s3.ir-thr-at1.arvanstorage.ir`.
+- Bucket `amirmotefaker-site` (Arvan «فضای ابری») serves the site behind the
+  ArvanCloud CDN; custom domain + SSL for `amirmotefaker.ir` configured in
+  the Arvan panel, DNS moved off Render. Site verified live (HTTP 200).
+- `indexnow-notify.yml`: pings IndexNow on every deploy for search re-indexing.
+
+### New automated sections
+- **یادداشت‌ها (Notes)** — `automation/daily-note/fetch-note.mjs` + dedicated
+  article layout (`app/[locale]/notes/[slug]`): daily at 08:30 Tehran it
+  reviews McKinsey, Kantar, Interbrand, Brand Finance, Forbes and other
+  authoritative business/marketing publishers and publishes ONE original
+  bilingual analytical note with its own editorial layout.
+- **News** — `automation/tech-news/Update-TopTechNews.ps1`: daily at 09:00
+  Tehran, top 5 tech/AI stories, each with a 400–600 word founder-perspective
+  analysis, editorial rating and full source attribution.
+
+### Contact & social (commit `265f584`)
+- Contact page v7: intent-based conversation routes (investment, partnership,
+  product, specialist, media), direct channels, response-time expectations.
+- All 10 verified social profiles with official brand logos (Simple Icons
+  glyphs for LinkedIn, Instagram, Telegram, WhatsApp, GitHub, Kaggle, X;
+  brand-colored letter-mark tiles for Bale, Rubika, Soroush Plus).
 
 ## 2026-11-28 — v15: Experience upgrade (fonts, slogan, metrics, ratings)
 
@@ -44,6 +97,7 @@ v15 experience upgrade, executed end-to-end by the site's AI agent.
   - LLM path now requests a Persian `ratingNote` per story.
   - Fallback path derives a rating from the feed-selection score via the new
     `Convert-RatingFromScore` helper — every daily item always ships a rating.
+
 
 ### News — full analytical editorial articles
 - The editor prompt was upgraded from "3–5 short paragraphs" to a
