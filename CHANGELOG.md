@@ -23,6 +23,30 @@ by the site's AI agent.
   key in place, 2026-12-01 onward both pipelines publish full bilingual
   analytical content.
 
+### Deploy pipeline postmortem (all fixed, live-verified)
+1. **Groq model retirement** — `llama-3.3-70b-versatile` (and every other
+   llama/qwen/kimi/gemma id) no longer exists on Groq; API key was valid all
+   along (401 ≠ 404). Probe run listed the live models; `openai/gpt-oss-120b`
+   selected for both editors.
+2. **Stuck sync** — first credentialled deploy hung 40 min: `--exact-timestamps`
+   forces a full 680 MB / 13.6k-file re-upload over the US→Iran link on every
+   deploy. Removed; sync is now size-only (incremental).
+3. **AWS CLI v1 on runners** — `--max-concurrent-requests` is CLI-v2-only;
+   removed after two failed runs.
+4. **Site-wide 403 outage** — `aws s3 sync` uploads objects with owner-private
+   ACLs; the bucket had no policy granting `s3:GetObject`, so the first real
+   sync made every object return 403 (CDN + direct). Fixed by applying a
+   public-read bucket policy, and the deploy now re-applies it on every run
+   (self-healing).
+5. **News story 5 fallback** — Groq free tier returned HTTP 429 on the last
+   of five rapid generations; `Invoke-Editor` now retries 3× with backoff.
+6. **Runner-side note deploy cancelled** — concurrency-group churn between
+   pushes; resolved by the final push-triggered deploy of the full tree.
+
+End state (verified live on 2026-12-01 ~09:30 Tehran): homepage, news list,
+all 5 analytical articles, today's McKinsey analytical note, notes index and
+contact page all HTTP 200 through the ArvanCloud CDN.
+
 ## 2026-11-29/30 — Production migration to ArvanCloud (outage resolved)
 
 ### Outage root cause
