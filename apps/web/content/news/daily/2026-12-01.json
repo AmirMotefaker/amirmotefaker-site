@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T07:49:26Z",
+  "source": "automation/tech-news/Update-TopTechNews.ps1",
+  "items": [
+    {
+      "id": "daily-20261201-01",
+      "slug": "daily-2026-12-01-anthropic-delays-ai-model-training-to-address-safety-self-improvement-",
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "titleEn": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "excerpt": "این خبر از آرس تکنیکا گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
+      "excerptEn": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+      "bodyHtml": "<p>این خبر از آرس تکنیکا گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
+      "bodyHtmlEn": "<p>And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"</p>",
+      "rating": 3.0,
+      "ratingNote": null,
+      "publishedAt": "2026-12-01T07:49:26Z",
+      "sourceName": "آرس تکنیکا",
+      "sourceUrl": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "technology",
+        "AI"
+      ]
+    },
+    {
+      "id": "daily-20261201-02",
+      "slug": "daily-2026-12-01-openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "titleEn": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "excerpt": "این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
+      "excerptEn": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "bodyHtml": "<p>این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
+      "bodyHtmlEn": "<p>A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.</p>",
+      "rating": 3.0,
+      "ratingNote": null,
+      "publishedAt": "2026-12-01T07:49:26Z",
+      "sourceName": "تک‌کرانچ",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "technology",
+        "AI"
+      ]
+    },
+    {
+      "id": "daily-20261201-03",
+      "slug": "daily-2026-12-01-amazon-takes-another-shot-at-productivity-software-this-time-with-ai-a",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "titleEn": "Amazon takes another shot at productivity software, this time with AI agents",
+      "excerpt": "این خبر از آرس تکنیکا گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
+      "excerptEn": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "bodyHtml": "<p>این خبر از آرس تکنیکا گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
+      "bodyHtmlEn": "<p>AI agents can make edits, leave comments on documents, spreadsheets, presentations.</p>",
+      "rating": 3.0,
+      "ratingNote": null,
+      "publishedAt": "2026-12-01T07:49:26Z",
+      "sourceName": "آرس تکنیکا",
+      "sourceUrl": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "technology",
+        "AI"
+      ]
+    },
+    {
+      "id": "daily-20261201-04",
+      "slug": "daily-2026-12-01-openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "titleEn": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "excerpt": "این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
+      "excerptEn": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "bodyHtml": "<p>این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
+      "bodyHtmlEn": "<p>OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.</p>",
+      "rating": 3.0,
+      "ratingNote": null,
+      "publishedAt": "2026-12-01T07:49:26Z",
+      "sourceName": "تک‌کرانچ",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "technology",
+        "AI"
+      ]
+    },
+    {
+      "id": "daily-20261201-05",
+      "slug": "daily-2026-12-01-new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "titleEn": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "excerpt": "این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.",
+      "excerptEn": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "bodyHtml": "<p>این خبر از تک‌کرانچ گردآوری شده و خلاصه سردبیری آن به‌زودی به‌روزرسانی می‌شود.</p>",
+      "bodyHtmlEn": "<p>Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.</p>",
+      "rating": 2.0,
+      "ratingNote": null,
+      "publishedAt": "2026-12-01T07:49:26Z",
+      "sourceName": "تک‌کرانچ",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "technology",
+        "AI"
+      ]
+    }
+  ]
+}
