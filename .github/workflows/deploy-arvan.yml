@@ -34,7 +34,7 @@ jobs:
   deploy:
     name: Build static export → upload to Arvan S3
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -71,12 +71,22 @@ jobs:
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.ARVAN_S3_ACCESS_KEY }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.ARVAN_S3_SECRET_KEY }}
+          AWS_DEFAULT_REGION: ir-thr-at1
+          AWS_MAX_ATTEMPTS: 10
+          AWS_RETRY_MODE: adaptive
         run: |
+          # Notes tuned for the US-runner → Iran-endpoint link:
+          #  - no --exact-timestamps: size-only comparison means only changed
+          #    files upload (first run uploads everything; later runs are small)
+          #  - 40 parallel requests keep the long-RTT link saturated
+          #  - adaptive retries survive throttling/500s from the endpoint
           aws s3 sync "apps/web/out/" "s3://amirmotefaker-site/" \
             --endpoint-url "https://s3.ir-thr-at1.arvanstorage.ir" \
             --delete \
-            --exact-timestamps \
-            --no-progress
+            --max-concurrent-requests 40 \
+            --no-progress \
+            --only-show-errors
+          echo "sync complete — $(find apps/web/out -type f | wc -l) source files"
 
       - name: Verify deployment
         if: steps.creds.outputs.present == 'true'
