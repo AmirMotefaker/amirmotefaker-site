@@ -172,17 +172,24 @@ def check_iran() -> tuple[bool | None, str]:
             rid = json.load(r).get("request_id")
         if not rid:
             return None, "no request_id"
-        time.sleep(25)
-        req = urllib.request.Request(f"{api}/check-result/{rid}", headers=hdrs)
-        with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
-            res = json.load(r)
-        oks = [n for n, v in (res or {}).items()
-               if isinstance(v, list) and len(v) >= 3 and v[0] == 1 and str(v[2]) == "OK"]
-        seen = [n for n in (res or {}) if n.startswith("ir")]
-        if not seen:
-            return None, "iran nodes not available"
+        res = {}
+        for attempt in range(4):  # nodes can be slow: poll up to 4 x 15s
+            time.sleep(15)
+            req = urllib.request.Request(f"{api}/check-result/{rid}", headers=hdrs)
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+                res = json.load(r) or {}
+            answered = [n for n, v in res.items()
+                        if isinstance(v, list) and len(v) >= 3 and v[0] is not None]
+            if len(answered) >= 2:
+                break
+        print(f"    (iran probe {rid}, {len(answered)}/{len(res)} nodes answered after {attempt + 1} polls)")
+        done = {n: v for n, v in res.items()
+                if isinstance(v, list) and len(v) >= 3 and v[0] is not None}
+        if not done:
+            return None, "iran nodes did not answer in time"
+        oks = [n for n, v in done.items() if v[0] == 1 and str(v[2]) == "OK"]
         ok = len(oks) > 0
-        return ok, f"{len(oks)}/{len(seen)} Tehran nodes OK" + ("" if ok else " — blocked/unreachable from IR")
+        return ok, f"{len(oks)}/{len(done)} Iran nodes OK" + ("" if ok else " — blocked/unreachable from IR")
     except Exception as e:
         return None, str(e)[:60]
 
@@ -263,7 +270,7 @@ def main() -> int:
     tls_ok, tls_info = check_tls()
     print(f"  [{'OK ' if tls_ok else 'FAIL'}] tls-cert      {tls_info}")
     redir_ok, redir_info = check_https_redirect()
-    print(f"  [{'OK ' if redir_ok else 'WARN'}] https-redirect{redir_info}")
+    print(f"  [{'OK ' if redir_ok else 'WARN'}] https-redir  {redir_info}")
     enforced = check_pages_https_enforced()
     if enforced is not None:
         print(f"  [{'OK ' if enforced else 'WARN'}] enforce-https flag={'on' if enforced else 'off'} (client-side upgrade active site-wide)")

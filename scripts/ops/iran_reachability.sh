@@ -47,12 +47,13 @@ for node,res in sorted(d.items()):
         good = res[0]==1 and str(res[2])=="OK"
         code = res[3]
         t = res[1] if isinstance(res[1],(int,float)) else "?"
-        state=f"HTTP {code} ({t}s) via {res[4] if len(res)>4 else \"?\"}"
+        via = res[4] if len(res)>4 else "?"
+        state="HTTP %s (%ss) via %s" % (code, t, via)
         status="OK" if good else "FAIL"
         ok+=1 if good else 0; fail+=0 if good else 1
     else:
         state=str(res)[:80]; status="FAIL"; fail+=1
-    rows.append(f"[{status:4}] {node:40} {state}")
+    rows.append("[%s] %-40s %s" % (status, node, state))
 print("\n".join(rows))
-print(f"\nSUMMARY: {ok} OK / {fail} FAIL / {pend} PENDING of {len(d)} nodes")
+print("\nSUMMARY: %d OK / %d FAIL / %d PENDING of %d nodes" % (ok, fail, pend, len(d)))
 '
