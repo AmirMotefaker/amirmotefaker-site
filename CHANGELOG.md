@@ -4,6 +4,37 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade and the ArvanCloud migration, executed end-to-end
 by the site's AI agent.
 
+## 2026-12-02 18:55 Tehran — CRITICAL fix: 925 Persian-slug pages 404'd on GitHub Pages since migration
+
+### Symptom and discovery
+During the full-site verification sweep, every sampled legacy Persian news
+URL (e.g. /fa/news/net-zero-چیست؟) returned 404 while ASCII daily slugs
+worked. All 925 fa/news + 925 en/news sitemap URLs with Persian slugs
+were affected, plus the legacy /pages/ routes.
+
+### Root cause (proven on the live site)
+generateStaticParams emitted encodeURIComponent(slug) values, so the
+static export wrote directories with literal percent-encoded names
+("net-zero-%DA%86%DB%8C-..."). Arvan S3 matched request paths verbatim
+against those object keys — GitHub Pages, however, URL-decodes the
+request path ONCE before the filesystem lookup, so every normal
+(percent-encoded) Persian URL decoded to "net-zero-چیست؟" and found no
+such directory. Proof: the double-encoded URL
+/fa/news/net-zero-%25DA%2586%25DB%258C.../ returned HTTP 200 live.
+
+### Fix (commit bc95ae2)
+- news/[slug] and pages/[slug] now emit RAW decoded NFC slugs in
+  generateStaticParams; pages canonical URLs and listing links use the
+  decoded slug too (consistent with sitemap/feed/search-index/links,
+  which were already decoded).
+- Verified with a full local NEXT_BUILD_MODE=export build:
+  927 decoded UTF-8 directories per locale under out/*/news/, zero
+  percent-named dirs, net-zero-چیست؟/index.html present for fa+en,
+  scripts/verify-news-routes.mjs PASS.
+- Known cosmetic leftover: /fa|en/products/tasvin/ 404s instead of
+  redirecting (Next static export ignores the redirects() config;
+  pre-existing behavior, harmless).
+
 ## 2026-12-02 18:30 Tehran — "site down" diagnosed with Iranian probes; site-ops runbook (Iran reach + DNS hardening + Enforce-HTTPS retest); monitor hardened
 
 Owner report: site not loading again. Full diagnostic + three new ops
