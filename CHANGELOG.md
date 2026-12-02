@@ -80,6 +80,23 @@ four.
 - Verified locally: the script ran end-to-end against the live site
   (13/13 reachable URLs 200, DNS OK, TLS 89 days left, avg 278 ms).
 
+### 5. End-to-end verification (final)
+- Full site sweep: **24/24 core URLs HTTP 200** (homes, about, products,
+  thesis, resume, news, notes, contact, status ×3 URLs, sitemap, robots,
+  feed, manifest) + sampled product pages (restyar, primesys, tasvia,
+  en) + today's news and note detail pages (daily-/note- slug pattern)
+  all 200; sitemap.xml serves 1,896 URLs.
+- Status page verified in a real headless browser: **12/12 live checks
+  green**, monitoring timeline rendering, incidents visible, zero page
+  errors.
+- **http→https upgrade verified in a real browser**: opening
+  `http://amirmotefaker.ir/` lands on `https://amirmotefaker.ir/fa/` —
+  the inline script upgrades the protocol instantly, on every page.
+- First monitoring entry committed (`status/history.json`, result UP,
+  13/13 OK, avg 63 ms) and served via raw.githubusercontent.com with
+  `Access-Control-Allow-Origin: *` — the data pipeline the page reads
+  is confirmed working end-to-end.
+
 ## 2026-12-02 09:00 Tehran — SITE IS BACK UP, permanently, on GitHub Pages (zero cost, free forever)
 
 The owner completed the one manual step ("انجام شد"):
