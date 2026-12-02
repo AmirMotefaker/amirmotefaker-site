@@ -101,18 +101,23 @@ jobs:
           fi
         id: pages_setup
 
-      - name: Register custom domain on Pages (non-fatal)
+      - name: Report Pages configuration
         if: steps.pages_setup.outputs.pages_enabled == 'true'
-        continue-on-error: true
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: AmirMotefaker/amirmotefaker-site
         run: |
-          gh api --method PUT "repos/$REPO/pages" -f cname=amirmotefaker.ir \
-            && echo "custom domain set via API" \
-            || echo "::warning::could not set cname via API — the CNAME file in the artifact covers it"
-          gh api --method PUT "repos/$REPO/pages" -F https_enforced=true \
-            || echo "::warning::https_enforced deferred (certificate not ready yet — normal before DNS points here)"
+          # Report-only: the Pages settings API (cname / https_enforced)
+          # requires Pages+Administration WRITE, which neither GITHUB_TOKEN
+          # nor the current fine-grained PAT has. https:// itself is fully
+          # live (cert approved) and every page ships an instant
+          # http→https client-side redirect (see app/layout.tsx), so this
+          # is informational only.
+          if gh api "repos/$REPO/pages" --jq '.https_enforced' | grep -q true; then
+            echo "Pages: https_enforced = true (GitHub-side redirect active)"
+          else
+            echo "Pages: https_enforced = false — client-side http→https redirect active on every page."
+          fi
 
       - name: Report Pages URL
         id: pages-url

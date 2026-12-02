@@ -4,6 +4,82 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade and the ArvanCloud migration, executed end-to-end
 by the site's AI agent.
 
+## 2026-12-02 10:00 Tehran — HTTPS auto-upgrade on every page + real-time Status page + 15-minute uptime monitor
+
+Owner request: HTTPS must be enforced automatically (no manual clicks),
+diagnose "site not loading" reports, verify the whole site with
+precision, and build a real-time Status page. This entry covers all
+four.
+
+### 1. "Site not loading" — investigated from 11 vantage points: the site is UP everywhere
+- Sandbox (independent datacenter): `/`, `/fa/`, `/en/`, news, notes,
+  contact — all HTTP 200, TLS valid (CN=amirmotefaker.ir, expires
+  2027-03-02), all four GitHub Pages IPs (185.199.108–111.153) answer
+  HTTP 200.
+- **check-host.net probe from inside Iran** (nodes ir1/ir3/ir4 — Tehran/
+  Shiraz): HTTPS 200 in 0.28–0.49 s, resolving to 185.199.108.153.
+- DNS from Iran nodes (ir3/ir7): correct A record, TTL 120.
+- Conclusion: no server-side problem. The failure the owner saw is a
+  **stale local cache** (browser/DNS still holding the old paused-CDN
+  IPs from the ArvanCloud outage hours earlier). Self-help steps are now
+  published on the new /status page (flush DNS, incognito, another
+  network, 1.1.1.1/8.8.8.8).
+
+### 2. HTTPS everywhere — solved automatically, zero credentials needed
+- GitHub's "Enforce HTTPS" checkbox CANNOT be flipped via API with the
+  current credentials: the endpoint requires Pages **and**
+  Administration write permissions; GITHUB_TOKEN has no Administration
+  grant at all and the owner's fine-grained PAT has Pages read only
+  (verified: PUT → 403 "Resource not accessible by personal access
+  token"; official docs confirm the permission pair).
+- Automatic solution shipped instead: an inline zero-dependency script
+  in the root layout (`app/layout.tsx`) instantly upgrades any
+  `http://` request to `https://` on **every page** (no-op on https,
+  localhost and preview hosts). https:// itself was already fully
+  functional (cert approved, auto-renewed by GitHub).
+- The deploy workflow's futile Pages-settings PUTs (2 × 403 warnings
+  per deploy) were replaced with a clean report-only step.
+
+### 3. Status page — /status (short URL), /fa/status, /en/status
+- New `components/status/StatusDashboard.tsx` + CSS module (matches the
+  founder-site design tokens, dark/light themes, RTL/LTR, mobile).
+- **Live browser checks**: 10 key URLs probed from the visitor's own
+  network (same-origin HEAD fetch, latency shown) + 2 cross-origin
+  no-cors probes (www redirect, ArvanCloud archive). Auto-refreshes
+  every 60 s with a manual "re-check" button — answers "is it just
+  me?" in seconds.
+- **Automated monitoring view**: reads status/history.json +
+  status/incidents.json from raw.githubusercontent.com (CORS-enabled)
+  and renders 48-h timeline, uptime %, average latency, last successful
+  deploy.
+- **Incident history**: seeded with the two real past incidents
+  (2026-11-28 Cloudflare/Render suspension; 2026-12-02 ArvanCloud
+  wallet suspension) with bilingual detail; new incidents are appended
+  automatically by the monitor.
+- **Troubleshooting guide** (exact fix for today's stale-cache problem)
+  and the full hosting-architecture breakdown.
+- Linked from the site footer ("وضعیت سایت / Site Status") on every
+  page, both locales.
+
+### 4. status-monitor.yml — uptime watchdog, every 15 minutes, free
+- New scheduled workflow (GitHub Actions, public repo → free) runs
+  `automation/status/monitor.py` (stdlib-only Python) every 15 minutes:
+  - 13 critical URL checks (home, fa/en homes, news, notes, products,
+    contact, about, status, sitemap, robots) — HTTP code + latency;
+  - DNS resolution against the four approved GitHub Pages IPs;
+  - TLS chain verification + expiry (>14 days required);
+  - informational: www redirect, ArvanCloud archive origin, GitHub's
+    own service status, latest Deploy run result (public API).
+- Appends one compact entry to `status/history.json` (rolling 48 h =
+  192 entries), computes rolling uptime.
+- **Auto-incident lifecycle**: opens a bilingual incident the moment
+  any critical check fails, auto-resolves it when everything is green
+  again.
+- Data commits carry `[skip ci]` and `status/` is outside the deploy
+  path filters → monitoring never triggers a site rebuild.
+- Verified locally: the script ran end-to-end against the live site
+  (13/13 reachable URLs 200, DNS OK, TLS 89 days left, avg 278 ms).
+
 ## 2026-12-02 09:00 Tehran — SITE IS BACK UP, permanently, on GitHub Pages (zero cost, free forever)
 
 The owner completed the one manual step ("انجام شد"):

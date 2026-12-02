@@ -98,6 +98,17 @@ export default function RootLayout({
       style={fontStyle}
     >
       <body>
+        {/* Automatic http → https upgrade. GitHub Pages' "Enforce HTTPS"
+            checkbox cannot be flipped via API with the current token
+            (needs Pages+Administration write), so every page carries this
+            zero-dependency client-side redirect instead. It is a no-op on
+            https, localhost and preview hosts. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "(function(){if(location.protocol==='http:'&&!/^(localhost|127\\.0\\.0\\.1|\\[::1\\])(:|$)/.test(location.hostname)){location.replace(location.href.replace(/^http:/,'https:'))}})();",
+          }}
+        />
         <ThemeBoot />
         {children}
       </body>

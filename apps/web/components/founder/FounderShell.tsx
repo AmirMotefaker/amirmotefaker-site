@@ -13,7 +13,7 @@ import mobile from "./MobileFinal.module.css";
 const labels = {
   fa: {
     home: "خانه", about: "درباره", products: "محصولات", thesis: "نگاه من", notes: "یادداشت‌ها",
-    timeline: "مسیر حرفه‌ای", news: "اخبار فناوری", contact: "تماس با ما", login: "ورود",
+    timeline: "مسیر حرفه‌ای", news: "اخبار فناوری", contact: "تماس با ما", login: "ورود", status: "وضعیت سایت",
     sitemap: "نقشه سایت", interest: "کارآفرین، علاقه‌مند به فناوری",
     footerText: "ساخت و توسعه محصولات دیجیتال با تمرکز بر مسئله واقعی، تجربه کاربر و استفاده عملی از فناوری.",
     quickLinks: "دسترسی سریع", productLinks: "پرتفوی محصولات", contactBlock: "ارتباط", rights: "تمام حقوق محفوظ است.",
@@ -22,7 +22,7 @@ const labels = {
   },
   en: {
     home: "Home", about: "About", products: "Products", thesis: "Thesis", notes: "Notes",
-    timeline: "Journey", news: "Technology News", contact: "Contact", login: "Sign in",
+    timeline: "Journey", news: "Technology News", contact: "Contact", login: "Sign in", status: "Site Status",
     sitemap: "Sitemap", interest: "Entrepreneur & Tech Enthusiast",
     footerText: "Building and developing digital products around real problems, user experience and practical technology.",
     quickLinks: "Quick Links", productLinks: "Product Portfolio", contactBlock: "Contact", rights: "All rights reserved.",
@@ -49,7 +49,11 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
     { href: `/${locale}/about`, label: l.about },
     { href: `/${locale}/contact`, label: l.contact },
   ];
-  const footerNavigation = [{ href: `/${locale}`, label: l.home }, ...navigation];
+  const footerNavigation = [
+    { href: `/${locale}`, label: l.home },
+    ...navigation,
+    { href: `/${locale}/status`, label: l.status },
+  ];
   const productName = (p: (typeof brandRegistry)[number]) => fa ? p.nameFa : p.name;
   const productSecondary = (p: (typeof brandRegistry)[number]) => fa ? p.name : p.nameFa;
   const secondaryDirection = fa ? "ltr" : "rtl";
