@@ -1,8 +1,19 @@
 {
- "updatedAt": "2026-12-02T06:20:00Z",
+ "updatedAt": "2026-12-02T07:19:11Z",
  "intervalMinutes": 15,
  "uptimeWindowHours": 48,
- "uptime": 100,
- "lastDeploy": null,
- "entries": []
+ "uptime": 100.0,
+ "lastDeploy": {
+  "ok": true,
+  "at": "2026-12-02T06:57:52Z",
+  "sha": "decfb94"
+ },
+ "entries": [
+  {
+   "t": "2026-12-02T07:19:11Z",
+   "ok": true,
+   "ms": 63,
+   "failed": []
+  }
+ ]
 }
