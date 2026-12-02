@@ -24,6 +24,7 @@ on:
 
 permissions:
   contents: write
+  pages: read      # read the Enforce-HTTPS flag for the monitor
 
 concurrency:
   group: status-monitor
@@ -46,6 +47,8 @@ jobs:
           python-version: "3.12"
 
       - name: Run status checks
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 automation/status/monitor.py
 
       - name: Commit monitoring data

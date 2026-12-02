@@ -24,7 +24,9 @@ Only Python stdlib — no dependencies.
 
 from __future__ import annotations
 
+import http.client
 import json
+import os
 import socket
 import ssl
 import sys
@@ -112,6 +114,79 @@ def check_tls() -> tuple[bool, str]:
         return False, str(e)[:80]
 
 
+def check_https_redirect() -> tuple[bool, str]:
+    """http://amirmotefaker.ir must 301/308 to https:// (Pages 'Enforce HTTPS').
+    Until the server-side toggle is on, every page carries an inline
+    client-side upgrade script (root layout) — reported but not fatal."""
+    try:
+        conn = http.client.HTTPConnection("amirmotefaker.ir", 80, timeout=TIMEOUT)
+        conn.request("GET", "/")
+        resp = conn.getresponse()
+        code, loc = resp.status, resp.getheader("Location") or ""
+        conn.close()
+        ok = code in (301, 308) and loc.startswith("https://")
+        return ok, f"http -> {code} {loc[:40]}{' (+client-side upgrade on all pages)' if not ok else ''}"
+    except Exception as e:
+        return False, str(e)[:80]
+
+
+def check_pages_https_enforced() -> bool | None:
+    """GitHub Pages 'Enforce HTTPS' flag via the API (needs pages:read)."""
+    token = os.environ.get("GH_TOKEN", "")
+    if not token:
+        return None
+    try:
+        req = urllib.request.Request(
+            "https://api.github.com/repos/AmirMotefaker/amirmotefaker-site/pages",
+            headers={"Authorization": f"Bearer {token}",
+                     "Accept": "application/vnd.github+json",
+                     "User-Agent": "amir-status-monitor/1.0"})
+        with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+            return bool(json.load(r).get("https_enforced"))
+    except Exception:
+        return None
+
+
+def check_dns_redundancy() -> tuple[int, str]:
+    """How many of the 4 approved GitHub Pages IPs does DNS return?"""
+    try:
+        infos = socket.getaddrinfo("amirmotefaker.ir", 443, socket.AF_INET, socket.SOCK_STREAM)
+        ips = {i[4][0] for i in infos} & APPROVED_PAGES_IPS
+        n = len(ips)
+        note = "full redundancy" if n >= 4 else ("single record — SPOF" if n == 1 else f"partial ({n}/4)")
+        return n, f"{n}/4 Pages IPs ({note})"
+    except Exception as e:
+        return 0, str(e)[:80]
+
+
+def check_iran() -> tuple[bool | None, str]:
+    """Probe from Iranian nodes (Tehran) via check-host.net. None = probe
+    unavailable (never affects the site state)."""
+    try:
+        api = "https://check-host.net"
+        hdrs = {"Accept": "application/json", "User-Agent": "amir-status-monitor/1.0"}
+        url = api + "/check-http?host=https%3A%2F%2Famirmotefaker.ir%2F" \
+                    "&node=ir1.node.check-host.net&node=ir8.node.check-host.net"
+        req = urllib.request.Request(url, headers=hdrs)
+        with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+            rid = json.load(r).get("request_id")
+        if not rid:
+            return None, "no request_id"
+        time.sleep(25)
+        req = urllib.request.Request(f"{api}/check-result/{rid}", headers=hdrs)
+        with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+            res = json.load(r)
+        oks = [n for n, v in (res or {}).items()
+               if isinstance(v, list) and len(v) >= 3 and v[0] == 1 and str(v[2]) == "OK"]
+        seen = [n for n in (res or {}) if n.startswith("ir")]
+        if not seen:
+            return None, "iran nodes not available"
+        ok = len(oks) > 0
+        return ok, f"{len(oks)}/{len(seen)} Tehran nodes OK" + ("" if ok else " — blocked/unreachable from IR")
+    except Exception as e:
+        return None, str(e)[:60]
+
+
 def check_github_status() -> tuple[bool, str]:
     code, _ = http_get(GITHUB_STATUS_API)
     if code != 200:
@@ -183,8 +258,20 @@ def main() -> int:
 
     dns_ok, dns_info = check_dns()
     print(f"  [{'OK ' if dns_ok else 'FAIL'}] dns           {dns_info}")
+    dns_n, dns_n_info = check_dns_redundancy()
+    print(f"  [{'OK ' if dns_n >= 2 else 'WARN'}] dns-records   {dns_n_info}")
     tls_ok, tls_info = check_tls()
     print(f"  [{'OK ' if tls_ok else 'FAIL'}] tls-cert      {tls_info}")
+    redir_ok, redir_info = check_https_redirect()
+    print(f"  [{'OK ' if redir_ok else 'WARN'}] https-redirect{redir_info}")
+    enforced = check_pages_https_enforced()
+    if enforced is not None:
+        print(f"  [{'OK ' if enforced else 'WARN'}] enforce-https flag={'on' if enforced else 'off'} (client-side upgrade active site-wide)")
+    ir_ok, ir_info = check_iran()
+    if ir_ok is not None:
+        print(f"  [{'OK ' if ir_ok else 'WARN'}] iran-reach    {ir_info}")
+    else:
+        print(f"  [SKIP] iran-reach    {ir_info}")
     gh_ok, gh_info = check_github_status()
     print(f"  [{'OK ' if gh_ok else 'WARN'}] github-status {gh_info}")
 
@@ -206,6 +293,9 @@ def main() -> int:
         "ok": site_ok,
         "ms": avg_ms,
         "failed": failed or ([] if crit_ok else ["dns-or-tls"]),
+        "https": redir_ok,
+        "dnsRecords": dns_n,
+        **({"ir": ir_ok} if ir_ok is not None else {}),
     })
     entries = entries[-MAX_ENTRIES:]
     ok_count = sum(1 for e in entries if e.get("ok"))

@@ -45,6 +45,7 @@ jobs:
       - name: 2) DNS - ensure all 4 GitHub Pages A records (@ + www)
         env:
           ARVAN_API_KEY: ${{ secrets.ARVAN_API_KEY }}
+        continue-on-error: true   # Arvan geo-blocks non-Iranian IPs; report-only then
         run: python3 scripts/ops/dns_pages_records.py
 
       - name: 3) Enforce HTTPS (server-side 301 http -> https)

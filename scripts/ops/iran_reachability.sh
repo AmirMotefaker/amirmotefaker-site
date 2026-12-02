@@ -37,13 +37,17 @@ d=json.load(sys.stdin)
 rows=[]
 ok=fail=pend=0
 for node,res in sorted(d.items()):
+    # check-http result formats:
+    #   [1, 0.35, "OK", "200", "185.199.108.153"]  (flat list: success, time, msg, code, ip)
+    #   [0, 3.19, "Connection timed out", None, None]
+    #   [None] (pending)
     if res is None or res==[None]:
         state="PENDING/NO-DATA"; status="PEND"; pend+=1
-    elif isinstance(res,list) and len(res)>=2 and isinstance(res[1],dict):
-        custom=str(res[1].get("custom",""))
-        t=res[0]
-        good = custom[:1] in ("2","3")
-        state=f"{custom} ({t}s)"
+    elif isinstance(res,list) and len(res)>=3:
+        good = res[0]==1 and str(res[2])=="OK"
+        code = res[3]
+        t = res[1] if isinstance(res[1],(int,float)) else "?"
+        state=f"HTTP {code} ({t}s) via {res[4] if len(res)>4 else \"?\"}"
         status="OK" if good else "FAIL"
         ok+=1 if good else 0; fail+=0 if good else 1
     else:
@@ -51,5 +55,4 @@ for node,res in sorted(d.items()):
     rows.append(f"[{status:4}] {node:40} {state}")
 print("\n".join(rows))
 print(f"\nSUMMARY: {ok} OK / {fail} FAIL / {pend} PENDING of {len(d)} nodes")
-print("check-host http result: [time, {custom: HTTP-status + timing}] ; error strings = connectivity failure")
 '
