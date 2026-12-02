@@ -14,6 +14,11 @@ name: Deploy site (GitHub Pages + Arvan S3 backup)
 # The first run also ENABLES GitHub Pages on the repo via the built-in
 # GITHUB_TOKEN (needs `permissions: pages: write`) and registers the
 # custom domain amirmotefaker.ir — no user action or extra secrets.
+#
+# 2026-12-02 05:20 UTC: the owner completed the one manual step
+# (Settings → Pages → Source: GitHub Actions, custom domain
+# amirmotefaker.ir — certificate approved). This commit re-triggers
+# the pipeline so the first real Pages deployment goes out.
 
 on:
   push:
