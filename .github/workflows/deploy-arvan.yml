@@ -84,12 +84,12 @@ jobs:
         run: |
           set -uo pipefail
           if gh api "repos/$REPO/pages" >/tmp/pages.json 2>/dev/null; then
-            echo "Pages already enabled ✅"
+            echo "Pages already enabled"
             echo "pages_enabled=true" >> "$GITHUB_OUTPUT"
           else
             echo "pages_enabled=false" >> "$GITHUB_OUTPUT"
             if gh api --method POST "repos/$REPO/pages" -f build_type=workflow >/tmp/pages.json 2>/dev/null; then
-              echo "Pages created via API ✅"; echo "pages_enabled=true" >> "$GITHUB_OUTPUT"
+              echo "Pages created via API"; echo "pages_enabled=true" >> "$GITHUB_OUTPUT"
             else
               echo "::warning::GitHub Pages is not enabled on this repo yet. ONE manual step needed: repo → Settings → Pages → Build and deployment → Source: 'GitHub Actions' (and set Custom domain = amirmotefaker.ir). The next push will then deploy automatically."
             fi
@@ -141,7 +141,9 @@ jobs:
 
       - name: Skip notice (Pages not enabled yet)
         if: steps.pages_setup.outputs.pages_enabled != 'true'
-        run: echo "⏭ Pages deploy skipped — waiting for the one-time 'Settings → Pages → Source: GitHub Actions' click. Everything else (build, Arvan backup) ran fine."
+        run: |
+          echo "Pages deploy SKIPPED - waiting for the one-time 'Settings > Pages > Source: GitHub Actions' click."
+          echo "Everything else (build, Arvan backup, verification) still ran."
 
       # ------------------------------------------------------------------
       # Arvan S3 backup — best effort. The account is currently
