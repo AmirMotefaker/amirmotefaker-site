@@ -63,6 +63,9 @@ interface HistoryEntry {
   ms?: number;
   u?: number;
   failed?: string[];
+  https?: boolean;
+  dnsRecords?: number;
+  ir?: boolean;
 }
 
 interface MonitorHistory {
@@ -102,6 +105,16 @@ const T = {
     uptime48: "آپتایم ۴۸ ساعت اخیر",
     avgLatency: "میانگین زمان پاسخ",
     lastDeploy: "آخرین استقرار موفق",
+    sigHttps: "ریدایرکت HTTPS",
+    sigDns: "رکوردهای DNS",
+    sigDnsFull: "۴ رکورد GitHub Pages",
+    sigDnsOne: "۱ رکورد — تک‌نقطه خطا",
+    sigDnsPartial: (n: number) => `${n} از ۴ رکورد`,
+    sigIran: "دسترسی از ایران",
+    irOk: "برقرار (نودهای تهران)",
+    irFail: "قطع/مسدود",
+    on: "فعال",
+    off: "غیرفعال (ارتقای سمت مرورگر فعال است)",
     timelineTitle: "خط زمان ۴۸ ساعته",
     incidentsTitle: "تاریخچه حوادث",
     noIncidents: "هیچ حادثه‌ای ثبت نشده است.",
@@ -153,6 +166,16 @@ const T = {
     uptime48: "48-hour uptime",
     avgLatency: "Average response time",
     lastDeploy: "Last successful deploy",
+    sigHttps: "HTTPS redirect",
+    sigDns: "DNS records",
+    sigDnsFull: "4 GitHub Pages records",
+    sigDnsOne: "1 record — single point of failure",
+    sigDnsPartial: (n: number) => `${n} of 4 records`,
+    sigIran: "Reachability from Iran",
+    irOk: "OK (Tehran nodes)",
+    irFail: "blocked/unreachable",
+    on: "on",
+    off: "off (client-side upgrade active)",
     timelineTitle: "48-hour timeline",
     incidentsTitle: "Incident history",
     noIncidents: "No incidents recorded.",
@@ -288,6 +311,10 @@ export default function StatusDashboard({ locale }: { locale: Locale }) {
     (a, b) => new Date(b.started).getTime() - new Date(a.started).getTime()
   );
 
+  const lastEntry = entries.length ? entries[entries.length - 1] : null;
+  const dnsRec = lastEntry?.dnsRecords;
+  const irState = lastEntry && "ir" in lastEntry ? (lastEntry as { ir?: boolean }).ir : undefined;
+
   const fmtDate = (iso: string) =>
     new Date(iso).toLocaleString(fa ? "fa-IR" : "en-US", {
       dateStyle: "medium",
@@ -394,6 +421,36 @@ export default function StatusDashboard({ locale }: { locale: Locale }) {
             </div>
 
             <h3 className={styles.subhead}>{t.timelineTitle}</h3>
+            {lastEntry && (
+              <ul className={styles.checkList} style={{ marginBottom: "1rem" }}>
+                <li className={styles.checkRow}>
+                  <span className={`${styles.pill} ${lastEntry.https ? styles.ok : styles.fail}`} aria-hidden="true" />
+                  <span className={styles.checkLabel}>{t.sigHttps}</span>
+                  <span className={styles.checkMeta} dir="ltr">
+                    {lastEntry.https ? t.on : t.off}
+                  </span>
+                </li>
+                <li className={styles.checkRow}>
+                  <span
+                    className={`${styles.pill} ${(dnsRec ?? 0) >= 4 ? styles.ok : dnsRec === 1 ? styles.fail : styles.pending}`}
+                    aria-hidden="true"
+                  />
+                  <span className={styles.checkLabel}>{t.sigDns}</span>
+                  <span className={styles.checkMeta} dir="ltr">
+                    {dnsRec === undefined ? "—" : dnsRec >= 4 ? t.sigDnsFull : dnsRec === 1 ? t.sigDnsOne : t.sigDnsPartial(dnsRec)}
+                  </span>
+                </li>
+                {irState !== undefined && (
+                  <li className={styles.checkRow}>
+                    <span className={`${styles.pill} ${irState ? styles.ok : styles.fail}`} aria-hidden="true" />
+                    <span className={styles.checkLabel}>{t.sigIran}</span>
+                    <span className={styles.checkMeta} dir="ltr">
+                      {irState ? t.irOk : t.irFail}
+                    </span>
+                  </li>
+                )}
+              </ul>
+            )}
             <div className={styles.timeline} dir="ltr">
               {timeline.map((e) => (
                 <span
