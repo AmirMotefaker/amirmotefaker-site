@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T07:19:11Z",
+ "updatedAt": "2026-12-02T07:20:50Z",
  "intervalMinutes": 15,
  "uptimeWindowHours": 48,
  "uptime": 100.0,
@@ -13,6 +13,12 @@
    "t": "2026-12-02T07:19:11Z",
    "ok": true,
    "ms": 63,
+   "failed": []
+  },
+  {
+   "t": "2026-12-02T07:20:50Z",
+   "ok": true,
+   "ms": 489,
    "failed": []
   }
  ]
