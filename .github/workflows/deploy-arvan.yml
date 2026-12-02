@@ -1,17 +1,19 @@
-name: Deploy to ArvanCloud
+name: Deploy site (GitHub Pages + Arvan S3 backup)
 
-# Builds the site as a fully static export and uploads it to the
-# amirmotefaker-site bucket on ArvanCloud Object Storage (ir-thr-at1),
-# which serves amirmotefaker.ir through the ArvanCloud CDN.
+# Primary hosting: GitHub Pages — free forever (public repo, custom
+# domain with free Let's Encrypt TLS). The ArvanCloud S3 sync is kept as
+# a best-effort backup (continue-on-error) because the Arvan account is
+# currently wallet-restricted; if it is ever topped up again the bucket
+# mirrors the site automatically.
 #
 # Triggers:
 #   - every push to main that touches the web app or automation
 #   - manual dispatch
 #   - workflow_call from daily-news / daily-note pipelines
 #
-# Required repository secrets:
-#   ARVAN_S3_ACCESS_KEY / ARVAN_S3_SECRET_KEY  — Arvan Object Storage S3 keys
-#   (پنل آروان → فضای ابری → کلیدهای S3)
+# The first run also ENABLES GitHub Pages on the repo via the built-in
+# GITHUB_TOKEN (needs `permissions: pages: write`) and registers the
+# custom domain amirmotefaker.ir — no user action or extra secrets.
 
 on:
   push:
@@ -25,6 +27,9 @@ on:
 
 permissions:
   contents: read
+  pages: write        # to create/configure/deploy the Pages site
+  id-token: write     # OIDC for actions/deploy-pages
+  actions: read
 
 concurrency:
   group: deploy-arvan
@@ -32,9 +37,12 @@ concurrency:
 
 jobs:
   deploy:
-    name: Build static export → upload to Arvan S3
+    name: Build static export → GitHub Pages (+ Arvan S3 backup)
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.pages-url.outputs.url }}
     steps:
       # Always deploy the tip of main. When called from the daily news/note
       # pipelines the run's own head SHA predates their content commit —
@@ -61,6 +69,65 @@ jobs:
         working-directory: apps/web
         run: npm run build:static
 
+      # ------------------------------------------------------------------
+      # One-time (idempotent): enable GitHub Pages with the "GitHub
+      # Actions" source and register the custom domain. Uses the
+      # workflow's built-in GITHUB_TOKEN, so no extra secret or PAT
+      # permission is needed.
+      # ------------------------------------------------------------------
+      - name: Enable GitHub Pages + custom domain (idempotent)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: AmirMotefaker/amirmotefaker-site
+        run: |
+          set -euo pipefail
+          echo "→ checking Pages site…"
+          if gh api "repos/$REPO/pages" >/tmp/pages.json 2>/dev/null; then
+            echo "Pages already enabled."
+          else
+            echo "→ creating Pages site (build_type=workflow)…"
+            gh api --method POST "repos/$REPO/pages" \
+              -f build_type=workflow >/tmp/pages.json
+            echo "Pages created."
+          fi
+          echo "→ setting custom domain amirmotefaker.ir…"
+          gh api --method PUT "repos/$REPO/pages" \
+            -f cname=amirmotefaker.ir || echo "::warning::could not set cname (will retry on next run)"
+          echo "→ enforcing HTTPS as soon as the certificate is ready…"
+          gh api --method PUT "repos/$REPO/pages" \
+            -F https_enforced=true || echo "::warning::https_enforced deferred (certificate not ready yet — normal before DNS points here)"
+
+      - name: Report Pages URL
+        id: pages-url
+        run: |
+          if gh api "repos/AmirMotefaker/amirmotefaker-site/pages" --jq '.html_url' >/dev/null 2>&1; then
+            url=$(gh api "repos/AmirMotefaker/amirmotefaker-site/pages" --jq '.html_url')
+          else
+            url="https://amirmotefaker.ir"
+          fi
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+          echo "Pages URL: $url"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: apps/web/out
+
+      - name: Deploy to GitHub Pages
+        id: pages_deploy
+        uses: actions/deploy-pages@v4
+
+      # ------------------------------------------------------------------
+      # Arvan S3 backup — best effort. The account is currently
+      # wallet-restricted (writes return AccessDenied), so this MUST NOT
+      # fail the deployment. If the wallet is topped up later, this
+      # silently starts mirroring again.
+      # ------------------------------------------------------------------
       - name: Check S3 credentials
         id: creds
         env:
@@ -68,21 +135,17 @@ jobs:
         run: |
           if [ -z "$HAS_KEY" ]; then
             echo "present=false" >> "$GITHUB_OUTPUT"
-            echo "::warning::ARVAN_S3_ACCESS_KEY / ARVAN_S3_SECRET_KEY secrets are not set — upload skipped. Add them from Arvan panel → فضای ابری (Object Storage) → کلیدهای S3."
           else
             echo "present=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Ensure public-read bucket policy
+      - name: Ensure public-read bucket policy (Arvan backup)
         if: steps.creds.outputs.present == 'true'
+        continue-on-error: true
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.ARVAN_S3_ACCESS_KEY }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.ARVAN_S3_SECRET_KEY }}
         run: |
-          # Objects uploaded by `aws s3 sync` carry owner-private ACLs. The
-          # bucket therefore needs a policy granting s3:GetObject to everyone,
-          # or the CDN origin gets 403s and the whole site goes dark. Applying
-          # it on every deploy makes the pipeline self-healing.
           cat > /tmp/policy.json <<'POLICY'
           {
             "Version": "2012-10-17",
@@ -99,8 +162,9 @@ jobs:
             s3api put-bucket-policy --bucket amirmotefaker-site --policy file:///tmp/policy.json
           echo "bucket policy ensured (public GetObject)"
 
-      - name: Sync out/ → Arvan Object Storage (amirmotefaker-site)
+      - name: Sync out/ → Arvan Object Storage (backup)
         if: steps.creds.outputs.present == 'true'
+        continue-on-error: true
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.ARVAN_S3_ACCESS_KEY }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.ARVAN_S3_SECRET_KEY }}
@@ -108,26 +172,19 @@ jobs:
           AWS_MAX_ATTEMPTS: 10
           AWS_RETRY_MODE: adaptive
         run: |
-          # Notes tuned for the US-runner → Iran-endpoint link:
-          #  - no --exact-timestamps: size-only comparison means only changed
-          #    files upload (first run uploads everything; later runs are small)
-          #  - 40 parallel requests keep the long-RTT link saturated
-          #  - adaptive retries survive throttling/500s from the endpoint
-          # Runner's `aws` is CLI v1: no --max-concurrent-requests (v2-only);
-          # v1 syncs 10-way by default, which is fine for the incremental diff.
           aws s3 sync "apps/web/out/" "s3://amirmotefaker-site/" \
             --endpoint-url "https://s3.ir-thr-at1.arvanstorage.ir" \
             --delete \
             --no-progress \
             --only-show-errors
-          echo "sync complete — $(find apps/web/out -type f | wc -l) source files"
+          echo "Arvan backup sync complete"
 
-      - name: Verify deployment
-        if: steps.creds.outputs.present == 'true'
+      - name: Verify production URL (non-blocking — DNS/cert may still be propagating)
+        continue-on-error: true
         run: |
           sleep 20
-          for path in "" "fa/" "en/" "fa/notes/" "fa/contact/" "sitemap.xml"; do
-            url="https://www.amirmotefaker.ir/$path"
-            code=$(curl -s -o /dev/null -w "%{http_code}" -A "amir-deploy-check" "$url")
+          for path in "" "fa/" "en/" "fa/news/" "fa/notes/" "fa/contact/" "sitemap.xml"; do
+            url="https://amirmotefaker.ir/$path"
+            code=$(curl -s -o /dev/null -w "%{http_code}" -A "amir-deploy-check" "$url" || echo 000)
             echo "$url → $code"
           done
