@@ -71,6 +71,68 @@ stages.**
   only the public edge (CDN) is paused and writes are locked.
 - Git, GitHub Actions, and AI generation continue working.
 
+## 2026-12-02 09:30 Tehran — Free-forever migration: GitHub Pages becomes primary hosting
+
+The user confirmed they cannot pay for ArvanCloud and asked for a
+completely free-forever platform (freevps.surge.sh was suggested — it is
+only a **list** of free providers, not a platform itself; most of its
+entries need a foreign credit card (Oracle/GCP/Northflank) or are
+trial-based app hosts — and its Render entry is the very service that
+suspended this account before). The site is 100% static, so no VPS is
+needed at all.
+
+### Decision: GitHub Pages (free forever)
+- Public repo → Pages free, no card, no wallet, no expiry.
+- Custom domain + automatic Let's Encrypt TLS, free.
+- 641 MB / 13,676 files — inside the 1 GB Pages site limit.
+- 100 GB/month soft bandwidth — far above this site's traffic.
+- Everything (repo, Actions, daily pipelines) already lives on GitHub;
+  the deploy pipeline becomes one workflow instead of repo→US runner→
+  Iran S3.
+
+### Implementation (all automated via API/CI)
+1. **deploy-arvan.yml rewritten** — now "Deploy site (GitHub Pages +
+   Arvan S3 backup)":
+   - one-time idempotent step enables Pages (build_type=workflow) and
+     registers cname amirmotefaker.ir;
+   - primary publish via upload-pages-artifact + deploy-pages;
+   - a CNAME file is written into the artifact;
+   - the Arvan S3 sync + bucket policy are kept as `continue-on-error`
+     backup — if the wallet is ever topped up the bucket mirrors again;
+   - if Pages is not yet enabled, the run skips the Pages steps with
+     exact instructions instead of failing.
+   - Two fix iterations: creating a Pages site via API needs admin
+     rights (403 for both GITHUB_TOKEN and the fine-grained PAT) →
+     graceful-skip mode; a colon in a plain YAML scalar killed one run
+     with 0 jobs → block-scalar fix.
+2. **DNS switched through the Arvan API** (DNS is a separate, free
+   Arvan product and remains editable even while the CDN domain is
+   paused):
+   - old proxied records (aname/cname → Arvan S3 website endpoint,
+     intercepted by the paused CDN edge) deleted;
+   - `@`  → A 185.199.108.153 (GitHub Pages), DNS-only (cloud=false);
+   - `www` → A 185.199.108.153 (GitHub Pages), DNS-only;
+   - `preview` → Vercel unchanged; NS records unchanged.
+   - Arvan Basic plan allows only ONE A record per name (no
+     load-balancing on free) — a single GitHub Pages IP is fine;
+     aname/CNAME targets pointing at github.io are rejected by Arvan's
+     validator, so A records are used for both apex and www.
+   - Propagation verified: apex + www resolve to 185.199.108.153.
+
+### One remaining manual step (repo owner only)
+Creating the Pages site requires admin UI rights no token has:
+**repo → Settings → Pages → Source: "GitHub Actions"** (+ Custom domain:
+amirmotefaker.ir). After that single click the next pipeline run
+deploys the whole site and GitHub auto-issues the TLS certificate —
+DNS already points there, so the site comes up minutes later.
+
+### Costs after migration
+- Hosting: 0 (GitHub Pages)
+- TLS: 0 (Let's Encrypt via GitHub)
+- DNS: 0 (Arvan free DNS product)
+- Domain: 0 (.ir renewal is free at nic.ir)
+- Automation/AI: 0 (GitHub Actions public repos + Groq free tier)
+
 ## 2026-12-01 11:00 Tehran — Full credential rotation + end-to-end live audit (all green)
 
 The user supplied fresh credentials (GitHub fine-grained PAT, ArvanCloud
