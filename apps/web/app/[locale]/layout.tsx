@@ -40,8 +40,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title,
     description,
     keywords: fa
-      ? ["امیر متفکر", "کارآفرین فناوری", "محصولات فناوری", "هوش مصنوعی", "فناوری مالی", "فناوری سلامت", "فناوری گردشگری", "فناوری آموزشی", "رستیار", "پرایم‌سیستم", "لینک‌رسان", "فارسیو", "فهمیو", "زبدینو", "ایده‌جو", "تسویا", "وایران", "دارمیک", "فیلم‌ترک"]
-      : ["Amir Motefaker", "technology entrepreneur", "technology products", "artificial intelligence", "FinTech", "digital health", "travel technology", "education technology", "RestYar", "PrimeSYS", "LinkResan", "Farsio", "Fahmio", "Zobdino", "IdehJo", "Tasvia", "Vayran", "Darmic", "FilmTrack"],
+      ? ["امیر متفکر", "امیرمتفکر", "amirmotefaker", "کارآفرین فناوری", "کارآفرینی", "کارآفرینی فناوری", "کسب و کار", "کسب‌وکار دیجیتال", "استارتاپ ایرانی", "محصولات فناوری", "هوش مصنوعی", "فناوری مالی", "فناوری سلامت", "فناوری گردشگری", "فناوری آموزشی", "رستیار", "پرایم‌سیستم", "لینک‌رسان", "فارسیو", "فهمیو", "زبدینو", "ایده‌جو", "تسویا", "وایران", "دارمیک", "فیلم‌ترک"]
+      : ["Amir Motefaker", "amirmotefaker", "technology entrepreneur", "entrepreneurship", "business", "startup", "Iranian entrepreneur", "technology products", "artificial intelligence", "FinTech", "digital health", "travel technology", "education technology", "RestYar", "PrimeSYS", "LinkResan", "Farsio", "Fahmio", "Zobdino", "IdehJo", "Tasvia", "Vayran", "Darmic", "FilmTrack"],
     alternates: {
       canonical: `/${locale}`,
       languages: { "fa-IR": "/fa", "en-US": "/en", "x-default": "/en" },
@@ -57,6 +57,22 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       images: [{ url: "/assets/profile/amir-motefaker.png", width: 1024, height: 1024, alt: fa ? founder.nameFa : founder.nameEn }],
     },
     twitter: { card: "summary_large_image", title, description, images: ["/assets/profile/amir-motefaker.png"] },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+        "max-video-preview": -1,
+      },
+    },
+    other: {
+      "geo.region": "IR-07",
+      "geo.placename": "Tehran, Iran",
+      ICBM: "35.6892, 51.3890",
+    },
   };
 }
 

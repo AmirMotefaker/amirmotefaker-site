@@ -4,6 +4,55 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade and the ArvanCloud migration, executed end-to-end
 by the site's AI agent.
 
+## 2026-12-02 20:30 Tehran — Real favicon from owner's portrait (was 404!) + SEO/GEO keyword expansion
+
+Owner sent his new portrait (picofme (6).png, 1024×1024) and asked that
+the browser-tab icon be his own photo, plus professional SEO/GEO work
+with entrepreneurship/business keywords and all name variants.
+
+### 1. Favicon set — created from scratch (live site had /favicon.ico → 404)
+- The repo had NO favicon at all (verified live: /favicon.ico returned
+  404; app/ contained no icon files) — browsers showed a generic icon.
+- Generated from the owner's portrait with a face-centered square crop
+  (box 230,60→790,620 of the 1024px source):
+  - `app/favicon.ico` — multi-resolution 16/32/48 px
+  - `app/icon.png` — 512×512 (modern browsers/tab icon)
+  - `app/apple-icon.png` — 180×180 (iOS home screen)
+  - `public/assets/icons/icon-192.png`, `icon-512.png`,
+    `icon-maskable-512.png` (PWA, maskable variant keeps the face inside
+    the 80% safe zone on the site's #050505 black)
+- `app/manifest.ts` now points at the three PWA icons (192, 512,
+  maskable 512) and carries the bilingual name "امیر متفکر | Amir
+  Motefaker".
+- Verified in a full local `build:static`: out/favicon.ico, out/icon.png,
+  out/apple-icon.png exported; every page's <head> now has
+  <link rel="icon"> (48 ico + 512 png) and <link rel="apple-touch-icon">.
+
+### 2. SEO/GEO expansion (both root and [locale] layouts)
+- Keywords added (fa): امیرمتفکر (joined), کارآفرینی، کارآفرینی فناوری،
+  کسب و کار، کسب‌وکار دیجیتال، استارتاپ ایرانی — and (en): amirmotefaker
+  (joined), Entrepreneurship, Business, Startup, Iranian Entrepreneur.
+  All four requested name variants are now present: امیر متفکر،
+  امیرمتفکر، Amir Motefaker، amirmotefaker.
+- robots directive: index/follow + googleBot with max-image-preview:large,
+  max-snippet:-1, max-video-preview:-1 (rich-result friendly).
+- Geographic meta tags on every page: geo.region=IR-07,
+  geo.placename="Tehran, Iran", ICBM=35.6892, 51.3890.
+- x-default hreflang added to the root layout alternates.
+- Already in place from earlier builds (unchanged, audited this session):
+  full JSON-LD @graph (Person with sameAs across 10 profiles, knowsAbout,
+  owns → SoftwareApplication per product; WebSite with CollectionPage
+  parts), per-locale OG/Twitter cards, RSS feed, AI-crawler-friendly
+  robots (OAI/ChatGPT/Claude/Perplexity allowed), dynamic llms.txt.
+
+### 3. On "wasn't GitHub supposed to be free?"
+Restated for the record: hosting on GitHub Pages IS fully free and the
+site is up worldwide — nothing about the free plan is missing. The
+"site won't open" issue is purely Iranian consumer-ISP interference
+with GitHub's 185.199.x.x IPs (see the 19:40 entry). The Arvan CDN
+top-up (tomorrow) adds an Iranian edge for reliable in-country access;
+the hosting itself stays free forever.
+
 ## 2026-12-02 19:40 Tehran — Second "site won't open" report (after flushdns, every network): ERR_CONNECTION_RESET — intermittent Iranian route interference confirmed; permanent fix options documented
 
 Owner report: site still unreachable "با هر اینترنتی" (on every network)

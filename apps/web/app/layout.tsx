@@ -33,11 +33,23 @@ export const metadata: Metadata = {
     "Amir Motefaker — entrepreneur and technology enthusiast building technology products and digital ventures across AI, FinTech, education, health, tourism and digital infrastructure. (کارآفرین، علاقه‌مند به فناوری)",
   keywords: [
     "Amir Motefaker",
+    "amirmotefaker",
     "امیر متفکر",
+    "امیرمتفکر",
     "Technology",
     "کارآفرین",
+    "کارآفرینی",
+    "کارآفرینی فناوری",
+    "کسب و کار",
+    "کسب‌وکار دیجیتال",
+    "استارتاپ",
     "علاقه‌مند به فناوری",
     "Tech Enthusiast",
+    "Entrepreneur",
+    "Entrepreneurship",
+    "Business",
+    "Startup",
+    "Iranian Entrepreneur",
     "AI",
     "هوش مصنوعی",
     "FinTech",
@@ -45,6 +57,24 @@ export const metadata: Metadata = {
     "Software",
     "Technology News",
   ],
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+  // Geographic signals (geo meta tags) — the founder and the business are
+  // based in Tehran, Iran; helps local/geo search ranking.
+  other: {
+    "geo.region": "IR-07",
+    "geo.placename": "Tehran, Iran",
+    ICBM: "35.6892, 51.3890",
+  },
   authors: [{ name: "Amir Motefaker" }],
   creator: "Amir Motefaker",
   openGraph: {
@@ -75,6 +105,7 @@ export const metadata: Metadata = {
     languages: {
       "fa-IR": "/fa",
       "en-US": "/en",
+      "x-default": "/en",
     },
     types: {
       "application/rss+xml": "/feed.xml",
