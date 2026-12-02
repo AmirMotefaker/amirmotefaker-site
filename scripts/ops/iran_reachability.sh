@@ -43,7 +43,8 @@ for node,res in sorted(d.items()):
     #   [None] (pending)
     if res is None or res==[None]:
         state="PENDING/NO-DATA"; status="PEND"; pend+=1
-    elif isinstance(res,list) and len(res)>=3:
+    elif isinstance(res,list) and len(res)==1 and isinstance(res[0],list):
+        res=res[0]   # check-host nests results: [[1, 0.35, "OK", "200", ip]]
         good = res[0]==1 and str(res[2])=="OK"
         code = res[3]
         t = res[1] if isinstance(res[1],(int,float)) else "?"

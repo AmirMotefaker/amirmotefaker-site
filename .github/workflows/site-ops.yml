@@ -12,10 +12,15 @@ name: Site Ops (reachability + DNS + HTTPS)
 # 4) Verification        — http→https redirect + fresh DNS resolution.
 #
 # Trigger: push to .ci-trigger-siteops (dispatch API needs a PAT scope we
-# do not use), or manual workflow_dispatch from the Actions tab.
+# do not use), manual workflow_dispatch from the Actions tab, or a daily
+# schedule — the daily retry exists so the DNS hardening self-applies the
+# moment the Arvan API becomes reachable (it currently geo-blocks all
+# non-Iranian IPs; every run re-probes and adds only missing records).
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "23 3 * * *"   # daily 03:23 UTC — retry DNS hardening + verify HTTPS
   push:
     branches: [main]
     paths: [".ci-trigger-siteops"]

@@ -4,6 +4,68 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade and the ArvanCloud migration, executed end-to-end
 by the site's AI agent.
 
+## 2026-12-02 18:30 Tehran — "site down" diagnosed with Iranian probes; site-ops runbook (Iran reach + DNS hardening + Enforce-HTTPS retest); monitor hardened
+
+Owner report: site not loading again. Full diagnostic + three new ops
+capabilities, all recorded in Actions runs.
+
+### 1. Diagnosis — 74 node-probes across three check-host.net runs
+- 14:41 UTC (run 46905482061): 24/25 worldwide nodes HTTP 200; Tehran
+  ir1 (AS47430) 562 ms and ir8 (AS214361) 348 ms both 200.
+- 14:46 UTC (request 5c836432k7d9): Isfahan ir2 and Shiraz ir4 both
+  HTTP 200.
+- 14:50 UTC (run 46907212893): ir1/ir7/ir8 HTTP 200; **ir6 connection
+  timed out (19.6 s)** — at least one Iranian route cannot reach the
+  single published Pages IP.
+- Verdict: the site is UP globally (13/13 critical pages 200, TLS 89
+  days left) and from 6 of 7 Iranian probes. The owner's failure is
+  either that one blocked Iranian route or a stale local DNS/browser
+  cache still holding the pre-migration Arvan CDN IPs. Self-help
+  guide: /status page, section "اگر سایت برای شما باز نمی‌شود".
+
+### 2. site-ops.yml — new operational workflow (push / manual / daily)
+- `scripts/ops/iran_reachability.sh`: worldwide+Iran probe via
+  check-host.net with correct flat/nested result parsing (two parser
+  bugs found and fixed on live runs: an f-string escape crash that
+  killed run 46906539520, and the [[...]] result nesting).
+- `scripts/ops/dns_pages_records.py`: idempotent Arvan DNS hardening to
+  all four GitHub-recommended Pages A records (185.199.108–111.153)
+  for @ and www. ARVAN_API_KEY stored as an encrypted Actions secret.
+  **Currently blocked**: napi.arvancloud.ir geo-blocks every
+  non-Iranian IP (WAF 404 page from both the sandbox and the US
+  runner; api.arvancloud.ir / napi.arvancloud.com do not resolve at
+  all). A daily retry (cron 03:23 UTC) applies it automatically the
+  moment the API is reachable; the script only ever adds missing
+  records.
+- Enforce-HTTPS retested with the job's GITHUB_TOKEN (pages:write
+  granted): **HTTP 403 again** — GitHub App installation tokens
+  cannot modify Pages settings at all. Confirmed three ways (PAT from
+  sandbox, GITHUB_TOKEN from runner ×2). The site-wide client-side
+  http→https upgrade remains the automatic mechanism; the flag state
+  is now tracked continuously by the monitor.
+
+### 3. Monitor hardened (automation/status/monitor.py + /status UI)
+- New per-run checks recorded into history.json entries:
+  `https` (http:// must 301 to https://), `dnsRecords` (n/4 Pages IPs,
+  1/4 shown as SPOF), `ir` (live Tehran-node probe, poll up to 4×15 s,
+  nested-result unwrap, probe id logged). The first version of the
+  Iran check misread still-pending nodes as "blocked" (false alarm at
+  14:47, disproven by the 14:41/14:46/14:50 probes).
+- status-monitor.yml: pages:read granted + GITHUB_TOKEN passed, so the
+  Enforce-HTTPS flag is read from the API each run.
+- StatusDashboard.tsx: three new bilingual signal rows (HTTPS
+  redirect, DNS records, Reachability from Iran) in the
+  automated-monitor card.
+
+### 4. Scheduler reality check
+The */15 monitor cron had fired 0 times in its first 7.5 h (GitHub
+scheduled runs can be delayed or dropped under load — this repo's
+daily crons have historically fired hours late). Monitor force-ran
+via the .ci-trigger-status push pattern. Status is always readable
+independently of the schedule at:
+- https://github.com/AmirMotefaker/amirmotefaker-site/actions/workflows/status-monitor.yml
+- https://raw.githubusercontent.com/AmirMotefaker/amirmotefaker-site/main/status/history.json
+
 ## 2026-12-02 10:00 Tehran — HTTPS auto-upgrade on every page + real-time Status page + 15-minute uptime monitor
 
 Owner request: HTTPS must be enforced automatically (no manual clicks),

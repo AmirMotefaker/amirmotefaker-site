@@ -159,6 +159,15 @@ def check_dns_redundancy() -> tuple[int, str]:
         return 0, str(e)[:80]
 
 
+def _ch_flat(v):
+    """check-host result values are nested: [[1, 0.35, 'OK', '200', ip]].
+    Unwrap the outer list so callers always get the flat result row
+    (or whatever was there for pending/error shapes)."""
+    if isinstance(v, list) and len(v) == 1 and isinstance(v[0], list):
+        return v[0]
+    return v
+
+
 def check_iran() -> tuple[bool | None, str]:
     """Probe from Iranian nodes (Tehran) via check-host.net. None = probe
     unavailable (never affects the site state)."""
@@ -179,12 +188,12 @@ def check_iran() -> tuple[bool | None, str]:
             with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
                 res = json.load(r) or {}
             answered = [n for n, v in res.items()
-                        if isinstance(v, list) and len(v) >= 3 and v[0] is not None]
+                        if isinstance(_ch_flat(v), list) and len(_ch_flat(v)) >= 3 and _ch_flat(v)[0] is not None]
             if len(answered) >= 2:
                 break
         print(f"    (iran probe {rid}, {len(answered)}/{len(res)} nodes answered after {attempt + 1} polls)")
-        done = {n: v for n, v in res.items()
-                if isinstance(v, list) and len(v) >= 3 and v[0] is not None}
+        done = {n: _ch_flat(v) for n, v in res.items()
+                if isinstance(_ch_flat(v), list) and len(_ch_flat(v)) >= 3 and _ch_flat(v)[0] is not None}
         if not done:
             return None, "iran nodes did not answer in time"
         oks = [n for n, v in done.items() if v[0] == 1 and str(v[2]) == "OK"]
