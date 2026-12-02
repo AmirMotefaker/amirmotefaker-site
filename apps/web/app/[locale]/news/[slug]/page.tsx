@@ -52,12 +52,14 @@ export const dynamicParams = false;
 
 export function generateStaticParams() {
   return getNewsIndex().flatMap((post) => [
-    // Slugs are percent-encoded so the prerender-manifest keys match the wire
-    // format of incoming requests (the server looks the path up exactly as it
-    // is received, i.e. percent-encoded). The news lib's normalizeLegacySlug
-    // decodes params again before the data lookup.
-    { locale: "fa", slug: encodeURIComponent(post.slug) },
-    { locale: "en", slug: encodeURIComponent(post.slug) },
+    // Slugs are RAW (decoded, NFC) so the static-export directory names are
+    // plain UTF-8. GitHub Pages — unlike Arvan S3, which matched request
+    // paths verbatim against percent-encoded object keys — URL-decodes the
+    // request path once before the filesystem lookup, so encoded directory
+    // names made every Persian-slug article 404. Browsers percent-encode
+    // Persian URLs automatically, which decodes right back to these names.
+    { locale: "fa", slug: post.slug },
+    { locale: "en", slug: post.slug },
   ]);
 }
 

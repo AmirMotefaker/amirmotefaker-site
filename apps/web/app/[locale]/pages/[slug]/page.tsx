@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getLegacyPageBySlug, getLegacyPages } from "@/lib/legacy-wordpress";
+import { getLegacyPageBySlug, getLegacyPages, normalizeLegacySlug } from "@/lib/legacy-wordpress";
 import { formatSiteDate } from "@/lib/locale-format";
 import type { Locale } from "@/content/founder-site";
 
@@ -14,8 +14,10 @@ export const dynamicParams = false;
 
 export function generateStaticParams() {
   return getLegacyPages().flatMap((page) => [
-    { locale: "fa", slug: encodeURIComponent(page.slug) },
-    { locale: "en", slug: encodeURIComponent(page.slug) },
+    // RAW decoded slugs (see the news route): GitHub Pages decodes the
+    // request path once, so export directories must carry decoded names.
+    { locale: "fa", slug: normalizeLegacySlug(page.slug) },
+    { locale: "en", slug: normalizeLegacySlug(page.slug) },
   ]);
 }
 
@@ -29,7 +31,7 @@ export async function generateMetadata({
   const page = getLegacyPageBySlug(decodeURIComponent(slug));
   if (!page) return {};
 
-  const path = `/pages/${encodeURIComponent(page.slug)}`;
+  const path = `/pages/${page.slug}`;  // decoded canonical, matches the sitemap
   const canonical = `${base}/${locale}${path}`;
   const description = page.excerpt_text || page.title;
 
