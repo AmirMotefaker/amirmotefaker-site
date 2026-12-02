@@ -4,6 +4,59 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade and the ArvanCloud migration, executed end-to-end
 by the site's AI agent.
 
+## 2026-12-02 19:40 Tehran — Second "site won't open" report (after flushdns, every network): ERR_CONNECTION_RESET — intermittent Iranian route interference confirmed; permanent fix options documented
+
+Owner report: site still unreachable "با هر اینترنتی" (on every network)
+after `ipconfig /flushdns`; screenshot shows **ERR_CONNECTION_RESET** on
+`amirmotefaker.ir/fa` (Chrome). Not a DNS error — the TCP/TLS connection
+to the GitHub Pages IP is being RESET en route.
+
+### Fresh evidence (this session, sandbox + check-host.net)
+- Global: `/` 200 (server: GitHub.com), sitemap 200, all 4 Pages IPs
+  (185.199.108–111.153) answer 200 over SNI amirmotefaker.ir in
+  0.017–0.019 s; latest deploy runs success (Foundation Gate + Deploy,
+  15:02 UTC).
+- Arvan DNS API now **geo-blocked** from every non-Iranian vantage
+  (sandbox WAF 404 "blocked from your IP or your location") — the
+  4-record hardening stays on the daily 03:23 UTC retry in site-ops.yml
+  and/or needs the Arvan panel from inside Iran.
+- Enforce-HTTPS PUT retested: 403 again (PAT lacks Pages write; official
+  position unchanged — client-side upgrade script is the mechanism).
+- Iran probes:
+  - 15:47 UTC ping: ir1 (Tehran) + ir8 → OK ~80 ms to 185.199.108.153;
+    TCP 443 connect OK from both.
+  - 15:52 UTC HTTP `/fa`: **ir1 Tehran, ir2 Isfahan, ir4 Shiraz, ir8
+    Tehran — ALL HTTP 301 OK** (correct redirect via 185.199.108.153).
+  - Monitor history flapping: 14:46 UTC `ir:false` → 14:55 UTC
+    `ir:true` → 15:47–15:52 UTC all OK. Uptime window still 100%.
+
+### Verdict
+The site is fully UP worldwide AND reachable from Iranian datacenter
+networks (multiple ASNs, three cities) at this moment. The owner's
+ERR_CONNECTION_RESET on residential/mobile ISPs matches **intermittent
+ISP-level interference (RST injection) on Iranian consumer routes toward
+the GitHub Pages/Fastly IP range 185.199.108.0/24** — it flaps by hour
+and by ISP, so probes from datacenter networks succeed while consumer
+connections get reset. flushdns cannot fix a mid-path reset.
+
+### What this means going forward (decision needed from owner)
+1. Retry over time — the interference is intermittent; the site also
+   serves correctly whenever the route lets the connection through.
+2. **Permanent fix = put an Iranian edge in front of GitHub Pages.**
+   Cloudflare is NOT an option (account suspended 11-28, sanctions).
+   The realistic path is **ArvanCloud CDN in front of the GitHub Pages
+   origin**: DNS is already on Arvan, the panel is reachable from Iran,
+   Iranian edge IPs are never blocked by Iranian ISPs, and the Arvan
+   edge can also serve the server-side http→https 301 (closing the
+   Enforce-HTTPS gap that GitHub's API forbids us to automate). Requires
+   topping up the Arvan wallet (was 78,621 toman below threshold) —
+   after top-up the CDN domain + origin settings can be configured in
+   the panel; everything on the GitHub side needs no changes.
+3. Self-help page remains at /fa/status → "اگر سایت برای شما باز
+   نمی‌شود" (including DNS 1.1.1.1/8.8.8.8, another network, retry later).
+
+No code changes in this entry — diagnosis + evidence only.
+
 ## 2026-12-02 18:55 Tehran — CRITICAL fix: 925 Persian-slug pages 404'd on GitHub Pages since migration
 
 ### Symptom and discovery
