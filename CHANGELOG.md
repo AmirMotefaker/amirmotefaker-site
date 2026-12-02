@@ -1,8 +1,75 @@
-# CHANGELOG — AmirMotefaker.ir (November 27 – December 1, 2026)
+# CHANGELOG — AmirMotefaker.ir (November 27 – December 2, 2026)
 
 Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade and the ArvanCloud migration, executed end-to-end
 by the site's AI agent.
+
+## 2026-12-02 08:30 Tehran — SITE DOWN: ArvanCloud paused the CDN domain (ERR_SSL_VERSION_OR_CIPHER_MISMATCH)
+
+### Symptom
+Browsers fail with **ERR_SSL_VERSION_OR_CIPHER_MISMATCH** on
+https://amirmotefaker.ir — the ArvanCloud edge rejects the TLS handshake
+(alert 40 handshake_failure) for both TLS 1.2 and 1.3. Confirmed from an
+independent datacenter (sandbox): `openssl s_client` → `Cipher is (NONE)`,
+curl → `tlsv1 alert handshake failure`.
+
+### Root cause (diagnosed via ArvanCloud API + local reproduction)
+**One cause, two symptoms: the ArvanCloud wallet balance fell below the
+required threshold — ArvanCloud is suspending the account's services in
+stages.**
+
+- **Stage 1 (~2026-12-01 23:37 UTC): Object Storage writes locked.**
+  Both nightly pipelines (Daily Analytical Note 23:37, Daily Tech News
+  00:12) generated content, but the shared deploy job crashed:
+  `put-bucket-policy` → CLI crash exit 255 (`argument of type 'NoneType'
+  is not iterable` — awscli choking on the error body).
+  Reproduced locally with boto3 and the current S3 key:
+  `head_bucket` OK, `list_buckets` OK, `get_bucket_policy` OK, but
+  `put_object` → **AccessDenied** and `put_bucket_policy` →
+  **AccessDenied** on BOTH endpoints (ir-thr-at1 and ir-central1).
+  → The key is valid; writes are blocked at the account level.
+  Consequence: today's 5 news stories were committed to git (b190228)
+  but never uploaded; the Dec-2 note failed before commit.
+- **Stage 2 (2026-12-02 04:26 UTC): CDN domain paused.**
+  `GET /cdn/4.0/domains` → `restriction: ["paused"]` on
+  amirmotefaker.ir. A paused domain keeps resolving to the CDN anycast
+  IPs but the edge refuses the TLS handshake (alert 40) — browsers show
+  ERR_SSL_VERSION_OR_CIPHER_MISMATCH. Confirmed from an independent
+  datacenter: `openssl s_client` → Cipher is (NONE) on TLS 1.2 and 1.3.
+- **Why the wallet dropped**: the CDN "Basic" (free) plan requires a
+  minimum wallet balance — `GET /cdn/4.0/domains/{id}/plans` shows
+  `basic.needed_balance = 78,621` (Toman), and ArvanCloud's FAQ states
+  that services are cut when the wallet is depleted. Object Storage
+  consumption since 2026-11-30 (672 MB storage, deploy PUT requests,
+  CDN cache-miss GETs from the post-IndexNow crawler wave) consumed the
+  account's initial credit.
+- **Ruled out**: certificate (valid Let's Encrypt, expires 2027-01-30),
+  DNS/NS (correct), code, ArvanCloud platform outage
+  (arvancloudstatus.ir all Operational), the new S3 keys themselves
+  (read-verified OK), the new Groq key (AI generation worked — 5
+  stories generated today).
+
+### Fix (requires account owner — panel login + Iranian payment gateway)
+1. Log in at panel.arvancloud.ir
+2. Wallet (کیف پول): top up at least ~100,000 Toman (Basic plan needs
+   ≥ 78,621 T balance; the CDN plan itself is free — the balance is a
+   guarantee threshold; Object Storage usage is the only real cost).
+3. Open the `amirmotefaker.ir` domain page — if a "resume /
+   فعال‌سازی مجدد" action is shown after top-up, use it. The domain
+   usually auto-resumes within ~15 minutes.
+4. If it does not auto-resume, open a support ticket (پشتیبانی → تیکت
+   جدید): "دامنه amirmotefaker.ir با restriction=paused متوقف شده؛
+   پس از شارژ کیف پول لطفاً فعال‌سازی مجدد انجام شود."
+5. Report back — the deploy will then be re-triggered to push today's
+   5 news stories, regenerate today's analytical note, and re-verify
+   the live site end-to-end.
+
+### Current state while paused
+- Origin (bucket static-website endpoint
+  `amirmotefaker-site.s3-website.ir-central1.arvanstorage.ir`) still
+  serves the full site over HTTPS (verified HTTP 200, real homepage) —
+  only the public edge (CDN) is paused and writes are locked.
+- Git, GitHub Actions, and AI generation continue working.
 
 ## 2026-12-01 11:00 Tehran — Full credential rotation + end-to-end live audit (all green)
 
