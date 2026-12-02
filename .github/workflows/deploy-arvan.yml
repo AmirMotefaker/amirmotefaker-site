@@ -71,56 +71,77 @@ jobs:
 
       # ------------------------------------------------------------------
       # One-time (idempotent): enable GitHub Pages with the "GitHub
-      # Actions" source and register the custom domain. Uses the
-      # workflow's built-in GITHUB_TOKEN, so no extra secret or PAT
-      # permission is needed.
+      # Actions" source and register the custom domain. Creating the site
+      # requires repo-admin rights that neither GITHUB_TOKEN nor the
+      # current fine-grained PAT have — if the site does not exist yet,
+      # this step prints the exact one-click instruction instead of
+      # failing, and the Pages deploy steps below are skipped gracefully.
       # ------------------------------------------------------------------
-      - name: Enable GitHub Pages + custom domain (idempotent)
+      - name: Enable GitHub Pages + custom domain (idempotent, non-fatal)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: AmirMotefaker/amirmotefaker-site
         run: |
-          set -euo pipefail
-          echo "→ checking Pages site…"
+          set -uo pipefail
           if gh api "repos/$REPO/pages" >/tmp/pages.json 2>/dev/null; then
-            echo "Pages already enabled."
+            echo "Pages already enabled ✅"
+            echo "pages_enabled=true" >> "$GITHUB_OUTPUT"
           else
-            echo "→ creating Pages site (build_type=workflow)…"
-            gh api --method POST "repos/$REPO/pages" \
-              -f build_type=workflow >/tmp/pages.json
-            echo "Pages created."
+            echo "pages_enabled=false" >> "$GITHUB_OUTPUT"
+            if gh api --method POST "repos/$REPO/pages" -f build_type=workflow >/tmp/pages.json 2>/dev/null; then
+              echo "Pages created via API ✅"; echo "pages_enabled=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "::warning::GitHub Pages is not enabled on this repo yet. ONE manual step needed: repo → Settings → Pages → Build and deployment → Source: 'GitHub Actions' (and set Custom domain = amirmotefaker.ir). The next push will then deploy automatically."
+            fi
           fi
-          echo "→ setting custom domain amirmotefaker.ir…"
-          gh api --method PUT "repos/$REPO/pages" \
-            -f cname=amirmotefaker.ir || echo "::warning::could not set cname (will retry on next run)"
-          echo "→ enforcing HTTPS as soon as the certificate is ready…"
-          gh api --method PUT "repos/$REPO/pages" \
-            -F https_enforced=true || echo "::warning::https_enforced deferred (certificate not ready yet — normal before DNS points here)"
+        id: pages_setup
+
+      - name: Register custom domain on Pages (non-fatal)
+        if: steps.pages_setup.outputs.pages_enabled == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: AmirMotefaker/amirmotefaker-site
+        run: |
+          gh api --method PUT "repos/$REPO/pages" -f cname=amirmotefaker.ir \
+            && echo "custom domain set via API" \
+            || echo "::warning::could not set cname via API — the CNAME file in the artifact covers it"
+          gh api --method PUT "repos/$REPO/pages" -F https_enforced=true \
+            || echo "::warning::https_enforced deferred (certificate not ready yet — normal before DNS points here)"
 
       - name: Report Pages URL
         id: pages-url
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if gh api "repos/AmirMotefaker/amirmotefaker-site/pages" --jq '.html_url' >/dev/null 2>&1; then
-            url=$(gh api "repos/AmirMotefaker/amirmotefaker-site/pages" --jq '.html_url')
-          else
-            url="https://amirmotefaker.ir"
+          url="https://amirmotefaker.ir"
+          if [ "${{ steps.pages_setup.outputs.pages_enabled }}" = "true" ]; then
+            url=$(gh api "repos/AmirMotefaker/amirmotefaker-site/pages" --jq '.html_url' 2>/dev/null || echo "$url")
           fi
           echo "url=$url" >> "$GITHUB_OUTPUT"
           echo "Pages URL: $url"
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Configure Pages
+        if: steps.pages_setup.outputs.pages_enabled == 'true'
         uses: actions/configure-pages@v5
 
+      - name: Add CNAME file for the custom domain
+        run: echo "amirmotefaker.ir" > apps/web/out/CNAME
+
       - name: Upload Pages artifact
+        if: steps.pages_setup.outputs.pages_enabled == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: apps/web/out
 
       - name: Deploy to GitHub Pages
+        if: steps.pages_setup.outputs.pages_enabled == 'true'
         id: pages_deploy
         uses: actions/deploy-pages@v4
+
+      - name: Skip notice (Pages not enabled yet)
+        if: steps.pages_setup.outputs.pages_enabled != 'true'
+        run: echo "⏭ Pages deploy skipped — waiting for the one-time 'Settings → Pages → Source: GitHub Actions' click. Everything else (build, Arvan backup) ran fine."
 
       # ------------------------------------------------------------------
       # Arvan S3 backup — best effort. The account is currently
