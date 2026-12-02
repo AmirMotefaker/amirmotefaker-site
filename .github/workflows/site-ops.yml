@@ -1,0 +1,75 @@
+name: Site Ops (reachability + DNS + HTTPS)
+
+# عملیات‌های سایت — تشخیص مسیر ایران + مقاوم‌سازی DNS + فعال‌سازی HTTPS
+#
+# 1) Iran reachability   — probes https://amirmotefaker.ir from Iranian
+#    nodes via check-host.net (runner-side; the sandbox cannot reach it).
+# 2) DNS hardening       — ensures all 4 GitHub Pages A records exist for
+#    @ and www via the Arvan DNS API (key from repo secret ARVAN_API_KEY,
+#    never committed).
+# 3) Enforce HTTPS       — PUT /repos/…/pages {"https_enforced":true} with
+#    the job's GITHUB_TOKEN (pages:write). Fallback: reported in the log.
+# 4) Verification        — http→https redirect + fresh DNS resolution.
+#
+# Trigger: push to .ci-trigger-siteops (dispatch API needs a PAT scope we
+# do not use), or manual workflow_dispatch from the Actions tab.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".ci-trigger-siteops"]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  actions: read
+
+concurrency:
+  group: site-ops
+  cancel-in-progress: true
+
+jobs:
+  ops:
+    name: Iran check + DNS 4x A + enforce HTTPS
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: 1) Reachability from Iran nodes (check-host.net)
+        run: bash scripts/ops/iran_reachability.sh
+
+      - name: 2) DNS - ensure all 4 GitHub Pages A records (@ + www)
+        env:
+          ARVAN_API_KEY: ${{ secrets.ARVAN_API_KEY }}
+        run: python3 scripts/ops/dns_pages_records.py
+
+      - name: 3) Enforce HTTPS (server-side 301 http -> https)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "--- PUT https_enforced=true (GITHUB_TOKEN, pages:write) ---"
+          code=$(curl -sS -o /tmp/put.json -w '%{http_code}' -X PUT \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H 'Accept: application/vnd.github+json' \
+            -H 'Content-Type: application/json' \
+            -d '{"https_enforced":true}' \
+            https://api.github.com/repos/AmirMotefaker/amirmotefaker-site/pages || true)
+          echo "HTTP $code"; cat /tmp/put.json || true; echo
+          echo "--- current Pages config ---"
+          curl -sS -H "Authorization: Bearer $GH_TOKEN" \
+            https://api.github.com/repos/AmirMotefaker/amirmotefaker-site/pages \
+            | python3 -c 'import json,sys; d=json.load(sys.stdin); print("https_enforced =", d.get("https_enforced"), "| cert =", (d.get("https_certificate") or {}).get("state"))'
+
+      - name: 4) Verify http->https redirect and DNS propagation
+        run: |
+          sleep 20
+          echo "--- http://amirmotefaker.ir (expect 301 -> https) ---"
+          curl -sS -o /dev/null -w '%{http_code} redirect=%{redirect_url}\n' --max-time 20 http://amirmotefaker.ir/ || true
+          echo "--- fresh DNS ---"
+          for i in 1 2 3; do dig +short amirmotefaker.ir @1.1.1.1 | tr '\n' ' '; echo; sleep 5; done
+          echo "--- https still healthy ---"
+          curl -sS -o /dev/null -w 'https://amirmotefaker.ir -> %{http_code} (%{time_total}s)\n' --max-time 20 https://amirmotefaker.ir/ || true

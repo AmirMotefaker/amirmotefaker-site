@@ -1,0 +1,55 @@
+#!/usr/bin/env bash
+# Reachability of https://amirmotefaker.ir from inside Iran (and worldwide)
+# via the check-host.net public API. Runs from a GitHub Actions runner
+# (check-host.net is unreachable from some sandboxes).
+#
+# Output: node list (highlighting Iran nodes) + per-node HTTP results.
+set -u
+
+HOST_ESC="https%3A%2F%2Famirmotefaker.ir%2F"
+
+echo "== Starting check-http on check-host.net =="
+RESP=$(curl -sS --max-time 40 -H 'Accept: application/json' \
+  "https://check-host.net/check-http?host=${HOST_ESC}&max_nodes=25") || { echo "check-host unreachable"; exit 0; }
+
+RID=$(echo "$RESP" | python3 -c 'import json,sys;print(json.load(sys.stdin).get("request_id",""))' 2>/dev/null)
+if [ -z "$RID" ]; then echo "No request_id, raw response:"; echo "$RESP"; exit 0; fi
+echo "request_id: $RID"
+
+echo "== Nodes (location info) =="
+echo "$RESP" | python3 -c '
+import json,sys
+d=json.load(sys.stdin)
+for k,v in (d.get("nodes") or {}).items():
+    print(f"{k}\t{v}")
+' | tee /tmp/nodes.txt
+echo "--- Iran nodes only:"
+grep -iE "iran|ir[0-9]*\.node" /tmp/nodes.txt || echo "(no Iran nodes in this run)"
+
+echo "== Waiting 40s for probe results =="
+sleep 40
+echo "== Results (per node) =="
+curl -sS --max-time 40 -H 'Accept: application/json' \
+  "https://check-host.net/check-result/${RID}" > /tmp/result.json
+cat /tmp/result.json | python3 -c '
+import json,sys
+d=json.load(sys.stdin)
+rows=[]
+ok=fail=pend=0
+for node,res in sorted(d.items()):
+    if res is None or res==[None]:
+        state="PENDING/NO-DATA"; status="PEND"; pend+=1
+    elif isinstance(res,list) and len(res)>=2 and isinstance(res[1],dict):
+        custom=str(res[1].get("custom",""))
+        t=res[0]
+        good = custom[:1] in ("2","3")
+        state=f"{custom} ({t}s)"
+        status="OK" if good else "FAIL"
+        ok+=1 if good else 0; fail+=0 if good else 1
+    else:
+        state=str(res)[:80]; status="FAIL"; fail+=1
+    rows.append(f"[{status:4}] {node:40} {state}")
+print("\n".join(rows))
+print(f"\nSUMMARY: {ok} OK / {fail} FAIL / {pend} PENDING of {len(d)} nodes")
+print("check-host http result: [time, {custom: HTTP-status + timing}] ; error strings = connectivity failure")
+'
