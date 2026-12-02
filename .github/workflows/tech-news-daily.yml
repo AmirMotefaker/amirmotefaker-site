@@ -25,6 +25,11 @@ on:
 
 permissions:
   contents: write
+  # the called deploy workflow (GitHub Pages) needs these;
+  # a reusable workflow cannot elevate beyond its caller's grant
+  pages: write
+  id-token: write
+  actions: read
 
 concurrency:
   group: daily-tech-news
@@ -84,7 +89,7 @@ jobs:
           git push
 
   deploy:
-    name: Deploy site to ArvanCloud
+    name: Deploy site (GitHub Pages + Arvan backup)
     needs: publish
     if: always() && needs.publish.result == 'success'
     uses: ./.github/workflows/deploy-arvan.yml
