@@ -45,4 +45,4 @@ Thumbs.db
 *.temp
 
 # Cache
-.cache/
+.cache/__pycache__/
