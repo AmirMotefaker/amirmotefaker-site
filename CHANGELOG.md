@@ -4,6 +4,52 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade and the ArvanCloud migration, executed end-to-end
 by the site's AI agent.
 
+## 2026-12-03 10:45 Tehran — 🎉 COMPLETE: apex domain now served through the Arvan CDN edge — verified 4/4 Iranian cities, server-side HTTPS 301 live, full content OK
+
+Owner toggled the cloud ON for the @ record (and www earlier). The
+migration to the Iran-reachable architecture is COMPLETE and verified.
+
+### Live verification (06:33–06:35 UTC)
+- DNS: amirmotefaker.ir and www both → Arvan edge 185.143.233.64 /
+  185.143.234.64 (no more direct GitHub Pages IPs).
+- **Iran: 4/4 cities HTTP 200 in 0.82–0.84 s** through the Arvan edge
+  (Tehran ×2, Isfahan, Shiraz) — the ERR_CONNECTION_RESET era is over.
+- **Server-side HTTPS enforcement is LIVE**: http://amirmotefaker.ir →
+  301 (Server: ArvanCloud) → https:// (4 ms edge time). The
+  API-locked GitHub "Enforce HTTPS" checkbox is now irrelevant.
+- Content spot-checks via the edge, all 200: /, /fa/, /en/,
+  /fa/news/net-zero-چیست؟ (Persian slug), today's note
+  (2026-12-03), /fa/status/, sitemap.xml, favicon.ico.
+- Caching observed working: x-origin-cache HIT + x-cache HIT via
+  varnish; edge TTL 600 s (max-age) — new deploys appear at the edge
+  within ≤10 minutes of the S3/Pages sync.
+
+### Current architecture (final)
+```
+Iranian visitor ──► Arvan CDN edge (Iran, TLS, http→https 301, cache)
+                        └─ origin: GitHub Pages (amirmotefaker.ir on
+                           185.199.x.x — reachable from Arvan's servers)
+World visitors ──► same Arvan edge (global POPs)
+GitHub repo ──► Actions deploy ──► Pages (origin) + S3 mirror (standby
+                                     origin, auto-synced every deploy)
+```
+- Origin is currently GitHub Pages (x-github-request-id in responses).
+  Optional optimization, offered to the owner: switch the CDN origin to
+  the in-country S3 mirror (amirmotefaker-site.s3-website.ir-thr-at1.
+  arvanstorage.ir) to cut the per-miss origin round-trip (edge→UK
+  observed). Where in the panel: CDN → دامنه‌ها → the ⚙/⋮ icon or
+  "مدیریت" beside amirmotefaker.ir → تنظیمات دامنه → آدرس مبدأ.
+- Fail-safety unchanged: if the Arvan wallet ever runs out again, the
+  30-second recovery is to switch @/www proxy OFF in Arvan DNS (site
+  falls back to GitHub Pages globally within DNS TTL ~2 min); the
+  15-minute monitor detects any gap and /status stays independent.
+
+### Monitor
+The 15-minute monitor now measures the site through the Arvan edge
+(same public URLs), so Iran-reachability and world-reachability are the
+same path users take. history.json `https` flag is expected to flip to
+true on the next run (server-side 301 now answers on port 80).
+
 ## 2026-12-03 10:15 Tehran — CDN edge LIVE for www (verified from 4 Iranian cities); ONE step remains: proxy the apex @ record
 
 Owner completed the panel steps ("انجام شد"). Live verification from the
