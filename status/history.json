@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-02T14:55:04Z",
+ "updatedAt": "2026-12-03T08:16:36Z",
  "intervalMinutes": 15,
  "uptimeWindowHours": 48,
- "uptime": 100.0,
+ "uptime": 80.0,
  "lastDeploy": {
   "ok": true,
-  "at": "2026-12-02T14:54:46Z",
-  "sha": "4c71de4"
+  "at": "2026-12-03T05:54:40Z",
+  "sha": "b27df43"
  },
  "entries": [
   {
@@ -38,6 +38,15 @@
    "https": false,
    "dnsRecords": 1,
    "ir": true
+  },
+  {
+   "t": "2026-12-03T08:16:36Z",
+   "ok": false,
+   "ms": 1120,
+   "failed": [],
+   "https": true,
+   "dnsRecords": 0,
+   "ir": false
   }
  ]
 }

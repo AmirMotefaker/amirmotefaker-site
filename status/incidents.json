@@ -19,6 +19,16 @@
    "status": "resolved",
    "detailFa": "موجودی کیف پول ArvanCloud از آستانهٔ الزامی (۷۸,۶۲۱ تومان) کمتر شد؛ ابتدا نوشتن روی Object Storage قفل شد و سپس دامنهٔ CDN روی حالت paused قرار گرفت و مرورگرها خطای ERR_SSL_VERSION_OR_CIPHER_MISMATCH می‌گرفتند. سایت با مهاجرت دائمی و رایگان به GitHub Pages بازگشت و هرگز دیگر به کیف پول وابسته نیست.",
    "detailEn": "The ArvanCloud wallet fell below the required threshold (78,621 Toman); Object Storage writes were locked first, then the CDN domain was paused and browsers showed ERR_SSL_VERSION_OR_CIPHER_MISMATCH. The site was restored by permanently migrating to free GitHub Pages and no longer depends on any wallet."
+  },
+  {
+   "id": "auto-2026-12-03T08:16:36Z",
+   "titleFa": "اختلال در دسترسی سایت (DNS/TLS)",
+   "titleEn": "Site availability issue (DNS/TLS)",
+   "started": "2026-12-03T08:16:36Z",
+   "status": "ongoing",
+   "auto": true,
+   "detailFa": "پایش خودکار ۱۵ دقیقه‌ای خطا ثبت کرد؛ صفحهٔ وضعیت را برای جزئیات ببینید.",
+   "detailEn": "The 15-minute automated monitor recorded a failure; see the status page for details."
   }
  ]
 }
