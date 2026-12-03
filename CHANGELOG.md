@@ -4,6 +4,72 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade and the ArvanCloud migration, executed end-to-end
 by the site's AI agent.
 
+## 2026-12-03 12:40 Tehran — Career infographic, professional footer redesign with 4 new dedicated pages, full responsive audit (15 viewport checks, zero overflow)
+
+Owner request (three parts): an attractive infographic for the Journey
+page; a professional, de-cluttered footer with the important items found
+in modern entrepreneur sites (every item must have its own dedicated
+page); and a fully responsive site verified across devices.
+
+### 1. Career-journey infographic (commit 59557d9)
+- New component `CareerInfographic.tsx` (+ CSS module) on
+  /{fa,en}/resume, placed right after the hero.
+- Metro-style timeline of FIVE eras distilled from the documented
+  record: 1990 DOS & hardware start → 1997–2006 global brand
+  representations (LG, Samsung, HP, ASUS, GIGABYTE, Transcend) →
+  2010s enterprise IT & sales → 2024 Data & AI (DataMoon) → 2025
+  founding PrimeSYS. Custom line icons per era, glowing nodes, gradient
+  track, year chips, numbered chapter cards (fifth node accented blue).
+- 4-stat band computed live from the content registries: 30+ years,
+  11 products, 20 brands represented, 15 certificates & licenses.
+- Pure CSS/SVG — zero client JavaScript (static-export safe), fully
+  RTL/LTR via logical properties, horizontal layout on desktop
+  (≥960px), vertical timeline on mobile, light-theme support.
+
+### 2. Footer redesign — de-cluttered, professional, complete
+- Before: 7 quick-links + ALL 11 products × 2 names + contact block —
+  crowded. After: a clean 4-column layout:
+  1. Brand: avatar, name, tagline, bio, all 10 verified social icons
+     (brand-glyph buttons), product-count badge.
+  2. Quick Links: the 6 main sections + home.
+  3. Products: top 6 products + "مشاهده همه محصولات" CTA.
+  4. Contact: email, phone, city, contact CTA, and a live "وضعیت سایت"
+     link with a pulsing green status dot.
+- New bottom legal bar: حریم خصوصی · شرایط استفاده · خط‌مشی کوکی‌ها ·
+  برای رسانه‌ها · نقشه سایت (sitemap.xml) · خوراک RSS (feed.xml).
+
+### 3. Four new dedicated bilingual pages (every footer item → a page)
+- `/{fa,en}/privacy` — privacy policy (static site, no trackers, CDN
+  logs, your rights, data-deletion contact).
+- `/{fa,en}/terms` — terms of use (ownership: share-with-attribution
+  yes / commercial republication needs permission; accuracy disclaimer;
+  acceptable use; Iranian governing law).
+- `/{fa,en}/cookies` — cookie policy (zero tracking cookies; theme
+  preference in on-device localStorage; CDN cache explanation).
+- `/{fa,en}/press` — press & media kit: quotable short bio (fa/en), key
+  facts, official photo + icon direct links, interview-request path.
+- Built on a new reusable `InfoPage` template (hero + section cards +
+  revision date + back-home), content in `content/legal-pages.tsx`;
+  per-page metadata (canonical + hreflang + robots) and all 8 URLs
+  added to sitemap.xml.
+
+### 4. Responsive audit — programmatic, 15 page/viewport combinations
+Tooling: headless Chrome (agent-browser) against the production build
+served locally, with scripted DOM checks (scrollWidth vs viewport,
+element geometry) — more precise than eyeballing screenshots:
+- Viewports: 390×844 & 360×740 (phones), 768×1024 (tablet), 1280×800
+  and 1440×900 (laptop/desktop).
+- Pages: fa home, fa/en resume, fa press, fa news, fa contact, fa
+  products, fa status, fa notes, fa thesis, fa privacy, en home, en
+  press, en privacy.
+- Result: **zero horizontal overflow on every combination**; mobile
+  hamburger menu verified to open with all 7 nav links, 12 product
+  links, theme toggle and locale switch; infographic measured
+  horizontal (all 5 items share the same top coordinate) on desktop
+  and vertical on 390px; console clean (no JS errors).
+- Infographic and footer both carry explicit breakpoints at 960/640/
+  480/360px; footer legal bar wraps cleanly at 640px.
+
 ## 2026-12-03 10:45 Tehran — 🎉 COMPLETE: apex domain now served through the Arvan CDN edge — verified 4/4 Iranian cities, server-side HTTPS 301 live, full content OK
 
 Owner toggled the cloud ON for the @ record (and www earlier). The
