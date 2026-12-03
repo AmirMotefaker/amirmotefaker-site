@@ -1,5 +1,6 @@
 import Link from "next/link";
 import LegacyPageContent from "@/components/founder/LegacyPageContent";
+import CareerInfographic from "@/components/founder/CareerInfographic";
 import {
   certifications,
   education,
@@ -61,6 +62,8 @@ export default function CareerPage({ locale }: { locale: Locale }) {
           <article><strong>{formatCount(professionalLicenses.length, locale)}</strong><span>{fa ? "مجوز و صلاحیت حرفه‌ای" : "Professional licenses / qualifications"}</span></article>
         </div>
       </section>
+
+      <CareerInfographic locale={locale} />
 
       <section className={`wrap ${styles.section}`}>
         <div className={styles.sectionHead}>

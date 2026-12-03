@@ -30,6 +30,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["/news", 0.9, "daily"],
     ["/contact", 0.65, "monthly"],
     ["/status", 0.3, "daily"],
+    ["/privacy", 0.3, "yearly"],
+    ["/terms", 0.3, "yearly"],
+    ["/cookies", 0.3, "yearly"],
+    ["/press", 0.5, "monthly"],
   ] as const;
 
   const posts = getNewsIndex();

@@ -5,6 +5,7 @@ import { brandRegistry } from "@/content/brand-registry";
 import ThemeToggle from "@/components/founder/ThemeToggle";
 import AuthAction from "@/components/founder/AuthAction";
 import LocaleSwitch from "@/components/founder/LocaleSwitch";
+import { SocialGlyph, getSocialBrands } from "@/components/founder/SocialIcons";
 import { formatSiteYear, localeDigits } from "@/lib/locale-format";
 import styles from "./FounderShell.module.css";
 import megaFix from "./FounderMegaMenuFix.module.css";
@@ -19,6 +20,9 @@ const labels = {
     quickLinks: "دسترسی سریع", productLinks: "پرتفوی محصولات", contactBlock: "ارتباط", rights: "تمام حقوق محفوظ است.",
     languageSwitch: "تغییر زبان", menu: "منو", soon: "به‌زودی", portfolioCount: "محصول مستقل",
     productMenuHint: "مشاهده صفحه اختصاصی محصول", explorePortfolio: "مشاهده همه محصولات",
+    followMe: "همراه من در شبکه‌ها",
+    privacy: "حریم خصوصی", terms: "شرایط استفاده", cookies: "خط‌مشی کوکی‌ها", press: "برای رسانه‌ها",
+    rss: "خوراک RSS",
   },
   en: {
     home: "Home", about: "About", products: "Products", thesis: "Thesis", notes: "Notes",
@@ -28,6 +32,9 @@ const labels = {
     quickLinks: "Quick Links", productLinks: "Product Portfolio", contactBlock: "Contact", rights: "All rights reserved.",
     languageSwitch: "Change language", menu: "Menu", soon: "Coming soon", portfolioCount: "independent products",
     productMenuHint: "Open dedicated product page", explorePortfolio: "Explore all products",
+    followMe: "Follow me",
+    privacy: "Privacy Policy", terms: "Terms of Use", cookies: "Cookie Policy", press: "Press & Media",
+    rss: "RSS Feed",
   },
 };
 
@@ -48,11 +55,6 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
     { href: `/${locale}/resume`, label: l.timeline },
     { href: `/${locale}/about`, label: l.about },
     { href: `/${locale}/contact`, label: l.contact },
-  ];
-  const footerNavigation = [
-    { href: `/${locale}`, label: l.home },
-    ...navigation,
-    { href: `/${locale}/status`, label: l.status },
   ];
   const productName = (p: (typeof brandRegistry)[number]) => fa ? p.nameFa : p.name;
   const productSecondary = (p: (typeof brandRegistry)[number]) => fa ? p.name : p.nameFa;
@@ -132,25 +134,31 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
               <div className={styles.footerBrandCopy}><strong>{fa ? founder.nameFa : founder.nameEn}</strong><small>{l.interest}</small></div>
             </div>
             <p>{l.footerText}</p>
+            <div className={styles.footerSocials} aria-label={l.followMe}>
+              {getSocialBrands(locale).map(brand => (
+                <a key={brand.name} href={brand.href} target="_blank" rel="noopener noreferrer" className={styles.footerSocial} title={fa ? brand.labelFa : brand.labelEn} aria-label={fa ? brand.labelFa : brand.labelEn}>
+                  <SocialGlyph name={brand.name} size={17}/>
+                </a>
+              ))}
+            </div>
             <div className={styles.footerPortfolioBadge}><strong>{productCount}</strong><span>{l.portfolioCount}</span></div>
           </div>
 
-          <div className={styles.footerNavBlock}>
+          <nav className={styles.footerNavBlock} aria-label={l.quickLinks}>
             <h3>{l.quickLinks}</h3>
             <div className={styles.footerNavLinks}>
-              {footerNavigation.map(item => <Link key={item.href} href={item.href}>{item.label}<span>↗</span></Link>)}
-              <Link href={`/${locale}/products`}>{l.products}<span>↗</span></Link>
-              <AuthAction locale={locale} variant="footer" />
+              {navigation.map(item => <Link key={item.href} href={item.href}>{item.label}<span>↗</span></Link>)}
+              <Link href={`/${locale}`}>{l.home}<span>↗</span></Link>
             </div>
-          </div>
+          </nav>
 
           <div className={styles.footerProductsBlock}>
             <div className={styles.footerProductsHead}>
               <h3>{l.productLinks}</h3>
-              <Link href={`/${locale}/products`}>{l.explorePortfolio}</Link>
+              <Link href={`/${locale}/products`}>{l.explorePortfolio}<ArrowIcon /></Link>
             </div>
             <div className={styles.footerProductGrid}>
-              {brandRegistry.map(product => (
+              {brandRegistry.slice(0, 6).map(product => (
                 <Link key={product.slug} href={`/${locale}/products/${product.slug}`} className={styles.footerProductLink}>
                   <strong>{productName(product)}</strong>
                   <small dir={secondaryDirection}>{productSecondary(product)}</small>
@@ -165,10 +173,19 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
             <a href={`tel:${founder.phoneHref}`} dir="ltr">{fa ? localeDigits(founder.phone, locale) : founder.phone}</a>
             <span>{fa ? founder.cityFa : founder.cityEn}</span>
             <Link href={`/${locale}/contact`} className={styles.footerContactCta}>{l.contact}<ArrowIcon /></Link>
+            <Link href={`/${locale}/status`} className={styles.footerStatusLink}><span className={styles.statusDot} aria-hidden="true" />{l.status}</Link>
           </div>
         </div>
         <div className={`wrap ${styles.footerBottom}`}>
           <span>© {formatSiteYear(new Date(), locale)} {title}. {l.rights}</span>
+          <nav className={styles.footerLegal} aria-label={fa ? "صفحات حقوقی" : "Legal"}>
+            <Link href={`/${locale}/privacy`}>{l.privacy}</Link>
+            <Link href={`/${locale}/terms`}>{l.terms}</Link>
+            <Link href={`/${locale}/cookies`}>{l.cookies}</Link>
+            <Link href={`/${locale}/press`}>{l.press}</Link>
+            <a href="/sitemap.xml">{l.sitemap}</a>
+            <a href="/feed.xml">{l.rss}</a>
+          </nav>
           <span className={styles.footerDomain}>AmirMotefaker.ir</span>
         </div>
       </footer>

@@ -1,0 +1,86 @@
+/* Career journey infographic — horizontal metro timeline on desktop,
+   vertical on mobile. RTL/LTR safe via logical properties. */
+
+.section{margin-top:8px;padding-block:26px 8px}
+.head{display:flex;flex-direction:column;gap:10px;margin-bottom:40px;text-align:center;align-items:center}
+.head span{font-size:11px;font-weight:800;letter-spacing:.22em;color:#c9ff4a}
+.head h2{margin:0;font-size:clamp(22px,3.2vw,34px);font-weight:850;line-height:1.35;max-width:640px}
+.head p{margin:0;max-width:520px;color:#9b9ba4;font-size:13.5px;line-height:2}
+
+/* ---- timeline ---- */
+.timeline{position:relative}
+.track{position:absolute;top:25px;inset-inline:26px;height:2px;border-radius:2px;
+  background:linear-gradient(90deg,rgba(201,255,74,.15),rgba(201,255,74,.75),rgba(80,200,255,.75),rgba(201,255,74,.15))}
+.trackGlow{position:absolute;inset-inline:0;top:-5px;height:12px;filter:blur(14px);
+  background:linear-gradient(90deg,transparent,rgba(201,255,74,.35),rgba(80,200,255,.3),transparent)}
+[dir="rtl"] .track{background:linear-gradient(-90deg,rgba(201,255,74,.15),rgba(201,255,74,.75),rgba(80,200,255,.75),rgba(201,255,74,.15))}
+[dir="rtl"] .trackGlow{background:linear-gradient(-90deg,transparent,rgba(201,255,74,.35),rgba(80,200,255,.3),transparent)}
+
+.eras{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.era{position:relative;display:flex;flex-direction:column;align-items:center}
+
+.node{position:relative;z-index:1;display:flex;align-items:center;justify-content:center}
+.dot{position:absolute;width:14px;height:14px;border-radius:50%;background:#0b0b0d;border:2.5px solid #c9ff4a;box-shadow:0 0 0 5px rgba(201,255,74,.14),0 0 18px rgba(201,255,74,.4)}
+.nodeIcon{width:50px;height:50px;margin-top:0;display:grid;place-items:center;border-radius:16px;color:#f2f2f4;
+  background:linear-gradient(150deg,#15161a,#0a0a0c);border:1px solid rgba(255,255,255,.14);
+  box-shadow:0 14px 34px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.07);transition:transform .25s,border-color .25s}
+.nodeIcon svg{width:24px;height:24px}
+.era:hover .nodeIcon{transform:translateY(-3px);border-color:rgba(201,255,74,.5)}
+.era:last-child .dot{border-color:#50c8ff;box-shadow:0 0 0 5px rgba(80,200,255,.14),0 0 20px rgba(80,200,255,.5)}
+.era:last-child .nodeIcon{color:#cdeeff;border-color:rgba(80,200,255,.4)}
+
+.card{position:relative;width:100%;margin-top:16px;padding:16px 15px 26px;border-radius:18px;overflow:hidden;
+  background:linear-gradient(165deg,rgba(255,255,255,.05),rgba(255,255,255,.015));
+  border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(4px);transition:transform .25s,border-color .25s,background .25s}
+.card::before{content:"";position:absolute;inset:0 0 auto;height:2px;
+  background:linear-gradient(90deg,transparent,rgba(201,255,74,.65),transparent);opacity:.7}
+.era:last-child .card::before{background:linear-gradient(90deg,transparent,rgba(80,200,255,.8),transparent)}
+.era:hover .card{transform:translateY(-4px);border-color:rgba(201,255,74,.3)}
+.era:last-child:hover .card{border-color:rgba(80,200,255,.4)}
+
+.year{display:inline-block;padding:4px 10px;border-radius:999px;font-size:11.5px;font-weight:800;letter-spacing:.04em;
+  color:#c9ff4a;background:rgba(201,255,74,.09);border:1px solid rgba(201,255,74,.22)}
+.era:last-child .year{color:#8adcff;background:rgba(80,200,255,.09);border-color:rgba(80,200,255,.25)}
+.card h3{margin:12px 0 8px;font-size:14.5px;font-weight:800;line-height:1.5}
+.card p{margin:0;font-size:11.8px;line-height:1.95;color:#9b9ba4}
+.chapter{position:absolute;bottom:8px;inset-inline-end:12px;font-size:20px;font-weight:850;line-height:1;
+  color:rgba(255,255,255,.07);font-variant-numeric:tabular-nums}
+
+/* ---- stats band ---- */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:34px}
+.stat{display:flex;flex-direction:column;align-items:center;gap:6px;padding:20px 12px;border-radius:18px;text-align:center;
+  background:linear-gradient(165deg,rgba(201,255,74,.05),rgba(255,255,255,.015));border:1px solid rgba(255,255,255,.09)}
+.stat strong{font-size:clamp(26px,3.4vw,38px);font-weight:850;line-height:1;
+  background:linear-gradient(120deg,#c9ff4a,#8adcff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{font-size:11.5px;color:#9b9ba4;line-height:1.8}
+
+/* ---- responsive: vertical timeline on mobile ---- */
+@media(max-width:960px){
+  .eras{grid-template-columns:1fr;gap:0}
+  .track{top:30px;inset-inline-start:24px;inset-inline-end:auto;bottom:30px;width:2px;height:auto;
+    background:linear-gradient(180deg,rgba(201,255,74,.7),rgba(80,200,255,.7))}
+  .trackGlow{inset-inline:0;top:-5px;height:100%;width:12px;filter:blur(14px);
+    background:linear-gradient(180deg,rgba(201,255,74,.3),rgba(80,200,255,.25))}
+  .era{flex-direction:row;align-items:stretch;gap:16px;padding-block:9px}
+  .node{flex:0 0 50px;align-items:flex-start;padding-top:6px}
+  .card{margin-top:0;flex:1;padding:15px 16px 28px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:28px}
+}
+@media(max-width:480px){
+  .head{margin-bottom:30px}
+  .node{flex-basis:44px}
+  .nodeIcon{width:44px;height:44px;border-radius:14px}
+  .nodeIcon svg{width:21px;height:21px}
+  .dot{width:12px;height:12px}
+  .card h3{font-size:13.8px}
+  .card p{font-size:11.2px}
+  .stat{padding:16px 10px}
+}
+
+/* light theme */
+:global([data-theme="light"]) .nodeIcon{background:linear-gradient(150deg,#fff,#f1f1f4);color:#18181c;border-color:rgba(0,0,0,.12)}
+:global([data-theme="light"]) .dot{background:#fff}
+:global([data-theme="light"]) .card{background:#fff;border-color:rgba(0,0,0,.09)}
+:global([data-theme="light"]) .card p,:global([data-theme="light"]) .stat span,:global([data-theme="light"]) .head p{color:#5f6068}
+:global([data-theme="light"]) .stat{background:#fbfbfd;border-color:rgba(0,0,0,.08)}
+:global([data-theme="light"]) .chapter{color:rgba(0,0,0,.06)}
