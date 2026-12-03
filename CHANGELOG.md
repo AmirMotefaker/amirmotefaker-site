@@ -4,6 +4,68 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade and the ArvanCloud migration, executed end-to-end
 by the site's AI agent.
 
+## 2026-12-03 09:10 Tehran — Arvan wallet topped up: S3 backup fully restored & re-synced; CDN re-enable plan handed to owner
+
+Owner confirmed the ArvanCloud wallet top-up. Everything that could be
+done from outside Iran was executed and verified this session; the
+final CDN edge switch is a 5-click panel action for the owner (the
+Arvan management API is geo-blocked from every non-Iranian IP, sandbox
+and US Actions runners alike — retested today, WAF 404 block page).
+
+### 1. Wallet top-up verified from the sandbox (boto3, direct S3 API)
+- put_object / get_object / delete_object against
+  s3.ir-thr-at1.arvanstorage.ir → all succeed (writes were
+  AccessDenied before the top-up).
+- The deploy workflow's previously-failing "Ensure public-read bucket
+  policy" step now succeeds too (run 47042019812).
+
+### 2. Full re-sync of the in-country S3 mirror (deploy b27df43)
+- Triggered via `apps/web/.deploy-trigger` (workflow_dispatch needs an
+  actions:write PAT we don't have; the push trigger works fine).
+- Result: complete success — Pages redeployed AND the bucket refreshed
+  with the current build. Verified live on the S3 website endpoint:
+  - favicon.ico / icon.png / apple-icon.png / manifest.webmanifest → 200
+  - PWA icons (icon-192/512, maskable) → 200
+  - Persian decoded slugs (net-zero-چیست؟) → 200
+  - today's auto-published note (2026-12-03, pushed 04:45 UTC by the
+    Daily Analytical Note pipeline) → 200 on BOTH S3 and GitHub Pages
+  - old percent-encoded object keys removed by --delete (double-encoded
+    probe URL → 404 as expected)
+- The bucket is now a complete, current, in-country copy of the site.
+
+### 3. Architecture for permanent Iran access (owner action pending)
+Iranian consumer ISPs intermittently RST connections to GitHub's
+185.199.108.0/24 (see the Dec 2 19:40 entry). The fix is routing
+amirmotefaker.ir through Arvan's Iranian CDN edge, with the S3 mirror
+as origin (fully in-country serving; never blocked by Iranian ISPs):
+
+```
+visitor → Arvan CDN edge (Iranian IPs + intl POPs, free edge TLS)
+        → origin: amirmotefaker-site.s3-website.ir-thr-at1.arvanstorage.ir
+        → kept fresh automatically by every deploy (S3 sync step)
+GitHub Pages stays deployed & monitored as the free global origin
+```
+
+Panel steps given to the owner (CDN → دامنه‌ها → unpause amirmotefaker.ir,
+origin = S3 website endpoint, cloud/proxy toggle ON on @ and www,
+"Redirect to HTTPS" ON for the server-side 301). I will verify live
+(worldwide + Iran probes) the moment the owner confirms.
+
+### 4. Recovery playbook (documented so an Arvan wallet pause can never
+  mean permanent downtime again)
+If Arvan ever pauses the CDN domain again (wallet empty): the site
+comes back in ~30 seconds by switching the DNS @ / www records back to
+plain A 185.199.108.153 (proxy OFF) in the Arvan DNS panel — exactly
+the state before the switch. The 15-minute monitor detects any outage
+within one cycle and /status stays readable independently on GitHub.
+
+### 5. Known limitation (for the record)
+The Arvan CDN cache adds a staleness window on freshly published
+notes/news (cache TTL; manual "پاک کردن کش" button in the panel after
+publishing, or it expires on its own). The Arvan cache-purge API is
+subject to the same geo-block, so it cannot be automated from the
+deploy pipeline while the block stands.
+
 ## 2026-12-02 20:30 Tehran — Real favicon from owner's portrait (was 404!) + SEO/GEO keyword expansion
 
 Owner sent his new portrait (picofme (6).png, 1024×1024) and asked that
