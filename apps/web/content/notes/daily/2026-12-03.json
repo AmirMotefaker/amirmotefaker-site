@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T04:45:37.439Z",
+  "source": "automation/daily-note/fetch-note.mjs",
+  "note": {
+    "id": "note-20261203-01",
+    "slug": "note-2026-12-03-design-mistakes-harness-local-needs-to-build-global-value",
+    "titleFa": "خطاهای طراحی محصول: نیازهای محلی را کشف کنید تا ارزش جهانی بسازید",
+    "titleEn": "Design Mistakes: Harness Local Needs to Build Global Value",
+    "excerptFa": "وای‌جای گوبینداراجان در مکینزی نشان می‌دهد که نادیده گرفتن نیازهای محلی بزرگ‌ترین مانع مقیاس‌پذیری است. این نکته برای کارآفرینان فناوری که می‌خواهند نوآوری‌های کم‌هزینه‑پرفورمانس را در بازارهای مختلف گسترش دهند، حیاتی است.",
+    "excerptEn": "Vijay Govindarajan’s McKinsey talk reveals that overlooking local needs is the biggest barrier to scaling. This insight is crucial for tech entrepreneurs aiming to roll out high‑performance, low‑cost innovations across markets.",
+    "bodyHtmlFa": "<p>در مقالهٔ اخیر مکینزی (۱۹ نوامبر ۲۰۲۶) وی‌جای گوبینداراجان، استاد دارت‌ماث، یک چارچوب عملی برای نوآوری‌های کم‌هزینه‑پرفورمانس که می‌توانند در مقیاس جهانی رشد کنند، ارائه می‌دهد. او تأکید می‌کند که بزرگ‌ترین اشتباه شرکت‌ها، فرض کردن یک نیاز «یک‌سان» برای همهٔ بازارهاست.</p><h2>خطاهای رایج در طراحی محصول</h2><p>بسیاری از استارتاپ‌ها و حتی شرکت‌های بزرگ، قبل از ورود به بازارهای جدید، بر روی ویژگی‌های فنی یا طراحی زیبا تمرکز می‌کنند و به‌جای تحقیق عمیق دربارهٔ رفتار مصرف‌کنندهٔ محلی، به‌سرعت محصول را عرضه می‌نمایند. این رویکرد منجر به هزینه‌های بالای بازگشت (re‑work) و شکست در پذیرش می‌شود.</p><h2>چرا نیازهای محلی کلید ارزش جهانی است</h2><p>درک دقیق «درد»های محلی، به‌ویژه در بازارهای نوظهور، امکان ایجاد پیشنهاد ارزش متفاوتی می‌دهد که نه تنها هزینه را کاهش می‌دهد بلکه تجربهٔ کاربری را بهبود می‌بخشد. گوبینداراجان اشاره می‌کند که استفاده از داده‌های میدانی، مصاحبه‌های عمیق و تست‌های سریع می‌تواند بینش‌های مخفی را آشکار سازد.</p><h2>چگونه نوآوری‌های کم‌هزینه‑پرفورمانس را پیاده کنیم</h2><p>چارچوب پیشنهادی شامل پنج گام است: (۱) تعریف دقیق مشکل محلی؛ (۲) بهره‌گیری از فناوری‌های موجود به‌جای توسعهٔ سفارشی؛ (۳) طراحی ماژولار که امکان افزودن یا حذف ویژگی‌ها را بسته به بازار فراهم کند؛ (۴) تست سریع با نمونه‌های اولیهٔ کم‌هزینه؛ (۵) مقیاس‌پذیری از طریق پلتفرم‌های باز و استانداردهای مشترک. این گام‌ها به‌خصوص برای کارآفرینان فناوری که منابع محدود دارند، ارزشمند است.</p><h2>سازگاری با بازارهای نوظهور و ریسک‌ها</h2><p>شرکت‌هایی که به‌سرعت به‌دست آوردن داده‌های محلی می‌پردازند، می‌توانند پیش‌نقش‌های رقابتی قوی‌تری بسازند؛ اما خطر بیش‌تطبیق (over‑localization) نیز وجود دارد که می‌تواند هویت برند را تضعیف کند. بنابراین حفظ یک هستهٔ برند ثابت در کنار انعطاف‌پذیری محلی ضروری است.</p><h2>جمع‌بندی تحریریه</h2><p>کارآفرینان فناوری باید پیش از سرمایه‌گذاری بزرگ، یک «پایلوت محلی» راه‌اندازی کنند؛ از ابزارهای تحلیل رفتار مشتری محلی استفاده کنند و هزینه‌ها را با استفاده از طراحی ماژولار کنترل نمایند. به‌علاوه، ایجاد یک چارچوب باز برای اشتراک‌گذاری داده‌ها بین تیم‌های مختلف، امکان انتقال سریع نوآوری‌ها به بازارهای جدید را فراهم می‌کند. این رویکرد نه تنها ریسک‌های توسعه را کاهش می‌دهد، بلکه مسیر رشد مقیاس‌پذیر را هموار می‌سازد.</p>",
+    "bodyHtmlEn": "<p>In McKinsey's latest feature (Nov 19, 2026), Vijay Govindarajan of Dartmouth outlines a practical playbook for high‑performance, low‑cost innovations that can scale globally. He warns that the biggest mistake companies make is assuming a one‑size‑fits‑all customer need.</p><h2>Common Design Pitfalls</h2><p>Many startups and even large corporations focus on flashy features or sleek design before truly understanding local consumer behavior. Launching a product without deep, on‑the‑ground research leads to costly re‑work and poor market adoption.</p><h2>Why Local Needs Drive Global Value</h2><p>Accurately identifying the specific pain points of a local market—especially in emerging economies—creates a differentiated value proposition that reduces cost and enhances user experience. Govindarajan stresses that field data, in‑depth interviews, and rapid testing uncover hidden insights that generic surveys miss.</p><h2>Implementing Low‑Cost‑High‑Performance Innovation</h2><p>The proposed framework consists of five steps: (1) precisely define the local problem; (2) leverage existing technologies rather than building custom solutions; (3) adopt a modular design that allows features to be added or removed per market; (4) conduct low‑budget rapid prototyping; (5) scale through open platforms and shared standards. This approach is especially valuable for tech founders with limited resources.</p><h2>Aligning with Emerging Markets and Managing Risks</h2><p>Firms that quickly capture local data can build stronger competitive moats, yet there is a danger of over‑localization that dilutes brand identity. Maintaining a core brand essence while allowing local flexibility is essential for sustainable growth.</p><h2>Editorial Takeaway</h2><p>Tech entrepreneurs should start with a local pilot before committing large budgets, use localized customer‑behavior analytics, and keep costs in check through modular design. Additionally, establishing an open data framework across product teams accelerates the transfer of successful innovations to new markets. This reduces development risk and paves a smoother path to scalable growth.</p>",
+    "categoryFa": "استراتژی و برند",
+    "categoryEn": "Strategy and Brand",
+    "tags": [
+      "customer insights",
+      "global scaling",
+      "low-cost innovation",
+      "product strategy",
+      "localization"
+    ],
+    "rating": 4.7,
+    "ratingNoteFa": "درک دقیق نیازهای محلی برای کارآفرینان فناوری، کلید کاهش هزینه و تسریع مقیاس‌پذیری جهانی است.",
+    "sourcePublisher": "McKinsey & Company",
+    "sourceTitle": "Author Talks: Defining customer needs locally to create global value",
+    "sourceUrl": "https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-defining-customer-needs-locally-to-create-global-value",
+    "publishedAt": "2026-12-03T04:45:37.439Z",
+    "model": "openai/gpt-oss-120b",
+    "readingMinutesFa": 2,
+    "readingMinutesEn": 2
+  }
+}
