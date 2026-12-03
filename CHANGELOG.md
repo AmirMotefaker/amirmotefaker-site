@@ -4,6 +4,46 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade and the ArvanCloud migration, executed end-to-end
 by the site's AI agent.
 
+## 2026-12-03 10:15 Tehran — CDN edge LIVE for www (verified from 4 Iranian cities); ONE step remains: proxy the apex @ record
+
+Owner completed the panel steps ("انجام شد"). Live verification from the
+sandbox + 4 Iranian check-host nodes:
+
+### What is confirmed working
+- **www.amirmotefaker.ir is served by the Arvan CDN edge** (DNS →
+  185.143.233.64 / 185.143.234.64; `Server: ArvanCloud`).
+- **Server-side HTTP→HTTPS redirect is LIVE on the Arvan edge**:
+  http://www/... → 301 Location: https://www/... (Server: ArvanCloud,
+  4 ms edge time). The "Enforce HTTPS" requirement is now satisfied at
+  the edge — no dependency on GitHub's API-locked checkbox.
+- **Iran reachability via the edge: 4/4 nodes** (Tehran ×2, Isfahan,
+  Shiraz) all returned the correct 301/200 within 0.83–1.33 s through
+  the Arvan edge IPs.
+- Full chain verified from the sandbox: https://www.../fa/ → 301 →
+  https://amirmotefaker.ir/fa/ → 200 (1.0 s).
+- Arvan edge certificate: Let's Encrypt, CN=amirmotefaker.ir (issued to
+  the edge Nov 1 2026, expires Jan 30 2027).
+
+### The remaining gap (critical)
+- The **apex record @ is still NOT proxied** — amirmotefaker.ir still
+  resolves directly to GitHub Pages (185.199.108.153, `Server:
+  GitHub.com`). The canonical URL every visitor (and www itself, via
+  its 301) lands on therefore still depends on the intermittently
+  RST-injected Iranian consumer routes.
+- Owner needs to toggle the cloud ON for the @ record in the Arvan DNS
+  panel. Because the CDN domain's current origin answers with GitHub
+  headers (x-github-request-id, edge region fra), the origin is almost
+  certainly the GitHub side; once @ is proxied an origin configured as
+  the hostname "amirmotefaker.ir" would loop edge→edge. Recommended
+  (and already instructed): set the CDN domain's origin to the
+  in-country, auto-synced mirror
+  `amirmotefaker-site.s3-website.ir-thr-at1.arvanstorage.ir` — faster
+  (no Iran→Frankfurt fetch per request, observed 847 ms origin time)
+  and loop-proof.
+- Monitor note: the 15-minute monitor probes the apex URL; after the
+  switch it will automatically measure the Arvan edge path, and the
+  `https` flag in history.json should flip to true (server-side 301).
+
 ## 2026-12-03 09:10 Tehran — Arvan wallet topped up: S3 backup fully restored & re-synced; CDN re-enable plan handed to owner
 
 Owner confirmed the ArvanCloud wallet top-up. Everything that could be
