@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-04T15:30:46Z",
+ "updatedAt": "2026-12-04T22:44:15Z",
  "intervalMinutes": 15,
  "uptimeWindowHours": 48,
- "uptime": 71.43,
+ "uptime": 75.0,
  "lastDeploy": {
   "ok": true,
   "at": "2026-12-03T10:34:20Z",
@@ -61,6 +61,15 @@
    "t": "2026-12-04T15:30:46Z",
    "ok": true,
    "ms": 522,
+   "failed": [],
+   "https": false,
+   "dnsRecords": 1,
+   "ir": true
+  },
+  {
+   "t": "2026-12-04T22:44:15Z",
+   "ok": true,
+   "ms": 462,
    "failed": [],
    "https": false,
    "dnsRecords": 1,
