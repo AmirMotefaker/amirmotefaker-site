@@ -25,10 +25,11 @@
    "titleFa": "اختلال در دسترسی سایت (DNS/TLS)",
    "titleEn": "Site availability issue (DNS/TLS)",
    "started": "2026-12-03T08:16:36Z",
-   "status": "ongoing",
+   "status": "resolved",
    "auto": true,
    "detailFa": "پایش خودکار ۱۵ دقیقه‌ای خطا ثبت کرد؛ صفحهٔ وضعیت را برای جزئیات ببینید.",
-   "detailEn": "The 15-minute automated monitor recorded a failure; see the status page for details."
+   "detailEn": "The 15-minute automated monitor recorded a failure; see the status page for details.",
+   "ended": "2026-12-04T15:30:46Z"
   }
  ]
 }
