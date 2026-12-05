@@ -1,8 +1,74 @@
-# CHANGELOG — AmirMotefaker.ir (November 27 – December 2, 2026)
+# CHANGELOG — AmirMotefaker.ir (November 27 – December 5, 2026)
 
 Full log of the v14 redesign completion, news pipeline recovery, the
-v15 experience upgrade and the ArvanCloud migration, executed end-to-end
-by the site's AI agent.
+v15 experience upgrade, the ArvanCloud migration and its reversal to a
+100% free architecture, executed end-to-end by the site's AI agent.
+
+## 2026-12-05 10:20 Tehran — 🔄 ARCHITECTURE REVERSAL: everything off Arvan (paid CDN suspended twice) → 100% free GitHub Pages, Arvan keeps only the free DNS zone; icons rebuilt from the owner's COMPLETE portrait
+
+Owner report: "the site won't open for me; the Arvan wallet went
+negative twice and the account was suspended — please take everything
+off Arvan and host it somewhere permanently free; keep only the free
+DNS on Arvan so the site opens from inside Iran." Second request: the
+profile picture looked "half a photo" — replace with the complete
+portrait (re-sent by the owner, byte-identical `picofme (6).png`,
+1024×1024 RGBA).
+
+### Diagnosis — the site was never down
+- With the CDN suspended, the Arvan DNS zone already resolves
+  `amirmotefaker.ir` directly to GitHub Pages **185.199.108.153**.
+- Live from GitHub Pages, no Arvan in the path: `https://amirmotefaker.ir`
+  → **HTTP 200** (Server: GitHub.com), `www` → 301 → apex.
+- **Iran probe (check-host.net, 06:55 UTC): 4/4 Iranian nodes HTTP 200
+  in 0.42–0.63 s** (Tehran ×2, Shiraz ×2) straight to 185.199.108.153.
+  The site IS reachable from Iran over the free GitHub hosting.
+- The owner's "won't open" is a **stale DNS cache** still holding the
+  suspended Arvan edge IP (185.143.233.x): those edge IPs no longer
+  answer at all. Fix on the device: flush DNS / toggle airplane mode /
+  restart the router, or wait out the record TTL.
+
+### What changed in this commit
+1. **`deploy-arvan.yml` → "Deploy site (GitHub Pages)"**: the Arvan S3
+   mirror sync (bucket policy + `aws s3 sync`) is REMOVED. In its
+   place a **one-time purge** deletes every object in
+   `s3://amirmotefaker-site` (endpoint `s3.ir-thr-at1.arvanstorage.ir`,
+   repo secrets) and then attempts `delete-bucket` — zero data and zero
+   storage cost left on Arvan. continue-on-error: if the
+   wallet-restricted account refuses, the bucket is deleted from the
+   panel in one click.
+2. **Icons regenerated from the COMPLETE portrait** (owner request):
+   the 2026-12-02 face-centered crop `(230,60)-(790,620)` looked
+   "half a photo". `app/icon.png` (512), `app/apple-icon.png` (180),
+   `app/favicon.ico` (16/32/48), PWA `icon-192/512` and
+   `icon-maskable-512` are now built from the full uncropped
+   1024×1024 photograph (`scripts/make_icons.py`).
+   Note: the in-page portrait (`/assets/profile/amir-motefaker.png`,
+   used on /about, inner story pages, OG/Twitter cards) was ALREADY the
+   complete photo — verified identical md5 to the owner's file.
+
+### What remains for the owner (Arvan panel; management API is
+geo-blocked from outside Iran — re-verified today: block page)
+1. **CDN section (ابر اروان): delete the domain `amirmotefaker.ir`** —
+   this permanently stops CDN traffic billing (the reason the wallet
+   went negative twice).
+2. **DNS section (مدیریت DNS): keep the free zone** with DNS-only
+   (proxy OFF) records pointing at GitHub Pages:
+   - `A @ → 185.199.108.153` (already active; optionally add all four:
+     185.199.108/109/110/111.153)
+   - `A www → 185.199.108.153` or `CNAME www → amirmotefaker.github.io`
+3. **Object Storage section: delete the bucket** after the purge step
+   runs (or confirm it is empty) — closes the storage line item.
+
+### Resulting architecture (100% free, permanent)
+```
+Iranian visitor ──► Arvan DNS (free zone only, no proxy)
+                      └─► GitHub Pages 185.199.108.153
+                          (free hosting + free Let's Encrypt TLS,
+                          auto-deploy on every push to main)
+```
+Cost: **0 IRR/month**. GitHub Pages has no traffic cap for public
+repos and cannot "go negative" — the failure mode that suspended the
+site twice this week is structurally gone.
 
 ## 2026-12-03 12:40 Tehran — Career infographic, professional footer redesign with 4 new dedicated pages, full responsive audit (15 viewport checks, zero overflow)
 
