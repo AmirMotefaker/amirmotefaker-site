@@ -213,11 +213,12 @@
 }
 
 .checkMeta {
-  flex: none;
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
   color: var(--text-dim);
   font-size: 0.8rem;
   font-family: var(--font-mono, monospace);
-  min-width: 86px;
   text-align: end;
 }
 
