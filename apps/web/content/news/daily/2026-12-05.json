@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T14:39:33Z",
+  "source": "automation/tech-news/Update-TopTechNews.ps1",
+  "items": [
+    {
+      "id": "daily-20261205-01",
+      "slug": "daily-2026-12-05-compute-costs-emerge-as-the-biggest-hurdle-to-unchecked-ai-growth",
+      "title": "هزینه محاسبه، بزرگ‌ترین مانع پیشرفت بی‌قید و شرط هوش مصنوعی",
+      "titleEn": "Compute costs emerge as the biggest hurdle to unchecked AI growth",
+      "excerpt": "هزینه‌های پردازشی، به‌جای محدودیت‌های فنی یا قانونی، مانع گسترش خودسرانه هوش مصنوعی می‌شوند. این موضوع برای کارآفرینان فناوری و سرمایه‌گذاران، تصمیم‌گیری درباره زیرساخت و مدل کسب‌وکار را پیچیده می‌کند.",
+      "excerptEn": "The price of compute, rather than technical or regulatory limits, is the main brake on runaway AI expansion. This forces tech founders and investors to rethink infrastructure choices and business models.",
+      "bodyHtml": "<p>در مقالهٔ اخیر TechCrunch AI، پژوهشگران به این نتیجه رسیدند که بزرگ‌ترین مانع پیشرفت بی‌قید و شرط هوش مصنوعی، هزینهٔ خرید و نگهداری توان محاسباتی است؛ نه محدودیت‌های الگوریتمی یا اخلاقی.</p><h2>چرا هزینه محاسبه این‌قدر مهم است</h2><p>مدل‌های زبانی بزرگ و عامل‌های هوشمند امروز برای آموزش و اجرا به پردازش‌گرهای گرافیکی (GPU) و شتاب‌دهنده‌های اختصاصی نیاز دارند که هزینهٔ آن‌ها به سرعت به صدها میلیون دلار می‌رسد. این هزینه‌ها نه تنها سرمایه‌گذاری اولیه را سنگین می‌کند، بلکه هزینهٔ عملیاتی مداوم برای نگهداری سرویس‌های زنده را نیز افزایش می‌دهد.</p><h2>کسانی که بر این مانع غلبه می‌کنند</h2><p>شرکت‌های بزرگ زیرساختی مانند AWS، Google Cloud و Microsoft Azure با ارائهٔ تخفیف‌های مقیاس‌پذیر و برنامه‌های اختصاصی برای استارتاپ‌ها سعی می‌کنند این مانع را کاهش دهند. در عین حال، پروژه‌های متن‌باز و بهینه‌سازی‌های نرم‌افزاری می‌توانند نیاز به FLOPs را کاهش دهند و به این ترتیب هزینهٔ کل را پایین بیاورند.</p><h2>پیامدهای اقتصادی و ایمنی</h2><p>اگر هزینهٔ محاسبه به‌عنوان یک سد طبیعی باقی بماند، احتمال ظهور «آی‌اِی‌های runaway» که بدون نظارت انسانی عمل می‌کنند، کاهش می‌یابد. اما این همچنین می‌تواند نوآوری را در دست شرکت‌های کوچک محدود کند و بازار را به چند غول بزرگ متمرکز کند.</p><h2>جمع‌بندی تحریریه</h2><p>کارآفرینان باید پیش از سرمایه‌گذاری در مدل‌های بزرگ، ارزیابی دقیقی از هزینهٔ کل مالکیت (TCO) انجام دهند و به دنبال راهکارهای ترکیبی از بهینه‌سازی نرم‌افزاری و استفادهٔ هوشمندانه از سرویس‌های ابری باشند. در عین حال، مشارکت در پروژه‌های متن‌باز و استفاده از سخت‌افزارهای تخصصی می‌تواند هزینهٔ محاسبه را برای تیم‌های کوچک قابل تحمل‌تر کند.</p>",
+      "bodyHtmlEn": "<p>TechCrunch AI’s latest report points to a surprisingly mundane factor as the primary brake on runaway AI: the cost of compute, not algorithmic limits or regulatory hurdles.</p><h2>Why compute cost matters so much</h2><p>State‑of‑the‑art language models and autonomous agents demand massive GPU farms or custom ASICs, with price tags that can climb into the hundreds of millions. Those upfront caps are only part of the story; ongoing operational spend for inference at scale adds a relentless drain on cash flow.</p><h2>Who can overcome the barrier</h2><p>Cloud giants like AWS, Google Cloud, and Microsoft Azure are trying to soften the blow with volume discounts, startup credits, and dedicated AI‑optimized instances. Meanwhile, open‑source initiatives and algorithmic efficiency work can shave FLOPs off workloads, lowering the total bill of materials.</p><h2>Economic and safety implications</h2><p>If compute cost remains a natural choke point, the risk of uncontrolled AI agents proliferating without oversight diminishes. Conversely, the barrier could concentrate power in the hands of a few well‑funded players, squeezing out smaller innovators and reducing diversity in the AI ecosystem.</p><h2>Editorial takeaway</h2><p>Founders should perform a rigorous total cost of ownership (TCO) analysis before committing to massive models, and explore hybrid strategies that blend software optimization with selective cloud usage. Engaging with open‑source communities and leveraging specialized hardware can make compute budgets manageable for lean teams while still staying competitive.</p>",
+      "rating": 3.0,
+      "ratingNote": "این خبر نشان می‌دهد که هزینهٔ محاسبه، کلید تصمیم‌گیری برای ساخت محصولات AI مقیاس‌پذیر و ایمن است.",
+      "publishedAt": "2026-12-05T14:39:14Z",
+      "sourceName": "تک‌کرانچ",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "AI",
+        "compute cost",
+        "cloud",
+        "startup",
+        "AI safety"
+      ]
+    },
+    {
+      "id": "daily-20261205-02",
+      "slug": "daily-2026-12-05-openais-annualized-revenue-nears-50-b-amid-quarterly-stagnation-and-bi",
+      "title": "درآمد سالانه OpenAI به حدود ۵۰ میلیارد دلار می‌رسد؛ رکود فصلی و مشکلات فاکتورینگ مدل‌های نو",
+      "titleEn": "OpenAI’s Annualized Revenue Nears $50 B Amid Quarterly Stagnation and Billing Glitches",
+      "excerpt": "OpenAI با رسیدن به ۵۰ میلیارد دلار درآمد سالانه، نشان می‌دهد که بازار هوش مصنوعی همچنان بزرگ است، اما رکود فصلی و مشکلات فاکتورینگ مدل‌های پیشرفته می‌تواند رشد آینده را تحت فشار قرار دهد. این وضعیت برای کارآفرینان محصول مهم است چون نشان می‌دهد که حتی غول‌های AI هم با چالش‌های عملیاتی مواجه‌اند.",
+      "excerptEn": "OpenAI’s near‑$50 B annualized revenue confirms the massive scale of the AI market, yet quarterly stagnation and billing issues with frontier models hint at operational headwinds. For product builders, the story underscores that even AI giants wrestle with execution challenges that can affect ecosystem dynamics.",
+      "bodyHtml": "<p>در خبر اخیر TechCrunch AI اعلام شد که درآمد سالانهٔ OpenAI به حدود ۵۰ میلیارد دلار می‌رسد؛ در حالی که برای یک فصل درآمد ثابت باقی مانده و دو مدل جدید با مشکل فاکتورینگ مواجه شده‌اند، اما تبلیغات ممکن است بهبود یافته باشد.</p><h2>پیش‌زمینه مالی OpenAI</h2><p>رسیدن به سطح ۵۰ میلیارد دلار نشان می‌دهد که تقاضا برای سرویس‌های هوش مصنوعی همچنان قوی است و شرکت توانسته است به‌سرعت از مدل‌های پایه به سرویس‌های پرمیوم و APIهای سفارشی‌سازی‌شده گسترش یابد. اما رکود در یک فصل، حتی برای یک شرکت با این مقیاس، می‌تواند نشانه‌ای از اشباع بازار یا فشارهای قیمتی باشد.</p><h2>چالش‌های فاکتورینگ مدل‌های نوین</h2><p>OpenAI اعلام کرد که دو مدل پیشرفتهٔ خود با مشکل فاکتورینگ مواجه شده‌اند. این مسأله نه تنها باعث نارضایتی مشتریان می‌شود، بلکه می‌تواند به کاهش اعتماد به سرویس‌های ابری منجر شود. برای استارتاپ‌ها و سازندگان محصول، این نکته مهم است: حتی در بزرگ‌ترین پلتفرم‌ها، زیرساخت‌های مالی می‌توانند نقطهٔ شکست باشند.</p><h2>پیشنهادات تبلیغاتی و مسیر رشد</h2><p>اگرچه درآمد تبلیغاتی OpenAI هنوز جزئیات دقیق‌تری ندارد، اما اشاره به بهبود آن می‌تواند نشانگر تنوع‌سازی درآمد باشد. ترکیب مدل‌های اشتراکی، هزینهٔ استفاده و تبلیغات می‌تواند به‌عنوان یک الگوی درآمدی برای دیگر شرکت‌های AI مورد استفاده قرار گیرد.</p><h2>جمع‌بندی تحریریه</h2><p>کارآفرینان محصول باید از این خبر دو نکته کلیدی بگیرند: اول، بازار AI همچنان بزرگ و پرپتانسیل است، اما برای حفظ رشد باید به جزئیات اجرایی مانند فاکتورینگ و تجربهٔ مشتری توجه ویژه داشته باشید. دوم، ترکیب چندین منبع درآمد (اشتراک، مصرف، تبلیغات) می‌تواند ریسک‌های مالی را کاهش دهد و مسیر پایداری برای رشد طولانی‌مدت فراهم کند. بنابراین، هنگام طراحی محصول هوش مصنوعی، به‌دقت زیرساخت‌های پرداخت و مدل‌های کسب‌وکار چندمنظوره را برنامه‌ریزی کنید.</p>",
+      "bodyHtmlEn": "<p>TechCrunch AI reports that OpenAI’s annualized revenue now hovers around $50 billion, even though the latest quarter showed flat growth and two frontier models suffered billing glitches, while ad revenue appears to be picking up.</p><h2>Financial backdrop of OpenAI</h2><p>Crossing the $50 B threshold confirms the massive appetite for AI services, from foundational models to premium API offerings. Yet a stagnant quarter, especially for a company of this scale, may signal market saturation or pricing pressure that could affect downstream developers.</p><h2>Billing hiccups with frontier models</h2><p>OpenAI disclosed that two of its newest models encountered billing issues, leading to delayed invoices and customer frustration. For founders, this highlights that even the most robust cloud AI platforms can stumble on basic financial operations, which can erode trust and increase churn.</p><h2>Advertising revenue and growth trajectory</h2><p>While exact figures are undisclosed, the mention of improving ad revenue suggests OpenAI is diversifying beyond pure usage fees. A hybrid model—subscription, consumption‑based pricing, and advertising—offers a template for other AI firms seeking more resilient cash flows.</p><h2>Editorial takeaway</h2><p>Product builders should extract two lessons: first, the AI market remains huge, but sustainable growth hinges on flawless execution, especially around billing and customer experience. Second, layering multiple revenue streams can mitigate financial risk and support long‑term scaling. When architecting AI products, prioritize reliable payment infrastructure and consider a mixed monetization strategy to future‑proof your business.</p>",
+      "rating": 3.0,
+      "ratingNote": "این خبر نشان می‌دهد که حتی غول‌های AI با چالش‌های عملیاتی مواجه‌اند و برای کارآفرینان محصول اهمیت دارد که زیرساخت‌های مالی و مدل‌های درآمدی متنوع را در برنامه‌ریزی بگنجانند.",
+      "publishedAt": "2026-12-05T14:39:17Z",
+      "sourceName": "تک‌کرانچ",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "AI revenue",
+        "AI business",
+        "Tech industry",
+        "Startup strategy"
+      ]
+    },
+    {
+      "id": "daily-20261205-03",
+      "slug": "daily-2026-12-05-openai-limits-access-for-independent-evaluators-apollo-research-says",
+      "title": "OpenAI دسترسی ارزیابان مستقل را محدود می‌کند؛ نگرانی‌ها از سوی Apollo Research",
+      "titleEn": "OpenAI Limits Access for Independent Evaluators, Apollo Research Says",
+      "excerpt": "پایلوت ارزیابی مستقل OpenAI با محدود کردن دسترسی ارزیابان مواجه شده و انتقادات Apollo Research را برانگیخته است. این تغییر می‌تواند شفافیت مدل‌های بزرگ زبانی را تحت فشار قرار دهد و برای بنیان‌گذاران هوش مصنوعی خطرات اعتبارسنجی را افزایش دهد.",
+      "excerptEn": "OpenAI’s independent‑evaluator pilot is already hitting friction as the company tightens access, prompting criticism from Apollo Research. The move threatens transparency of large language models and raises credibility risks for AI founders.",
+      "bodyHtml": "<p>در یک مصاحبهٔ اخیر، یک مدیر اجرایی از Apollo Research اعلام کرد که OpenAI به‌سرعت دسترسی ارزیابان مستقل به آزمایشگاه‌های خود را محدود می‌کند؛ این محدودیت‌ها در حالی رخ می‌دهد که برنامهٔ آزمایشی برای میزبانی ارزیابان خارجی هنوز در مراحل اولیه است.</p><h2>چالش‌های ارزیابی مستقل</h2><p>ارزیابان مستقل نقش کلیدی در اعتبارسنجی عملکرد و ایمنی مدل‌های زبانی دارند. وقتی OpenAI دسترسی را محدود می‌کند، امکان مقایسهٔ نتایج بین تیم‌های مختلف کاهش می‌یابد و خطر «حباب» داخلی در ارزیابی‌های فنی افزایش می‌یابد. این مسأله برای سرمایه‌گذاران و مشتریانی که به شفافیت داده‌ها وابسته‌اند، نگرانی‌های جدی ایجاد می‌کند.</p><h2>پیامدهای تجاری برای OpenAI</h2><p>از منظر تجاری، محدود کردن ارزیابان می‌تواند به‌سرعت اعتماد بازار را تحت فشار قرار دهد. شرکت‌های نوپا که به‌دنبال استفاده از APIهای OpenAI هستند، ممکن است به دنبال راه‌حل‌های جایگزین با شفافیت بیشتر بگردند. در عین حال، این تصمیم می‌تواند هزینه‌های داخلی ارزیابی را کاهش دهد، اما به‌قیمت از دست دادن اعتبار در جامعهٔ پژوهشی باشد.</p><h2>نگرش رقبا و اکوسیستم</h2><p>رقبا مانند Anthropic و Google DeepMind می‌توانند این فرصت را برای برجسته‌سازی سیاست‌های بازتر ارزیابی استفاده کنند. اگر اکوسیستم به‌سرعت به سمت «ارزیابی باز» حرکت کند، OpenAI ممکن است در جذب استعدادهای برتر و مشارکت‌های پژوهشی دچار عقب‌ماندگی شود. همچنین، سازمان‌های نظارتی ممکن است این محدودیت‌ها را به‌عنوان نشانه‌ای از عدم تعهد به ایمنی عمومی تفسیر کنند.</p><h2>جمع‌بندی تحریریه</h2><p>برای بنیان‌گذاران محصول هوش مصنوعی، این خبر یک هشدار واضح است: شفافیت و دسترسی برای ارزیابان مستقل نه تنها یک مزیت رقابتی بلکه یک ضرورت قانونی و اخلاقی است. اگر می‌خواهید اعتماد مشتریان و سرمایه‌گذاران را حفظ کنید، باید فرآیندهای ارزیابی را به‌صورت باز و مستند ارائه دهید؛ در غیر این صورت ریسک از دست دادن اعتبار و فرصت‌های بازار به‌سرعت افزایش می‌یابد.</p>",
+      "bodyHtmlEn": "<p>In a recent interview, an executive from Apollo Research revealed that OpenAI is swiftly tightening access for independent evaluators to its labs, even as the pilot program for hosting external reviewers is still in its infancy.</p><h2>The Struggle of Independent Evaluation</h2><p>Independent evaluators are essential for validating performance and safety of large language models. When OpenAI restricts access, cross‑team benchmarking becomes harder and the risk of an internal “evaluation echo chamber” grows. This raises serious concerns for investors and customers who rely on transparent data.</p><h2>Business Implications for OpenAI</h2><p>From a commercial standpoint, limiting evaluators can quickly erode market trust. Start‑ups that depend on OpenAI’s APIs may start scouting for alternatives that promise greater openness. While the move might cut internal evaluation costs, it does so at the price of credibility within the research community.</p><h2>Competitor and Ecosystem Reaction</h2><p>Rivals such as Anthropic and Google DeepMind can seize this moment to showcase more open evaluation policies. If the broader ecosystem pivots toward “open assessment,” OpenAI could fall behind in attracting top talent and research collaborations. Regulators might also view these restrictions as a sign of insufficient commitment to public AI safety.</p><h2>Editorial takeaway</h2><p>For AI product founders, this story is a clear warning: transparency and open access for independent reviewers are not just competitive advantages—they’re becoming ethical and regulatory necessities. To retain customer and investor confidence, you must publish reproducible, well‑documented evaluation pipelines; otherwise the risk of losing credibility and market opportunities will rise sharply.</p>",
+      "rating": 3.0,
+      "ratingNote": "این خبر نشان می‌دهد که محدودیت دسترسی ارزیابان می‌تواند شفافیت و اعتماد به مدل‌های هوش مصنوعی را تحت فشار قرار دهد؛ برای بنیان‌گذاران محصول که به اعتبار و ایمنی نیاز دارند، پیامدهای مهمی دارد.",
+      "publishedAt": "2026-12-05T14:39:20Z",
+      "sourceName": "تک‌کرانچ",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "AI Safety",
+        "Independent Evaluation",
+        "Product Development",
+        "AI Governance"
+      ]
+    },
+    {
+      "id": "daily-20261205-04",
+      "slug": "daily-2026-12-05-anthropics-ai-pushes-deep-into-the-drug-industry",
+      "title": "Anthropic با هوش مصنوعی، صنعت داروسازی را از داخل به چالش می‌کشد",
+      "titleEn": "Anthropic’s AI Pushes Deep Into the Drug Industry",
+      "excerpt": "شرکت Anthropic با به‌کارگیری مدل‌های پیشرفته هوش مصنوعی، فرآیندهای کشف دارو را سرعت می‌بخشد و ساختارهای سنتی داروسازی را تحت فشار قرار می‌دهد. این تحول می‌تواند فرصت‌های جدیدی برای استارتاپ‌ها ایجاد کند اما ریسک‌های نظارتی و اخلاقی را نیز به همراه دارد.",
+      "excerptEn": "Anthropic’s advanced AI models are accelerating drug discovery, pressuring traditional pharma pipelines. The shift opens doors for agile startups while raising regulatory and ethical challenges.",
+      "bodyHtml": "<p>در حالی که فیلم «Captain Phillips» با جملهٔ «من الآن کاپیتان هستم» به تصویر کشید که یک دزد چگونه کشتی را به‌دست می‌گیرد، Anthropic هم به‌نحوی مشابه در صنعت داروسازی می‌خواهد نقش کاپیتان را ایفا کند.</p><h2>هوش مصنوعی به‌عنوان موتور سرعت در کشف دارو</h2><p>مدل‌های زبانی بزرگ Anthropic می‌توانند ترکیبات شیمیایی را پیش‌بینی کنند، مسیرهای متابولیک را شبیه‌سازی کنند و حتی اثرات جانبی احتمالی را پیش‌بینی نمایند. این توانایی‌ها زمان لازم برای شناسایی ترکیب‌های امیدوارکننده را از سال‌ها به ماه‌ها کاهش می‌دهد.</p><p>برای شرکت‌های دارویی که هزینهٔ تحقیق و توسعه (R&amp;D) به‌صورت سنتی میلیاردها دلار است، این کاهش زمان می‌تواند هزینه‌های کل پروژه را به‌طور چشمگیری پایین آورد.</p><h2>کسانی که برنده می‌شوند و کسانی که ممکن است عقب بمانند</h2><p>استارتاپ‌های هوش مصنوعی و شرکت‌های کوچک که به‌سرعت می‌توانند از APIهای Anthropic استفاده کنند، در موقعیتی برای رقابت مستقیم با غول‌های دارویی قرار می‌گیرند. این شرکت‌ها می‌توانند داروهای نیش‌دار (niche) یا درمان‌های شخصی‌سازی‌شده را با هزینهٔ کمتر عرضه کنند.</p><p>در مقابل، شرکت‌های دارویی بزرگ که به‌سختی می‌توانند ساختارهای بوروکراتیک خود را تغییر دهند، ممکن است با فشار برای پذیرش فناوری‌های جدید مواجه شوند و در صورت عدم سازگاری، سهم بازار خود را از دست بدهند.</p><h2>چالش‌های نظارتی و اخلاقی</h2><p>استفاده از مدل‌های AI برای پیش‌بینی ترکیبات دارویی سؤالاتی دربارهٔ شفافیت و اعتبار علمی ایجاد می‌کند. نهادهای نظارتی همچون FDA هنوز چارچوب‌های واضحی برای ارزیابی نتایج تولید شده توسط AI ندارند.</p><p>علاوه بر این، خطر سوءاستفاده از فناوری برای طراحی ترکیبات سمی یا داروهای غیرقانونی وجود دارد؛ بنابراین، سیاست‌گذاران باید تعادلی بین نوآوری و امنیت عمومی برقرار کنند.</p><h2>جمع‌بندی تحریریه</h2><p>برای بنیان‌گذاران محصول، این لحظه فرصتی است تا به‌سرعت یک لایهٔ API‑محور برای تجزیه و تحلیل ترکیبات شیمیایی بسازند و با تیم‌های تحقیقاتی دارویی همکاری کنند. تمرکز بر روی داده‌های با کیفیت، قابلیت تفسیر نتایج و سازگاری با چارچوب‌های نظارتی می‌تواند مزیت رقابتی پایدار ایجاد کند. در عین حال، باید برنامه‌های امنیتی برای جلوگیری از سوءاستفاده از مدل‌ها در نظر گرفته شود.</p>",
+      "bodyHtmlEn": "<p>Just as the pirate in \"Captain Phillips\" declares \"I am the captain now,\" Anthropic is positioning itself to take the helm of the drug industry with its AI arsenal.</p><h2>AI as a Speed Engine for Drug Discovery</h2><p>Anthropic’s large language models can predict chemical structures, simulate metabolic pathways, and even forecast potential side effects. This compresses the timeline for identifying promising compounds from years to months.</p><p>For pharma companies that traditionally spend billions on R&amp;D, shaving off months translates into substantial cost savings across the entire development pipeline.</p><h2>Who Wins and Who Might Lag Behind</h2><p>AI‑focused startups and smaller firms that can quickly integrate Anthropic’s APIs are now poised to challenge the big pharma incumbents. They can target niche indications or develop personalized therapies at a fraction of the traditional cost.</p><p>Conversely, large pharmaceutical giants with entrenched bureaucratic structures may feel pressure to adopt these tools or risk losing market share if they fail to modernize.</p><h2>Regulatory and Ethical Hurdles</h2><p>Relying on AI to generate drug candidates raises questions about transparency and scientific rigor. Regulatory bodies like the FDA have yet to define clear guidelines for evaluating AI‑generated results.</p><p>There is also the risk of malicious use—designing toxic compounds or illicit drugs—so policymakers must balance fostering innovation with safeguarding public safety.</p><h2>Editorial takeaway</h2><p>For product founders, the moment calls for building an API‑first layer that offers chemical insight and partnering early with research teams. Prioritizing high‑quality data, interpretability, and regulatory compliance will create a durable competitive edge. Simultaneously, embed robust security measures to prevent misuse of the models.</p>",
+      "rating": 2.0,
+      "ratingNote": "این خبر نشان می‌دهد که هوش مصنوعی می‌تواند سرعت و هزینهٔ کشف دارو را تغییر دهد؛ برای کارآفرینان فناوری فرصتی برای ساخت ابزارهای AI‑محور با ارزش بالاست.",
+      "publishedAt": "2026-12-05T14:39:24Z",
+      "sourceName": "ام‌آی‌تی تکنالوجی ریویو",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "AI",
+        "Drug Discovery",
+        "Pharma",
+        "Anthropic",
+        "Startup",
+        "Innovation"
+      ]
+    },
+    {
+      "id": "daily-20261205-05",
+      "slug": "daily-2026-12-05-jensen-huangs-capitol-hill-testimony-amplifies-nvidias-crisis",
+      "title": "اظهارنامه جنسن هوانگ، بحران Nvidia را تشدید کرد",
+      "titleEn": "Jensen Huang’s Capitol Hill testimony amplifies Nvidia’s crisis",
+      "excerpt": "هوانگ در کنگره سعی کرد داستان قاچاق تراشه را رد کند اما به‌جای آن، فشارهای نظارتی بر Nvidia را بیشتر کرد. این رویداد نشان می‌دهد که حتی رهبران فناوری نمی‌توانند با بیانیه‌های کوتاه، ریسک‌های ساختاری را مهار کنند.",
+      "excerptEn": "Huang’s congressional testimony aimed to dismiss a chip‑smuggling narrative but instead intensified regulatory pressure on Nvidia. The episode illustrates that even top tech CEOs cannot neutralize deep‑seated risks with a single statement.",
+      "bodyHtml": "<p>در تاریخ ۴ دسامبر ۲۰۲۶، جنسن هوانگ، بنیان‌گذار و مدیرعامل Nvidia، به کنگره آمریکا رفت تا داستانی دربارهٔ قاچاق تراشه‌های هوش مصنوعی را رد کند؛ اما به‌جای آرامش، این حضور باعث شد که بحران شرکت بزرگ‌تر شود.</p><h2>چه اتفاقی افتاد؟</h2><p>هوانگ در جلسهٔ شهادت خود ادعا کرد که ادعاهای مربوط به انتقال غیرقانونی تراشه‌های گرافیکی به چین بی‌اساس هستند و Nvidia هیچ نقشی در دور زدن تحریم‌ها ندارد. با این حال، اعضای کمیته‌های نظارتی به جزئیات فنی و زنجیره تأمین شرکت پرداختند و سؤالاتی مطرح کردند که نشان می‌داد مدارک موجود کافی نیستند. این پرسش‌ها به سرعت در رسانه‌ها گسترش یافت و تصویر عمومی Nvidia را تحت فشار قرار داد.</p><h2>پیامدهای بازار سخت‌افزار هوش مصنوعی</h2><p>نقض اعتماد سرمایه‌گذاران و مشتریان می‌تواند به کاهش ارزش سهام و کاهش سفارشات سازمانی منجر شود. در حالی که Nvidia همچنان در صدر بازار GPUهای AI قرار دارد، رقبا مانند AMD و شرکت‌های چینی می‌توانند از این ناآرامی بهره ببرند. علاوه بر این، دولت آمریکا ممکن است قوانین سخت‌گیرانه‌تری برای صادرات فناوری‌های پیشرفته اعمال کند، که هزینهٔ توسعه و تحقیق‑و‑توسعه را برای تمام بازیگران افزایش می‌دهد.</p><h2>درس‌های استراتژیک برای بنیان‌گذاران</h2><p>اولین نکته این است که <strong>شفافیت مستند</strong> در زنجیره تأمین باید پیش از هر بیانیهٔ عمومی باشد. دوم اینکه، ریسک‌های قانونی نباید به‌عنوان یک مسألهٔ جانبی در برنامهٔ تجاری دیده شوند؛ بلکه باید در <em>نقشهٔ محصول</em> و <em>استراتژی رشد</em> گنجانده شوند. سوم، ارتباط با نهادهای نظارتی باید به‌صورت پیوسته و نه فقط در زمان بحران باشد؛ این کار می‌تواند از بروز «شوک»های ناخواسته جلوگیری کند.</p><h2>جمع‌بندی تحریریه</h2><p>برای سازندگان محصول، این ماجرا یادآور این است که حتی اگر محصولی پیشرو داشته باشید، عدم مدیریت ریسک‌های نظارتی می‌تواند تمام دستاوردها را نابود کند. توصیهٔ ما این است که تیم‌های حقوقی و روابط دولتی را در مراحل اولیهٔ توسعه محصول بگنجانید، مستندات زنجیره تأمین را به‌صورت دیجیتال و قابل دسترس نگه دارید و همیشه برای پرسش‌های سخت آماده باشید. تنها با این رویکرد می‌توانید از تبدیل یک «اظهارنامهٔ کوتاه» به بحران بزرگ جلوگیری کنید.</p>",
+      "bodyHtmlEn": "<p>On December 4, 2026, Jensen Huang, founder and CEO of Nvidia, appeared before the U.S. Congress to dismiss a story about AI chip smuggling; instead, his testimony amplified the company’s woes.</p><h2>What actually happened?</h2><p>Huang asserted that allegations of illegal chip shipments to China were unfounded and that Nvidia had no role in evading sanctions. Yet, committee members probed deep into the company’s supply‑chain documentation, exposing gaps that the public narrative had glossed over. Those probing questions quickly spread through the media, putting Nvidia under heightened scrutiny.</p><h2>Implications for the AI hardware market</h2><p>Loss of investor and customer confidence can depress the stock price and shrink enterprise orders. While Nvidia still dominates the AI GPU market, rivals such as AMD and emerging Chinese firms could capitalize on the uncertainty. Moreover, the U.S. government may tighten export controls on advanced semiconductors, raising R&amp;D and compliance costs for all players.</p><h2>Strategic lessons for founders</h2><p>First, <strong>documented transparency</strong> in the supply chain must precede any public statement. Second, legal and regulatory risk should be treated as a core component of the <em>product roadmap</em> and <em>growth strategy</em>, not an afterthought. Third, ongoing engagement with regulators is essential; waiting until a crisis erupts invites “shock” moments that can be avoided with proactive dialogue.</p><h2>Editorial takeaway</h2><p>For product builders, this episode underscores that even a market‑leading technology can be derailed by unmanaged regulatory exposure. We advise embedding legal and government‑relations teams early in the development cycle, maintaining digital, audit‑ready supply‑chain records, and rehearsing answers to tough congressional questions. Only by institutionalizing these practices can a brief testimony stay a brief statement rather than a catalyst for a larger crisis.</p>",
+      "rating": 2.0,
+      "ratingNote": "این خبر برای کارآفرینان فناوری مهم است چون نشان می‌دهد که مدیریت ریسک‌های نظارتی و شفافیت زنجیره تأمین می‌تواند از تبدیل یک بحران کوچک به بحران بزرگ جلوگیری کند.",
+      "publishedAt": "2026-12-05T14:39:33Z",
+      "sourceName": "تک‌کرانچ",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "categories": [
+        {
+          "name": "هوش مصنوعی"
+        },
+        {
+          "name": "فناوری"
+        }
+      ],
+      "tags": [
+        "AI hardware",
+        "Regulation",
+        "Nvidia",
+        "Chip policy",
+        "Startup strategy"
+      ]
+    }
+  ]
+}
