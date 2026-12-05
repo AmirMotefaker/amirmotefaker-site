@@ -4,6 +4,52 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2026-12-05 13:18 Tehran — responsive re-audit on the fresh tree: CRITICAL mobile-menu fix (panel collapsed to ~40px on every page) + live reachability re-proofs
+
+The sandbox came back with a stale tree (429d47a, pre-migration) — rebased onto
+origin/main 781a890 before touching anything; audit executed headless-Chromium,
+13 routes x 4 viewports (360/390/768/1440).
+
+### The real bug found (predates the 12-03 responsive pass)
+`FounderShell.module.css` kept `backdrop-filter: blur(18px)` on `.header`
+itself. A filter/backdrop-filter makes an element the **containing block** for
+`position:fixed` descendants, so `.mobilePanel` (`fixed; top:64px; bottom:0`)
+resolved against the 64px-tall header bar: the mobile hamburger menu rendered
+as an unusable ~40px strip on **every page** at <=900px.
+
+**Fix (CSS-only, no markup/design change):** blur moved to a new
+`.header::before` (`position:absolute; inset:0; z-index:-1`) — visual identical,
+header no longer a containing block. A CSS comment documents the rule so it is
+not reintroduced (never put filter/backdrop-filter/transform on `.header`).
+
+### Verification after `build:static` (2110/2110 pages)
+- `/fa` @390x844, hamburger opened: `.mobilePanel` = **780px tall, top:64,
+  full width** (was ~40px) — PASS.
+- `/fa` and `/fa/status` @390: `scrollWidth == innerWidth == 390` — no
+  horizontal overflow — PASS.
+- `.checkMeta` overflow on `/fa/status` was already fixed on origin (781a890);
+  the duplicate found on the stale tree was reverted. Tablet 768 and desktop
+  1440 regression-checked: header blur/height, hover mega-menu, grids intact.
+- Screenshot evidence: `download/responsive-check/` (15 files incl.
+  `fa-home-390-menu-open.png`).
+
+### Live reachability re-proofs (same hour)
+- Apex `200 OK in 0.69s` served by 185.199.108.153; `www` 301 to apex.
+- Public resolvers 1.1.1.1 / 8.8.8.8 / 9.9.9.9 all return 185.199.108.153,
+  TTL 120s (no stale edge IPs anywhere in global DNS).
+- check-host.net, 60+ nodes: **Iran 7/8 nodes 200 OK (<0.5s: Tehran x4,
+  Isfahan, Shiraz x2)**, global all-200 except 3 transient node timeouts.
+  Any remaining "site won't open" is device/ISP DNS cache on the visitor side.
+
+### Ops note — shared status dashboard (AmirMotefaker/status)
+Attempt to add `amirmotefaker.ir` to the github.io/status dashboard: push
+**403** — the sandbox PAT is scoped to `amirmotefaker-site` only. A prepared
+patch sits at `/home/z/my-project/status-repo` (sites.json first-position
+entry + `data/iran-cache.json` removal + cron `*/5`→`3-58/5` offset because
+the monitor ran only 10 times in 5 days under free-plan throttling). Next
+session with a token that has write access to that repo can apply it in one
+push. The main site's own monitor (this repo, every 15 min) is unaffected.
+
 ## 2026-12-05 11:15 Tehran — ✅ Arvan data purge COMPLETE: bucket emptied AND deleted; S3 secrets removed from the repo; workflow cleaned to GitHub-Pages-only
 
 Run 47491913697 (commit ccc095f) executed the purge successfully:

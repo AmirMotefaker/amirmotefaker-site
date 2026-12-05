@@ -1,6 +1,11 @@
 .shell{--shell-bg:rgba(5,5,6,.96);--shell-text:#f7f7f8;--shell-muted:#aaaab2;--shell-border:rgba(255,255,255,.12);--shell-hover:rgba(255,255,255,.065);--shell-accent:#c9ff4a;font-family:var(--font-fa)}
 .shell[dir="ltr"]{font-family:var(--font-en)}
-.header{position:fixed;inset:0 0 auto;z-index:100;background:var(--shell-bg);border-bottom:1px solid var(--shell-border);backdrop-filter:blur(18px)}
+/* NOTE: backdrop-filter must stay on ::before, NOT on .header itself.
+   A filter/backdrop-filter on .header turns it into the containing block for
+   position:fixed descendants, which traps .mobilePanel (fixed; top:64/bottom:0)
+   inside the 64px-tall header bar — the mobile menu collapsed to a ~40px strip. */
+.header{position:fixed;inset:0 0 auto;z-index:100;background:var(--shell-bg);border-bottom:1px solid var(--shell-border)}
+.header::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;backdrop-filter:blur(18px)}
 .nav{height:76px!important;display:grid!important;grid-template-columns:auto minmax(0,1fr) auto;gap:22px!important;align-items:center}
 .brand{display:flex;align-items:center;gap:10px;white-space:nowrap}.avatar{width:40px;height:40px;border-radius:50%;overflow:hidden;border:1px solid var(--shell-border)}.avatar img{width:100%;height:100%;object-fit:cover}.brandCopy{display:flex;flex-direction:column}.brandCopy strong{font-size:14px;color:var(--shell-text)}.brandCopy small{font-size:10px;color:var(--shell-muted);margin-top:2px}
 .links{display:flex;align-items:center;justify-content:center;gap:2px;white-space:nowrap}.links>a,.productsTrigger{padding:9px 9px;color:var(--shell-text);font-size:13px;font-weight:600;transition:.18s}.links>a:hover,.productsTrigger:hover{color:var(--shell-accent)}
