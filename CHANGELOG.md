@@ -4,6 +4,42 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2026-12-05 15:5x Tehran — deSEC zone BUILT and VERIFIED (records live on both deSEC nameservers); owner cleared to swap NS at IRNIC
+
+Owner activated the deSEC account and generated a scoped API token
+("migration", domain-create/delete toggles OFF — records-only). With that
+token the agent built the entire zone via the deSEC REST API and verified
+it end-to-end. Nothing about live traffic changed yet: the .ir registry
+still delegates to Arvan, which keeps serving — the site never blinked.
+
+- Records pushed (PATCH .../rrsets/, HTTP 200, API read-back PASS):
+  @ A 185.199.108/109/110/111.153 (all 4 official GitHub Pages IPs —
+  stronger than the old single-IP Arvan record), @ AAAA
+  2606:50c0:8000-8003::153 (IPv6 now covered for the first time),
+  www CNAME amirmotefaker.github.io (GitHub-recommended pattern),
+  all TTL 3600.
+- Authoritative verification: ns1.desec.io AND ns2.desec.org both serve
+  the full record set; ns2 SOA serial bumped 2026123471 → 2026123472.
+  (First ns2 check ran during deSEC's ~60s publish window — retest PASS.)
+- Pre-flight simulation of post-migration behavior (before any NS change):
+  www via the new CNAME chain → GitHub 301 → apex (identical to current
+  behavior); apex 200 OK; TLS cert SAN covers amirmotefaker.ir AND
+  www.amirmotefaker.ir. www keeps working exactly as before.
+- DNSSEC: confirmed NO DS for the domain at the .ir registry (a.nic.ir)
+  and the domain was never signed → deSEC's step 3 (DNSSEC) deliberately
+  SKIPPED for a zero-risk migration; can be enabled later, optionally.
+- Iran reachability of deSEC re-confirmed this hour: Iranian public
+  resolvers Shecan (178.22.122.100) and Radar (185.55.226.26) both
+  resolve desec.io SOA live from ns1/ns2, and both resolve
+  amirmotefaker.ir → 185.199.108.153 today.
+- Owner's one remaining step: in the nic.ir panel replace the two
+  nameservers (s/l.ns.arvancdn.ir) with ns1.desec.io + ns2.desec.org.
+  Glue/IP fields NOT needed (NS hosts are outside the .ir zone).
+  Arvan panel stays untouched until final verification is done.
+- After NS swap is confirmed propagated (registry + global + Iranian
+  resolvers + live site), the Arvan zone becomes inert and can be
+  deleted; the migration token is then revoked in the deSEC panel.
+
 ## 2026-12-05 13:46 Tehran — full Arvan exit begins: free-forever DNS (deSEC) provisioned after owner's recurring negative-balance anxiety; zone pending owner activation
 
 Owner saw repeated Arvan notifications (wallet -89,178 IRR, "NS records
