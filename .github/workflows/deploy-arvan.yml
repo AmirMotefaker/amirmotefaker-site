@@ -47,7 +47,7 @@ concurrency:
 
 jobs:
   deploy:
-    name: Build static export → GitHub Pages (+ Arvan S3 backup)
+    name: Build static export → GitHub Pages
     runs-on: ubuntu-latest
     timeout-minutes: 60
     environment:
@@ -158,50 +158,7 @@ jobs:
         if: steps.pages_setup.outputs.pages_enabled != 'true'
         run: |
           echo "Pages deploy SKIPPED - waiting for the one-time 'Settings > Pages > Source: GitHub Actions' click."
-          echo "Everything else (build, Arvan purge, verification) still ran."
-
-      # ------------------------------------------------------------------
-      # ONE-TIME PURGE (2026-12-05): remove ALL data from ArvanCloud
-      # Object Storage per owner request ("everything off Arvan, keep
-      # only the free DNS zone"). Deletes every object in the bucket,
-      # then attempts to delete the bucket itself. Best-effort +
-      # continue-on-error: if the wallet-restricted account refuses the
-      # API call, the owner deletes the bucket from the Arvan panel
-      # (Object Storage section) in one click — it will then be empty
-      # either way, so storage cost is zero.
-      # ------------------------------------------------------------------
-      - name: Check S3 credentials
-        id: creds
-        env:
-          HAS_KEY: ${{ secrets.ARVAN_S3_ACCESS_KEY }}
-        run: |
-          if [ -z "$HAS_KEY" ]; then
-            echo "present=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "present=true" >> "$GITHUB_OUTPUT"
-          fi
-
-      - name: Purge ALL objects from Arvan Object Storage (one-time, owner request)
-        if: steps.creds.outputs.present == 'true'
-        continue-on-error: true
-        env:
-          AWS_ACCESS_KEY_ID: ${{ secrets.ARVAN_S3_ACCESS_KEY }}
-          AWS_SECRET_ACCESS_KEY: ${{ secrets.ARVAN_S3_SECRET_KEY }}
-          AWS_DEFAULT_REGION: ir-thr-at1
-          AWS_MAX_ATTEMPTS: 10
-          AWS_RETRY_MODE: adaptive
-        run: |
-          echo "Deleting every object in s3://amirmotefaker-site (Arvan ir-thr-at1)..."
-          aws s3 rm "s3://amirmotefaker-site/" \
-            --recursive \
-            --endpoint-url "https://s3.ir-thr-at1.arvanstorage.ir" \
-            --only-show-errors
-          echo "Bucket emptied. Attempting to delete the bucket itself..."
-          aws --endpoint-url "https://s3.ir-thr-at1.arvanstorage.ir" \
-            s3api delete-bucket --bucket amirmotefaker-site \
-            && echo "Bucket deleted — zero data left on Arvan" \
-            || echo "Bucket could not be deleted via API (permission/wallet) — owner can delete it from the panel. It is EMPTY now, so storage cost is zero."
-          echo "Arvan purge complete — no site data remains on Arvan"
+          echo "Everything else (build, verification) still ran."
 
       - name: Verify production URL (non-blocking — DNS/cert may still be propagating)
         continue-on-error: true

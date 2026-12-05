@@ -4,6 +4,42 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2026-12-05 11:15 Tehran — ✅ Arvan data purge COMPLETE: bucket emptied AND deleted; S3 secrets removed from the repo; workflow cleaned to GitHub-Pages-only
+
+Run 47491913697 (commit ccc095f) executed the purge successfully:
+
+```
+07:03:47Z  Deleting every object in s3://amirmotefaker-site (Arvan ir-thr-at1)...
+07:28:16Z  Bucket emptied. Attempting to delete the bucket itself...
+07:28:20Z  Bucket deleted — zero data left on Arvan
+```
+
+### What changed in this commit
+1. **`deploy-arvan.yml` cleaned**: the one-time purge step (and the S3
+   credentials check) is removed — its job is done and the bucket no
+   longer exists. Job renamed to "Build static export → GitHub Pages".
+   The pipeline is now purely: build → deploy to GitHub Pages → verify.
+   Note: the first purge attempt (run 47491531161, commit 233be4e)
+   failed silently (`aws s3 rm` rejects `--no-progress`,
+   ParamValidation error, hidden by continue-on-error) — fixed by
+   dropping the flag; the corrected command deleted ~24 min of objects.
+2. **Repo secrets `ARVAN_S3_ACCESS_KEY` + `ARVAN_S3_SECRET_KEY`
+   DELETED via API (204)** — no Arvan storage credentials remain in
+   the repository. Remaining secrets: `ARVAN_API_KEY` (free DNS zone
+   management, used by site-ops.yml) and the Groq LLM keys for the
+   daily news/note pipelines.
+3. `site-ops.yml` (daily) is intentionally KEPT: it probes Iran
+   reachability and can add the remaining GitHub Pages A records via
+   the Arvan DNS API whenever that API stops geo-blocking foreign IPs.
+
+### Arvan account after today
+- Object Storage: **bucket deleted — zero data, zero cost.**
+- CDN: domain must be deleted by the owner from the panel (management
+  API geo-blocked from abroad) — that is the only remaining line item.
+- DNS: free zone stays, records → GitHub Pages (185.199.108.153).
+
+
+
 ## 2026-12-05 10:20 Tehran — 🔄 ARCHITECTURE REVERSAL: everything off Arvan (paid CDN suspended twice) → 100% free GitHub Pages, Arvan keeps only the free DNS zone; icons rebuilt from the owner's COMPLETE portrait
 
 Owner report: "the site won't open for me; the Arvan wallet went
@@ -181,6 +217,8 @@ The 15-minute monitor now measures the site through the Arvan edge
 (same public URLs), so Iran-reachability and world-reachability are the
 same path users take. history.json `https` flag is expected to flip to
 true on the next run (server-side 301 now answers on port 80).
+
+
 
 ## 2026-12-03 10:15 Tehran — CDN edge LIVE for www (verified from 4 Iranian cities); ONE step remains: proxy the apex @ record
 
