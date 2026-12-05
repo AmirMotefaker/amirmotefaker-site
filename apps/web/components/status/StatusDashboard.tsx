@@ -54,7 +54,25 @@ const LIVE_CHECKS: LiveCheckDef[] = [
 
 const CROSS_CHECKS: LiveCheckDef[] = [
   { id: "www", fa: "www.amirmotefaker.ir (ریدایرکت)", en: "www.amirmotefaker.ir (redirect)", url: "https://www.amirmotefaker.ir/", cross: true },
-  { id: "backup", fa: "نسخه پشتیبان آرشیوی (آروان‌کلود)", en: "Archived backup copy (ArvanCloud)", url: "https://amirmotefaker-site.s3-website.ir-central1.arvanstorage.ir/", cross: true },
+];
+
+/* Independent, out-of-band status links (open in a new tab): an external
+   probe network with Iranian nodes, and the GitHub Actions log where the
+   15-minute monitor + deploys publish their full results. These work even
+   if the site itself is unreachable from the visitor's network. */
+const EXTERNAL_LINKS: LiveCheckDef[] = [
+  {
+    id: "checkhost",
+    fa: "بررسی مستقل از شهرهای ایران (check-host.net)",
+    en: "Independent probe from Iranian cities (check-host.net)",
+    url: "https://check-host.net/check-http?host=https%3A%2F%2Famirmotefaker.ir%2F",
+  },
+  {
+    id: "actions",
+    fa: "گزارش کامل پایش ۱۵ دقیقه‌ای در GitHub Actions",
+    en: "Full 15-minute monitoring runs on GitHub Actions",
+    url: "https://github.com/AmirMotefaker/amirmotefaker-site/actions",
+  },
 ];
 
 interface HistoryEntry {
@@ -136,8 +154,9 @@ const T = {
       ["DNS", "آروان‌کلود (محصول رایگان DNS)"],
       ["اتوماسیون محتوا", "GitHub Actions + Groq (سطح رایگان)"],
       ["پایش", "هر ۱۵ دقیقه از GitHub Actions، نتیجه در همین صفحه"],
-      ["نسخه پشتیبان", "آرشیو آروان‌کلود (آخرین اسنپ‌شات قبل از مهاجرت) + کل سورس در GitHub"],
+      ["نسخه پشتیبان", "کل سورس سایت در GitHub + استقرار خودکار با هر تغییر؛ بدون وابستگی به هیچ حساب پولی"],
     ],
+    probeTitle: "بررسی مستقل از خود سایت (حتی اگر سایت برای شما باز نمی‌شود)",
     notAvailable: "در دسترس نیست",
     min: "دقیقه پیش",
     hourAgo: "ساعت پیش",
@@ -197,8 +216,9 @@ const T = {
       ["DNS", "ArvanCloud free DNS product"],
       ["Content automation", "GitHub Actions + Groq free tier"],
       ["Monitoring", "Every 15 minutes from GitHub Actions, results on this page"],
-      ["Backup", "ArvanCloud archive (last pre-migration snapshot) + full source on GitHub"],
+      ["Backup", "Full site source on GitHub + automatic deploy on every change; no paid third-party dependency"],
     ],
+    probeTitle: "Independent checks (work even if the site does not open for you)",
     notAvailable: "not available",
     min: "min ago",
     hourAgo: "h ago",
@@ -382,6 +402,17 @@ export default function StatusDashboard({ locale }: { locale: Locale }) {
                 {live[c.id]?.state === "ok" && `${live[c.id]?.ms} ${t.ms}`}
                 {live[c.id]?.state === "fail" && "✕"}
               </span>
+            </li>
+          ))}
+        </ul>
+
+        <h3 className={styles.subhead}>{t.probeTitle}</h3>
+        <ul className={styles.checkList}>
+          {EXTERNAL_LINKS.map((l) => (
+            <li key={l.id} className={styles.checkRow}>
+              <a href={l.url} target="_blank" rel="noreferrer" className={styles.checkLabel} style={{ color: "var(--accent, #49c6ff)" }}>
+                {fa ? l.fa : l.en} ↗
+              </a>
             </li>
           ))}
         </ul>

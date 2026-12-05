@@ -36,7 +36,6 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 SITE = "https://amirmotefaker.ir"
-BACKUP_ORIGIN = "https://amirmotefaker-site.s3-website.ir-central1.arvanstorage.ir/"
 GITHUB_STATUS_API = "https://www.githubstatus.com/api/v2/status.json"
 GITHUB_RUNS_API = "https://api.github.com/repos/AmirMotefaker/amirmotefaker-site/actions/runs?per_page=12"
 HISTORY_PATH = Path("status/history.json")
@@ -268,10 +267,6 @@ def main() -> int:
     www_ok = www_code in (200, 301, 308)
     print(f"  [{'OK ' if www_ok else 'WARN'}] www-redirect  {www_code} {www_ms}ms")
 
-    bak_code, bak_ms = http_get(BACKUP_ORIGIN)
-    bak_ok = bak_code == 200
-    print(f"  [{'OK ' if bak_ok else 'WARN'}] backup-origin {bak_code} {bak_ms}ms (archive snapshot)")
-
     dns_ok, dns_info = check_dns()
     print(f"  [{'OK ' if dns_ok else 'FAIL'}] dns           {dns_info}")
     dns_n, dns_n_info = check_dns_redundancy()
@@ -296,7 +291,7 @@ def main() -> int:
         print(f"  [{'OK ' if deploy['ok'] else 'FAIL'}] last-deploy   {deploy['sha']} at {deploy['at']}")
 
     # The site is "down" only when critical pages, DNS or TLS fail.
-    # www/backup/github-status are informational and never flip the state.
+    # www/github-status are informational and never flip the state.
     site_ok = crit_ok and dns_ok and tls_ok
     if failed:
         site_ok = False

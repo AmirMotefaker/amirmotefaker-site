@@ -1,0 +1,22 @@
+{
+ "updatedAt": "2026-12-05T08:08:37Z",
+ "intervalMinutes": 15,
+ "uptimeWindowHours": 48,
+ "uptime": 100.0,
+ "lastDeploy": {
+  "ok": true,
+  "at": "2026-12-05T07:38:43Z",
+  "sha": "faa3a10"
+ },
+ "entries": [
+  {
+   "t": "2026-12-05T08:08:37Z",
+   "ok": true,
+   "ms": 385,
+   "failed": [],
+   "https": false,
+   "dnsRecords": 1,
+   "ir": true
+  }
+ ]
+}
