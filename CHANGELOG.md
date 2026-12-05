@@ -4,6 +4,44 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2026-12-05 13:46 Tehran — full Arvan exit begins: free-forever DNS (deSEC) provisioned after owner's recurring negative-balance anxiety; zone pending owner activation
+
+Owner saw repeated Arvan notifications (wallet -89,178 IRR, "NS records
+deleted / API update failed") and demanded a COMPLETE Arvan exit. Facts
+established this hour:
+
+- The -89,178 IRR is OLD debt from the CDN era; nothing on Arvan generates
+  new charges anymore (only the free DNS zone remained). The "NS deleted"
+  notification is Arvan automation complaining that its (unused) CDN no
+  longer matches DNS expectations — harmless to us; zone verified healthy
+  (authoritative A -> 185.199.108.153, site 200 OK).
+- NS delegation still s/l.ns.arvancdn.ir; public resolvers consistent.
+- whois: domain registered directly with IRNIC (holder am36427-irnic) →
+  the NS switch happens in the owner's nic.ir panel; no reseller panel.
+
+### New DNS provider: deSEC.io
+- Chosen: German non-profit, free forever, no billing/debt system, API-first.
+- Iran reachability verified BEFORE committing: check-host ping from ALL 8
+  Iranian nodes to ns1.desec.io (45.54.76.1) OK at ~0.08s; delegation set is
+  ns1.desec.io + ns2.desec.org (157.53.224.1) — note ns2 is desec.ORG.
+- Account #1 (amir.motefaker@gmail.com) registered but its runtime-generated
+  password was lost before persisting (login is blocked until email
+  activation) → replaced by account #2 on the Gmail alias
+  amir.motefaker+dns@gmail.com with the password written to
+  download/dns-desec-account.txt BEFORE login attempt. Account #1 self-cleans:
+  if activated it self-deletes (zone would be unavailable); unactivated it is
+  purged after 7 days.
+- Zone amirmotefaker.ir attached at signup; deSEC creates it upon account
+  activation. Records planned: A @ + A www -> all 4 GitHub Pages IPs, TTL 600.
+- Owner actions (documented in download/arvan-exit-guide.txt): (1) click the
+  NEWEST desec.io verification email (+solve the inline captcha), (2) wait for
+  my confirmation, then swap NS at nic.ir, (3) only after my final verification,
+  delete amirmotefaker.ir from the Arvan panel (safe then — nothing left on
+  it). primesys.ir (second domain on the same Arvan account) must NOT be
+  touched.
+- scripts/desec_finish.py automates: login -> ensure zone -> PUT rrsets ->
+  authoritative dig verification against ns1.desec.io.
+
 ## 2026-12-05 13:18 Tehran — responsive re-audit on the fresh tree: CRITICAL mobile-menu fix (panel collapsed to ~40px on every page) + live reachability re-proofs
 
 The sandbox came back with a stale tree (429d47a, pre-migration) — rebased onto
