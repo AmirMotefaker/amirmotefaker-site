@@ -195,7 +195,7 @@ jobs:
           aws s3 rm "s3://amirmotefaker-site/" \
             --recursive \
             --endpoint-url "https://s3.ir-thr-at1.arvanstorage.ir" \
-            --no-progress --only-show-errors
+            --only-show-errors
           echo "Bucket emptied. Attempting to delete the bucket itself..."
           aws --endpoint-url "https://s3.ir-thr-at1.arvanstorage.ir" \
             s3api delete-bucket --bucket amirmotefaker-site \
