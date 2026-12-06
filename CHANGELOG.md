@@ -4,6 +4,24 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2026-12-05 17:0x Tehran — OWNER SWAPPED NS AT IRNIC — deSEC delegation live in registry, propagation underway; site never blinked
+
+Owner completed the NS change in the nic.ir panel (s/l.ns.arvancdn.ir →
+ns1.desec.io + ns2.desec.org). Verified from the agent side:
+
+- c.nic.ir ALREADY serves the new delegation (ns1.desec.io +
+  ns2.desec.org, TTL 900); Google 8.8.8.8 has picked it up as well.
+- a/b/d.nic.ir still serve the old Arvan referral at snapshot time —
+  normal registry reload cadence; monitored over ~25 min without
+  regression. Mixed state is HARMLESS: both zones serve the same site
+  (Arvan: apex+www A 185.199.108.153; deSEC: 4x A + 4x AAAA + www
+  CNAME — all GitHub Pages), so every resolver path lands on GitHub.
+- Continuous checks during the swap window: apex 200 OK, www 301 →
+  apex, server GitHub.com — zero downtime, as designed.
+- Next: once all 4 registry servers + global and Iranian resolvers
+  (Shecan/Radar) converge on deSEC, the Arvan DNS zone becomes inert
+  and can be deleted safely; migration token then revoked at deSEC.
+
 ## 2026-12-05 15:5x Tehran — deSEC zone BUILT and VERIFIED (records live on both deSEC nameservers); owner cleared to swap NS at IRNIC
 
 Owner activated the deSEC account and generated a scoped API token
