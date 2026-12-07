@@ -4,6 +4,47 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2026-12-05 19:1x Tehran — OWNER REPORTS ERR_TIMED_OUT on two Iranian home ISPs; zone REVERTED to pre-migration single-IPv4 record set; direct-IP test dispatched to classify ISP-level GitHub blocking
+
+Owner cannot open the site from two Iranian home/mobile ISPs
+(ERR_TIMED_OUT — DNS resolves, TCP to GitHub Pages fails), while all
+agent-side checks (datacenter-based, incl. Iranian check-host nodes and
+Shecan/Radar resolvers) return 200 OK. This discrepancy means the break
+is in the LAST MILE: residential/mobile ISP routing toward GitHub Pages
+IPs, not the server and not the delegation (which is 100% deSEC and
+healthy). Owning the gap honestly: agent checks test the server side;
+user's browsers test a different network path.
+
+Two variables the migration introduced could plausibly break Iranian
+home access, so both were removed immediately (token still active —
+owner deferred its revocation):
+
+1. AAAA records (IPv6): Iranian IPv6 transit toward GitHub is
+   frequently black-holed; browsers on IPv6-enabled Iranian mobile
+   ISPs may hang on 2606:50c0:800x::153.
+2. 4-IP A rotation: if even one of 185.199.108/109/110/111.153 is
+   filtered on a given Iranian ISP, round-robin can land the browser
+   on a dead IP.
+
+Zone now byte-identical to the Arvan-era, Iran-proven config:
+@ A 185.199.108.153 (single) + www A 185.199.108.153 (single), NO AAAA,
+NO CNAME, TTL 900 (deSEC minimum; was 3600 — old cached 4-IP/AAAA
+answers may linger at resolvers up to 1h). Verified at BOTH
+ns1.desec.io and ns2.desec.org. (Side note: deSEC rejects TTL < 900 —
+first revert attempt 400'd; fixed. ns2 publish lag ~5 min again.)
+
+Decisive classification test sent to the owner (bypasses DNS caches):
+open http://185.199.108.153/ in browser — ANY response (404/error
+page) = ISP can reach GitHub Pages → after cache expiry the site loads;
+TIMEOUT = the ISP blocks GitHub Pages IPs entirely.
+- If blocked: plan B = Cloudflare free (universally reachable from
+  Iranian ISPs, no billing, Universal SSL) fronting GitHub Pages as
+  origin; would replace deSEC (Cloudflare needs full NS control).
+- Evidence pointing at ISP-level blocking: the same owner could not
+  load the site even in the Arvan-DNS-only era (pre-migration) despite
+  clean datacenter-side checks — the "flushdns didn't help" episode.
+  Foreign sites (desec.io, nic.ir) load fine on the same connections.
+
 ## 2026-12-05 17:4x Tehran — MIGRATION COMPLETE: 100% of registry + resolvers now on deSEC; Arvan DNS is inert — zero downtime across the entire migration
 
 Final verification sweep, ~2h after the IRNIC NS swap:
