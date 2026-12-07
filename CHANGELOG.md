@@ -4,6 +4,42 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2026-12-05 19:4x Tehran — DIAGNOSIS CONFIRMED: direct-IP test returns ERR_CONNECTION_RESET — Iranian home ISPs actively block GitHub Pages IPs; plan B (Cloudflare free proxy) activated
+
+Owner ran the decisive test: browsing http://185.199.108.153/ (no DNS
+involved) returns ERR_CONNECTION_RESET — an ACTIVE reset, i.e. DPI
+filtering on the ISP path, not a server or DNS problem. Combined with
+ERR_TIMED_OUT on the domain, this proves: the user's home/mobile ISPs
+block TCP connections to GitHub Pages IPs (185.199.108-111.153). This
+also retroactively explains the pre-migration "flushdns didn't help"
+episode — home access to GitHub Pages was already broken before the
+deSEC migration; the migration neither caused nor could fix it.
+
+Why agent checks stayed green: all agent vantage points (check-host
+nodes, Shecan/Radar resolvers) are datacenter-based; Iranian
+residential/mobile ISP filtering does not apply to them. Lesson
+recorded: for "can the OWNER open it", datacenter checks are
+insufficient — last-mile tests from home ISPs are the ground truth.
+
+DNS state (unchanged, healthy): @ A + www A -> 185.199.108.153 single
+IP, no AAAA/CNAME, TTL 900, on both deSEC nameservers.
+
+Plan B — Cloudflare Free as reverse proxy in front of GitHub Pages:
+- visitors connect to Cloudflare edge IPs (104.x/172.x), which are
+  open on Iranian home ISPs; Cloudflare fetches from GitHub origin.
+- Site stays on GitHub Pages (free); code/deploy untouched.
+- Cloudflare Free: no billing, no wallet/debt concept.
+- Requires moving NS from deSEC to Cloudflare (Cloudflare demands
+  full zone control); deSEC then becomes inert and will be removed
+  after verification — same safe-parallel pattern as before.
+- Known risk (told to owner honestly): Cloudflare has, in rare
+  sanction-driven cases, restricted accounts registered from Iran.
+  It remains the de-facto standard for Iranian sites; if it ever
+  breaks, the GitHub origin is untouched and we can relocate.
+- Owner pre-test dispatched: open poki.com and crazygames.com (both
+  verified behind Cloudflare: 104.18.x / 104.17.x) on the same home
+  internet — if they load, Cloudflare's network works from his ISPs.
+
 ## 2026-12-05 19:1x Tehran — OWNER REPORTS ERR_TIMED_OUT on two Iranian home ISPs; zone REVERTED to pre-migration single-IPv4 record set; direct-IP test dispatched to classify ISP-level GitHub blocking
 
 Owner cannot open the site from two Iranian home/mobile ISPs
