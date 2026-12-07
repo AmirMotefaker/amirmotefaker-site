@@ -4,6 +4,30 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2026-12-05 20:0x Tehran — PRE-TEST PASSED: crazygames.com (Cloudflare 104.17.x) loads fully on owner's home ISP — green light for Cloudflare proxy migration
+
+Owner tested two Cloudflare-fronted sites on the same internet that
+cannot reach GitHub Pages:
+
+- crazygames.com (104.17.122.62/123.62, Cloudflare): LOADS FULLY —
+  even shows a localized "Top games in IR today" shelf, i.e. Cloudflare
+  edge served him directly with Iran geolocation. Conclusive: the
+  Cloudflare network is OPEN on his home ISP.
+- poki.com (104.18.143/144.9, Cloudflare): ERR_CONNECTION_REFUSED —
+  a different failure class than GitHub's ERR_CONNECTION_RESET; almost
+  certainly poki.com the NAME is DNS-poisoned/filtered in Iran. Not a
+  Cloudflare-network issue (same /13 as crazygames, which works).
+
+Decision: proceed with Plan B — Cloudflare Free zone for
+amirmotefaker.ir, proxied (orange cloud) in front of GitHub Pages
+origin. Owner steps: create account (no card) at dash.cloudflare.com,
+add domain, select Free plan, send screenshot of the assigned
+nameservers. Agent then configures records/proxy/SSL, owner swaps NS
+at IRNIC (same motion as the deSEC swap), agent verifies end-to-end
+including the owner's home ISP as ground truth. After verification:
+remove deSEC zone + token, remove Arvan zone — final cleanup in one
+sweep.
+
 ## 2026-12-05 19:4x Tehran — DIAGNOSIS CONFIRMED: direct-IP test returns ERR_CONNECTION_RESET — Iranian home ISPs actively block GitHub Pages IPs; plan B (Cloudflare free proxy) activated
 
 Owner ran the decisive test: browsing http://185.199.108.153/ (no DNS
