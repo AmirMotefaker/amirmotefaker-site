@@ -4,6 +4,35 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2026-12-05 17:4x Tehran — MIGRATION COMPLETE: 100% of registry + resolvers now on deSEC; Arvan DNS is inert — zero downtime across the entire migration
+
+Final verification sweep, ~2h after the IRNIC NS swap:
+
+- IRNIC registry: ALL FOUR servers (a/b/c/d.nic.ir) now delegate to
+  ns1.desec.io + ns2.desec.org (TTL 900).
+- Global resolvers converged: 1.1.1.1, 8.8.8.8, 9.9.9.9 → all deSEC.
+- Iranian resolvers converged: Shecan + Radar → NS = deSEC, AND both
+  now serve deSEC-ONLY records — www resolves via CNAME
+  amirmotefaker.github.io (Arvan never had a CNAME) and AAAA
+  2606:50c0:8000-8003::153 (Arvan never had AAAA). This is
+  mathematically conclusive: Iranian resolvers are LIVE-querying the
+  deSEC nameservers; Iranian visitors are already served by deSEC.
+- Site through the whole migration: apex 200 OK, www 301 → apex,
+  server GitHub.com — zero downtime, exactly as designed.
+- Result: the Arvan DNS zone for amirmotefaker.ir is now INERT —
+  nothing on the internet references it anymore. Owner cleared to
+  delete the amirmotefaker.ir zone from the Arvan panel (ONLY that
+  zone — primesys.ir, the second domain on the same Arvan account,
+  must NOT be touched, and no account-level deletion while
+  primesys.ir still lives there).
+- Post-cleanup: revoke the "migration" token in the deSEC panel
+  (Tokens page); a fresh token can be generated in a minute whenever
+  DNS changes are needed again.
+- Final architecture: IRNIC (registrar) → deSEC (free-forever DNS,
+  German non-profit, no billing system) → GitHub Pages (free hosting,
+  TLS, 4x IPv4 + 4x IPv6) — total cost: 0 IRR/month, zero providers
+  with a wallet/debt concept.
+
 ## 2026-12-05 17:0x Tehran — OWNER SWAPPED NS AT IRNIC — deSEC delegation live in registry, propagation underway; site never blinked
 
 Owner completed the NS change in the nic.ir panel (s/l.ns.arvancdn.ir →
