@@ -1,0 +1,380 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7d1,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/رونمایی-مدل-هوش-مصنوعی-جدید-elevenlabs-برای-تول#article","headline":"رونمایی مدل هوش مصنوعی جدید ElevenLabs برای تولید موسیقی تبلیغاتی","description":"با این عرضه، ElevenLabs &#8211; که بیشتر به خاطر نرم‌افزار تولید صدایش شناخته می‌شود &#8211; وارد عرصه‌ای پر از تنش می‌شود که در آن شرکت‌های بزرگ موسیقی پیش از این از دو استارتاپ تولید موسیقی، Suno و Udio، به دلیل استفاده ادعایی‌شان از آثار دارای حق نشر برای آموزش هوش مصنوعی خود، شکایت کرده‌اند.","inLanguage":"en-US","datePublished":"2025-08-07T15:39:32.000Z","dateModified":"2025-08-07T15:45:33.000Z","articleSection":"تبلیغات","keywords":"AI, Music, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/رونمایی-مدل-هوش-مصنوعی-جدید-elevenlabs-برای-تول"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/رونمایی-مدل-هوش-مصنوعی-جدید-elevenlabs-برای-تول#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"تبلیغات","item":"https://amirmotefaker.ir/en/news/رونمایی-مدل-هوش-مصنوعی-جدید-elevenlabs-برای-تول"}]}]}4:T3d9a,<h3>جزئیات و قابلیت‌های کلیدی Eleven Music</h3>
+
+<ul>
+<li><strong>ورودی ساده با متن</strong>: از طریق توصیف‌های طبیعی مانند <a href="https://www.wsj.com/articles/voice-startup-elevenlabs-launches-ai-music-service-8a546cef?gaa_at=eafs&amp;gaa_n=ASWzDAilHzmXBvAyE2T_MNEc4vQqskSdyN4KiTf6HzjnpvR11vEnDhc-zd7CYp6wMbw%3D&amp;gaa_ts=68949882&amp;gaa_sig=k5B5FPmbK1ppaJEQGM_vINuPPtEj3xjM1KDYjEHFEBgU9n0_wwUhx7oGTzfDFR3gLtAcC8qyY4bI3w0jqQRvDw%3D%3D" target="_blank">«موزیک دیسکو شاد با وکال پس‌زمینه»</a>، ابزار می‌تواند در کمتر از چند دقیقه آهنگ تولید کند.</li>
+
+<li><strong>کنترل خلاقانه دقیق</strong>: انتخاب ژانر (سینمایی، لوفای، هیپ‑هاپ و غیره)، ساختار آهنگ (یا انتخاب بخش‌هایی مانند Intro، Chorus و Remix در نسخه v1.1)، زبان و لحن ریتم قابل تنظیم است.</li>
+
+<li><strong>امکان خروجی با وکال یا بی‌کلام</strong> و نسخه‌سازی چندزبانه به صورت مستقیم در قالب فایل‌های استاندارد قابل ویرایش.</li>
+</ul>
+
+<h3>حق استفاده تجاری و چارچوب حقوقی</h3>
+
+<ul>
+<li><strong>همکاری با Merlin و Kobalt</strong>: برای جلوگیری از مشکلات حقوقی و حفظ منافع هنرمندان مستقل، <a href="https://elevenlabs.io/music" target="_blank">ElevenLabs</a> با این آژانس‌ها به توافق رسیده است.</li>
+
+<li>آثار تولید شده با این ابزار برای استفاده تجاری در <a href="https://techcrunch.com/2025/08/05/elevenlabs-launches-an-ai-music-generator-which-it-claims-is-cleared-for-commercial-use/" target="_blank">فیلم، تبلیغات، بازی، پادکست و شبکه‌های اجتماعی</a> آزاد هستند، بسته به سطح اشتراک، برخی کاربردها ممکن است نیاز به اشتراک Pro داشته باشند.</li>
+
+<li><strong>موانع محافظتی</strong> مثل جلوگیری از استفاده از نام هنرمندان واقعی، اشعار محافظت‌شده یا محتوای نفرت‌انگیز، به‌صورت داخلی در مدل پیش‌بینی شده است.</li>
+</ul>
+
+<h3>3. موقعیت رقابتی بازار</h3>
+
+<ul>
+<li>این ابزار در حوزه تولید موسیقی با هوش مصنوعی، نسبتاً کم‌رقیب است، شرکت‌هایی مثل Suno و Udio تحت فشارهای حقوقی هستند، اما ElevenLabs با چارچوب حقوقی خود پیشرو است.</li>
+
+<li>ایجاد آهنگ در عرض چند دقیقه و تطبیق با نیازهای مختلف رسانه‌ای، این ابزار را به گزینه جذابی برای تبلیغ‌دهندگان و برندها تبدیل کرده است.</li>
+</ul>
+
+<h3>4. چالش‌ها و ابهامات</h3>
+
+<ul>
+<li>نگرانی عمومی درباره از بین رفتن مشاغل خلاقانه یا کاهش ارزش هنرمندان همچنان پابرجاست. تحقیقات نشان داده تنها حدود ۱۹٪ مردم معتقدند AI موسیقی بهتری نسبت به انسان تولید می‌کند، و ۴۵٪ نگران آینده شغلی هنرمندان هستند.</li>
+
+<li>با وجود همکاری قانونی، پیچیدگی حقوق مربوط به AI همچنان ممکن است باعث بروز دعاوی شود و اعتماد عمومی را تحت تأثیر قرار دهد.</li>
+</ul>
+<hr>
+<h3>5. چشم‌اندازهای آینده و سناریوهای ممکن تا سال ۲۰۳۰</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>سناریو</th>
+<th>شرح اجمالی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>۱. تبدیل به استاندارد برندینگ</strong></td>
+<td>ابزارهای سریع تولید موسیقی سفارشی برای تبلیغات برند محور می‌شوند و جایگزین جستجوی موزیک استوک می‌شوند.</td>
+</tr>
+<tr>
+<td><strong>۲. خدمات API و اتوماسیون</strong></td>
+<td>ارائه API برای سازندگان پلتفرم‌های ویدیویی، بازی، اپلیکیشن و تبلیغات جهت تولید انبوه موسیقی هوشمند.</td>
+</tr>
+<tr>
+<td><strong>۳. گسترش به همکاری با لیبل‌های بزرگ</strong></td>
+<td>ادغام بیشتر با صنعت موسیقی رسمی و ایجاد مدل‌های مشارکتی مالی و هنری.</td>
+</tr>
+<tr>
+<td><strong>۴. قیام ضد AI در محافل هنری</strong></td>
+<td>واکنش هنرپیشه‌ها و موزیسین‌ها به انتشار موسیقی ماشینی و تلاش برای قانون‌گرایی در صنعت.</td>
+</tr>
+<tr>
+<td><strong>۵. تولید هارمونی‌محور (هوم-آی)</strong></td>
+<td>ترکیب هنر انسانی با تولید AI، به‌طوری‌که هنرمند به‌عنوان کاتالیزور تفسیر نهایی نقش‌آفرینی کند.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<p>ابزار <strong>Eleven Music</strong> از ElevenLabs، گامی نوآورانه در مسیر <strong>نسل جدید تولید موسیقی به صورت فوری و کاملاً قانونی برای تبلیغات و رسانه‌ها</strong> است. این پلتفرم هم مزیت سرعت و شخصی‌سازی دارد و هم چارچوب حقوقی منصفانه که آن را در میدان رقابت متمایز می‌سازد.</p>
+
+<p>تحلیل دقیق کاربرد مدل جدید ElevenLabs در صنعت تبلیغات (که موسیقی تبلیغاتی تولید می‌کند) به ما نشان می‌دهد که چگونه هوش مصنوعی در حال بازطراحی فرایندهای خلاقانه‌ است. در ادامه تحلیل را در چند بخش کاربردی، اقتصادی، و استراتژیک ارائه می‌دهم:</p>
+<hr>
+<h3><strong>کاربردهای مستقیم در صنعت تبلیغات</strong></h3>
+
+<h4>تولید موسیقی تبلیغاتی سفارشی در لحظه</h4>
+
+<ul>
+<li>برندها می‌توانند تنها با وارد کردن پیام برند، لحن مورد نظر (شاد، احساسی، پرانرژی، لاکچری و&#8230;) و طول تبلیغ، به صورت لحظه‌ای موسیقی متن دریافت کنند.</li>
+
+<li>نیازی به آهنگساز، ضبط در استودیو یا هزینه‌های مجوز نیست.</li>
+
+<li>مثال:
+<ul>
+<li>برند پوشاک ورزشی با وارد کردن کلیدواژه‌هایی مثل &#8220;انرژی&#8221;، &#8220;حرکت&#8221; و &#8220;جوانی&#8221; یک ترک موسیقی پویا و پرهیجان دریافت می‌کند که در ویدئوی تبلیغاتی‌اش استفاده می‌شود.</li>
+</ul>
+</li>
+</ul>
+
+<h4>تست A/B سریع با موسیقی‌های مختلف</h4>
+
+<ul>
+<li>به‌راحتی می‌توان چند نسخه از یک تبلیغ با پس‌زمینه‌های موسیقی متفاوت ساخت و در کمپین‌های آنلاین (مثلاً در یوتیوب یا اینستاگرام) تست کرد.</li>
+
+<li>این بهینه‌سازی موسیقی‌محور می‌تواند نرخ کلیک (CTR) یا نرخ تبدیل (Conversion Rate) را بهبود دهد.</li>
+</ul>
+<hr>
+<h3><strong>تحول در هزینه و سرعت تولید</strong></h3>
+
+<h4>کاهش شدید هزینه‌ها:</h4>
+
+<ul>
+<li>تولید موسیقی با هوش مصنوعی رایگان یا بسیار ارزان خواهد بود، در حالی که آهنگسازی سنتی ممکن است هزاران دلار هزینه داشته باشد.</li>
+
+<li>بدون نیاز به پرداخت مجوز برای موسیقی‌های دارای حق نشر (copyrighted tracks).</li>
+</ul>
+
+<h4>سرعت بالا:</h4>
+
+<ul>
+<li>فرآیند سفارش، ساخت، و ویرایش موسیقی تبلیغاتی ممکن است تنها چند دقیقه طول بکشد، نه چند هفته.</li>
+
+<li>تیم‌های بازاریابی چابک می‌توانند کمپین‌های لحظه‌ای بر اساس ترندهای روز اجرا کنند.</li>
+</ul>
+<hr>
+<h3><strong>شخصی‌سازی تبلیغات در مقیاس بالا</strong></h3>
+
+<ul>
+<li>تبلیغات می‌توانند در مقیاس بزرگ و متناسب با مخاطبان هدف، موسیقی متفاوتی پخش کنند:
+<ul>
+<li>برای نسل Z: بیت تند + موسیقی الکترونیک</li>
+
+<li>برای مخاطب میانسال: ملودی ملایم با سازهای آکوستیک</li>
+</ul>
+</li>
+
+<li>در واقع، <strong>موسیقی بخشی از استراتژی شخصی‌سازی محتوای تبلیغاتی</strong> می‌شود.</li>
+</ul>
+<hr>
+<h3><strong>مسائل مالکیت و کپی‌رایت</strong></h3>
+
+<ul>
+<li>موسیقی تولیدشده توسط AI معمولاً دارای حق نشر نیست، ولی برخی سوالات قانونی باقی می‌مانند:
+<ul>
+<li>آیا AI از دیتای دارای مجوز برای آموزش استفاده کرده؟</li>
+
+<li>آیا خروجی‌ها واقعاً ۱۰۰٪ اورجینال هستند یا شبیه آثار موجود؟</li>
+</ul>
+</li>
+</ul>
+
+<p>این مسائل در آینده بازار استفاده از موسیقی AI را تحت تأثیر قرار خواهد داد، مخصوصاً در برندهای بزرگ که از شکایت‌های کپی‌رایت پرهیز می‌کنند.</p>
+<hr>
+<h3><strong>فرصت‌های تازه برای آژانس‌های تبلیغاتی و مارکترها</strong></h3>
+
+<h4>فرصت‌ها:</h4>
+
+<ul>
+<li><strong>ارائه سرویس‌های تبلیغاتی سریع و ارزان برای کسب‌وکارهای کوچک</strong> که بودجه موسیقی ندارند.</li>
+
+<li><strong>ادغام ابزارهای ElevenLabs با پلتفرم‌های تبلیغاتی</strong> مثل Canva, Adobe Express, TikTok Ads Studio برای تولید تبلیغات end-to-end توسط AI.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی چشم‌انداز</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>جنبه</th>
+<th>قبل از AI</th>
+<th>بعد از AI با ElevenLabs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>زمان تولید</td>
+<td>۲ هفته</td>
+<td>چند دقیقه</td>
+</tr>
+<tr>
+<td>هزینه</td>
+<td>بالای $1000</td>
+<td>نزدیک به صفر</td>
+</tr>
+<tr>
+<td>شخصی‌سازی موسیقی</td>
+<td>دشوار</td>
+<td>بی‌نهایت آسان</td>
+</tr>
+<tr>
+<td>تست تبلیغاتی</td>
+<td>گران</td>
+<td>سریع و گسترده</td>
+</tr>
+<tr>
+<td>خلاقیت</td>
+<td>محدود به تیم انسانی</td>
+<td>باز به میلیون‌ها امکان جدید</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>در ادامه یک <strong>سناریوی بازاریابی عملیاتی</strong> با استفاده از مدل جدید <strong>هوش مصنوعی تولید موسیقی تبلیغاتی ElevenLabs</strong> برای کمپین تبلیغاتی یک نرم‌افزار مدیریت رستوران و کافه طراحی می‌شود:</h3>
+<hr>
+<h3><strong>هدف کمپین:</strong></h3>
+
+<p>افزایش آگاهی از برند و جذب مشتری جدید برای نرم‌افزار جامع مدیریت رستوران و کافه (مثلاً &#8220;CaféManager Pro&#8221;) از طریق تبلیغات ویدیویی موسیقایی در شبکه‌های اجتماعی.</p>
+<hr>
+<h3><strong>استفاده از ElevenLabs AI:</strong></h3>
+
+<p>برای ساخت یک موسیقی اختصاصی و هماهنگ با لحن برند، که در ویدیوهای تبلیغاتی کوتاه استفاده شود.</p>
+<hr>
+<h3><strong>مراحل سناریو عملیاتی</strong></h3>
+<hr>
+<h3>1. <strong>شخصیت برند و پیام کلیدی کمپین</strong></h3>
+
+<ul>
+<li><strong>شخصیت برند</strong>: حرفه‌ای، مدرن، قابل اعتماد، خلاق.</li>
+
+<li><strong>پیام کلیدی</strong>: «با CaféManager Pro، رستوران شما مثل ساعت کار می‌کنه!»</li>
+</ul>
+<hr>
+<h3>2. <strong>سناریوی ویدیوی تبلیغاتی کوتاه (30 ثانیه‌ای)</strong></h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>بخش</th>
+<th>محتوا</th>
+<th>موسیقی توسط ElevenLabs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0-5 ثانیه</td>
+<td>تصویر محیط رستوران شلوغ و بی‌نظم</td>
+<td>شروع با ملودی پر تنش و ریتم سریع</td>
+</tr>
+<tr>
+<td>6-10 ثانیه</td>
+<td>ورود نرم‌افزار CaféManager Pro</td>
+<td>تغییر ناگهانی به ملودی آرام و هماهنگ</td>
+</tr>
+<tr>
+<td>11-20 ثانیه</td>
+<td>نمایش رابط کاربری ساده، ثبت سفارش، کنترل موجودی، گزارش‌دهی سریع</td>
+<td>ملودی مدرن و تکنولوژیک با صدای دیجیتالی</td>
+</tr>
+<tr>
+<td>21-30 ثانیه</td>
+<td>لبخند کارکنان و رضایت مشتریان</td>
+<td>اوج موسیقی همراه با افکت برندینگ صوتی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>3. <strong>طراحی موسیقی با ElevenLabs</strong></h3>
+
+<p>با استفاده از این AI:</p>
+
+<ul>
+<li>ژانر: الکترونیک / مدرن</li>
+
+<li>تم احساسی: انتقال از تنش به آرامش و اعتماد</li>
+
+<li>خروجی‌ها:
+<ul>
+<li>3 نسخه موسیقی برای تست A/B</li>
+
+<li>یک نسخه دارای «امضای صوتی برند» در انتها (مثلاً صدای &#8220;CafeManager Pro – همیشه با شما!&#8221;)</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>4. <strong>توزیع و انتشار</strong></h3>
+
+<ul>
+<li><strong>پلتفرم‌ها</strong>: اینستاگرام، یوتیوب، تلگرام، TikTok</li>
+
+<li><strong>فرمت‌ها</strong>: ویدیوی عمودی برای ریلز و استوری</li>
+
+<li><strong>تارگت کاربران</strong>:
+<ul>
+<li>مدیران رستوران و کافه بین ۳۰ تا ۵۰ سال</li>
+
+<li>در شهرهای بزرگ ایران (تهران، مشهد، شیراز، اصفهان، تبریز)</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>5. <strong>تحلیل داده و بهینه‌سازی</strong></h3>
+
+<ul>
+<li>A/B تست با 3 موسیقی متفاوت از ElevenLabs</li>
+
+<li>ارزیابی نرخ تکمیل ویدیو و نرخ کلیک (CTR)</li>
+
+<li>بهینه‌سازی نسخه موسیقی بر اساس داده‌های مخاطبان</li>
+</ul>
+<hr>
+<h3><strong>مزایای این سناریو برای صنعت تبلیغات</strong></h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>مزیت</th>
+<th>توضیح</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🎵 سفارشی‌سازی صوتی</td>
+<td>افزایش تمایز برند با موسیقی خاص</td>
+</tr>
+<tr>
+<td>⏱ صرفه‌جویی در زمان تولید</td>
+<td>تولید سریع موسیقی در چند دقیقه</td>
+</tr>
+<tr>
+<td>💸 کاهش هزینه‌ها</td>
+<td>حذف نیاز به آهنگساز، استودیو، و مجوزهای پرهزینه</td>
+</tr>
+<tr>
+<td>🧠 هماهنگی با هویت برند</td>
+<td>مدل AI می‌تواند لحن برند را درک و موسیقی مناسب تولید کند</td>
+</tr>
+</tbody>
+</table>
+</figure>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تبلیغات"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-07T15:39:32.000Z","children":"August 7, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["6"," ","min read"]}],[["$","span","تبلیغات",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تبلیغات"}],["$","span","موسیقی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"موسیقی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"رونمایی مدل هوش مصنوعی جدید ElevenLabs برای تولید موسیقی تبلیغاتی"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"با این عرضه، ElevenLabs &#8211; که بیشتر به خاطر نرم‌افزار تولید صدایش شناخته می‌شود &#8211; وارد عرصه‌ای پر از تنش می‌شود که در آن شرکت‌های بزرگ موسیقی پیش از این از دو استارتاپ تولید موسیقی، Suno و Udio، به دلیل استفاده ادعایی‌شان از آثار دارای حق نشر برای آموزش هوش مصنوعی خود، شکایت کرده‌اند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+30:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+31:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","music",{"children":["$","bdi",null,{"children":["#","Music"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"Linked portfolio products"}],["$","div",null,{"children":[["$","$L3","fahmio",{"href":"/en/products/fahmio","children":["Fahmio"," ↗"]}],["$","$L3","idehjo",{"href":"/en/products/idehjo","children":["IdehJo"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-12261",{"href":"/en/news/چگونه-هوش-مصنوعی-کریسمس-را-تغییر-مید","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-25T10:22:46.000Z","children":"December 25, 2025"}],["$","h3",null,{"children":"چگونه هوش مصنوعی کریسمس را تغییر می‌دهد، از کارت‌های تبریک تا خریدهای شخصی"}],["$","p",null,{"children":"تعطیلات را AI-محور می‌کند، ممکن است ۲۵٪ فروش آنلاین تعطیلات را افزایش دهد."}]]}],["$","$L3","legacy-11838",{"href":"/en/news/spotify-به-زودی-لیستهای-پخش-شخصیسازیشد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-11T08:56:02.000Z","children":"December 11, 2025"}],["$","h3",null,{"children":"Spotify به زودی لیست‌های پخش شخصی‌سازی‌شده با هوش مصنوعی ارائه می‌دهد"}],["$","p",null,{"children":"کشف موسیقی را شخصی‌تر می‌کند، ممکن است ۲۰٪ زمان گوش دادن را افزایش دهد و رقابت با Apple Music را داغ‌تر سازد."}]]}],["$","$L3","legacy-10110",{"href":"/en/news/election-commission-of-india-ec-تمام-تبلیغات-تولیدشده-توسط-هوش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-25T10:42:45.000Z","children":"October 25, 2025"}],["$","h3",null,{"children":"Election Commission of India (EC) تمام تبلیغات تولیدشده توسط هوش مصنوعی را ملزم به برچسب‌گذاری می‌کند"}],["$","p",null,{"children":"این کمیسیون هندی دستور داده است که کلیه محتوای تبلیغاتی شامل تصاویر، صوت یا ویدیو که به‌صورت هوش مصنوعی تولید یا اصلاح شده‌اند، باید با برچسبی مانند «AI-generated»، «digitally enhanced» یا «synthetic content» عرضه شوند. برچسب باید حداقل شامل ۱۰٪ از سطح تصویر یا ۱۰٪ از زمان ویدیو باشد و هویت ایجادکننده نیز مشخص گردد."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/gpt-5-بهعنوان-پیشرفتهترین-مدل-openai-معرفی-ش","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"GPT-5 به‌عنوان پیشرفته‌ترین مدل OpenAI معرفی شد"}]]}],["$","$L3",null,{"href":"/en/news/anthropic-پیش-از-انتشار-رقیب-خود،-gpt-5،-از-مدل-هوش-م","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"Anthropic پیش از انتشار رقیب خود، GPT-5، از مدل هوش مصنوعی قدرتمندتری رونمایی کرد."}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"رونمایی مدل هوش مصنوعی جدید ElevenLabs برای تولید موسیقی تبلیغاتی | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"با این عرضه، ElevenLabs &#8211; که بیشتر به خاطر نرم‌افزار تولید صدایش شناخته می‌شود &#8211; وارد عرصه‌ای پر از تنش می‌شود که در آن شرکت‌های بزرگ موسیقی پیش از این از دو استارتاپ تولید موسیقی، Suno و Udio، به دلیل استفاده ادعایی‌شان از آثار دارای حق نشر برای آموزش هوش مصنوعی خود، شکایت کرده‌اند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%D9%85%D8%AF%D9%84-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-elevenlabs-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%88%D9%84/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%D9%85%D8%AF%D9%84-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-elevenlabs-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%88%D9%84/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%D9%85%D8%AF%D9%84-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-elevenlabs-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%88%D9%84/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%D9%85%D8%AF%D9%84-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-elevenlabs-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%88%D9%84/"}],["$","meta","16",{"property":"og:title","content":"رونمایی مدل هوش مصنوعی جدید ElevenLabs برای تولید موسیقی تبلیغاتی"}],["$","meta","17",{"property":"og:description","content":"با این عرضه، ElevenLabs &#8211; که بیشتر به خاطر نرم‌افزار تولید صدایش شناخته می‌شود &#8211; وارد عرصه‌ای پر از تنش می‌شود که در آن شرکت‌های بزرگ موسیقی پیش از این از دو استارتاپ تولید موسیقی، Suno و Udio، به دلیل استفاده ادعایی‌شان از آثار دارای حق نشر برای آموزش هوش مصنوعی خود، شکایت کرده‌اند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%D9%85%D8%AF%D9%84-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-elevenlabs-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%88%D9%84/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}]}],"$L2f"]}]
+10:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+16:true
+32:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","20",{"property":"og:locale","content":"en_US"}]
+1d:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1e:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1f:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+20:["$","meta","24",{"property":"og:image:alt","content":"رونمایی مدل هوش مصنوعی جدید ElevenLabs برای تولید موسیقی تبلیغاتی"}]
+21:["$","meta","25",{"property":"og:type","content":"article"}]
+22:["$","meta","26",{"property":"article:published_time","content":"2025-08-07T15:39:32.000Z"}]
+23:["$","meta","27",{"property":"article:modified_time","content":"2025-08-07T15:45:33.000Z"}]
+24:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+25:["$","meta","29",{"name":"twitter:title","content":"رونمایی مدل هوش مصنوعی جدید ElevenLabs برای تولید موسیقی تبلیغاتی"}]
+26:["$","meta","30",{"name":"twitter:description","content":"با این عرضه، ElevenLabs &#8211; که بیشتر به خاطر نرم‌افزار تولید صدایش شناخته می‌شود &#8211; وارد عرصه‌ای پر از تنش می‌شود که در آن شرکت‌های بزرگ موسیقی پیش از این از دو استارتاپ تولید موسیقی، Suno و Udio، به دلیل استفاده ادعایی‌شان از آثار دارای حق نشر برای آموزش هوش مصنوعی خود، شکایت کرده‌اند."}]
+27:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+28:["$","meta","32",{"name":"twitter:image:alt","content":"رونمایی مدل هوش مصنوعی جدید ElevenLabs برای تولید موسیقی تبلیغاتی"}]
+29:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+2a:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2b:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2c:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2d:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2e:["$","$L32","38",{}]
+2f:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

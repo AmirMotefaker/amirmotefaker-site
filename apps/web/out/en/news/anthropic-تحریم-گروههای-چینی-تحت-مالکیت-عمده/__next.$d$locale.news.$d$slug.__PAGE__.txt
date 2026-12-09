@@ -1,0 +1,245 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6f2,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/anthropic-تحریم-گروههای-چینی-تحت-مالکیت-عمده#article","headline":"Anthropic: تحریم گروه‌های چینی تحت مالکیت عمده AI","description":"این اقدام بازتابی از افزایش نگرانی‌های امنیت ملی و ژئوپلیتیکی درباره AI است و ممکن است جبهه جدیدی از دوگانگی تکنولوژیک–امنیتی شکل دهد.","inLanguage":"en-US","datePublished":"2025-09-05T18:04:36.000Z","dateModified":"2025-09-05T18:06:35.000Z","articleSection":"هوش مصنوعی","keywords":"AI, Alibaba, Anthropic, ByteDance, China, Claude, DeepSeek, OpenAI, Qwen, Qwen3, Tencent, X, هوش مصنوعی","wordCount":1600,"timeRequired":"PT8M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/anthropic-تحریم-گروههای-چینی-تحت-مالکیت-عمده"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/anthropic-تحریم-گروههای-چینی-تحت-مالکیت-عمده#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/anthropic-تحریم-گروههای-چینی-تحت-مالکیت-عمده"}]}]}4:T48b6,<p>در تاریخ ۴ سپتامبر ۲۰۲۵، شرکت <a href="https://www.ft.com/content/12b8e10b-b55d-4824-817f-a3c9cfe9f779" target="_blank"><strong>Anthropic</strong></a>، توسعه‌دهنده مدل هوش مصنوعی <strong>Claude</strong>، اعلام کرد که فروش خدمات هوش مصنوعی خود را به شرکت‌هایی که بیش از ۵۰ درصد سهام آن‌ها به‌صورت مستقیم یا غیرمستقیم در اختیار نهادهای چینی قرار دارد، متوقف می‌کند. این سیاست که بلافاصله اجرایی شده، شرکت‌های بزرگی مانند <strong>ByteDance</strong>، <strong>Tencent</strong>، و <strong>Alibaba</strong> را هدف قرار داده و به دیگر کشورهای متخاصم با ایالات متحده، از جمله <strong>روسیه</strong>، <strong>ایران</strong>، و <strong>کره شمالی</strong> نیز گسترش یافته است. هدف اصلی این اقدام، جلوگیری از استفاده فناوری‌های پیشرفته AI توسط چین برای اهداف نظامی و جاسوسی اعلام شده است. این تصمیم در حالی اتخاذ شده که نگرانی‌های ایالات متحده درباره استفاده چین از هوش مصنوعی در کاربردهای نظامی، مانند سلاح‌های هایپرسونیک و مدل‌سازی تسلیحات هسته‌ای، رو به افزایش است.</p>
+
+<p>این اقدام، که به گفته یک مدیر اجرایی Anthropic در مصاحبه با <strong>Financial Times</strong>، درآمد جهانی شرکت را به میزان &#8220;چند میلیون دلار&#8221; کاهش خواهد داد، بازتابی از تنش‌های ژئوپلیتیکی فزاینده در حوزه فناوری و تلاش برای حفظ برتری ایالات متحده در هوش مصنوعی است. از دیدگاه تحلیلی، این سیاست نه تنها یک اقدام امنیتی، بلکه نشانه‌ای از شکاف رو به رشد در اکوسیستم جهانی AI بین ایالات متحده و چین است. این تحلیل جزئیات فنی، انگیزه‌ها، پیامدها، و چشم‌انداز آینده این تصمیم را بررسی می‌کند.</p>
+<hr>
+<h3>جزئیات فنی و یافته‌های کلیدی</h3>
+
+<ul>
+<li><strong>سیاست جدید Anthropic</strong>:
+<ul>
+<li><strong>دامنه تحریم</strong>: این سیاست شامل شرکت‌هایی می‌شود که بیش از ۵۰ درصد سهام آن‌ها به‌صورت مستقیم یا غیرمستقیم متعلق به نهادهای مستقر در چین، روسیه، ایران، یا کره شمالی است. این محدودیت حتی شرکت‌های تابعه‌ای که در خارج از این کشورها (مانند سنگاپور) ثبت شده‌اند را نیز در بر می‌گیرد.</li>
+
+<li><strong>بستن راه‌های نفوذ</strong>: Anthropic اعلام کرده که این اقدام برای بستن &#8220;روزنه‌ای&#8221; طراحی شده که به شرکت‌های چینی اجازه می‌داد از طریق شرکت‌های تابعه در خارج از چین به فناوری‌های پیشرفته AI دسترسی پیدا کنند.</li>
+
+<li><strong>دامنه تأثیر</strong>: این تحریم نه تنها مشتریان مستقیم، بلکه شرکت‌هایی که از طریق ارائه‌دهندگان ابری (مانند AWS یا Google Cloud) به خدمات Anthropic دسترسی دارند را نیز شامل می‌شود.</li>
+</ul>
+</li>
+
+<li><strong>زمینه ژئوپلیتیکی</strong>:
+<ul>
+<li><strong>نگرانی‌های امنیتی</strong>: طبق گزارش Financial Times، شرکت‌های چینی تحت قوانین محلی ملزم به اشتراک‌گذاری داده‌ها با دولت چین در صورت درخواست هستند، که این امر ریسک‌های امنیت ملی برای ایالات متحده ایجاد می‌کند.</li>
+
+<li><strong>کاربردهای نظامی AI</strong>: گزارش‌ها نشان می‌دهند که چین از AI برای توسعه فناوری‌های نظامی، از جمله پهپادهای زیرآبی و تصمیم‌گیری‌های رزمی بلادرنگ، استفاده می‌کند ().</li>
+
+<li><strong>رقابت فناوری</strong>: ظهور مدل متن‌باز <strong>R1</strong> توسط استارتاپ چینی <strong>DeepSeek</strong> در سال ۲۰۲۵، که با مدل‌های برتر آمریکایی رقابت می‌کند، نگرانی‌های سیلیکون ولی را تشدید کرده است. ادعای OpenAI مبنی بر دسترسی غیرمجاز DeepSeek به مدل‌هایش برای آموزش R1، این نگرانی‌ها را تقویت کرده است.</li>
+</ul>
+</li>
+
+<li><strong>زمینه تاریخی</strong>:
+<ul>
+<li>Anthropic در سال ۲۰۲۱ توسط مدیران سابق OpenAI با تمرکز بر ایمنی AI تأسیس شد و اکنون با ارزش ۱۷۰ میلیارد دلار، یکی از پیشگامان جهانی AI است.</li>
+
+<li>مدیرعامل Anthropic، <strong>داریو آمودی</strong>، پیش‌تر در سال ۲۰۲۵ خواستار تقویت کنترل‌های صادراتی علیه چین شده بود، و این سیاست جدید در راستای دیدگاه او برای حفظ برتری ایالات متحده در AI قرار دارد.</li>
+
+<li>رقبای Anthropic، مانند OpenAI، نیز از سیاست‌های مشابه برای محدود کردن دسترسی چین به فناوری‌های AI حمایت کرده‌اند.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>انگیزه‌ها و اهداف</h3>
+
+<ul>
+<li><strong>امنیت ملی</strong>:
+<ul>
+<li>Anthropic اعلام کرده که این سیاست برای جلوگیری از استفاده فناوری‌هایش در کاربردهای نظامی و جاسوسی توسط &#8220;دولت‌های متخاصم&#8221; طراحی شده است.</li>
+
+<li>نگرانی اصلی این است که شرکت‌های چینی ممکن است از فناوری‌های AI برای توسعه برنامه‌هایی استفاده کنند که اهداف نظامی یا اطلاعاتی چین را پیش ببرند یا از طریق تکنیک‌هایی مانند <strong>distillation</strong>، مدل‌های رقابتی را بازسازی کنند.</li>
+</ul>
+</li>
+
+<li><strong>حفظ برتری فناوری ایالات متحده</strong>:
+<ul>
+<li>این اقدام با هدف &#8220;پیشبرد منافع دموکراتیک در رهبری ایالات متحده در AI&#8221; انجام شده و بخشی از استراتژی گسترده‌تر برای حفظ برتری فناوری غرب در برابر چین است.</li>
+
+<li>ظهور مدل‌های پیشرفته چینی مانند R1 نشان‌دهنده کاهش شکاف فناوری بین ایالات متحده و چین است، که این سیاست را به یک واکنش استراتژیک تبدیل می‌کند.</li>
+</ul>
+</li>
+
+<li><strong>فشارهای سیاسی</strong>:
+<ul>
+<li>دولت بایدن کنترل‌های صادراتی گسترده‌ای برای محدود کردن دسترسی چین به فناوری‌های AI آمریکایی اعمال کرده، اما دولت ترامپ تا کنون کنترل‌های جدیدی معرفی نکرده است، که این امر فشار را بر شرکت‌های خصوصی مانند Anthropic افزایش داده تا خودشان اقدام کنند.</li>
+
+<li>افزایش تعداد شرکت‌های تابعه چینی در سنگاپور که برای دسترسی به فناوری‌های آمریکایی استفاده می‌شوند، یکی از عوامل کلیدی این سیاست بوده است.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>مزایای کلیدی</h3>
+
+<ul>
+<li><strong>برای Anthropic</strong>:
+<ul>
+<li><strong>تقویت اعتبار ایمنی</strong>: این سیاست جایگاه Anthropic را به‌عنوان شرکتی متعهد به ایمنی AI و امنیت ملی تقویت می‌کند.</li>
+
+<li><strong>تمایز رقابتی</strong>: در حالی که رقبایی مانند OpenAI نیز دسترسی چین را محدود کرده‌اند، اقدام رسمی و عمومی Anthropic می‌تواند آن را از سایر شرکت‌ها متمایز کند.</li>
+
+<li><strong>حمایت سیاسی</strong>: همسویی با سیاست‌های امنیت ملی ایالات متحده می‌تواند حمایت دولت و سرمایه‌گذاران را تقویت کند.</li>
+</ul>
+</li>
+
+<li><strong>برای ایالات متحده</strong>:
+<ul>
+<li><strong>حفاظت از فناوری</strong>: این سیاست از انتقال فناوری‌های پیشرفته AI به چین جلوگیری می‌کند، که می‌تواند برتری نظامی و اقتصادی ایالات متحده را حفظ کند.</li>
+
+<li><strong>تأثیرگذاری بر صنعت</strong>: اقدام Anthropic می‌تواند دیگر شرکت‌های AI را به اتخاذ سیاست‌های مشابه ترغیب کند، و استاندارد جدیدی در صنعت ایجاد کند.</li>
+</ul>
+</li>
+
+<li><strong>برای جامعه جهانی</strong>:
+<ul>
+<li><strong>ایمنی AI</strong>: محدود کردن دسترسی دولت‌های اقتدارگرا به فناوری‌های پیشرفته AI می‌تواند خطرات سوءاستفاده، مانند سانسور یا نظارت گسترده، را کاهش دهد.</li>
+
+<li><strong>شفافیت</strong>: این اقدام بحث‌های عمومی درباره نقش AI در امنیت ملی را تشویق می‌کند.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>چالش‌ها و ریسک‌های اخلاقی</h3>
+
+<ul>
+<li><strong>چالش‌های فنی و عملیاتی</strong>:
+<ul>
+<li><strong>شناسایی شرکت‌های تحت مالکیت چین</strong>: تشخیص شرکت‌هایی که به‌صورت غیرمستقیم تحت مالکیت نهادهای چینی هستند (مانند شرکت‌های تابعه در سنگاپور) پیچیده است و نیازمند نظارت مداوم است.</li>
+
+<li><strong>تأثیر بر مشتریان غیرمستقیم</strong>: شرکت‌هایی که از طریق ارائه‌دهندگان ابری به Anthropic دسترسی دارند ممکن است به‌طور غیرمنتظره تحت تأثیر قرار گیرند، که می‌تواند روابط تجاری را مختل کند.</li>
+</ul>
+</li>
+
+<li><strong>ریسک‌های اقتصادی</strong>:
+<ul>
+<li><strong>کاهش درآمد</strong>: Anthropic تخمین زده که این سیاست درآمد جهانی‌اش را در حد &#8220;چند میلیون دلار&#8221; کاهش می‌دهد، که برای شرکتی با ارزش ۱۷۰ میلیارد دلار ناچیز است، اما ممکن است در بلندمدت تأثیرات بیشتری داشته باشد.</li>
+
+<li><strong>از دست دادن بازار</strong>: شرکت‌های چینی ممکن است به سمت مدل‌های داخلی (مانند Qwen ۳ از Alibaba) یا مدل‌های متن‌باز مانند R1 روی آورند، که رقابت را برای Anthropic سخت‌تر می‌کند.</li>
+</ul>
+</li>
+
+<li><strong>ریسک‌های اخلاقی</strong>:
+<ul>
+<li><strong>نابرابری دسترسی</strong>: این تحریم ممکن است شرکت‌های چینی قانونی که اهداف غیرنظامی دارند را از دسترسی به فناوری‌های پیشرفته محروم کند، که می‌تواند نوآوری را در این شرکت‌ها محدود کند.</li>
+
+<li><strong>سیاسی‌سازی AI</strong>: این اقدام ممکن است به‌عنوان تلاشی برای سیاسی‌سازی فناوری AI تلقی شود، که می‌تواند همکاری‌های بین‌المللی در تحقیق و توسعه AI را مختل کند.</li>
+
+<li><strong>سوءاستفاده از سیاست</strong>: خطر استفاده از بهانه‌های امنیت ملی برای محدود کردن رقبا یا ایجاد انحصار در بازار AI وجود دارد.</li>
+</ul>
+</li>
+
+<li><strong>اجتماعی</strong>:
+<ul>
+<li><strong>تأثیر بر کاربران چینی</strong>: کاربران چینی که از VPN برای دسترسی به Claude استفاده می‌کنند ممکن است با محدودیت‌های بیشتری مواجه شوند، که می‌تواند تجربه کاربری را مختل کند.</li>
+
+<li><strong>بحث‌های عمومی</strong>: پست‌های X نشان‌دهنده دوقطبی بودن نظرات هستند، با برخی که این اقدام را برای امنیت ملی ضروری می‌دانند و دیگران که آن را تبعیض‌آمیز می‌خوانند.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>تأثیرات اقتصادی و اجتماعی</h3>
+
+<ul>
+<li><strong>اقتصادی</strong>:
+<ul>
+<li><strong>بازار AI</strong>: بازار جهانی AI تا سال ۲۰۳۰ به ۱.۸ تریلیون دلار خواهد رسید، و سیاست‌هایی مانند تحریم Anthropic می‌توانند جریان سرمایه‌گذاری را به سمت شرکت‌های داخلی چین هدایت کنند.</li>
+
+<li><strong>رشد شرکت‌های چینی</strong>: محدودیت‌های دسترسی به فناوری‌های آمریکایی، چین را به توسعه مدل‌های داخلی مانند R1 و Qwen ۳ تشویق کرده، که می‌تواند رقابت جهانی را تشدید کند.</li>
+
+<li><strong>تأثیر بر سهام</strong>: اعلام این سیاست ممکن است اعتماد سرمایه‌گذاران به Anthropic را افزایش دهد، به‌ویژه پس از جذب ۱۳ میلیارد دلار سرمایه جدید در سپتامبر ۲۰۲۵.</li>
+</ul>
+</li>
+
+<li><strong>اجتماعی</strong>:
+<ul>
+<li><strong>تقسیم اکوسیستم AI</strong>: این تحریم شکاف بین اکوسیستم‌های AI غربی و چینی را عمیق‌تر می‌کند، که می‌تواند همکاری‌های علمی را محدود کند.</li>
+
+<li><strong>بحث‌های عمومی</strong>: این اقدام بحث‌های گسترده‌ای در پلتفرم‌های اجتماعی مانند X ایجاد کرده، با نظراتی که از حمایت از امنیت ملی تا انتقاد از تبعیض را شامل می‌شود.</li>
+
+<li><strong>دسترسی‌پذیری</strong>: محدودیت‌ها ممکن است کاربران عادی در چین را به استفاده از VPN‌های غیرقانونی سوق دهد، که خطرات امنیتی جدیدی ایجاد می‌کند.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>چشم‌انداز آینده و پیشنهادها</h3>
+
+<p>تا سال ۲۰۳۰، انتظار می‌رود اکوسیستم AI به‌طور فزاینده‌ای به دو قطب غربی و شرقی تقسیم شود، با ایالات متحده و چین هر یک اکوسیستم‌های مستقل خود را توسعه می‌دهند. اقدام Anthropic می‌تواند الگویی برای سایر شرکت‌های AI آمریکایی باشد.</p>
+
+<ul>
+<li><strong>برای Anthropic</strong>:
+<ul>
+<li>تقویت سیستم‌های نظارت برای شناسایی شرکت‌های تحت مالکیت چین، به‌ویژه آن‌هایی که از شرکت‌های تابعه استفاده می‌کنند.</li>
+
+<li>همکاری با ارائه‌دهندگان ابری برای اطمینان از اجرای دقیق تحریم‌ها.</li>
+
+<li>سرمایه‌گذاری در مدل‌های AI ایمن‌تر برای حفظ مزیت رقابتی.</li>
+</ul>
+</li>
+
+<li><strong>برای شرکت‌های چینی</strong>:
+<ul>
+<li>توسعه مدل‌های داخلی و متن‌باز برای کاهش وابستگی به فناوری‌های غربی.</li>
+
+<li>همکاری با کشورهای دیگر (مانند سنگاپور) برای ایجاد اکوسیستم‌های AI مستقل.</li>
+</ul>
+</li>
+
+<li><strong>برای سیاست‌گذاران</strong>:
+<ul>
+<li>وضع مقررات شفاف‌تر برای کنترل دسترسی به فناوری‌های AI، با تمرکز بر تعادل بین امنیت ملی و همکاری جهانی.</li>
+
+<li>حمایت از تحقیق و توسعه AI در کشورهای متحد برای تقویت اکوسیستم غربی.</li>
+</ul>
+</li>
+
+<li><strong>برای صنعت</strong>:
+<ul>
+<li>ترویج استانداردهای جهانی برای ایمنی AI و جلوگیری از سوءاستفاده نظامی.</li>
+
+<li>تشویق همکاری‌های بین‌المللی در پروژه‌های AI غیرنظامی برای کاهش تنش‌های ژئوپلیتیکی.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>نتیجه‌گیری</h3>
+
+<p>تحریم گروه‌های تحت مالکیت چین توسط Anthropic یک اقدام استراتژیک برای حفاظت از امنیت ملی ایالات متحده و حفظ برتری فناوری در حوزه AI است. این سیاست، که با هدف جلوگیری از استفاده فناوری‌های پیشرفته در اهداف نظامی و جاسوسی چین طراحی شده، نشان‌دهنده تشدید تنش‌های ژئوپلیتیکی در اکوسیستم AI است. با این حال، این اقدام خطراتی مانند کاهش درآمد، نابرابری دسترسی، و سیاسی‌سازی فناوری را به همراه دارد. نتیجه این سیاست می‌تواند استانداردهای جدیدی برای صنعت AI تعیین کند، اما نیازمند مدیریت دقیق برای جلوگیری از پیامدهای منفی مانند تقسیم اکوسیستم جهانی AI یا کاهش همکاری‌های بین‌المللی است.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-05T18:04:36.000Z","children":"September 5, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["8"," ","min read"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Anthropic: تحریم گروه‌های چینی تحت مالکیت عمده AI"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این اقدام بازتابی از افزایش نگرانی‌های امنیت ملی و ژئوپلیتیکی درباره AI است و ممکن است جبهه جدیدی از دوگانگی تکنولوژیک–امنیتی شکل دهد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+28:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+29:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","alibaba",{"children":["$","bdi",null,{"children":["#","Alibaba"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","bytedance",{"children":["$","bdi",null,{"children":["#","ByteDance"]}]}],["$","span","china",{"children":["$","bdi",null,{"children":["#","China"]}]}],["$","span","claude",{"children":["$","bdi",null,{"children":["#","Claude"]}]}],["$","span","deepseek",{"children":["$","bdi",null,{"children":["#","DeepSeek"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-8279",{"href":"/en/news/alibaba-از-مدل-قدرتمند-همهکاره-خود-رونمایی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-24T11:44:43.000Z","children":"September 24, 2025"}],["$","h3",null,{"children":"Alibaba از مدل قدرتمند همه‌کاره خود رونمایی کرد"}],["$","p",null,{"children":"Qwen3-Max، Alibaba را به بازیگر اصلی AI تبدیل می‌کند، با تمرکز بر کدینگ و خودمختاری که رقابت را داغ‌تر می‌کند. سرمایه‌گذاری 53.4 میلیارد دلاری، استراتژی بلندمدت را نشان می‌دهد، اما نیاز به تعادل نوآوری و مقررات دارد. برای کسب‌وکارهای F&#038;B، مدل‌های مشابه می‌تواند عملیات را 25% بهینه کند."}]]}],["$","$L3","legacy-7389",{"href":"/en/news/deepseek-قصد-دارد-مدل-عاملگرای-جدیدی-را-در-سه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-06T08:50:13.000Z","children":"September 6, 2025"}],["$","h3",null,{"children":"DeepSeek قصد دارد مدل عامل‌گرای جدیدی را در سه‌ماهه‌ی چهارم منتشر کند"}],["$","p",null,{"children":"مدل جدید دیپ‌سیک برای انجام وظایف چندمرحله‌ای با حداقل دخالت انسانی طراحی شده است. این قابلیت‌ها شامل برنامه‌ریزی، اجرا، و یادگیری از اقدامات قبلی برای بهبود عملکرد است. این ویژگی‌ها مدل را از چت‌بات‌های سنتی که پاسخ‌های متنی ساده ارائه می‌دهند، متمایز می‌کند."}]]}],["$","$L3","legacy-11500",{"href":"/en/news/deepseek-مدلهای-v3-2-را-با-دقت-۹۵٪-در-کدنویسی-منت","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-05T12:04:10.000Z","children":"December 5, 2025"}],["$","h3",null,{"children":"DeepSeek مدل‌های V3.2 را با دقت ۹۵٪ در کدنویسی منتشر کرد"}],["$","p",null,{"children":"هوش مصنوعی چینی را دموکراتیک‌تر می‌کند، ممکن است سهم بازار open-source را ۱۸٪ از متا بگیرد و رقابت جهانی را داغ‌تر سازد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/لنوو-ai-به-قلب-محصولات-thinkpad-و-legion-رسید","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"لنوو: AI به قلب محصولات ThinkPad و Legion رسید"}]]}],["$","$L3",null,{"href":"/en/news/معرفی-embeddinggemma-بهترین-مدل-متنباز-گوگل-برای","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"معرفی EmbeddingGemma: بهترین مدل متن‌باز گوگل برای تعبیه‌های روی دستگاه"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Anthropic: تحریم گروه‌های چینی تحت مالکیت عمده AI | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"این اقدام بازتابی از افزایش نگرانی‌های امنیت ملی و ژئوپلیتیکی درباره AI است و ممکن است جبهه جدیدی از دوگانگی تکنولوژیک–امنیتی شکل دهد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/anthropic-%D8%AA%D8%AD%D8%B1%DB%8C%D9%85-%DA%AF%D8%B1%D9%88%D9%87%D9%87%D8%A7%DB%8C-%DA%86%DB%8C%D9%86%DB%8C-%D8%AA%D8%AD%D8%AA-%D9%85%D8%A7%D9%84%DA%A9%DB%8C%D8%AA-%D8%B9%D9%85%D8%AF%D9%87/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/anthropic-%D8%AA%D8%AD%D8%B1%DB%8C%D9%85-%DA%AF%D8%B1%D9%88%D9%87%D9%87%D8%A7%DB%8C-%DA%86%DB%8C%D9%86%DB%8C-%D8%AA%D8%AD%D8%AA-%D9%85%D8%A7%D9%84%DA%A9%DB%8C%D8%AA-%D8%B9%D9%85%D8%AF%D9%87/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/anthropic-%D8%AA%D8%AD%D8%B1%DB%8C%D9%85-%DA%AF%D8%B1%D9%88%D9%87%D9%87%D8%A7%DB%8C-%DA%86%DB%8C%D9%86%DB%8C-%D8%AA%D8%AD%D8%AA-%D9%85%D8%A7%D9%84%DA%A9%DB%8C%D8%AA-%D8%B9%D9%85%D8%AF%D9%87/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/anthropic-%D8%AA%D8%AD%D8%B1%DB%8C%D9%85-%DA%AF%D8%B1%D9%88%D9%87%D9%87%D8%A7%DB%8C-%DA%86%DB%8C%D9%86%DB%8C-%D8%AA%D8%AD%D8%AA-%D9%85%D8%A7%D9%84%DA%A9%DB%8C%D8%AA-%D8%B9%D9%85%D8%AF%D9%87/"}],["$","meta","16",{"property":"og:title","content":"Anthropic: تحریم گروه‌های چینی تحت مالکیت عمده AI"}],["$","meta","17",{"property":"og:description","content":"این اقدام بازتابی از افزایش نگرانی‌های امنیت ملی و ژئوپلیتیکی درباره AI است و ممکن است جبهه جدیدی از دوگانگی تکنولوژیک–امنیتی شکل دهد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/anthropic-%D8%AA%D8%AD%D8%B1%DB%8C%D9%85-%DA%AF%D8%B1%D9%88%D9%87%D9%87%D8%A7%DB%8C-%DA%86%DB%8C%D9%86%DB%8C-%D8%AA%D8%AD%D8%AA-%D9%85%D8%A7%D9%84%DA%A9%DB%8C%D8%AA-%D8%B9%D9%85%D8%AF%D9%87/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"Anthropic: تحریم گروه‌های چینی تحت مالکیت عمده AI"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-09-05T18:04:36.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}]}],"$L27"]}]
+f:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+15:true
+2a:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","27",{"property":"article:modified_time","content":"2025-09-05T18:06:35.000Z"}]
+1c:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1d:["$","meta","29",{"name":"twitter:title","content":"Anthropic: تحریم گروه‌های چینی تحت مالکیت عمده AI"}]
+1e:["$","meta","30",{"name":"twitter:description","content":"این اقدام بازتابی از افزایش نگرانی‌های امنیت ملی و ژئوپلیتیکی درباره AI است و ممکن است جبهه جدیدی از دوگانگی تکنولوژیک–امنیتی شکل دهد."}]
+1f:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+20:["$","meta","32",{"name":"twitter:image:alt","content":"Anthropic: تحریم گروه‌های چینی تحت مالکیت عمده AI"}]
+21:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+22:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+23:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+24:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+25:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+26:["$","$L2a","38",{}]
+27:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

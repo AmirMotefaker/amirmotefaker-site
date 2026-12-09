@@ -1,0 +1,172 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T752,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/claude-به-slack-میآید-تا-کارهای-هوشمندانهتری#article","headline":"Claude به Slack می‌آید تا کارهای هوشمندانه‌تری انجام دهد","description":"اضافه کردن کلود به فضای کاری اسلک: کاربران می‌تونن کلود رو مستقیماً در اسلک نصب کنن و از قابلیت‌های کاملش مثل جستجوی وب، تحلیل اسناد و اتصال به ابزارهای دیگه (مثل ایمیل) استفاده کنن.","inLanguage":"en-US","datePublished":"2025-10-04T09:10:31.000Z","dateModified":"2025-10-04T09:13:05.000Z","articleSection":"فناوری","keywords":"Agentic AI, AI, Claude, Hype, Microsoft, Microsoft Teams, Onboarding, Rob Seaman, Slack, پرایم سیستم, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/claude-به-slack-میآید-تا-کارهای-هوشمندانهتری"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/claude-به-slack-میآید-تا-کارهای-هوشمندانهتری#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"فناوری","item":"https://amirmotefaker.ir/en/news/claude-به-slack-میآید-تا-کارهای-هوشمندانهتری"}]}]}4:T38d2,<p>این خبر در مورد ادغام هوش مصنوعی کلود (از شرکت آنتروپیک) با پلتفرم اسلک (<a href="https://www.anthropic.com/news/claude-and-slack" target="_blank">Slack</a>) هست و هدفش اینه که هوش مصنوعی رو مستقیماً وارد جریان کار تیمی کنه تا کاربران بتونن بدون خروج از اسلک، کارهای پیچیده‌تری مثل آماده‌سازی جلسات، هماهنگی پروژه‌ها یا تحلیل اسناد رو انجام بدن. در ادامه، این خبر رو با جزئیات کامل تحلیل می‌کنم: از چیستی ادغام گرفته تا مزایا، نحوه کار، دسترسی، امنیت و تأثیرات آینده. تحلیلم بر اساس محتوای رسمی اعلامیه‌ست و سعی کردم جنبه‌های فنی، عملی و استراتژیک رو پوشش بدم.</p>
+
+<h4>چیستی و زمینه ادغام</h4>
+
+<p>این ادغام، کلود رو به عنوان یک دستیار AI هوشمند به اسلک می‌آره، که یکی از محبوب‌ترین ابزارهای ارتباط تیمی در جهان هست. دو روش اصلی برای استفاده وجود داره:</p>
+
+<ol>
+<li><strong>اضافه کردن کلود به فضای کاری اسلک</strong>: کاربران می‌تونن کلود رو مستقیماً در اسلک نصب کنن و از قابلیت‌های کاملش مثل جستجوی وب، تحلیل اسناد و اتصال به ابزارهای دیگه (مثل ایمیل) استفاده کنن.</li>
+
+<li><strong>اتصال اسلک به اپ‌های کلود</strong>: این روش اجازه می‌ده کلود به پیام‌ها، کانال‌ها و فایل‌های اسلک دسترسی پیدا کنه و زمینه (context) رو برای پاسخ‌های دقیق‌تر بکشه.</li>
+</ol>
+
+<p>این ادغام بخشی از روند بزرگ‌تر &#8220;انترپرایزهای ایجنتیک&#8221; (agentic enterprises) هست، جایی که AIها مثل دستیاران انسانی عمل می‌کنن و کارها رو با انسان‌ها هماهنگ می‌کنن. شرکت اسلک (متعلق به سالس‌فورس) و آنتروپیک با این همکاری، می‌خوان اسلک رو از یک ابزار چت ساده به یک پلتفرم هوشمند تبدیل کنن. این خبر در زمانی منتشر شده که رقابت بین AIها مثل کلود، چت‌جی‌پی‌تی و جمنی شدت گرفته و شرکت‌ها به دنبال ادغام AI در ابزارهای روزمره‌شون هستن.</p>
+
+<h4>ویژگی‌های جدید و قابلیت‌ها</h4>
+
+<p>ادغام ویژگی‌های جذابی رو معرفی می‌کنه که کار رو هوشمندانه‌تر می‌کنه. در جدول زیر، خلاصه‌ای از کلیدی‌ترین‌هاشون رو می‌بینی:</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ویژگی</th>
+<th>توضیح</th>
+<th>مثال کاربرد</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>پیام‌های مستقیم (@Claude)</strong></td>
+<td>چت خصوصی با کلود برای تحقیق، نوشتن یا تحلیل، بدون اختلال در جریان کار.</td>
+<td>سؤال از کلود در مورد یک موضوع تحقیقاتی بدون خروج از اسلک.</td>
+</tr>
+<tr>
+<td><strong>پنل دستیار AI</strong></td>
+<td>دسترسی سریع به کلود از هر کانالی، بدون قطع مکالمه.</td>
+<td>کلیک روی آیکون کلود برای کمک فوری در یک بحث تیمی.</td>
+</tr>
+<tr>
+<td><strong>شرکت در تردها</strong></td>
+<td>ذکر @Claude در تردها برای پیش‌نویس پاسخ‌ها؛ کاربر می‌تونه ویرایش کنه قبل از ارسال.</td>
+<td>کلود یک پاسخ حرفه‌ای برای ایمیل تیمی پیش‌نویس می‌کنه.</td>
+</tr>
+<tr>
+<td><strong>آماده‌سازی جلسات</strong></td>
+<td>جستجو در کانال‌ها و فایل‌ها برای خلاصه به‌روزرسانی‌ها و تصمیمات کلیدی.</td>
+<td>خلاصه بحث‌های اخیر اسلک برای یک جلسه مهم.</td>
+</tr>
+<tr>
+<td><strong>هماهنگی پروژه</strong></td>
+<td>جمع‌آوری وضعیت‌ها، شناسایی موانع و خلاصه پیشرفت از کانال‌های مختلف.</td>
+<td>گزارش خودکار پیشرفت پروژه از داده‌های پراکنده.</td>
+</tr>
+<tr>
+<td><strong>پشتیبانی ورود (Onboarding)</strong></td>
+<td>بررسی تاریخچه کانال‌ها و اسناد برای کمک به اعضای جدید تیم.</td>
+<td>راهنمایی سریع برای تازه‌واردان در مورد پروژه‌ها.</td>
+</tr>
+<tr>
+<td><strong>ایجاد مستندات</strong></td>
+<td>تبدیل بحث‌های تیمی به مستندات رسمی با کشیدن زمینه از مکالمات.</td>
+<td>ساخت راهنما از چت‌های پراکنده.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>این ویژگی‌ها از قابلیت‌های موجود کلود مثل جستجوی وب و تحلیل اسناد استفاده می‌کنن و با ابزارهای دیگه مثل ایمیل ادغام می‌شن، که کار رو بدون نیاز به سوییچینگ ابزارها، سریع‌تر می‌کنه.</p>
+
+<h4>نحوه کار و جنبه‌های فنی</h4>
+
+<p>کار با کلود در اسلک ساده‌ست: فقط @Claude رو در پیام‌ها یا تردها ذکر کن یا از پنل AI استفاده کن. مثلاً بنویس &#8220;@Claude کمک برای آماده‌سازی جلسه&#8221; و کلود بر اساس زمینه ترد، پاسخی پیش‌نویس می‌کنه. وقتی اتصال اسلک به کلود فعال بشه، AI فقط به کانال‌ها و پیام‌هایی دسترسی داره که کاربر مجوزش رو داره – یعنی هیچ نقض امنیتی نیست.</p>
+
+<p>از نظر فنی، این ادغام از استانداردهای امنیتی حساب کلود پیروی می‌کنه و ادمین‌های اسلک کنترل کاملی روی نصب دارن. پیش‌نویس‌ها خصوصی ساخته می‌شن تا کاربر بتونه بررسی و ویرایش کنه، که این برای جلوگیری از اشتباهات در ارتباطات تیمی عالیه. همچنین، کلود می‌تونه فایل‌ها و لینک‌های اسلک رو تحلیل کنه، اما همه چیز با سیاست‌های حفظ داده سازمانی هماهنگه.</p>
+
+<h4>مزایا برای کاربران و تیم‌ها</h4>
+
+<p>این ادغام واقعاً &#8220;کارهای هوشمندانه‌تر&#8221; رو ممکن می‌کنه:</p>
+
+<ul>
+<li><strong>افزایش بهره‌وری</strong>: کاربران دیگه نیازی ندارن بین ابزارها جابه‌جا بشن؛ مثلاً تحلیل یک سند ۵۰ صفحه‌ای مستقیم در اسلک انجام می‌شه.</li>
+
+<li><strong>بهبود همکاری تیمی</strong>: ویژگی‌هایی مثل هماهنگی پروژه، موانع رو زودتر شناسایی می‌کنن و خلاصه‌های دقیق می‌سازن، که زمان جلسات رو کم می‌کنه.</li>
+
+<li><strong>تجربه کاربری بهتر</strong>: کار لذت‌بخش‌تر می‌شه، چون AI مثل یک همکار واقعی عمل می‌کنه – نه یک ابزار جداگانه.</li>
+
+<li><strong>مزایای سازمانی</strong>: برای شرکت‌های بزرگ، این یعنی ورود سریع‌تر اعضای جدید و مستندسازی خودکار، که هزینه‌های آموزشی رو پایین می‌آره.</li>
+</ul>
+
+<p>در کل، این ادغام می‌تونه بهره‌وری تیم‌ها رو تا ۲۰-۳۰% افزایش بده (بر اساس تجربیات مشابه در ابزارهای AI مثل Copilot مایکروسافت)، هرچند آمار رسمی هنوز منتشر نشده.</p>
+
+<h4>دسترسی و rollout</h4>
+
+<p>از امروز (۲۴ آوریل ۲۰۲۵) در دسترسه، اما فقط برای:</p>
+
+<ul>
+<li><strong>اسلک</strong>: پلن‌های پولی (نه رایگان)؛ از طریق Slack Marketplace نصب می‌شه، با تأیید ادمین.</li>
+
+<li><strong>کلود</strong>: پلن‌های Team و Enterprise؛ اتصال اسلک از تنظیمات کلود فعال می‌شه.</li>
+</ul>
+
+<p>ادمین‌ها باید اپ رو تأیید کنن و کاربران با حساب کلودشون لاگین کنن. این rollout تدریجی، به سازمان‌ها اجازه می‌ده کنترل کنن.</p>
+
+<h4>نقل قول‌های کلیدی</h4>
+
+<p>راب سیمن (Rob Seaman)، مدیر ارشد محصول اسلک در سالس‌فورس، در اعلامیه می‌گه: &#8220;هر شرکتی در حال تبدیل شدن به یک انترپرایز ایجنتیک هست، جایی که ایجنت‌های AI دست در دست انسان‌ها کار می‌کنن. همکاری با آنتروپیک برای ادغام کلود در اسلک و زمینه اسلک در کلود، این مسیر رو سرعت می‌بخشه – و بهترین AI رو مستقیماً وارد جریان کار می‌کنه.&#8221; این نقل قول نشون‌دهنده دید استراتژیک این همکاریه: نه فقط یک ویژگی جدید، بلکه گام به سوی آینده AI-محور.</p>
+
+<h4>امنیت و مدیریت داده</h4>
+
+<p>امنیت اولویت اصلیه: کلود فقط به داده‌هایی دسترسی داره که کاربر مجوزش رو داره، و سیاست‌های حفظ داده اسلک (مثل retention) رعایت می‌شه. ادمین‌ها کنترل سازمانی دارن، و هیچ داده‌ای بدون مجوز به اشتراک گذاشته نمی‌شه. این برای شرکت‌های حساس به حریم خصوصی (مثل مالی یا حقوقی) عالیه و با استانداردهای GDPR و مشابهش هماهنگه.</p>
+
+<h4>تأثیرات آینده و implications</h4>
+
+<p>این ادغام می‌تونه صنعت رو تغییر بده: اسلک رو به رقیب جدی‌تری برای ابزارهایی مثل Microsoft Teams (با Copilot) تبدیل کنه و آنتروپیک رو در بازار enterprise AI قوی‌تر کنه. آینده ممکنه شامل گسترش به پلتفرم‌های دیگه (مثل گوگل ورک‌اسپیس) یا ویژگی‌های پیشرفته‌تر مثل ایجنت‌های خودکار بشه. اما چالش‌هایی مثل وابستگی به AI (و خطاهای احتمالی) یا هزینه‌های پلن‌های پریمیوم وجود داره. در نهایت، این خبر نشون‌دهنده روند اجتناب‌ناپذیر ادغام AI در ابزارهای کاریه و می‌تونه بهره‌وری جهانی رو بالا ببره.</p>
+
+<h4>نتیجه‌گیری</h4>
+
+<p>ادغام کلود با اسلک یک گام هوشمندانه و عملی برای هوشمندسازی کار تیمی هست – نه فقط hype، بلکه ابزار واقعی برای بهره‌وری بیشتر. اگر تیمتون از اسلک استفاده می‌کنه، حتماً تستش کنین؛ می‌تونه تحول‌آفرین باشه.<br><br></p>
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"فناوری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-04T09:10:31.000Z","children":"October 4, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["6"," ","min read"]}],[["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Claude به Slack می‌آید تا کارهای هوشمندانه‌تری انجام دهد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"اضافه کردن کلود به فضای کاری اسلک: کاربران می‌تونن کلود رو مستقیماً در اسلک نصب کنن و از قابلیت‌های کاملش مثل جستجوی وب، تحلیل اسناد و اتصال به ابزارهای دیگه (مثل ایمیل) استفاده کنن."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agentic-ai",{"children":["$","bdi",null,{"children":["#","Agentic AI"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","claude",{"children":["$","bdi",null,{"children":["#","Claude"]}]}],["$","span","hype",{"children":["$","bdi",null,{"children":["#","Hype"]}]}],["$","span","microsoft",{"children":["$","bdi",null,{"children":["#","Microsoft"]}]}],["$","span","microsoft-teams",{"children":["$","bdi",null,{"children":["#","Microsoft Teams"]}]}],["$","span","onboarding",{"children":["$","bdi",null,{"children":["#","Onboarding"]}]}],["$","span","rob-seaman",{"children":["$","bdi",null,{"children":["#","Rob Seaman"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-12014",{"href":"/en/news/meta-مدل-llama-4-1-را-با-قابلیتهای-agentic-پیشرفته-منتش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-17T10:37:03.000Z","children":"December 17, 2025"}],["$","h3",null,{"children":"Meta مدل Llama 4.1 را با قابلیت‌های agentic پیشرفته منتشر کرد، دقت ۹۸٪ در وظایف زنجیره‌ای"}],["$","p",null,{"children":"مدل‌های باز را پیشرفته‌تر می‌کند، ممکن است ۲۵٪ توسعه‌دهندگان را به Llama سوق دهد و رقابت با Claude را داغ‌تر سازد."}]]}],["$","$L3","legacy-9193",{"href":"/en/news/نوآوریهای-ai-در-مجموعه-نرمافزار-microsoft-365","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-05T09:24:27.000Z","children":"October 5, 2025"}],["$","h3",null,{"children":"نوآوری‌های AI در مجموعه نرم‌افزار Microsoft 365"}],["$","p",null,{"children":"این حرکت نشان می‌دهد مایکروسافت قصد دارد AI را نه فقط به عنوان افزونه بلکه به هسته اصلی تجربه کاری (کار با Excel، Word، PowerPoint) بیاورد."}]]}],["$","$L3","legacy-12569",{"href":"/en/news/چه-انتظاری-از-ai-در-۲۰۲۶-داریم؟","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-03T08:20:30.000Z","children":"January 3, 2026"}],["$","h3",null,{"children":"چه انتظاری از AI در ۲۰۲۶ داریم؟"}],["$","p",null,{"children":"AI را فراگیرتر می‌کند، ممکن است ۲۵٪ سیاست‌های جهانی تحت تأثیر قرار گیرد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/apple-برای-توسعه-عینکهای-هوش-مصنوعی،-تولی","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Apple برای توسعه عینک‌های هوش مصنوعی، تولید Vision Pro را متوقف کرده است."}]]}],["$","$L3",null,{"href":"/en/news/meta-از-چتهای-هوش-مصنوعی-برای-تبلیغات-هدف","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"META از چت‌های هوش مصنوعی برای تبلیغات هدفمند استفاده می‌کند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Claude به Slack می‌آید تا کارهای هوشمندانه‌تری انجام دهد | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"اضافه کردن کلود به فضای کاری اسلک: کاربران می‌تونن کلود رو مستقیماً در اسلک نصب کنن و از قابلیت‌های کاملش مثل جستجوی وب، تحلیل اسناد و اتصال به ابزارهای دیگه (مثل ایمیل) استفاده کنن."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/claude-%D8%A8%D9%87-slack-%D9%85%DB%8C%D8%A2%DB%8C%D8%AF-%D8%AA%D8%A7-%DA%A9%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF%D8%A7%D9%86%D9%87%D8%AA%D8%B1%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/claude-%D8%A8%D9%87-slack-%D9%85%DB%8C%D8%A2%DB%8C%D8%AF-%D8%AA%D8%A7-%DA%A9%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF%D8%A7%D9%86%D9%87%D8%AA%D8%B1%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/claude-%D8%A8%D9%87-slack-%D9%85%DB%8C%D8%A2%DB%8C%D8%AF-%D8%AA%D8%A7-%DA%A9%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF%D8%A7%D9%86%D9%87%D8%AA%D8%B1%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/claude-%D8%A8%D9%87-slack-%D9%85%DB%8C%D8%A2%DB%8C%D8%AF-%D8%AA%D8%A7-%DA%A9%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF%D8%A7%D9%86%D9%87%D8%AA%D8%B1%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"Claude به Slack می‌آید تا کارهای هوشمندانه‌تری انجام دهد"}],["$","meta","17",{"property":"og:description","content":"اضافه کردن کلود به فضای کاری اسلک: کاربران می‌تونن کلود رو مستقیماً در اسلک نصب کنن و از قابلیت‌های کاملش مثل جستجوی وب، تحلیل اسناد و اتصال به ابزارهای دیگه (مثل ایمیل) استفاده کنن."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/claude-%D8%A8%D9%87-slack-%D9%85%DB%8C%D8%A2%DB%8C%D8%AF-%D8%AA%D8%A7-%DA%A9%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF%D8%A7%D9%86%D9%87%D8%AA%D8%B1%DB%8C/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"Claude به Slack می‌آید تا کارهای هوشمندانه‌تری انجام دهد"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-10-04T09:10:31.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-10-04T09:13:05.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"Claude به Slack می‌آید تا کارهای هوشمندانه‌تری انجام دهد"}]
+20:["$","meta","30",{"name":"twitter:description","content":"اضافه کردن کلود به فضای کاری اسلک: کاربران می‌تونن کلود رو مستقیماً در اسلک نصب کنن و از قابلیت‌های کاملش مثل جستجوی وب، تحلیل اسناد و اتصال به ابزارهای دیگه (مثل ایمیل) استفاده کنن."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"Claude به Slack می‌آید تا کارهای هوشمندانه‌تری انجام دهد"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

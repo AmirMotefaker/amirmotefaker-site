@@ -1,0 +1,450 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7ce,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/gpt-5-بهعنوان-پیشرفتهترین-مدل-openai-معرفی-ش#article","headline":"GPT-5 به‌عنوان پیشرفته‌ترین مدل OpenAI معرفی شد","description":"یک سیستم یکپارچه است که بسته به نیاز، بین پاسخ سریع و «تفکر عمیق» (reasoning) سوئیچ می‌کند. این کنترل توسط یک روتر بلادرنگ انجام می‌شود که به‌طور خودکار مدل مناسب را انتخاب می‌نماید — بنابراین کاربران خودشان نیازی به انتخاب مدل ندارند و همه‌چیز خودکار اتفاق می‌افتد.","inLanguage":"fa-IR","datePublished":"2025-08-09T11:15:51.000Z","dateModified":"2025-08-09T11:27:07.000Z","articleSection":"هوش مصنوعی","keywords":"AI, Anthropic, ChatGPT, Claude, Gemini, Google, GPT-5, Grok, OpenAI, xAI, هوش مصنوعی","wordCount":2000,"timeRequired":"PT10M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/gpt-5-بهعنوان-پیشرفتهترین-مدل-openai-معرفی-ش"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/gpt-5-بهعنوان-پیشرفتهترین-مدل-openai-معرفی-ش#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/gpt-5-بهعنوان-پیشرفتهترین-مدل-openai-معرفی-ش"}]}]}4:T5d33,<h3>معرفی کلی و ساختار هوشمند</h3>
+
+<p><a href="https://openai.com/index/introducing-gpt-5/" target="_blank">GPT-5</a> به‌عنوان پیشرفته‌ترین مدل OpenAI معرفی شده، یک <a href="https://news.microsoft.com/source/features/ai/openai-gpt-5/" target="_blank"><strong>سیستم یکپارچه</strong></a> است که بسته به نیاز، بین <a href="https://www.washingtonpost.com/technology/2025/08/07/chatgpt-5-openai-release-cost/" target="_blank">پاسخ سریع</a> و <a href="https://apnews.com/article/gpt5-openai-chatgpt-artificial-intelligence-d12cd2d6310a2515042067b5d3965aa1" target="_blank">«تفکر عمیق» (reasoning)</a> سوئیچ می‌کند. این کنترل توسط یک <a href="https://www.cnet.com/tech/services-and-software/gpt-5-heres-whats-new-in-chatgpts-big-update/" target="_blank"><strong>روتر بلادرنگ</strong></a> انجام می‌شود که <a href="https://www.wired.com/story/openais-gpt-5-is-here/" target="_blank">به‌طور خودکار</a> مدل مناسب را انتخاب می‌نماید، بنابراین کاربران خودشان نیازی به انتخاب مدل ندارند و همه‌چیز خودکار اتفاق می‌افتد.</p>
+<hr>
+<h3>قدرت در کدنویسی و هوش عامل‌محور</h3>
+
+<p>GPT-5 در عملکردهای برنامه‌نویسی به‌وضوح پیشتاز است:</p>
+
+<ul>
+<li>در <a href="https://www.techradar.com/ai-platforms-assistants/chatgpt/gpt-5-is-here-5-things-you-need-to-know-about-openais-most-useful-model-yet" target="_blank"><strong>معیار SWE-bench Verified</strong></a> به نمره ۷۴.۹٪ دست یافت.</li>
+
+<li>در <strong>آزمایش‌ Aider polyglot</strong>، با نمره ۸۸٪ نیز رتبه‌ی برتر را کسب کرد.<br>این مدل به‌ویژه در زمینه <a href="https://www.lifewire.com/openai-launches-gpt-5-with-smarter-chat-11787284" target="_blank"><strong>وظایف خودکار و عامل‌محور</strong></a> عملکردی فوق‌العاده دارد، از جمله زنجیره‌سازی ابزارها (tool-calling) با دقت بالا و پاسخ‌های ساخت‌یافته در میانه‌ی کار.</li>
+</ul>
+<hr>
+<h3>کنترل توسعه‌دهنده و گزینه‌های سفارشی‌سازی</h3>
+
+<p>GPT-5 قابلیت‌های جدیدی برای کنترل پاسخ‌ها فراهم کرده:</p>
+
+<ul>
+<li>پارامتر <code>verbosity</code> با گزینه‌های <code>low</code>, <code>medium</code>, <code>high</code> برای تنظیم طول و جزئیات پاسخ.</li>
+
+<li>پارامتر <code>reasoning_effort</code> شامل مقدار <code>minimal</code> برای دریافت سریع پاسخ با حداقل تفکر.</li>
+
+<li>ابزار جدید <strong>custom tools</strong> که اجازه می‌دهد ابزارها را به‌صورت plaintext فراخوانی کنید (و نه فقط JSON).</li>
+</ul>
+<hr>
+<h3>مقیاس و قیمت‌گذاری در API</h3>
+
+<p>GPT-5 در سه نسخه ارائه می‌شود:</p>
+
+<ul>
+<li><strong>gpt-5</strong> (پیشرفته‌ترین نسخه)، قیمت ۱.۲۵ دلار برای هر ۱ میلیون توکن ورودی و ۱۰ دلار برای هر ۱ میلیون توکن خروجی.</li>
+
+<li><strong>gpt-5-mini</strong>: در عوض، ۰.۲۵ و ۲ دلار.</li>
+
+<li><strong>gpt-5-nano</strong>: کم‌هزینه‌ترین، با مبلغ ۰.۰۵ دلار ورودی و ۰.۴۰ دلار خروجی.<br>این نسخه‌ها در API در دسترس قرار دارند و نسخه‌ی غیر-تفکری (chat) نیز برای استفاده در ChatGPT به‌صورت جداگانه عرضه شده.</li>
+</ul>
+<hr>
+<h3>بهبود در صحت‌سنجی و مدل‌های عامل‌محور طولانی‌مدت</h3>
+
+<ul>
+<li>کاهش قابل‌توجه در خطاهای واقعی؛ تقریباً <strong>۸۰٪ کمتر از مدل o3</strong> در معیارهای فکت‌سکور.</li>
+
+<li>بهبود قابل‌توجه در مدیریت درخواست‌های طولانی و درک زمینه‌ی پیچیده، با پشتیبانی از حداکثر <strong>۴۰۰,۰۰۰ توکن</strong> (۲۷۲,۰۰۰ ورودی + ۱۲۸,۰۰۰ خروجی).</li>
+</ul>
+<hr>
+<h3>دسترسی جهانی و جایگاه رقابتی</h3>
+
+<ul>
+<li>در <strong>ChatGPT</strong>، GPT-5 اکنون به‌صورت پیش‌فرض در دسترس همه کاربران قرار گرفته است (نسخه‌های Free, Plus, Pro). کاربران لایه‌های پولی به توان پردازشی بیشتری دسترسی دارند.</li>
+
+<li>بازتاب گسترده خبری درباره‌ی این رونمایی در رسانه‌های معتبر با اشاره به قابلیت‌های «سطح دکترای لحظه‌ای»، به‌عنوان گامی مهم به سمت AGI.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی </h3>
+
+<ul>
+<li><strong>GPT-5</strong> یک پیشرفت بزرگ در هوش مصنوعی است، که با ساختار یکپارچه و هوشمند، بین پاسخ سریع و تفکر عمیق متناسب سوئیچ می‌کند.</li>
+
+<li>در زمینه برنامه‌نویسی، عامل‌محوری و ادغام ابزار، عملکرد برجسته‌ای دارد.</li>
+
+<li>توسعه‌دهندگان می‌توانند با پارامترهای کنترل استایل و تفکر، پاسخ‌های دقیق‌تری دریافت کنند.</li>
+
+<li>مدل در نسخه‌های mini و nano با هزینه و سرعت متفاوت عرضه شده، که بازه‌ی متنوعی از نیازها را پوشش می‌دهد.</li>
+
+<li>خطاپذیری کاهش یافته، پشتیبانی از ورودی طولانی، و در دسترس بودن برای کاربران رایگان تا حرفه‌ای، از دیگر ویژگی‌های برجسته است.</li>
+</ul>
+
+<h3>قیمت و مدل‌های مختلف</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>مدل</th>
+<th>قیمت ورودی (1M توکن)</th>
+<th>قیمت خروجی (1M توکن)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GPT-5 (استاندارد)</td>
+<td>۱٫۲۵ $</td>
+<td>۱۰ $</td>
+</tr>
+<tr>
+<td>GPT-5 Mini</td>
+<td>۰٫۲۵ $</td>
+<td>۲ $</td>
+</tr>
+<tr>
+<td>GPT-5 Nano</td>
+<td>۰٫۰۵ $</td>
+<td>۰٫۴ $</td>
+</tr>
+<tr>
+<td>GPT-5 Pro</td>
+<td>فقط در ChatGPT Pro و API (قیمت مشابه استاندارد؛ دسترس‌پذیری متفاوت)</td>
+<td>–</td>
+</tr>
+<tr>
+<td>&#8211;</td>
+<td>&#8211;</td>
+<td>&#8211;</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>نسخه Pro در ChatGPT Pro به‌عنوان “thinking-pro” معرفی شده و با محاسبات موازی (parallel test-time compute) بهترین کیفیت پاسخ‌ها را ارائه می‌دهد.</p>
+<hr>
+<h3>مشخصات فنی و عملکردی</h3>
+
+<h3>عملکرد و دقت</h3>
+
+<ul>
+<li><strong>کدنویسی و رفع باگ</strong>: در آزمون SWE-bench Verified به امتیاز ۷۴٫۹٪ و در Aider Polyglot به ۸۸٪ رسید. در مقایسه با مدل o3، نرخ خطا به‌طور قابل توجهی کاهش یافته و کاربران بازخوردهای مثبتی مثل «هوشمندتر و آسان برای هدایت»، یا «نیمه‌هوشیاری که در مدل‌های قبلی وجود نداشت» ارائه کردند.</li>
+
+<li><strong>وظایف عام‌گرایانه (Agentic)</strong>: در آزمون τ²-bench telecom، عملکردی تقریباً بی‌نقص (۹۶٫۷٪) داشت و در «follow instruction» و زنجیره‌سازی ابزارها عملکرد بسیار بهتری از مدل‌های قبلی داشت.</li>
+
+<li><strong>سازگار با متن طولانی</strong>: تا مجموع ۴۰۰,۰۰۰ توکن (۲۷۲K ورودی + ۱۲۸K خروجی) پشتیبانی می‌کند.</li>
+
+<li><strong>کاهش خطاهای واقعی (factuality)</strong>: در مقایسه با مدل o3، حدود ۸۰٪ خطاهای واقعی کمتر داشت؛ همچنین در مقایسه با GPT-4o، کاهش ~۴۵٪ خطا داشت.</li>
+
+<li><strong>صداقت بهتر (honesty)</strong>: در موقعیت‌هایی که نمی‌تواند پاسخ دهد، به‌درستی محدودیت‌های خود را اعلام می‌کند و آمار گمراهی ۴٫۸٪ برای o3 به ۲٫۱٪ کاهش یافت.</li>
+</ul>
+
+<h3>قابلیت‌های چندرسانه‌ای (Multimodal)</h3>
+
+<ul>
+<li>GPT-5 در برچسب‌های MMMU، VideoMMMU و سایر بنچمارک‌های چندرسانه‌ای، عملکرد بالایی داشت؛ برای مثال، امتیاز MMMU حدود ۸۴٫۲٪ برای نسخه استاندارد بود.</li>
+</ul>
+
+<h3>نوآوری در ایمنی و رفتار</h3>
+
+<ul>
+<li><strong>رفتار کمتر تعارف‌آمیز (sycophancy)</strong>: از ۱۴٫۵٪ به کمتر از ۶٪ کاهش یافته—پاسخ‌ها صادقانه‌تر و منطقی‌تر هستند.</li>
+
+<li><strong>ایمنی بیولوژیکی (biological safety)</strong>: نسخه “thinking” به عنوان High Capability در حوزه بیولوژیکی طبقه‌بندی شده و پس از ۵۰۰۰ ساعت ارزیابی و تست با شرکای معتبر، لایه‌های حفاظتی زیادی برای جلوگیری از استقلال‌طلبی زیست‌خطرناک اضافه شده است.</li>
+</ul>
+<hr>
+<h3>ویژگی‌های جدید کلیدی</h3>
+
+<h3>کنترل‌های بیشتر برای توسعه‌دهندگان</h3>
+
+<ul>
+<li>پارامتر <code>verbosity</code> (میزان تفصیل پاسخ) با گزینه‌های low/medium/high</li>
+
+<li>پارامتر <code>reasoning_effort</code> با مقدار <code>minimal</code> برای سرعت در پاسخ‌ها</li>
+
+<li><strong>ابزارهای سفارشی (Custom Tools)</strong>: امکان فراخوانی ابزارها با متن ساده (plaintext) به جای JSON، و محدودسازی با گرامرهای از پیش تعریف‌شده.</li>
+</ul>
+
+<h3>سیستم واحد (Unified) در ChatGPT</h3>
+
+<ul>
+<li>GPT-5 از سه حالت تشکیل شده: پاسخ ساده، مدل reasoning (“thinking”) و router بلادرنگ که بسته به پیچیدگی درخواست تصمیم می‌گیرد؛ در صورت اتمام ظرفیت، Mini جایگزین می‌شود.</li>
+</ul>
+
+<h3>تجربه کاربری در ChatGPT</h3>
+
+<ul>
+<li>دسترسی برای همه کاربران، با تفاوت در حجم استفاده: Pro به “GPT-5 Pro” دسترسی دارد، Plus بیشتر از کاربران رایگان ظرفیت دریافت می‌کند؛ کاربران رایگان پس از اتمام سهمیه به Mini منتقل می‌شوند.</li>
+</ul>
+
+<h3>شخصی‌سازی و اتصالات</h3>
+
+<ul>
+<li><strong>شخصیت‌های پیش‌تنظیم‌شده (personalities)</strong> مانند طنزآمیز یا شنونده، قابل انتخاب هستند</li>
+
+<li><strong>ادغام با Gmail و Google Calendar</strong> برای مدیریت ایمیل و زمان‌بندی هوشمندانه‌تر (در نسخه‌های پیشرفته‌تر).</li>
+</ul>
+<hr>
+<h2>جمع‌بندی</h2>
+
+<ul>
+<li><strong>قیمت بسیار رقابتی</strong>: از ۰٫۰۵ دلار تا ۱۰ دلار برای هر میلیون توکن، با گزینه مناسب برای هر کاربرد.</li>
+
+<li><strong>عملکرد تخصصی فوق‌العاده</strong> در زمینه برنامه‌نویسی، کارهای agentic و پردازش متن‌های طولانی.</li>
+
+<li><strong>قیمت/کیفیت بسیار قوی</strong> در مقایسه با رقبا مانند Claude یا Gemini.</li>
+
+<li><strong>ایمنی، صداقت و قابل‌پیش‌بینی بودن</strong> بهبود یافته، همراه با ابزارهای جدید برای کنترل بهتر.</li>
+
+<li><strong>یکپارچگی و شخصی‌سازی در ChatGPT</strong> با دسترسی گسترده و امکانات متنوع.</li>
+</ul>
+
+<h3>مقایسه عملکردی و تخصصی</h3>
+
+<h3><strong>GPT-5 (OpenAI)</strong></h3>
+
+<ul>
+<li><strong>قدرت کدنویسی و استدلال</strong>: پیشگام در بین همتایان، با استفاده از زیرمدل‌های متنوع (main, thinking, nano) و قابلیت سوئیچ خودکار هوشمند جهت استفاده در امور پیچیده و ابزارمحور.</li>
+
+<li><strong>توانایی استفاده از ابزارها و اطلاعات روز</strong>: مجهز به جست‌وجوی زنده و قابلیت اجرای کد (sandbox)، کاهش ۴۵٪ خطاهای فکتیک نسبت به نسخه‌های قبلی.</li>
+
+<li><strong>پردازش متن طولانی</strong>: پشتیبانی از تا حدود ۲۷۲ هزار توکن ورودی؛ مناسب برای تحلیل اسناد گسترده.</li>
+
+<li><strong>دقت و کاهش اشتباهات</strong>: عملکرد بهتر در کدنویسی، منطق و کاهش خطاهای تولیدی (hallucination) نسبت به نسخه‌های پیشین.</li>
+
+<li><strong>معایب</strong>: در برخی امتحان‌ها، مانند Grok 4 Heavy، از نظر استدلال عقب مانده و در برخی شرایط طولانی‌مدت یا تعویض ماشینی بی‌سروصدا، کیفیت گاه ناپایدار گزارش شده.</li>
+</ul>
+<hr>
+<h3><strong>Claude (Anthropic) — نسخه‌های Opus 4 و Sonnet 4</strong></h3>
+
+<ul>
+<li><strong>رهبر در کدنویسی صنعتی</strong>: Opus 4 با امتیازهای رتبه‌بالا در SWE-bench (~72-73٪) و قابلیت انجام خودکار و مداوم وظایف کدنویسی برای چندین ساعت.</li>
+
+<li><strong>تفکر هیبریدی و ابزار موازی</strong>: مدل‌هایی که می‌توانند بین پاسخ‌های فوری و تحلیل عمیق سوئیچ کنند و ابزارها را به‌صورت موازی فراخوانی کنند؛ همچنین از قابلیت «thinking summaries» برای ارائه منطقی گام‌به‌گام استفاده می‌کنند.</li>
+
+<li><strong>مدیریت متن طولانی و ثبات بالا</strong>: به‌ویژه در Sonnet 4 برای ورودی‌های طولانی و ایجاد پاسخ‌های متمرکز.</li>
+
+<li><strong>ایمنی و اخلاق‌گرایی</strong>: طراحی بر مبنای «Constitutional AI»، عملکردی با احترام به اصول اخلاقی، اطمینان در استدلال و حفظ بی‌طرفی.</li>
+
+<li><strong>معایب</strong>: هزینه بسیار بالا (مثلاً Opus 4 با حدود $15/$75 به‌ازای هر میلیون توکن ورودی/خروجی) و فقدان ابزارهای داخلی مانند ایجاد تصویر یا اجرای فوری کد.</li>
+</ul>
+<hr>
+<h3><strong>Gemini (Google DeepMind) — نسخه‌های 2.5 Pro / Ultra</strong></h3>
+
+<ul>
+<li><strong>توانایی قدرتمند مولتی‌مدیا و دسترسی زنده</strong>: طراحی‌شده برای کار با متن، تصویر، ویدیو و صدا؛ ادغام عمیق با جست‌وجو و ابزارهای گوگل مانند جیمیل و Drive.</li>
+
+<li><strong>پاسخ‌دهی سریع و کاربردی</strong>: نسخه Flash با کمترین تاخیر، و نسخه Pro با توانایی «Deep Think» برای پردازش استدلالی؛ مناسب استفاده در سیستم‌های واکنشی و بلادرنگ.</li>
+
+<li><strong>پشتیبانی گسترده در اکوسیستم گوگل</strong>: ادغام با Workspace، Gmail و API داخلی که آن را مناسب محیط‌های شرکتی می‌کند.</li>
+
+<li><strong>معایب</strong>: در برخی معیارهای استدلال و نوآوری محافظه‌کارتر از GPT-5 عمل می‌کند؛ نکته‌ی مثبت در رابط کاربری، ولی کمی محدود در خلاقیت نوشتاری.</li>
+</ul>
+<hr>
+<h3>جدول خلاصه مقایسه</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ویژگی / معیار</th>
+<th>GPT-5 (OpenAI)</th>
+<th>Claude 4 (Anthropic)</th>
+<th>Gemini 2.5 Pro (Google)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>کدنویسی و استدلال</td>
+<td>بسیار قوی، ابزارمحور</td>
+<td>عالی در وظایف پیچیده و طولانی</td>
+<td>خوب، اما کدنویسی کمتر برجسته</td>
+</tr>
+<tr>
+<td>مولتی‌مدیایی</td>
+<td>پشتیبانی از تصویر/صدا و ابزارها</td>
+<td>محدود در مدیا، تمرکز بر متن</td>
+<td>ممتاز، مدیریتش در تصویر و صوت</td>
+</tr>
+<tr>
+<td>دسترسی به اطلاعات زنده</td>
+<td>بله (وب‌گردی درون‌مدلی)</td>
+<td>خیر (باید API جداگانه)</td>
+<td>بله، از طریق Google Search</td>
+</tr>
+<tr>
+<td>مدیریت متن طولانی</td>
+<td>تا ~₂۷۲K توکن</td>
+<td>بسیار خوب، ثبات بالا</td>
+<td>در غالب کاربردها بسیار قوی</td>
+</tr>
+<tr>
+<td>ایمنی و اخلاق</td>
+<td>ارتقا در دقت و کاهش توهمات</td>
+<td>طراحی اخلاق‌محور و امن</td>
+<td>استاندارد گوگل، قابل قبول</td>
+</tr>
+<tr>
+<td>هزینه</td>
+<td>رقابتی</td>
+<td>گران‌قیمت (Opus 4)</td>
+<td>بسته به طرح استفاده</td>
+</tr>
+<tr>
+<td>محیط کاری و یکپارچگی</td>
+<td>عالی با API و ChatGPT</td>
+<td>مناسب ادارات و ابزار تخصصی</td>
+<td>در اکوسیستم گوگل قوی‌ترین</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<ul>
+<li><strong>GPT-5</strong>: بهترین گزینه برای توسعه‌دهندگان، استفاده از ابزارها و انجام وظایف متنوع با پشتیبانی از متن طولانی و اجرای کد.</li>
+
+<li><strong>Claude 4</strong>: بهینه برای محیط‌های سازمانی با نیاز به دقت بالا، ماندگاری در پروژه‌های طولانی و رویکرد اخلاقی برتر.</li>
+
+<li><strong>Gemini 2.5 Pro</strong>: انتخاب برتر برای کاربران گوگل، پروژه‌های چندرسانه‌ای و محیط‌هایی که به جست‌وجوی زنده و هماهنگی اداری اهمیت دارند.</li>
+</ul>
+
+<h3>وضعیت فعلی و مسیر آینده‌ی Grok (xAI)</h3>
+
+<ul>
+<li>آخرین نسخه رسمی منتشر شده، <strong>Grok 4</strong> است — رونمایی ژوئیه ۲۰۲۵. این مدل:
+<ul>
+<li>شامل ابزارهای داخلی (tool-calling) و جست‌وجوی بلادرنگ است.</li>
+
+<li>دارای نسخه‌ای قدرتمند به نام <strong>Grok 4 Heavy</strong> است که طبق ادعای ایلان ماسک «دو هفته پیش از GPT-5، باهوش‌تر بود».</li>
+
+<li>در API ارائه می‌شود با پنجره متنی ۲۵۶,۰۰۰ توکن و قیمت حدود <strong>۳ $ برای ورودی و ۱۵ $ برای خروجی به ازای هر ۱ میلیون توکن</strong>.</li>
+</ul>
+</li>
+
+<li><strong>Grok 5</strong> در حال توسعه است و طبق اعلام ماسک تا پایان سال ۲۰۲۵ منتشر خواهد شد؛ او آن را «خیره‌کننده» توصیف کرده.</li>
+
+<li>نسخه‌های قبلی شامل:
+<ul>
+<li>Grok 3 (فوریه ۲۰۲۵، با ۱۰ برابر قدرت محاسباتی بیشتر نسبت به Grok 2 و حالت استدلال «Think») و Grok 3 mini.</li>
+
+<li>Grok 2 و Grok 2 mini (آگوست ۲۰۲۴)، با قابلیت تولید تصویر.</li>
+
+<li>مدل‌های اولیه‌تر شامل Grok 1.5 و 1.5V با تمرکز بر پردازش دیداری، اما اکثر آن‌ها منتشر نشدند یا منسوخ شدند.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>مقایسه نهایی: GPT-5 در برابر رقبا و Grok</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>معیار</th>
+<th><strong>GPT-5 (OpenAI)</strong></th>
+<th><strong>Claude (Anthropic)</strong></th>
+<th><strong>Gemini (Google)</strong></th>
+<th><strong>Grok 4 (xAI)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>کدنویسی &amp; استدلال</strong></td>
+<td>بسیار قدرتمند با سوئیچ خودکار بین حالت‌ها</td>
+<td>دقیق، بسیار قابل اعتماد در کارهای طولانی</td>
+<td>خوب، اما کمتر تخصصی</td>
+<td>فوق‌العاده در تحلیل لحظه‌ای، ابزارمحور</td>
+</tr>
+<tr>
+<td><strong>مدیریت متن طولانی</strong></td>
+<td>تا حدود ۲۷۲K توکن</td>
+<td>عالی</td>
+<td>بسیار قدرتمند</td>
+<td>۲۵۶K توکن</td>
+</tr>
+<tr>
+<td><strong>قیمت (هر ۱M توکن)</strong></td>
+<td>از ۰.۰۵ تا ۱۰ دلار (بر اساس نسخه)</td>
+<td>بسیار گران (مثلاً ~۱۵/۷۵ دلار در برخی نسخه‌ها)</td>
+<td>متغیر، بسته به برنامه</td>
+<td>حدود ۳ $/۱۵ $ (ورودی/خروجی)</td>
+</tr>
+<tr>
+<td><strong>مولتی‌مدیا</strong></td>
+<td>پشتیبانی مطلوب از تصویر/صدا</td>
+<td>تمرکز بر متن و ثبات، کم‌تر روی مدیا</td>
+<td>عالی در تصویر/صدا، ممتاز در جست‌وجو</td>
+<td>جست‌وجوی بلادرنگ، آینده‌ی ورود مدیا</td>
+</tr>
+<tr>
+<td><strong>ایمنی &amp; اخلاق</strong></td>
+<td>بهبود یافته، کنترل بهتر خطاها و توهمات</td>
+<td>طراحی‌شده با اصول اخلاقی و بی‌طرفی</td>
+<td>سطح استاندارد، بستگی به سیاست گوگل دارد</td>
+<td>جنجالی در برخی پاسخ‌ها، حفاظت کمتر در حال توسعه</td>
+</tr>
+<tr>
+<td><strong>دسترسی &amp; یکپارچگی</strong></td>
+<td>API گسترده، نسخه Free و پرو</td>
+<td>مناسب برای سازمان‌ها، API تخصصی</td>
+<td>یکپارچه با اکوسیستم گوگل</td>
+<td>ادغام با X، اپ iOS/Android، SuperGrok API</td>
+</tr>
+<tr>
+<td><strong>نسل آینده</strong></td>
+<td>GPT-5 مینی، نانو، سکچرچ ورژن</td>
+<td>در حال ارائه Sonnet سری ۴+</td>
+<td>نسخه‌های Pro/Ultra در حال توسعه</td>
+<td>Grok 5 در راه تا پایان ۲۰۲۵</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>نکات برجسته</h3>
+
+<ul>
+<li><strong>GPT-5</strong> همچنان یکی از قدرتمندترین و همه‌کاره‌ترین مدل‌هاست که برای کاربردهای توسعه و تولید عالی عمل می‌کند.</li>
+
+<li><strong>Claude</strong> بر مبنای دقت، اخلاق‌گرایی و ثبات در کاربردهای سازمانی متمرکز است ولی هزینه بالایی دارد.</li>
+
+<li><strong>Gemini</strong> در زمینه مولتی‌مدیا و ادغام با ابزارهای گوگل عالی‌ست، مخصوصاً برای کاربران اکوسیستم Workspace.</li>
+
+<li><strong>Grok 4</strong> با جست‌وجوی بلادرنگ و حالت‌های چندابزاری برجسته است؛ محدودیت‌ها شامل برخی مسائل ایمنی و دسترسی است. نسخه <strong>Grok 5</strong> ممکن است بازی را تغییر دهد.</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-09T11:15:51.000Z","children":"۱۸ مرداد ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۱۰"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"GPT-5 به‌عنوان پیشرفته‌ترین مدل OpenAI معرفی شد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"یک سیستم یکپارچه است که بسته به نیاز، بین پاسخ سریع و «تفکر عمیق» (reasoning) سوئیچ می‌کند. این کنترل توسط یک روتر بلادرنگ انجام می‌شود که به‌طور خودکار مدل مناسب را انتخاب می‌نماید — بنابراین کاربران خودشان نیازی به انتخاب مدل ندارند و همه‌چیز خودکار اتفاق می‌افتد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2c:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2d:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","claude",{"children":["$","bdi",null,{"children":["#","Claude"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","gpt-5",{"children":["$","bdi",null,{"children":["#","GPT-5"]}]}],["$","span","grok",{"children":["$","bdi",null,{"children":["#","Grok"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10901",{"href":"/fa/news/اتحادیه-اروپا-ai-act-2025-را-با-kill-switch-برای-مدلهای-front","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-20T07:54:53.000Z","children":"۲۹ آبان ۱۴۰۴"}],["$","h3",null,{"children":"اتحادیه اروپا AI Act 2025 را با Kill Switch برای مدل‌های frontier اجرایی کرد"}],["$","p",null,{"children":"OpenAI و Google اعلام کردند مدل‌های frontier را در اروپا محدود یا مسدود می‌کنند، شکاف دیجیتال بزرگ‌تر می‌شود."}]]}],["$","$L3","legacy-1146",{"href":"/fa/news/هوش-مصنوعی-مولدgenerative-ai-چیست-و-چگونه-به-ما-کم","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-07-06T11:22:13.000Z","children":"۱۵ تیر ۱۴۰۴"}],["$","h3",null,{"children":"هوش مصنوعی مولد (Generative AI) چیست و چگونه به ما کمک میکند؟"}],["$","p",null,{"children":"هوش مصنوعی مولد (Generative AI) نوعی از هوش مصنوعی است که قادر به تولید محتوای جدید مانند متن، تصویر، صدا، ویدئو یا حتی داده‌های مصنوعی است."}]]}],["$","$L3","legacy-10412",{"href":"/fa/news/رقابت-زیرساختی-ai؛-دادهسِنتَرها-و-ا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-05T08:16:36.000Z","children":"۱۴ آبان ۱۴۰۴"}],["$","h3",null,{"children":"«رقابت زیرساختی AI»؛ داده‌سِنتَرها و انرژی در خط مقدم"}],["$","p",null,{"children":"گزارش می‌گوید که رقابت جهانی برای تسلط در هوش مصنوعی اکنون کمتر در حوزه کد یا مدل است و بیشتر در اختیار کسانی است که زیرساخت فیزیکی شامل داده‌سِنتَرها، تراشه‌ها و انرژی را کنترل می‌کنند. مصرف برق مراکز داده در Амерکا حدود ۴.۴٪ از کل مصرف برق در ۲۰۲۳ بوده و پیش‌بینی می‌شود تا ۲۰۲۸ به ۱۲٪ برسد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/ترامپ-از-مدیرعامل-اینتل-خواست-استعفا-د","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"ترامپ از مدیرعامل اینتل خواست استعفا دهد"}]]}],["$","$L3",null,{"href":"/fa/news/رونمایی-مدل-هوش-مصنوعی-جدید-elevenlabs-برای-تول","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"رونمایی مدل هوش مصنوعی جدید ElevenLabs برای تولید موسیقی تبلیغاتی"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"GPT-5 به‌عنوان پیشرفته‌ترین مدل OpenAI معرفی شد | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"یک سیستم یکپارچه است که بسته به نیاز، بین پاسخ سریع و «تفکر عمیق» (reasoning) سوئیچ می‌کند. این کنترل توسط یک روتر بلادرنگ انجام می‌شود که به‌طور خودکار مدل مناسب را انتخاب می‌نماید — بنابراین کاربران خودشان نیازی به انتخاب مدل ندارند و همه‌چیز خودکار اتفاق می‌افتد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/gpt-5-%D8%A8%D9%87%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D8%AF%D9%84-openai-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B4/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/gpt-5-%D8%A8%D9%87%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D8%AF%D9%84-openai-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B4/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/gpt-5-%D8%A8%D9%87%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D8%AF%D9%84-openai-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B4/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/gpt-5-%D8%A8%D9%87%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D8%AF%D9%84-openai-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B4/"}],["$","meta","16",{"property":"og:title","content":"GPT-5 به‌عنوان پیشرفته‌ترین مدل OpenAI معرفی شد"}],["$","meta","17",{"property":"og:description","content":"یک سیستم یکپارچه است که بسته به نیاز، بین پاسخ سریع و «تفکر عمیق» (reasoning) سوئیچ می‌کند. این کنترل توسط یک روتر بلادرنگ انجام می‌شود که به‌طور خودکار مدل مناسب را انتخاب می‌نماید — بنابراین کاربران خودشان نیازی به انتخاب مدل ندارند و همه‌چیز خودکار اتفاق می‌افتد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/gpt-5-%D8%A8%D9%87%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D8%AF%D9%84-openai-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B4/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}]}],"$L2b"]}]
+f:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+15:true
+2e:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1c:["$","meta","24",{"property":"og:image:alt","content":"GPT-5 به‌عنوان پیشرفته‌ترین مدل OpenAI معرفی شد"}]
+1d:["$","meta","25",{"property":"og:type","content":"article"}]
+1e:["$","meta","26",{"property":"article:published_time","content":"2025-08-09T11:15:51.000Z"}]
+1f:["$","meta","27",{"property":"article:modified_time","content":"2025-08-09T11:27:07.000Z"}]
+20:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+21:["$","meta","29",{"name":"twitter:title","content":"GPT-5 به‌عنوان پیشرفته‌ترین مدل OpenAI معرفی شد"}]
+22:["$","meta","30",{"name":"twitter:description","content":"یک سیستم یکپارچه است که بسته به نیاز، بین پاسخ سریع و «تفکر عمیق» (reasoning) سوئیچ می‌کند. این کنترل توسط یک روتر بلادرنگ انجام می‌شود که به‌طور خودکار مدل مناسب را انتخاب می‌نماید — بنابراین کاربران خودشان نیازی به انتخاب مدل ندارند و همه‌چیز خودکار اتفاق می‌افتد."}]
+23:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+24:["$","meta","32",{"name":"twitter:image:alt","content":"GPT-5 به‌عنوان پیشرفته‌ترین مدل OpenAI معرفی شد"}]
+25:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+26:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+27:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+28:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+29:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2a:["$","$L2e","38",{}]
+2b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

@@ -1,0 +1,124 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T79b,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/همکاری-arrow-و-emass-برای-تسریع-توسعه-socهای-مصرف-پ#article","headline":"همکاری Arrow و EMASS برای تسریع توسعه SoCهای مصرف پایین در لبه","description":"شرکت Arrow Electronics با شرکت EMASS همکاری کرده تا در زمینه SoCهای ultra-low-power برای AI در محیط لبه (edge) سرمایه‌گذاری کند. محصول جدید آن‌ها با نام ECS-DoT معرفی شده که برای دستگاه‌های پوشیدنی، اینترنت اشیاء صنعتی و حسگرها مناسب است.","inLanguage":"en-US","datePublished":"2025-10-29T08:44:48.000Z","dateModified":"2025-10-29T08:45:24.000Z","articleSection":"تراشه","keywords":"AMD, Arrow, Arrow Electronics, ECS-DoT, Edge AI, EMASS, Google, Hardware, IoT, Nvidia, SoC, پرایم سیستم","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/همکاری-arrow-و-emass-برای-تسریع-توسعه-socهای-مصرف-پ"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/همکاری-arrow-و-emass-برای-تسریع-توسعه-socهای-مصرف-پ#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"تراشه","item":"https://amirmotefaker.ir/en/news/همکاری-arrow-و-emass-برای-تسریع-توسعه-socهای-مصرف-پ"}]}]}4:T22d4,<p>شرکت <a href="https://laotiantimes.com/2025/10/29/arrow-electronics-supports-emass-in-driving-ultra-low-power-edge-ai-technology-with-ecs-dot-soc/" target="_blank">Arrow Electronics</a> با شرکت EMASS همکاری کرده تا در زمینه SoCهای ultra-low-power برای AI در محیط لبه (edge) سرمایه‌گذاری کند. محصول جدید آن‌ها با نام <strong>ECS-DoT</strong> معرفی شده که برای دستگاه‌های پوشیدنی، اینترنت اشیاء صنعتی و حسگرها مناسب است.<br><strong>تحلیل:</strong></p>
+
+<ul>
+<li>تمرکز بر AI در لبه نشان‌دهنده این است که نه همه بار محاسبات به مراکز داده منتقل می‌شود، بلکه بخشی باید در دستگاه‌های نزدیک کاربر انجام شود.</li>
+
+<li>کاهش مصرف انرژی، تأخیر پایین، و استقلال از اتصال دائم به ابر، مزیت‌های اصلی این SoCها هستند.</li>
+
+<li>اگر اکوسیستم نرم‌افزاری مناسب برای توسعه دستگاه‌ها (SDK، ابزار طراحی، کتابخانه‌ها) فراهم شود، بازار IoT هوشمند و دستگاه‌های هوشمند جدید رشد خواهند کرد.</li>
+</ul>
+
+<h3>🔹 ۱. ماهیت همکاری Arrow و EMASS</h3>
+
+<p>شرکت <strong>Arrow Electronics</strong> یکی از بزرگ‌ترین توزیع‌کنندگان جهانی قطعات الکترونیکی است که نقش مهمی در اتصال طراحان سخت‌افزار به تولیدکنندگان دارد.<br>در مقابل، <strong>EMASS</strong> در طراحی سیستم‌های کم‌مصرف مبتنی بر SoC تخصص دارد.</p>
+
+<p>محصول مشترک جدید آن‌ها با نام <strong>ECS-DoT</strong> معرفی شده است — تراشه‌ای که هدف آن اجرای الگوریتم‌های هوش مصنوعی در دستگاه‌های <strong>لبه‌ای (Edge)</strong> مانند پوشیدنی‌ها، حسگرهای صنعتی و دستگاه‌های IoT است، بدون نیاز به پردازش ابری دائم.</p>
+<hr>
+<h3>🔹 ۲. چرا SoC کم‌مصرف در AI اهمیت دارد؟</h3>
+
+<p>در حالی که غول‌هایی مانند NVIDIA، Google و AMD تمرکز خود را بر تراشه‌های عظیم مراکز داده گذاشته‌اند، بازار در حال درک این واقعیت است که:</p>
+
+<blockquote>
+<p>«همه‌ی داده‌ها نیازی ندارند به ابر بروند.»</p>
+</blockquote>
+
+<p>به‌ویژه در حوزه‌هایی مثل پوشیدنی‌های سلامت، نظارت صنعتی و کشاورزی هوشمند، انتقال دائمی داده به سرور مرکزی هم هزینه‌بر است و هم باعث <strong>تأخیر (latency)</strong> و <strong>وابستگی به اتصال شبکه</strong> می‌شود.<br>اینجا تراشه‌های ultra-low-power مثل ECS-DoT نقش حیاتی دارند؛ آن‌ها می‌توانند مدل‌های کوچک AI را <strong>به‌صورت محلی (on-device)</strong> اجرا کنند.</p>
+<hr>
+<h3>🔹 ۳. پیامد فنی و صنعتی همکاری</h3>
+
+<p>Arrow با شبکه جهانی تأمین و توزیع خود می‌تواند فناوری EMASS را به دست هزاران تولیدکننده کوچک و متوسط برساند.<br>این یعنی:</p>
+
+<ul>
+<li>کاهش هزینه ورود برای توسعه‌دهندگان دستگاه‌های هوشمند</li>
+
+<li>استانداردسازی طراحی AI در لبه</li>
+
+<li>تسریع توسعه اکوسیستم SDK و ابزار طراحی اختصاصی برای Edge AI</li>
+</ul>
+
+<p>اگر EMASS بتواند <strong>کتابخانه‌های مدل‌های از پیش‌آموزش‌دیده (pre-trained models)</strong> و <strong>ابزارهای توسعه نرم‌افزاری سبک‌وزن</strong> عرضه کند، احتمال شکل‌گیری یک زنجیره جدید نوآوری برای IoT وجود دارد.</p>
+<hr>
+<h3>🔹 ۴. تأثیر بر بازار جهانی و منطقه‌ای</h3>
+
+<p>بازار <strong>Edge AI</strong> تا سال ۲۰۳۰ بر اساس گزارش MarketsandMarkets بیش از ۵۰ میلیارد دلار برآورد شده است.<br>تراشه‌های ultra-low-power قلب این تحول هستند — چون هر دستگاهی که به اینترنت متصل است، در آینده باید «هوشمند» هم باشد.</p>
+
+<p>برای تولیدکنندگان آسیایی و حتی شرکت‌های منطقه‌ای در خاورمیانه، این همکاری نشان می‌دهد که ورود به حوزه Edge AI می‌تواند <strong>جایگزین رقابت مستقیم با غول‌های مراکز داده</strong> باشد — یعنی سرمایه‌گذاری کمتر، اما بازار گسترده‌تر.</p>
+<hr>
+<h3>🔹 ۵. جمع‌بندی تحلیلی</h3>
+
+<p>همکاری Arrow و EMASS یک نمونه‌ی روشن از <strong>تغییر تمرکز صنعت AI از مقیاس‌ابر (cloud-scale) به مقیاس‌لبه (edge-scale)</strong> است.<br>این روند سه پیام کلیدی دارد:</p>
+
+<ol>
+<li>تمرکز آینده روی <strong>کارایی انرژی و استقلال محاسباتی</strong> است، نه صرفاً قدرت خام.</li>
+
+<li>بازار Edge AI آماده‌ی رشد سریع است، چون زیرساخت‌های IoT جهانی‌اند و فقط به هوش نیاز دارند.</li>
+
+<li>شرکت‌هایی که بتوانند ابزار توسعه و اکوسیستم نرم‌افزاری مناسب برای این تراشه‌ها بسازند، برنده خواهند بود.</li>
+</ol>
+
+<p>🔸 در یک جمله: <strong>ECS-DoT نه فقط یک تراشه، بلکه نقطه‌ی اتصال دنیای هوش مصنوعی با جهان فیزیکیِ پیرامون ماست.</strong></p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تراشه"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-29T08:44:48.000Z","children":"October 29, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["4"," ","min read"]}],[["$","span","تراشه",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تراشه"}],["$","span","سخت-افزار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سخت افزار"}]]]}],["$","h1",null,{"children":"همکاری Arrow و EMASS برای تسریع توسعه SoCهای مصرف پایین در لبه"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"شرکت Arrow Electronics با شرکت EMASS همکاری کرده تا در زمینه SoCهای ultra-low-power برای AI در محیط لبه (edge) سرمایه‌گذاری کند. محصول جدید آن‌ها با نام ECS-DoT معرفی شده که برای دستگاه‌های پوشیدنی، اینترنت اشیاء صنعتی و حسگرها مناسب است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","amd",{"children":["$","bdi",null,{"children":["#","AMD"]}]}],["$","span","arrow",{"children":["$","bdi",null,{"children":["#","Arrow"]}]}],["$","span","arrow-electronics",{"children":["$","bdi",null,{"children":["#","Arrow Electronics"]}]}],["$","span","ecs-dot",{"children":["$","bdi",null,{"children":["#","ECS-DoT"]}]}],["$","span","edge-ai",{"children":["$","bdi",null,{"children":["#","Edge AI"]}]}],["$","span","emass",{"children":["$","bdi",null,{"children":["#","EMASS"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","hardware",{"children":["$","bdi",null,{"children":["#","Hardware"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10194",{"href":"/en/news/qualcomm-تراشههای-جدید-ai-برای-مراکز-داده-معرف","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-28T08:42:02.000Z","children":"October 28, 2025"}],["$","h3",null,{"children":"Qualcomm تراشه‌های جدید AI برای مراکز داده معرفی کرد"}],["$","p",null,{"children":"این تراشه‌ها برای کاربردهای مراکز داده طراحی شده‌اند و Qualcomm قصد دارد وارد رقابت جدی با بازیگرانی مانند NVIDIA شود."}]]}],["$","$L3","legacy-11493",{"href":"/en/news/آمازون-trainium3-را-رونمایی-کرد،-چیپ-ai-با-۵۰٪-سرع","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-05T11:53:10.000Z","children":"December 5, 2025"}],["$","h3",null,{"children":"آمازون Trainium3 را رونمایی کرد، چیپ AI با ۵۰٪ سرعت بیشتر از Blackwell"}],["$","p",null,{"children":"وابستگی به Nvidia را کاهش می‌دهد، ممکن است هزینه‌های آموزش هوش مصنوعی را ۳۰٪ کم کند و AWS را به رهبر ابر AI تبدیل کند."}]]}],["$","$L3","legacy-11147",{"href":"/en/news/فشار-بر-بازار-سرور-و-حافظه-افزایش-هزین-2","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-26T09:31:10.000Z","children":"November 26, 2025"}],["$","h3",null,{"children":"رقابت سخت میان ابرقدرت‌ها: احتمال کاهش محدودیت صادرات چیپ AI آمریکا به چین"}],["$","p",null,{"children":"اگر آمریکا صادرات چیپ AI را به چین مجاز کند، رقابت در بازار سخت‌افزار جهانی شدت می‌گیرد؛ شرکت‌هایی که به دنبال قیمت پایین‌تر و تامین آسان‌تر هستند، ممکن است به سمت تأمین‌کنندگان آسیایی بروند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/nvidia-اعلام-ساخت-۷-ابررایانه-ai-برای-وزارت-ان","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Nvidia اعلام ساخت ۷ ابررایانه AI برای وزارت انرژی آمریکا"}]]}],["$","$L3",null,{"href":"/en/news/بازارهای-آسیایی-با-موج-خوشبینی-به-ai-رش","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"بازارهای آسیایی با موج خوش‌بینی به AI رشد کردند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"همکاری Arrow و EMASS برای تسریع توسعه SoCهای مصرف پایین در لبه | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"شرکت Arrow Electronics با شرکت EMASS همکاری کرده تا در زمینه SoCهای ultra-low-power برای AI در محیط لبه (edge) سرمایه‌گذاری کند. محصول جدید آن‌ها با نام ECS-DoT معرفی شده که برای دستگاه‌های پوشیدنی، اینترنت اشیاء صنعتی و حسگرها مناسب است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-arrow-%D9%88-emass-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B3%D8%B1%DB%8C%D8%B9-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-soc%D9%87%D8%A7%DB%8C-%D9%85%D8%B5%D8%B1%D9%81-%D9%BE/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-arrow-%D9%88-emass-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B3%D8%B1%DB%8C%D8%B9-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-soc%D9%87%D8%A7%DB%8C-%D9%85%D8%B5%D8%B1%D9%81-%D9%BE/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-arrow-%D9%88-emass-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B3%D8%B1%DB%8C%D8%B9-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-soc%D9%87%D8%A7%DB%8C-%D9%85%D8%B5%D8%B1%D9%81-%D9%BE/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-arrow-%D9%88-emass-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B3%D8%B1%DB%8C%D8%B9-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-soc%D9%87%D8%A7%DB%8C-%D9%85%D8%B5%D8%B1%D9%81-%D9%BE/"}],["$","meta","16",{"property":"og:title","content":"همکاری Arrow و EMASS برای تسریع توسعه SoCهای مصرف پایین در لبه"}],["$","meta","17",{"property":"og:description","content":"شرکت Arrow Electronics با شرکت EMASS همکاری کرده تا در زمینه SoCهای ultra-low-power برای AI در محیط لبه (edge) سرمایه‌گذاری کند. محصول جدید آن‌ها با نام ECS-DoT معرفی شده که برای دستگاه‌های پوشیدنی، اینترنت اشیاء صنعتی و حسگرها مناسب است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-arrow-%D9%88-emass-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B3%D8%B1%DB%8C%D8%B9-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-soc%D9%87%D8%A7%DB%8C-%D9%85%D8%B5%D8%B1%D9%81-%D9%BE/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}]
+f:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+15:true
+2f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1c:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1d:["$","meta","24",{"property":"og:image:alt","content":"همکاری Arrow و EMASS برای تسریع توسعه SoCهای مصرف پایین در لبه"}]
+1e:["$","meta","25",{"property":"og:type","content":"article"}]
+1f:["$","meta","26",{"property":"article:published_time","content":"2025-10-29T08:44:48.000Z"}]
+20:["$","meta","27",{"property":"article:modified_time","content":"2025-10-29T08:45:24.000Z"}]
+21:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","29",{"name":"twitter:title","content":"همکاری Arrow و EMASS برای تسریع توسعه SoCهای مصرف پایین در لبه"}]
+23:["$","meta","30",{"name":"twitter:description","content":"شرکت Arrow Electronics با شرکت EMASS همکاری کرده تا در زمینه SoCهای ultra-low-power برای AI در محیط لبه (edge) سرمایه‌گذاری کند. محصول جدید آن‌ها با نام ECS-DoT معرفی شده که برای دستگاه‌های پوشیدنی، اینترنت اشیاء صنعتی و حسگرها مناسب است."}]
+24:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+25:["$","meta","32",{"name":"twitter:image:alt","content":"همکاری Arrow و EMASS برای تسریع توسعه SoCهای مصرف پایین در لبه"}]
+26:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+27:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+28:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+29:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2a:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2b:["$","$L2f","38",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

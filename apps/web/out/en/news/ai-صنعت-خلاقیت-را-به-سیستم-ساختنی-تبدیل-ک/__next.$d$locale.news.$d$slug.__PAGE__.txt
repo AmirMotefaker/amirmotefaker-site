@@ -1,0 +1,490 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T741,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/ai-صنعت-خلاقیت-را-به-سیستم-ساختنی-تبدیل-ک#article","headline":"AI صنعت خلاقیت را به سیستم ساختنی تبدیل کرده است","description":"در اجلاس CMO سازمان MMA، سخنران‌ها تأکید کردند که AI بازتولید خلاقیت را به یک فرایند سازمانی و عملیاتی تبدیل کرده است: محتواهای تبلیغاتی، متون بازاریابی و رسانه‌های اجتماعی توسط AI تولید، امتیازدهی و بهینه می‌شوند.","inLanguage":"en-US","datePublished":"2025-08-07T14:32:32.000Z","dateModified":"2025-08-07T14:37:09.000Z","articleSection":"بازاریابی","keywords":"AI, Creative Industry, Merketing, هوش مصنوعی","wordCount":1400,"timeRequired":"PT7M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/ai-صنعت-خلاقیت-را-به-سیستم-ساختنی-تبدیل-ک"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/ai-صنعت-خلاقیت-را-به-سیستم-ساختنی-تبدیل-ک#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"بازاریابی","item":"https://amirmotefaker.ir/en/news/ai-صنعت-خلاقیت-را-به-سیستم-ساختنی-تبدیل-ک"}]}]}4:T42c2,<p>در اجلاس CMO سازمان MMA <strong>۲۰۲۵</strong>، سخنران‌ها تأکید کردند که <a href="https://digiday.com/marketing/ai-turns-creative-into-a-repeatable-system/" target="_blank">AI بازتولید خلاقیت را به یک فرایند سازمانی و عملیاتی تبدیل کرده است</a>: محتواهای تبلیغاتی، متون بازاریابی و رسانه‌های اجتماعی توسط AI تولید، امتیازدهی و بهینه می‌شوند.</p>
+
+<p><strong>تحلیل:</strong> این روند نشان می‌دهد AI به بخشی از زیرساخت بازاریابی تبدیل شده؛ اما پرسش‌هایی درباره اصالت، اخلاق و کنترل خلاقیت واقعی مطرح است.</p>
+
+<p>معنای تیتر: &#8220;Creative Work Becomes Constructible&#8221;</p>
+
+<p>در گذشته، فرآیند خلاقیت در هنر، موسیقی، طراحی، تبلیغات و حتی نوآوری صنعتی، وابسته به <strong>الهام ذهنی انسان، تجربه شخصی، و شهود خلاقانه</strong> بود. اما حالا با ظهور مدل‌های مولد مانند ChatGPT، Midjourney، Sora و Suno AI، خلاقیت در حال <strong>ساختن شدن</strong> است:</p>
+
+<p>یعنی:</p>
+
+<ul>
+<li><strong>قابلیت تقسیم فرآیند خلاقانه به مراحل ریز</strong></li>
+
+<li><strong>تولید سریع، تغییرپذیر، و قابل کپی شدن</strong></li>
+
+<li><strong>ایجاد محتوای شخصی‌سازی‌شده در مقیاس</strong></li>
+</ul>
+<hr>
+<h3>خلاقیت چگونه سیستماتیک شد؟ (تکنولوژی‌های پشت‌پرده)</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>حوزه</th>
+<th>تکنولوژی AI</th>
+<th>فرآیند خلاقیت جدید</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>طراحی گرافیک</td>
+<td>Midjourney, DALL·E</td>
+<td>طراحی با دستورات متنی، خروجی در ثانیه</td>
+</tr>
+<tr>
+<td>ویدیو</td>
+<td>Runway, Sora</td>
+<td>ساخت فیلم از روی متن یا تصویر ثابت</td>
+</tr>
+<tr>
+<td>موسیقی</td>
+<td>Suno, Udio</td>
+<td>تولید آهنگ کامل با ترانه دلخواه</td>
+</tr>
+<tr>
+<td>نویسندگی</td>
+<td>ChatGPT, Claude</td>
+<td>نوشتن مقاله، داستان، سناریو با سبک خاص</td>
+</tr>
+<tr>
+<td>تبلیغات</td>
+<td>LLM + A/B Testing</td>
+<td>تولید ده‌ها نمونه تبلیغ و تست بازخورد</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>مثال‌های عملی از &#8220;ساختنی‌شدن&#8221; خلاقیت</h3>
+
+<h4>ویدیو تبلیغاتی برای یک کفش جدید:</h4>
+
+<p>در گذشته: تیمی از نویسندگان، کارگردان، فیلم‌بردار و تدوین‌گر هفته‌ها وقت می‌گذاشتند.<br>الان:</p>
+
+<ol>
+<li>سناریو با ChatGPT</li>
+
+<li>تصویرسازی با Midjourney</li>
+
+<li>ویدیو با Runway یا Sora</li>
+
+<li>موسیقی با Suno</li>
+
+<li>ویرایش و شخصی‌سازی با Descript</li>
+</ol>
+
+<p>⏱ <strong>زمان تولید: کمتر از ۲۴ ساعت</strong></p>
+<hr>
+<h4>ساخت یک موزیک رپ:</h4>
+
+<ul>
+<li>فقط کافیست بگویی: «یه آهنگ رپ غمگین درباره مهاجرت به زبان اسپانیایی با ریتم کلاسیک دهه ۹۰»</li>
+
+<li>Suno AI در چند ثانیه آهنگ کامل تولید می‌کند: متن، موسیقی، تنظیم، وکال.</li>
+</ul>
+<hr>
+<h4>نوشتن کتاب کودک:</h4>
+
+<ul>
+<li>با دستور: «کتابی کودکانه درباره دو ابر که دنبال خورشید می‌گردند»</li>
+
+<li>AI یک داستان می‌نویسد، تصویرسازی می‌کند، و فایل آماده چاپ تحویل می‌دهد.</li>
+</ul>
+
+<p>🎁 کسب‌و‌کارهایی با این روش هزاران کتاب خلق کرده‌اند (مثال: بازار آمازون کیندل پر از آن‌هاست).</p>
+<hr>
+<h3>تأثیرات گسترده بر صنعت خلاقیت</h3>
+
+<h4>🔄 تغییر نقش انسان:</h4>
+
+<ul>
+<li>از &#8220;سازنده از صفر&#8221; → به &#8220;ویرایشگر، تنظیم‌گر و انتخاب‌گر&#8221;</li>
+
+<li>مثل یک DJ که قطعات آماده را انتخاب، ترکیب و ریمیکس می‌کند.</li>
+</ul>
+
+<h4>📉 کاهش هزینه و زمان تولید:</h4>
+
+<ul>
+<li>یک استارتاپ می‌تواند در عرض چند روز، برندینگ کامل، محتوای بازاریابی، وب‌سایت و ویدیوی تبلیغاتی داشته باشد.</li>
+</ul>
+
+<h4>📈 ظهور اقتصاد خلاقیت انبوه:</h4>
+
+<ul>
+<li>«میکروخلاقیت‌ها» در مقیاس بالا</li>
+
+<li>هزاران تولیدکننده مستقل با ابزارهای AI وارد بازار شدند (یوتیوبر، ریلزساز، نویسنده، طراح…)</li>
+</ul>
+<hr>
+<h3>چالش‌ها و پیامدهای منفی</h3>
+
+<h4>⚠️ یکنواختی و کلیشه‌گرایی:</h4>
+
+<p>مدل‌های AI به دلیل یادگیری از داده‌های گذشته، خروجی‌هایی مشابه هم تولید می‌کنند (مگر کاربر حرفه‌ای باشد).</p>
+
+<h4>⚠️ بحران هویت خلاق:</h4>
+
+<p>افراد حس می‌کنند نقش خلاقانه‌ی آن‌ها کم‌رنگ شده. حتی در طراحی یا نویسندگی، خروجی AI گاهی از انسان قابل‌قبول‌تر است.</p>
+
+<h4>⚠️ مالکیت اثر:</h4>
+
+<p>چه کسی صاحب اثر ساخته‌شده توسط AI است؟ طراح؟ مدل AI؟ شرکت سازنده مدل؟ این سؤال هنوز بی‌پاسخ مانده.</p>
+<hr>
+<h3>نگاه آینده: «سیستم عامل خلاقیت»</h3>
+
+<p>در آینده‌ی نزدیک، ما با <strong>پلتفرم‌هایی روبرو خواهیم شد که شبیه به &#8220;Creative Operating System&#8221; هستند.</strong></p>
+
+<p>📌 یعنی چه؟</p>
+
+<ul>
+<li>شما ایده‌ را می‌دهید، سیستم به‌صورت ماژولار:
+<ul>
+<li>متن → عکس → ویدیو → صدا → پست شبکه اجتماعی<br>را می‌سازد، پیشنهاد می‌دهد و آپلود می‌کند.</li>
+</ul>
+</li>
+</ul>
+
+<p>📌 مثال:<br>یک فریلنسر طراح گرافیک، به‌جای فتوشاپ‌زدن، یک داشبورد هوشمند دارد:</p>
+
+<ul>
+<li>از سفارش مشتری، ده‌ها طرح مختلف با سبک‌های متفاوت پیشنهاد می‌شود.</li>
+
+<li>خودش فقط انتخاب و تنظیم می‌کند.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی تحلیلی</h3>
+
+<blockquote>
+<p><strong>خلاقیت دیگر صرفاً &#8220;خلق از هیچ&#8221; نیست، بلکه &#8220;ترکیب اجزای از پیش ساخته‌شده به شکل‌های جدید&#8221; است.</strong></p>
+</blockquote>
+
+<p>هوش مصنوعی صنعت خلاق را به یک <strong>کارخانه ساختنی و بازچینی خلاقیت</strong> تبدیل کرده است؛ جایی که زمان، مهارت، و سرمایه کمتر، اما خروجی بیشتر و قابل تست‌تر است. این یک انقلاب در دموکراتیزه‌کردن خلاقیت است—اما با چالش‌هایی در کیفیت، هویت و اخلاق.</p>
+
+<h3>مولفه‌های اصلی صنعت خلاقیت</h3>
+
+<h4>1. <strong>هنرهای تجسمی (Visual Arts)</strong></h4>
+
+<p>شامل تمام اشکال هنرهایی که با چشم قابل درک هستند.</p>
+
+<p>🔹 زیرشاخه‌ها:</p>
+
+<ul>
+<li>نقاشی</li>
+
+<li>طراحی گرافیک</li>
+
+<li>عکاسی هنری</li>
+
+<li>تصویرسازی (Illustration)</li>
+
+<li>مجسمه‌سازی</li>
+
+<li>هنرهای رسانه‌ای (Media Art)</li>
+</ul>
+
+<p>📌 <strong>مثال عملی:</strong><br>یک تصویرگر کتاب کودک که با استفاده از تبلت دیجیتال و Midjourney، تصاویری برای کتاب خلق می‌کند.</p>
+<hr>
+<h4>2. <strong>طراحی (Design)</strong></h4>
+
+<p>ترکیب زیبایی‌شناسی و عملکرد در حل مسائل یا ساخت محصولات.</p>
+
+<p>🔹 زیرشاخه‌ها:</p>
+
+<ul>
+<li>طراحی صنعتی (مثلاً طراحی خودرو، مبلمان)</li>
+
+<li>طراحی گرافیکی و برندینگ</li>
+
+<li>طراحی مد و لباس</li>
+
+<li>طراحی محصول دیجیتال (UX/UI Design)</li>
+</ul>
+
+<p>📌 <strong>مثال عملی:</strong><br>یک طراح UX که برای یک اپلیکیشن سلامت، مسیر کاربر را با کمک ابزارهای AI طراحی و تست می‌کند.</p>
+<hr>
+<h4>3. <strong>تبلیغات و بازاریابی خلاقانه (Creative Advertising &amp; Marketing)</strong></h4>
+
+<p>تولید محتوای خلاقانه برای معرفی برند، کالا یا خدمات به بازار.</p>
+
+<p>🔹 فعالیت‌ها:</p>
+
+<ul>
+<li>کمپین تبلیغاتی</li>
+
+<li>تولید محتوای بصری و ویدیویی</li>
+
+<li>کپی‌رایتینگ</li>
+
+<li>استراتژی برند</li>
+</ul>
+
+<p>📌 <strong>مثال عملی:</strong><br>یک شرکت نوپا با کمک هوش مصنوعی، ۵۰ نسخه مختلف تبلیغ را برای شبکه‌های اجتماعی تولید و تست می‌کند.</p>
+<hr>
+<h4>4. <strong>فیلم، سینما و ویدیو (Film, Cinema &amp; Video Production)</strong></h4>
+
+<p>خلق داستان‌های بصری برای سرگرمی، آموزش یا اطلاع‌رسانی.</p>
+
+<p>🔹 عناصر:</p>
+
+<ul>
+<li>فیلم بلند و کوتاه</li>
+
+<li>مستند</li>
+
+<li>سریال</li>
+
+<li>تولید ویدیوهای تبلیغاتی، آموزشی و موشن‌گرافیک</li>
+</ul>
+
+<p>📌 <strong>مثال عملی:</strong><br>استفاده از Runway یا Sora برای ساخت تیزر تبلیغاتی با استفاده از متن به ویدیو بدون فیلم‌برداری فیزیکی.</p>
+<hr>
+<h4>5. <strong>موسیقی و صدا (Music &amp; Sound Arts)</strong></h4>
+
+<p>تولید آثار صوتی برای سرگرمی، فرهنگ، تبلیغات یا فضاهای خاص.</p>
+
+<p>🔹 اجزا:</p>
+
+<ul>
+<li>آهنگسازی و ترانه‌سرایی</li>
+
+<li>ضبط و تنظیم موسیقی</li>
+
+<li>تولید پادکست</li>
+
+<li>موسیقی متن بازی‌ها و فیلم‌ها</li>
+</ul>
+
+<p>📌 <strong>مثال عملی:</strong><br>با ابزارهایی مثل Suno یا Udio، می‌توان موسیقی با سبک دلخواه و حتی با صدای خاص تولید کرد.</p>
+<hr>
+<h4>6. <strong>ادبیات و محتوای نوشتاری (Literature &amp; Written Content)</strong></h4>
+
+<p>خلق آثار متنی برای روایت داستان، انتقال احساس، آموزش یا تبلیغ.</p>
+
+<p>🔹 انواع محتوا:</p>
+
+<ul>
+<li>رمان و داستان کوتاه</li>
+
+<li>شعر</li>
+
+<li>نمایشنامه و فیلمنامه</li>
+
+<li>مقاله، کپی‌رایت، بلاگ</li>
+
+<li>کتاب کودک</li>
+</ul>
+
+<p>📌 <strong>مثال عملی:</strong><br>یک نویسنده مستقل با ChatGPT، داستانی خلق می‌کند و سپس با ابزارهای تصویرسازی AI آن را به کتاب تصویری تبدیل می‌کند.</p>
+<hr>
+<h4>7. <strong>بازی‌های ویدیویی و تعاملی (Games &amp; Interactive Media)</strong></h4>
+
+<p>ترکیب طراحی، داستان، موسیقی، صدا و فناوری برای تولید تجربه‌های تعاملی.</p>
+
+<p>🔹 شامل:</p>
+
+<ul>
+<li>بازی‌های موبایل، کامپیوتر، کنسول</li>
+
+<li>بازی‌های آموزشی</li>
+
+<li>تجربه‌های تعاملی در واقعیت مجازی (VR)</li>
+</ul>
+
+<p>📌 <strong>مثال عملی:</strong><br>استفاده از مدل‌های AI برای تولید اتوماتیک دیالوگ‌های شخصیت‌های بازی یا ساخت محیط‌های دینامیک با AI.</p>
+<hr>
+<h4>8. <strong>واقعیت مجازی و افزوده (XR: VR / AR / MR)</strong></h4>
+
+<p>ترکیب عناصر خلاقانه با فناوری برای خلق فضاهای مجازی یا ترکیبی با دنیای واقعی.</p>
+
+<p>🔹 کاربردها:</p>
+
+<ul>
+<li>تجربه‌های آموزشی یا درمانی</li>
+
+<li>اجرای زنده مجازی</li>
+
+<li>بازاریابی تجربی (Experiential Marketing)</li>
+</ul>
+
+<p>📌 <strong>مثال عملی:</strong><br>طراحی یک شو فشن مجازی در دنیای متاورس با لباس‌هایی که فقط به‌صورت دیجیتال وجود دارند.</p>
+<hr>
+<h4>9. <strong>مد و فشن (Fashion Design)</strong></h4>
+
+<p>ترکیب هنر، طراحی و فرهنگ برای خلق لباس و استایل.</p>
+
+<p>🔹 زیرشاخه‌ها:</p>
+
+<ul>
+<li>طراحی لباس</li>
+
+<li>طراحی کفش و اکسسوری</li>
+
+<li>مد دیجیتال (Digital Fashion)</li>
+
+<li>فشن در متاورس</li>
+</ul>
+
+<p>📌 <strong>مثال عملی:</strong><br>برندهایی مثل The Fabricant لباس‌های کاملاً دیجیتال تولید می‌کنند که فقط در فضای مجازی قابل پوشیدن‌اند.</p>
+<hr>
+<h4>10. <strong>معماری و طراحی داخلی (Architecture &amp; Interior Design)</strong></h4>
+
+<p>خلق فضاهای کاربردی و زیبا برای زندگی، کار و تعامل.</p>
+
+<p>🔹 فعالیت‌ها:</p>
+
+<ul>
+<li>طراحی پلان</li>
+
+<li>مدل‌سازی 3D</li>
+
+<li>رندرینگ خلاقانه</li>
+
+<li>معماری مفهومی</li>
+</ul>
+
+<p>📌 <strong>مثال عملی:</strong><br>استفاده از AI برای شبیه‌سازی نور و متریال در طراحی ساختمان و تولید اتوماتیک نماها.</p>
+<hr>
+<h4>11. <strong>نمایش و اجراهای زنده (Performing Arts)</strong></h4>
+
+<p>شامل هنرهایی که در لحظه و در تعامل با مخاطب اجرا می‌شوند.</p>
+
+<p>🔹 شامل:</p>
+
+<ul>
+<li>تئاتر</li>
+
+<li>رقص</li>
+
+<li>موسیقی زنده</li>
+
+<li>اجراهای دیجیتال و واقعیت مجازی</li>
+</ul>
+
+<p>📌 <strong>مثال عملی:</strong><br>اجرای کنسرت‌های مجازی با خواننده‌های AI (مثل Hatsune Miku در ژاپن).</p>
+<hr>
+<h4>12. <strong>صنایع دستی و هنرهای بومی (Crafts &amp; Cultural Heritage)</strong></h4>
+
+<p>ترکیب هنر و سنت در خلق اشیای دست‌ساز با ارزش فرهنگی یا تزئینی.</p>
+
+<p>🔹 مثال‌ها:</p>
+
+<ul>
+<li>قالی‌بافی، سفالگری، منبت‌کاری</li>
+
+<li>ترکیب صنایع دستی با طراحی مدرن یا چاپ 3D</li>
+</ul>
+
+<p>📌 <strong>مثال عملی:</strong><br>طراحی الگوهای فرش ایرانی با کمک الگوریتم‌های ژنراتیو برای تولید نسخه‌های مدرن.</p>
+<hr>
+<h4>13. <strong>تولید محتوای دیجیتال (Digital Content Creation)</strong></h4>
+
+<p>شامل کلیه اشکال محتوای آنلاین برای شبکه‌های اجتماعی، وب‌سایت‌ها و پلتفرم‌های پخش.</p>
+
+<p>🔹 محتواها:</p>
+
+<ul>
+<li>پادکست، ریلز، استوری، یوتیوب، بلاگ</li>
+
+<li>NFTهای هنری، آواتارهای دیجیتال</li>
+</ul>
+
+<p>📌 <strong>مثال عملی:</strong><br>یک محتوای ۳۰ ثانیه‌ای ریلز از تولید تا انتشار، با ابزارهای AI بدون نیاز به فیلم‌برداری یا تدوینگر ساخته می‌شود.</p>
+<hr>
+<h3>جمع‌بندی مولفه‌ها</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>دسته</th>
+<th>مثال‌های ملموس</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>هنرهای بصری</td>
+<td>نقاشی دیجیتال، تصویرسازی کودک</td>
+</tr>
+<tr>
+<td>صدا و موسیقی</td>
+<td>آهنگ‌سازی AI، پادکست‌سازی</td>
+</tr>
+<tr>
+<td>ویدیو و فیلم</td>
+<td>تولید تیزر، فیلم کوتاه AI</td>
+</tr>
+<tr>
+<td>بازی و تجربه تعاملی</td>
+<td>بازی موبایل، متاورس</td>
+</tr>
+<tr>
+<td>محتوا و ادبیات</td>
+<td>نوشتن مقاله، سناریونویسی</td>
+</tr>
+<tr>
+<td>طراحی و مد</td>
+<td>طراحی محصول، طراحی لباس دیجیتال</td>
+</tr>
+<tr>
+<td>اجرا و نمایش</td>
+<td>تئاتر مجازی، کنسرت AI</td>
+</tr>
+<tr>
+<td>صنایع سنتی</td>
+<td>فرش هوشمند، صنایع دستی مدرن</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"بازاریابی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-07T14:32:32.000Z","children":"August 7, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["7"," ","min read"]}],[["$","span","بازاریابی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"بازاریابی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"AI صنعت خلاقیت را به سیستم ساختنی تبدیل کرده است"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"در اجلاس CMO سازمان MMA، سخنران‌ها تأکید کردند که AI بازتولید خلاقیت را به یک فرایند سازمانی و عملیاتی تبدیل کرده است: محتواهای تبلیغاتی، متون بازاریابی و رسانه‌های اجتماعی توسط AI تولید، امتیازدهی و بهینه می‌شوند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2c:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2d:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","creative-industry",{"children":["$","bdi",null,{"children":["#","Creative Industry"]}]}],["$","span","merketing",{"children":["$","bdi",null,{"children":["#","Merketing"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-11271",{"href":"/en/news/۵۶-درصد-از-کارمندان-میگویند-ai-حجم-کار-ر","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-29T19:43:00.000Z","children":"November 29, 2025"}],["$","h3",null,{"children":"۵۶ درصد از کارمندان می‌گویند AI حجم کار را افزایش می‌دهد"}],["$","p",null,{"children":"این یک هشدار مهم است نسبت به خوش‌بینی صرف نسبت به «افزایش بهره‌وری با AI». وقتی سازمان‌ها بدون آمادگی کافی AI را پیاده می‌کنند، ممکن است نتیجه معکوس شود/"}]]}],["$","$L3","legacy-9236",{"href":"/en/news/تأثیر-ai-بر-صنعت-تبلیغات-و-بازاریابی-جست","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-06T09:22:04.000Z","children":"October 6, 2025"}],["$","h3",null,{"children":"تأثیر AI بر صنعت تبلیغات و بازاریابی جستجو"}],["$","p",null,{"children":"اگر کاربران به جای جستجوی متنی، از AI بپرسند و پاسخ دریافت کنند، ترافیک سایت‌ها کاهش می‌یابد و استراتژی سئو قدیمی بی‌اثر می‌شود."}]]}],["$","$L3","legacy-1037",{"href":"/en/news/بهرهبرداری-شرکت-clorox-hidden-valley-ranch-از-chatgpt-برای-نوآور","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-07-05T11:19:43.000Z","children":"July 5, 2025"}],["$","h3",null,{"children":"بهره‌برداری شرکت Clorox (Hidden Valley Ranch) از ChatGPT برای نوآوری بازاریابی"}],["$","p",null,{"children":"شرکت Clorox، مالک برند محبوب Hidden Valley Ranch، با هدف افزایش خلاقیت در بازاریابی و R&#038;D، از سال ۲۰۲۱ بودجه‌ای بالغ بر ۵۸۰ میلیون دلار برای دیجیتال‌تر شدن اختصاص داده است."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/سرمایهگذاری-گوگل-۱-میلیارد-برای-آمو","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"سرمایه‌گذاری گوگل $۱ میلیارد برای آموزش AI در دانشگاه‌ها"}]]}],["$","$L3",null,{"href":"/en/news/meta-تیم-ai-رویایی-را-برای-توسعه-xr-تشکیل-داد","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"Meta تیم AI رویایی را برای توسعه XR تشکیل داد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"AI صنعت خلاقیت را به سیستم ساختنی تبدیل کرده است | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"در اجلاس CMO سازمان MMA، سخنران‌ها تأکید کردند که AI بازتولید خلاقیت را به یک فرایند سازمانی و عملیاتی تبدیل کرده است: محتواهای تبلیغاتی، متون بازاریابی و رسانه‌های اجتماعی توسط AI تولید، امتیازدهی و بهینه می‌شوند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/ai-%D8%B5%D9%86%D8%B9%D8%AA-%D8%AE%D9%84%D8%A7%D9%82%DB%8C%D8%AA-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%B3%D8%A7%D8%AE%D8%AA%D9%86%DB%8C-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%DA%A9/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/ai-%D8%B5%D9%86%D8%B9%D8%AA-%D8%AE%D9%84%D8%A7%D9%82%DB%8C%D8%AA-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%B3%D8%A7%D8%AE%D8%AA%D9%86%DB%8C-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%DA%A9/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/ai-%D8%B5%D9%86%D8%B9%D8%AA-%D8%AE%D9%84%D8%A7%D9%82%DB%8C%D8%AA-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%B3%D8%A7%D8%AE%D8%AA%D9%86%DB%8C-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%DA%A9/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/ai-%D8%B5%D9%86%D8%B9%D8%AA-%D8%AE%D9%84%D8%A7%D9%82%DB%8C%D8%AA-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%B3%D8%A7%D8%AE%D8%AA%D9%86%DB%8C-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%DA%A9/"}],["$","meta","16",{"property":"og:title","content":"AI صنعت خلاقیت را به سیستم ساختنی تبدیل کرده است"}],["$","meta","17",{"property":"og:description","content":"در اجلاس CMO سازمان MMA، سخنران‌ها تأکید کردند که AI بازتولید خلاقیت را به یک فرایند سازمانی و عملیاتی تبدیل کرده است: محتواهای تبلیغاتی، متون بازاریابی و رسانه‌های اجتماعی توسط AI تولید، امتیازدهی و بهینه می‌شوند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/ai-%D8%B5%D9%86%D8%B9%D8%AA-%D8%AE%D9%84%D8%A7%D9%82%DB%8C%D8%AA-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%B3%D8%A7%D8%AE%D8%AA%D9%86%DB%8C-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%DA%A9/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}]}],"$L2b"]}]
+f:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+15:true
+2e:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1c:["$","meta","24",{"property":"og:image:alt","content":"AI صنعت خلاقیت را به سیستم ساختنی تبدیل کرده است"}]
+1d:["$","meta","25",{"property":"og:type","content":"article"}]
+1e:["$","meta","26",{"property":"article:published_time","content":"2025-08-07T14:32:32.000Z"}]
+1f:["$","meta","27",{"property":"article:modified_time","content":"2025-08-07T14:37:09.000Z"}]
+20:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+21:["$","meta","29",{"name":"twitter:title","content":"AI صنعت خلاقیت را به سیستم ساختنی تبدیل کرده است"}]
+22:["$","meta","30",{"name":"twitter:description","content":"در اجلاس CMO سازمان MMA، سخنران‌ها تأکید کردند که AI بازتولید خلاقیت را به یک فرایند سازمانی و عملیاتی تبدیل کرده است: محتواهای تبلیغاتی، متون بازاریابی و رسانه‌های اجتماعی توسط AI تولید، امتیازدهی و بهینه می‌شوند."}]
+23:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+24:["$","meta","32",{"name":"twitter:image:alt","content":"AI صنعت خلاقیت را به سیستم ساختنی تبدیل کرده است"}]
+25:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+26:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+27:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+28:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+29:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2a:["$","$L2e","38",{}]
+2b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

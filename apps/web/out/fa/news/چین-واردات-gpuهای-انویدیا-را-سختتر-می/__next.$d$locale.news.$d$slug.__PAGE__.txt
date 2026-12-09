@@ -1,0 +1,220 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6a6,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/چین-واردات-gpuهای-انویدیا-را-سختتر-می#article","headline":"چین واردات GPUهای انویدیا را سخت‌تر می‌کند","description":"چین در بنادر کلیدی کنترل واردات تراشه‌های AI انویدیا را تشدید کرده است، به‌ویژه مدل‌هایی مانند H20 و RTX Pro 6000D.","inLanguage":"fa-IR","datePublished":"2025-10-16T09:30:38.000Z","dateModified":"2025-10-16T09:31:21.000Z","articleSection":"تراشه","keywords":"A100, AI, Biren, Blackwell, Cambricon, China, GPU, H100, Huawei, NPU, Nvidia, TSMC, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/چین-واردات-gpuهای-انویدیا-را-سختتر-می"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/چین-واردات-gpuهای-انویدیا-را-سختتر-می#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تراشه","item":"https://amirmotefaker.ir/fa/news/چین-واردات-gpuهای-انویدیا-را-سختتر-می"}]}]}4:T2dfa,<p>چین در بنادر کلیدی کنترل <a href="https://www.ft.com/content/8d5387f2-62b0-4830-b0e4-00ba0622a7c8" target="_blank">واردات تراشه‌های AI انویدیا</a> را تشدید کرده است، به‌ویژه مدل‌هایی مانند H20 و RTX Pro 6000D.<br>پکن دستور داده است که تمام محموله‌های تراشه پیشرفته تحت بررسی دقیق گمرکی قرار گیرند تا ورود آن‌ها کنترل شود.</p>
+
+<p><strong>تحلیل:</strong></p>
+
+<ul>
+<li>این سیاست بخشی از استراتژی بزرگ‌تر چین برای کاهش وابستگی فناورانه به آمریکا و تقویت بومی‌سازی تراشه است.</li>
+
+<li>شرکت‌های چینی و آسیایی که به GPUهای خارجی وابسته‌اند ممکن است با اختلال تأمین مواجه شوند یا هزینه‌های واردات بالا رود.</li>
+
+<li>به‌علاوه، این فشار وارداتی ممکن است شرکت‌های چینی را به سمت توسعه سریع‌تر GPU و NPU داخلی سوق دهد.</li>
+
+<li>تأثیر کوتاه‌مدت آن ممکن است افزایش قیمت GPU در بازار چین، افزایش قاچاق و فشار بر زنجیره تأمین جهانی باشد.</li>
+</ul>
+
+<p>تصمیم اخیر پکن برای <strong>افزایش کنترل بر واردات GPUهای انویدیا</strong>، به‌ویژه مدل‌های مخصوص بازار چین مانند <strong>H20</strong> و <strong>RTX Pro 6000D</strong>، نشان‌دهنده ورود چین به <strong>فاز جدیدی از سیاست صنعتی و امنیت فناورانه</strong> است.<br>این اقدام دیگر فقط پاسخ به تحریم‌های آمریکا نیست؛ بلکه نشانه‌ای از تغییر راهبرد به سمت <strong>کنترل دوطرفه جریان فناوری</strong> است — هم در صادرات، هم در واردات.</p>
+<hr>
+<h2>🔸 ۱. زمینه و دلایل اصلی تصمیم</h2>
+
+<p>در دو سال اخیر، ایالات متحده صادرات GPUهای پرقدرت (مانند A100، H100، و Blackwell) را به چین محدود کرد.<br>انویدیا برای دور زدن این محدودیت‌ها نسخه‌های “ضعیف‌تر” مخصوص بازار چین ساخت (مثل <strong>H20، L20، RTX 6000D</strong>) تا از نظر فنی از سقف قدرت ترانزیت مجاز عبور نکنند.</p>
+
+<p>اما اکنون چین می‌خواهد <strong>جریان واردات همین نسخه‌های تعدیل‌شده را نیز کنترل کند.</strong></p>
+
+<p>🎯 اهداف احتمالی پکن:</p>
+
+<ol>
+<li>جلوگیری از <strong>انباشت بیش از حد GPUهای خارجی</strong> در صنایع حساس (مانند دفاع، داده‌های دولتی و مدل‌های زبانی بزرگ).</li>
+
+<li><strong>فشار بر شرکت‌های داخلی</strong> برای استفاده از تراشه‌های بومی مانند <strong>Biren، Huawei Ascend و Moore Threads.</strong></li>
+
+<li><strong>مدیریت ارزی و کاهش خروج دلار از کشور.</strong></li>
+
+<li>افزایش <strong>قابلیت ردیابی و نظارت بر زنجیره تأمین AI.</strong></li>
+</ol>
+<hr>
+<h2>🔸 ۲. پیامد کوتاه‌مدت</h2>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>حوزه</th>
+<th>اثر مستقیم</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>بازار GPU چین</strong></td>
+<td>افزایش قیمت و کاهش موجودی کارت‌های AI حتی در مدل‌های ضعیف‌تر (H20، RTX 6000D).</td>
+</tr>
+<tr>
+<td><strong>صنعت استارتاپ‌های AI چینی</strong></td>
+<td>اختلال در توسعه مدل‌های جدید، مخصوصاً برای شرکت‌هایی که هنوز به GPUهای انویدیا وابسته‌اند.</td>
+</tr>
+<tr>
+<td><strong>بازار خاکستری (Gray Market)</strong></td>
+<td>رشد قاچاق GPU از هنگ‌کنگ، ویتنام و سنگاپور به چین.</td>
+</tr>
+<tr>
+<td><strong>زنجیره جهانی تأمین</strong></td>
+<td>افزایش تقاضای ناگهانی از سوی شرکت‌های آسیایی برای پیش‌خرید GPU قبل از اعمال کنترل سخت‌گیرانه.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>💬 نکته کلیدی:<br>در هفته‌های اول پس از اعمال این سیاست، احتمال جهش ۱۰ تا ۲۰ درصدی در قیمت GPUهای سری انویدیا در چین وجود دارد.</p>
+<hr>
+<h2>🔸 ۳. اثرات بلندمدت بر صنعت نیمه‌رسانا</h2>
+
+<p>این سیاست به‌طور مستقیم برنامه‌های چین برای <strong>خودکفایی تراشه (Chip Self-Reliance)</strong> را شتاب می‌دهد.</p>
+
+<p>سه مسیر پیشرفت محتمل:</p>
+
+<ol>
+<li><strong>توسعه GPUهای داخلی</strong> توسط شرکت‌هایی مثل <em>Huawei Ascend 910B</em> و <em>Biren BR104</em>.</li>
+
+<li><strong>سرمایه‌گذاری در شتاب‌دهنده‌های جایگزین</strong> مانند <em>NPUها</em> و <em>ASICهای خاص AI inference</em>.</li>
+
+<li><strong>تشویق اکوسیستم نرم‌افزاری سازگار با GPUهای بومی</strong> (مثلاً Kunlun، Cambricon، یا ROCm-های چینی).</li>
+</ol>
+
+<p>📈 در نتیجه، تا سال ۲۰۲۷ ممکن است <strong>بیش از ۴۵٪ از ظرفیت محاسبات AI در چین بر پایه سخت‌افزار بومی باشد</strong> — رقمی که امروز کمتر از ۲۰٪ است.</p>
+<hr>
+<h2>🔸 ۴. بُعد ژئوپلیتیکی و رقابت با آمریکا</h2>
+
+<p>ایالات متحده سعی کرده بود با تحریم صادرات GPU به چین، <strong>برتری محاسباتی غرب در مدل‌های بزرگ AI</strong> را حفظ کند.<br>اکنون پکن با <strong>کنترل واردات</strong> در واقع پیام می‌دهد که نمی‌خواهد حتی به نسخه‌های “ضعیف‌شده” آمریکایی وابسته بماند.</p>
+
+<p>این یک <strong>چرخش استراتژیک از واکنش به کنش</strong> است:</p>
+
+<blockquote>
+<p>چین دیگر فقط قربانی محدودیت‌های غرب نیست؛ خودش هم به تنظیم‌کننده دسترسی فناوری تبدیل می‌شود.</p>
+</blockquote>
+
+<p>نتیجه این روند احتمالاً:</p>
+
+<ul>
+<li>کاهش تعامل فناوری بین دو بلوک شرق و غرب؛</li>
+
+<li>ایجاد دو اکوسیستم AI مجزا: <strong>&#8220;AI غربی مبتنی بر NVIDIA&#8221;</strong> و <strong>&#8220;AI چینی مبتنی بر Huawei/Biren&#8221;</strong>.</li>
+</ul>
+<hr>
+<h2>🔸 ۵. پیامد برای بازار جهانی</h2>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>بخش</th>
+<th>پیامد احتمالی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>NVIDIA</strong></td>
+<td>کاهش فروش در بازار چین (که پیش‌تر ۲۰٪ درآمد دیتاسنتر را تشکیل می‌داد)؛ احتمال تمرکز بیشتر بر هند و خاورمیانه.</td>
+</tr>
+<tr>
+<td><strong>تولیدکنندگان GPU آسیایی (مانند TSMC)</strong></td>
+<td>افزایش فشار از سوی دولت چین برای بومی‌سازی تولید در خاک کشور.</td>
+</tr>
+<tr>
+<td><strong>بازار جهانی تراشه</strong></td>
+<td>احتمال افزایش شکاف قیمتی بین GPUهای مخصوص چین و بقیه جهان.</td>
+</tr>
+<tr>
+<td><strong>سیاست‌گذاران غربی</strong></td>
+<td>ممکن است به محدودیت‌های متقابل (export control tightening) واکنش نشان دهند.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h2>🔹 جمع‌بندی تحلیلی</h2>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>بُعد</th>
+<th>نتیجه کلیدی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>اقتصادی</strong></td>
+<td>محدودیت واردات احتمالاً قیمت GPU را بالا برده و رشد استارتاپ‌های کوچک AI را کند می‌کند.</td>
+</tr>
+<tr>
+<td><strong>استراتژیک</strong></td>
+<td>گامی آگاهانه برای تسریع استقلال تراشه‌ای چین و کاهش نفوذ انویدیا.</td>
+</tr>
+<tr>
+<td><strong>ژئوپلیتیکی</strong></td>
+<td>نشانه‌ای از شکاف فزاینده بین زنجیره‌های تأمین فناوری آمریکا و چین.</td>
+</tr>
+<tr>
+<td><strong>فناورانه</strong></td>
+<td>فرصتی طلایی برای بازیگران داخلی (Biren، Huawei، Cambricon) برای تسلط بر بازار داخلی AI.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تراشه"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-16T09:30:38.000Z","children":"۲۴ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","تراشه",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تراشه"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}],["$","span","واردات",{"className":"NewsExperience-module__WTt2zq__catChip","children":"واردات"}]]]}],["$","h1",null,{"children":"چین واردات GPUهای انویدیا را سخت‌تر می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"چین در بنادر کلیدی کنترل واردات تراشه‌های AI انویدیا را تشدید کرده است، به‌ویژه مدل‌هایی مانند H20 و RTX Pro 6000D."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+26:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+27:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","a100",{"children":["$","bdi",null,{"children":["#","A100"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","biren",{"children":["$","bdi",null,{"children":["#","Biren"]}]}],["$","span","blackwell",{"children":["$","bdi",null,{"children":["#","Blackwell"]}]}],["$","span","cambricon",{"children":["$","bdi",null,{"children":["#","Cambricon"]}]}],["$","span","china",{"children":["$","bdi",null,{"children":["#","China"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","h100",{"children":["$","bdi",null,{"children":["#","H100"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10442",{"href":"/fa/news/مدیرعامل-nvidia-درباره-رقابت-هوش-مصنوعی-چی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-06T08:52:50.000Z","children":"۱۵ آبان ۱۴۰۴"}],["$","h3",null,{"children":"مدیرعامل NVIDIA درباره رقابت هوش مصنوعی: «چین برنده خواهد شد»"}],["$","p",null,{"children":"وی اشاره کرده است که اختلاف بین آمریکا و چین دیگر در سطح ثانیه نیست، بلکه به “نانوثانیه” رسیده است."}]]}],["$","$L3","legacy-9400",{"href":"/fa/news/چین-کنترل-واردات-چیپهای-ai-انویدیا-را-ت","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-10T16:58:29.000Z","children":"۱۸ مهر ۱۴۰۴"}],["$","h3",null,{"children":"چین کنترل واردات چیپ‌های AI انویدیا را تشدید می‌کند"}],["$","p",null,{"children":"سخت‌تر شدن کنترل واردات تراشه‌های NVIDIA توسط دولت چین نشان می‌دهد که پکن در حال تغییر موضع از مصرف‌کننده به کنترل‌کننده فناوری حیاتی در زنجیره جهانی AI است."}]]}],["$","$L3","legacy-12164",{"href":"/fa/news/آیا-nvidia-هوش-مصنوعی-نظامی-چین-را-تقویت-می","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-21T10:40:43.000Z","children":"۳۰ آذر ۱۴۰۴"}],["$","h3",null,{"children":"آیا Nvidia هوش مصنوعی نظامی چین را تقویت می‌کند؟"}],["$","p",null,{"children":"تنش‌های AI جهانی را افزایش می‌دهد، ممکن است ۲۰٪ سیاست‌های صادراتی را تغییر دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/epc-تراشه-تبدیل-قدرت-برای-معماری-۸۰۰-ولت-dc-د","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"EPC تراشه تبدیل قدرت برای معماری ۸۰۰ ولت DC در مراکز داده AI می‌سازد"}]]}],["$","$L3",null,{"href":"/fa/news/همکاری-۴۰-میلیارد-دلاری-برای-تسخیر-زیر","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"همکاری ۴۰ میلیارد دلاری برای تسخیر زیرساخت‌های AI"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"چین واردات GPUهای انویدیا را سخت‌تر می‌کند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"چین در بنادر کلیدی کنترل واردات تراشه‌های AI انویدیا را تشدید کرده است، به‌ویژه مدل‌هایی مانند H20 و RTX Pro 6000D."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%DA%86%DB%8C%D9%86-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-gpu%D9%87%D8%A7%DB%8C-%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%D8%B1%D8%A7-%D8%B3%D8%AE%D8%AA%D8%AA%D8%B1-%D9%85%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%DA%86%DB%8C%D9%86-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-gpu%D9%87%D8%A7%DB%8C-%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%D8%B1%D8%A7-%D8%B3%D8%AE%D8%AA%D8%AA%D8%B1-%D9%85%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%DA%86%DB%8C%D9%86-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-gpu%D9%87%D8%A7%DB%8C-%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%D8%B1%D8%A7-%D8%B3%D8%AE%D8%AA%D8%AA%D8%B1-%D9%85%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%DA%86%DB%8C%D9%86-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-gpu%D9%87%D8%A7%DB%8C-%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%D8%B1%D8%A7-%D8%B3%D8%AE%D8%AA%D8%AA%D8%B1-%D9%85%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"چین واردات GPUهای انویدیا را سخت‌تر می‌کند"}],["$","meta","17",{"property":"og:description","content":"چین در بنادر کلیدی کنترل واردات تراشه‌های AI انویدیا را تشدید کرده است، به‌ویژه مدل‌هایی مانند H20 و RTX Pro 6000D."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%DA%86%DB%8C%D9%86-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-gpu%D9%87%D8%A7%DB%8C-%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%D8%B1%D8%A7-%D8%B3%D8%AE%D8%AA%D8%AA%D8%B1-%D9%85%DB%8C/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"چین واردات GPUهای انویدیا را سخت‌تر می‌کند"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-10-16T09:30:38.000Z"}],["$","meta","27",{"property":"article:modified_time","content":"2025-10-16T09:31:21.000Z"}],["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24"]}]}]}],"$L25"]}]
+f:["$","$1","c",{"children":[null,["$","$L26",null,{"parallelRouterKey":"children","template":["$","$L27",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L26",null,{"parallelRouterKey":"children","template":["$","$L27",null,{}]}]]}]
+15:true
+28:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","29",{"name":"twitter:title","content":"چین واردات GPUهای انویدیا را سخت‌تر می‌کند"}]
+1c:["$","meta","30",{"name":"twitter:description","content":"چین در بنادر کلیدی کنترل واردات تراشه‌های AI انویدیا را تشدید کرده است، به‌ویژه مدل‌هایی مانند H20 و RTX Pro 6000D."}]
+1d:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1e:["$","meta","32",{"name":"twitter:image:alt","content":"چین واردات GPUهای انویدیا را سخت‌تر می‌کند"}]
+1f:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+20:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+21:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+22:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+23:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+24:["$","$L28","38",{}]
+25:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

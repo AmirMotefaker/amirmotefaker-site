@@ -1,0 +1,172 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6b1,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/رونمایی-ibm-از-تراشهها-و-سرورهای-power11-برای#article","headline":"رونمایی IBM از تراشه‌ها و سرورهای Power11 برای پیاده‌سازی AI سازمانی","description":"شرکت IBM از رونمایی Power11 و سرورهای جدید خود برای تسهیل ورود هوش مصنوعی استقراری (AI Inference) در سازمان‌ها خبر داد.","inLanguage":"en-US","datePublished":"2025-07-08T18:24:27.000Z","dateModified":"2025-07-08T18:44:10.000Z","articleSection":"هوش مصنوعی","keywords":"AI, AMD, AWS, IBM, Intel, Nvidia, Power11, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/رونمایی-ibm-از-تراشهها-و-سرورهای-power11-برای"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/رونمایی-ibm-از-تراشهها-و-سرورهای-power11-برای#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/رونمایی-ibm-از-تراشهها-و-سرورهای-power11-برای"}]}]}4:T2522,<ul>
+<li>معرفی خانواده جدید <strong>Power11</strong> با هدف ارائه راهکاری یکپارچه برای <strong>Inference AI</strong> در محیط‌های سازمانی.</li>
+
+<li>مصرف انرژی بهینه‌تر، امنیت بالاتر و قابلیت تشخیص حملات ransomware در حد <strong>کم‌تر از یک دقیقه</strong>.</li>
+
+<li>سیستم‌ها بدون نیاز به downtime برنامه‌ریزی‌شده، میانگین قطعی ناخواسته فقط <strong>۳۰ ثانیه در سال</strong> دارند.</li>
+
+<li>عرضه از <strong>۲۵ جولای ۲۰۲۵</strong> آغاز می‌شود؛ نسخه کامل با تراشه جدید <strong>Spyre AI</strong> پیش‌بینی شده برای <strong>اواخر ۲۰۲۵</strong>.</li>
+
+<li>تمرکز بر <strong>inference</strong> برای بهبود عملیات کسب‌وکار، در مقابل رقبا (Nvidia، Intel، AMD) که عمدتاً در آموزش AI تمرکز دارند.</li>
+</ul>
+
+<h3>تحلیل:</h3>
+
+<ul>
+<li><strong>استقلال سازمان‌ها:</strong> زیرساختی پیشرفته که نیاز به وابستگی به کلاد عمومی را کاهش می‌دهد.</li>
+
+<li><strong>بن‌بست‌زدایی انرژی و امنیت:</strong> ادعای تشخیص سریع حمله و uptime بالا انعکاسی از توسعه محصولات آماده کسب‌وکار است.</li>
+
+<li><strong>مزیت رقابتی:</strong> IBM با تمرکز بر inference و امنیت، جایگاه ویژه‌ای در بازار سازمانی ایجاد می‌کند و لزوماً رقابت مستقیم با Nvidia تنها در حوزه training نیست.</li>
+</ul>
+
+<h3>خلاصه خبر</h3>
+
+<p>روز <strong>۸ ژوئیه ۲۰۲۵</strong>، شرکت <strong>IBM</strong> از رونمایی <strong>Power11</strong> و سرورهای جدید خود برای تسهیل ورود<a href="https://www.reuters.com/business/ibm-rolls-out-new-chips-servers-aims-simplified-ai-2025-07-08/" target="_blank"> <strong>هوش مصنوعی استقراری (AI Inference)</strong></a> در سازمان‌ها خبر داد. این محصولات که نخستین بروزرسانی اصلی خط Power از سال ۲۰۲۰ هستند، ویژگی‌های برجسته‌ای مانند:</p>
+
+<ul>
+<li><strong>عدم نیاز به Downtime برنامه‌ریزی‌شده</strong> برای آپدیت‌ها،</li>
+
+<li>میانگین کمتر از <strong>۳۰ ثانیه قطعی غیرمنتظره در سال</strong>،</li>
+
+<li>قابلیت <strong>تشخیص باج‌افزار در کمتر از یک دقیقه</strong>،</li>
+
+<li>معماری یکپارچه (چیپ + نرم‌افزار) برای افزایش <strong>مصرف بهینه انرژی</strong> و <strong>امنیت بالا</strong>،</li>
+</ul>
+
+<p>دارند. عرضه رسمی این محصولات از <strong>۲۵ ژوئیه</strong> آغاز خواهد شد، همچنین نسخه‌های مجهز به <strong>شتاب‌دهنده Spyre AI</strong> در انتهای سال منتشر خواهد شد.</p>
+<hr>
+<h3>بررسی تخصصی مولفه‌های فنی</h3>
+
+<h3>Zero-downtime و پایداری بالا</h3>
+
+<p>استفاده از امنیت سازمانی با هدف <strong>شیفت هوشمند آپدیت بدون قطعی</strong> همانند سرویس‌های ابری (uptime 99.999۹٪) انجام شده که برای محیط‌هایی مانند <strong>بانکداری و سلامت</strong> ضروری است .</p>
+
+<h3>امنیت قوی و تشخیص حمله</h3>
+
+<p>قابلیت <a href="https://www.stocktitan.net/news/IBM/ibm-power11-raises-the-bar-for-enterprise-cc4i8facesda.html" target="_blank"><strong>Power Cyber Vault</strong></a> با هماهنگی استاندارد NIST و رمزنگاری کوانتوم‌محفوظ، در کمتر از یک دقیقه می‌تواند حملات باج‌افزاری را تشخیص داده و پاسخ دهد.</p>
+
+<h3>بهینه‌سازی برای AI Inference</h3>
+
+<p>Power11 همراه با <strong>شتاب‌دهنده Spyre</strong> که در Q4 ۲۰۲۵ عرضه خواهد شد، امکان اجرای سریع هوش مصنوعی را در محیط سازمانی فراهم می‌کند، بدون تمرکز بر مقوله سنگین آموزش (training)، بر عکس رویکرد Nvidia که به آموزش LLM معروف است.</p>
+
+<h3>صرفه‌جویی در مصرف انرژی</h3>
+
+<p>قابلیت <a href="https://www.sdxcentral.com/news/ibm-serves-up-ai-focused-power-server-update/" target="_blank"><strong>Energy Efficient Mode</strong></a> عملکرد را دو برابر نسبت‌ به سرورهای x86 مشابه افزایش داده و مصرف انرژی را تا ۲۸٪ کاهش می‌دهد.</p>
+<hr>
+<h3>تحلیل استراتژیک اثر حضور IBM در بازار AI</h3>
+
+<ol>
+<li><strong>بازار سازمانی قوی‌تر</strong><br>– IBM موقعیتی منحصر به فرد در حوزه <a href="https://wallstreetpit.com/127920-ibm-pushes-for-simpler-ai-with-new-chips-and-servers/" target="_blank"><strong>AI سازمانی با نیازمندی‌های امن و پایدار</strong></a> دارد و جای خود را در بخش‌هایی مانند بانک‌ها، خدمات درمانی و دولت محکم می‌کند.</li>
+
+<li><strong>رقابت معنی‌دار با Nvidia و کلادها</strong><br>– تاکید بر AI inference به جای یکپارچگی کامل آموزش، راه میزبانی عملیات هوشمند در داخل سازمان را باز می‌کند و وابستگی به سرویس‌های ابری کاهش می‌یابد.</li>
+
+<li><a href="https://newsroom.ibm.com/blog-ibm-power-modernizes-infrastructure-and-accelerates-innovation-with-ai-in-the-year-ahead" target="_blank"><strong>پشتیبانی از تحول دیجیتال Hybrid</strong></a><br>– با ترکیب on-premise با زیرساخت Red Hat OpenShift و Power Virtual Server، IBM تجربه‌ای یکپارچه فراهم کرده که مزیت هِبرید سرویس‌ها را عملی می‌کند.</li>
+
+<li><a href="https://www.sdxcentral.com/news/ibm-serves-up-ai-focused-power-server-update/" target="_blank"><strong>آمادگی برای حملات سایبری جدید</strong></a><br>– ویژگی‌هایی مانند Power Cyber Vault و رمزنگاری کوانتومی نشان‌دهنده تمرکز IBM بر امنیت نسل آینده هستند.</li>
+
+<li><strong>اتساع در AI سازمانی</strong><br>– گسترش همکاری با AMD، Intel، NVIDIA و CoreWeave در حوزه شتاب‌دهنده‌ها و پلتفرم‌هایی نظیر watsonx.data سبب می‌شود <a href="https://newsroom.ibm.com/2025-05-06-ibm-accelerates-enterprise-gen-ai-revolution-with-hybrid-capabilities" target="_blank">IBM </a><strong><a href="_wp_link_placeholder">به مرکز AI سازمانی تبدیل شود</a>.</strong></li>
+</ol>
+<hr>
+<h3>اهمیت بلندمدت و چشم‌انداز</h3>
+
+<ul>
+<li><strong>پشتیبانی قدرتمند از سازمان‌های محوری</strong>: IBM ترکیب عمیق امنیت، صرفه‌جویی و زیرساخت AI را ارائه داده که در صنایع خاص موردنیاز است.</li>
+
+<li><strong>ایجاد یک آرایش جدید در بازار قطعات AI</strong>: تکیه بر inference مستقل و امن، ابتکار جدیدی است که ممکن است الگوی شرکت‌های بزرگ را تغییر دهد.</li>
+
+<li><strong>رمزگشایی تکامل شرکت‌ها</strong>: سازمان‌ها می‌توانند با کمترین هزینه و امنیت بالا، AI را در عملیات روزمره خود ادغام کنند—چیزی که SMBها نیز از آن بهره می‌برند.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<p>با عرضه Power11، <strong>IBM مسیر جدیدی برای زیرساخت هوش مصنوعی سازمانی ایجاد کرده</strong>؛ مسیری که بر امنیت، مصرف انرژی، پیوستگی عملیات و استقرار AI با پیچیدگی کمتر تمرکز دارد. این ابتکار عملی، ابتکاری متمایز نسبت به تمرکز آموزش LLM است و تأثیر قابل‌توجهی بر شرکت‌های متکی به این فناوری خواهد داشت.</p>
+ 
+ 
+ 
+ 
+ <h3>مقایسه Power11 با محصولات Nvidia یا AWS</h3> 
+ 
+ 
+ 
+ <img src="/legacy/wp-content/uploads/2025/07/IBM-1024x615.png" alt="" loading="lazy" decoding="async"> 
+ 
+ 
+ 
+ <p>نمودار بالا، <strong>مقایسه‌ای تحلیلی</strong> میان سه پلتفرم اصلی AI را در سه شاخص کلیدی نشان می‌دهد:</p>
+
+<table>
+<thead>
+<tr>
+<th>شاخص‌</th>
+<th>IBM Power11</th>
+<th>NVIDIA AI Platform</th>
+<th>AWS Inferentia</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>قدرت Inference (استقرار)</strong></td>
+<td>9 از 10</td>
+<td>10 از 10</td>
+<td>8 از 10</td>
+</tr>
+<tr>
+<td><strong>بهره‌وری انرژی</strong></td>
+<td>9 از 10</td>
+<td>7 از 10</td>
+<td>6 از 10</td>
+</tr>
+<tr>
+<td><strong>قابلیت‌های امنیتی</strong></td>
+<td>10 از 10</td>
+<td>6 از 10</td>
+<td>7 از 10</td>
+</tr>
+</tbody>
+</table>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-08T18:24:27.000Z","children":"July 8, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["4"," ","min read"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"رونمایی IBM از تراشه‌ها و سرورهای Power11 برای پیاده‌سازی AI سازمانی"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"شرکت IBM از رونمایی Power11 و سرورهای جدید خود برای تسهیل ورود هوش مصنوعی استقراری (AI Inference) در سازمان‌ها خبر داد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+29:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2a:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","amd",{"children":["$","bdi",null,{"children":["#","AMD"]}]}],["$","span","aws",{"children":["$","bdi",null,{"children":["#","AWS"]}]}],["$","span","ibm",{"children":["$","bdi",null,{"children":["#","IBM"]}]}],["$","span","intel",{"children":["$","bdi",null,{"children":["#","Intel"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","power11",{"children":["$","bdi",null,{"children":["#","Power11"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-12116",{"href":"/en/news/وزارت-انرژی-آمریکا-قراردادهای-همکاری-ai","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-20T09:06:38.000Z","children":"December 20, 2025"}],["$","h3",null,{"children":"وزارت انرژی آمریکا قراردادهای همکاری AI با شرکت‌های بزرگ فناوری امضا کرد"}],["$","p",null,{"children":"تحقیق AI را دولتی‌تر می‌کند، ممکن است ۲۰٪ بودجه انرژی را به AI اختصاص دهد و نوآوری سبز را افزایش دهد."}]]}],["$","$L3","legacy-9572",{"href":"/en/news/oracle-با-پردازندههای-ai-جدید-amd-وارد-بازار-اب","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-15T08:51:55.000Z","children":"October 15, 2025"}],["$","h3",null,{"children":"Oracle با پردازنده‌های AI جدید AMD وارد بازار ابری می‌شود"}],["$","p",null,{"children":"Oracle اعلام کرده است که قصد دارد خدمات ابری خود را با استفاده از چیپ‌های MI450 جدید AMD راه‌اندازی کند. Reuters گزارش داده که این همکاری شامل استقرار ۵۰,۰۰۰ واحد پردازنده MI450 در مراکز داده Oracle از سه‌ماهه سوم ۲۰۲۶ خواهد بود."}]]}],["$","$L3","legacy-12754",{"href":"/en/news/ces-۲۰۲۶-هوش-مصنوعی-در-همه-چیز-غالب-است","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-09T08:09:47.000Z","children":"January 9, 2026"}],["$","h3",null,{"children":"CES ۲۰۲۶: هوش مصنوعی در همه چیز غالب است"}],["$","p",null,{"children":"روندهای سال را شکل می‌دهد، ممکن است ۳۰٪ نوآوری مصرفی افزایش یابد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/جعل-صدای-وزیر-خارجه-آمریکا-در-تماسها","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"جعل صدای وزیر خارجه آمریکا در تماس‌ها با استفاده از AI"}]]}],["$","$L3",null,{"href":"/en/news/همکاری-پنجساله-premier-league-و-microsoft-copilot-برای-تحلیل-هو","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"همکاری پنج‌ساله Premier League و Microsoft Copilot برای تحلیل هوش مصنوعی در فوتبال"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"رونمایی IBM از تراشه‌ها و سرورهای Power11 برای پیاده‌سازی AI سازمانی | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"شرکت IBM از رونمایی Power11 و سرورهای جدید خود برای تسهیل ورود هوش مصنوعی استقراری (AI Inference) در سازمان‌ها خبر داد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-ibm-%D8%A7%D8%B2-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7-%D9%88-%D8%B3%D8%B1%D9%88%D8%B1%D9%87%D8%A7%DB%8C-power11-%D8%A8%D8%B1%D8%A7%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-ibm-%D8%A7%D8%B2-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7-%D9%88-%D8%B3%D8%B1%D9%88%D8%B1%D9%87%D8%A7%DB%8C-power11-%D8%A8%D8%B1%D8%A7%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-ibm-%D8%A7%D8%B2-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7-%D9%88-%D8%B3%D8%B1%D9%88%D8%B1%D9%87%D8%A7%DB%8C-power11-%D8%A8%D8%B1%D8%A7%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-ibm-%D8%A7%D8%B2-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7-%D9%88-%D8%B3%D8%B1%D9%88%D8%B1%D9%87%D8%A7%DB%8C-power11-%D8%A8%D8%B1%D8%A7%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"رونمایی IBM از تراشه‌ها و سرورهای Power11 برای پیاده‌سازی AI سازمانی"}],["$","meta","17",{"property":"og:description","content":"شرکت IBM از رونمایی Power11 و سرورهای جدید خود برای تسهیل ورود هوش مصنوعی استقراری (AI Inference) در سازمان‌ها خبر داد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-ibm-%D8%A7%D8%B2-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7-%D9%88-%D8%B3%D8%B1%D9%88%D8%B1%D9%87%D8%A7%DB%8C-power11-%D8%A8%D8%B1%D8%A7%DB%8C/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"رونمایی IBM از تراشه‌ها و سرورهای Power11 برای پیاده‌سازی AI سازمانی"}],["$","meta","25",{"property":"og:type","content":"article"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}]}],"$L28"]}]
+f:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+15:true
+2b:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","26",{"property":"article:published_time","content":"2025-07-08T18:24:27.000Z"}]
+1c:["$","meta","27",{"property":"article:modified_time","content":"2025-07-08T18:44:10.000Z"}]
+1d:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1e:["$","meta","29",{"name":"twitter:title","content":"رونمایی IBM از تراشه‌ها و سرورهای Power11 برای پیاده‌سازی AI سازمانی"}]
+1f:["$","meta","30",{"name":"twitter:description","content":"شرکت IBM از رونمایی Power11 و سرورهای جدید خود برای تسهیل ورود هوش مصنوعی استقراری (AI Inference) در سازمان‌ها خبر داد."}]
+20:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+21:["$","meta","32",{"name":"twitter:image:alt","content":"رونمایی IBM از تراشه‌ها و سرورهای Power11 برای پیاده‌سازی AI سازمانی"}]
+22:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+23:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+24:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+25:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+26:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+27:["$","$L2b","38",{}]
+28:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

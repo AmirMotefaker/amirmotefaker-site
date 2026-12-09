@@ -1,0 +1,133 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T70d,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/جهش-تقاضا-برای-abb-از-سوی-دیتاسنترهای-هوش#article","headline":"جهش تقاضا برای ABB از سوی دیتاسنترهای هوش مصنوعی و بازار آمریکا","description":"ABB اعلام کرد که سفارشات در ایالات متحده، بزرگترین بازار این شرکت، در سه ماهه دوم ۳۷ درصد افزایش یافته است که از افزایش ۱۴ درصدی سفارشات کل این گروه پیشی گرفته است.","inLanguage":"en-US","datePublished":"2025-07-17T17:16:54.000Z","dateModified":"2025-07-19T11:56:40.000Z","articleSection":"هوش مصنوعی","keywords":"ABB, AI, Data Center, GPU, Nvidia, UPS, USA, هوش مصنوعی","wordCount":1800,"timeRequired":"PT9M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/جهش-تقاضا-برای-abb-از-سوی-دیتاسنترهای-هوش"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/جهش-تقاضا-برای-abb-از-سوی-دیتاسنترهای-هوش#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/جهش-تقاضا-برای-abb-از-سوی-دیتاسنترهای-هوش"}]}]}4:T48ba,<p>امروز اخباری منتشر شد مبنی بر <a href="https://www.reuters.com/technology/abb-beats-forecasts-with-q2-earnings-2025-07-17/" target="_blank">افزایش چشمگیر و بی‌سابقه تقاضا برای محصولات و راه‌حل‌های شرکت سوئیسی-سوئدی ABB</a>، به ویژه از جانب مراکز داده (دیتاسنترهای) متمرکز بر هوش مصنوعی و بازار ایالات متحده، صرفاً یک گزارش مالی مثبت برای یک شرکت نیست؛ بلکه نشانه‌ای قدرتمند از یک دگرگونی عظیم در اقتصاد جهانی و زیرساخت‌های فناوری است. این پدیده، که ABB را به یکی از برندگان اصلی &#8220;مسابقه تسلیحاتی هوش مصنوعی&#8221; تبدیل کرده، لایه‌های عمیق‌تری از فرصت‌ها و چالش‌ها را در خود دارد.</p>
+
+<h4><strong>دلایل اصلی این جهش تقاضا چیست؟</strong></h4>
+
+<p>برای درک عمق این خبر، باید دلایل کلیدی آن را شکافت:</p>
+
+<p>الف) عطش سیری‌ناپذیر هوش مصنوعی برای انرژی:</p>
+
+<p>مراکز داده سنتی برای پردازش‌های عمومی طراحی شده‌اند، اما دیتاسنترهای هوش مصنوعی، به خصوص آن‌هایی که برای آموزش مدل‌های زبان بزرگ (LLMs) و پردازش‌های سنگین گرافیکی استفاده می‌شوند، هیولاهای مصرف انرژی هستند.</p>
+
+<ul>
+<li><strong>تراشه‌های پرمصرف:</strong> پردازنده‌های گرافیکی (GPU) مانند چیپ‌های H100 و B200 انویدیا (NVIDIA) که ستون فقرات محاسبات هوش مصنوعی هستند، به مراتب بیشتر از پردازنده‌های مرکزی (CPU) برق مصرف می‌کنند. یک رک (Rack) پر از این GPUها می‌تواند به اندازه چندین خانوار برق مصرف کند.</li>
+
+<li><strong>نیاز به زیرساخت الکتریکی فوق‌پیشرفته:</strong> شما نمی‌توانید این حجم از تجهیزات گران‌قیمت و پرمصرف را مستقیماً به شبکه برق شهری متصل کنید. اینجاست که ABB وارد میدان می‌شود. محصولات این شرکت شامل <a href="https://www.ainvest.com/news/abb-strategic-position-data-center-driven-industrial-sector-dual-play-ai-electrification-2507/" target="_blank"><strong>ترانسفورماتورهای ولتاژ بالا، تابلوهای برق (Switchgear)، سیستم‌های برق اضطراری (UPS)، واحدهای توزیع برق (PDU) و راه‌حل‌های خنک‌کننده (Cooling Systems)</strong></a> است. این تجهیزات برای تضمین یک جریان برق پایدار، بدون نوسان و قابل اطمینان حیاتی هستند؛ هرگونه قطعی برق می‌تواند میلیون‌ها دلار خسارت به سخت‌افزارها و فرآیندهای آموزشی مدل‌های AI وارد کند.</li>
+</ul>
+
+<p>ب) تمرکز جغرافیایی در ایالات متحده:</p>
+
+<p>آمریکا به کانون اصلی انقلاب هوش مصنوعی تبدیل شده است. غول‌های فناوری مانند مایکروسافت، گوگل (آلفابت)، آمازون (AWS) و متا در یک رقابت تنگاتنگ برای ساخت و توسعه زیرساخت‌های AI خود هستند و میلیاردها دلار در این زمینه سرمایه‌گذاری می‌کنند. این سرمایه‌گذاری‌ها مستقیماً به سفارش‌های عظیم برای شرکت‌هایی مانند ABB ترجمه می‌شود. علاوه بر این، سیاست‌های دولتی مانند قانون تراشه (CHIPS Act) و تمایل به ساخت زیرساخت‌های حیاتی در داخل خاک آمریکا، این روند را تشدید کرده است.</p>
+
+<h4><strong>پیامدها و چشم‌انداز آینده برای ABB و صنعت</strong></h4>
+
+<p>این موج تقاضا پیامدهای گسترده‌ای دارد:</p>
+
+<p><strong>الف) برای شرکت ABB:</strong></p>
+
+<ul>
+<li><strong>فرصت:</strong> رشد درآمدی انفجاری، افزایش قیمت سهام و تثبیت موقعیت به عنوان یک بازیگر زیرساختی کلیدی در عصر هوش مصنوعی. ABB از یک شرکت صنعتی سنتی به یک مهره حیاتی در تکنولوژی روز دنیا تبدیل شده است.</li>
+
+<li><strong>چالش:</strong> فشار شدید بر زنجیره تأمین و ظرفیت تولید. آیا ABB می‌تواند با این سرعت تقاضا، تولید خود را افزایش دهد؟ تأمین مواد اولیه و نیروی کار متخصص به گلوگاه‌های جدیدی تبدیل خواهند شد. هرگونه تأخیر در تحویل پروژه‌ها می‌تواند برنامه‌های توسعه غول‌های فناوری را مختل کند.</li>
+</ul>
+
+<p>ب) برای صنعت هوش مصنوعی:</p>
+
+<p>این خبر یک واقعیت مهم را آشکار می‌کند: بزرگترین گلوگاه (Bottleneck) در مسیر توسعه هوش مصنوعی، ممکن است نرم‌افزار یا حتی خود تراشه‌ها نباشد، بلکه زیرساخت‌های فیزیکی و انرژی باشد. سرعت ساخت و تجهیز دیتاسنترهای جدید اکنون به سرعت تولید و نصب تجهیزات الکتریکی شرکت‌هایی مانند ABB، اشنایدر الکتریک و ایتون (Eaton) گره خورده است.</p>
+
+<p>ج) برای شبکه انرژی و محیط زیست:</p>
+
+<p>این تقاضای عظیم، فشار بی‌سابقه‌ای بر شبکه‌های برق منطقه‌ای وارد می‌کند. پیش‌بینی می‌شود تا سال ۲۰۲۶، مصرف برق دیتاسنترها در آمریکا دو برابر شود. این مسئله چالش‌های جدی ایجاد می‌کند:</p>
+
+<ul>
+<li><strong>تولید برق:</strong> این حجم از برق اضافی از کجا تأمین خواهد شد؟ آیا این امر منجر به بازگشت به سوخت‌های فسیلی می‌شود یا سرمایه‌گذاری در انرژی‌های تجدیدپذیر را شتاب می‌بخشد؟</li>
+
+<li><strong>پایداری شبکه:</strong> شبکه‌های برق فعلی برای چنین بار مصرفی متمرکزی طراحی نشده‌اند و نیازمند نوسازی و سرمایه‌گذاری هنگفتی هستند.</li>
+
+<li><strong>راندمان انرژی:</strong> ABB و رقبایش اکنون تحت فشار هستند تا راه‌حل‌های بهینه‌تر و با راندمان انرژی بالاتر ارائه دهند تا هزینه‌های عملیاتی و اثرات زیست‌محیطی دیتاسنترها را کاهش دهند.</li>
+</ul>
+
+<h4><strong>نتیجه‌گیری</strong></h4>
+
+<p>خبر تقاضای بی‌سابقه برای محصولات ABB، داستان یک تحول ساختاری است. &#8220;طلای&#8221; جدید قرن بیست و یکم که هوش مصنوعی است، نیازمند &#8220;کلنگ و بیل&#8221; برای استخراج است و شرکت‌هایی مانند ABB در حال تأمین این ابزارهای حیاتی هستند. این پدیده نشان می‌دهد که انقلاب هوش مصنوعی تنها یک انقلاب دیجیتال نیست، بلکه یک <strong>انقلاب صنعتی-زیرساختی</strong> است که دنیای فیزیکیِ فولاد، مس و بتن را به اندازه دنیای دیجیتالِ کدها و الگوریتم‌ها تحت تأثیر قرار می‌دهد. آینده کوتاه‌مدت و میان‌مدت هوش مصنوعی نه تنها در آزمایشگاه‌های تحقیقاتی، بلکه در کارخانه‌های تولید تجهیزات الکتریکی و سایت‌های ساخت‌وساز دیتاسنترها رقم خواهد خورد.</p>
+<hr>
+<h3><strong>موقعیت استراتژیک ABB در بخش صنعتیِ تحت تأثیر دیتاسنترها: یک بازی دوگانه در هوش مصنوعی و برق‌رسانی</strong></h3>
+
+<p><strong>نوشته مارکوس لی | پنجشنبه، ۱۷ ژوئیه ۲۰۲۵</strong></p>
+
+<p>در چشم‌انداز صنعتی که به سرعت در حال تحول است، شرکت ABB خود را به عنوان یک محور کلیدی برای دو روند بزرگ و دگرگون‌کننده قرن بیست و یکم معرفی کرده است: <strong>برق‌رسانی (Electrification)</strong> و <strong>هوش مصنوعی (AI)</strong>. در حالی که مراکز داده (دیتاسنترها) به تنهایی ۲٪ از برق جهان را مصرف می‌کنند و تقاضای بی‌سابقه‌ای برای اتوماسیون با بهره‌وری انرژی ایجاد کرده‌اند، موقعیت‌یابی مجدد و استراتژیک ABB — که با جداسازی بخش رباتیک، انعطاف‌پذیری در حاشیه سود، و نوآوری با اولویت هوش مصنوعی مشخص می‌شود — جایگاه این شرکت را به عنوان یک سرمایه‌گذاری درجه یک تثبیت می‌کند.</p>
+
+<h4><strong>عملکرد مالی فوق‌العاده: برق‌رسانی به عنوان موتور رشد</strong></h4>
+
+<p>داده‌های مالی ABB در سال ۲۰۲۴، تسلط این شرکت بر بخش صنعتیِ متأثر از دیتاسنترها را به وضوح نشان می‌دهد. این شرکت <strong>۳۲.۹ میلیارد دلار درآمد</strong> و <strong>۵.۹۷ میلیارد دلار سود عملیاتی قبل از بهره و مالیات (EBITA)</strong> با حاشیه سود <strong>۱۸.۱٪</strong> گزارش کرد — که تقریباً ۲۰۰ واحد پایه (۲٪) بالاتر از هدف بلندمدت آن است. این عملکرد درخشان، عمدتاً توسط بخش برق‌رسانی (electrification) آن هدایت شد که در سه‌ماهه دوم سال ۲۰۲۵ رشد دورقمی را تجربه کرد، از جمله یک قرارداد اتوماسیون فرآیند ۶۰۰ میلیون دلاری در ایالات متحده.</p>
+
+<p>انعطاف‌پذیری حاشیه سود واحد برق‌رسانی — که در سه‌ماهه دوم ۲۰۲۵ به اوج خود یعنی <strong>۱۹.۲٪</strong> رسید — بسیار چشمگیر است. در حالی که حاشیه‌های سود صنعتی در سطح جهان به دلیل نوسانات زنجیره تأمین کاهش یافته‌اند، تمرکز ABB بر نرم‌افزارهای با حاشیه سود بالا و سیستم‌های مبتنی بر هوش مصنوعی (که ۸۰٪ از محصولات بخش رباتیک را تشکیل می‌دهند) این شرکت را در برابر شوک‌های قیمت کالاها مصون نگه داشته است. برای مقایسه، در حالی که قیمت سهام تسلا در سه سال گذشته ۳۰۰٪ افزایش یافته است، رشد حاشیه سود EBITA در ABB حتی از شرکت‌های محبوب فناوری نیز پیشی گرفته است که نشان‌دهنده مدل ترکیبی صنعتی-فناوری این شرکت است.</p>
+
+<h4><strong>جداسازی استراتژیک: آزادسازی چابکی در بخش رباتیک</strong></h4>
+
+<p>تصمیم ABB برای جداسازی بخش رباتیک ۲.۳ میلیارد دلاری خود و تبدیل آن به یک نهاد مستقل تا سه‌ماهه دوم ۲۰۲۶، یک حرکت استادانه است. این بخش، با حاشیه سود EBITA ۱۲.۱٪ و ۷۰۰۰ کارمند، به لطف اتوماسیون مبتنی بر هوش مصنوعی رشد کرده است — <strong>ربات‌های متحرک خودران (AMRs)</strong> و نرم‌افزار <strong>ABB Ability™ Genix Copilot</strong> آن در حال تغییر شکل تولید در آسیا و قاره آمریکا هستند. با جدا کردن بخش رباتیک، ABB سرمایه خود را بر روی بخش برق‌رسانی متمرکز خواهد کرد، جایی که حاشیه سود ۳۰٪ بالاتر از اتوماسیون است.</p>
+
+<p>این حرکت، منطقی مشابه جداسازی‌های استراتژیک مانند جدا کردن لینکدین توسط مایکروسافت را دنبال می‌کند: این کار به بخش رباتیک اجازه می‌دهد تا بخش‌های با رشد بالا مانند لجستیک مبتنی بر هوش مصنوعی و ربات‌های خدماتی را بدون محدودیت‌های ناشی از پرتفوی صنعتی گسترده‌تر ABB دنبال کند. در همین حال، ABB تمرکز خود را بر روی برق‌رسانی دوچندان خواهد کرد؛ بازاری ۲.۵ تریلیون دلاری که پیش‌بینی می‌شود سالانه ۶٪ رشد کند و این رشد توسط دیتاسنترها، خودروهای برقی (EVs) و نوسازی شبکه‌های برق هدایت می‌شود.</p>
+
+<h4><strong>هوش مصنوعی و برق‌رسانی: آینده‌ای هم‌افزا</strong></h4>
+
+<p>ادغام هوش مصنوعی در ABB تنها یک کلمه مُد روز نیست، بلکه یک <strong>محرک درآمد</strong> است. عرضه <strong>ABB Ability™ Genix Copilot</strong>، یک ابزار هوش مصنوعی مولد برای بخش انرژی و تأسیسات، و <strong>HiPerGuard</strong>، یک سیستم منبع تغذیه بدون وقفه (UPS) ولتاژ متوسط، نمونه‌ای از توانایی این شرکت برای کسب درآمد از تحول دیجیتال است. این راه‌حل‌ها برای دیتاسنترها حیاتی هستند، زیرا آن‌ها هم به مدیریت انرژی فوق‌العاده کارآمد و هم به تحلیل‌های آنی برای کاهش هزینه‌ها و اثرات کربنی نیاز دارند.</p>
+
+<p>پردیس شانگهای این شرکت، که بزرگترین مرکز رباتیک آن است، یک مطالعه موردی در این هم‌افزایی است. ABB با ترکیب هوش مصنوعی با زیرساخت‌های برق‌رسانی، در حال ایجاد <strong>&#8220;شبکه‌های هوشمند&#8221; (Smart Grids)</strong> است که مصرف انرژی را برای دیتاسنترها بهینه می‌کنند. این امر با چشم‌انداز مدیرعامل شرکت که ABB را &#8220;یک بازیگر اصلی در گذار انرژی&#8221; می‌داند، همسو است؛ روایتی که برای سرمایه‌گذارانی که پایداری را در کنار سودآوری در اولویت قرار می‌دهند، جذاب است.</p>
+
+<h4><strong>پیامدهای سرمایه‌گذاری: یک بازی دوگانه با ثبات در حاشیه سود</strong></h4>
+
+<p>شفافیت استراتژیک و انضباط مالی ABB، آن را به یک &#8220;بازی دوگانه&#8221; (dual-play) جذاب تبدیل می‌کند. جداسازی بخش رباتیک دو نهاد کاملاً تخصصی ایجاد خواهد کرد: یکی متمرکز بر اتوماسیون مبتنی بر هوش مصنوعی و دیگری بر برق‌رسانی. این جداسازی به احتمال زیاد از طریق تخصیص بهتر سرمایه و حاکمیت تخصصی، ارزش سهامداران را افزایش خواهد داد.</p>
+
+<p>برای سرمایه‌گذاران، ریسک‌های کلیدی شامل چالش‌های اجرایی در فرآیند جداسازی و مشکلات اقتصاد کلان در بخش صنعتی است. با این حال، ترازنامه قوی ABB (با <strong>۴.۵ میلیارد دلار ذخایر نقدی</strong>) و سابقه رشد حاشیه سود، این نگرانی‌ها را کاهش می‌دهد. افزایش پیشنهادی سود سهام در سال ۲۰۲۵ (به ۰.۹۰ فرانک سوئیس برای هر سهم) و برنامه‌های بازخرید سهام، نشان‌دهنده اعتماد شرکت به چشم‌انداز بلندمدت خود است.</p>
+
+<h4><strong>نتیجه‌گیری: ABB به عنوان &#8220;چاقوی سوئیسی&#8221; هوش مصنوعی صنعتی</strong></h4>
+
+<p>توانایی ABB برای فعالیت همزمان در دو دنیای برق‌رسانی و هوش مصنوعی، یک دارایی نادر و ارزشمند است. در حالی که رقبایی مانند <strong>زیمنس (Siemens)</strong> و <strong>اشنایدر الکتریک (Schneider Electric)</strong> نیز در حال حرکت به سمت مدل‌های مبتنی بر نرم‌افزار هستند، انعطاف‌پذیری حاشیه سود، استراتژی جداسازی و تنوع محصولات ABB به آن یک مزیت ساختاری می‌دهد. با تبدیل شدن دیتاسنترها به ستون فقرات اقتصاد دیجیتال، نقش ABB در تأمین انرژی و اتوماسیون آن‌ها تنها افزایش خواهد یافت. برای سرمایه‌گذارانی که به دنبال بهره‌مندی از روندهای بزرگ هوش مصنوعی و برق‌رسانی با امنیت یک غول صنعتی ۱۶۰ ساله هستند، ABB یک گزینه درجه یک است.</p>
+
+<p><strong>تز سرمایه‌گذاری:</strong> سهام ABB را به دلیل کسب‌وکار برق‌رسانی با حاشیه سود پایدار، نوآوری مبتنی بر هوش مصنوعی، و پتانسیل خلق ارزش ناشی از جداسازی بخش رباتیک، <strong>بخرید</strong>. <strong>قیمت هدف: ۲۴ تا ۲۶ دلار</strong> (بر اساس ۱.۵ برابر EBITA پیش‌بینی شده برای سال ۲۰۲۵).</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-17T17:16:54.000Z","children":"July 17, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["9"," ","min read"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"جهش تقاضا برای ABB از سوی دیتاسنترهای هوش مصنوعی و بازار آمریکا"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"ABB اعلام کرد که سفارشات در ایالات متحده، بزرگترین بازار این شرکت، در سه ماهه دوم ۳۷ درصد افزایش یافته است که از افزایش ۱۴ درصدی سفارشات کل این گروه پیشی گرفته است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","abb",{"children":["$","bdi",null,{"children":["#","ABB"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","data-center",{"children":["$","bdi",null,{"children":["#","Data Center"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","ups",{"children":["$","bdi",null,{"children":["#","UPS"]}]}],["$","span","usa",{"children":["$","bdi",null,{"children":["#","USA"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-9703",{"href":"/en/news/فناوری-برق-و-خنکسازی-مراکز-داده-به-عن","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-18T09:22:51.000Z","children":"October 18, 2025"}],["$","h3",null,{"children":"فناوری برق و خنک‌سازی مراکز داده به عنوان گلوگاه AI معرفی می‌شود"}],["$","p",null,{"children":"یک تحلیل سرمایه‌گذاری منتشر شده مدعی است که یکی از بزرگ‌ترین موانع پیشروی هوش مصنوعی در دهه آینده «انرژی و سیستم‌های خنک‌سازی مراکز داده» خواهد بود. در این گزارش، چند سهم مرتبط با برق و خنک‌سازی برای رصد پیشنهاد شده‌اند."}]]}],["$","$L3","legacy-11785",{"href":"/en/news/وزارت-دادگستری-آمریکا-تعطیل-شبکه-قاچا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-10T08:36:14.000Z","children":"December 10, 2025"}],["$","h3",null,{"children":"وزارت دادگستری آمریکا: تعطیل شبکه قاچاق فناوری AI مرتبط با چین، توقیف ۵۰ میلیون دلار GPU پیشرفته"}],["$","p",null,{"children":"امنیت فناوری را تقویت می‌کند، ممکن است ۲۰٪ قاچاق AI را کاهش دهد و تنش ژئوپلیتیک آمریکا-چین را افزایش دهد."}]]}],["$","$L3","legacy-11251",{"href":"/en/news/بازار-ai-و-سختافزار-تحت-فشار-سرمایهگذ","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-28T15:46:04.000Z","children":"November 28, 2025"}],["$","h3",null,{"children":"بازار AI و سخت‌افزار تحت فشار سرمایه‌گذاران بدهکار، نشانه هشدار برای حباب احتمالی"}],["$","p",null,{"children":"تحلیلگران تأکید کرده‌اند که با وجود رشد سریع در حوزه AI و زیرساخت، بخش عمده‌ای از آن با بدهی تأمین شده‌اند و اگر بازده سریع نباشد فشارها برای بازپرداخت سنگین خواهد بود."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/perplexity-در-حال-مذاکرات-برای-نصب-پیشفرض-مرور","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Perplexity در حال مذاکرات برای نصب پیش‌فرض مرورگر Comet AI روی گوشی‌ها"}]]}],["$","$L3",null,{"href":"/en/news/گسترش-قابلیت-تماس-خودکار-هوش-مصنوعی-تو","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"گسترش قابلیت تماس خودکار هوش مصنوعی توسط گوگل"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"جهش تقاضا برای ABB از سوی دیتاسنترهای هوش مصنوعی و بازار آمریکا | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"ABB اعلام کرد که سفارشات در ایالات متحده، بزرگترین بازار این شرکت، در سه ماهه دوم ۳۷ درصد افزایش یافته است که از افزایش ۱۴ درصدی سفارشات کل این گروه پیشی گرفته است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%AC%D9%87%D8%B4-%D8%AA%D9%82%D8%A7%D8%B6%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-abb-%D8%A7%D8%B2-%D8%B3%D9%88%DB%8C-%D8%AF%DB%8C%D8%AA%D8%A7%D8%B3%D9%86%D8%AA%D8%B1%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AC%D9%87%D8%B4-%D8%AA%D9%82%D8%A7%D8%B6%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-abb-%D8%A7%D8%B2-%D8%B3%D9%88%DB%8C-%D8%AF%DB%8C%D8%AA%D8%A7%D8%B3%D9%86%D8%AA%D8%B1%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AC%D9%87%D8%B4-%D8%AA%D9%82%D8%A7%D8%B6%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-abb-%D8%A7%D8%B2-%D8%B3%D9%88%DB%8C-%D8%AF%DB%8C%D8%AA%D8%A7%D8%B3%D9%86%D8%AA%D8%B1%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AC%D9%87%D8%B4-%D8%AA%D9%82%D8%A7%D8%B6%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-abb-%D8%A7%D8%B2-%D8%B3%D9%88%DB%8C-%D8%AF%DB%8C%D8%AA%D8%A7%D8%B3%D9%86%D8%AA%D8%B1%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4/"}],["$","meta","16",{"property":"og:title","content":"جهش تقاضا برای ABB از سوی دیتاسنترهای هوش مصنوعی و بازار آمریکا"}],["$","meta","17",{"property":"og:description","content":"ABB اعلام کرد که سفارشات در ایالات متحده، بزرگترین بازار این شرکت، در سه ماهه دوم ۳۷ درصد افزایش یافته است که از افزایش ۱۴ درصدی سفارشات کل این گروه پیشی گرفته است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%AC%D9%87%D8%B4-%D8%AA%D9%82%D8%A7%D8%B6%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-abb-%D8%A7%D8%B2-%D8%B3%D9%88%DB%8C-%D8%AF%DB%8C%D8%AA%D8%A7%D8%B3%D9%86%D8%AA%D8%B1%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"جهش تقاضا برای ABB از سوی دیتاسنترهای هوش مصنوعی و بازار آمریکا"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-07-17T17:16:54.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-07-19T11:56:40.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"جهش تقاضا برای ABB از سوی دیتاسنترهای هوش مصنوعی و بازار آمریکا"}]
+20:["$","meta","30",{"name":"twitter:description","content":"ABB اعلام کرد که سفارشات در ایالات متحده، بزرگترین بازار این شرکت، در سه ماهه دوم ۳۷ درصد افزایش یافته است که از افزایش ۱۴ درصدی سفارشات کل این گروه پیشی گرفته است."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"جهش تقاضا برای ABB از سوی دیتاسنترهای هوش مصنوعی و بازار آمریکا"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

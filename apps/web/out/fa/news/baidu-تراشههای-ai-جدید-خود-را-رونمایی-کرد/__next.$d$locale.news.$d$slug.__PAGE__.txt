@@ -1,0 +1,310 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6f6,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/baidu-تراشههای-ai-جدید-خود-را-رونمایی-کرد#article","headline":"Baidu تراشه‌های AI جدید خود را رونمایی کرد","description":"Baidu (واحد تراشه‌سازی Kunlunxin) دو تراشه جدید AI به نام‌های M100 (برای استنتاج مقیاس‌ بالا) برای سال ۲۰۲۶ و M300 (برای آموزش/استنتاج بسیار بزرگ) برای سال ۲۰۲۷ معرفی کرد.","inLanguage":"fa-IR","datePublished":"2025-11-14T17:12:23.000Z","dateModified":"2025-11-14T17:14:39.000Z","articleSection":"تراشه","keywords":"Baidu, Chip, Google, GPU, Hardware, Huawei Ascend, LLM, M300, Nvidia, Technical Analysis, پرایم سیستم","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/baidu-تراشههای-ai-جدید-خود-را-رونمایی-کرد"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/baidu-تراشههای-ai-جدید-خود-را-رونمایی-کرد#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تراشه","item":"https://amirmotefaker.ir/fa/news/baidu-تراشههای-ai-جدید-خود-را-رونمایی-کرد"}]}]}4:T34b3,<p>Baidu (واحد تراشه‌سازی Kunlunxin) دو <a href="https://www.wsj.com/tech/baidu-unveils-new-ai-chips-as-china-accelerates-tech-self-sufficiency-efforts-1eabd89a" target="_blank">تراشه جدید AI</a> به نام‌های <strong>M100</strong> (برای استنتاج مقیاس‌ بالا) برای سال ۲۰۲۶ و <strong>M300</strong> (برای آموزش/استنتاج بسیار بزرگ) برای سال ۲۰۲۷ معرفی کرد.</p>
+
+<p>همچنین، دو سامانه پردازش با نام‌های Tianchi256 و Tianchi512 ارائه شده‌اند که تا ‎۵۰٪ عملکرد بهتر نسبت به نسل قبل وعده داده‌اند.</p>
+
+<p>این حرکت در چارچوب سیاست چین برای «خودکفایی تراشه» و کاهش وابستگی به فناوری غرب صورت می‌گیرد.<br><strong>تحلیل:</strong><br>این خبر نشان می‌دهد که چین نه فقط در تولید مدل‌های هوش مصنوعی فعال است، بلکه در <strong>زیرساخت تراشه و سخت‌افزار AI</strong> نیز به‌سرعت سرمایه‌گذاری می‌کند. شرکت‌هایی که صرفاً نرم‌افزار یا مدل تولید می‌کنند، باید بدانند که بازی سخت‌افزار – تراشه – زیرساخت محاسباتی به یکی از نقاط کلیدی رقابت تبدیل شده. برای منطقه ما، این یعنی وارد شدن به زنجیره تأمین سخت‌افزاری یا تأمین‌کننده خدمات وابسته به تراشه AI می‌تواند فرصت باشد.</p>
+
+<h3><strong>تحلیل خبر: رونمایی تراشه‌های M100 و M300 توسط Baidu – ۱۴ نوامبر ۲۰۲۵</strong></h3>
+
+<h3><strong>خلاصه جزئیات مهم</strong></h3>
+
+<ul>
+<li><strong>Kunlunxin</strong> (بازوی تراشه‌سازی Baidu) دو تراشه جدید AI معرفی کرد:
+<ul>
+<li><strong>M100</strong> → برای استنتاج (Inference) در مقیاس بالا – عرضه 2026</li>
+
+<li><strong>M300</strong> → برای آموزش و استنتاج مدل‌های فوق‌العاده بزرگ – عرضه 2027</li>
+</ul>
+</li>
+
+<li>همچنین دو سیستم پردازش:
+<ul>
+<li><strong>Tianchi256</strong></li>
+
+<li><strong>Tianchi512</strong><br>با <strong>۵۰٪ عملکرد بهتر</strong> نسبت به نسل قبلی.</li>
+</ul>
+</li>
+
+<li>هدف کلی: هم‌راستا با استراتژی چین برای <strong>خودکفایی تراشه‌های AI</strong> و کاهش وابستگی به NVIDIA/AMD.</li>
+</ul>
+<hr>
+<h3>چرا این خبر بسیار مهم است؟</h3>
+
+<p>این اتفاق نشان می‌دهد که رقابت AI دیگر فقط رقابت مدل‌های زبانی (LLM) نیست…<br><strong>جنگ واقعی در لایه‌ی تراشه‌هاست.</strong></p>
+
+<p>و Baidu عملاً وارد رقابت با NVIDIA، AMD، Google TPU و Huawei Ascend شده است.</p>
+<hr>
+<h3><strong>۱. تحلیل فنی (Technical Analysis)</strong></h3>
+
+<h3><strong>۱) M100 – نسل جدید تراشه‌های استنتاج</strong></h3>
+
+<ul>
+<li>طراحی شده برای <strong>Inference at Scale</strong></li>
+
+<li>رقیب مستقیم:
+<ul>
+<li>NVIDIA H20 / L20 (در بازار چین)</li>
+
+<li>Huawei Ascend 910C</li>
+</ul>
+</li>
+
+<li>اهمیت:<br>استنتاج مهم‌ترین بخش بازار AI است، زیرا <em>استفاده واقعی</em> از مدل‌ها آنجاست (نه فقط آموزش).</li>
+</ul>
+
+<p>M100 احتمالاً روی بهره‌وری انرژی، Latency پایین و توان عملیاتی بالا تمرکز دارد.</p>
+<hr>
+<h3><strong>۲) M300 – تراشه آموزش مدل‌های بزرگ (2027)</strong></h3>
+
+<p>این تراشه پیام مهمی دارد:</p>
+
+<blockquote>
+<p>چین می‌خواهد در سطح <em>GPUهای آموزش LLM</em> مستقل شود.</p>
+</blockquote>
+
+<p>M300 هدفش رقابت با:</p>
+
+<ul>
+<li>NVIDIA H200/HX200</li>
+
+<li>AMD MI300X</li>
+
+<li>Huawei Ascend 2000</li>
+</ul>
+
+<p>این یعنی چین جهشی بزرگ از «جایگزینی استنتاج» به «آموزش LLMهای عظیم» انجام می‌دهد.</p>
+<hr>
+<h3><strong>۳) Tianchi256 و Tianchi512</strong></h3>
+
+<p>این‌ها <strong>سیستم‌های کامل AI Server</strong> هستند، نه صرفاً تراشه.</p>
+
+<ul>
+<li>مشابه NVIDIA DGX</li>
+
+<li>نسخه چینی یک <strong>AI Compute Cluster</strong></li>
+
+<li>%۵۰ افزایش عملکرد =
+<ul>
+<li>افزایش Memory BW</li>
+
+<li>بهبود شبکه‌ی ارتباطی (Interconnect)</li>
+
+<li>بهبود حرارتی و مصرف انرژی</li>
+</ul>
+</li>
+</ul>
+
+<p>Message: چین فقط تراشه نمی‌سازد، <strong>تمام اکوسیستم سخت‌افزاری AI</strong> را ایجاد می‌کند.</p>
+<hr>
+<h3><strong>۲. تحلیل ژئوپلیتیک و اقتصادی</strong></h3>
+
+<h2><strong>۱) پاسخ مستقیم به محدودیت‌های آمریکا</strong></h2>
+
+<p>تحریم‌های آمریکا برای جلوگیری از دسترسی چین به GPUهای قدرتمند، باعث شد شرکت‌های چینی:</p>
+
+<ul>
+<li>راه‌حل داخلی ارائه دهند</li>
+
+<li>زنجیره تأمین خود را کامل کنند</li>
+
+<li>وابستگی به سیلیکون غربی را حذف کنند</li>
+</ul>
+
+<p>Baidu یکی از ۳ بازیگر اصلی (کنار Huawei و Alibaba) در این نقشه است.</p>
+<hr>
+<h2><strong>۲) سرعت چین در «خودکفایی تراشه»</strong></h2>
+
+<p>این رونمایی نشان می‌دهد:</p>
+
+<ul>
+<li>چین از ۲۰۲۳ به بعد یک مسیر «۲۰۳۰ را در ۵ سال» فشرده کرده است.</li>
+
+<li>از سطح «تراشه‌های نه‌چندان رقابتی» به «رقیب مستقیم NVIDIA» رسیده‌اند.</li>
+
+<li>تا ۲۰۲۷ احتمالاً چین <strong>شبکه‌ای از مگاسرورها و ابررایانه‌های AI بومی</strong> خواهد داشت.</li>
+</ul>
+
+<p>این می‌تواند بازار GPU جهان را دگرگون کند.</p>
+<hr>
+<h3><strong>۳. پیامدهای بازار جهانی (Market Impact)</strong></h3>
+
+<h3><strong>۱) فشار شدید روی NVIDIA</strong></h3>
+
+<p>اگرچه عملکرد تراشه‌های چینی هنوز کاملاً جای NVIDIA را نمی‌گیرد، اما:</p>
+
+<ul>
+<li>بخش بزرگی از <em>بازار چین</em> (۳۰٪ از بازار AI دنیا) دیگر به NVIDIA دسترسی ندارد.</li>
+
+<li>چین یک «بازار داخلی غول‌پیکر» دارد که می‌تواند تا سال ۲۰۳۰ اکوسیستم خود را پرورش دهد.</li>
+</ul>
+
+<p>این یعنی:</p>
+
+<ul>
+<li>NVIDIA رشدش محدود می‌شود</li>
+
+<li>اکوسیستم بسته‌ی چینی شکل می‌گیرد</li>
+
+<li>شرکت‌های آسیایی قدرت بیشتری پیدا می‌کنند</li>
+</ul>
+<hr>
+<h3><strong>۲) فرصت جدید برای رقبا: AMD و Intel</strong></h3>
+
+<p>با افزایش تولید تراشه‌های چینی، کشورهایی که در تحریم نیستند (مثل ایران) می‌توانند از:</p>
+
+<ul>
+<li>سامانه‌های چینی</li>
+
+<li>GPUهای غیربومی غرب</li>
+
+<li>همکاری با تأمین‌کنندگان آسیایی</li>
+</ul>
+
+<p>بیشتر استفاده کنند.</p>
+<hr>
+<h3><strong>۴. پیامدهای مهم برای ایران و منطقه</strong></h3>
+
+<p>این بخش بسیار کلیدی است.</p>
+
+<h3><strong>۱) فرصت برای جایگزینی سخت‌افزار غربی با سخت‌افزار آسیایی</strong></h3>
+
+<p>با ظهور تراشه‌های چینی:</p>
+
+<ul>
+<li>کشورهای تحریم‌شده (ایران)</li>
+
+<li>و کشورهای متمایل به چین (امارات، عربستان، ترکیه)</li>
+</ul>
+
+<p>می‌توانند از GPUهای چینی استفاده کنند؛ از نظر اقتصادی <strong>سهم هزینه ۳۰٪ کمتر</strong> است.</p>
+<hr>
+<h3><strong>۲) امکان ایجاد زیرساخت‌های بومی AI در ایران</strong></h3>
+
+<p>اگر ایران به تراشه‌های M100 یا M300 دسترسی پیدا کند:</p>
+
+<ul>
+<li>هزینه‌ی ساخت دیتاسنترهای AI کاهش می‌یابد</li>
+
+<li>توان پردازشی برای مدل‌های بومی (مثل مدل پزشکی یا مدل آموزشی که گفته بودید) بسیار بیشتر می‌شود</li>
+
+<li>می‌توان Clusterهای AI با هزینه خیلی کمتر ساخت</li>
+</ul>
+<hr>
+<h3><strong>۳) فرصت برای شرکت‌ها و استارتاپ‌های ایرانی</strong></h3>
+
+<p>سه مسیر طلایی وجود دارد:</p>
+
+<h4><strong>۱) واردات و توزیع سخت‌افزار AI چینی</strong></h4>
+
+<p>بازاری عظیم برای AI Servers چینی در ایران باز خواهد شد.</p>
+
+<h4><strong>۲) ساخت دیتاسنترهای AI بومی</strong></h4>
+
+<p>با هزینه کمتر و پرفرمنس قابل‌قبول.</p>
+
+<h4><strong>۳) خدمات مبتنی بر GPU چینی</strong></h4>
+
+<p>مثل:</p>
+
+<ul>
+<li>اجاره توان پردازشی</li>
+
+<li>آموزش مدل‌های ایرانی</li>
+
+<li>ساخت چارچوب‌های Fine-tuning</li>
+</ul>
+
+<p>سرمایه‌گذاری در این حوزه آینده‌دار است.</p>
+<hr>
+<h3><strong>۴) پیام برای دانشگاه‌ها و پژوهشگران</strong></h3>
+
+<p>اگر چین به سمت آموزش مدل‌های فوق‌العاده بزرگ با M300 برود، ما باید:</p>
+
+<ul>
+<li>همکاری تحقیقاتی</li>
+
+<li>دسترسی به سخت‌افزار</li>
+
+<li>ساخت مدل مشترک</li>
+</ul>
+
+<p>را در نظر بگیریم.</p>
+<hr>
+<h3><strong>جمع‌بندی اصلی</strong></h3>
+
+<p>این خبر یک پیام روشن دارد:</p>
+
+<blockquote>
+<p><strong>چین با سرعتی بی‌سابقه در حال تبدیل شدن به یک قدرت کامل در تراشه‌های AI است؛ نه‌تنها در سطح مدل‌ها، بلکه در زیرساخت پایه.</strong></p>
+</blockquote>
+
+<p>و این تحول جهانی:</p>
+
+<ul>
+<li>بازار تراشه را تغییر می‌دهد</li>
+
+<li>رقابت AI را دگرگون می‌کند</li>
+
+<li>فرصت‌های بزرگی برای منطقه ما ایجاد می‌کند</li>
+</ul>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تراشه"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-14T17:12:23.000Z","children":"۲۳ آبان ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","تراشه",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تراشه"}],["$","span","سخت-افزار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سخت افزار"}]]]}],["$","h1",null,{"children":"Baidu تراشه‌های AI جدید خود را رونمایی کرد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"Baidu (واحد تراشه‌سازی Kunlunxin) دو تراشه جدید AI به نام‌های M100 (برای استنتاج مقیاس‌ بالا) برای سال ۲۰۲۶ و M300 (برای آموزش/استنتاج بسیار بزرگ) برای سال ۲۰۲۷ معرفی کرد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+29:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2a:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","baidu",{"children":["$","bdi",null,{"children":["#","Baidu"]}]}],["$","span","chip",{"children":["$","bdi",null,{"children":["#","Chip"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","hardware",{"children":["$","bdi",null,{"children":["#","Hardware"]}]}],["$","span","huawei-ascend",{"children":["$","bdi",null,{"children":["#","Huawei Ascend"]}]}],["$","span","llm",{"children":["$","bdi",null,{"children":["#","LLM"]}]}],["$","span","m300",{"children":["$","bdi",null,{"children":["#","M300"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L3","fahmio",{"href":"/fa/products/fahmio","children":["فهمیو"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-11000",{"href":"/fa/news/baidu-چیپهای-جدید-ai-عرضه-کرد-گام-چین-برای-خو","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-23T09:24:42.000Z","children":"۲ آذر ۱۴۰۴"}],["$","h3",null,{"children":"Baidu چیپ‌های جدید AI عرضه کرد: گام چین برای خودکفایی"}],["$","p",null,{"children":"این اقدام در چارچوب فشارهای آمریکا بر صادرات فناوری به چین و تلاش چین برای خودکفایی در زنجیره تأمین فناوری است."}]]}],["$","$L3","legacy-9577",{"href":"/fa/news/broadcom-تراشه-شبکه-thor-ultra-را-معرفی-میکند","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-15T09:04:06.000Z","children":"۲۳ مهر ۱۴۰۴"}],["$","h3",null,{"children":"Broadcom تراشه شبکه «Thor Ultra» را معرفی می‌کند"}],["$","p",null,{"children":"Broadcom از رونمایی تراشه شبکه جدیدی به نام Thor Ultra خبر داده است که برای مراکز داده AI طراحی شده و قرار است مستقیماً با تراشه‌های شبکه انویدیا رقابت کند."}]]}],["$","$L3","legacy-9532",{"href":"/fa/news/openai-با-broadcom-وارد-همکاری-ساخت-چیپ-سفارشی-میش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-14T08:35:06.000Z","children":"۲۲ مهر ۱۴۰۴"}],["$","h3",null,{"children":"OpenAI با Broadcom وارد همکاری ساخت چیپ سفارشی می‌شود"}],["$","p",null,{"children":"OpenAI اعلام کرده است که با Broadcom همکاری خواهد کرد تا اولین چیپ هوش مصنوعی اختصاصی خود را طراحی کنند، با هدف استقرار در زیرساخت محاسباتی عظیم در بازه زمانی ۲۰۲۶ تا ۲۰۲۹."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/salesforce-استارتاپ-doti-را-برای-جستوجوی-سازمانی","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"Salesforce استارتاپ Doti را برای جست‌وجوی سازمانی مبتنی بر AI خریداری می‌کند"}]]}],["$","$L3",null,{"href":"/fa/news/تحولات-ai-در-زیرساخت-ساخت-و-عمران-ai-زیربن","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"تحولات AI در زیرساخت ساخت و عمران: «AI زیربنای آینده‌ی زیرساخت‌هاست»"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Baidu تراشه‌های AI جدید خود را رونمایی کرد | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"Baidu (واحد تراشه‌سازی Kunlunxin) دو تراشه جدید AI به نام‌های M100 (برای استنتاج مقیاس‌ بالا) برای سال ۲۰۲۶ و M300 (برای آموزش/استنتاج بسیار بزرگ) برای سال ۲۰۲۷ معرفی کرد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/baidu-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7%DB%8C-ai-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AE%D9%88%D8%AF-%D8%B1%D8%A7-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%DA%A9%D8%B1%D8%AF/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/baidu-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7%DB%8C-ai-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AE%D9%88%D8%AF-%D8%B1%D8%A7-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%DA%A9%D8%B1%D8%AF/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/baidu-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7%DB%8C-ai-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AE%D9%88%D8%AF-%D8%B1%D8%A7-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%DA%A9%D8%B1%D8%AF/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/baidu-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7%DB%8C-ai-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AE%D9%88%D8%AF-%D8%B1%D8%A7-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%DA%A9%D8%B1%D8%AF/"}],["$","meta","16",{"property":"og:title","content":"Baidu تراشه‌های AI جدید خود را رونمایی کرد"}],["$","meta","17",{"property":"og:description","content":"Baidu (واحد تراشه‌سازی Kunlunxin) دو تراشه جدید AI به نام‌های M100 (برای استنتاج مقیاس‌ بالا) برای سال ۲۰۲۶ و M300 (برای آموزش/استنتاج بسیار بزرگ) برای سال ۲۰۲۷ معرفی کرد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/baidu-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7%DB%8C-ai-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AE%D9%88%D8%AF-%D8%B1%D8%A7-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%DA%A9%D8%B1%D8%AF/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"Baidu تراشه‌های AI جدید خود را رونمایی کرد"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-11-14T17:12:23.000Z"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}]}],"$L28"]}]
+10:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+16:true
+2b:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","27",{"property":"article:modified_time","content":"2025-11-14T17:14:39.000Z"}]
+1d:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1e:["$","meta","29",{"name":"twitter:title","content":"Baidu تراشه‌های AI جدید خود را رونمایی کرد"}]
+1f:["$","meta","30",{"name":"twitter:description","content":"Baidu (واحد تراشه‌سازی Kunlunxin) دو تراشه جدید AI به نام‌های M100 (برای استنتاج مقیاس‌ بالا) برای سال ۲۰۲۶ و M300 (برای آموزش/استنتاج بسیار بزرگ) برای سال ۲۰۲۷ معرفی کرد."}]
+20:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+21:["$","meta","32",{"name":"twitter:image:alt","content":"Baidu تراشه‌های AI جدید خود را رونمایی کرد"}]
+22:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+23:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+24:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+25:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+26:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+27:["$","$L2b","38",{}]
+28:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

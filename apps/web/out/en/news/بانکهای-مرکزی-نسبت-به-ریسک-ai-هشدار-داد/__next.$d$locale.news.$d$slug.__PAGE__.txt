@@ -1,0 +1,248 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T68f,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/بانکهای-مرکزی-نسبت-به-ریسک-ai-هشدار-داد#article","headline":"بانک‌های مرکزی نسبت به ریسک AI هشدار داده‌اند","description":"این هشدار یعنی AI دیگر صرفاً حوزه تکنولوژی نیست، بلکه به مسائل کلان مالی، نظام بانکی و اقتصاد جهانی نیز ارتباط دارد.","inLanguage":"en-US","datePublished":"2025-11-27T11:54:48.000Z","dateModified":"2025-11-27T12:03:52.000Z","articleSection":"اقتصاد","keywords":"AI, AI Supervisory, Central Banks, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/بانکهای-مرکزی-نسبت-به-ریسک-ai-هشدار-داد"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/بانکهای-مرکزی-نسبت-به-ریسک-ai-هشدار-داد#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"اقتصاد","item":"https://amirmotefaker.ir/en/news/بانکهای-مرکزی-نسبت-به-ریسک-ai-هشدار-داد"}]}]}4:T34d7,<ul>
+<li>گزارش تازه‌ای نشان می‌دهد که <a href="https://www.idnfinancials.com/news/59110/survey-reveals-central-banks-wary-of-ai-risks-could-trigger-a-crisis" target="_blank">بانک‌های مرکزی (Central Banks) درباره رشد سریع AI و دارایی‌های دیجیتال و خطرات بالقوه</a> آن هشدار داده‌اند؛ نگرانی اصلی از بابت «بحران مالی» و «ریسک سیستمیک» است.</li>
+
+<li><strong>تحلیل:</strong> این هشدار یعنی AI دیگر صرفاً حوزه تکنولوژی نیست — بلکه به مسائل کلان مالی، نظام بانکی و اقتصاد جهانی نیز ارتباط دارد. اگر اقتصاد و زیرساخت مالی طبق مقررات مطمئن و چارچوب پایدار نباشند، AI می‌تواند ریسک‌های بزرگ ایجاد کند. این موضوع برای دولت‌ها و بازارهای مالی (مثل کشورهای در حال توسعه) بسیار مهم است.<br><br>
+<p>طبق گزارش منتشرشده (منبع: idnfinancials.com)، گروهی از <strong>بانک‌های مرکزی و نهادهای مقررات‌گذار مالی</strong> در سطح جهانی هشدار داده‌اند که:</p>
+<ul>
+<li>
+<p>رشد بسیار سریع <strong>هوش مصنوعی</strong></p>
+</li>
+<li>
+<p>گسترش <strong>دارایی‌های دیجیتال</strong> (crypto, tokenized assets)</p>
+</li>
+<li>
+<p>وابستگی رو‌به‌رشد بازارهای مالی به <strong>AI-driven trading</strong></p>
+</li>
+</ul>
+<p>می‌تواند ریسک‌های سیستمیک ایجاد کند؛ یعنی ریسک‌هایی که کل سیستم مالی جهانی را تهدید می‌کند (Systemic Financial Risk).</p>
+<hr>
+<strong>۲. جزئیات فنی هشدار بانک‌های مرکزی</strong>
+<p>چند تهدید کلیدی در گزارش اشاره شده:</p>
+<h3><strong>۲.۱. AI می‌تواند چرخه‌های مالی را ناپایدارتر کند</strong></h3>
+<p>وقتی مدل‌های AI (مخصوصاً Large Models) برای:</p>
+<ul>
+<li>
+<p>تحلیل ریسک</p>
+</li>
+<li>
+<p>قیمت‌گذاری دارایی‌ها</p>
+</li>
+<li>
+<p>معاملات اتوماتیک<br>استفاده شوند، رفتار آنها ممکن است <strong>پیش‌بینی‌ناپذیر</strong> باشد.</p>
+</li>
+</ul>
+<p>اگر بسیاری از مؤسسات از مدل‌های مشابه استفاده کنند،<br>→ در یک بحران همه‌چیز هم‌زمان فرو می‌ریزد.</p>
+<h3><strong>۲.۲. وابستگی به AI می‌تواند منجر به «تقویت خطا» شود</strong></h3>
+<p>اگر یک مدل AI در ورودی داده اشتباه دریافت کند،<br>یا در inference دچار bias شود،<br>این خطا ممکن است در کل سیستم بانکی تکثیر شود.</p>
+<p>مثال:<br>مدل‌های ریسک اعتباری که اشتباه، بازار مسکن را بیش‌ازحد امن ارزیابی کنند.</p>
+<h3><strong>۲.۳. دارایی‌های دیجیتال و DeFi تهدیدکننده ثبات</strong></h3>
+<p>بانک‌های مرکزی نگران‌اند که</p>
+<ul>
+<li>
+<p>استیبل‌کوین‌ها</p>
+</li>
+<li>
+<p>توکن‌های غیرشفاف<br>پشتوانه مالی کافی نداشته باشند و باعث بحران نقدینگی شوند.</p>
+</li>
+</ul>
+<h3><strong>۲.۴. ریسک «تمرکز» در صنعت AI</strong></h3>
+<p>وابستگی جهان به چند شرکت محدود در زمینه مدل‌های بنیادین (NVIDIA, Google, OpenAI, Anthropic)<br>به معنای ریسک تمرکز است.</p>
+<p>اگر اشکالی در یک مدل گسترده رخ دهد، میلیاردها دلار دارایی ممکن است اشتباه قیمت‌گذاری شوند.</p>
+<h3><strong>۲.۵. تهدید برای امنیت سایبری بانک‌ها</strong></h3>
+<p>AI پیشرفته ابزار حمله برای هکرها را بسیار قوی‌تر کرده است.<br>بانک‌ها زیرساختی حیاتی هستند و یک حمله موفق می‌تواند آثار زنجیره‌ای داشته باشد.</p>
+<hr>
+<strong>۳. انگیزه‌ها و اهداف بانک‌های مرکزی</strong>
+<h3><strong>۳.۱. پیشگیری از بحران مالی مشابه ۲۰۰۸</strong></h3>
+<p>بانک‌های مرکزی نگران‌اند که AI باعث</p>
+<ul>
+<li>
+<p>سفته‌بازی</p>
+</li>
+<li>
+<p>رفتارهای توده‌ای</p>
+</li>
+<li>
+<p>افزایش سرعت سقوط بازار<br>شود.</p>
+</li>
+</ul>
+<h3><strong>۳.۲. حفظ کنترل بر سیاست پولی</strong></h3>
+<p>با رشد ارزهای دیجیتال و DeFi، بخشی از کنترل مالی از دست بانک‌های مرکزی خارج می‌شود.<br>آن‌ها با هشدارها قصد دارند وضع مقررات را تسریع کنند.</p>
+<h3><strong>۳.۳. محافظت از زیرساخت بانکی و تسویه بین‌المللی</strong></h3>
+<p>حتی یک خطای AI در سیستم‌های پرداخت می‌تواند تبعات جهانی داشته باشد.</p>
+<hr>
+<strong>۴. مزایا و فرصت‌ها (در کنار ریسک‌ها)</strong>
+<p>بانک‌های مرکزی فقط هشدار نمی‌دهند؛ بلکه نقش AI در بهبود سیستم مالی را هم می‌پذیرند:</p>
+<h3><strong>۴.۱. شناسایی ریسک در زمان واقعی (Real-time Risk Detection)</strong></h3>
+<p>AI می‌تواند:</p>
+<ul>
+<li>
+<p>بحران‌ها را زودتر تشخیص دهد</p>
+</li>
+<li>
+<p>رفتار بازار را دقیق‌تر تحلیل کند</p>
+</li>
+</ul>
+<h3><strong>۴.۲. کاهش تقلب و پول‌شویی</strong></h3>
+<p>مدل‌های پیشرفته AML می‌توانند الگوهای مخفی را کشف کنند.</p>
+<h3><strong>۴.۳. بهبود کارایی سیاست‌گذاری</strong></h3>
+<p>AI می‌تواند اثرات سیاست‌های مالی را پیش‌بینی کند.</p>
+<hr>
+<strong>۵. چالش‌ها و ریسک‌های کلیدی</strong>
+<h3><strong>۵.۱. ریسک‌های سیستمی (Systemic Risk)</strong></h3>
+<ul>
+<li>
+<p>مدل‌های مشابه</p>
+</li>
+<li>
+<p>خطاهای مشابه</p>
+</li>
+<li>
+<p>رفتار گروهی مشابه<br>→ تهدید بسیار جدی برای بازارهای جهانی.</p>
+</li>
+</ul>
+<h3><strong>۵.۲. ریسک اخلاقی و شفافیت</strong></h3>
+<p>بسیاری از مدل‌ها <strong>جعبه سیاه</strong> هستند.<br>بانک‌ها نمی‌توانند دقیقاً بفهمند چرا یک تصمیم گرفته می‌شود.</p>
+<h3><strong>۵.۳. ریسک امنیت سایبری</strong></h3>
+<p>AI حملات پیچیده‌تر و خودکارتر تولید می‌کند.</p>
+<h3><strong>۵.۴. ریسک مقرراتی</strong></h3>
+<p>کشورها قوانین متفاوت دارند؛<br>عدم هماهنگی می‌تواند منجر به سوءاستفاده شود.</p>
+<hr>
+<strong>۶. تأثیرات اقتصادی و اجتماعی</strong>
+<h3><strong>۶.۱. بر بازارهای مالی</strong></h3>
+<ul>
+<li>
+<p>احتمال افزایش نوسانات</p>
+</li>
+<li>
+<p>تغییر الگوی سرمایه‌گذاری</p>
+</li>
+<li>
+<p>شکاف میان کشورهای دارای زیرساخت AI و کشورهای فاقد آن</p>
+</li>
+</ul>
+<h3><strong>۶.2. بر کشورهای در حال توسعه</strong></h3>
+<p>کشورهایی که زیرساخت قوی ندارند،<br>ممکن است بیشتر آسیب ببینند زیرا توان تنظیم مقررات ندارند.</p>
+<h3><strong>۶.۳. بر امنیت اقتصادی جهانی</strong></h3>
+<p>AI می‌تواند مسیر حمله اقتصادی جدید ایجاد کند:</p>
+<ul>
+<li>
+<p>دستکاری قیمت‌ها</p>
+</li>
+<li>
+<p>تحلیل ماشینی برای معاملات با سرعت بالا</p>
+</li>
+<li>
+<p>حملات deepfake به سیستم‌های مالی</p>
+</li>
+</ul>
+<hr>
+<strong>۷. چشم‌انداز آینده و پیشنهادها</strong>
+<h3><strong>۷.۱. آینده سیاست مالی با AI</strong></h3>
+<p>تا سال ۲۰۳۰:</p>
+<ul>
+<li>
+<p>بانک‌های مرکزی «AI Supervisory» خواهند داشت</p>
+</li>
+<li>
+<p>مقررات سخت‌گیرانه‌تر روی AI مالی</p>
+</li>
+<li>
+<p>ایجاد AI sandbox برای استارتاپ‌های فین‌تک</p>
+</li>
+</ul>
+<h3><strong>۷.۲. پیشنهادها برای دولت‌ها</strong></h3>
+<ul>
+<li>
+<p>تنظیم مقررات سخت برای AI در تراکنش‌های مالی</p>
+</li>
+<li>
+<p>ایجاد استاندارد شفافیت مدل‌ها</p>
+</li>
+<li>
+<p>الزام به audit دوره‌ای مدل‌های AI</p>
+</li>
+</ul>
+<h3><strong>۷.۳. پیشنهاد برای شرکت‌ها</strong></h3>
+<ul>
+<li>
+<p>استفاده از AI با چارچوب امنیتی و کنترل داخلی</p>
+</li>
+<li>
+<p>ترکیب مدل‌های AI با انسان در تصمیم‌گیری‌های حساس</p>
+</li>
+<li>
+<p>تنوع‌بخشی به ابزارهای تحلیلی (عدم استفاده از یک مدل مشترک)</p>
+</li>
+</ul>
+<hr>
+<strong>۸. نتیجه‌گیری</strong>
+<p>هشدار بانک‌های مرکزی یک علامت بسیار مهم است:</p>
+<ul>
+<li>
+<p><strong>AI وارد مرحله تأثیرگذاری مستقیم بر ثبات اقتصاد جهانی شده است.</strong></p>
+</li>
+<li>
+<p>بخش مالی مانند انرژی یا سلامت نیست؛ هر خطا می‌تواند بحران جهانی ایجاد کند.</p>
+</li>
+<li>
+<p>بانک‌ها و دولت‌ها باید قبل از گسترش بی‌رویه AI در بازارهای مالی، چارچوب‌های نظارتی قوی طراحی کنند.</p>
+</li>
+<li>
+<p>برای کشورها و کسب‌وکارها، این هشدار به معنی ضرورت آمادگی، استانداردسازی و مدیریت ریسک است.<br><br></p>
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:<br><br></p>
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر<br><br></strong></p>
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.<br><br></p>
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.<br><br></p>
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.<br><br></p>
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.<br><br></p>
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.<br><br></p>
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط<br><br></p>
+<p>پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</p>
+</li>
+</ul>
+</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"اقتصاد"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-27T11:54:48.000Z","children":"November 27, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","اقتصاد",{"className":"NewsExperience-module__WTt2zq__catChip","children":"اقتصاد"}],["$","span","بانک",{"className":"NewsExperience-module__WTt2zq__catChip","children":"بانک"}],["$","span","دارایی-دیجیتال",{"className":"NewsExperience-module__WTt2zq__catChip","children":"دارایی دیجیتال"}]]]}],["$","h1",null,{"children":"بانک‌های مرکزی نسبت به ریسک AI هشدار داده‌اند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این هشدار یعنی AI دیگر صرفاً حوزه تکنولوژی نیست، بلکه به مسائل کلان مالی، نظام بانکی و اقتصاد جهانی نیز ارتباط دارد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+28:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+29:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-supervisory",{"children":["$","bdi",null,{"children":["#","AI Supervisory"]}]}],["$","span","central-banks",{"children":["$","bdi",null,{"children":["#","Central Banks"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-12817",{"href":"/en/news/آیا-ai-میتواند-۱۰۰-هزار-دلار-را-به-۱-میلی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-11T08:08:58.000Z","children":"January 11, 2026"}],["$","h3",null,{"children":"آیا AI می‌تواند ۱۰۰ هزار دلار را به ۱ میلیون دلار تبدیل کند؟"}],["$","p",null,{"children":"بحث سرمایه‌گذاری AI را داغ می‌کند، ممکن است ۲۰٪ تمرکز روی AI مالی افزایش یابد."}]]}],["$","$L3","legacy-10985",{"href":"/en/news/هشدار-تحلیلگر-bank-of-america-درباره-همکاری-شرکت","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-23T08:34:24.000Z","children":"November 23, 2025"}],["$","h3",null,{"children":"هشدار تحلیل‌گر Bank of America درباره همکاری شرکت‌های بزرگ با OpenAI"}],["$","p",null,{"children":"این خبر نشانه‌ است که صنعت هوش مصنوعی دارد از فاز «هیجان اولیه» عبور می‌کند و وارد فاز «ارزیابی ریسک و پایداری» شده است."}]]}],["$","$L3","legacy-10657",{"href":"/en/news/همکاری-راهبردی-monetary-authority-of-singapore-و-financial-conduct-authority-بریتانیا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-13T08:22:56.000Z","children":"November 13, 2025"}],["$","h3",null,{"children":"همکاری راهبردی Monetary Authority of Singapore و Financial Conduct Authority بریتانیا در حوزه FinTech و AI"}],["$","p",null,{"children":"تسهیل نوآوری مسئولانه در حوزه مالی، ایجاد فرصت‌های مقیاس منطقه‌ای و حرکت مشترک میان بازار سنگاپور و بریتانیا."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/اعلام-سرمایهگذاری-۵۰-میلیارد-دلاری-amazon","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"اعلام سرمایه‌گذاری ۵۰ میلیارد دلاری Amazon در AI و سوپرکامپیوتر برای دولت آمریکا"}]]}],["$","$L3",null,{"href":"/en/news/aramco-ventures-دفتر-جدید-سرمایهگذاری-ai-در-پاریس-ا","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"Aramco Ventures دفتر جدید سرمایه‌گذاری AI در پاریس افتتاح می‌کند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"بانک‌های مرکزی نسبت به ریسک AI هشدار داده‌اند | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"این هشدار یعنی AI دیگر صرفاً حوزه تکنولوژی نیست، بلکه به مسائل کلان مالی، نظام بانکی و اقتصاد جهانی نیز ارتباط دارد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%A8%D8%A7%D9%86%DA%A9%D9%87%D8%A7%DB%8C-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D9%86%D8%B3%D8%A8%D8%AA-%D8%A8%D9%87-%D8%B1%DB%8C%D8%B3%DA%A9-ai-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%A7%D8%AF/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A8%D8%A7%D9%86%DA%A9%D9%87%D8%A7%DB%8C-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D9%86%D8%B3%D8%A8%D8%AA-%D8%A8%D9%87-%D8%B1%DB%8C%D8%B3%DA%A9-ai-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%A7%D8%AF/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A8%D8%A7%D9%86%DA%A9%D9%87%D8%A7%DB%8C-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D9%86%D8%B3%D8%A8%D8%AA-%D8%A8%D9%87-%D8%B1%DB%8C%D8%B3%DA%A9-ai-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%A7%D8%AF/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A8%D8%A7%D9%86%DA%A9%D9%87%D8%A7%DB%8C-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D9%86%D8%B3%D8%A8%D8%AA-%D8%A8%D9%87-%D8%B1%DB%8C%D8%B3%DA%A9-ai-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%A7%D8%AF/"}],["$","meta","16",{"property":"og:title","content":"بانک‌های مرکزی نسبت به ریسک AI هشدار داده‌اند"}],["$","meta","17",{"property":"og:description","content":"این هشدار یعنی AI دیگر صرفاً حوزه تکنولوژی نیست، بلکه به مسائل کلان مالی، نظام بانکی و اقتصاد جهانی نیز ارتباط دارد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%A8%D8%A7%D9%86%DA%A9%D9%87%D8%A7%DB%8C-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D9%86%D8%B3%D8%A8%D8%AA-%D8%A8%D9%87-%D8%B1%DB%8C%D8%B3%DA%A9-ai-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%A7%D8%AF/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"بانک‌های مرکزی نسبت به ریسک AI هشدار داده‌اند"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-11-27T11:54:48.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}]}],"$L27"]}]
+f:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+15:true
+2a:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","27",{"property":"article:modified_time","content":"2025-11-27T12:03:52.000Z"}]
+1c:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1d:["$","meta","29",{"name":"twitter:title","content":"بانک‌های مرکزی نسبت به ریسک AI هشدار داده‌اند"}]
+1e:["$","meta","30",{"name":"twitter:description","content":"این هشدار یعنی AI دیگر صرفاً حوزه تکنولوژی نیست، بلکه به مسائل کلان مالی، نظام بانکی و اقتصاد جهانی نیز ارتباط دارد."}]
+1f:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+20:["$","meta","32",{"name":"twitter:image:alt","content":"بانک‌های مرکزی نسبت به ریسک AI هشدار داده‌اند"}]
+21:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+22:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+23:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+24:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+25:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+26:["$","$L2a","38",{}]
+27:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

@@ -1,0 +1,550 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T706,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/character-ai-اولین-فید-اجتماعی-بومی-هوش-مصنوعی-جه#article","headline":"Character.AI اولین فید اجتماعی بومی هوش مصنوعی جهان را راه‌اندازی می‌کند","description":"برای اولین‌بار، Character.AI کاربرانش را به مشارکت مستقیم در روایت دعوت می‌کند؛ با قالب‌هایی که داستان‌سرایی جمعی AI محور را ممکن کرده‌اند.","inLanguage":"fa-IR","datePublished":"2025-08-05T18:05:14.000Z","dateModified":"2025-08-05T18:13:53.000Z","articleSection":"هوش مصنوعی","keywords":"AI, Character.AI, Social Feed, هوش مصنوعی","wordCount":1600,"timeRequired":"PT8M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/character-ai-اولین-فید-اجتماعی-بومی-هوش-مصنوعی-جه"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/character-ai-اولین-فید-اجتماعی-بومی-هوش-مصنوعی-جه#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/character-ai-اولین-فید-اجتماعی-بومی-هوش-مصنوعی-جه"}]}]}4:T59ad,<p>Character.AI روز ۴ اوت ۲۰۲۵ از راه‌اندازی <a href="https://blog.character.ai/character-ai-launches-worlds-first-ai-native-social-feed/" target="_blank"><strong>اولین فید اجتماعی کاملاً بومی AI در جهان</strong></a> خبر داد؛ ویژگی‌ای که تجربه مصرف منفعل را به مشارکت خلاقانه تغییر می‌دهد .</p>
+<hr>
+<h3>ویژگی‌ها و قابلیت‌های کلیدی فید</h3>
+
+<ul>
+<li><a href="https://techcrunch.com/2025/08/04/character-ai-is-debuting-a-social-feed-within-the-app/" target="_blank"><strong>Chat Snippets</strong></a>: قطعات گفت‌وگوی جذاب کاربران با شخصیت‌های AI برای به اشتراک‌گذاری</li>
+
+<li><strong>Character Cards</strong>: کارت‌های نمایشی شخصیت‌های ساخته‌شده با امکان شروع فوری گپ</li>
+
+<li><strong>Streams</strong>: توانایی دعوت شخصیت‌ها به بحث، دیالوگ یا ساخت ویدیو بلاگ</li>
+
+<li><strong>AvatarFX</strong>: تولید ویدیو بر اساس تصویر و متن توسط مدل اختصاصی Character.AI</li>
+
+<li><a href="https://www.tomsguide.com/ai/character-ai-just-launched-an-ai-powered-social-feed-and-its-like-tiktok-meets-chatgpt" target="_blank"><strong>تولید تصویر پس‌زمینه (AI-generated backgrounds)</strong></a> بر اساس محتواهای گفتگو.</li>
+</ul>
+
+<p>این فید اکنون در اپ موبایل Android و iOS در دسترس است، پس از انتشار اولیه در نسخه وب در ژوئن گذشته .</p>
+<hr>
+<h3>چرا این تحول مهم است؟</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>جنبه</th>
+<th>تحلیل</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>تغییر تجربه کاربر</strong></td>
+<td>فاصله بین تولیدکننده و مصرف‌کننده محتوای AI از بین می‌رود — حالا همه می‌توانند علاوه بر دیده شدن، مشارکت خلاقانه نیز داشته باشند.</td>
+</tr>
+<tr>
+<td><strong>تمرکز بر روایت تعاملی</strong></td>
+<td>مدل تفکر جدید: محتوای تولیدشده قابل Remix، ادامه داستان یا شخصی‌سازی توسط کاربران است.</td>
+</tr>
+<tr>
+<td><strong>اولین حرکت جهانی AI‑Native Social</strong></td>
+<td>این پلتفرم اولین نمونه‌ای است که از ابتدا به‌صورت اجتماعی طراحی شده و AI در ساختار آن ذاتی بوده .</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>نگرانی‌ها و سیاست‌های ایمنی</h3>
+
+<ul>
+<li><strong>نظارت چهارگانه محتوا:</strong> ترکیبی از Classifierهای خودکار، تیم Trust &amp; Safety، گزارش کاربران و moderation مشارکتی جامعه.</li>
+
+<li><strong>سن‌سنجی محتوای نوجوانان:</strong> محدودیت محتوا برای کاربران زیر ۱۸ سال و ابزارهای ویژه امنیت.</li>
+
+<li><strong>امکان مخفی‌سازی و گزارش رفتار ناپسند توسط کاربر</strong>.</li>
+</ul>
+<hr>
+<h3>تاثیرات و آینده پلتفرم</h3>
+
+<h4>رشد تعامل و تولید محتوا</h4>
+
+<p>برای اولین‌بار، Character.AI کاربرانش را به مشارکت مستقیم در روایت دعوت می‌کند؛ با قالب‌هایی که داستان‌سرایی جمعی AI محور را ممکن کرده‌اند.</p>
+
+<h4>تهدیدات احتمالی</h4>
+
+<ul>
+<li>ایجاد محتوا با حس احساسات قوی، هم خطر سوء‌‌استفاده عاطفی دارد.</li>
+
+<li>نوجوانان ممکن است در تعاملات عمیق با شخصیت‌های AI آسیب‌پذیر شوند.</li>
+</ul>
+
+<h4>مزیت رقابتی</h4>
+
+<p>Character.AI در جریان رقابت با Meta و OpenAI، اولین حرکت‌کننده در زمینه ترکیب AI با شبکه اجتماعی بوده است. Meta و OpenAI نیز در حال توسعه ویژگی‌های مشابه هستند، اما هنوز نمونه تعاملی عمیق و بومی AI به این شکل ندارند.</p>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<p>Character.AI با راه‌اندازی فید اجتماعی AI‌محور، مرزهای تعریف‌شده برای محیط‌های گپ AI را جابجا کرده و فضای جدیدی برای <strong>تعامل خلاقانه کاربران با شخصیت‌های هوش مصنوعی</strong> ایجاد نموده است. گرچه مزیت اصلی این رویکرد، ایجاد مشارکت، نوآوری اجتماعی و سرگرمی نوین است، اما لازم است که زیرساخت‌های امنیت، سیاست‌گذاری محتوا و مراقبت روانی از کاربران در اولویت قرار گیرد.</p>
+
+<h3>تحلیل کامل مفهوم Social Feed</h3>
+
+<p><strong>Social Feed</strong> یا «خوراک اجتماعی»، مفهومی محوری در تجربه کاربری پلتفرم‌های رسانه اجتماعی، نرم‌افزارهای تعاملی و سیستم‌های محتوای دیجیتال است. این بخش به‌صورت خط زمانی (timeline) یا لیست پیوسته‌ای از محتوا ظاهر می‌شود که با استفاده از الگوریتم‌ها به‌صورت شخصی‌سازی‌شده برای هر کاربر نمایش داده می‌شود.</p>
+<hr>
+<h3><strong>تعریف دقیق Social Feed</strong></h3>
+
+<p>Social Feed مجموعه‌ای از محتواهای منتشرشده توسط کاربران، دوستان، برندها، یا سیستم‌های خودکار است که بر اساس اولویت‌بندی الگوریتمی یا ترتیب زمانی، به‌صورت اسکرول‌پذیر نمایش داده می‌شود.</p>
+<hr>
+<h3><strong>اهداف اصلی Social Feed</strong></h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>هدف</th>
+<th>توضیح</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>افزایش تعامل</strong></td>
+<td>کاربران با دیدن محتوای جذاب‌تر، بیشتر درگیر می‌شوند.</td>
+</tr>
+<tr>
+<td><strong>افزایش زمان حضور</strong></td>
+<td>طراحی اعتیادآور و پیمایش بی‌پایان باعث می‌شود کاربران زمان بیشتری صرف کنند.</td>
+</tr>
+<tr>
+<td><strong>شخصی‌سازی محتوا</strong></td>
+<td>با تحلیل علایق کاربر، محتوای مرتبط‌تری نمایش داده می‌شود.</td>
+</tr>
+<tr>
+<td><strong>نمایش تبلیغات هدفمند</strong></td>
+<td>الگوریتم‌ها، تبلیغات مرتبط را در لابلای پست‌ها قرار می‌دهند.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3><strong>اجزای تشکیل‌دهنده یک Social Feed مدرن</strong></h3>
+
+<ol>
+<li><strong>محتوای تولیدشده توسط کاربر (UGC)</strong>
+<ul>
+<li>عکس، ویدیو، متن یا استوری‌های کاربران</li>
+</ul>
+</li>
+
+<li><strong>محتوای برندها و اینفلوئنسرها</strong>
+<ul>
+<li>تبلیغات بومی (native ads)، کمپین‌های بازاریابی</li>
+</ul>
+</li>
+
+<li><strong>الگوریتم‌های رتبه‌بندی</strong>
+<ul>
+<li>هوش مصنوعی و یادگیری ماشین برای چینش محتوا</li>
+</ul>
+</li>
+
+<li><strong>پیشنهادات سیستم (AI-powered Suggestions)</strong>
+<ul>
+<li>محتواهای پیشنهادی خارج از حلقه دوستان</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h3><strong>نقش هوش مصنوعی در Social Feed</strong></h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>کاربرد</th>
+<th>نقش AI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>تحلیل رفتار کاربر</td>
+<td>ردیابی کلیک‌ها، تعاملات و زمان مشاهده</td>
+</tr>
+<tr>
+<td>شخصی‌سازی محتوا</td>
+<td>نمایش محتواهای مشابه علایق یا فعالیت‌های قبلی</td>
+</tr>
+<tr>
+<td>تشخیص محتواهای نامناسب</td>
+<td>فیلتر خودکار پست‌های دارای محتوای خشونت، نفرت یا پورنوگرافی</td>
+</tr>
+<tr>
+<td>زمان‌بندی انتشار</td>
+<td>تعیین بهترین زمان برای نمایش یا انتشار محتوا</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3><strong>پلتفرم‌هایی که از Social Feed استفاده می‌کنند</strong></h3>
+
+<ul>
+<li><strong>Facebook:</strong> الگوریتم News Feed برای اولویت‌بندی دوستان نزدیک و گروه‌های فعال</li>
+
+<li><strong>Instagram:</strong> Explore + Feed + Reels</li>
+
+<li><strong>LinkedIn:</strong> برای محتوای حرفه‌ای و مقالات</li>
+
+<li><strong>TikTok:</strong> الگوریتم For You Page کاملاً مبتنی بر یادگیری ماشین است</li>
+
+<li><strong>Twitter (X):</strong> دارای دو بخش الگوریتمی و زمانی</li>
+</ul>
+<hr>
+<h3><strong>چالش‌ها و انتقادات</strong></h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>چالش</th>
+<th>توضیح</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>فیلتر حبابی (Filter Bubble)</td>
+<td>کاربران فقط دیدگاه‌هایی مطابق نظر خود می‌بینند</td>
+</tr>
+<tr>
+<td>وابستگی بیش‌ازحد</td>
+<td>طراحی اعتیادآور باعث کاهش بهره‌وری کاربران می‌شود</td>
+</tr>
+<tr>
+<td>سوگیری الگوریتمی</td>
+<td>نمایش ناعادلانه پست‌ها به‌نفع برخی گروه‌ها یا دیدگاه‌ها</td>
+</tr>
+<tr>
+<td>نگرانی‌های حریم خصوصی</td>
+<td>تحلیل داده‌های حساس کاربران برای پیشنهاد محتوا و تبلیغ</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3><strong>آینده Social Feed</strong></h3>
+
+<ul>
+<li>استفاده از <strong>AI مولد</strong> برای ساخت خودکار محتوا</li>
+
+<li><strong>تعاملات صوتی</strong> و <strong>پادکست‌های ترکیبی</strong></li>
+
+<li>ظهور <strong>Social Feed در متاورس</strong> و تجربه‌های واقعیت افزوده</li>
+
+<li><strong>شفاف‌سازی الگوریتم‌ها</strong> برای افزایش اعتماد عمومی</li>
+</ul>
+<hr>
+<h3>جمع‌بندی نهایی</h3>
+
+<p>Social Feed به ستون فقرات تعامل دیجیتال در فضای آنلاین تبدیل شده و با تکیه بر هوش مصنوعی، به‌شدت شخصی‌سازی شده است. اگرچه موجب رشد اقتصاد دیجیتال و تعامل کاربران شده، اما چالش‌هایی مانند سوگیری، اعتیاد و حریم خصوصی نیز به‌دنبال داشته است.</p>
+
+<h3>طرح طراحی و توسعه پلتفرم ایرانی Social Feed مبتنی بر هوش مصنوعی</h3>
+
+<h4><strong>1. نمای کلی پلتفرم</strong></h4>
+
+<ul>
+<li><strong>هدف</strong>: ایجاد یک پلتفرم Social Feed ایرانی که از هوش مصنوعی برای شخصی‌سازی محتوا، فیلترگذاری هوشمند و تعاملات کاربرمحور استفاده کند.</li>
+
+<li><strong>ویژگی‌های کلیدی</strong>:
+<ul>
+<li><strong>شخصی‌سازی محتوا</strong>: پیشنهاد محتوا (متن، تصویر، ویدئو) بر اساس علایق کاربران با استفاده از الگوریتم‌های یادگیری ماشین.</li>
+
+<li><strong>پشتیبانی از زبان فارسی</strong>: پردازش زبان طبیعی (NLP) برای تحلیل و تولید محتوای فارسی.</li>
+
+<li><strong>تعاملات فرهنگی</strong>: توجه به حساسیت‌های فرهنگی و مذهبی ایران در فیلترگذاری و پیشنهاد محتوا.</li>
+
+<li><strong>عملکرد آفلاین</strong>: قابلیت کش کردن محتوا برای دسترسی در شرایط اینترنت ضعیف.</li>
+
+<li><strong>امنیت و حریم خصوصی</strong>: رمزنگاری داده‌ها و انطباق با قوانین حفاظت از داده‌های ایران.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>2. معماری فنی</strong></h4>
+
+<h5><strong>2.1. معماری کلی</strong></h5>
+
+<ul>
+<li><strong>فرانت‌اند</strong>: وب‌اپلیکیشن (React.js با Tailwind CSS) و اپلیکیشن موبایل (React Native) برای تجربه کاربری روان.</li>
+
+<li><strong>بک‌اند</strong>: سرور مبتنی بر Node.js با فریم‌ورک NestJS برای مدیریت APIها و تعاملات کاربر.</li>
+
+<li><strong>دیتابیس</strong>: ترکیبی از MongoDB (برای داده‌های غیرساختاریافته مانند پست‌ها) و PostgreSQL (برای داده‌های ساختاریافته مانند پروفایل کاربران).</li>
+
+<li><strong>زیرساخت هوش مصنوعی</strong>:
+<ul>
+<li>مدل‌های NLP برای تحلیل متن فارسی (مانند BERT-Persian یا ParsBERT).</li>
+
+<li>سیستم پیشنهاددهنده (Recommendation System) مبتنی بر Collaborative Filtering و Content-Based Filtering.</li>
+
+<li>پردازش تصویر/ویدئو برای تشخیص محتوا و برچسب‌گذاری خودکار.</li>
+</ul>
+</li>
+
+<li><strong>زیرساخت شبکه</strong>: استفاده از CDNهای محلی (مانند آروان یا زیتل) برای کاهش تأخیر و بهبود سرعت بارگذاری.</li>
+
+<li><strong>امنیت</strong>: رمزنگاری TLS برای ارتباطات و احراز هویت دو مرحله‌ای (2FA) برای کاربران.</li>
+</ul>
+
+<h5><strong>2.2. مدل هوش مصنوعی</strong></h5>
+
+<ul>
+<li><strong>مدل‌های یادگیری ماشین</strong>:
+<ul>
+<li><strong>ParsBERT</strong>: برای تحلیل متن فارسی، دسته‌بندی احساسات (Sentiment Analysis) و تشخیص محتوای نامناسب.</li>
+
+<li><strong>Collaborative Filtering</strong>: پیشنهاد محتوا بر اساس رفتار کاربران مشابه.</li>
+
+<li><strong>Content-Based Filtering</strong>: پیشنهاد محتوا بر اساس علایق قبلی کاربر (مانند موضوعات مورد علاقه).</li>
+
+<li><strong>Computer Vision</strong>: استفاده از مدل‌های YOLO یا EfficientNet برای تحلیل تصاویر و ویدئوها (تشخیص اشیا، چهره‌ها یا محتوای غیرمجاز).</li>
+</ul>
+</li>
+
+<li><strong>داده‌های آموزشی</strong>:
+<ul>
+<li>مجموعه داده‌های متن فارسی از شبکه‌های اجتماعی داخلی (مانند نمونه‌های عمومی آپارات یا بلاگ‌ها).</li>
+
+<li>داده‌های کاربر (با رضایت) برای بهبود شخصی‌سازی.</li>
+</ul>
+</li>
+
+<li><strong>فیلترگذاری فرهنگی</strong>:
+<ul>
+<li>استفاده از قوانین فیلترگذاری مبتنی بر هوش مصنوعی برای حذف محتوای غیرمجاز مطابق با قوانین ایران.</li>
+
+<li>برچسب‌گذاری محتوا با توجه به حساسیت‌های مذهبی و فرهنگی (مانند پرهیز از محتوای توهین‌آمیز به ارزش‌های اسلامی).</li>
+</ul>
+</li>
+</ul>
+
+<h5><strong>2.3. زیرساخت ابری</strong></h5>
+
+<ul>
+<li><strong>میزبانی</strong>: استفاده از سرورهای محلی (مانند دیتاسنترهای آسیاتک یا پارس‌آنلاین) برای انطباق با قوانین داده ایران.</li>
+
+<li><strong>مقیاس‌پذیری</strong>: معماری میکروسرویس برای مقیاس‌پذیری افقی با استفاده از Kubernetes.</li>
+
+<li><strong>ذخیره‌سازی</strong>: استفاده از سیستم‌های ذخیره‌سازی توزیع‌شده مانند Ceph برای محتوای چندرسانه‌ای.</li>
+</ul>
+
+<h3><strong>3. مدل مالی</strong></h3>
+
+<h4><strong>3.1. هزینه‌های سرمایه‌ای (CAPEX)</strong></h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th><strong>مورد</strong></th>
+<th><strong>هزینه (میلیارد تومان)</strong></th>
+<th><strong>توضیحات</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>زیرساخت سرور و شبکه</td>
+<td>50</td>
+<td>سرورهای محلی، CDN و تجهیزات شبکه</td>
+</tr>
+<tr>
+<td>توسعه نرم‌افزار</td>
+<td>20</td>
+<td>توسعه وب و اپلیکیشن موبایل (تیم 10 نفره برای 12 ماه)</td>
+</tr>
+<tr>
+<td>مدل‌های هوش مصنوعی</td>
+<td>15</td>
+<td>آموزش و استقرار مدل‌های ParsBERT و سیستم‌های پیشنهاددهنده</td>
+</tr>
+<tr>
+<td>زیرساخت ذخیره‌سازی</td>
+<td>10</td>
+<td>ذخیره‌سازی برای 1 پتابایت داده (پست‌ها، تصاویر، ویدئوها)</td>
+</tr>
+<tr>
+<td><strong>جمع کل CAPEX</strong></td>
+<td><strong>95</strong></td>
+<td> </td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h4><strong>3.2. هزینه‌های عملیاتی (OPEX) &#8211; سالانه</strong></h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th><strong>مورد</strong></th>
+<th><strong>هزینه (میلیارد تومان/سال)</strong></th>
+<th><strong>توضیحات</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>نیروی انسانی</td>
+<td>10</td>
+<td>تیم 20 نفره (توسعه‌دهندگان، متخصصان AI، پشتیبانی)</td>
+</tr>
+<tr>
+<td>مصرف برق و سرور</td>
+<td>5</td>
+<td>میزبانی سرورها در دیتاسنترهای محلی</td>
+</tr>
+<tr>
+<td>نگهداری و به‌روزرسانی</td>
+<td>3</td>
+<td>به‌روزرسانی نرم‌افزار و مدل‌های AI</td>
+</tr>
+<tr>
+<td>تبلیغات و بازاریابی</td>
+<td>5</td>
+<td>جذب کاربر از طریق شبکه‌های اجتماعی و رسانه‌های محلی</td>
+</tr>
+<tr>
+<td><strong>جمع کل OPEX</strong></td>
+<td><strong>23</strong></td>
+<td> </td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h4><strong>3.3. مدل درآمدی</strong></h4>
+
+<ul>
+<li><strong>تبلیغات هدفمند</strong>: نمایش تبلیغات مبتنی بر علایق کاربران (مشابه اینستاگرام).</li>
+
+<li><strong>اشتراک پریمیوم</strong>: ارائه قابلیت‌های پیشرفته (مانند تحلیل داده‌های کاربر یا محتوای بدون تبلیغات).</li>
+
+<li><strong>خدمات B2B</strong>: ارائه APIهای هوش مصنوعی به کسب‌وکارهای ایرانی برای تحلیل داده‌های اجتماعی.</li>
+
+<li><strong>درآمد تخمینی سالانه</strong>: 40 میلیارد تومان (با فرض جذب 1 میلیون کاربر فعال در سال اول).</li>
+
+<li><strong>دوره بازگشت سرمایه</strong>: حدود 3-4 سال.</li>
+</ul>
+
+<h3><strong>4. جدول زمانی توسعه</strong></h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th><strong>فاز</strong></th>
+<th><strong>فعالیت</strong></th>
+<th><strong>مدت زمان</strong></th>
+<th><strong>شروع &#8211; پایان</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>فاز 1: برنامه‌ریزی</strong></td>
+<td>تحلیل بازار، طراحی معماری و جمع‌آوری داده</td>
+<td>4 ماه</td>
+<td>مهر 1404 &#8211; دی 1404</td>
+</tr>
+<tr>
+<td><strong>فاز 2: توسعه اولیه</strong></td>
+<td>توسعه فرانت‌اند، بک‌اند و مدل‌های AI اولیه</td>
+<td>8 ماه</td>
+<td>بهمن 1404 &#8211; شهریور 1405</td>
+</tr>
+<tr>
+<td><strong>فاز 3: آزمایش و بهینه‌سازی</strong></td>
+<td>تست بتا، رفع اشکال و آموزش مدل‌های AI</td>
+<td>4 ماه</td>
+<td>مهر 1405 &#8211; دی 1405</td>
+</tr>
+<tr>
+<td><strong>فاز 4: راه‌اندازی</strong></td>
+<td>انتشار عمومی و بازاریابی</td>
+<td>2 ماه</td>
+<td>بهمن 1405 &#8211; اسفند 1405</td>
+</tr>
+<tr>
+<td><strong>فاز 5: بهره‌برداری</strong></td>
+<td>افزودن ویژگی‌های جدید و مقیاس‌پذیری</td>
+<td>از فروردین 1406</td>
+<td> </td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3><strong>5. ملاحظات فرهنگی و قانونی</strong></h3>
+
+<ul>
+<li><strong>زبان و محتوا</strong>: پشتیبانی کامل از زبان فارسی و گویش‌های محلی (مانند ترکی آذری یا کردی) با استفاده از مدل‌های NLP چندزبانه.</li>
+
+<li><strong>فیلترگذاری</strong>: انطباق با قوانین فیلترینگ ایران برای حذف محتوای غیرمجاز (مثلاً محتوای سیاسی یا غیراخلاقی).</li>
+
+<li><strong>حریم خصوصی</strong>: ذخیره‌سازی داده‌ها در سرورهای داخلی و انطباق با قانون حفاظت از داده‌های ایران.</li>
+
+<li><strong>رابط کاربری</strong>: طراحی UI/UX با توجه به فرهنگ بصری ایرانی (مانند استفاده از رنگ‌ها و آیکون‌های بومی).</li>
+</ul>
+
+<h3><strong>6. ریسک‌ها و راهکارها</strong></h3>
+
+<ul>
+<li><strong>ریسک فنی</strong>: کمبود داده‌های آموزشی فارسی. <strong>راهکار</strong>: همکاری با دانشگاه‌ها و استارتاپ‌های ایرانی برای جمع‌آوری داده.</li>
+
+<li><strong>ریسک قانونی</strong>: محدودیت‌های فیلترینگ. <strong>راهکار</strong>: توسعه سیستم فیلترگذاری قوی مبتنی بر AI.</li>
+
+<li><strong>ریسک زیرساختی</strong>: قطعی اینترنت. <strong>راهکار</strong>: قابلیت آفلاین و کش محتوا.</li>
+</ul>
+
+<h3><strong>7. توصیه‌ها</strong></h3>
+
+<ul>
+<li>همکاری با پارک علم و فناوری قزوین برای جذب استعدادهای محلی و کاهش هزینه‌ها.</li>
+
+<li>استفاده از CDNهای ایرانی مانند آروان برای بهبود سرعت و دسترسی.</li>
+
+<li>مذاکره با شرکت‌های فناوری ایرانی (مانند آپارات یا دیجی‌کالا) برای ادغام محتوا یا تبلیغات.</li>
+
+<li>سرمایه‌گذاری در آموزش نیروی انسانی برای توسعه مدل‌های AI بومی.</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-05T18:05:14.000Z","children":"۱۴ مرداد ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۸"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Character.AI اولین فید اجتماعی بومی هوش مصنوعی جهان را راه‌اندازی می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"برای اولین‌بار، Character.AI کاربرانش را به مشارکت مستقیم در روایت دعوت می‌کند؛ با قالب‌هایی که داستان‌سرایی جمعی AI محور را ممکن کرده‌اند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","character-ai",{"children":["$","bdi",null,{"children":["#","Character.AI"]}]}],["$","span","social-feed",{"children":["$","bdi",null,{"children":["#","Social Feed"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12836",{"href":"/fa/news/بوم-هوش-مصنوعی-در-مرحله-اولیه-حباب-است","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-11T08:29:06.000Z","children":"۲۱ دی ۱۴۰۴"}],["$","h3",null,{"children":"بوم هوش مصنوعی در مرحله اولیه حباب است"}],["$","p",null,{"children":"سرمایه‌گذاری AI را محتاط‌تر می‌کند، ممکن است ۲۰٪ اصلاح سهام AI رخ دهد."}]]}],["$","$L3","legacy-12829",{"href":"/fa/news/رشد-سهام-رهبر-چیپهای-ai-محاسباتی-چین","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-11T08:23:25.000Z","children":"۲۱ دی ۱۴۰۴"}],["$","h3",null,{"children":"رشد سهام رهبر چیپ‌های AI محاسباتی چین"}],["$","p",null,{"children":"بازار چیپ AI را داغ می‌کند، ممکن است ۲۰٪ سرمایه‌گذاری در چیپ‌های محلی افزایش یابد."}]]}],["$","$L3","legacy-12823",{"href":"/fa/news/ai-هنوز-در-وظایف-انسانی-ساده-ضعیف-است","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-11T08:16:23.000Z","children":"۲۱ دی ۱۴۰۴"}],["$","h3",null,{"children":"AI هنوز در وظایف انسانی ساده ضعیف است"}],["$","p",null,{"children":"نوآوری AI را محتاط‌تر می‌کند، ممکن است ۲۵٪ تمرکز روی ایمنی افزایش یابد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/grok-imagine،-تولیدکننده-تصویر-و-ویدیوی-هوش-مصنو","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"Grok Imagine، تولیدکننده تصویر و ویدیوی هوش مصنوعی جدید xAI، به شما امکان می‌دهد محتوای NSFW بسازید"}]]}],["$","$L3",null,{"href":"/fa/news/broadcom-تراشه-شبکهسازی-jericho4-را-برای-معماری-ai-مق","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"Broadcom تراشه شبکه‌سازی Jericho4 را برای معماری AI مقیاس‌پذیر رونمایی کرد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Character.AI اولین فید اجتماعی بومی هوش مصنوعی جهان را راه‌اندازی می‌کند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"برای اولین‌بار، Character.AI کاربرانش را به مشارکت مستقیم در روایت دعوت می‌کند؛ با قالب‌هایی که داستان‌سرایی جمعی AI محور را ممکن کرده‌اند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/character-ai-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D9%81%DB%8C%D8%AF-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%DB%8C-%D8%A8%D9%88%D9%85%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AC%D9%87/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/character-ai-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D9%81%DB%8C%D8%AF-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%DB%8C-%D8%A8%D9%88%D9%85%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AC%D9%87/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/character-ai-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D9%81%DB%8C%D8%AF-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%DB%8C-%D8%A8%D9%88%D9%85%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AC%D9%87/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/character-ai-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D9%81%DB%8C%D8%AF-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%DB%8C-%D8%A8%D9%88%D9%85%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AC%D9%87/"}],["$","meta","16",{"property":"og:title","content":"Character.AI اولین فید اجتماعی بومی هوش مصنوعی جهان را راه‌اندازی می‌کند"}],["$","meta","17",{"property":"og:description","content":"برای اولین‌بار، Character.AI کاربرانش را به مشارکت مستقیم در روایت دعوت می‌کند؛ با قالب‌هایی که داستان‌سرایی جمعی AI محور را ممکن کرده‌اند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/character-ai-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D9%81%DB%8C%D8%AF-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%DB%8C-%D8%A8%D9%88%D9%85%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AC%D9%87/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"Character.AI اولین فید اجتماعی بومی هوش مصنوعی جهان را راه‌اندازی می‌کند"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-08-05T18:05:14.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-08-05T18:13:53.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"Character.AI اولین فید اجتماعی بومی هوش مصنوعی جهان را راه‌اندازی می‌کند"}]
+20:["$","meta","30",{"name":"twitter:description","content":"برای اولین‌بار، Character.AI کاربرانش را به مشارکت مستقیم در روایت دعوت می‌کند؛ با قالب‌هایی که داستان‌سرایی جمعی AI محور را ممکن کرده‌اند."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"Character.AI اولین فید اجتماعی بومی هوش مصنوعی جهان را راه‌اندازی می‌کند"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

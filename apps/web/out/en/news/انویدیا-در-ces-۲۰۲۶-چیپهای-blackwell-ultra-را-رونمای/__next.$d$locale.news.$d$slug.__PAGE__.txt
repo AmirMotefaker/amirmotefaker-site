@@ -1,0 +1,120 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6f9,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/انویدیا-در-ces-۲۰۲۶-چیپهای-blackwell-ultra-را-رونمای#article","headline":"انویدیا در CES ۲۰۲۶ چیپ‌های Blackwell Ultra را رونمایی کرد","description":"بازار چیپ AI را داغ می‌کند، ممکن است ۳۰٪ عملکرد مدل‌های AI افزایش یابد.","inLanguage":"en-US","datePublished":"2026-01-08T08:00:02.000Z","dateModified":"2026-01-06T08:41:57.000Z","articleSection":"استراتژیک","keywords":"AI, Automotive & Autonomy, Data Centers & Cloud, Economy, Gaming & Entertainment, Nvidia, NVIDIA Blackwell B200, NVIDIA Blackwell Ultra, Robotics & Manufacturing, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/انویدیا-در-ces-۲۰۲۶-چیپهای-blackwell-ultra-را-رونمای"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/انویدیا-در-ces-۲۰۲۶-چیپهای-blackwell-ultra-را-رونمای#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"استراتژیک","item":"https://amirmotefaker.ir/en/news/انویدیا-در-ces-۲۰۲۶-چیپهای-blackwell-ultra-را-رونمای"}]}]}4:T295d,<p>انویدیا در روز دوم CES ۲۰۲۶ چیپ‌های Blackwell Ultra را معرفی کرد، با تمرکز روی عملکرد بالاتر برای AI enterprise و gaming، و ادعای ۲ برابر قدرت نسبت به نسل قبلی. <strong>تأثیر</strong>: بازار چیپ AI را داغ می‌کند – <a href="https://blogs.nvidia.com/blog/dgx-spark-and-station-open-source-frontier-models/" target="_blank">ممکن است ۳۰٪ عملکرد مدل‌های AI افزایش یابد.</a></p>
+
+<p>در حالی که CES ۲۰۲۶ با رونمایی‌های بزرگ tech ادامه دارد، انویدیا در روز دوم رویداد چیپ‌های Blackwell Ultra را معرفی کرد – با ادعای ۲ برابر قدرت نسبت به نسل قبلی، تمرکز روی عملکرد بالاتر برای AI enterprise، gaming و مراکز داده. گزارش NVIDIA Newsroom در ۶ ژانویه ۲۰۲۶، این چیپ‌ها را نسل بعدی GPUهای AI توصیف کرد، با بهبود در inference، training و کارایی انرژی. این رونمایی نه تنها هیجان بازار چیپ AI را برجسته می‌کند، بلکه سؤالی کلیدی مطرح می‌سازد: آیا Blackwell Ultra بازار چیپ AI را داغ می‌کند و ۳۰٪ عملکرد مدل‌های AI افزایش می‌یابد، یا چالش‌های انرژی، هزینه و رقابت رشد را محدود می‌کند؟ در این مقاله، جزئیات رونمایی را بررسی می‌کنیم، زمینه را تحلیل می‌کنیم، مزایا و معایب را برای صنایع مختلف ارزیابی می‌کنیم و به پیامدهای اقتصادی، فنی و استراتژیک می‌پردازیم.</p>
+
+<h4>زمینه و جزئیات رونمایی: از ۲ برابر قدرت تا تمرکز enterprise – CES ۲۰۲۶</h4>
+
+<p>NVIDIA Newsroom، رونمایی را بخشی از استراتژی AI انویدیا دانست. Blackwell Ultra، نسل پیشرفته معماری Blackwell است.</p>
+
+<p>جزئیات کلیدی رونمایی:</p>
+
+<ul>
+<li><strong>عملکرد</strong>: ادعای ۲ برابر قدرت نسبت به B200 – بهبود در FP4/FP8 برای inference سریع‌تر و training کارآمدتر.</li>
+
+<li><strong>تمرکز</strong>: AI enterprise (مراکز داده، cloud)، gaming (RTX با DLSS پیشرفته) و robotics – کارایی انرژی ۲۵٪ بهتر.</li>
+
+<li><strong>ویژگی‌ها</strong>: پشتیبانی از multi-GPU scaling، امنیت پیشرفته و ادغام با agentic AI.</li>
+
+<li><strong>زمان‌بندی</strong>: رونمایی در روز دوم CES (۶ ژانویه) – پیش‌فروش از نیمه ۲۰۲۶، قیمت بالا برای enterprise.</li>
+
+<li><strong>رقابت</strong>: پیشی از AMD/Intel – اما چالش با تولیدکنندگان چینی.</li>
+</ul>
+
+<p>انویدیا گفت: &#8220;Blackwell Ultra، AI را به سطح بعدی می‌برد – قدرت و کارایی بی‌نظیر&#8221;.</p>
+
+<h4>تحلیل: داغ کردن بازار چیپ AI با Blackwell Ultra – مزایا و معایب برای صنایع مختلف</h4>
+
+<p>گزارش NVIDIA، Blackwell Ultra را &#8220;تحول‌آفرین&#8221; توصیف می‌کند – جایی که قدرت بالاتر، عملکرد AI را افزایش می‌دهد. IDC پیش‌بینی کرد عملکرد مدل‌های AI ۳۰٪ افزایش یابد، و این داغ شدن واقعی است. دلایل اهمیت آن چندلایه است، با مزایا و معایب برای صنایع مختلف:</p>
+
+<ul>
+<li><strong>مراکز داده و cloud (Data Centers &amp; Cloud)</strong>: <strong>مزایا</strong>: inference ۲ برابر سریع‌تر، هزینه training را ۴۰٪ کم می‌کند – Microsoft/Azure سود می‌برند. <strong>معایب</strong>: مصرف انرژی بالا، ۲۵٪ کمبود برق ایجاد می‌کند – هزینه عملیاتی افزایش. درس: کارایی انرژی برای پایداری.</li>
+
+<li><strong>گیمینگ و سرگرمی (Gaming &amp; Entertainment)</strong>: <strong>مزایا</strong>: RTX با Blackwell، DLSS را ۳۰٪ بهتر می‌کند – gaming ultra-high FPS. <strong>معایب</strong>: قیمت بالا، ۲۰٪ دسترسی محدود – وابستگی به cloud. درس: GeForce NOW برای فراگیری.</li>
+
+<li><strong>رباتیک و تولید (Robotics &amp; Manufacturing)</strong>: <strong>مزایا</strong>: Physical AI با قدرت بالاتر، دقت ربات‌ها را ۳۵٪ افزایش می‌دهد – humanoid robots پیشرفته. <strong>معایب</strong>: هزینه چیپ، ۲۲٪ کارخانه‌های کوچک عقب می‌مانند. درس: upskilling برای ادغام.</li>
+
+<li><strong>خودرو و autonomy (Automotive &amp; Autonomy)</strong>: <strong>مزایا</strong>: پردازش realtime، ایمنی خودروهای خودران را ۳۰٪ افزایش می‌دهد – شرکا مانند Tesla. <strong>معایب</strong>: چالش انرژی باتری، ۲۰٪ هزینه خودرو بالا می‌رود. درس: بهینه‌سازی برای خودروهای الکتریکی.</li>
+
+<li><strong>اقتصاد کلی (Economy)</strong>: <strong>مزایا</strong>: داغ کردن بازار چیپ، GDP tech را رشد می‌دهد – شغل‌های جدید. <strong>معایب</strong>: افزایش قیمت، ۲۵٪ نابرابری ایجاد می‌کند – ریسک حباب. درس: سیاست‌های حمایتی برای دسترسی.</li>
+</ul>
+
+<p>درس کلی: Blackwell Ultra، بازار چیپ AI را داغ می‌کند – در ایران، با رشد مراکز داده (وزارت ارتباطات ۲۰۲۵)، ادغام چیپ‌های مشابه برای AI محلی مفید است، اما با تمرکز انرژی.</p>
+
+<p>سهام NVIDIA امروز ۱.۲٪ رشد کرد.</p>
+
+<h4>پیامدها: افزایش ۳۰٪ عملکرد AI، داغ‌تر شدن بازار و چالش انرژی</h4>
+
+<p>پیامدهای رونمایی، چندبعدی است:</p>
+
+<ul>
+<li><strong>اقتصادی</strong>: افزایش ۳۰٪ عملکرد – فروش چیپ رشد می‌کند.</li>
+
+<li><strong>فنی</strong>: بحث انرژی و امنیت ۳۰٪ افزایش – ریسک کمبود.</li>
+
+<li><strong>استراتژیک</strong>: ۲۵٪ شرکت‌ها Blackwell اولویت می‌دهند – ایران می‌تواند با چیپ محلی، ۱۰٪ رقابت افزایش دهد.</li>
+</ul>
+
+<h4>نتیجه‌گیری: NVIDIA Newsroom، صدای رونمایی Blackwell Ultra – ۲ برابر قدرت، کلید CES ۲۰۲۶</h4>
+
+<p>رونمایی انویدیا در CES ۲۰۲۶، چیپ‌های Blackwell Ultra را تحول‌آفرین نشان می‌دهد – با ۲ برابر قدرت، بازار چیپ AI را داغ می‌کند و ۳۰٪ عملکرد مدل‌های AI افزایش می‌یابد. جهان، به ویژه ایران، باید کارایی را اولویت دهد: چیپ AI نه فقط قدرتمند، بلکه پایدار است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"استراتژیک"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2026-01-08T08:00:02.000Z","children":"January 8, 2026"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","استراتژیک",{"className":"NewsExperience-module__WTt2zq__catChip","children":"استراتژیک"}],["$","span","اقتصاد",{"className":"NewsExperience-module__WTt2zq__catChip","children":"اقتصاد"}],["$","span","تراشه",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تراشه"}]]]}],["$","h1",null,{"children":"انویدیا در CES ۲۰۲۶ چیپ‌های Blackwell Ultra را رونمایی کرد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"بازار چیپ AI را داغ می‌کند، ممکن است ۳۰٪ عملکرد مدل‌های AI افزایش یابد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+27:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+28:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","automotive-autonomy",{"children":["$","bdi",null,{"children":["#","Automotive & Autonomy"]}]}],["$","span","data-centers-cloud",{"children":["$","bdi",null,{"children":["#","Data Centers & Cloud"]}]}],["$","span","economy",{"children":["$","bdi",null,{"children":["#","Economy"]}]}],["$","span","gaming-entertainment",{"children":["$","bdi",null,{"children":["#","Gaming & Entertainment"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","nvidia-blackwell-b200",{"children":["$","bdi",null,{"children":["#","NVIDIA Blackwell B200"]}]}],["$","span","nvidia-blackwell-ultra",{"children":["$","bdi",null,{"children":["#","NVIDIA Blackwell Ultra"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-12778",{"href":"/en/news/انویدیا-پلتفرم-rubin-را-برای-ai-نسل-بعدی-معرف","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-10T08:00:10.000Z","children":"January 10, 2026"}],["$","h3",null,{"children":"انویدیا پلتفرم Rubin را برای AI نسل بعدی معرفی کرد"}],["$","p",null,{"children":"AI enterprise را تحول می‌بخشد، ممکن است ۳۰٪ سرعت training افزایش یابد."}]]}],["$","$L3","legacy-12164",{"href":"/en/news/آیا-nvidia-هوش-مصنوعی-نظامی-چین-را-تقویت-می","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-21T10:40:43.000Z","children":"December 21, 2025"}],["$","h3",null,{"children":"آیا Nvidia هوش مصنوعی نظامی چین را تقویت می‌کند؟"}],["$","p",null,{"children":"تنش‌های AI جهانی را افزایش می‌دهد، ممکن است ۲۰٪ سیاست‌های صادراتی را تغییر دهد."}]]}],["$","$L3","legacy-12760",{"href":"/en/news/انویدیا-rtx-50-series-را-با-ai-boost-رونمایی-کرد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-09T08:18:24.000Z","children":"January 9, 2026"}],["$","h3",null,{"children":"انویدیا RTX 50 series را با AI Boost رونمایی کرد"}],["$","p",null,{"children":"گیمینگ را تحول می‌بخشد، ممکن است ۳۰٪ عملکرد کارت گرافیک افزایش یابد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/سامسونگ-bespoke-ai-laundry-combo-با-vision-ai-را-نشان-داد","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"سامسونگ Bespoke AI Laundry Combo با Vision AI را نشان داد"}]]}],["$","$L3",null,{"href":"/en/news/ces-۲۰۲۶-زنده-اخبار-بزرگترین-نمایشگاه-tech","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"CES ۲۰۲۶ زنده: اخبار بزرگ‌ترین نمایشگاه Tech جهان"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"انویدیا در CES ۲۰۲۶ چیپ‌های Blackwell Ultra را رونمایی کرد | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"بازار چیپ AI را داغ می‌کند، ممکن است ۳۰٪ عملکرد مدل‌های AI افزایش یابد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%D8%AF%D8%B1-ces-%DB%B2%DB%B0%DB%B2%DB%B6-%DA%86%DB%8C%D9%BE%D9%87%D8%A7%DB%8C-blackwell-ultra-%D8%B1%D8%A7-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%D8%AF%D8%B1-ces-%DB%B2%DB%B0%DB%B2%DB%B6-%DA%86%DB%8C%D9%BE%D9%87%D8%A7%DB%8C-blackwell-ultra-%D8%B1%D8%A7-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%D8%AF%D8%B1-ces-%DB%B2%DB%B0%DB%B2%DB%B6-%DA%86%DB%8C%D9%BE%D9%87%D8%A7%DB%8C-blackwell-ultra-%D8%B1%D8%A7-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%D8%AF%D8%B1-ces-%DB%B2%DB%B0%DB%B2%DB%B6-%DA%86%DB%8C%D9%BE%D9%87%D8%A7%DB%8C-blackwell-ultra-%D8%B1%D8%A7-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"انویدیا در CES ۲۰۲۶ چیپ‌های Blackwell Ultra را رونمایی کرد"}],["$","meta","17",{"property":"og:description","content":"بازار چیپ AI را داغ می‌کند، ممکن است ۳۰٪ عملکرد مدل‌های AI افزایش یابد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%D8%AF%D8%B1-ces-%DB%B2%DB%B0%DB%B2%DB%B6-%DA%86%DB%8C%D9%BE%D9%87%D8%A7%DB%8C-blackwell-ultra-%D8%B1%D8%A7-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"انویدیا در CES ۲۰۲۶ چیپ‌های Blackwell Ultra را رونمایی کرد"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2026-01-08T08:00:02.000Z"}],["$","meta","27",{"property":"article:modified_time","content":"2026-01-06T08:41:57.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}]}],"$L26"]}]
+f:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+15:true
+29:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1c:["$","meta","29",{"name":"twitter:title","content":"انویدیا در CES ۲۰۲۶ چیپ‌های Blackwell Ultra را رونمایی کرد"}]
+1d:["$","meta","30",{"name":"twitter:description","content":"بازار چیپ AI را داغ می‌کند، ممکن است ۳۰٪ عملکرد مدل‌های AI افزایش یابد."}]
+1e:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1f:["$","meta","32",{"name":"twitter:image:alt","content":"انویدیا در CES ۲۰۲۶ چیپ‌های Blackwell Ultra را رونمایی کرد"}]
+20:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+21:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+22:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+23:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+24:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+25:["$","$L29","38",{}]
+26:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

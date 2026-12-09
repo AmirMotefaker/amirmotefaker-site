@@ -1,0 +1,126 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T76e,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/هوش-مصنوعی-جدید-grammarly-میتواند-نمره-شما-را#article","headline":"هوش مصنوعی جدید Grammarly می‌تواند نمره شما را پیش‌بینی کند","description":"این ابزار با هدف کمک به دانشجویان برای پیش‌بینی نمره مقالات و تکالیف دانشگاهی طراحی شده و با استفاده از معیارهای درسی، روبریک‌ها و اطلاعات عمومی موجود درباره سبک ارزیابی اساتید، بازخوردهای شخصی‌سازی‌شده‌ای ارائه می‌دهد.","inLanguage":"en-US","datePublished":"2025-08-24T10:21:45.000Z","dateModified":"2025-08-24T10:24:11.000Z","articleSection":"آموزش","keywords":"AI, AI Agent, AI Grader, ChatGPT, Grammarly, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/هوش-مصنوعی-جدید-grammarly-میتواند-نمره-شما-را"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/هوش-مصنوعی-جدید-grammarly-میتواند-نمره-شما-را#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"آموزش","item":"https://amirmotefaker.ir/en/news/هوش-مصنوعی-جدید-grammarly-میتواند-نمره-شما-را"}]}]}4:T2da4,<p><a href="https://www.grammarly.com/ai-agents/ai-grader" target="_blank">گرامرلی</a> در تاریخ 18 آگوست 2025 از مجموعه‌ای از عوامل هوش مصنوعی (AI Agents) جدید خود رونمایی کرد که یکی از برجسته‌ترین آن‌ها، عامل <a href="https://www.theverge.com/news/760508/grammarly-ai-agents-help-students-educators" target="_blank">AI Grader</a> است. این ابزار با هدف کمک به دانشجویان برای <a href="https://www.tomsguide.com/ai/grammarly-just-added-9-ai-agents-heres-how-they-can-help-your-writing" target="_blank">پیش‌بینی نمره مقالات و تکالیف دانشگاهی</a> طراحی شده و با استفاده از معیارهای درسی، روبریک‌ها و اطلاعات عمومی موجود درباره سبک ارزیابی اساتید، بازخوردهای شخصی‌سازی‌شده‌ای ارائه می‌دهد. این قابلیت در کنار سایر عوامل هوش مصنوعی گرامرلی، مانند <a href="https://www.techradar.com/ai-platforms-assistants/grammarly-is-giving-students-ai-to-help-them-learn-and-maybe-succeed" target="_blank">Citation Finder و Reader Reactions</a>، نشان‌دهنده تلاش این شرکت برای ارائه ابزارهای پیشرفته‌تر برای پشتیبانی از فرآیند نوشتن است. در این تحلیل، ویژگی‌ها، کاربردها، محدودیت‌ها و تأثیرات این ابزار بررسی می‌شود.</p>
+
+<h3>ویژگی‌ها و نحوه عملکرد AI Grader</h3>
+
+<p>AI Grader یک عامل هوش مصنوعی است که به دانشجویان امکان می‌دهد قبل از ارسال تکالیف خود، نمره تخمینی را مشاهده کرده و بازخوردهای هدفمندی برای بهبود نوشته‌هایشان دریافت کنند. این ابزار در محیط نوشتاری جدید گرامرلی به نام &#8220;Docs&#8221; ادغام شده و از طریق یک پنل کناری در دسترس است.</p>
+
+<h3>نحوه استفاده</h3>
+
+<p>برای استفاده از AI Grader، کاربران باید مراحل زیر را طی کنند:</p>
+
+<ol>
+<li>ورود به حساب گرامرلی و باز کردن یک سند جدید در app.grammarly.com.</li>
+
+<li>جای‌گذاری متن پیش‌نویس یا نوشتن مستقیم در محیط Docs.</li>
+
+<li>فعال‌سازی عامل AI Grader از طریق پنل کناری.</li>
+
+<li>بارگذاری روبریک یا اطلاعات مرتبط با درس و استاد (در صورت وجود). در غیر این صورت، ابزار از دستورالعمل‌های داخلی خود استفاده می‌کند.</li>
+
+<li>دریافت نمره تخمینی و بازخوردهای شخصی‌سازی‌شده که به صورت بلادرنگ به‌روزرسانی می‌شوند.</li>
+</ol>
+
+<h3>قابلیت‌های کلیدی</h3>
+
+<ul>
+<li><strong>پیش‌بینی نمره</strong>: AI Grader با تحلیل متن، روبریک‌های درسی و اطلاعات عمومی در دسترس درباره سبک ارزیابی استاد، نمره‌ای تخمینی ارائه می‌دهد.</li>
+
+<li><strong>بازخورد هدفمند</strong>: این ابزار پیشنهادهایی برای بهبود متن ارائه می‌دهد که با نیازهای خاص تکلیف و انتظارات استاد هم‌راستا است.</li>
+
+<li><strong>انعطاف‌پذیری</strong>: AI Grader با انواع مقالات و تکالیف دانشگاهی در هر موضوع یا رشته‌ای که به زبان انگلیسی نوشته شده‌اند، سازگار است.</li>
+
+<li><strong>ادغام با Docs</strong>: محیط Docs به عنوان یک سطح نوشتاری مبتنی بر هوش مصنوعی، امکان استفاده هم‌زمان از چندین عامل هوش مصنوعی را فراهم می‌کند.</li>
+</ul>
+
+<h3>کاربردها و مزایا</h3>
+
+<p>AI Grader به دانشجویان کمک می‌کند تا قبل از ارسال تکالیف، نقاط ضعف کار خود را شناسایی کرده و آن‌ها را بهبود دهند. این ابزار به‌ویژه برای موارد زیر مفید است:</p>
+
+<ul>
+<li><strong>بهبود هدفمند</strong>: با ارائه بازخوردهای مبتنی بر روبریک و سبک ارزیابی استاد، دانشجویان می‌توانند تغییراتی دقیق و مؤثر در نوشته‌های خود اعمال کنند.</li>
+
+<li><strong>افزایش اعتماد به نفس</strong>: دانستن نمره تخمینی و دریافت پیشنهادهای اصلاحی به دانشجویان کمک می‌کند تا با اطمینان بیشتری تکالیف خود را ارسال کنند.</li>
+
+<li><strong>یادگیری مسئولانه با هوش مصنوعی</strong>: گرامرلی با تأکید بر حفظ اصالت نوشته‌ها و تشویق به بررسی سیاست‌های دانشگاهی در مورد استفاده از هوش مصنوعی، به دانشجویان کمک می‌کند تا مهارت‌های نوشتاری و سواد هوش مصنوعی خود را توسعه دهند.</li>
+</ul>
+
+<p>طبق گزارش گرامرلی، تنها 18 درصد از دانشجویان احساس می‌کنند که برای استفاده حرفه‌ای از هوش مصنوعی آماده هستند، در حالی که 66 درصد از کارفرمایان انتظار دارند نامزدهای شغلی دارای سواد هوش مصنوعی باشند. AI Grader با ارائه ابزارهای هدفمند، به دانشجویان کمک می‌کند تا این شکاف را پر کنند.</p>
+
+<h3>محدودیت‌ها و چالش‌ها</h3>
+
+<p>با وجود نوآوری‌های قابل توجه، AI Grader محدودیت‌هایی دارد که باید در نظر گرفته شوند:</p>
+
+<ul>
+<li><strong>عدم بررسی سرقت ادبی</strong>: AI Grader قابلیت بررسی سرقت ادبی را ندارد و کاربران باید از عوامل جداگانه‌ای مانند Plagiarism Checker و Citation Finder برای اطمینان از اصالت کار خود استفاده کنند.</li>
+
+<li><strong>دقت نسبی پیش‌بینی نمره</strong>: گرامرلی تأکید می‌کند که نمره تخمینی AI Grader نباید به عنوان نمره نهایی در نظر گرفته شود، زیرا عوامل انسانی و سبک‌های مختلف ارزیابی اساتید می‌توانند نتایج متفاوتی ایجاد کنند.</li>
+
+<li><strong>وابستگی به اطلاعات عمومی</strong>: این ابزار برای تحلیل سبک ارزیابی استاد به اطلاعات عمومی موجود در وب وابسته است، که ممکن است در مورد اساتیدی با حضور آنلاین محدود، ناکافی باشد.</li>
+
+<li><strong>خطرات استفاده از بازنویسی‌های هوش مصنوعی</strong>: پیشنهادهای بازنویسی ارائه‌شده توسط AI Grader توسط هوش مصنوعی تولید می‌شوند و ممکن است در صورت استفاده، متن را به عنوان محتوای تولیدشده توسط هوش مصنوعی شناسایی کنند. گرامرلی توصیه می‌کند که کاربران قبل از استفاده از این پیشنهادها، سیاست‌های دانشگاهی خود را بررسی کنند.</li>
+
+<li><strong>محدودیت دسترسی</strong>: در حال حاضر، AI Grader و سایر عوامل هوش مصنوعی در محیط Docs در دسترس هستند و برای کاربران رایگان تنها یک اسکن روزانه با سه پیشنهاد بازخورد ارائه می‌شود. برای دسترسی نامحدود، کاربران باید به طرح Grammarly Pro ارتقا یابند.</li>
+</ul>
+
+<h3>تأثیرات و چشم‌انداز</h3>
+
+<p>AI Grader بخشی از مجموعه‌ای از هشت عامل هوش مصنوعی جدید گرامرلی است که نشان‌دهنده تکامل این شرکت از یک ابزار ساده بررسی گرامر به یک پلتفرم جامع بهره‌وری است. این ابزار با تمرکز بر نیازهای دانشجویان، پاسخی به فشارهای فزاینده برای توسعه مهارت‌های هوش مصنوعی در کنار تخصص‌های دانشگاهی است. با این حال، همان‌طور که شلی پالمر، استاد دانشگاه سیراکیوز، اشاره کرده، استفاده گسترده از AI Grader ممکن است دینامیک‌های روان‌شناختی و آموزشی بین دانشجویان و اساتید را تغییر دهد. اگر مقالات بهینه‌شده توسط AI Grader نمره‌ای متفاوت از پیش‌بینی‌ها دریافت کنند، ممکن است چالش‌هایی برای اساتید و دانشجویان ایجاد شود.</p>
+
+<p>علاوه بر این، گرامرلی با ادغام این عوامل در بیش از 500,000 وب‌سایت و اپلیکیشن که در حال حاضر از خدمات آن پشتیبانی می‌کنند، قصد دارد دسترسی به این ابزارها را گسترش دهد. این حرکت می‌تواند رقابت را در بازار ابزارهای نوشتاری مبتنی بر هوش مصنوعی، مانند ProWritingAid و Hemingway Editor، تشدید کند.</p>
+
+<h3>مقایسه با ابزارهای دیگر</h3>
+
+<p>گرامرلی با ارائه مجموعه‌ای از عوامل تخصصی که نیازی به نوشتن پرامپت‌های پیچیده ندارند، خود را از ابزارهایی مانند ChatGPT متمایز می‌کند. برخلاف ابزارهای عمومی‌تر، AI Grader به‌طور خاص برای نیازهای دانشگاهی طراحی شده و با تمرکز بر حفظ اصالت و تقویت مهارت‌های نوشتاری، رویکردی مسئولانه‌تر به استفاده از هوش مصنوعی ارائه می‌دهد.</p>
+
+<h3>نتیجه‌گیری</h3>
+
+<p>AI Grader گرامرلی یک ابزار نوآورانه است که با ارائه پیش‌بینی نمره و بازخوردهای شخصی‌سازی‌شده، به دانشجویان کمک می‌کند تا تکالیف خود را با اطمینان بیشتری ارسال کنند. این ابزار با ادغام در محیط Docs و ارائه بازخوردهای مبتنی بر روبریک و سبک ارزیابی اساتید، تجربه‌ای متمرکز و کاربرمحور ارائه می‌دهد. با این حال، محدودیت‌هایی مانند عدم بررسی سرقت ادبی و وابستگی به اطلاعات عمومی، کاربران را ملزم به استفاده محتاطانه و مسئولانه می‌کند. با توجه به برنامه‌های گرامرلی برای گسترش دسترسی و بهبود قابلیت‌ها، AI Grader می‌تواند به یک ابزار کلیدی برای دانشجویان و حتی حرفه‌ای‌ها تبدیل شود که به دنبال بهبود کیفیت نوشته‌های خود هستند.</p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"آموزش"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-24T10:21:45.000Z","children":"August 24, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","آموزش",{"className":"NewsExperience-module__WTt2zq__catChip","children":"آموزش"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"هوش مصنوعی جدید Grammarly می‌تواند نمره شما را پیش‌بینی کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این ابزار با هدف کمک به دانشجویان برای پیش‌بینی نمره مقالات و تکالیف دانشگاهی طراحی شده و با استفاده از معیارهای درسی، روبریک‌ها و اطلاعات عمومی موجود درباره سبک ارزیابی اساتید، بازخوردهای شخصی‌سازی‌شده‌ای ارائه می‌دهد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-agent",{"children":["$","bdi",null,{"children":["#","AI Agent"]}]}],["$","span","ai-grader",{"children":["$","bdi",null,{"children":["#","AI Grader"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","grammarly",{"children":["$","bdi",null,{"children":["#","Grammarly"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"Linked portfolio products"}],["$","div",null,{"children":[["$","$L3","fahmio",{"href":"/en/products/fahmio","children":["Fahmio"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10754",{"href":"/en/news/بهروزرسانی-gpt-5-1-از-openai-با-قابلیتهای-استد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-16T08:41:16.000Z","children":"November 16, 2025"}],["$","h3",null,{"children":"به‌روزرسانی GPT-5.1 از OpenAI با قابلیت‌های استدلال تطبیقی و شخصیت‌های سفارشی"}],["$","p",null,{"children":"این مدل بر اساس پیچیدگی سؤال، فرآیند فکر کردن خود را تنظیم می‌کند و دقت در حل مسائل پیچیده مانند کدنویسی و تحلیل داده را تا ۳۰٪ افزایش می‌دهد."}]]}],["$","$L3","legacy-10148",{"href":"/en/news/google-llc-برنامه-۲۷۰-میلیارد-دلاری-برای-ai-در-جنو","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-26T09:48:36.000Z","children":"October 26, 2025"}],["$","h3",null,{"children":"Google LLC برنامه ۲۷۰ میلیارد دلاری برای AI در جنوب‌شرقی آسیا اعلام کرد"}],["$","p",null,{"children":"این اقدام نشان می‌دهد که غول‌های فناوری قصد دارند فراتر از بازارهای توسعه‌یافته حرکت کنند و اقتصادهای نوظهور را به‌عنوان کانون بعدی رشد AI ببینند."}]]}],["$","$L3","legacy-9927",{"href":"/en/news/مدارس-آمریکا-در-حال-تدوین-سیاستهای-ه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-20T09:16:36.000Z","children":"October 20, 2025"}],["$","h3",null,{"children":"مدارس آمریکا در حال تدوین سیاست‌های هوش مصنوعی «روی‌پرده» هستند"}],["$","p",null,{"children":"این روند نشان‌دهنده آن است که فناوری AI وارد محیط‌های حساس آموزشی شده و مسئولیت و تنظیم آن بیش از گذشته جدی شده است. شرکت‌های فناوری باید راهکارهای تنظیم‌پذیر، شفاف و اخلاق‌محور برای بازار آموزش ارائه کنند."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/گوگل-از-هر-۱۰-توسعهدهنده-بازیهای-وی","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"گوگل: از هر ۱۰ توسعه‌دهنده بازی‌های ویدیویی، ۹ نفر از هوش مصنوعی استفاده می‌کنند"}]]}],["$","$L3",null,{"href":"/en/news/مایکروسافت،-هوش-مصنوعی-copilot-را-مستقیماً-د","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"مایکروسافت، هوش مصنوعی Copilot را مستقیماً در اکسل راه‌اندازی کرد"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"هوش مصنوعی جدید Grammarly می‌تواند نمره شما را پیش‌بینی کند | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"این ابزار با هدف کمک به دانشجویان برای پیش‌بینی نمره مقالات و تکالیف دانشگاهی طراحی شده و با استفاده از معیارهای درسی، روبریک‌ها و اطلاعات عمومی موجود درباره سبک ارزیابی اساتید، بازخوردهای شخصی‌سازی‌شده‌ای ارائه می‌دهد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-grammarly-%D9%85%DB%8C%D8%AA%D9%88%D8%A7%D9%86%D8%AF-%D9%86%D9%85%D8%B1%D9%87-%D8%B4%D9%85%D8%A7-%D8%B1%D8%A7/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-grammarly-%D9%85%DB%8C%D8%AA%D9%88%D8%A7%D9%86%D8%AF-%D9%86%D9%85%D8%B1%D9%87-%D8%B4%D9%85%D8%A7-%D8%B1%D8%A7/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-grammarly-%D9%85%DB%8C%D8%AA%D9%88%D8%A7%D9%86%D8%AF-%D9%86%D9%85%D8%B1%D9%87-%D8%B4%D9%85%D8%A7-%D8%B1%D8%A7/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-grammarly-%D9%85%DB%8C%D8%AA%D9%88%D8%A7%D9%86%D8%AF-%D9%86%D9%85%D8%B1%D9%87-%D8%B4%D9%85%D8%A7-%D8%B1%D8%A7/"}],["$","meta","16",{"property":"og:title","content":"هوش مصنوعی جدید Grammarly می‌تواند نمره شما را پیش‌بینی کند"}],["$","meta","17",{"property":"og:description","content":"این ابزار با هدف کمک به دانشجویان برای پیش‌بینی نمره مقالات و تکالیف دانشگاهی طراحی شده و با استفاده از معیارهای درسی، روبریک‌ها و اطلاعات عمومی موجود درباره سبک ارزیابی اساتید، بازخوردهای شخصی‌سازی‌شده‌ای ارائه می‌دهد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-grammarly-%D9%85%DB%8C%D8%AA%D9%88%D8%A7%D9%86%D8%AF-%D9%86%D9%85%D8%B1%D9%87-%D8%B4%D9%85%D8%A7-%D8%B1%D8%A7/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}]
+10:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+16:true
+2f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1d:["$","meta","24",{"property":"og:image:alt","content":"هوش مصنوعی جدید Grammarly می‌تواند نمره شما را پیش‌بینی کند"}]
+1e:["$","meta","25",{"property":"og:type","content":"article"}]
+1f:["$","meta","26",{"property":"article:published_time","content":"2025-08-24T10:21:45.000Z"}]
+20:["$","meta","27",{"property":"article:modified_time","content":"2025-08-24T10:24:11.000Z"}]
+21:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","29",{"name":"twitter:title","content":"هوش مصنوعی جدید Grammarly می‌تواند نمره شما را پیش‌بینی کند"}]
+23:["$","meta","30",{"name":"twitter:description","content":"این ابزار با هدف کمک به دانشجویان برای پیش‌بینی نمره مقالات و تکالیف دانشگاهی طراحی شده و با استفاده از معیارهای درسی، روبریک‌ها و اطلاعات عمومی موجود درباره سبک ارزیابی اساتید، بازخوردهای شخصی‌سازی‌شده‌ای ارائه می‌دهد."}]
+24:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+25:["$","meta","32",{"name":"twitter:image:alt","content":"هوش مصنوعی جدید Grammarly می‌تواند نمره شما را پیش‌بینی کند"}]
+26:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+27:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+28:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+29:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2a:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2b:["$","$L2f","38",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

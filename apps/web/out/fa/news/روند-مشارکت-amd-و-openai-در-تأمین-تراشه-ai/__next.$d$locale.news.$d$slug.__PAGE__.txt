@@ -1,0 +1,140 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T719,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/روند-مشارکت-amd-و-openai-در-تأمین-تراشه-ai#article","headline":"روند مشارکت AMD و OpenAI در تأمین تراشه AI","description":"AMD و OpenAI یک توافق استراتژیک امضا کردند که بر اساس آن AMD تراشه‌های با کارایی بالا (Instinct MI450) را به OpenAI خواهد فروخت و امکان تأمین مقادیر قابل‌توجهی از قدرت پردازشی (gigawatts) را فراهم می‌آورد.","inLanguage":"fa-IR","datePublished":"2025-10-08T07:53:14.000Z","dateModified":"2025-10-08T07:54:44.000Z","articleSection":"تراشه","keywords":"AI, AMD, CUDA-based frameworks, GPT-6, GPU, Nvidia, OpenAI, PyTorch, Sora, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/روند-مشارکت-amd-و-openai-در-تأمین-تراشه-ai"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/روند-مشارکت-amd-و-openai-در-تأمین-تراشه-ai#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تراشه","item":"https://amirmotefaker.ir/fa/news/روند-مشارکت-amd-و-openai-در-تأمین-تراشه-ai"}]}]}4:T229e,<p>AMD و OpenAI یک توافق استراتژیک امضا کردند که بر اساس آن AMD تراشه‌های با کارایی بالا (Instinct MI450) را به OpenAI خواهد فروخت و امکان تأمین مقادیر قابل‌توجهی از <a href="https://apnews.com/article/openai-chatgpt-ai-chips-a4714748ede46621863f4860f608ac98" target="_blank">قدرت پردازشی (gigawatts)</a> را فراهم می‌آورد. <br><strong>تحلیل:</strong></p>
+
+<ul>
+<li>این توافق نشان‌دهنده تغییر در زنجیره تأمین AI است؛ OpenAI قصد دارد تنوع تأمین‌کننده داشته باشد و به سهم بازار AMD افزوده شود.</li>
+
+<li>برای AMD فرصتی است تا از انحصار غالب Nvidia بخشی از بازار GPUهای AI را تصاحب کند.</li>
+
+<li>اگر این پروژه به‌درستی پیش برود، ممکن است شاهد رقابت شدیدتر در سخت‌افزار AI باشیم.</li>
+</ul>
+
+<h3>۱. شکستن انحصار تاریخی انویدیا</h3>
+
+<p>تا امروز، بازار GPUهای مخصوص هوش مصنوعی تقریباً به‌طور کامل در اختیار <strong>NVIDIA</strong> بود (بیش از ۸۰٪ سهم بازار).<br>اما با ورود AMD و معرفی سری <strong>Instinct MI450</strong>، OpenAI عملاً در حال <strong>ایجاد تعادل استراتژیک در اکوسیستم سخت‌افزار AI</strong> است.</p>
+
+<p>هدف اصلی OpenAI روشن است:</p>
+
+<blockquote>
+<p>کاهش ریسک وابستگی به یک تأمین‌کننده واحد.</p>
+</blockquote>
+
+<p>این یعنی دیگر نمی‌خواهد در پروژه‌هایی مثل Sora یا GPT-Next به محدودیت عرضه یا قیمت‌گذاری انویدیا وابسته بماند.</p>
+<hr>
+<h3>۲. مفهوم &#8220;gigawatts&#8221; و تغییر مقیاس</h3>
+
+<p>عبارت &#8220;تأمین مقادیر قابل‌توجهی از قدرت پردازشی (gigawatts)&#8221; نکته‌ی کلیدی دارد:<br>زیرساخت‌های AI اکنون نه بر حسب سرورها، بلکه بر حسب <strong>مصرف انرژی و توان پردازشی کلان‌مقیاس</strong> سنجیده می‌شوند.</p>
+
+<p>OpenAI برای مدل‌های آینده (مثل <strong>Sora 2 و GPT-6</strong>) به توان محاسباتی در سطح <strong>ابررایانه‌های ملی</strong> نیاز دارد.<br>AMD با معماری جدیدش می‌تواند بازده انرژی بالاتری ارائه دهد و این یعنی:</p>
+
+<ul>
+<li>هزینه کمتر به ازای هر عملیات یادگیری،</li>
+
+<li>و قابلیت استقرار گسترده‌تر در مراکز داده.</li>
+</ul>
+<hr>
+<h3>۳. تأثیر اقتصادی و بازار سرمایه</h3>
+
+<p>به‌دنبال اعلام این خبر، سهام AMD در بازار تا بیش از <strong>۲۶٪ رشد</strong> کرد — که نشان‌دهنده‌ی اعتماد سرمایه‌گذاران به توانایی شرکت در ورود به زنجیره‌ی اصلی AI است.<br>این موضوع دو پیام دارد:</p>
+
+<ol>
+<li>بازار به <strong>رقابت سخت‌افزاری واقعی در AI</strong> ایمان آورده است،</li>
+
+<li>سرمایه‌گذاران دیگر رشد AI را صرفاً در نرم‌افزار نمی‌بینند، بلکه در <strong>زیرساخت و تراشه</strong> جست‌وجو می‌کنند.</li>
+</ol>
+<hr>
+<h3>۴. اثر استراتژیک برای OpenAI</h3>
+
+<p>OpenAI با این تصمیم نه‌تنها به منابع پردازشی جدید دست پیدا می‌کند، بلکه می‌تواند:</p>
+
+<ul>
+<li><strong>زمان آموزش مدل‌ها را کاهش دهد</strong>،</li>
+
+<li><strong>وابستگی قیمتی به Nvidia را پایین بیاورد</strong>،</li>
+
+<li>و <strong>رقابت بین تأمین‌کنندگان را برای نوآوری بیشتر تحریک کند</strong>.</li>
+</ul>
+
+<p>به‌عبارتی، این همکاری راه را برای نسل جدیدی از مدل‌ها باز می‌کند که شاید با هزینه کمتر و توان انرژی بالاتر ساخته شوند.</p>
+<hr>
+<h3>۵. چالش‌ها و ریسک‌ها</h3>
+
+<p>با وجود فرصت‌ها، چند چالش اساسی وجود دارد:</p>
+
+<ul>
+<li><strong>بلوغ اکوسیستم نرم‌افزاری AMD:</strong> بسیاری از ابزارهای یادگیری ماشین (مثل PyTorch و CUDA-based frameworks) هنوز برای AMD کاملاً بهینه نیستند.</li>
+
+<li><strong>مقیاس تولید تراشه‌ها:</strong> توان AMD برای تولید انبوه تراشه‌های MI450 هنوز به سطح ظرفیت انویدیا نرسیده است.</li>
+
+<li><strong>ریسک انتقال:</strong> مهاجرت زیرساخت OpenAI به معماری جدید نیازمند مهندسی پیچیده و زمان‌بر است.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<p>این همکاری به‌نوعی <strong>نقطه آغاز رقابت واقعی در سخت‌افزار هوش مصنوعی</strong> است.<br>اگر AMD بتواند وعده‌های خود را در بهره‌وری انرژی و قدرت محاسباتی عملی کند،</p>
+
+<blockquote>
+<p>ممکن است برای اولین‌بار در یک دهه گذشته، انویدیا رقیب جدی در قلمرو GPUهای AI پیدا کند.</p>
+</blockquote>
+
+<p>در نتیجه، آینده‌ی نزدیک احتمالاً شاهد <strong>دو قطبی شدن بازار GPUهای هوش مصنوعی</strong> میان Nvidia و AMD خواهیم بود — و برنده‌ی اصلی، در نهایت <strong>توسعه‌دهندگان و شرکت‌های AI</strong> خواهند بود که از تنوع، رقابت، و قیمت‌های منطقی‌تر سود می‌برند.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تراشه"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-08T07:53:14.000Z","children":"۱۶ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","تراشه",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تراشه"}],["$","span","تکنولوژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تکنولوژی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"روند مشارکت AMD و OpenAI در تأمین تراشه AI"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"AMD و OpenAI یک توافق استراتژیک امضا کردند که بر اساس آن AMD تراشه‌های با کارایی بالا (Instinct MI450) را به OpenAI خواهد فروخت و امکان تأمین مقادیر قابل‌توجهی از قدرت پردازشی (gigawatts) را فراهم می‌آورد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+29:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2a:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","amd",{"children":["$","bdi",null,{"children":["#","AMD"]}]}],["$","span","cuda-based-frameworks",{"children":["$","bdi",null,{"children":["#","CUDA-based frameworks"]}]}],["$","span","gpt-6",{"children":["$","bdi",null,{"children":["#","GPT-6"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","pytorch",{"children":["$","bdi",null,{"children":["#","PyTorch"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L3","farsio",{"href":"/fa/products/farsio","children":["فارسیو"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-9532",{"href":"/fa/news/openai-با-broadcom-وارد-همکاری-ساخت-چیپ-سفارشی-میش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-14T08:35:06.000Z","children":"۲۲ مهر ۱۴۰۴"}],["$","h3",null,{"children":"OpenAI با Broadcom وارد همکاری ساخت چیپ سفارشی می‌شود"}],["$","p",null,{"children":"OpenAI اعلام کرده است که با Broadcom همکاری خواهد کرد تا اولین چیپ هوش مصنوعی اختصاصی خود را طراحی کنند، با هدف استقرار در زیرساخت محاسباتی عظیم در بازه زمانی ۲۰۲۶ تا ۲۰۲۹."}]]}],["$","$L3","legacy-11493",{"href":"/fa/news/آمازون-trainium3-را-رونمایی-کرد،-چیپ-ai-با-۵۰٪-سرع","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-05T11:53:10.000Z","children":"۱۴ آذر ۱۴۰۴"}],["$","h3",null,{"children":"آمازون Trainium3 را رونمایی کرد، چیپ AI با ۵۰٪ سرعت بیشتر از Blackwell"}],["$","p",null,{"children":"وابستگی به Nvidia را کاهش می‌دهد، ممکن است هزینه‌های آموزش هوش مصنوعی را ۳۰٪ کم کند و AWS را به رهبر ابر AI تبدیل کند."}]]}],["$","$L3","legacy-10161",{"href":"/fa/news/sk-hynix-چشمانداز-خود-را-برای-حافظه-nand-بهینه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-27T08:24:46.000Z","children":"۵ آبان ۱۴۰۴"}],["$","h3",null,{"children":"SK hynix چشم‌انداز خود را برای حافظه NAND بهینه‌شده برای AI رونمایی کرد"}],["$","p",null,{"children":"شرکت کره‌ای SK hynix در جریان رویداد OCP Global Summit، از راهبرد جدیدی پرده برداشت با عنوان «AI-NAND»، خط محصولات حافظه NAND سفارشی‌شده برای نیازهای فشرده و خاص AI را معرفی کرد."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/شاخصهای-sp-500-و-nasdaq-به-رکورد-تازه-رسیدند-با","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"شاخص‌های S&P 500 و Nasdaq به رکورد تازه رسیدند با موج AI"}]]}],["$","$L3",null,{"href":"/fa/news/سرمایهگذاری-خطرپذیر-ai-در-سهماهه-سوم","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"سرمایه‌گذاری خطرپذیر AI در سه‌ماهه سوم رکورد شکست"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"روند مشارکت AMD و OpenAI در تأمین تراشه AI | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"AMD و OpenAI یک توافق استراتژیک امضا کردند که بر اساس آن AMD تراشه‌های با کارایی بالا (Instinct MI450) را به OpenAI خواهد فروخت و امکان تأمین مقادیر قابل‌توجهی از قدرت پردازشی (gigawatts) را فراهم می‌آورد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%B1%D9%88%D9%86%D8%AF-%D9%85%D8%B4%D8%A7%D8%B1%DA%A9%D8%AA-amd-%D9%88-openai-%D8%AF%D8%B1-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-ai/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%B1%D9%88%D9%86%D8%AF-%D9%85%D8%B4%D8%A7%D8%B1%DA%A9%D8%AA-amd-%D9%88-openai-%D8%AF%D8%B1-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-ai/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%B1%D9%88%D9%86%D8%AF-%D9%85%D8%B4%D8%A7%D8%B1%DA%A9%D8%AA-amd-%D9%88-openai-%D8%AF%D8%B1-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-ai/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%B1%D9%88%D9%86%D8%AF-%D9%85%D8%B4%D8%A7%D8%B1%DA%A9%D8%AA-amd-%D9%88-openai-%D8%AF%D8%B1-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-ai/"}],["$","meta","16",{"property":"og:title","content":"روند مشارکت AMD و OpenAI در تأمین تراشه AI"}],["$","meta","17",{"property":"og:description","content":"AMD و OpenAI یک توافق استراتژیک امضا کردند که بر اساس آن AMD تراشه‌های با کارایی بالا (Instinct MI450) را به OpenAI خواهد فروخت و امکان تأمین مقادیر قابل‌توجهی از قدرت پردازشی (gigawatts) را فراهم می‌آورد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%B1%D9%88%D9%86%D8%AF-%D9%85%D8%B4%D8%A7%D8%B1%DA%A9%D8%AA-amd-%D9%88-openai-%D8%AF%D8%B1-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-ai/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"روند مشارکت AMD و OpenAI در تأمین تراشه AI"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-10-08T07:53:14.000Z"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}]}],"$L28"]}]
+10:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+16:true
+2b:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","27",{"property":"article:modified_time","content":"2025-10-08T07:54:44.000Z"}]
+1d:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1e:["$","meta","29",{"name":"twitter:title","content":"روند مشارکت AMD و OpenAI در تأمین تراشه AI"}]
+1f:["$","meta","30",{"name":"twitter:description","content":"AMD و OpenAI یک توافق استراتژیک امضا کردند که بر اساس آن AMD تراشه‌های با کارایی بالا (Instinct MI450) را به OpenAI خواهد فروخت و امکان تأمین مقادیر قابل‌توجهی از قدرت پردازشی (gigawatts) را فراهم می‌آورد."}]
+20:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+21:["$","meta","32",{"name":"twitter:image:alt","content":"روند مشارکت AMD و OpenAI در تأمین تراشه AI"}]
+22:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+23:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+24:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+25:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+26:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+27:["$","$L2b","38",{}]
+28:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

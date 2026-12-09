@@ -1,0 +1,154 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T821,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/مایکروسافت-ویژگیهای-ai-جدیدی-به-ویندو#article","headline":"مایکروسافت ویژگی‌های AI جدیدی به ویندوز ۱۱ اضافه می‌کند و پشتیبانی از ویندوز ۱۰ خاتمه می‌یابد","description":"در به‌روزرسانی امنیتی/ویژگی اکتبر ۲۰۲۵، مایکروسافت امکانات جدید AI را وارد ویندوز ۱۱ کرده، از جمله امکان گفت‌وگو با سیستم از طریق “Hey, Copilot” و ادغام هوش مصنوعی در File Explorer برای تولید خلاصه یا تحلیل فایل‌ها. همچنین پشتیبانی رایگان و امنیتی از ویندوز ۱۰ پایان یافته است.","inLanguage":"en-US","datePublished":"2025-10-18T09:03:35.000Z","dateModified":"2025-10-18T09:04:41.000Z","articleSection":"سیستم عامل","keywords":"Azure, ChromeOS, Copilot, macOS, Microsoft, NPU, OS, Siri, TPM, Windows 10, Windows 11, پرایم سیستم","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/مایکروسافت-ویژگیهای-ai-جدیدی-به-ویندو"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/مایکروسافت-ویژگیهای-ai-جدیدی-به-ویندو#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"سیستم عامل","item":"https://amirmotefaker.ir/en/news/مایکروسافت-ویژگیهای-ai-جدیدی-به-ویندو"}]}]}4:T2852,<p>در به‌روزرسانی امنیتی/ویژگی اکتبر ۲۰۲۵، مایکروسافت امکانات جدید AI را وارد ویندوز ۱۱ کرده، از جمله امکان گفت‌وگو با سیستم از طریق “Hey, Copilot” و <a href="https://www.vindy.com/news/business-news/2025/10/ai-updates-arrive-for-windows-11-support-ends-for-windows-10" target="_blank">ادغام هوش مصنوعی در File Explorer</a> برای تولید خلاصه یا تحلیل فایل‌ها. همچنین پشتیبانی رایگان و امنیتی از ویندوز ۱۰ پایان یافته است.</p>
+
+<p><strong>تحلیل:</strong></p>
+
+<ul>
+<li>مایکروسافت قصد دارد Copilot را به بخشی طبیعی و پیش‌فرض از تجربه ویندوز تبدیل کند، نه فقط اپ کمکی.</li>
+
+<li>این حرکت کاربران عادی را به استفاده روزانه از AI سوق می‌دهد و آستانه ورود به فناوری هوشمند را پایین می‌آورد.</li>
+
+<li>اما چالش اصلی، اطمینان از دقت، امنیت و اعتماد کاربران است — اگر AI در مدیریت فایل اشتباهی کند، آسیب به اعتماد می‌زند.</li>
+
+<li>حذف پشتیبانی ویندوز ۱۰ باعث خواهد شد کاربران مهاجرت کنند، اما ممکن است برای برخی دستگاه‌های قدیمی فشار ایجاد کند.</li>
+</ul>
+
+<h3>🔹 ۱. استراتژی کلان مایکروسافت: ویندوز به عنوان “سیستم‌عامل هوشمند”</h3>
+
+<p>مایکروسافت با اضافه کردن قابلیت‌هایی مانند فرمان صوتی «Hey, Copilot»، تحلیل محتوای فایل‌ها در <strong>File Explorer</strong> و ابزارهای خلاصه‌سازی، عملاً ویندوز را از یک محیط سنتی به یک <strong>پلتفرم تعاملی مبتنی بر هوش مصنوعی</strong> تبدیل می‌کند.</p>
+
+<p>این دیگر صرفاً «اضافه‌کردن یک دستیار هوشمند» نیست، بلکه <strong>هوشمندسازی لایه‌های پایه‌ای سیستم‌عامل</strong> است — از فایل‌منیجر گرفته تا جستجو، تنظیمات، و حتی تعامل صوتی.</p>
+
+<p>هدف نهایی:<br>کاربر دیگر مجبور نباشد برای انجام کارها در نرم‌افزارهای جداگانه بگردد، بلکه بتواند با سیستم عامل حرف بزند و نتیجه بگیرد.</p>
+<hr>
+<h3>🔹 ۲. پیامد فنی و تجربه کاربری</h3>
+
+<p>ادغام هوش مصنوعی در ویندوز ۱۱ باعث می‌شود قابلیت‌هایی مانند:</p>
+
+<ul>
+<li><strong>خلاصه‌سازی خودکار اسناد و ایمیل‌ها</strong></li>
+
+<li><strong>پیشنهاد فایل‌های مرتبط بر اساس متن جستجو یا فرمان صوتی</strong></li>
+
+<li><strong>تشخیص خودکار تصاویر و محتوا در File Explorer</strong></li>
+</ul>
+
+<p>به بخشی از تجربه روزمره کاربران تبدیل شود.</p>
+
+<p>اما چالش فنی مهم این است که چنین ادغام عمیقی نیازمند:</p>
+
+<ul>
+<li>پردازش محلی (on-device AI) در لپ‌تاپ‌ها یا رایانه‌های دارای <strong>NPU</strong></li>
+
+<li>و اتصال ابری امن به مدل‌های بزرگ Azure AI است.</li>
+</ul>
+
+<p>به همین دلیل است که مایکروسافت تمرکز خود را بر نسل جدید لپ‌تاپ‌های <strong>Copilot+ PCs</strong> گذاشته که دارای سخت‌افزار مخصوص اجرای AI هستند.</p>
+<hr>
+<h3>🔹 ۳. پایان ویندوز ۱۰: فشار برای مهاجرت</h3>
+
+<p>پایان پشتیبانی رسمی ویندوز ۱۰ (از جمله به‌روزرسانی‌های امنیتی) نقطه‌ای مهم در چرخه عمر این سیستم‌عامل است.<br>مایکروسافت با این کار عملاً کاربران و سازمان‌ها را به مهاجرت به ویندوز ۱۱ و اکوسیستم AI خود مجبور می‌کند.</p>
+
+<p><strong>اثرات احتمالی:</strong></p>
+
+<ul>
+<li>افزایش تقاضا برای سخت‌افزار جدید (چون ویندوز ۱۱ به TPM 2.0 و NPU نیاز دارد)</li>
+
+<li>مقاومت برخی کاربران سازمانی یا دولتی که وابسته به برنامه‌های قدیمی هستند</li>
+
+<li>رشد بازار ثانویه سیستم‌های پشتیبانی‌نشده (غیررسمی)</li>
+</ul>
+
+<p>مایکروسافت در واقع با قطع پشتیبانی، مسیر تحول خود به‌سمت «AI-first computing» را تسریع می‌کند.</p>
+<hr>
+<h3>🔹 ۴. چالش اعتماد، امنیت و حریم خصوصی</h3>
+
+<p>وقتی Copilot در سطح فایل و سیستم‌عامل دسترسی دارد، <strong>حریم خصوصی کاربران</strong> به مسئله‌ای حیاتی تبدیل می‌شود.<br>مایکروسافت باید تضمین کند که داده‌های محلی بدون رضایت کاربر به فضای ابری ارسال نمی‌شوند.<br>همچنین خطای احتمالی در خلاصه‌سازی یا تفسیر فایل‌ها می‌تواند خطرناک باشد — به‌ویژه در محیط‌های کاری حساس.</p>
+
+<p>بنابراین، <strong>اعتماد به هوش مصنوعی</strong>، همانند قابلیت‌هایش، به عامل کلیدی در موفقیت ویندوز جدید تبدیل می‌شود.</p>
+<hr>
+<h3>🔹 ۵. پیامدهای بازار و رقابت</h3>
+
+<p>مایکروسافت با هوشمندسازی ویندوز، فاصله خود را از macOS و ChromeOS افزایش می‌دهد.<br>در حالی که اپل هنوز به‌صورت محدود از AI استفاده می‌کند (مثلاً در Siri و Photos)، مایکروسافت کل سیستم را AI-centric طراحی کرده است.<br>از طرفی، این اقدام فشار بیشتری بر توسعه‌دهندگان نرم‌افزار وارد می‌کند تا محصولات خود را با Copilot API هماهنگ کنند — زیرا آینده ویندوز به‌شدت <strong>عامل‌محور و هوشمند</strong> خواهد بود.</p>
+<hr>
+<h3>🔹 جمع‌بندی تحلیلی</h3>
+
+<p>📌 <strong>مایکروسافت با این به‌روزرسانی، فصل جدیدی از سیستم‌عامل‌ها را آغاز کرده است — جایی که هوش مصنوعی به “هسته رابط کاربر” تبدیل می‌شود، نه افزونه‌ای اختیاری.</strong></p>
+
+<p>در عین حال، پایان ویندوز ۱۰ نشان می‌دهد که شرکت آماده است تا تمام انرژی خود را بر تحول هوشمند آینده متمرکز کند، حتی اگر به قیمت فشار بر کاربران قدیمی تمام شود.</p>
+
+<p>اما مسیر موفقیت ویندوز ۱۱ جدید به سه عامل بستگی دارد:</p>
+
+<ol>
+<li>دقت و پایداری عملکرد Copilot</li>
+
+<li>حفظ حریم خصوصی و شفافیت داده‌ها</li>
+
+<li>پذیرش کاربرانی که هنوز در مرحله اعتمادسازی با AI هستند.</li>
+</ol>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"سیستم عامل"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-18T09:03:35.000Z","children":"October 18, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["4"," ","min read"]}],[["$","span","سیستم-عامل",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سیستم عامل"}],["$","span","نرمافزار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"نرم‌افزار"}]]]}],["$","h1",null,{"children":"مایکروسافت ویژگی‌های AI جدیدی به ویندوز ۱۱ اضافه می‌کند و پشتیبانی از ویندوز ۱۰ خاتمه می‌یابد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"در به‌روزرسانی امنیتی/ویژگی اکتبر ۲۰۲۵، مایکروسافت امکانات جدید AI را وارد ویندوز ۱۱ کرده، از جمله امکان گفت‌وگو با سیستم از طریق “Hey, Copilot” و ادغام هوش مصنوعی در File Explorer برای تولید خلاصه یا تحلیل فایل‌ها. همچنین پشتیبانی رایگان و امنیتی از ویندوز ۱۰ پایان یافته است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2f:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+30:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","azure",{"children":["$","bdi",null,{"children":["#","Azure"]}]}],["$","span","chromeos",{"children":["$","bdi",null,{"children":["#","ChromeOS"]}]}],["$","span","copilot",{"children":["$","bdi",null,{"children":["#","Copilot"]}]}],["$","span","macos",{"children":["$","bdi",null,{"children":["#","macOS"]}]}],["$","span","microsoft",{"children":["$","bdi",null,{"children":["#","Microsoft"]}]}],["$","span","npu",{"children":["$","bdi",null,{"children":["#","NPU"]}]}],["$","span","os",{"children":["$","bdi",null,{"children":["#","OS"]}]}],["$","span","siri",{"children":["$","bdi",null,{"children":["#","Siri"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-9663",{"href":"/en/news/بهروزرسانی-اکتبر-ویندوز-۱۱-ویژگیه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-17T11:58:45.000Z","children":"October 17, 2025"}],["$","h3",null,{"children":"به‌روزرسانی اکتبر ویندوز ۱۱ ویژگی‌های AI جدیدی افزوده است"}],["$","p",null,{"children":"ادغام AI در File Explorer برای تولید خلاصه یا تحلیل تصاویر. ویژگی «Copilot Actions» که به کاربران اجازه می‌دهد فرمان‌هایی با زبان طبیعی به سیستم بدهند. بهبود امنیت، پشتیبانی از passkey خارجی و بهبود دسترسی برای کاربران با نیازهای ویژه."}]]}],["$","$L3","legacy-10090",{"href":"/en/news/پلتفرم-عاملمحور-ai-وارد-محیط-مکنتریک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-24T16:48:44.000Z","children":"October 24, 2025"}],["$","h3",null,{"children":"پلتفرم عامل‌محور AI وارد محیط مک‌نتریکی می‌شود"}],["$","p",null,{"children":"شرکت OpenAI قصد دارد امکانات هوش مصنوعی مبتنی بر «عامل‌ها» (agentic AI) را برای کاربران Mac در محیط سازمانی معرفی کند و نرم‌افزاری به نام Sky را برای macOS به‌کار گیرد."}]]}],["$","$L3","legacy-9384",{"href":"/en/news/عرضه-پلتفرم-gemini-enterprise-توسط-گوگل-برای-مشتریان","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-10T16:37:34.000Z","children":"October 10, 2025"}],["$","h3",null,{"children":"عرضه پلتفرم Gemini Enterprise توسط گوگل برای مشتریان سازمانی"}],["$","p",null,{"children":"گوگل اعلام کرده است که پلتفرم جدیدی به نام Gemini Enterprise را به منظور خدمت‌رسانی به سازمان‌ها عرضه می‌کند. این پلتفرم امکان تعامل گفتاری کارکنان با داده‌ها، اسناد و اپلیکیشن‌های داخلی شرکت‌ها را فراهم می‌سازد. همچنین شرکت‌ها می‌توانند عامل‌های AI سفارشی بسازند و در فرآیندهایشان ادغام کنند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/بحران-اخلاقی-وزیر-آموزش-استرالیا-نسبت","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"بحران اخلاقی: وزیر آموزش استرالیا نسبت به تأثیر چت‌بات‌ها بر کودکان هشدار می‌دهد"}]]}],["$","$L3",null,{"href":"/en/news/تولید-انبوه-تراشههای-ai-توسط-tsmc-و-انویدی","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"تولید انبوه تراشه‌های AI توسط TSMC و انویدیا در فینیکس آغاز شد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"مایکروسافت ویژگی‌های AI جدیدی به ویندوز ۱۱ اضافه می‌کند و پشتیبانی از ویندوز ۱۰ خاتمه می‌یابد | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"در به‌روزرسانی امنیتی/ویژگی اکتبر ۲۰۲۵، مایکروسافت امکانات جدید AI را وارد ویندوز ۱۱ کرده، از جمله امکان گفت‌وگو با سیستم از طریق “Hey, Copilot” و ادغام هوش مصنوعی در File Explorer برای تولید خلاصه یا تحلیل فایل‌ها. همچنین پشتیبانی رایگان و امنیتی از ویندوز ۱۰ پایان یافته است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D9%88%DB%8C%DA%98%DA%AF%DB%8C%D9%87%D8%A7%DB%8C-ai-%D8%AC%D8%AF%DB%8C%D8%AF%DB%8C-%D8%A8%D9%87-%D9%88%DB%8C%D9%86%D8%AF%D9%88/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D9%88%DB%8C%DA%98%DA%AF%DB%8C%D9%87%D8%A7%DB%8C-ai-%D8%AC%D8%AF%DB%8C%D8%AF%DB%8C-%D8%A8%D9%87-%D9%88%DB%8C%D9%86%D8%AF%D9%88/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D9%88%DB%8C%DA%98%DA%AF%DB%8C%D9%87%D8%A7%DB%8C-ai-%D8%AC%D8%AF%DB%8C%D8%AF%DB%8C-%D8%A8%D9%87-%D9%88%DB%8C%D9%86%D8%AF%D9%88/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D9%88%DB%8C%DA%98%DA%AF%DB%8C%D9%87%D8%A7%DB%8C-ai-%D8%AC%D8%AF%DB%8C%D8%AF%DB%8C-%D8%A8%D9%87-%D9%88%DB%8C%D9%86%D8%AF%D9%88/"}],["$","meta","16",{"property":"og:title","content":"مایکروسافت ویژگی‌های AI جدیدی به ویندوز ۱۱ اضافه می‌کند و پشتیبانی از ویندوز ۱۰ خاتمه می‌یابد"}],["$","meta","17",{"property":"og:description","content":"در به‌روزرسانی امنیتی/ویژگی اکتبر ۲۰۲۵، مایکروسافت امکانات جدید AI را وارد ویندوز ۱۱ کرده، از جمله امکان گفت‌وگو با سیستم از طریق “Hey, Copilot” و ادغام هوش مصنوعی در File Explorer برای تولید خلاصه یا تحلیل فایل‌ها. همچنین پشتیبانی رایگان و امنیتی از ویندوز ۱۰ پایان یافته است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D9%88%DB%8C%DA%98%DA%AF%DB%8C%D9%87%D8%A7%DB%8C-ai-%D8%AC%D8%AF%DB%8C%D8%AF%DB%8C-%D8%A8%D9%87-%D9%88%DB%8C%D9%86%D8%AF%D9%88/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}]}],"$L2e"]}]
+f:["$","$1","c",{"children":[null,["$","$L2f",null,{"parallelRouterKey":"children","template":["$","$L30",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2f",null,{"parallelRouterKey":"children","template":["$","$L30",null,{}]}]]}]
+15:true
+31:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","20",{"property":"og:locale","content":"en_US"}]
+1c:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1d:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1e:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1f:["$","meta","24",{"property":"og:image:alt","content":"مایکروسافت ویژگی‌های AI جدیدی به ویندوز ۱۱ اضافه می‌کند و پشتیبانی از ویندوز ۱۰ خاتمه می‌یابد"}]
+20:["$","meta","25",{"property":"og:type","content":"article"}]
+21:["$","meta","26",{"property":"article:published_time","content":"2025-10-18T09:03:35.000Z"}]
+22:["$","meta","27",{"property":"article:modified_time","content":"2025-10-18T09:04:41.000Z"}]
+23:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+24:["$","meta","29",{"name":"twitter:title","content":"مایکروسافت ویژگی‌های AI جدیدی به ویندوز ۱۱ اضافه می‌کند و پشتیبانی از ویندوز ۱۰ خاتمه می‌یابد"}]
+25:["$","meta","30",{"name":"twitter:description","content":"در به‌روزرسانی امنیتی/ویژگی اکتبر ۲۰۲۵، مایکروسافت امکانات جدید AI را وارد ویندوز ۱۱ کرده، از جمله امکان گفت‌وگو با سیستم از طریق “Hey, Copilot” و ادغام هوش مصنوعی در File Explorer برای تولید خلاصه یا تحلیل فایل‌ها. همچنین پشتیبانی رایگان و امنیتی از ویندوز ۱۰ پایان یافته است."}]
+26:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+27:["$","meta","32",{"name":"twitter:image:alt","content":"مایکروسافت ویژگی‌های AI جدیدی به ویندوز ۱۱ اضافه می‌کند و پشتیبانی از ویندوز ۱۰ خاتمه می‌یابد"}]
+28:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+29:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2a:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2b:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2c:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2d:["$","$L31","38",{}]
+2e:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

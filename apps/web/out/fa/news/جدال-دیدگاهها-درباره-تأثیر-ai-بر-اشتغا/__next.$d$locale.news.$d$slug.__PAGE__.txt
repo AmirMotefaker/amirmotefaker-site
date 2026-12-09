@@ -1,0 +1,533 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T827,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/جدال-دیدگاهها-درباره-تأثیر-ai-بر-اشتغا#article","headline":"جدال دیدگاه‌ها درباره تأثیر AI بر اشتغال: Huang در برابر Amodei","description":"هوانگ معتقد است AI در واقع ایجاد شغل‌های جدید و بهتر را تشویق می‌کند، مشابه انقلاب صنعتی و افزایش بهره‌وری در حوزه کشاورزی. او تأکید دارد افراد باید مهارت استفاده موثر از AI را یاد بگیرند. در مقابل، آمودئی و جک کلارک تاکید دارند که باید واقع‌بین بوده و تأثیرات اجتماعی AI را شفاف و جدی بررسی کرد.","inLanguage":"fa-IR","datePublished":"2025-07-14T17:30:43.000Z","dateModified":"2025-07-14T17:42:35.000Z","articleSection":"منابع انسانی","keywords":"AI, Anthropic, Dario Amodei, HR, Jensen Huang, Nvidia, اشتغال, منابع انسانی, هوش مصنوعی","wordCount":1800,"timeRequired":"PT9M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/جدال-دیدگاهها-درباره-تأثیر-ai-بر-اشتغا"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/جدال-دیدگاهها-درباره-تأثیر-ai-بر-اشتغا#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"منابع انسانی","item":"https://amirmotefaker.ir/fa/news/جدال-دیدگاهها-درباره-تأثیر-ai-بر-اشتغا"}]}]}4:T59ae,<p>در گفت‌وگویی که توسط <a href="https://www.axios.com/2025/07/14/ai-jobs-nvidia-jensen-huang-dario-amodei" target="_blank">Axios</a> منتشر شد، <strong>جنسن هوانگ (مدیرعامل Nvidia)</strong> با نظر <a href="https://nypost.com/2025/05/28/business/ai-could-cause-bloodbath-for-white-collar-jobs-spike-unemployment-to-20-anthropic-ceo/" target="_blank"><strong>داریو آمودئی (مدیرعامل Anthropic)</strong></a> که هشدار داده بود AI می‌تواند تا ۵۰٪ مشاغل سفیدپوست سطح پایین را نابود کند مخالف کرد.<br>هوانگ معتقد است AI در واقع <strong>ایجاد شغل‌های جدید و بهتر</strong> را تشویق می‌کند، مشابه انقلاب صنعتی و افزایش بهره‌وری در حوزه کشاورزی. او تأکید دارد افراد باید مهارت استفاده موثر از AI را یاد بگیرند. در مقابل، آمودئی و جک کلارک تاکید دارند که باید واقع‌بین بوده و تأثیرات اجتماعی AI را شفاف و جدی بررسی کرد.</p>
+
+<h4><strong>تحلیل</strong></h4>
+
+<ul>
+<li>این اختلاف دیدگاه نمایانگر تضاد رایج میان خوش‌بینی توسعه‌دهندگان بزرگ فناوری و نگرانی‌اندیش‌هایی مانند آمودئی است.</li>
+
+<li>هوانگ استدلال می‌کند که AI باعث حذف کارهای تکراری و افزایش بهره‌وری می‌شود، اما امودئی هشدار می‌دهد بدون شفاف‌سازی، اثرات اجتماعی نامطلوبی خواهد داشت.</li>
+
+<li>نتیجه‌گیری اینکه موفقیت آینده AI منوط به آموزش عمومی، سیاست‌گذاری شفاف و توانمندسازی نیروی کار است تا جایگزین نباشد، مکمل باشد.</li>
+</ul>
+
+<h3>دیدگاه‌ها و جزئیات</h3>
+
+<h4>مواضع هوانگ (Nvidia)</h4>
+
+<ul>
+<li>هشدار آمودئی را <strong>غیرواقع‌بینانه</strong> خواند و گفت اگر «دنیا ایده‌ای نداشته باشد» و فقط کارهای تکراری انجام شود، هوش مصنوعی منجر به حذف نیروی کار خواهد شد. اما با نوآوری و خلق ایده‌های جدید، بهره‌وری بالا می‌رود و شغل‌های جدید به وجود می‌آید.</li>
+
+<li>مثال تاریخی انقلاب کشاورزی را آورد که تکنولوژی اشتغالی حذف نکرد بلکه شغل‌های جدید به همراه داشت.</li>
+
+<li>هشدار داد: «تمام مشاغل تغییر خواهند کرد. برخی حذف می‌شوند اما بسیاری دیگر ایجاد می‌شوند. تولید ناخالص داخلی بیشتر، رفاه بیشتر».</li>
+
+<li>تأکید کرد که نیروی کار باید <strong>نحوه استفاده مؤثر از AI را بیاموزد، </strong>استفاده از prompt‌ به‌عنوان مهارتی انتقال‌پذیر و فناوری برتر.</li>
+
+<li>توصیف AI به‌عنوان بخشی از یک انقلاب صنعتی نوین، به‌ویژه در بخش ساخت مراکز داده و زیرساخت‌های فناوری، که با رشد بازار Nvidia هماهنگ است.</li>
+</ul>
+
+<h4>مواضع آمودئی و سایر تحلیل‌گران</h4>
+
+<ul>
+<li><a href="https://www.businessinsider.com/jensen-huang-nvidia-anthropic-dario-amodei-ai-jobs-vivatech-2025-6?international=true&amp;r=US&amp;IR=T" target="_blank"><strong>آمودئی</strong> </a>هشدار داده بود که AI ممکن است تا <strong>۲۰٪ نرخ بیکاری</strong> در میان مشاغل سطح ابتدایی ایجاد کند و پیشنهاد کرد که دولت‌ها و صنعت باید آماده مقابله با این تغییرات باشند.</li>
+
+<li><strong>جک کلارک</strong> از Anthropic تأکید کرد که به‌عنوان تولیدکنندگان AI، مسئولیت دارند تا <strong>صادقانه و شفاف درباره پیامدهای اجتماعی و اقتصادی AI گفتگو کنند</strong>.</li>
+
+<li>سایر افراد برجسته فناوری مانند <strong>Geoffrey Hinton</strong> و <strong>Adam Dorr</strong> نیز نگران بودند که بسیاری از مشاغل تا سال ۲۰۴۵ حذف شوند و توصیه‌هایی مانند انتخاب مشاغلی مانند لوله‌کشی داده‌اند که مقاوم‌تر هستند.</li>
+</ul>
+<hr>
+<h3>تحلیل و پیامدها</h3>
+
+<h4>۱. نقطه‌تلاقی امید و نگرانی</h4>
+
+<p>اختلاف دیدگاه بین هوانگ و آمودئی نشان‌دهنده دو رویکرد متفاوت به تأثیر AI بر نیروی کار است: هوانگ روی فرصت و نوآوری تاکیید دارد، درحالی‌که آمودئی خطرات اجتماعی را برجسته می‌کند. این تقابل باعث ایجاد گفتمانی جدی درباره مسئولیت‌پذیری صنعت و آماده‌سازی دولتی شده است.</p>
+
+<h4>۲. تغییر ماهیت مشاغل، نه حذف کامل</h4>
+
+<p>تاکید هوانگ بر این است که همه مشاغل تغییر خواهند کرد و بسیاری از وظایف تکراری توسط AI انجام می‌شود، اما بسیاری از نقش‌های جدید و پیچیده‌تر نیز ایجاد می‌گردد—به شرطی که نیروی کار مهارت‌های جدید کسب کند.</p>
+
+<h4>۳. نقش شفافیت و آموزش عمومی</h4>
+
+<p>مطالعه‌ای که آمودئی پیشنهاد می‌دهد، نیاز به <strong>افشای عمومی و شفاف درباره آموزش مدل‌ها و پیامدهای آن</strong> را نشان می‌دهد. این رویکرد برای اعتمادسازی در برابر جمعیت کارگری و سیاست‌گذاران اهمیت دارد.</p>
+
+<h4>۴. پیامد اقتصادی برای صنعت و دولت</h4>
+
+<p>نظرسنجی Adecco در سال ۲۰۲۴ نشان داده ۴۱٪ از مدیران اجرایی انتظار کاهش نیروی کار دارند؛ گزارش WEF نیز روند مشابهی را برای سال ۲۰۳۰ پیش‌بینی کرده است. بنابراین، این بحث برای سیاست‌گذاران کلیدی است.</p>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<ul>
+<li>هوانگ: <strong>AI منجر به خلق شغل‌های جدید، توسعه اقتصادی و بهبود کیفیت کار می‌شود، اگر جامعه نوآور باشد.</strong></li>
+
+<li>آمودئی: <strong>AI خطر بالقوه‌ای برای شغل‌های سطح پایین اداری است و نیاز به شفافیت و آماده‌سازی اجتماعی دارد.</strong></li>
+
+<li>نتیجه‌گیری: اعتماد به آینده AI منوط به توازن میان توانمندسازی نیروی کار، سیاست‌گذاری دموکراتیک و آموزش عمومی است. هرچند برخی مشاغل حذف می‌شوند، شغل‌هایی نیز به وجود خواهند آمد، ولی آیا این تحولات منصفانه و شامل خواهند بود، مسئله اصلی است.</li>
+</ul>
+
+<h3>چرا دیدگاه‌های <strong>جنسن هوانگ</strong> (Nvidia) و <strong>داریو آمودئی</strong> (Anthropic) در صنعت هوش مصنوعی مهم‌اند؟</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ویژگی</th>
+<th><strong>جنسن هوانگ (Nvidia)</strong></th>
+<th><strong>داریو آمودئی (Anthropic)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>نقش در اکوسیستم AI</strong></td>
+<td>رهبر بی‌رقیب سخت‌افزار پردازشی هوش مصنوعی (GPU)؛ معماری چیپ‌های H100 و Blackwell</td>
+<td>رهبر توسعه مدل‌های بزرگ‌مقیاس زبان مانند Claude؛ سابقه در OpenAI و Google Brain</td>
+</tr>
+<tr>
+<td><strong>نفوذ جهانی</strong></td>
+<td>تامین‌کننده اصلی زیرساخت برای OpenAI، Google DeepMind، Meta، AWS و چین</td>
+<td>از مؤسسین مدل‌های زبان مسئول‌محور و حامی شفافیت در آموزش مدل‌ها</td>
+</tr>
+<tr>
+<td><strong>زاویه نگاه به آینده شغل‌ها</strong></td>
+<td>خوش‌بینانه و ساختارگرا؛ تأکید بر مهارت‌آموزی و بازآفرینی مشاغل</td>
+<td>محافظه‌کار و جامعه‌نگر؛ هشدار درباره بیکاری، نابرابری و خطرات اجتماعی</td>
+</tr>
+<tr>
+<td><strong>قدرت اثرگذاری بر سیاست و اقتصاد</strong></td>
+<td>نقشی مهم در تنظیم سیاست‌های صنعتی و فروش به دولت‌ها و شرکت‌های جهانی</td>
+<td>نقش موثر در بحث‌های اخلاق AI، سیاست‌گذاری محتوا و مطالبه پاسخ‌گویی از شرکت‌ها</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>جدول مقایسه‌ای: منابع انسانی <strong>قبل و بعد از گسترش هوش مصنوعی</strong></h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>شاخص</th>
+<th><strong>قبل از AI</strong></th>
+<th><strong>بعد از AI</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>نوع مهارت غالب</strong></td>
+<td>مهارت‌های دستی، پردازش انسانی، ارتباط انسانی</td>
+<td>مهارت‌های تحلیلی، تعامل با AI، مهارت‌های prompt engineering</td>
+</tr>
+<tr>
+<td><strong>وظایف نیروی انسانی</strong></td>
+<td>دستی و تکراری (ثبت داده، گزارش‌گیری، پردازش فرم‌ها)</td>
+<td>نظارت، تصمیم‌گیری مبتنی بر داده، بهینه‌سازی تعامل با سیستم‌ها</td>
+</tr>
+<tr>
+<td><strong>ساختار تیم‌ها</strong></td>
+<td>سلسله‌مراتبی و استاتیک</td>
+<td>پویا، ترکیبی از انسان + ابزارهای AI</td>
+</tr>
+<tr>
+<td><strong>فرآیند استخدام</strong></td>
+<td>آفلاین، پرهزینه، طولانی</td>
+<td>سریع، آنلاین، با غربال‌گری AI (ATS، چت‌بات مصاحبه، تحلیل رزومه)</td>
+</tr>
+<tr>
+<td><strong>ارزیابی عملکرد</strong></td>
+<td>دوره‌ای، دستی، با خطای انسانی</td>
+<td>پیوسته، داده‌محور، بلادرنگ با استفاده از هوش مصنوعی</td>
+</tr>
+<tr>
+<td><strong>آموزش و توانمندسازی</strong></td>
+<td>کلاسیک، حضوری، کند</td>
+<td>یادگیری خودگردان، microlearning، واقعیت افزوده و AI tutor</td>
+</tr>
+<tr>
+<td><strong>رضایت شغلی و خلاقیت</strong></td>
+<td>پایین در کارهای تکراری</td>
+<td>بالاتر (اگر درست پیاده‌سازی شود) با تمرکز بر مهارت‌های شناختی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>دستاوردهای طلایی هوش مصنوعی در حوزه منابع انسانی (HR)</h3>
+
+<h4>1. <strong>اتوماسیون فرآیندهای تکراری</strong></h4>
+
+<ul>
+<li>پردازش رزومه‌ها با NLP و ATS</li>
+
+<li>پاسخ خودکار به سوالات متداول کارکنان</li>
+
+<li>تنظیم اتوماتیک فیش حقوق و مزایا</li>
+</ul>
+
+<h4>2. <strong>استخدام سریع‌تر و دقیق‌تر</strong></h4>
+
+<ul>
+<li>غربال‌گری اولیه رزومه‌ها با الگوریتم‌های رتبه‌بندی</li>
+
+<li>مصاحبه مجازی با چت‌بات‌های تحلیل رفتاری</li>
+
+<li>پیش‌بینی میزان تطابق فرهنگی (Cultural Fit)</li>
+</ul>
+
+<h4>3. <strong>تحلیل عملکرد و رضایت شغلی</strong></h4>
+
+<ul>
+<li>مانیتورینگ دقیق بازخورد کارمندان از طریق هوش احساسی (Emotion AI)</li>
+
+<li>تحلیل رفتاری بر اساس تعاملات دیجیتال (ایمیل، جلسات، پیام‌ها)</li>
+
+<li>مدل‌سازی فرسودگی شغلی (Burnout Prediction)</li>
+</ul>
+
+<h4>4. <strong>آموزش شخصی‌سازی‌شده و مداوم</strong></h4>
+
+<ul>
+<li>پیشنهاد دوره‌های آموزشی با AI Coach</li>
+
+<li>طراحی مسیر رشد شغلی برای هر کارمند به صورت پویا</li>
+
+<li>ابزارهای خودارزیابی مهارت و بازخورد بلادرنگ</li>
+</ul>
+
+<h4>5. <strong>پیش‌بینی ترک سازمان (Attrition)</strong></h4>
+
+<ul>
+<li>تحلیل داده‌های رفتاری و سابقه شغلی برای پیش‌بینی کارمندانی که احتمال استعفا دارند</li>
+
+<li>اقدامات پیشگیرانه مبتنی بر تحلیل داده</li>
+</ul>
+
+<h4>6. <strong>ارتقاء عدالت در HR</strong></h4>
+
+<ul>
+<li>حذف سوگیری‌های انسانی در ارزیابی و استخدام (با مدل‌های آموزش‌دیده منصف)</li>
+
+<li>پایش تنوع جنسیتی، قومیتی و سنی به شکل خودکار</li>
+</ul>
+
+<h3>نمونه ابزارهای جهانی HR با هوش مصنوعی:</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ابزار</th>
+<th>کاربرد</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>HireVue</strong></td>
+<td>مصاحبه و تحلیل زبان بدن + صوت با AI</td>
+</tr>
+<tr>
+<td><strong>Pymetrics</strong></td>
+<td>ارزیابی شخصیت و تطابق شغلی</td>
+</tr>
+<tr>
+<td><strong>Eightfold.ai</strong></td>
+<td>جذب استعداد، تحلیل داده و آموزش</td>
+</tr>
+<tr>
+<td><strong>Textio</strong></td>
+<td>نگارش آگهی شغلی بدون سوگیری جنسیتی</td>
+</tr>
+<tr>
+<td><strong>Degreed</strong></td>
+<td>آموزش و ارزیابی مسیر رشد فردی با پیشنهادهای هوشمند</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h5>در ادامه، نسخه‌ای <strong>عملیاتی، ایرانی‌شده و قابل اجرا</strong> از هوش مصنوعی برای تیم‌های منابع انسانی در ایران ارائه می‌دهم، که با در نظر گرفتن شرایط زیر طراحی شده:</h5>
+
+<ul>
+<li>زیرساخت اینترنت و نرم‌افزار در ایران</li>
+
+<li>ملاحظات فرهنگی، حقوقی و اخلاقی</li>
+
+<li>نوع سازمان (ادارات دولتی، شرکت‌های خصوصی، استارتاپ‌ها)</li>
+
+<li>استفاده ترکیبی از ابزارهای موجود و بومی‌سازی‌شده با هوش مصنوعی</li>
+</ul>
+<hr>
+<h3><strong>طرح جامع منابع انسانی هوشمند (SmartHR-IR)</strong></h3>
+
+<h4>هدف:</h4>
+
+<p>افزایش بهره‌وری، شفافیت و عدالت در فرآیندهای منابع انسانی با کمک هوش مصنوعی در سازمان‌های ایرانی</p>
+
+<h3>مؤلفه‌های کلیدی + ابزارها و سناریوها</h3>
+
+<h4>۱. <strong>استخدام هوشمند (Smart Hiring)</strong></h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>جزء</th>
+<th>شرح کاربرد</th>
+<th>ابزار پیشنهادی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>تحلیل رزومه‌ها با NLP فارسی</strong></td>
+<td>رتبه‌بندی خودکار رزومه‌ها بر اساس کلمات کلیدی، تجربه، فاصله مهارتی</td>
+<td>سامانه داخلی با BERT فارسی یا پارسی‌نویس</td>
+</tr>
+<tr>
+<td><strong>مصاحبه اولیه با چت‌بات</strong></td>
+<td>ارزیابی اولیه رفتاری/شخصیتی با چت‌بات فارسی (مثلاً در WhatsApp، روبیکا، یا سایت)</td>
+<td>توسعه با ChatGPT API یا DeepScribe با custom prompt فارسی</td>
+</tr>
+<tr>
+<td><strong>پیش‌بینی تطابق شغلی (Job Fit AI)</strong></td>
+<td>مدل پیش‌بینی براساس رزومه، تست روانشناسی و فرهنگ سازمان</td>
+<td>مدلی بر پایه داده‌های قبلی شرکت + آزمون‌های مثل NEO یا DISC</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h4>۲. <strong>ارزیابی و ارتقای عملکرد (Smart Performance Management)</strong></h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>جزء</th>
+<th>شرح</th>
+<th>ابزار یا راه‌حل پیشنهادی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>تحلیل احساسات در ایمیل و چت داخلی</strong></td>
+<td>مدل Emotion AI برای پایش استرس، رضایت یا نارضایتی</td>
+<td>نصب افزونه بر پیام‌رسان داخلی (مثل بله، پیام‌رسان اختصاصی) با پردازش زبان طبیعی فارسی</td>
+</tr>
+<tr>
+<td><strong>داشبورد پویا برای مدیر منابع انسانی</strong></td>
+<td>مشاهده لحظه‌ای شاخص‌های کلیدی: تأخیر، کیفیت گزارش، تعاملات</td>
+<td>داشبورد در Power BI یا Superset متصل به داده‌های داخلی</td>
+</tr>
+<tr>
+<td><strong>سیستم بازخورد بلادرنگ (Realtime Feedback)</strong></td>
+<td>تشویق یا هشدار بر اساس رفتار شغلی با نوتیفیکیشن‌های خودکار</td>
+<td>سیستم نوتیف داخلی متصل به KPI + نظرسنجی مجهز به NLP</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h4>۳. <strong>آموزش و توسعه فردی (AI Learning &amp; Coaching)</strong></h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>مؤلفه</th>
+<th>شرح</th>
+<th>راه‌حل پیشنهادی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>سیستم توصیه‌گر آموزشی هوشمند</strong></td>
+<td>معرفی دوره‌ها یا مسیر شغلی بر اساس مهارت‌ها، عملکرد و علاقه‌مندی</td>
+<td>پیاده‌سازی با مدل تطبیقی (Collaborative Filtering) روی LMS داخلی</td>
+</tr>
+<tr>
+<td><strong>دستیار یادگیری شخصی (AI Tutor)</strong></td>
+<td>پاسخ سریع به سوالات آموزشی یا قوانین داخلی شرکت</td>
+<td>چت‌بات داخلی مبتنی بر ChatGPT با دانش‌نامه داخلی شرکت</td>
+</tr>
+<tr>
+<td><strong>آزمون‌ساز تطبیقی با AI</strong></td>
+<td>ارزیابی مهارت‌ها با پرسش‌های تولیدشده توسط مدل زبانی</td>
+<td>ماژول آزمون در LMS با GPT فارسی برای تولید سوال طبقه‌بندی‌شده</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h4>۴. <strong>پیش‌بینی ترک شغل (Attrition Prediction)</strong></h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>شرح</th>
+<th>ابزار پیشنهادی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ترکیب داده‌های حقوق، غیبت، پیام‌ها، KPI، نارضایتی</td>
+<td>مدل رگرسیون یا Random Forest برای پیش‌بینی احتمال خروج</td>
+</tr>
+<tr>
+<td>امتیاز خروج برای هر کارمند</td>
+<td>مدل طبقه‌بندی با هشدار زودهنگام به HR</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h4>۵. <strong>عدالت شغلی و تنوع منابع انسانی</strong></h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>کاربرد</th>
+<th>توضیح</th>
+<th>ابزار پیشنهادی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>تحلیل سوگیری در استخدام و ترفیع</td>
+<td>بررسی تبعیض جنسیتی، سنی، تحصیلی با تحلیل داده‌ها</td>
+<td>گزارش‌گیر اتومات با معیار تنوع</td>
+</tr>
+<tr>
+<td>اصلاح آگهی‌های شغلی با AI</td>
+<td>حذف واژه‌های تبعیض‌آمیز و جذب متنوع‌تر</td>
+<td>مدل LLM فارسی با تحلیل زبان آگهی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h4>پلتفرم‌های ایرانی پیشنهادی برای ادغام AI</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>نوع سازمان</th>
+<th>زیرساخت‌های قابل استفاده</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ادارات دولتی</strong></td>
+<td>سامانه کارمندایران + همکاری با سازمان امور اداری و استخدامی</td>
+</tr>
+<tr>
+<td><strong>شرکت‌های خصوصی بزرگ</strong></td>
+<td>اتصال به اتوماسیون داخلی + Power BI + سرور محلی AI مدل</td>
+</tr>
+<tr>
+<td><strong>استارتاپ‌ها</strong></td>
+<td>استفاده از Zoho HR، Bitrix24 فارسی‌سازی‌شده یا سامانه‌های ایرانی مثل «کارلیب»، «جاب‌ویژن»، «همتیک» با لایه AI اضافه‌شده</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>ملاحظات امنیتی و قانونی</h3>
+
+<ul>
+<li><strong>داده‌ها باید در سرور داخلی سازمان یا زیرساخت ابر بومی (ابر ایرانسل، ابر آروان، ابر آسیاتک) ذخیره شوند.</strong></li>
+
+<li><strong>رضایت شغلی و تحلیل رفتاری باید با رضایت آگاهانه کارمند انجام شود.</strong></li>
+
+<li><strong>مدل‌های استفاده‌شده باید شفاف و قابل‌ممیزی باشند (Explainable AI).</strong></li>
+</ul>
+
+<h3>نتایج مورد انتظار:</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>حوزه</th>
+<th>تأثیر مثبت</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>بهره‌وری منابع انسانی</strong></td>
+<td>+۲۰ تا ۳۰٪ بهبود در زمان استخدام، دقت ارزیابی، کیفیت آموزش</td>
+</tr>
+<tr>
+<td><strong>هزینه‌ها</strong></td>
+<td>کاهش ۴۰٪ هزینه جذب، غربالگری و آموزش</td>
+</tr>
+<tr>
+<td><strong>انصاف و اعتماد سازمانی</strong></td>
+<td>ارتقاء عدالت و حذف سوگیری‌های انسانی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>جمع‌بندی</h3>
+
+<p><strong>SmartHR-IR</strong> یک چارچوب بومی، مقیاس‌پذیر و هوشمند برای تحول دیجیتال منابع انسانی در ایران است. با ترکیب ابزارهای داخلی و هوش مصنوعی، سازمان‌ها می‌توانند:</p>
+
+<ul>
+<li>بهره‌وری بیشتری داشته باشند</li>
+
+<li>تصمیم‌گیری‌های داده‌محور اتخاذ کنند</li>
+
+<li>و به منابع انسانی به‌عنوان سرمایه استراتژیک نگاه کنند</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"منابع انسانی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-14T17:30:43.000Z","children":"۲۳ تیر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۹"," ","دقیقه مطالعه"]}],[["$","span","منابع-انسانی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"منابع انسانی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"جدال دیدگاه‌ها درباره تأثیر AI بر اشتغال: Huang در برابر Amodei"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"هوانگ معتقد است AI در واقع ایجاد شغل‌های جدید و بهتر را تشویق می‌کند، مشابه انقلاب صنعتی و افزایش بهره‌وری در حوزه کشاورزی. او تأکید دارد افراد باید مهارت استفاده موثر از AI را یاد بگیرند. در مقابل، آمودئی و جک کلارک تاکید دارند که باید واقع‌بین بوده و تأثیرات اجتماعی AI را شفاف و جدی بررسی کرد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2e:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2f:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","dario-amodei",{"children":["$","bdi",null,{"children":["#","Dario Amodei"]}]}],["$","span","hr",{"children":["$","bdi",null,{"children":["#","HR"]}]}],["$","span","jensen-huang",{"children":["$","bdi",null,{"children":["#","Jensen Huang"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","اشتغال",{"children":["$","bdi",null,{"children":["#","اشتغال"]}]}],["$","span","منابع-انسانی",{"children":["$","bdi",null,{"children":["#","منابع انسانی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12207",{"href":"/fa/news/اخراجهای-ناشی-از-هوش-مصنوعی-در-آمازو","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-23T10:38:30.000Z","children":"۲ دی ۱۴۰۴"}],["$","h3",null,{"children":"اخراج‌های ناشی از هوش مصنوعی در آمازون و مایکروسافت در ۲۰۲۵"}],["$","p",null,{"children":"بازار کار را تغییر می‌دهد، ممکن است بحث‌های UBI را ۳۰٪ افزایش دهد."}]]}],["$","$L3","legacy-12110",{"href":"/fa/news/گوگل-۲۰٪-مهندسان-نرمافزار-ai-خود-را-از-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-20T08:08:20.000Z","children":"۲۹ آذر ۱۴۰۴"}],["$","h3",null,{"children":"گوگل ۲۰٪ مهندسان نرم‌افزار AI خود را از کارمندان سابق استخدام کرد"}],["$","p",null,{"children":"رقابت برای استعدادهای AI را شدیدتر می‌کند، ممکن است ۲۵٪ شرکت‌های فناوری را به استخدام مجدد وامی‌دارد."}]]}],["$","$L3","legacy-11271",{"href":"/fa/news/۵۶-درصد-از-کارمندان-میگویند-ai-حجم-کار-ر","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-29T19:43:00.000Z","children":"۸ آذر ۱۴۰۴"}],["$","h3",null,{"children":"۵۶ درصد از کارمندان می‌گویند AI حجم کار را افزایش می‌دهد"}],["$","p",null,{"children":"این یک هشدار مهم است نسبت به خوش‌بینی صرف نسبت به «افزایش بهره‌وری با AI». وقتی سازمان‌ها بدون آمادگی کافی AI را پیاده می‌کنند، ممکن است نتیجه معکوس شود/"}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/شرکتهای-siemens-و-sap-خواستار-بازنگری-قوانین-ai","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"شرکت‌های Siemens و SAP خواستار بازنگری قوانین AI اتحادیه اروپا شدند"}]]}],["$","$L3",null,{"href":"/fa/news/گروه-brics-خواستار-حفاظت-در-برابر-استفاده-غ","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"گروه BRICS خواستار حفاظت در برابر استفاده غیرمجاز هوش مصنوعی شد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"جدال دیدگاه‌ها درباره تأثیر AI بر اشتغال: Huang در برابر Amodei | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"هوانگ معتقد است AI در واقع ایجاد شغل‌های جدید و بهتر را تشویق می‌کند، مشابه انقلاب صنعتی و افزایش بهره‌وری در حوزه کشاورزی. او تأکید دارد افراد باید مهارت استفاده موثر از AI را یاد بگیرند. در مقابل، آمودئی و جک کلارک تاکید دارند که باید واقع‌بین بوده و تأثیرات اجتماعی AI را شفاف و جدی بررسی کرد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%AC%D8%AF%D8%A7%D9%84-%D8%AF%DB%8C%D8%AF%DA%AF%D8%A7%D9%87%D9%87%D8%A7-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%D8%A3%D8%AB%DB%8C%D8%B1-ai-%D8%A8%D8%B1-%D8%A7%D8%B4%D8%AA%D8%BA%D8%A7/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AC%D8%AF%D8%A7%D9%84-%D8%AF%DB%8C%D8%AF%DA%AF%D8%A7%D9%87%D9%87%D8%A7-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%D8%A3%D8%AB%DB%8C%D8%B1-ai-%D8%A8%D8%B1-%D8%A7%D8%B4%D8%AA%D8%BA%D8%A7/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AC%D8%AF%D8%A7%D9%84-%D8%AF%DB%8C%D8%AF%DA%AF%D8%A7%D9%87%D9%87%D8%A7-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%D8%A3%D8%AB%DB%8C%D8%B1-ai-%D8%A8%D8%B1-%D8%A7%D8%B4%D8%AA%D8%BA%D8%A7/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AC%D8%AF%D8%A7%D9%84-%D8%AF%DB%8C%D8%AF%DA%AF%D8%A7%D9%87%D9%87%D8%A7-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%D8%A3%D8%AB%DB%8C%D8%B1-ai-%D8%A8%D8%B1-%D8%A7%D8%B4%D8%AA%D8%BA%D8%A7/"}],["$","meta","16",{"property":"og:title","content":"جدال دیدگاه‌ها درباره تأثیر AI بر اشتغال: Huang در برابر Amodei"}],["$","meta","17",{"property":"og:description","content":"هوانگ معتقد است AI در واقع ایجاد شغل‌های جدید و بهتر را تشویق می‌کند، مشابه انقلاب صنعتی و افزایش بهره‌وری در حوزه کشاورزی. او تأکید دارد افراد باید مهارت استفاده موثر از AI را یاد بگیرند. در مقابل، آمودئی و جک کلارک تاکید دارند که باید واقع‌بین بوده و تأثیرات اجتماعی AI را شفاف و جدی بررسی کرد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%AC%D8%AF%D8%A7%D9%84-%D8%AF%DB%8C%D8%AF%DA%AF%D8%A7%D9%87%D9%87%D8%A7-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%D8%A3%D8%AB%DB%8C%D8%B1-ai-%D8%A8%D8%B1-%D8%A7%D8%B4%D8%AA%D8%BA%D8%A7/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}]}],"$L2d"]}]
+f:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+15:true
+30:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1c:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1d:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1e:["$","meta","24",{"property":"og:image:alt","content":"جدال دیدگاه‌ها درباره تأثیر AI بر اشتغال: Huang در برابر Amodei"}]
+1f:["$","meta","25",{"property":"og:type","content":"article"}]
+20:["$","meta","26",{"property":"article:published_time","content":"2025-07-14T17:30:43.000Z"}]
+21:["$","meta","27",{"property":"article:modified_time","content":"2025-07-14T17:42:35.000Z"}]
+22:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+23:["$","meta","29",{"name":"twitter:title","content":"جدال دیدگاه‌ها درباره تأثیر AI بر اشتغال: Huang در برابر Amodei"}]
+24:["$","meta","30",{"name":"twitter:description","content":"هوانگ معتقد است AI در واقع ایجاد شغل‌های جدید و بهتر را تشویق می‌کند، مشابه انقلاب صنعتی و افزایش بهره‌وری در حوزه کشاورزی. او تأکید دارد افراد باید مهارت استفاده موثر از AI را یاد بگیرند. در مقابل، آمودئی و جک کلارک تاکید دارند که باید واقع‌بین بوده و تأثیرات اجتماعی AI را شفاف و جدی بررسی کرد."}]
+25:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+26:["$","meta","32",{"name":"twitter:image:alt","content":"جدال دیدگاه‌ها درباره تأثیر AI بر اشتغال: Huang در برابر Amodei"}]
+27:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+28:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+29:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2a:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2b:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2c:["$","$L30","38",{}]
+2d:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

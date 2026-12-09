@@ -1,0 +1,143 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T735,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/salesforce-وارد-رقابت-عاملمحور-ai-در-نرمافزار#article","headline":"Salesforce وارد رقابت عامل‌محور AI در نرم‌افزار سازمانی می‌شود","description":"Salesforce پلتفرم جدیدی با نام Agentforce 360 معرفی کرد که هدف آن خودکارسازی وظایف روزمره در ابزارهای ابری این شرکت است.","inLanguage":"en-US","datePublished":"2025-10-16T08:44:19.000Z","dateModified":"2025-10-16T08:48:47.000Z","articleSection":"صنعت","keywords":"Adecco, Agentforce 360, Agentic AI, AgentNow, AI Agent, CRM, CUI (Conversational UI), Enterprise AI Agents, ERP, GUI, OpenTable, Oracle, Reddit, Salesforce, SAP, Service Cloud, ServiceNow, Slack, Software, پرایم سیستم","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/salesforce-وارد-رقابت-عاملمحور-ai-در-نرمافزار"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/salesforce-وارد-رقابت-عاملمحور-ai-در-نرمافزار#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"صنعت","item":"https://amirmotefaker.ir/en/news/salesforce-وارد-رقابت-عاملمحور-ai-در-نرمافزار"}]}]}4:T2de7,<p>Salesforce پلتفرم جدیدی با نام <a href="https://www.reuters.com/business/salesforce-launches-agentforce-360-ai-platform-boost-software-products-2025-10-13/" target="_blank"><strong>Agentforce 360</strong></a> معرفی کرد که هدف آن خودکارسازی وظایف روزمره در ابزارهای ابری این شرکت است.<br>در این پلتفرم، Slack وارد تعاملات مکالمه‌ای خواهد شد تا کارکنان بتوانند با چت‌بات‌ها در محیط گفتگویی کار کنند، اطلاعات بازیابی نمایند و کارهای معمول را سریع‌تر انجام دهند.<br>Salesforce همچنین اعلام کرده است که این پلتفرم هم‌اکنون مشتریانی مانند Reddit، OpenTable و Adecco دارد — جمعاً ۱۲,۰۰۰ مشتری.</p>
+
+<p><strong>تحلیل:</strong></p>
+
+<ul>
+<li>این حرکت Salesforce به یکی از سوگیری‌های مهم صنعت تبدیل می‌شود: از “نرم‌افزار هوشمندسازی‌شده” به “نرم‌افزار با عامل هوش مصنوعی داخلی”.</li>
+
+<li>سازمان‌ها دیگر به ابزارهای جداگانه برای اتوماسیون و AI نیاز ندارند — عامل‌ها درون همان ابزارهای کاری حضور خواهند داشت.</li>
+
+<li>چالش اصلی برای Salesforce، تضمین دقت عامل‌ها، کنترل امنیت و ادغام با داده‌های حساس مشتریان است. اگر عامل‌ها اشتباه کنند، اعتماد به پلتفرم آسیب خواهد دید.</li>
+
+<li>رقبا مانند ServiceNow مجبور خواهند شد برای باقی ماندن در رقابت، محصولات مشابه یا متمایز توسعه دهند.</li>
+</ul>
+
+<p>Salesforce با معرفی پلتفرم جدید خود به نام <strong>Agentforce 360</strong>، وارد عصر جدیدی از نرم‌افزارهای سازمانی شده است — عصری که در آن، <strong>عامل‌های هوش مصنوعی (AI Agents)</strong> به شکل بومی درون ابزارهای کاری مانند Slack، CRM و Service Cloud ادغام می‌شوند.<br>این تحول، گامی بزرگ‌تر از “هوشمندسازی نرم‌افزار” است؛ در واقع، Salesforce حالا به دنبال “نرم‌افزار خودکار و عامل‌محور” است.</p>
+<hr>
+<h3>جزئیات کلیدی پلتفرم:</h3>
+
+<ol>
+<li><strong>Agentforce 360 چیست؟</strong><br>پلتفرمی یکپارچه است که عامل‌های AI را مستقیماً در محصولات ابری Salesforce (مثل Sales Cloud، Service Cloud و Slack) قرار می‌دهد.<br>این عامل‌ها می‌توانند مکالمه کنند، داده‌ها را جستجو نمایند، وظایف را اجرا کنند و به شکل خودکار گزارش یا پاسخ تولید کنند.</li>
+
+<li><strong>ادغام با Slack:</strong><br>Slack که قبلاً محیط ارتباطی تیم‌ها بود، اکنون به <strong>رابط مکالمه‌ای عامل‌ها</strong> تبدیل می‌شود — جایی که کارکنان می‌توانند با چت‌بات‌های اختصاصی گفتگو کنند و به داده‌های سازمانی دسترسی پیدا کنند.</li>
+
+<li><strong>مشتریان اولیه:</strong><br>بیش از <strong>۱۲,۰۰۰ سازمان</strong> از جمله Reddit، OpenTable و Adecco در حال استفاده آزمایشی هستند.<br>این رقم نشان می‌دهد که Salesforce در فاز اولیه، جامعه‌ای قابل‌توجه از مشتریان سازمانی را درگیر کرده است.</li>
+</ol>
+<hr>
+<h3>تحلیل عمیق:</h3>
+
+<h4>1. <strong>حرکت از «ابزار هوشمند» به «عامل درون ابزار»</strong></h4>
+
+<p>سال‌ها نرم‌افزارهای سازمانی مانند CRM یا ERP با ویژگی‌های AI تقویت می‌شدند — اما عامل‌ها (Agents) تفاوت اساسی دارند:</p>
+
+<ul>
+<li>آن‌ها تصمیم‌گیر، مجری و یادگیرنده‌اند.</li>
+
+<li>به جای اینکه فقط داده‌ها را تحلیل کنند، <strong>عملیات واقعی</strong> انجام می‌دهند (مثل ثبت سفارش، پیگیری مشتری، یا پاسخ به درخواست‌ها).</li>
+</ul>
+
+<p>این یعنی Salesforce وارد مرحله‌ای شده که <strong>هر کارمند سازمان می‌تواند یک “دستیار هوشمند اختصاصی” در محیط کاری خودش داشته باشد.</strong></p>
+<hr>
+<h4>2. <strong>تغییر معماری نرم‌افزار سازمانی</strong></h4>
+
+<p>Agentforce 360 می‌تواند ساختار سنتی نرم‌افزارهای ابری را متحول کند:<br>به‌جای کاربرانی که از نرم‌افزار استفاده می‌کنند، <strong>عامل‌ها هستند که از APIها، پایگاه داده‌ها و سیستم‌ها استفاده می‌کنند.</strong><br>این تحول، مشابه گذار از موبایل به فضای ابری است — یک تغییر پارادایمی بزرگ.</p>
+<hr>
+<h4>3. <strong>نقش Slack در استراتژی Salesforce</strong></h4>
+
+<p>ادغام Slack با Agentforce نشان می‌دهد که Salesforce می‌خواهد <strong>محیط گفت‌وگو را به مرکز فرمان عملیات سازمانی تبدیل کند.</strong><br>در آینده نزدیک، کاربران ممکن است به‌جای کلیک روی ماژول‌های CRM، صرفاً بنویسند:</p>
+
+<blockquote>
+<p>&#8220;Agent، وضعیت مشتریان بالقوه در منطقه تهران را بررسی کن و برای فروشنده‌ها وظیفه بساز.&#8221;</p>
+</blockquote>
+
+<p>این یعنی <strong>تبدیل تجربه کاربری از GUI به CUI (Conversational UI)</strong> — تغییری بنیادی در نحوه تعامل انسان و نرم‌افزار.</p>
+<hr>
+<h4>4. <strong>فرصت و تهدید برای رقبا</strong></h4>
+
+<p>ورود Salesforce به حوزه عامل‌ها، <strong>رقبا را وادار به پاسخ‌گویی فوری می‌کند.</strong><br>به‌ویژه شرکت‌هایی مثل:</p>
+
+<ul>
+<li><strong>ServiceNow</strong> در حوزه مدیریت عملیات (که حالا باید AgentNow یا معادل آن را عرضه کند)</li>
+
+<li><strong>Microsoft</strong> با Copilot</li>
+
+<li><strong>Oracle</strong> و <strong>SAP</strong> که بر ERPهای سنتی متکی‌اند</li>
+</ul>
+
+<p>در واقع، Agentforce آغاز رقابتی جدید در بازار <strong>“Enterprise AI Agents”</strong> است — بازاری که برآورد می‌شود تا سال ۲۰۲۸ به بیش از <strong>۵۰ میلیارد دلار</strong> برسد.</p>
+<hr>
+<h4>5. <strong>چالش‌های کلیدی: امنیت و اعتماد</strong></h4>
+
+<p>با وجود جذابیت فنی، خطرات قابل توجهی وجود دارد:</p>
+
+<ul>
+<li>اگر یک عامل اشتباه تصمیم بگیرد (مثلاً حذف داده یا ارسال ایمیل نادرست)، خسارت تجاری و اعتباری بزرگی ایجاد می‌کند.</li>
+
+<li>سازمان‌ها باید کنترل دقیق بر داده‌ها، مجوزها و رفتار عامل‌ها داشته باشند.<br>به همین دلیل، Salesforce باید روی <strong>Explainability، Auditing و Governance</strong> سرمایه‌گذاری سنگینی انجام دهد تا اعتماد مشتریان سازمانی حفظ شود.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی:</h3>
+
+<p>Agentforce 360 تنها یک ویژگی جدید نیست — <strong>آغاز فصل تازه‌ای در تحول نرم‌افزارهای سازمانی است.</strong><br>Salesforce با ترکیب قدرت داده، زبان طبیعی، و اکوسیستم Slack، در مسیر ساخت <strong>اولین “پلتفرم عامل‌محور سازمانی در مقیاس جهانی”</strong> گام برداشته است.<br>اما موفقیت نهایی آن به توانایی در <strong>مدیریت ریسک، حفظ امنیت، و ایجاد تجربه‌ای واقعاً کاربردی و قابل اعتماد برای کاربر انسانی</strong> بستگی دارد.</p>
+
+<p>اگر این مأموریت موفق شود، احتمالاً تا ۲۰۲۷ شاهد خواهیم بود که هر سازمان بزرگ، یک «عامل مرکزی» درون ساختار نرم‌افزاری‌اش خواهد داشت — و Salesforce یکی از ستون‌های این آینده است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"صنعت"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-16T08:44:19.000Z","children":"October 16, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","صنعت",{"className":"NewsExperience-module__WTt2zq__catChip","children":"صنعت"}],["$","span","عاملهای-هوشمند",{"className":"NewsExperience-module__WTt2zq__catChip","children":"عامل‌های هوشمند"}],["$","span","نرمافزار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"نرم‌افزار"}]]]}],["$","h1",null,{"children":"Salesforce وارد رقابت عامل‌محور AI در نرم‌افزار سازمانی می‌شود"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"Salesforce پلتفرم جدیدی با نام Agentforce 360 معرفی کرد که هدف آن خودکارسازی وظایف روزمره در ابزارهای ابری این شرکت است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+28:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+29:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","adecco",{"children":["$","bdi",null,{"children":["#","Adecco"]}]}],["$","span","agentforce-360",{"children":["$","bdi",null,{"children":["#","Agentforce 360"]}]}],["$","span","agentic-ai",{"children":["$","bdi",null,{"children":["#","Agentic AI"]}]}],["$","span","agentnow",{"children":["$","bdi",null,{"children":["#","AgentNow"]}]}],["$","span","ai-agent",{"children":["$","bdi",null,{"children":["#","AI Agent"]}]}],["$","span","crm",{"children":["$","bdi",null,{"children":["#","CRM"]}]}],["$","span","cui-conversational-ui",{"children":["$","bdi",null,{"children":["#","CUI (Conversational UI)"]}]}],["$","span","enterprise-ai-agents",{"children":["$","bdi",null,{"children":["#","Enterprise AI Agents"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10105",{"href":"/en/news/قابلیت-agentic-ai-وارد-محصولات-سازمانی-میش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-25T09:56:58.000Z","children":"October 25, 2025"}],["$","h3",null,{"children":"قابلیت «Agentic AI» وارد محصولات سازمانی می‌شود"}],["$","p",null,{"children":"تحول در رابط کاربری: کاربر دیگر فرمان نمی‌دهد و منتظر پاسخ نمی‌ماند؛ عامل AI خودش تصمیم می‌گیرد و اقدام می‌کند.افزایش پیچیدگی امنیتی: وقتی عامل دسترسی به منابع داخلی دارد، کنترل حقوق و دسترسی، و پاسخگویی خطا اهمیت بیشتری می‌یابد."}]]}],["$","$L3","legacy-10952",{"href":"/en/news/استفاده-رسمی-از-نمایندگان-هوش-مصنوعی-ت","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-21T17:29:49.000Z","children":"November 21, 2025"}],["$","h3",null,{"children":"استفاده رسمی از نمایندگان هوش مصنوعی توسط Internal Revenue Service (IRS) آمریکا"}],["$","p",null,{"children":"این نشان می‌دهد که نهادهای دولتی بزرگ نیز در حال عملیاتی‌سازی هوش مصنوعی هستند."}]]}],["$","$L3","legacy-10927",{"href":"/en/news/fujitsu-تنها-شرکت-ژاپنی-شناختهشده-به-عنوان-eme","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-20T09:44:59.000Z","children":"November 20, 2025"}],["$","h3",null,{"children":"Fujitsu تنها شرکت ژاپنی شناخته‌شده به عنوان Emerging Leader در Gartner برای Generative AI Engineering"}],["$","p",null,{"children":"سال ۲۰۲۶ احتمالاً سالی خواهد بود که Fujitsu از یک شرکت &#8220;ژاپنی-محور&#8221; به یک بازیگر واقعی جهانی در GenAI تبدیل می‌شود."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/anthropic-مدل-ارزانقیمتتری-معرفی-میکند","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Anthropic مدل ارزان‌قیمت‌تری معرفی می‌کند"}]]}],["$","$L3",null,{"href":"/en/news/amd-رونمایی-از-پلتفرم-سختافزاری-helios-در-ocp","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"AMD رونمایی از پلتفرم سخت‌افزاری Helios در OCP"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Salesforce وارد رقابت عامل‌محور AI در نرم‌افزار سازمانی می‌شود | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"Salesforce پلتفرم جدیدی با نام Agentforce 360 معرفی کرد که هدف آن خودکارسازی وظایف روزمره در ابزارهای ابری این شرکت است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/salesforce-%D9%88%D8%A7%D8%B1%D8%AF-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%B9%D8%A7%D9%85%D9%84%D9%85%D8%AD%D9%88%D8%B1-ai-%D8%AF%D8%B1-%D9%86%D8%B1%D9%85%D8%A7%D9%81%D8%B2%D8%A7%D8%B1/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/salesforce-%D9%88%D8%A7%D8%B1%D8%AF-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%B9%D8%A7%D9%85%D9%84%D9%85%D8%AD%D9%88%D8%B1-ai-%D8%AF%D8%B1-%D9%86%D8%B1%D9%85%D8%A7%D9%81%D8%B2%D8%A7%D8%B1/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/salesforce-%D9%88%D8%A7%D8%B1%D8%AF-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%B9%D8%A7%D9%85%D9%84%D9%85%D8%AD%D9%88%D8%B1-ai-%D8%AF%D8%B1-%D9%86%D8%B1%D9%85%D8%A7%D9%81%D8%B2%D8%A7%D8%B1/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/salesforce-%D9%88%D8%A7%D8%B1%D8%AF-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%B9%D8%A7%D9%85%D9%84%D9%85%D8%AD%D9%88%D8%B1-ai-%D8%AF%D8%B1-%D9%86%D8%B1%D9%85%D8%A7%D9%81%D8%B2%D8%A7%D8%B1/"}],["$","meta","16",{"property":"og:title","content":"Salesforce وارد رقابت عامل‌محور AI در نرم‌افزار سازمانی می‌شود"}],["$","meta","17",{"property":"og:description","content":"Salesforce پلتفرم جدیدی با نام Agentforce 360 معرفی کرد که هدف آن خودکارسازی وظایف روزمره در ابزارهای ابری این شرکت است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/salesforce-%D9%88%D8%A7%D8%B1%D8%AF-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%B9%D8%A7%D9%85%D9%84%D9%85%D8%AD%D9%88%D8%B1-ai-%D8%AF%D8%B1-%D9%86%D8%B1%D9%85%D8%A7%D9%81%D8%B2%D8%A7%D8%B1/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"Salesforce وارد رقابت عامل‌محور AI در نرم‌افزار سازمانی می‌شود"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-10-16T08:44:19.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}]}],"$L27"]}]
+f:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+15:true
+2a:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","27",{"property":"article:modified_time","content":"2025-10-16T08:48:47.000Z"}]
+1c:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1d:["$","meta","29",{"name":"twitter:title","content":"Salesforce وارد رقابت عامل‌محور AI در نرم‌افزار سازمانی می‌شود"}]
+1e:["$","meta","30",{"name":"twitter:description","content":"Salesforce پلتفرم جدیدی با نام Agentforce 360 معرفی کرد که هدف آن خودکارسازی وظایف روزمره در ابزارهای ابری این شرکت است."}]
+1f:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+20:["$","meta","32",{"name":"twitter:image:alt","content":"Salesforce وارد رقابت عامل‌محور AI در نرم‌افزار سازمانی می‌شود"}]
+21:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+22:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+23:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+24:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+25:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+26:["$","$L2a","38",{}]
+27:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

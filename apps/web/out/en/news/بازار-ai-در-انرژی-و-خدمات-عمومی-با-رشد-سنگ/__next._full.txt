@@ -1,0 +1,372 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+3:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+4:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"LoadingBoundaryProvider"]
+a:I[68027,["/_next/static/chunks/3fntmmi971322.js"],"default",1]
+:HL["/_next/static/chunks/3cl9xq3hg508n.css","style"]
+:HL["/_next/static/chunks/0kh2lu9yhgwuu.css","style"]
+:HL["/_next/static/media/Estedad_VF-s.p.1-r_6sihtuk5o.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+8:X
+0:{"P":null,"c":["","en","news","%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-ai-%D8%AF%D8%B1-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D9%88-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%B9%D9%85%D9%88%D9%85%DB%8C-%D8%A8%D8%A7-%D8%B1%D8%B4%D8%AF-%D8%B3%D9%86%DA%AF",""],"q":"","i":false,"f":[[["",{"children":[["locale","en","d",["api","d292034187738bc1bd6f36a8405bc819.txt","feed.xml","fonts","llms.txt","status"]],{"children":["news",{"children":[["slug","%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-ai-%D8%AF%D8%B1-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D9%88-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%B9%D9%85%D9%88%D9%85%DB%8C-%D8%A8%D8%A7-%D8%B1%D8%B4%D8%AF-%D8%B3%D9%86%DA%AF","d",["page","search-index.json"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4612]},"$undefined","$undefined",4632],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3cl9xq3hg508n.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3fntmmi971322.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"fa","dir":"rtl","suppressHydrationWarning":true,"className":"estedad_e2c8ea79-module__iHMyOq__variable","style":{"--font-fa":"var(--font-estedad)"},"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){if(location.protocol==='http:'&&!/^(localhost|127\\.0\\.0\\.1|\\[::1\\])(:|$)/.test(location.hostname)){location.replace(location.href.replace(/^http:/,'https:'))}})();"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n    (function(){\n      try {\n        var key = \"am-theme\";\n        var stored = localStorage.getItem(key);\n        var theme = stored === \"light\" || stored === \"dark\"\n          ? stored\n          : (window.matchMedia && window.matchMedia(\"(prefers-color-scheme: dark)\").matches ? \"dark\" : \"light\");\n        document.documentElement.dataset.theme = theme;\n      } catch (e) {\n        document.documentElement.dataset.theme = \"dark\";\n      }\n    })();\n  "}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}],{"children":[["$","$L4",null,{"loading":[["$","div","l",{"children":"Loading..."}],[],null],"children":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0kh2lu9yhgwuu.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/37rzlwb27_o0z.js","async":true,"nonce":"$undefined"}]],"$L5"]}]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L6",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"CfYJzDVHjqHJiKpzmM_Ms"}
+c:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+d:"$Sreact.suspense"
+f:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+11:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+7:["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]
+9:["$","$1","h",{"children":[null,["$","$Lf",null,{"children":"$L10"}],["$","div",null,{"hidden":true,"children":["$","$L11",null,{"children":["$","$d",null,{"name":"Next.Metadata","children":"$L12"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3cl9xq3hg508n.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+13:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+14:I[5500,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"Image"]
+8:C
+5:["$","div",null,{"className":"founder-site FounderShell-module__amgdVa__shell MobileFinal-module__z_6HnG__mobileFinal","lang":"en","dir":"ltr","children":[["$","header",null,{"className":"FounderShell-module__amgdVa__header","children":["$","nav",null,{"className":"wrap FounderShell-module__amgdVa__nav","children":[["$","$L13",null,{"href":"/en","className":"FounderShell-module__amgdVa__brand","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__avatar","children":["$","$L14",null,{"src":"/assets/profile/amir-motefaker.png","alt":"Amir Motefaker","width":40,"height":40,"priority":true}]}],["$","span",null,{"className":"FounderShell-module__amgdVa__brandCopy","children":[["$","strong",null,{"children":"Amir Motefaker"}],["$","small",null,{"children":"Entrepreneur & Tech Enthusiast"}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__links","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__productsMenu FounderMegaMenuFix-module__0fHEiW__menu","children":[["$","$L13",null,{"href":"/en/products","className":"FounderShell-module__amgdVa__productsTrigger","aria-haspopup":"true","children":["Products",["$","span",null,{"className":"FounderShell-module__amgdVa__chevron"}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__megaBridge","aria-hidden":"true"}],["$","div",null,{"className":"FounderShell-module__amgdVa__megaMenu","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__megaHead","children":[["$","div",null,{"children":[["$","strong",null,{"children":"Product Portfolio"}],["$","span",null,{"children":["11"," ","independent products"]}]]}],["$","$L13",null,{"href":"/en/products","className":"FounderShell-module__amgdVa__megaAll","children":["Explore all products",["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__megaGrid","children":[["$","$L13","restyar",{"href":"/en/products/restyar","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"01"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"RestYar"}],["$","small",null,{"dir":"rtl","children":"رستیار"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L13","primesys",{"href":"/en/products/primesys","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"02"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"PrimeSYS"}],["$","small",null,{"dir":"rtl","children":"پرایم‌سیستم"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L13","linkresan",{"href":"/en/products/linkresan","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"03"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"LinkResan"}],["$","small",null,{"dir":"rtl","children":"لینک‌رسان"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L13","farsio",{"href":"/en/products/farsio","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"04"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"Farsio"}],["$","small",null,{"dir":"rtl","children":"فارسیو"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L13","fahmio",{"href":"/en/products/fahmio","className":"FounderShell-module__amgdVa__megaProduct","children":["$L15","$L16","$L17"]}],"$L18","$L19","$L1a","$L1b","$L1c","$L1d"]}]]}]]}],["$L1e","$L1f","$L20","$L21","$L22","$L23"]]}],"$L24","$L25"]}]}],["$L26","$L27"],"$L28"]}]
+29:T6c5,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/بازار-ai-در-انرژی-و-خدمات-عمومی-با-رشد-سنگ#article","headline":"بازار AI در انرژی و خدمات عمومی با رشد سنگین مواجه است","description":"این روند نشان می‌دهد که AI دیگر فقط برای تکنولوژی یا خدمت نیست، بلکه زیرساخت انرژی، شبکه برق، توزیع و عملیات شهری/خدماتی را نیز بازتعریف می‌کند.","inLanguage":"en-US","datePublished":"2025-11-27T10:10:52.000Z","dateModified":"2025-11-27T10:25:50.000Z","articleSection":"انرژی","keywords":"AI, Energy, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/بازار-ai-در-انرژی-و-خدمات-عمومی-با-رشد-سنگ"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/بازار-ai-در-انرژی-و-خدمات-عمومی-با-رشد-سنگ#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"انرژی","item":"https://amirmotefaker.ir/en/news/بازار-ai-در-انرژی-و-خدمات-عمومی-با-رشد-سنگ"}]}]}2a:T368f,<ul>
+<li>بر اساس گزارش ۲۰۲۵ از The Business Research Company، بازار <a href="https://www.einpresswire.com/article/870382531/applied-artificial-intelligence-ai-in-energy-and-utilities-market-forecasted-to-achieve-us-7-7-billion-by-2029" target="_blank">«هوش مصنوعی کاربردی در انرژی و شرکت‌های خدماتی / Utilities»</a> بین ۲۰۲۴ تا ۲۰۲۵ تقریباً از ۳.۱۷ میلیارد دلار به ۳.۸ میلیارد دلار رسیده است — رشد سالانه ~۱۹٫۷٪. همچنین پیش‌بینی می‌شود که تا سال ۲۰۲۹ بازار به ۷.۷ میلیارد دلار برسد.</li>
+
+<li><strong>تحلیل:</strong> این روند نشان می‌دهد که AI دیگر فقط برای تکنولوژی یا خدمت نیست — بلکه زیرساخت انرژی، شبکه برق، توزیع و عملیات شهری/خدماتی را نیز بازتعریف می‌کند. کشورها و شرکت‌هایی که در بخش انرژی یا خدمات عمومی فعالیت دارند، اگر زود وارد این بازار شوند، می‌توانند از موج «هوشمندسازی زیرساخت» بهره برند. ولی اجرای آن نیاز به داده، سنسور، شبکه و مقررات جدی دارد.</li>
+</ul>
+
+<p>طبق گزارش Business Research Company (منتشرشده در EIN Presswire)، ارزش بازار «هوش مصنوعی در انرژی و خدمات عمومی» از <strong>۳.۱۷ میلیارد دلار در ۲۰۲۴</strong> به <strong>۳.۸ میلیارد دلار در ۲۰۲۵</strong> رسیده است — یعنی <strong>رشد سالانه ۱۹.۷٪</strong>.<br>پیش‌بینی می‌شود بازار در <strong>۲۰۲۹ به ۷.۷ میلیارد دلار</strong> برسد.</p>
+
+<p>این یکی از سریع‌ترین نرخ رشد در صنایع سنتی محسوب می‌شود.</p>
+<hr>
+1) 📌 <strong>جزئیات فنی و یافته‌های کلیدی</strong>
+
+<h3><strong>۱. بیشترین استفاده از AI در بخش انرژی کجاست؟</strong></h3>
+
+<p>طبق گزارش:</p>
+
+<ul>
+<li><strong>پیش‌بینی مصرف انرژی</strong> (Demand Forecasting)</li>
+
+<li><strong>بهینه‌سازی عملکرد نیروگاه‌ها</strong></li>
+
+<li><strong>تشخیص خرابی شبکه برق (Fault Detection)</strong></li>
+
+<li><strong>مدیریت شبکه هوشمند (Smart Grid AI)</strong></li>
+
+<li><strong>توزیع خودکار انرژی</strong></li>
+
+<li><strong>مدل‌های پیش‌بینی ریسک قطعی برق</strong></li>
+
+<li><strong>بهینه‌سازی انرژی تجدیدپذیر (سولار + باد)</strong></li>
+
+<li><strong>حفظ پایداری شبکه در دوره اوج بار AI</strong> (data center load balancing)</li>
+</ul>
+
+<h3><strong>۲. چرا رشد ۱۹.۷٪ برای ۲۰۲۵ مهم است؟</strong></h3>
+
+<p>زیرا صنعت انرژی ذاتاً <em>محافظه‌کار، سنگین و کُند</em> است.<br>اما اکنون زیر فشار:</p>
+
+<ul>
+<li>افزایش مصرف دیتاسنترها</li>
+
+<li>نوسانات انرژی</li>
+
+<li>توسعه انرژی تجدیدپذیر</li>
+
+<li>نیاز به پیش‌بینی دقیق بار</li>
+</ul>
+
+<p>سریعاً به سمت AI رفته است.</p>
+
+<h3><strong>۳. فناوری‌های کلیدی مورد اشاره گزارش</strong></h3>
+
+<ul>
+<li><strong>Machine Learning</strong> برای تشخیص الگوهای شبکه</li>
+
+<li><strong>AI Agents</strong> برای مدیریت خودکار شبکه برق</li>
+
+<li><strong>Digital Twin</strong> برای شبیه‌سازی نیروگاه‌ها</li>
+
+<li><strong>Edge AI</strong> در پست‌های برق و توربین‌ها</li>
+
+<li><strong>Computer Vision</strong> برای پایش خطوط انتقال برق</li>
+</ul>
+<hr>
+2) 🎯 <strong>انگیزه‌ها و اهداف رشد AI در انرژی</strong>
+
+<h3><strong>۱. پاسخ به افزایش مصرف دیتاسنترهای AI</strong></h3>
+
+<p>مصرف برق دیتاسنترهای AI قرار است تا ۲۰۳۰ بیش از <strong>۶ برابر</strong> شود.<br>شرکت‌های انرژی بدون AI قادر به مدیریت بار نیستند.</p>
+
+<h3><strong>۲. کاهش هزینه عملیاتی (OPEX)</strong></h3>
+
+<p>AI می‌تواند:</p>
+
+<ul>
+<li>۲۰–۴۵٪ هزینه تعمیرات نیروگاه‌ها را کاهش دهد</li>
+
+<li>۲۵٪ خرابی‌ها را پیش‌بینی و جلوگیری کند</li>
+</ul>
+
+<h3><strong>۳. فشار جهانی برای کاهش کربن</strong></h3>
+
+<p>AI در:</p>
+
+<ul>
+<li>مدیریت شبکه تجدیدپذیر</li>
+
+<li>پیش‌بینی انرژی خورشیدی/بادی</li>
+
+<li>کاهش ضایعات انرژی<br>نقش مهمی دارد.</li>
+</ul>
+
+<h3><strong>۴. مقابله با ناپایداری شبکه (Blackout Risk)</strong></h3>
+
+<p>وقتی خودروهای الکتریکی + دیتاسنتر + برق خانگی باهم رشد می‌کنند،<br>AI تنها راه کنترل پایداری شبکه است.</p>
+<hr>
+3) ⭐ <strong>مزایای کلیدی برای صنعت انرژی و Utilities</strong>
+
+<h3><strong>۱. افزایش دقت پیش‌بینی مصرف تا ۳۰٪</strong></h3>
+
+<p>AI تغییرات آب‌وهوایی و رفتار مصرف‌کنندگان را بهتر از مدل‌های سنتی پیش‌بینی می‌کند.</p>
+
+<h3><strong>۲. بهبود پایداری شبکه</strong></h3>
+
+<p>AI می‌تواند:</p>
+
+<ul>
+<li>در لحظه انرژی را بین مناطق توزیع کند</li>
+
+<li>تولید برق تجدیدپذیر را با مصرف تطبیق دهد</li>
+
+<li>ظرفیت توربین‌ها را بهینه کند</li>
+</ul>
+
+<h3><strong>۳. کاهش خاموشی‌ها</strong></h3>
+
+<p>Fault Detection مبتنی بر AI می‌تواند:</p>
+
+<ul>
+<li>نقاط آسیب‌پذیر کابل‌ها</li>
+
+<li>خطر آتش‌سوزی</li>
+
+<li>تغییرات غیرطبیعی مصرف</li>
+</ul>
+
+<p>را <strong>ساعت‌ها یا روزها قبل</strong> شناسایی کند.</p>
+
+<h3><strong>۴. بهینه‌سازی انرژی تجدیدپذیر</strong></h3>
+
+<p>AI کمک می‌کند:</p>
+
+<ul>
+<li>پنل‌های خورشیدی با ابرها هماهنگ شوند</li>
+
+<li>توربین‌ها بازده حداکثری داشته باشند</li>
+
+<li>انرژی ذخیره‌شده هوشمند مدیریت شود</li>
+</ul>
+<hr>
+4) ⚠️ <strong>چالش‌ها و ریسک‌های پیاده‌سازی AI در انرژی</strong>
+
+<h3><strong>۱. کمبود داده‌های استاندارد</strong></h3>
+
+<p>بخش انرژی داده‌های پراکنده و قدیمی دارد؛ بسیاری از نیروگاه‌ها دیجیتالی نیستند.</p>
+
+<h3><strong>۲. نیاز به سنسور و IoT</strong></h3>
+
+<p>AI بدون داده real-time بی‌فایده است.<br>باید هزاران سنسور و دستگاه هوشمند مثبت برق نصب شود.</p>
+
+<h3><strong>۳. تهدیدهای امنیت سایبری</strong></h3>
+
+<p>شبکه برق زیرساخت حیاتی است. استفاده از AI:</p>
+
+<ul>
+<li>سطح حمله را بیشتر می‌کند</li>
+
+<li>به امنیت سطح بالا نیاز دارد</li>
+</ul>
+
+<h3><strong>۴. مقاومت سازمانی</strong></h3>
+
+<p>نیروهای قدیمی ممکن است:</p>
+
+<ul>
+<li>مدل‌های AI را قبول نکنند</li>
+
+<li>توصیه‌های الگوریتمی را نادیده بگیرند</li>
+</ul>
+
+<h3><strong>۵. هزینه‌های اولیه بالا</strong></h3>
+
+<p>هوشمندسازی شبکه برق سرمایه‌گذاری چند میلیارد دلاری می‌خواهد.</p>
+<hr>
+5) 📈 <strong>تأثیرات اقتصادی و اجتماعی</strong>
+
+<h3><strong>۱. کاهش هزینه انرژی برای شهرها و صنعت</strong></h3>
+
+<p>AI باعث کاهش:</p>
+
+<ul>
+<li>تلفات شبکه</li>
+
+<li>هزینه تولید</li>
+
+<li>هزینه تعمیرات</li>
+</ul>
+
+<p>می‌شود. این موضوع باعث کاهش بهای تمام‌شده انرژی خواهد شد.</p>
+
+<h3><strong>۲. رشد اشتغال تخصصی</strong></h3>
+
+<p>نیاز به:</p>
+
+<ul>
+<li>مهندس AI برای انرژی</li>
+
+<li>متخصص Digital Twin</li>
+
+<li>تحلیل‌گر داده‌های نیروگاهی<br>افزایش می‌یابد.</li>
+</ul>
+
+<h3><strong>۳. تحول شهرهای هوشمند</strong></h3>
+
+<p>AI برای مدیریت:</p>
+
+<ul>
+<li>روشنایی شهری</li>
+
+<li>آب</li>
+
+<li>گرمایش/سرمایش</li>
+
+<li>شارژ خودروهای الکتریکی</li>
+</ul>
+
+<p>ضروری می‌شود.</p>
+
+<h3><strong>۴. کمک به کاهش کربن</strong></h3>
+
+<p>AI توانایی کاهش انتشار تا <strong>۱۰–۱۵٪</strong> در ۱۰ سال دارد.</p>
+<hr>
+6) 🔮 <strong>چشم‌انداز آینده و پیشنهادهای عملی</strong>
+
+<h3><strong>چشم‌انداز: «AI-Powered Energy Grid»</strong></h3>
+
+<p>شبکه‌های برق آینده دارای ویژگی‌های زیر خواهند بود:</p>
+
+<ul>
+<li>کاملاً دیجیتالی</li>
+
+<li>self-healing (خودترمیمی)</li>
+
+<li>هماهنگ با آب‌وهوا</li>
+
+<li>مبتنی بر Digital Twin</li>
+
+<li>با مدیریت خودکار AI Agents</li>
+</ul>
+
+<h3><strong>پیشنهادها برای شرکت‌های انرژی</strong></h3>
+
+<ul>
+<li>از امروز <strong>استراتژی AI Utility</strong> بنویسند</li>
+
+<li>زیرساخت داده + سنسور نصب کنند</li>
+
+<li>Digital Twin نیروگاه‌ها ایجاد کنند</li>
+
+<li>از Edge AI برای پست‌های برق استفاده کنند</li>
+
+<li>فرهنگ‌سازی برای پذیرش AI انجام دهند</li>
+
+<li>ریسک امنیت سایبری را جدی بگیرند</li>
+</ul>
+<hr>
+7) 🟢 <strong>نتیجه‌گیری</strong>
+
+<p>افزایش ۱۹.۷٪ رشد بازار AI در بخش انرژی و Utilities نشان‌دهنده یک تغییر بنیادی است:</p>
+
+<blockquote>
+<p><strong>AI دیگر فقط ابزار کمکی نیست — تبدیل به ستون مرکزی مدیریت انرژی شده است.</strong></p>
+</blockquote>
+
+<p>کشورهایی که امروز زیرساخت انرژی خود را هوشمند کنند:</p>
+
+<ul>
+<li>پایداری برق بالاتر</li>
+
+<li>هزینه کمتر</li>
+
+<li>آلودگی کمتر</li>
+
+<li>آمادگی برای موج دیتاسنترهای AI</li>
+</ul>
+
+<p>را تجربه خواهند کرد.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p>پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</p>6:["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$29"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L13",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L13",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"انرژی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-27T10:10:52.000Z","children":"November 27, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","انرژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"انرژی"}],["$","span","امنیت-و-هک",{"className":"NewsExperience-module__WTt2zq__catChip","children":"امنیت و هک"}],["$","span","تکنولوژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تکنولوژی"}]]]}],["$","h1",null,{"children":"بازار AI در انرژی و خدمات عمومی با رشد سنگین مواجه است"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این روند نشان می‌دهد که AI دیگر فقط برای تکنولوژی یا خدمت نیست، بلکه زیرساخت انرژی، شبکه برق، توزیع و عملیات شهری/خدماتی را نیز بازتعریف می‌کند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$2a"}}],"$L2b",null,"$L2c","$L2d","$L2e"]}]]}]
+2f:I[91684,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"default"]
+30:I[25422,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"default"]
+31:I[35880,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"default"]
+15:["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"05"}]
+16:["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"Fahmio"}],["$","small",null,{"dir":"rtl","children":"فهمیو"}]]}]
+17:["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]
+18:["$","$L13","zobdino",{"href":"/en/products/zobdino","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"06"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"Zobdino"}],["$","small",null,{"dir":"rtl","children":"زبدینو"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+19:["$","$L13","idehjo",{"href":"/en/products/idehjo","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"07"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"IdehJo"}],["$","small",null,{"dir":"rtl","children":"ایده‌جو"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1a:["$","$L13","tasvia",{"href":"/en/products/tasvia","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"08"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"Tasvin"}],["$","small",null,{"dir":"rtl","children":"تسوین"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1b:["$","$L13","vayran",{"href":"/en/products/vayran","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"09"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"Vairan"}],["$","small",null,{"dir":"rtl","children":"وایران"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1c:["$","$L13","darmic",{"href":"/en/products/darmic","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"10"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"Darmic"}],["$","small",null,{"dir":"rtl","children":"دارمیک"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1d:["$","$L13","filmtrack",{"href":"/en/products/filmtrack","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"11"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"FilmTrack"}],["$","small",null,{"dir":"rtl","children":"فیلم‌ترک"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1e:["$","$L13","/en/news",{"href":"/en/news","children":"Technology News"}]
+1f:["$","$L13","/en/notes",{"href":"/en/notes","children":"Notes"}]
+20:["$","$L13","/en/thesis",{"href":"/en/thesis","children":"Thesis"}]
+21:["$","$L13","/en/resume",{"href":"/en/resume","children":"Journey"}]
+22:["$","$L13","/en/about",{"href":"/en/about","children":"About"}]
+23:["$","$L13","/en/contact",{"href":"/en/contact","children":"Contact"}]
+24:["$","div",null,{"className":"FounderShell-module__amgdVa__actions","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__themeAction","children":["$","$L2f",null,{"locale":"en"}]}],["$","$L30",null,{"locale":"en","className":"FounderShell-module__amgdVa__iconAction","ariaLabel":"Change language","children":["$","svg",null,{"viewBox":"0 0 24 24","children":[["$","circle",null,{"cx":"12","cy":"12","r":"9"}],["$","path",null,{"d":"M3.6 9h16.8M3.6 15h16.8M12 3c2.2 2.4 3.3 5.4 3.3 9S14.2 18.6 12 21c-2.2-2.4-3.3-5.4-3.3-9S9.8 5.4 12 3Z"}]]}]}],["$","$L13",null,{"href":"/en/contact","className":"FounderShell-module__amgdVa__iconAction","aria-label":"Contact","children":["$","svg",null,{"viewBox":"0 0 24 24","children":["$","path",null,{"d":"M4 5h16v14H4zM4 7l8 6 8-6"}]}]}],["$","$L31",null,{"locale":"en","className":"FounderShell-module__amgdVa__iconAction"}]]}]
+25:["$","details",null,{"className":"FounderShell-module__amgdVa__mobile","children":[["$","summary",null,{"aria-label":"Menu","children":["$","span",null,{"className":"FounderShell-module__amgdVa__menuIcon","children":[["$","i",null,{}],["$","i",null,{}],["$","i",null,{}]]}]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobilePanel","children":[["$","nav",null,{"children":[["$","$L13",null,{"href":"/en/products","children":"Products"}],[["$","$L13","/en/news",{"href":"/en/news","children":"Technology News"}],["$","$L13","/en/notes",{"href":"/en/notes","children":"Notes"}],["$","$L13","/en/thesis",{"href":"/en/thesis","children":"Thesis"}],["$","$L13","/en/resume",{"href":"/en/resume","children":"Journey"}],["$","$L13","/en/about",{"href":"/en/about","children":"About"}],["$","$L13","/en/contact",{"href":"/en/contact","children":"Contact"}]],["$","$L31",null,{"locale":"en","variant":"mobile"}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobileProducts","children":[["$","$L13","restyar",{"href":"/en/products/restyar","children":[["$","strong",null,{"children":"RestYar"}],["$","small",null,{"dir":"rtl","children":"رستیار"}]]}],["$","$L13","primesys",{"href":"/en/products/primesys","children":[["$","strong",null,{"children":"PrimeSYS"}],["$","small",null,{"dir":"rtl","children":"پرایم‌سیستم"}]]}],["$","$L13","linkresan",{"href":"/en/products/linkresan","children":[["$","strong",null,{"children":"LinkResan"}],["$","small",null,{"dir":"rtl","children":"لینک‌رسان"}]]}],["$","$L13","farsio",{"href":"/en/products/farsio","children":[["$","strong",null,{"children":"Farsio"}],["$","small",null,{"dir":"rtl","children":"فارسیو"}]]}],["$","$L13","fahmio",{"href":"/en/products/fahmio","children":[["$","strong",null,{"children":"Fahmio"}],["$","small",null,{"dir":"rtl","children":"فهمیو"}]]}],["$","$L13","zobdino",{"href":"/en/products/zobdino","children":[["$","strong",null,{"children":"Zobdino"}],["$","small",null,{"dir":"rtl","children":"زبدینو"}]]}],["$","$L13","idehjo",{"href":"/en/products/idehjo","children":[["$","strong",null,{"children":"IdehJo"}],["$","small",null,{"dir":"rtl","children":"ایده‌جو"}]]}],["$","$L13","tasvia",{"href":"/en/products/tasvia","children":[["$","strong",null,{"children":"Tasvin"}],["$","small",null,{"dir":"rtl","children":"تسوین"}]]}],["$","$L13","vayran",{"href":"/en/products/vayran","children":[["$","strong",null,{"children":"Vairan"}],["$","small",null,{"dir":"rtl","children":"وایران"}]]}],["$","$L13","darmic",{"href":"/en/products/darmic","children":[["$","strong",null,{"children":"Darmic"}],["$","small",null,{"dir":"rtl","children":"دارمیک"}]]}],["$","$L13","filmtrack",{"href":"/en/products/filmtrack","children":[["$","strong",null,{"children":"FilmTrack"}],["$","small",null,{"dir":"rtl","children":"فیلم‌ترک"}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobileTheme","children":["$","$L2f",null,{"locale":"en"}]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobileUtilities","children":["$","$L30",null,{"locale":"en","ariaLabel":"Change language","children":"Change language"}]}]]}]]}]
+32:T1fb5,{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://amirmotefaker.ir/en/#person","name":"Amir Motefaker","alternateName":"امیر متفکر","url":"https://amirmotefaker.ir/en/about","mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/about#profile"},"image":{"@type":"ImageObject","url":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"},"description":"Amir Motefaker is an entrepreneur and builder of independent technology products across AI, FinTech, education, health, tourism, media and digital infrastructure.","jobTitle":"Entrepreneur and Technology Product Builder","sameAs":["https://github.com/AmirMotefaker","https://linkedin.com/in/amirmotefaker","https://x.com/AmirMotefaker","https://www.kaggle.com/amirmotefaker","https://www.instagram.com/amirmotefaker.ir","https://t.me/AmirMotefaker","https://wa.me/989127893644","https://ble.ir/amir_motefaker","https://rubika.ir/@AmirMotefaker","https://splus.ir/AmirMotefaker"],"knowsAbout":["Technology Entrepreneurship","Artificial Intelligence","Digital Product Development","FinTech","Education Technology","Health Technology","Travel Technology","Digital Media","Software Infrastructure","User Experience"],"owns":[{"@id":"https://amirmotefaker.ir/en/products/restyar#product"},{"@id":"https://amirmotefaker.ir/en/products/primesys#product"},{"@id":"https://amirmotefaker.ir/en/products/linkresan#product"},{"@id":"https://amirmotefaker.ir/en/products/farsio#product"},{"@id":"https://amirmotefaker.ir/en/products/fahmio#product"},{"@id":"https://amirmotefaker.ir/en/products/zobdino#product"},{"@id":"https://amirmotefaker.ir/en/products/idehjo#product"},{"@id":"https://amirmotefaker.ir/en/products/tasvia#product"},{"@id":"https://amirmotefaker.ir/en/products/vayran#product"},{"@id":"https://amirmotefaker.ir/en/products/darmic#product"},{"@id":"https://amirmotefaker.ir/en/products/filmtrack#product"}],"subjectOf":[{"@id":"https://amirmotefaker.ir/en/products/restyar#product"},{"@id":"https://amirmotefaker.ir/en/products/primesys#product"},{"@id":"https://amirmotefaker.ir/en/products/linkresan#product"},{"@id":"https://amirmotefaker.ir/en/products/farsio#product"},{"@id":"https://amirmotefaker.ir/en/products/fahmio#product"},{"@id":"https://amirmotefaker.ir/en/products/zobdino#product"},{"@id":"https://amirmotefaker.ir/en/products/idehjo#product"},{"@id":"https://amirmotefaker.ir/en/products/tasvia#product"},{"@id":"https://amirmotefaker.ir/en/products/vayran#product"},{"@id":"https://amirmotefaker.ir/en/products/darmic#product"},{"@id":"https://amirmotefaker.ir/en/products/filmtrack#product"}]},{"@type":"WebSite","@id":"https://amirmotefaker.ir/en/#website","name":"Official Website of Amir Motefaker","alternateName":"امیر متفکر","url":"https://amirmotefaker.ir/en","inLanguage":"en-US","publisher":{"@id":"https://amirmotefaker.ir/en/#person"},"about":{"@id":"https://amirmotefaker.ir/en/#person"},"hasPart":[{"@type":"CollectionPage","name":"Product Portfolio","url":"https://amirmotefaker.ir/en/products"},{"@type":"ProfilePage","name":"About Amir Motefaker","url":"https://amirmotefaker.ir/en/about"},{"@type":"CollectionPage","name":"Technology News","url":"https://amirmotefaker.ir/en/news"},{"@type":"CollectionPage","name":"Notes","url":"https://amirmotefaker.ir/en/notes"}]},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/restyar#product","name":"RestYar","url":"https://amirmotefaker.ir/en/products/restyar","description":"RestYar is an intelligent cafe and restaurant management platform that brings sales, inventory, customers, branches and daily operations together.","applicationCategory":"Cloud SaaS","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/primesys#product","name":"PrimeSYS","url":"https://amirmotefaker.ir/en/products/primesys","description":"PrimeSYS delivers technology solutions across software, AI and computer vision, hardware and business identification infrastructure.","applicationCategory":"Technology Company / Solutions","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/linkresan#product","name":"LinkResan","url":"https://amirmotefaker.ir/en/products/linkresan","description":"LinkResan is a link-management platform spanning smart shortening, click analytics, link-in-bio, QR, custom domains, teams and API workflows.","applicationCategory":"Link Management","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/farsio#product","name":"Farsio","url":"https://amirmotefaker.ir/en/products/farsio","description":"Farsio is a Persian-first AI toolkit for writing, understanding, correcting, translating, summarizing and consuming Persian content.","applicationCategory":"Persian AI Platform","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/fahmio#product","name":"Fahmio","url":"https://amirmotefaker.ir/en/products/fahmio","description":"Fahmio is an adaptive-learning platform with an intelligent tutor that aligns lessons, practice and learning paths with each learner.","applicationCategory":"Adaptive Learning System","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/zobdino#product","name":"Zobdino","url":"https://amirmotefaker.ir/en/products/zobdino","description":"Zobdino is a book-intelligence platform that turns reading files into Persian summaries, audio experiences and faster paths to understanding.","applicationCategory":"AI Book Intelligence","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/idehjo#product","name":"IdehJo","url":"https://amirmotefaker.ir/en/products/idehjo","description":"IdehJo is a startup-idea discovery platform for finding current product patterns, markets and opportunities worth exploring.","applicationCategory":"Innovation Intelligence","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/tasvia#product","name":"Tasvin","url":"https://amirmotefaker.ir/en/products/tasvia","description":"Tasvin is a financial-assistant platform for clearer business money flows, settlement and financial operations.","applicationCategory":"Business Settlement Platform","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/vayran#product","name":"Vairan","url":"https://amirmotefaker.ir/en/products/vayran","description":"Vairan is an AI-powered travel companion for destination discovery, trip planning and better access to authentic experiences across Iran.","applicationCategory":"AI Tourism Platform","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/darmic#product","name":"Darmic","url":"https://amirmotefaker.ir/en/products/darmic","description":"Darmic is a personal health intelligence platform for structured health information, analytical answers and clearer understanding of medical topics.","applicationCategory":"Personal Health Intelligence","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/filmtrack#product","name":"FilmTrack","url":"https://amirmotefaker.ir/en/products/filmtrack","description":"FilmTrack is an intelligent movie and series assistant for discovery, tracking and a more personalized viewing experience.","applicationCategory":"Movie & TV Platform","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"}]}26:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$32"}}]
+27:["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]
+33:T69f,M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z28:["$","footer",null,{"className":"FounderShell-module__amgdVa__footer","children":[["$","div",null,{"className":"wrap FounderShell-module__amgdVa__footerTop","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__footerIdentity","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__footerBrandTop","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__footerAvatar","children":["$","$L14",null,{"src":"/assets/profile/amir-motefaker.png","alt":"Amir Motefaker","width":52,"height":52}]}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerBrandCopy","children":[["$","strong",null,{"children":"Amir Motefaker"}],["$","small",null,{"children":"Entrepreneur & Tech Enthusiast"}]]}]]}],["$","p",null,{"children":"Building and developing digital products around real problems, user experience and practical technology."}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerSocials","aria-label":"Follow me","children":[["$","a","linkedin",{"href":"https://www.linkedin.com/in/amirmotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"LinkedIn","aria-label":"LinkedIn","children":["$","svg",null,{"role":"img","aria-label":"LinkedIn","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"}]}]}],["$","a","instagram",{"href":"https://www.instagram.com/amirmotefaker.ir","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"Instagram","aria-label":"Instagram","children":["$","svg",null,{"role":"img","aria-label":"Instagram","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"$33"}]}]}],"$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b"]}],"$L3c"]}],"$L3d","$L3e","$L3f"]}],"$L40"]}]
+2b:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","energy",{"children":["$","bdi",null,{"children":["#","Energy"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+2c:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L13","legacy-12328",{"href":"/en/news/حملات-سایبری-جدید-به-زیرساختهای-cloud-در","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-27T09:38:04.000Z","children":"December 27, 2025"}],["$","h3",null,{"children":"حملات سایبری جدید به زیرساخت‌های cloud در پایان ۲۰۲۵ افزایش یافت"}],["$","p",null,{"children":"امنیت cloud را چالش می‌کند، ممکن است ۲۰٪ بودجه‌های امنیتی را افزایش دهد."}]]}],["$","$L13","legacy-12249",{"href":"/en/news/openai-امنیت-مدل-جدید-خود-را-برجسته-کرد-و-روی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-24T08:18:49.000Z","children":"December 24, 2025"}],["$","h3",null,{"children":"OpenAI امنیت مدل جدید خود را برجسته کرد و روی طبیعت دوگانه AI تمرکز کرد"}],["$","p",null,{"children":"ایمنی AI را اولویت می‌کند، ممکن است ۲۰٪ مقررات را تغییر دهد."}]]}],["$","$L13","legacy-11493",{"href":"/en/news/آمازون-trainium3-را-رونمایی-کرد،-چیپ-ai-با-۵۰٪-سرع","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-05T11:53:10.000Z","children":"December 5, 2025"}],["$","h3",null,{"children":"آمازون Trainium3 را رونمایی کرد، چیپ AI با ۵۰٪ سرعت بیشتر از Blackwell"}],["$","p",null,{"children":"وابستگی به Nvidia را کاهش می‌دهد، ممکن است هزینه‌های آموزش هوش مصنوعی را ۳۰٪ کم کند و AWS را به رهبر ابر AI تبدیل کند."}]]}]]}]]}]
+2d:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L13",null,{"href":"/en/news/nec-corporation-ژاپن-محصول-agentic-ai-برای-پشتیبانی-فروش-رون","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"NEC Corporation ژاپن محصول Agentic AI برای پشتیبانی فروش رونمایی کرد"}]]}],["$","$L13",null,{"href":"/en/news/ntt-data-بهعنوان-رهبر-خدمات-مدرن-کار-و-ai-انتخ","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"NTT DATA به‌عنوان رهبر خدمات مدرن کار و AI انتخاب شد"}]]}]]}]
+2e:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L13",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+34:["$","a","telegram",{"href":"https://t.me/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"Telegram","aria-label":"Telegram","children":["$","svg",null,{"role":"img","aria-label":"Telegram","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"}]}]}]
+41:T450,M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z35:["$","a","whatsapp",{"href":"https://wa.me/989127893644","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"WhatsApp","aria-label":"WhatsApp","children":["$","svg",null,{"role":"img","aria-label":"WhatsApp","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"$41"}]}]}]
+36:["$","a","github",{"href":"https://github.com/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"GitHub","aria-label":"GitHub","children":["$","svg",null,{"role":"img","aria-label":"GitHub","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"}]}]}]
+42:T511,M18.825 23.846c-.132.09-.264.09-.396.09-.198 0-.396-.03-.663-.03-.24 0-.462.015-.705.015-.132 0-.24-.075-.396-.255-2.286-3.313-4.981-7.489-6.574-10.244l-.001 7.124c0 .327.007.653.02.982.007.226.029.454.056.687.013.11-.036.177-.134.177l-.031.003s-.867.052-2.013.052c-1.036 0-1.733-.055-1.733-.055l-.03-.003c-.083 0-.137-.068-.129-.17.028-.234.044-.469.057-.705.013-.325.02-.654.02-.98l.001-.622c.001-3.164.003-5.81-.003-9.146 0-.414-.009-.828-.022-1.241a11.14 11.14 0 0 0-.064-.866c-.012-.087.037-.164.127-.164h.031s.959-.056 2.112-.056c1.014 0 1.634.056 1.634.056l.031.003c.083 0 .136.075.129.17a13.717 13.717 0 0 0-.062.817 30.08 30.08 0 0 0-.02 1.163v4.933h.004l6.443-6.524a5.55 5.55 0 0 0 .454-.508.7.7 0 0 1 .561-.279c.216 0 .435.014.651.014.135 0 .334-.023.671-.023.312 0 .615.008.922.008.08 0 .351-.014.528-.014.085 0 .144.052.144.124 0 .068-.029.142-.086.213a17.99 17.99 0 0 1-.768.896c-.44.48-1.031 1.034-1.67 1.681l-4.625 4.661-.011.017 5.654 7.635a.928.928 0 0 1 .164.325.215.215 0 0 1-.072.178zM7.272 3.417l-.887-.866c-.247-.241-.532-.513-.744-.754l-.03-.037c-.194-.227-.16-.39-.059-.529.265-.366.911-.776 1.791-.882a.727.727 0 0 1 .084-.005c.14 0 .27.056.372.167.161.172.47.788.616 1.084a.426.426 0 0 1 .042.177c0 .123-.064.235-.173.293a.597.597 0 0 1-.292.075.447.447 0 0 1-.256-.074z37:["$","a","kaggle",{"href":"https://www.kaggle.com/amirmotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"Kaggle","aria-label":"Kaggle","children":["$","svg",null,{"role":"img","aria-label":"Kaggle","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"$42"}]}]}]
+38:["$","a","x",{"href":"https://x.com/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"X","aria-label":"X","children":["$","svg",null,{"role":"img","aria-label":"X","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"}]}]}]
+39:["$","a","bale",{"href":"https://ble.ir/amir_motefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"Bale","aria-label":"Bale","children":["$","svg",null,{"role":"img","aria-label":"Bale","viewBox":"0 0 24 24","width":17,"height":17,"className":"$undefined","style":"$undefined","children":[["$","rect",null,{"x":"0","y":"0","width":"24","height":"24","rx":"7","fill":"#5FBE80"}],["$","text",null,{"x":"12","y":"16.6","textAnchor":"middle","fontSize":"12.5","fontWeight":"700","fill":"#ffffff","fontFamily":"inherit","children":"ب"}]]}]}]
+3a:["$","a","rubika",{"href":"https://rubika.ir/@AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"Rubika","aria-label":"Rubika","children":["$","svg",null,{"role":"img","aria-label":"Rubika","viewBox":"0 0 24 24","width":17,"height":17,"className":"$undefined","style":"$undefined","children":[["$","rect",null,{"x":"0","y":"0","width":"24","height":"24","rx":"7","fill":"#5B54E8"}],["$","text",null,{"x":"12","y":"16.6","textAnchor":"middle","fontSize":"12.5","fontWeight":"700","fill":"#ffffff","fontFamily":"inherit","children":"ر"}]]}]}]
+3b:["$","a","soroush",{"href":"https://splus.ir/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"Soroush Plus","aria-label":"Soroush Plus","children":["$","svg",null,{"role":"img","aria-label":"Soroush Plus","viewBox":"0 0 24 24","width":17,"height":17,"className":"$undefined","style":"$undefined","children":[["$","rect",null,{"x":"0","y":"0","width":"24","height":"24","rx":"7","fill":"#F0823A"}],["$","text",null,{"x":"12","y":"16.6","textAnchor":"middle","fontSize":"12.5","fontWeight":"700","fill":"#ffffff","fontFamily":"inherit","children":"س"}]]}]}]
+3c:["$","div",null,{"className":"FounderShell-module__amgdVa__footerPortfolioBadge","children":[["$","strong",null,{"children":"11"}],["$","span",null,{"children":"independent products"}]]}]
+3d:["$","nav",null,{"className":"FounderShell-module__amgdVa__footerNavBlock","aria-label":"Quick Links","children":[["$","h3",null,{"children":"Quick Links"}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerNavLinks","children":[[["$","$L13","/en/news",{"href":"/en/news","children":["Technology News",["$","span",null,{"children":"↗"}]]}],["$","$L13","/en/notes",{"href":"/en/notes","children":["Notes",["$","span",null,{"children":"↗"}]]}],["$","$L13","/en/thesis",{"href":"/en/thesis","children":["Thesis",["$","span",null,{"children":"↗"}]]}],["$","$L13","/en/resume",{"href":"/en/resume","children":["Journey",["$","span",null,{"children":"↗"}]]}],["$","$L13","/en/about",{"href":"/en/about","children":["About",["$","span",null,{"children":"↗"}]]}],["$","$L13","/en/contact",{"href":"/en/contact","children":["Contact",["$","span",null,{"children":"↗"}]]}]],["$","$L13",null,{"href":"/en","children":["Home",["$","span",null,{"children":"↗"}]]}]]}]]}]
+3e:["$","div",null,{"className":"FounderShell-module__amgdVa__footerProductsBlock","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__footerProductsHead","children":[["$","h3",null,{"children":"Product Portfolio"}],["$","$L13",null,{"href":"/en/products","children":["Explore all products",["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerProductGrid","children":[["$","$L13","restyar",{"href":"/en/products/restyar","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"RestYar"}],["$","small",null,{"dir":"rtl","children":"رستیار"}]]}],["$","$L13","primesys",{"href":"/en/products/primesys","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"PrimeSYS"}],["$","small",null,{"dir":"rtl","children":"پرایم‌سیستم"}]]}],["$","$L13","linkresan",{"href":"/en/products/linkresan","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"LinkResan"}],["$","small",null,{"dir":"rtl","children":"لینک‌رسان"}]]}],["$","$L13","farsio",{"href":"/en/products/farsio","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"Farsio"}],["$","small",null,{"dir":"rtl","children":"فارسیو"}]]}],["$","$L13","fahmio",{"href":"/en/products/fahmio","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"Fahmio"}],["$","small",null,{"dir":"rtl","children":"فهمیو"}]]}],["$","$L13","zobdino",{"href":"/en/products/zobdino","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"Zobdino"}],["$","small",null,{"dir":"rtl","children":"زبدینو"}]]}]]}]]}]
+3f:["$","div",null,{"className":"FounderShell-module__amgdVa__footerContact","children":[["$","h3",null,{"children":"Contact"}],["$","a",null,{"href":"mailto:info@amirmotefaker.ir","dir":"ltr","children":"info@amirmotefaker.ir"}],["$","a",null,{"href":"tel:+989127893644","dir":"ltr","children":"09127893644"}],["$","span",null,{"children":"Qazvin, Iran"}],["$","$L13",null,{"href":"/en/contact","className":"FounderShell-module__amgdVa__footerContactCta","children":["Contact",["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]]}],["$","$L13",null,{"href":"/en/status","className":"FounderShell-module__amgdVa__footerStatusLink","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__statusDot","aria-hidden":"true"}],"Site Status"]}]]}]
+40:["$","div",null,{"className":"wrap FounderShell-module__amgdVa__footerBottom","children":[["$","span",null,{"children":["© ","2026"," ","Amir Motefaker, Entrepreneur & Tech Enthusiast",". ","All rights reserved."]}],["$","nav",null,{"className":"FounderShell-module__amgdVa__footerLegal","aria-label":"Legal","children":[["$","$L13",null,{"href":"/en/privacy","children":"Privacy Policy"}],["$","$L13",null,{"href":"/en/terms","children":"Terms of Use"}],["$","$L13",null,{"href":"/en/cookies","children":"Cookie Policy"}],["$","$L13",null,{"href":"/en/press","children":"Press & Media"}],["$","a",null,{"href":"/sitemap.xml","children":"Sitemap"}],["$","a",null,{"href":"/feed.xml","children":"RSS Feed"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__footerDomain","children":"AmirMotefaker.ir"}]]}]
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+e:null
+12:[["$","title","0",{"children":"بازار AI در انرژی و خدمات عمومی با رشد سنگین مواجه است | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"این روند نشان می‌دهد که AI دیگر فقط برای تکنولوژی یا خدمت نیست، بلکه زیرساخت انرژی، شبکه برق، توزیع و عملیات شهری/خدماتی را نیز بازتعریف می‌کند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-ai-%D8%AF%D8%B1-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D9%88-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%B9%D9%85%D9%88%D9%85%DB%8C-%D8%A8%D8%A7-%D8%B1%D8%B4%D8%AF-%D8%B3%D9%86%DA%AF/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-ai-%D8%AF%D8%B1-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D9%88-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%B9%D9%85%D9%88%D9%85%DB%8C-%D8%A8%D8%A7-%D8%B1%D8%B4%D8%AF-%D8%B3%D9%86%DA%AF/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-ai-%D8%AF%D8%B1-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D9%88-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%B9%D9%85%D9%88%D9%85%DB%8C-%D8%A8%D8%A7-%D8%B1%D8%B4%D8%AF-%D8%B3%D9%86%DA%AF/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-ai-%D8%AF%D8%B1-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D9%88-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%B9%D9%85%D9%88%D9%85%DB%8C-%D8%A8%D8%A7-%D8%B1%D8%B4%D8%AF-%D8%B3%D9%86%DA%AF/"}],["$","meta","16",{"property":"og:title","content":"بازار AI در انرژی و خدمات عمومی با رشد سنگین مواجه است"}],["$","meta","17",{"property":"og:description","content":"این روند نشان می‌دهد که AI دیگر فقط برای تکنولوژی یا خدمت نیست، بلکه زیرساخت انرژی، شبکه برق، توزیع و عملیات شهری/خدماتی را نیز بازتعریف می‌کند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-ai-%D8%AF%D8%B1-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D9%88-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%B9%D9%85%D9%88%D9%85%DB%8C-%D8%A8%D8%A7-%D8%B1%D8%B4%D8%AF-%D8%B3%D9%86%DA%AF/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"بازار AI در انرژی و خدمات عمومی با رشد سنگین مواجه است"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-11-27T10:10:52.000Z"}],["$","meta","27",{"property":"article:modified_time","content":"2025-11-27T10:25:50.000Z"}],"$L43","$L44","$L45","$L46","$L47","$L48","$L49","$L4a","$L4b","$L4c","$L4d"]
+4e:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+43:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+44:["$","meta","29",{"name":"twitter:title","content":"بازار AI در انرژی و خدمات عمومی با رشد سنگین مواجه است"}]
+45:["$","meta","30",{"name":"twitter:description","content":"این روند نشان می‌دهد که AI دیگر فقط برای تکنولوژی یا خدمت نیست، بلکه زیرساخت انرژی، شبکه برق، توزیع و عملیات شهری/خدماتی را نیز بازتعریف می‌کند."}]
+46:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+47:["$","meta","32",{"name":"twitter:image:alt","content":"بازار AI در انرژی و خدمات عمومی با رشد سنگین مواجه است"}]
+48:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+49:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+4a:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+4b:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+4c:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+4d:["$","$L4e","38",{}]

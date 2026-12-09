@@ -1,0 +1,119 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6fc,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/نسخه-جدید-gpt-5-ارتقاء-تیتروار،-بازنگری-در#article","headline":"نسخه جدید GPT-5: ارتقاء تیتروار، بازنگری در انتظارهای «ابرهوش»","description":"بحث بر سر اینکه آیا هوش مصنوعی در آستانه عبور از مرحله‌ای هستیم یا همچنان در مسیر تدریجی، پیامدهای زیادی بر سیاست‌گذاری، سرمایه‌گذاری و انتظارات عمومی دارد.","inLanguage":"fa-IR","datePublished":"2025-08-18T08:07:38.000Z","dateModified":"2025-08-18T08:12:07.000Z","articleSection":"هوش مصنوعی","keywords":"AI, GPT-5, OpenAI, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/نسخه-جدید-gpt-5-ارتقاء-تیتروار،-بازنگری-در"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/نسخه-جدید-gpt-5-ارتقاء-تیتروار،-بازنگری-در#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/نسخه-جدید-gpt-5-ارتقاء-تیتروار،-بازنگری-در"}]}]}4:T2414,<p>اوپن‌ای‌آی در روز ۷ آگوست، مدل <a href="https://www.wired.com/story/gpt-5-coding-review-software-engineering/" target="_blank">GPT-5</a> را معرفی کرد. این نسخه نسبت به GPT-4 بهبودهایی در عملکرد پژوهشی و کدنویسی دارد، اما پیشرفت آن انقلابی نبوده و همچنان با مشکلاتی مثل غلط‌های واقعی و ضعف در مواجهه با ترفندهای ساده مواجه است. این واقعیت باعث شده برخی از کارشناسان و طرفداران، پیش‌بینی‌های بلندپروازانه درباره <a href="https://www.washingtonpost.com/technology/2025/08/17/openai-gpt5-chatgpt-superintelligence/" target="_blank">تحقق هوش عمومی (AGI)</a> را بازنگری کنند.</p>
+
+<p><strong>چرا مهم است؟</strong> بحث بر سر اینکه آیا هوش مصنوعی در آستانه عبور از مرحله‌ای هستیم یا همچنان در مسیر تدریجی، پیامدهای زیادی بر سیاست‌گذاری، سرمایه‌گذاری و انتظارات عمومی دارد.</p>
+
+<ul>
+<li><strong>سیستم یکپارچه و روتینگ خودکار</strong>: ترکیب «مدل سریع» با «مدلِ اهلِ استدلال» (GPT-5 thinking) و یک مسیریاب بلادرنگ که بسته به سختی کار، به‌صورت خودکار بینشان جابه‌جا می‌شود.</li>
+
+<li><strong>پرش در کدنویسی و ابزارمحوری</strong>: تمرکز ویژه بر تولید رابط کاربری، دیباگ مخازن بزرگ و اجرای کارهای چندمرحله‌ای با ابزارها.</li>
+
+<li><strong>سیاست ایمنی تازه (Safe-Completions)</strong>: به‌جای «ردّ سخت»، پاسخِ تا حدّ امکان مفید اما مطابق سیاست‌های ایمنی—خصوصاً در حوزه‌های دوسویه.</li>
+
+<li><strong>کاهش هذیان‌گویی و تملّق (sycophancy)</strong>: افت چشمگیر خطاهای واقعیت‌نما و «هم‌رأییِ افراطی» نسبت‌به نسل قبل.</li>
+
+<li><strong>قیمت‌گذاری تهاجمی API</strong>: ورودی ~۱.۲۵ دلار/میلیون توکن و خروجی ~۱۰ دلار/میلیون—فشار مستقیم بر بازار رقبا.</li>
+</ul>
+<hr>
+<h3>چرا این نسخه «ابرهوش نزدیک» را عقب‌تر می‌برد؟</h3>
+
+<p>انتشار GPT-5 (۷ اوت ۲۰۲۵) موجی از هیجان ساخت؛ اما بازخوردهای نخستین نشان می‌دهد جهش، <strong>هدفمند و کاربردی</strong> بوده نه «کیفی و دگرگون‌ساز». گزارش واشینگتن‌پست، با استناد به صدای سرمایه‌گذاران و پژوهشگران، تأکید می‌کند بسیاری آن را <strong>بهبود تدریجی</strong> می‌بینند، نه یک جهش به‌سوی «ابرهوش». حتی برای حفظ تجربهٔ کاربری، OpenAI موقتاً GPT-4o را برگرداند چون عده‌ای لحن GPT-5 را «کم‌گرم» توصیف کردند. در مقابل، آلتمن از <strong>افزایش تقاضای سازمانی</strong> و تمرکز بر <strong>مصرف محاسبات سازگار با پیچیدگی کار</strong> گفت. جمع‌بندی عملی این است: مسیر به AGI/ابرهوش بیش از آن‌که «یک جهش ناگهانی» باشد، <strong>چرخه‌های مکررِ بهبودِ قابلیت‌ها + مهندسی سامانه‌ای</strong> است.</p>
+
+<h3>چه چیزهایی واقعاً بهتر شده؟</h3>
+
+<ol>
+<li><strong>کدنویسیِ عامل‌محور</strong>: GPT-5 در ساخت فرانت‌اند، دیباگ پروژه‌های بزرگ و هماهنگی با ابزارها (CLIها، IDEها، کِرسِر/کوپایلِت و…) ارتقای محسوسی دارد؛ همین تمرکز، حس «همکار کدنویس» را واقعی‌تر می‌کند.</li>
+
+<li><strong>استدلال هوشمندانه و «به‌اندازه»</strong>: مسیریابِ یکپارچه، فقط وقتی لازم است سراغ مدلِ پُر‌هزینهٔ استدلالی می‌رود؛ بنابراین هم پاسخ‌ها سریع‌تر می‌شوند، هم هزینهٔ متوسط پایین می‌آید.</li>
+
+<li><strong>سلامت و واقعیت‌سنجی</strong>: کاهش هذیان در سنجه‌های باز و داخلی (LongFact، FActScore) و امتیاز بهتر روی HealthBench؛ البته همچنان جای هشدار و محدودیت حرفه‌ای محفوظ است.</li>
+
+<li><strong>ایمنیِ خروجی‌محور</strong>: Safe-Completions به‌جای «نه گفتن کلی»، پاسخ سطح‌بالا/جزئیِ امن ارائه می‌کند—به‌ویژه در زیست/امنیت سایبری.</li>
+</ol>
+
+<h3>کجاها عقب‌نشینیِ انتظارات رخ داد؟</h3>
+
+<ul>
+<li><strong>ابهام در بنچمارک‌ها و «جرمِ نموداری»</strong>: در لایواستریمِ رونمایی، چند نمودارِ خطادار اعتماد عمومی را زد؛ آلتمن آن را «mega chart screw-up» خواند و اصلاحاتی منتشر شد. برای مدلی که ادعای کاهش خطا دارد، این لغزش‌ها از منظر افکار عمومی پیام‌دار است.</li>
+
+<li><strong>تجربهٔ توسعه‌دهندگان: «خوب اما نه شگفت‌انگیز»</strong>: گزارش‌های میدانیِ وایِرد می‌گوید GPT-5 در همراهی فکری و برنامه‌ریزی قوی است اما همیشه «کیفیت کد» را به‌طور پیوسته بالاتر از رقبا نمی‌برد؛ حتی تنظیمات «پرگویی/ایجاز» در مواردی منجر به کد زائد می‌شود. پیام کلیدی: <strong>تجربی</strong> بسنجید، نه فقط با نمودار.</li>
+</ul>
+
+<h3>پیامد برای تیم‌ها و کسب‌وکارها</h3>
+
+<ul>
+<li><strong>بازتعریف KPIها</strong>: به‌جای انتظار جهش معجزه‌آسا، <strong>کیفیت/هزینه/تاخیر</strong> را روی سناریوهای واقعی خود بسنجید. قیمت‌گذاری جدید می‌تواند «نسبت ارزش به هزینه» را به نفع GPT-5 بچرخاند، خصوصاً در گردش‌های کاری که فقط گاهی به استدلالِ عمیق نیاز دارند.</li>
+
+<li><strong>حکمرانی و انطباق</strong>: Safe-Completions به معنای «پاسخ بیشتر» نیست؛ به معنای «پاسخ امن‌تر اما مفیدتر» است. در دامنه‌های حساس (زیستی/امنیتی) همچنان به فرایندهای بازبینی و کنترل دسترسی نیاز دارید.</li>
+
+<li><strong>طراحی تجربهٔ توسعه</strong>: اگر محصول شما به «عامل‌های ابزارمحور» تکیه دارد، GPT-5 احتمالاً اصطکاک را کم می‌کند (روتینگ، اجرای چندمرحله‌ای، استدلال موازی در Pro). ولی معیار را خروجیِ پایان‌به‌پایان بگذارید، نه صرفاً نمرهٔ یک بنچمارک.</li>
+</ul>
+
+<h3>جمع‌بندی تحلیلی</h3>
+
+<p>GPT-5 بیش از هرچیز یک <strong>به‌روزرسانی سامانه‌ای</strong> است: ترکیب موتورِ سریع با موتورِ عمیق، با ایمنی خروجی‌محور و قیمت‌گذاری تهاجمی. این مسیر، رویکردی «مهندسی‌محور» به پیشرفت است—کمتر «انفجاری»، بیشتر «انباشتِ دقیق». همین باعث می‌شود <strong>انتظارِ «ابرهوشِ فوری»</strong> تعدیل شود، اما در عوض، <strong>کارایی واقعی در کارهای اقتصادی</strong> (کدنویسی، سلامت، چندرسانه‌ای) رشد کند. برای تصمیم‌گیری، <strong>آزمون میدانی روی وظایف واقعیِ خود</strong> را در اولویت بگذارید و به‌جای روایت‌ها، به دادهٔ محصولی‌تان تکیه کنید.</p>
+<hr>
+<h3>منابع اصلی و اسناد فنی</h3>
+
+<ul>
+<li>معرفی رسمی GPT-5 و ادعاهای عملکرد/ایمنی/سلامت.</li>
+
+<li>«معرفی GPT-5 برای توسعه‌دهندگان» (تمرکز بر کدنویسی و اکوسیستم ابزارها).</li>
+
+<li>کارت سامانه و جزئیات روتینگ/مدل‌ها.</li>
+
+<li>مقالهٔ «Safe-Completions» (PDF).</li>
+
+<li>قیمت‌گذاری رسمی API.</li>
+
+<li>گزارش تحلیلی واشینگتن‌پست درباره بازنگری انتظار از «ابرهوش».</li>
+
+<li>پوشش رسانه‌ای «خطای نمودارها» و بازخوردها.</li>
+
+<li>بازخورد میدانی توسعه‌دهندگان (WIRED).</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-18T08:07:38.000Z","children":"۲۷ مرداد ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"نسخه جدید GPT-5: ارتقاء تیتروار، بازنگری در انتظارهای «ابرهوش»"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"بحث بر سر اینکه آیا هوش مصنوعی در آستانه عبور از مرحله‌ای هستیم یا همچنان در مسیر تدریجی، پیامدهای زیادی بر سیاست‌گذاری، سرمایه‌گذاری و انتظارات عمومی دارد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","gpt-5",{"children":["$","bdi",null,{"children":["#","GPT-5"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-5831",{"href":"/fa/news/عرضه-gpt-5-توسط-openai-با-واکنشهای-متفاوت","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-08-12T14:45:42.000Z","children":"۲۱ مرداد ۱۴۰۴"}],["$","h3",null,{"children":"عرضه GPT-5 توسط OpenAI با واکنش‌های متفاوت"}],["$","p",null,{"children":"OpenAI مدل GPT-5 را ارائه کرده که وعده “سطح Ph.D.” را برای کاربران رایگان داشت، اما بلافاصله با انتقادات به‌خاطر خطاهای پایه‌ای در ریاضیات و جغرافیا مواجه شد. این واکنش‌ها نشان می‌دهند که سطح انتظارات عمومی از AI تا چه حد بالا رفته است. با وجود این، سم آلتمن (مدیر عامل OpenAI) اعلام کرد که تیم در حال رفع این مشکلات است"}]]}],["$","$L3","legacy-5640",{"href":"/fa/news/gpt-5-بهعنوان-پیشرفتهترین-مدل-openai-معرفی-ش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-08-09T11:15:51.000Z","children":"۱۸ مرداد ۱۴۰۴"}],["$","h3",null,{"children":"GPT-5 به‌عنوان پیشرفته‌ترین مدل OpenAI معرفی شد"}],["$","p",null,{"children":"یک سیستم یکپارچه است که بسته به نیاز، بین پاسخ سریع و «تفکر عمیق» (reasoning) سوئیچ می‌کند. این کنترل توسط یک روتر بلادرنگ انجام می‌شود که به‌طور خودکار مدل مناسب را انتخاب می‌نماید — بنابراین کاربران خودشان نیازی به انتخاب مدل ندارند و همه‌چیز خودکار اتفاق می‌افتد."}]]}],["$","$L3","legacy-5589",{"href":"/fa/news/anthropic-پیش-از-انتشار-رقیب-خود،-gpt-5،-از-مدل-هوش-م","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-08-07T15:21:07.000Z","children":"۱۶ مرداد ۱۴۰۴"}],["$","h3",null,{"children":"Anthropic پیش از انتشار رقیب خود، GPT-5، از مدل هوش مصنوعی قدرتمندتری رونمایی کرد."}],["$","p",null,{"children":"Anthropic نسخه Claude Opus 4.1 را به‌عنوان یک ارتقاء دقیق و پیشرفته نسبت به مدل قبلی، Claude Opus 4 معرفی کرد. این مدل به‌عنوان یک جایگزین فوری (&#8220;drop‑in replacement&#8221;) ارائه شده که قابلیت‌هایی قدرتمندتر در برنامه‌نویسی واقعی، جستجوی خودکار و حل مسئله را به همراه دارد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/توافق-nsf-و-nvidia-برای-مدلهای-کاملاً-باز","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"توافق NSF و NVIDIA برای مدل‌های کاملاً باز"}]]}],["$","$L3",null,{"href":"/fa/news/اپل-با-گسترش-به-حوزه-رباتهای-هوش-مصنو","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"اپل با گسترش به حوزه ربات‌های هوش مصنوعی، امنیت خانگی و نمایشگرهای هوشمند، بازگشت قدرتمندی را برنامه‌ریزی می‌کند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"نسخه جدید GPT-5: ارتقاء تیتروار، بازنگری در انتظارهای «ابرهوش» | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"بحث بر سر اینکه آیا هوش مصنوعی در آستانه عبور از مرحله‌ای هستیم یا همچنان در مسیر تدریجی، پیامدهای زیادی بر سیاست‌گذاری، سرمایه‌گذاری و انتظارات عمومی دارد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D9%86%D8%B3%D8%AE%D9%87-%D8%AC%D8%AF%DB%8C%D8%AF-gpt-5-%D8%A7%D8%B1%D8%AA%D9%82%D8%A7%D8%A1-%D8%AA%DB%8C%D8%AA%D8%B1%D9%88%D8%A7%D8%B1%D8%8C-%D8%A8%D8%A7%D8%B2%D9%86%DA%AF%D8%B1%DB%8C-%D8%AF%D8%B1/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%86%D8%B3%D8%AE%D9%87-%D8%AC%D8%AF%DB%8C%D8%AF-gpt-5-%D8%A7%D8%B1%D8%AA%D9%82%D8%A7%D8%A1-%D8%AA%DB%8C%D8%AA%D8%B1%D9%88%D8%A7%D8%B1%D8%8C-%D8%A8%D8%A7%D8%B2%D9%86%DA%AF%D8%B1%DB%8C-%D8%AF%D8%B1/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%86%D8%B3%D8%AE%D9%87-%D8%AC%D8%AF%DB%8C%D8%AF-gpt-5-%D8%A7%D8%B1%D8%AA%D9%82%D8%A7%D8%A1-%D8%AA%DB%8C%D8%AA%D8%B1%D9%88%D8%A7%D8%B1%D8%8C-%D8%A8%D8%A7%D8%B2%D9%86%DA%AF%D8%B1%DB%8C-%D8%AF%D8%B1/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%86%D8%B3%D8%AE%D9%87-%D8%AC%D8%AF%DB%8C%D8%AF-gpt-5-%D8%A7%D8%B1%D8%AA%D9%82%D8%A7%D8%A1-%D8%AA%DB%8C%D8%AA%D8%B1%D9%88%D8%A7%D8%B1%D8%8C-%D8%A8%D8%A7%D8%B2%D9%86%DA%AF%D8%B1%DB%8C-%D8%AF%D8%B1/"}],["$","meta","16",{"property":"og:title","content":"نسخه جدید GPT-5: ارتقاء تیتروار، بازنگری در انتظارهای «ابرهوش»"}],["$","meta","17",{"property":"og:description","content":"بحث بر سر اینکه آیا هوش مصنوعی در آستانه عبور از مرحله‌ای هستیم یا همچنان در مسیر تدریجی، پیامدهای زیادی بر سیاست‌گذاری، سرمایه‌گذاری و انتظارات عمومی دارد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D9%86%D8%B3%D8%AE%D9%87-%D8%AC%D8%AF%DB%8C%D8%AF-gpt-5-%D8%A7%D8%B1%D8%AA%D9%82%D8%A7%D8%A1-%D8%AA%DB%8C%D8%AA%D8%B1%D9%88%D8%A7%D8%B1%D8%8C-%D8%A8%D8%A7%D8%B2%D9%86%DA%AF%D8%B1%DB%8C-%D8%AF%D8%B1/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"نسخه جدید GPT-5: ارتقاء تیتروار، بازنگری در انتظارهای «ابرهوش»"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-08-18T08:07:38.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-08-18T08:12:07.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"نسخه جدید GPT-5: ارتقاء تیتروار، بازنگری در انتظارهای «ابرهوش»"}]
+20:["$","meta","30",{"name":"twitter:description","content":"بحث بر سر اینکه آیا هوش مصنوعی در آستانه عبور از مرحله‌ای هستیم یا همچنان در مسیر تدریجی، پیامدهای زیادی بر سیاست‌گذاری، سرمایه‌گذاری و انتظارات عمومی دارد."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"نسخه جدید GPT-5: ارتقاء تیتروار، بازنگری در انتظارهای «ابرهوش»"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

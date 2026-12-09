@@ -1,0 +1,191 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T757,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/jensen-huang-دوباره-تأکید-کرد-کسبوکار-هوش-مصنو#article","headline":"Jensen Huang دوباره تأکید کرد: کسب‌وکار هوش مصنوعی با حباب اینترنت متفاوت است","description":"این دیدگاه از سمت یک بازیگر اصلی بازار (NVIDIA) بسیار اهمیت دارد. یعنی: نه صرفاً هیجان فناورانه بلکه تقاضای محاسباتی واقعی در حال تحقق است.","inLanguage":"fa-IR","datePublished":"2025-11-07T19:05:16.000Z","dateModified":"2025-11-07T19:07:14.000Z","articleSection":"اینترنت","keywords":"AI, Alibaba, Anthropic, Baidu, Dot-Com Bubble, Foxconn, Google, GPU, H100, Jensen Huang, Nvidia, OpenAI, TSMC, xAI, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/jensen-huang-دوباره-تأکید-کرد-کسبوکار-هوش-مصنو"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/jensen-huang-دوباره-تأکید-کرد-کسبوکار-هوش-مصنو#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"اینترنت","item":"https://amirmotefaker.ir/fa/news/jensen-huang-دوباره-تأکید-کرد-کسبوکار-هوش-مصنو"}]}]}4:T3008,<p>جن‌سن هوانگ گفته که بازار هوش مصنوعی متفاوت از حباب دات‌کام (دهه ۱۹۹۰) است، چون تقریباً همه GPUهای ابر فعال هستند و ت<a href="https://focustaiwan.tw/business/202511070022" target="_blank">قاضای محاسباتی بسیار قوی</a> است.<br><strong>جزئیات:</strong></p>
+
+<ul>
+<li>وی در تایوان حضور داشت و اشاره کرد که فناوری AI «این‌بار متفاوت است» چون زیرساخت و مصرف عملیاتی فعلی بسیار بالاست.</li>
+
+<li>با وجود نگرانی‌ها درباره افت سرمایه‌گذاری در برخی شرکت‌ها، او همچنان خوش‌بین است. <br><strong>تحلیل:</strong></li>
+
+<li>این دیدگاه از سمت یک بازیگر اصلی بازار (NVIDIA) بسیار اهمیت دارد. یعنی: نه صرفاً هیجان فناورانه بلکه <strong>تقاضای محاسباتی واقعی</strong> در حال تحقق است.</li>
+
+<li>برای شما که اکوسیستم تجهیزات و نرم‌افزار را می‌شناسید، می‌تواند این معنا را داشته باشد که «سرمایه‌گذاری در زیرساخت AI هنوز معنادار است»، نه صرفا ترند لحظه‌ای.</li>
+
+<li>محتوا: «چرا بازار هوش مصنوعی این‌بار واقعاً متفاوت است؟» یا «تقاضای محاسباتی واقعی پشت هوش مصنوعی» می‌تواند مورد تحلیل قرار بگیرد.</li>
+</ul>
+
+<p>جن‌ـ‌سن هوانگ (Jensen Huang)، مدیرعامل <strong>NVIDIA Corporation</strong>، در گفت‌وگویی در تایوان (منبع: <a href="https://focustaiwan.tw/" target="_blank">Focus Taiwan &#8211; CNA English News</a>) اعلام کرد که</p>
+
+<blockquote>
+<p>«بازار هوش مصنوعی با حباب اینترنتی دهه ۹۰ (Dot-com bubble) تفاوت اساسی دارد، زیرا این‌بار GPUها واقعاً در حال استفاده‌اند، نه صرفاً برای سرمایه‌گذاری روی ایده‌ها.»</p>
+</blockquote>
+
+<p>او افزود که تقریباً <strong>تمام GPUهای موجود در مراکز داده فعال هستند</strong> و حجم پردازش در حال رشد انفجاری است — یعنی برخلاف دوران حباب دات‌کام که ارزش شرکت‌ها بیشتر مبتنی بر هیجان و وعده بود، این‌بار <strong>زیرساخت در حال کار واقعی است.</strong></p>
+<hr>
+<h3><strong>جزئیات فنی و اقتصادی:</strong></h3>
+
+<ul>
+<li><strong>محور اصلی حرف Huang:</strong><br>تفاوت بین “سرمایه‌گذاری بر پایه‌ی مصرف واقعی” و “سرمایه‌گذاری بر پایه‌ی انتظارات.”<br>در حال حاضر، GPUهای انویدیا (به‌ویژه سری H100 و B200 Blackwell) در اغلب دیتاسنترهای فعال در حال اجرای مدل‌های زبانی بزرگ، شبیه‌سازی، و پردازش‌های بینایی هستند.</li>
+
+<li><strong>درآمد و شاخص‌ها:</strong><br>درآمد انویدیا در سه‌ماهه گذشته بیش از <strong>۳ برابر نسبت به سال قبل</strong> افزایش یافته است — که نشان می‌دهد مصرف واقعی GPUها، نه صرفاً خرید تئوریک.</li>
+
+<li><strong>Huang در تایوان:</strong><br>او این سخنان را در حاشیه بازدید از زنجیره تأمین تایوان (TSMC و Foxconn) مطرح کرد تا به اهمیت منطقه در آینده تولید تراشه‌های AI اشاره کند.</li>
+
+<li><strong>نگرانی‌ها در بازار:</strong><br>برخی تحلیل‌گران هشدار داده‌اند که ارزش بازار AI ممکن است بیش از حد رشد کرده باشد، اما Huang تأکید کرد که “این‌بار، محاسبات واقعی در حال وقوع است”.</li>
+</ul>
+<hr>
+<h3><strong>تحلیل کلان:</strong></h3>
+
+<ol>
+<li><strong>تفاوت واقعی با حباب اینترنتی (Dot-Com Bubble):</strong>
+<ul>
+<li>در حباب اینترنتی، سرمایه‌گذاری‌ها روی وعده‌هایی مثل «هر شرکت باید یک وب‌سایت داشته باشد» انجام می‌شد، درحالی‌که استفاده واقعی پایین بود.</li>
+
+<li>در عصر AI، مصرف انرژی، تقاضای GPU، و بارهای کاری واقعی روزانه در مقیاس تریلیون توکن در حال اجراست.</li>
+
+<li>به بیان ساده‌تر: <strong>«زیرساخت در حال استفاده است، نه انتظار استفاده.»</strong></li>
+</ul>
+</li>
+
+<li><strong>نکته حیاتی از منظر NVIDIA:</strong>
+<ul>
+<li>انویدیا حالا در مرکز زنجیره تأمین جهانی قرار دارد — هر مدل بزرگ هوش مصنوعی (OpenAI، Anthropic، Google، xAI، Baidu، Alibaba، و غیره) وابسته به GPUهای این شرکت است.</li>
+
+<li>بنابراین، رشد هوش مصنوعی مستقیم با رشد فروش سخت‌افزار گره خورده، بر خلاف موج‌های نرم‌افزاری گذشته.</li>
+</ul>
+</li>
+
+<li><strong>بُعد راهبردی برای صنعت جهانی:</strong>
+<ul>
+<li>Huang به‌نوعی در حال «مدیریت احساسات بازار» است. با بیان اینکه این موج حباب نیست، او اعتماد سرمایه‌گذاران را برای ادامه سرمایه‌گذاری در زیرساخت‌ها حفظ می‌کند.</li>
+
+<li>همزمان، اشاره‌اش به تایوان به معنای <strong>تثبیت محور آسیا در زنجیره تولید هوش مصنوعی</strong> است (به‌ویژه همکاری با TSMC).</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h3><strong>اهمیت و پیام برای شما (و ایران):</strong></h3>
+
+<h4>۱. فرصت در لایه زیرساخت و سخت‌افزار:</h4>
+
+<p>وقتی مدیرعامل NVIDIA تأکید می‌کند که GPUها واقعاً در حال استفاده‌اند، یعنی جهان در مرحله‌ی <strong>“AI Infrastructure Buildout”</strong> است.<br>برای شرکت‌هایی مثل شما که با سیستم‌های تشخیص تصویر، چهره، یا پلاک کار می‌کنند، این به معنی نیاز فزاینده به سرورهای محلی، لبه‌ای (Edge AI)، و سخت‌افزار بهینه‌سازی‌شده است.</p>
+
+<p>در ایران، این مرحله تازه شروع شده؛ یعنی فرصت برای:</p>
+
+<ul>
+<li>ساخت مراکز پردازش بومی کوچک؛</li>
+
+<li>آموزش مدل‌ها با GPU داخلی؛</li>
+
+<li>یا ارائه خدمات <strong>Inference به‌صورت SaaS</strong> برای شرکت‌ها و سازمان‌ها.</li>
+</ul>
+
+<h4>۲. برای تولید محتوا:</h4>
+
+<p>می‌توانید برای نسل Z و علاقه‌مندان به فناوری، پستی با محور زیر بسازید:<br>🎯 <strong>«چرا بازار هوش مصنوعی با حباب اینترنتی فرق دارد؟»</strong><br>و در آن به تفاوت بین “هیجان سرمایه‌گذاری” و “استفاده واقعی از GPUها” اشاره کنید.</p>
+
+<p>نمونه ایده برای ریلز:</p>
+
+<blockquote>
+<p>🎬 تصویر از یک دیتاسنتر با نور سبز و صدا: «آیا هوش مصنوعی یه حباب جدیده؟»<br>✳️ سپس شما بگید: «نه، این‌بار فرق داره! توی هر GPU دنیا یه مدل واقعاً داره کار می‌کنه — جن‌سن هوانگ می‌گه این یه انقلاب واقعیه، نه یه ترند موقتی.»</p>
+</blockquote>
+
+<h4>۳. برای استراتژی محصول یا همکاری:</h4>
+
+<p>چون Huang به صراحت گفت «این‌بار پای مصرف واقعی وسطه»، هر پروژه‌ای که شما طراحی می‌کنید اگر واقعاً از محاسبات استفاده کند (نه صرفاً شعار AI داشته باشد)،<br>در آینده هم پایدار می‌ماند و هم قابل توسعه بین‌المللی است.</p>
+<hr>
+<h3><strong>جمع‌بندی تحلیلی:</strong></h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>محور</th>
+<th>وضعیت فعلی</th>
+<th>پیام برای ایران</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>نوع رشد AI</strong></td>
+<td>رشد مبتنی بر مصرف واقعی GPU</td>
+<td>فرصت برای ایجاد مراکز محاسبات محلی</td>
+</tr>
+<tr>
+<td><strong>زنجیره تأمین</strong></td>
+<td>تمرکز در آسیا (TSMC، Foxconn)</td>
+<td>پتانسیل همکاری فناورانه در منطقه</td>
+</tr>
+<tr>
+<td><strong>روند بازار</strong></td>
+<td>از موج تبلیغاتی به زیرساخت واقعی</td>
+<td>زمان ورود برای شرکت‌های فنی رسیده</td>
+</tr>
+<tr>
+<td><strong>نقش NVIDIA</strong></td>
+<td>رهبر بی‌رقیب سخت‌افزار AI</td>
+<td>الهام برای بومی‌سازی GPU یا Edge</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"اینترنت"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-07T19:05:16.000Z","children":"۱۶ آبان ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","اینترنت",{"className":"NewsExperience-module__WTt2zq__catChip","children":"اینترنت"}],["$","span","کسبوکار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"کسب‌و‌کار"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Jensen Huang دوباره تأکید کرد: کسب‌وکار هوش مصنوعی با حباب اینترنت متفاوت است"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این دیدگاه از سمت یک بازیگر اصلی بازار (NVIDIA) بسیار اهمیت دارد. یعنی: نه صرفاً هیجان فناورانه بلکه تقاضای محاسباتی واقعی در حال تحقق است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","alibaba",{"children":["$","bdi",null,{"children":["#","Alibaba"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","baidu",{"children":["$","bdi",null,{"children":["#","Baidu"]}]}],["$","span","dot-com-bubble",{"children":["$","bdi",null,{"children":["#","Dot-Com Bubble"]}]}],["$","span","foxconn",{"children":["$","bdi",null,{"children":["#","Foxconn"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10589",{"href":"/fa/news/جنگ-سرد-ai-که-همهچیز-را-بازتعریف-میکن","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-11T08:32:02.000Z","children":"۲۰ آبان ۱۴۰۴"}],["$","h3",null,{"children":"جنگ سرد AI که همه‌چیز را بازتعریف می‌کند"}],["$","p",null,{"children":"این خبر نشان می‌دهد AI دیگر فقط تکنولوژی نیست بلکه میدان ژئوپلیتیکی است. برای کشورها، شرکت‌ها و سرمایه‌گذاران پیام روشن است: «تسخیر زنجیره تأمین AI و تراشه‌ها به‌مثابه قدرت ملی است»."}]]}],["$","$L3","legacy-9203",{"href":"/fa/news/اتحادیه-اروپا-استراتژی-ai-جدیدی-برای-کاه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-05T09:41:19.000Z","children":"۱۳ مهر ۱۴۰۴"}],["$","h3",null,{"children":"اتحادیه اروپا استراتژی AI جدیدی برای کاهش وابستگی به فناوری‌های آمریکایی و چینی تدوین می‌کند"}],["$","p",null,{"children":"اتحادیه اروپا اعلام کرده در حال تدوین طرحی تحت عنوان «Apply AI Strategy» است؛ هدف آن ایجاد یک اکوسیستم مستقل و رقابت‌پذیر در حوزه‌ی هوش مصنوعی کاربردی است — یعنی تمرکز نه فقط بر تحقیق و مدل‌سازی، بلکه بر استفاده عملی از AI در صنایع و خدمات داخلی اروپا."}]]}],["$","$L3","legacy-10412",{"href":"/fa/news/رقابت-زیرساختی-ai؛-دادهسِنتَرها-و-ا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-05T08:16:36.000Z","children":"۱۴ آبان ۱۴۰۴"}],["$","h3",null,{"children":"«رقابت زیرساختی AI»؛ داده‌سِنتَرها و انرژی در خط مقدم"}],["$","p",null,{"children":"گزارش می‌گوید که رقابت جهانی برای تسلط در هوش مصنوعی اکنون کمتر در حوزه کد یا مدل است و بیشتر در اختیار کسانی است که زیرساخت فیزیکی شامل داده‌سِنتَرها، تراشه‌ها و انرژی را کنترل می‌کنند. مصرف برق مراکز داده در Амерکا حدود ۴.۴٪ از کل مصرف برق در ۲۰۲۳ بوده و پیش‌بینی می‌شود تا ۲۰۲۸ به ۱۲٪ برسد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/nvidia-تقاضای-بسیار-بالا-برای-تراشههای-blackwell","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"Nvidia: تقاضای بسیار بالا برای تراشه‌های «Blackwell»"}]]}],["$","$L3",null,{"href":"/fa/news/ادغام-تکنولوژی-گفتاری-هوش-مصنوعی-در-خو","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"ادغام تکنولوژی گفتاری هوش مصنوعی در خودروها توسط Cerence Inc"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Jensen Huang دوباره تأکید کرد: کسب‌وکار هوش مصنوعی با حباب اینترنت متفاوت است | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این دیدگاه از سمت یک بازیگر اصلی بازار (NVIDIA) بسیار اهمیت دارد. یعنی: نه صرفاً هیجان فناورانه بلکه تقاضای محاسباتی واقعی در حال تحقق است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/jensen-huang-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%D8%A3%DA%A9%DB%8C%D8%AF-%DA%A9%D8%B1%D8%AF-%DA%A9%D8%B3%D8%A8%D9%88%DA%A9%D8%A7%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/jensen-huang-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%D8%A3%DA%A9%DB%8C%D8%AF-%DA%A9%D8%B1%D8%AF-%DA%A9%D8%B3%D8%A8%D9%88%DA%A9%D8%A7%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/jensen-huang-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%D8%A3%DA%A9%DB%8C%D8%AF-%DA%A9%D8%B1%D8%AF-%DA%A9%D8%B3%D8%A8%D9%88%DA%A9%D8%A7%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/jensen-huang-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%D8%A3%DA%A9%DB%8C%D8%AF-%DA%A9%D8%B1%D8%AF-%DA%A9%D8%B3%D8%A8%D9%88%DA%A9%D8%A7%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88/"}],["$","meta","16",{"property":"og:title","content":"Jensen Huang دوباره تأکید کرد: کسب‌وکار هوش مصنوعی با حباب اینترنت متفاوت است"}],["$","meta","17",{"property":"og:description","content":"این دیدگاه از سمت یک بازیگر اصلی بازار (NVIDIA) بسیار اهمیت دارد. یعنی: نه صرفاً هیجان فناورانه بلکه تقاضای محاسباتی واقعی در حال تحقق است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/jensen-huang-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%D8%A3%DA%A9%DB%8C%D8%AF-%DA%A9%D8%B1%D8%AF-%DA%A9%D8%B3%D8%A8%D9%88%DA%A9%D8%A7%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"Jensen Huang دوباره تأکید کرد: کسب‌وکار هوش مصنوعی با حباب اینترنت متفاوت است"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-11-07T19:05:16.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-11-07T19:07:14.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"Jensen Huang دوباره تأکید کرد: کسب‌وکار هوش مصنوعی با حباب اینترنت متفاوت است"}]
+20:["$","meta","30",{"name":"twitter:description","content":"این دیدگاه از سمت یک بازیگر اصلی بازار (NVIDIA) بسیار اهمیت دارد. یعنی: نه صرفاً هیجان فناورانه بلکه تقاضای محاسباتی واقعی در حال تحقق است."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"Jensen Huang دوباره تأکید کرد: کسب‌وکار هوش مصنوعی با حباب اینترنت متفاوت است"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

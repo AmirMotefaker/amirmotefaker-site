@@ -1,0 +1,162 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7c4,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/بهروزرسانی-اکتبر-ویندوز-۱۱-ویژگیه#article","headline":"به‌روزرسانی اکتبر ویندوز ۱۱ ویژگی‌های AI جدیدی افزوده است","description":"ادغام AI در File Explorer برای تولید خلاصه یا تحلیل تصاویر. ویژگی «Copilot Actions» که به کاربران اجازه می‌دهد فرمان‌هایی با زبان طبیعی به سیستم بدهند. بهبود امنیت، پشتیبانی از passkey خارجی و بهبود دسترسی برای کاربران با نیازهای ویژه.","inLanguage":"fa-IR","datePublished":"2025-10-17T11:58:45.000Z","dateModified":"2025-10-17T12:04:03.000Z","articleSection":"سیستم عامل","keywords":"AI, AMD, Apple Intelligence, Copilot, Ecosystem Lock-in, Google, Intel, macOS, Microsoft, NPU, OS, Project Astra, Qualcomm, Windows 11, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/بهروزرسانی-اکتبر-ویندوز-۱۱-ویژگیه"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/بهروزرسانی-اکتبر-ویندوز-۱۱-ویژگیه#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"سیستم عامل","item":"https://amirmotefaker.ir/fa/news/بهروزرسانی-اکتبر-ویندوز-۱۱-ویژگیه"}]}]}4:T2ce4,<p>مایکروسافت در به‌روزرسانی امنیتی/ویژگی اکتبر ۲۰۲۵ برای <a href="https://www.windowscentral.com/microsoft/windows-11/9-new-features-coming-with-the-october-2025-security-update-for-windows-11-versions-25h2-and-24h2" target="_blank">Windows 11</a> (نسخه‌های ۲۴H2 و ۲۵H2)، چند ویژگی جدید AI معرفی کرده است. از جمله:</p>
+
+<ul>
+<li>ادغام AI در File Explorer برای تولید خلاصه یا تحلیل تصاویر.</li>
+
+<li>ویژگی «Copilot Actions» که به کاربران اجازه می‌دهد فرمان‌هایی با زبان طبیعی به سیستم بدهند.</li>
+
+<li>بهبود امنیت، پشتیبانی از passkey خارجی و بهبود دسترسی برای کاربران با نیازهای ویژه.</li>
+</ul>
+
+<p><strong>تحلیل:</strong></p>
+
+<ul>
+<li>مایکروسافت در تلاش است AI را نه فقط گزینه‌ای جانبی، بلکه جزء طبیعی سیستم عامل و تجربه کاربری ویندوز کند.</li>
+
+<li>استفاده از AI در ابزارهای بنیادی مانند فایل اکسپلورر می‌تواند کاربران عادی را به استفاده AI سوق دهد (فرایند عادی‌سازی AI).</li>
+
+<li>چالش این است که عملکرد AI در محیط‌های کاری حساس باید دقیق، پاسخگو و غیرخطاپذیر باشد، اگر اشتباه کند، اعتماد کاربر آسیب می‌بیند.</li>
+</ul>
+
+<p>در <strong>به‌روزرسانی اکتبر ۲۰۲۵</strong> برای نسخه‌های <strong>۲۴H2 و ۲۵H2</strong> ویندوز ۱۱، مایکروسافت مجموعه‌ای از ویژگی‌های هوش مصنوعی جدید را معرفی کرده است.</p>
+
+<p><strong>مهم‌ترین قابلیت‌های جدید:</strong></p>
+
+<ol>
+<li><strong>هوش مصنوعی در File Explorer:</strong> امکان تحلیل و خلاصه‌سازی محتوای فایل‌ها و تصاویر.</li>
+
+<li><strong>قابلیت “Copilot Actions”:</strong> اجرای دستورات پیچیده از طریق زبان طبیعی در سراسر سیستم‌عامل (مثلاً “Send this file to my manager and summarize it”).</li>
+
+<li><strong>بهبود امنیتی و دسترسی:</strong> پشتیبانی از passkeyهای خارجی و ابزارهای جدید برای کاربران با نیازهای ویژه.</li>
+</ol>
+<hr>
+<h3>تحلیل مفهومی: از سیستم‌عامل به «عامل هوشمند»</h3>
+
+<p>مایکروسافت در حال تغییر بنیادی در مفهوم سیستم‌عامل است.<br>در گذشته، Windows یک محیط اجرایی بود؛ اکنون در حال تبدیل شدن به <strong>“Intelligent Operating Layer”</strong> — لایه‌ای که با کاربر تعامل می‌کند، نه فقط فرمان می‌گیرد.</p>
+
+<h4>۱. File Explorer با هوش مصنوعی = عادی‌سازی AI برای کاربران روزمره</h4>
+
+<p>اضافه شدن قابلیت خلاصه‌سازی فایل‌ها یا تشخیص محتوای تصاویر در محیطی ساده مثل File Explorer به‌معنای آن است که <strong>AI از ابزار تخصصی به عملکرد روزمره تبدیل می‌شود</strong>.<br>کاربر دیگر لازم نیست اپ جداگانه‌ای باز کند؛ هوش مصنوعی در دل تجربه ویندوز حضور دارد.</p>
+
+<p>این امر باعث <strong>افزایش پذیرش عمومی AI</strong> می‌شود، خصوصاً در محیط‌های سازمانی که مقاومت در برابر فناوری جدید زیاد است.</p>
+
+<h4>۲. Copilot Actions: فرمان طبیعی در تمام سیستم</h4>
+
+<p>این ویژگی مهم‌ترین جزء به‌روزرسانی است. با “Copilot Actions”، ویندوز به یک <strong>عامل اجرایی هوشمند</strong> تبدیل می‌شود که می‌تواند:</p>
+
+<ul>
+<li>فایل را پیدا و ویرایش کند،</li>
+
+<li>آن را ایمیل یا اشتراک‌گذاری کند،</li>
+
+<li>یا با نرم‌افزارهای دیگر (مثل Teams یا Outlook) تعامل داشته باشد.</li>
+</ul>
+
+<p>این دقیقاً گامی در مسیر رقابت با مدل‌هایی مثل <strong>Apple Intelligence در macOS</strong> و <strong>Project Astra گوگل</strong> است — جایی که “دستیار” از یک ویجت به “عامل کل سیستم” ارتقا می‌یابد.</p>
+<hr>
+<h3>تحلیل امنیتی و ساختاری</h3>
+
+<p>اضافه شدن AI به فایل‌سیستم و رابط‌های کاربری، ریسک‌هایی نیز دارد:</p>
+
+<ol>
+<li><strong>امنیت داده:</strong> Copilot برای تحلیل محتوا باید به داده‌های شخصی دسترسی داشته باشد. مایکروسافت باید تضمین دهد پردازش در سطح محلی یا با رمزگذاری انجام می‌شود.</li>
+
+<li><strong>اعتماد سازمانی:</strong> در محیط‌های شرکت‌ها، اگر Copilot اشتباه کند یا اطلاعات را نادرست تحلیل کند، اعتبار و امنیت سیستم زیر سؤال می‌رود.</li>
+
+<li><strong>مدیریت منابع سخت‌افزاری:</strong> اجرای مدل‌های AI در لایه سیستم‌عامل، فشار مضاعفی بر CPU و GPU ایجاد می‌کند — خصوصاً روی دستگاه‌هایی که بدون NPU یا چیپ‌ اختصاصی AI هستند.</li>
+</ol>
+
+<p>مایکروسافت احتمالاً این قابلیت‌ها را به‌صورت <strong>Adaptive Deployment</strong> پیاده‌سازی کرده است: بخشی در دستگاه‌های دارای NPU (مثلاً چیپ‌های سری Ryzen AI یا Intel Lunar Lake) و بخشی در فضای ابری Azure AI اجرا می‌شود.</p>
+<hr>
+<h3>تحلیل استراتژیک مایکروسافت</h3>
+
+<ol>
+<li><strong>قفل‌سازی اکوسیستم (Ecosystem Lock-in):</strong><br>هرچه کاربران بیشتر به Copilot وابسته شوند، مهاجرت به macOS یا لینوکس سخت‌تر می‌شود.<br>در واقع، مایکروسافت با افزودن AI به سطح OS، کاربران را به «زندگی در ویندوز» عادت می‌دهد.</li>
+
+<li><strong>ادغام عمودی AI در همه سطوح:</strong><br>از چیپ (NPU در Surface و شرکای OEM) تا سیستم‌عامل و سرویس ابری Azure — همه در یک زنجیره هماهنگ قرار گرفته‌اند.</li>
+
+<li><strong>هم‌راستا با ترند جهانی “AI PC”:</strong><br>شرکت‌هایی مثل Intel، AMD و Qualcomm در سال ۲۰۲۵ تمرکز خود را بر “AI PC” گذاشته‌اند. این آپدیت نشان می‌دهد که مایکروسافت در حال آماده‌سازی زیرساخت نرم‌افزاری برای این موج سخت‌افزاری است.</li>
+</ol>
+<hr>
+<h3>تأثیر بر کاربران و توسعه‌دهندگان</h3>
+
+<ul>
+<li><strong>کاربران عادی:</strong> تجربه‌ای ساده‌تر و طبیعی‌تر از تعامل با ویندوز، با کاهش نیاز به جست‌وجو یا کلیک‌های متعدد.</li>
+
+<li><strong>توسعه‌دهندگان:</strong> فرصت ساخت افزونه‌ها و اکشن‌های جدید برای Copilot در اپ‌های خود — مشابه کاری که اپل برای Siri Actions انجام داده.</li>
+
+<li><strong>شرکت‌ها:</strong> بهره‌وری بالاتر در محیط کاری، اما با نیاز به سیاست‌های جدید امنیت داده.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی تحلیلی</h3>
+
+<p>این به‌روزرسانی را می‌توان یکی از <strong>نقاط عطف تکامل سیستم‌عامل‌ها در عصر هوش مصنوعی</strong> دانست.</p>
+
+<p>مایکروسافت دیگر نمی‌خواهد ویندوز صرفاً “پلتفرم اجرای برنامه‌ها” باشد، بلکه <strong>“عامل مرکزی تفکر و اقدام” کاربر دیجیتال</strong> است.</p>
+
+<blockquote>
+<p>💬 خلاصه استراتژیک:<br><strong>ویندوز ۱۱ در حال تبدیل شدن به Copilot OS است — جایی که سیستم‌عامل دیگر ابزار نیست، بلکه همکار است.</strong></p>
+</blockquote>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"سیستم عامل"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-17T11:58:45.000Z","children":"۲۵ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","سیستم-عامل",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سیستم عامل"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"به‌روزرسانی اکتبر ویندوز ۱۱ ویژگی‌های AI جدیدی افزوده است"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"ادغام AI در File Explorer برای تولید خلاصه یا تحلیل تصاویر. ویژگی «Copilot Actions» که به کاربران اجازه می‌دهد فرمان‌هایی با زبان طبیعی به سیستم بدهند. بهبود امنیت، پشتیبانی از passkey خارجی و بهبود دسترسی برای کاربران با نیازهای ویژه."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2b:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2c:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","amd",{"children":["$","bdi",null,{"children":["#","AMD"]}]}],["$","span","apple-intelligence",{"children":["$","bdi",null,{"children":["#","Apple Intelligence"]}]}],["$","span","copilot",{"children":["$","bdi",null,{"children":["#","Copilot"]}]}],["$","span","ecosystem-lock-in",{"children":["$","bdi",null,{"children":["#","Ecosystem Lock-in"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","intel",{"children":["$","bdi",null,{"children":["#","Intel"]}]}],["$","span","macos",{"children":["$","bdi",null,{"children":["#","macOS"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10194",{"href":"/fa/news/qualcomm-تراشههای-جدید-ai-برای-مراکز-داده-معرف","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-28T08:42:02.000Z","children":"۶ آبان ۱۴۰۴"}],["$","h3",null,{"children":"Qualcomm تراشه‌های جدید AI برای مراکز داده معرفی کرد"}],["$","p",null,{"children":"این تراشه‌ها برای کاربردهای مراکز داده طراحی شده‌اند و Qualcomm قصد دارد وارد رقابت جدی با بازیگرانی مانند NVIDIA شود."}]]}],["$","$L3","legacy-12742",{"href":"/fa/news/intel-lunar-lake-2-برای-ai-pcها-رونمایی-شد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-08T08:29:57.000Z","children":"۱۸ دی ۱۴۰۴"}],["$","h3",null,{"children":"Intel Lunar Lake 2 برای AI PCها رونمایی شد"}],["$","p",null,{"children":"AI PCها را ارزان‌تر می‌کند، ممکن است ۲۵٪ فروش لپ‌تاپ AI افزایش یابد."}]]}],["$","$L3","legacy-12116",{"href":"/fa/news/وزارت-انرژی-آمریکا-قراردادهای-همکاری-ai","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-20T09:06:38.000Z","children":"۲۹ آذر ۱۴۰۴"}],["$","h3",null,{"children":"وزارت انرژی آمریکا قراردادهای همکاری AI با شرکت‌های بزرگ فناوری امضا کرد"}],["$","p",null,{"children":"تحقیق AI را دولتی‌تر می‌کند، ممکن است ۲۰٪ بودجه انرژی را به AI اختصاص دهد و نوآوری سبز را افزایش دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/نمایشگاه-دفاعی-کره-جنوبی-نمایش-سلاحه","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"نمایشگاه دفاعی کره جنوبی نمایش سلاح‌های هوشمند و بدون سرنشین را آغاز می‌کند"}]]}],["$","$L3",null,{"href":"/fa/news/مایکروسافت-با-وزارت-سرمایهگذاری-اما","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"مایکروسافت با وزارت سرمایه‌گذاری امارات قرارداد همکاری AI امضا می‌کند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"به‌روزرسانی اکتبر ویندوز ۱۱ ویژگی‌های AI جدیدی افزوده است | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"ادغام AI در File Explorer برای تولید خلاصه یا تحلیل تصاویر. ویژگی «Copilot Actions» که به کاربران اجازه می‌دهد فرمان‌هایی با زبان طبیعی به سیستم بدهند. بهبود امنیت، پشتیبانی از passkey خارجی و بهبود دسترسی برای کاربران با نیازهای ویژه."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%A8%D9%87%D8%B1%D9%88%D8%B2%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%A7%DA%A9%D8%AA%D8%A8%D8%B1-%D9%88%DB%8C%D9%86%D8%AF%D9%88%D8%B2-%DB%B1%DB%B1-%D9%88%DB%8C%DA%98%DA%AF%DB%8C%D9%87/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A8%D9%87%D8%B1%D9%88%D8%B2%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%A7%DA%A9%D8%AA%D8%A8%D8%B1-%D9%88%DB%8C%D9%86%D8%AF%D9%88%D8%B2-%DB%B1%DB%B1-%D9%88%DB%8C%DA%98%DA%AF%DB%8C%D9%87/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A8%D9%87%D8%B1%D9%88%D8%B2%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%A7%DA%A9%D8%AA%D8%A8%D8%B1-%D9%88%DB%8C%D9%86%D8%AF%D9%88%D8%B2-%DB%B1%DB%B1-%D9%88%DB%8C%DA%98%DA%AF%DB%8C%D9%87/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A8%D9%87%D8%B1%D9%88%D8%B2%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%A7%DA%A9%D8%AA%D8%A8%D8%B1-%D9%88%DB%8C%D9%86%D8%AF%D9%88%D8%B2-%DB%B1%DB%B1-%D9%88%DB%8C%DA%98%DA%AF%DB%8C%D9%87/"}],["$","meta","16",{"property":"og:title","content":"به‌روزرسانی اکتبر ویندوز ۱۱ ویژگی‌های AI جدیدی افزوده است"}],["$","meta","17",{"property":"og:description","content":"ادغام AI در File Explorer برای تولید خلاصه یا تحلیل تصاویر. ویژگی «Copilot Actions» که به کاربران اجازه می‌دهد فرمان‌هایی با زبان طبیعی به سیستم بدهند. بهبود امنیت، پشتیبانی از passkey خارجی و بهبود دسترسی برای کاربران با نیازهای ویژه."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%A8%D9%87%D8%B1%D9%88%D8%B2%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%A7%DA%A9%D8%AA%D8%A8%D8%B1-%D9%88%DB%8C%D9%86%D8%AF%D9%88%D8%B2-%DB%B1%DB%B1-%D9%88%DB%8C%DA%98%DA%AF%DB%8C%D9%87/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]}]}],"$L2a"]}]
+f:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+15:true
+2d:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","24",{"property":"og:image:alt","content":"به‌روزرسانی اکتبر ویندوز ۱۱ ویژگی‌های AI جدیدی افزوده است"}]
+1c:["$","meta","25",{"property":"og:type","content":"article"}]
+1d:["$","meta","26",{"property":"article:published_time","content":"2025-10-17T11:58:45.000Z"}]
+1e:["$","meta","27",{"property":"article:modified_time","content":"2025-10-17T12:04:03.000Z"}]
+1f:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+20:["$","meta","29",{"name":"twitter:title","content":"به‌روزرسانی اکتبر ویندوز ۱۱ ویژگی‌های AI جدیدی افزوده است"}]
+21:["$","meta","30",{"name":"twitter:description","content":"ادغام AI در File Explorer برای تولید خلاصه یا تحلیل تصاویر. ویژگی «Copilot Actions» که به کاربران اجازه می‌دهد فرمان‌هایی با زبان طبیعی به سیستم بدهند. بهبود امنیت، پشتیبانی از passkey خارجی و بهبود دسترسی برای کاربران با نیازهای ویژه."}]
+22:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+23:["$","meta","32",{"name":"twitter:image:alt","content":"به‌روزرسانی اکتبر ویندوز ۱۱ ویژگی‌های AI جدیدی افزوده است"}]
+24:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+25:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+26:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+27:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+28:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+29:["$","$L2d","38",{}]
+2a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

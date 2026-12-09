@@ -1,0 +1,115 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T70b,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/usa-today-وارد-عصر-ai-مولد-شد-با-راهاندازی-چتب#article","headline":"USA Today وارد عصر AI مولد شد با راه‌اندازی چت‌بات «DeeperDive»","description":"شرکت Gannett صاحب USA Today و چندصد نشریه دیگر، چت‌بات جدیدی به نام DeeperDive راه‌اندازی کرده است. این ابزار با همکاری شرکت تبلیغاتی Taboola ساخته شده و هدفش افزایش تعامل خواننده است.","inLanguage":"fa-IR","datePublished":"2025-09-16T10:06:45.000Z","dateModified":"2025-09-16T10:07:33.000Z","articleSection":"چت بات","keywords":"AI, DeeperDive, Gannett, Taboola, USA Today, هوش مصنوعی","wordCount":400,"timeRequired":"PT2M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/usa-today-وارد-عصر-ai-مولد-شد-با-راهاندازی-چتب"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/usa-today-وارد-عصر-ai-مولد-شد-با-راهاندازی-چتب#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"چت بات","item":"https://amirmotefaker.ir/fa/news/usa-today-وارد-عصر-ai-مولد-شد-با-راهاندازی-چتب"}]}]}4:T16e2,<p>شرکت <a href="https://www.wired.com/story/usa-today-enters-its-gen-ai-era-with-a-chatbot/" target="_blank">Gannett</a> صاحب USA Today و چندصد نشریه دیگر، چت‌بات جدیدی به نام <em>DeeperDive</em> راه‌اندازی کرده است. این ابزار با همکاری شرکت تبلیغاتی Taboola ساخته شده و هدفش افزایش تعامل خواننده است: خلاصه‌سازی خبرها، پاسخ به سوالات حقیقی کاربران، پیشنهاد محتوا. این ابزار جایگزینی برای کادر جستجوی ساده دارد و محتوای رأی‌دهی نشده و مبتنی بر منبع را ارائه می‌دهد.</p>
+
+<p>این اقدام نشان‌دهنده واکنشی است به کاهش کلیک‌های ناشی از «خلاصه‌هایی مثل AI Overviews گوگل». ناشران می‌خواهند خواننده را نگه دارند و درآمد را حفظ کنند. اگر ابزار دقیق باشد، می‌تواند مدل کسب‌وکار رسانه‌ای را کمی به سمت تعامل مستقیم‌تر و کنترل محتوا ببرد. اما چالش‌ها شامل حفظ دقت، جلوگیری از سوگیری و تضمین منبع محتوا است.</p>
+
+<p>🔹 <strong>جزئیات رویداد:</strong><br>شرکت رسانه‌ای <strong>Gannett</strong> (مالک USA Today و صدها نشریه دیگر) با همکاری <strong>Taboola</strong>، چت‌باتی به نام <strong>DeeperDive</strong> معرفی کرده است. این ابزار قرار است تجربه کاربران را بهبود دهد:</p>
+
+<ul>
+<li><strong>خلاصه‌سازی اخبار</strong></li>
+
+<li><strong>پاسخ به سؤالات واقعی کاربران</strong></li>
+
+<li><strong>پیشنهاد محتواهای مرتبط</strong></li>
+</ul>
+
+<p>این چت‌بات به جای جستجوی سنتی در سایت، به کاربران امکان می‌دهد مستقیماً از محتوا پاسخ بگیرند. همچنین برخلاف برخی ربات‌های دیگر، تأکید بر <strong>محتوای منبع‌دار و بدون دستکاری</strong> دارد.</p>
+<hr>
+<p>🔹 <strong>چرایی اهمیت این حرکت:</strong></p>
+
+<ol>
+<li><strong>رقابت با AI Overviews گوگل</strong>
+<ul>
+<li>Google با نمایش مستقیم خلاصه‌های AI در نتایج جستجو، ترافیک وب‌سایت‌ها را کاهش داده است.</li>
+
+<li>ناشران رسانه‌ای (مثل Gannett) به دنبال راه‌حل‌های داخلی هستند تا کاربران را <strong>درون اکوسیستم خودشان نگه دارند</strong>.</li>
+</ul>
+</li>
+
+<li><strong>مدل درآمدی رسانه‌ها در خطر است</strong>
+<ul>
+<li>تبلیغات دیجیتال به کلیک و بازدید وابسته است. کاهش ترافیک → کاهش درآمد.</li>
+
+<li>DeeperDive می‌تواند <strong>تعامل طولانی‌تر</strong> و <strong>کلیک‌های هدفمندتر</strong> ایجاد کند.</li>
+</ul>
+</li>
+
+<li><strong>موج جدید در صنعت خبر</strong>
+<ul>
+<li>حرکت از <strong>انتشار یک‌طرفه محتوا</strong> به سمت <strong>تعامل دوطرفه و شخصی‌سازی‌شده</strong>.</li>
+
+<li>رسانه‌ها حالا خود را رقیب پلتفرم‌های فناوری می‌بینند، نه فقط شریک توزیع محتوا.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<p>🔹 <strong>فرصت‌ها و مزایا برای Gannett:</strong></p>
+
+<ul>
+<li><strong>کنترل بیشتر بر محتوا</strong> (در مقابل دست‌کاری احتمالی توسط الگوریتم‌های موتور جستجو).</li>
+
+<li><strong>تعامل عمیق‌تر</strong> با کاربر (شخصی‌سازی، پاسخ‌گویی فوری).</li>
+
+<li><strong>داده‌های رفتاری جدید</strong> (سؤالات و علایق کاربران → ارزشمند برای تبلیغ‌دهندگان).</li>
+</ul>
+<hr>
+<p>🔹 <strong>چالش‌ها و ریسک‌ها:</strong></p>
+
+<ul>
+<li><strong>حفظ دقت</strong>: اگر DeeperDive پاسخ نادرست یا گمراه‌کننده بدهد، اعتبار رسانه ضربه می‌خورد.</li>
+
+<li><strong>خطر سوگیری</strong>: مدل‌های AI ممکن است بعضی دیدگاه‌ها را تقویت کنند.</li>
+
+<li><strong>رقابت فناوری</strong>: گوگل و دیگر پلتفرم‌های عظیم، منابع بسیار بیشتری برای بهبود ابزارهای مشابه دارند.</li>
+
+<li><strong>اعتماد کاربران</strong>: آیا کاربران به خلاصه‌های یک چت‌بات ناشر اعتماد می‌کنند یا همچنان به گوگل رجوع می‌کنند؟</li>
+</ul>
+<hr>
+<p>🔹 <strong>جمع‌بندی تحلیلی:</strong><br>راه‌اندازی <strong>DeeperDive</strong> نشانه‌ای از <strong>مقاومت رسانه‌ها در برابر سلطه گوگل و متا در بازار اطلاعات</strong> است. اگر این ابزار بتواند تجربه‌ای شفاف، دقیق و کاربرپسند ارائه دهد، می‌تواند الگویی برای سایر ناشران باشد. اما در غیر این صورت، فقط یک آزمایش کوتاه‌مدت خواهد بود.</p>
+
+<p>به‌طور کلی، این حرکت را می‌توان بخشی از <strong>بازتعریف نقش رسانه‌ها در عصر AI مولد</strong> دانست: از صرفاً <strong>انتشار محتوا</strong> به سمت <strong>پلتفرم‌های تعاملی با ارزش افزوده</strong>.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"چت بات"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-16T10:06:45.000Z","children":"۲۵ شهریور ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۲"," ","دقیقه مطالعه"]}],[["$","span","چت-بات",{"className":"NewsExperience-module__WTt2zq__catChip","children":"چت بات"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"USA Today وارد عصر AI مولد شد با راه‌اندازی چت‌بات «DeeperDive»"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"شرکت Gannett صاحب USA Today و چندصد نشریه دیگر، چت‌بات جدیدی به نام DeeperDive راه‌اندازی کرده است. این ابزار با همکاری شرکت تبلیغاتی Taboola ساخته شده و هدفش افزایش تعامل خواننده است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","deeperdive",{"children":["$","bdi",null,{"children":["#","DeeperDive"]}]}],["$","span","gannett",{"children":["$","bdi",null,{"children":["#","Gannett"]}]}],["$","span","taboola",{"children":["$","bdi",null,{"children":["#","Taboola"]}]}],["$","span","usa-today",{"children":["$","bdi",null,{"children":["#","USA Today"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-11586",{"href":"/fa/news/مطالعه-اهرمهای-تأثیرگذاری-سیاسی-چت","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-07T09:28:46.000Z","children":"۱۶ آذر ۱۴۰۴"}],["$","h3",null,{"children":"مطالعه “اهرم‌های” تأثیرگذاری سیاسی چت‌بات‌های هوش مصنوعی را آشکار کرد"}],["$","p",null,{"children":"سیاست‌گذاران را وادار به مقررات می‌کند، ممکن است ۳۰٪ کمپین‌های انتخاباتی AI را ممنوع سازد و بحث‌های اخلاقی را داغ‌تر کند."}]]}],["$","$L3","legacy-11580",{"href":"/fa/news/مدیرعامل-openai-کد-قرمز-برای-بهبود-chatgpt-اعلام-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-07T08:41:43.000Z","children":"۱۶ آذر ۱۴۰۴"}],["$","h3",null,{"children":"مدیرعامل OpenAI “کد قرمز” برای بهبود ChatGPT اعلام کرد"}],["$","p",null,{"children":"OpenAI را به رقابت شدیدتر می‌کشاند، ممکن است دقت مدل‌ها را ۲۰٪ افزایش دهد و VCها را به سمت آن سوق دهد."}]]}],["$","$L3","legacy-11347",{"href":"/fa/news/رواج-خرید-با-کمک-ai؛-چتباتها-و-دستیار","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-01T09:20:28.000Z","children":"۱۰ آذر ۱۴۰۴"}],["$","h3",null,{"children":"رواج خرید با کمک AI؛ چت‌بات‌ها و دستیارهای هوشمند وارد فصل خرید تعطیلات شدند"}],["$","p",null,{"children":"این گسترش کاربرد AI به مصرف‌کننده‌های عادی نشان می‌دهد AI دیگر فقط ابزارهای B2B نیست؛ زندگی روزمره و مصرف‌کننده نهایی را هم تحت تأثیر قرار می‌دهد. ولی موفقیت آن بستگی به تجربه کاربری، اعتماد و پذیرش عمومی دارد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/پژوهشی-جدید-در-google-deepmind-کمبود-دادههای-آموز","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"پژوهشی جدید در Google DeepMind: کمبود داده‌های آموزش AI قابل استفاده"}]]}],["$","$L3",null,{"href":"/fa/news/چگونه-مردم-از-chatgpt-استفاده-میکنندگزارش","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"چگونه مردم از ChatGPT استفاده می‌کنند(گزارش رسمی OpenAI)"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"USA Today وارد عصر AI مولد شد با راه‌اندازی چت‌بات «DeeperDive» | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"شرکت Gannett صاحب USA Today و چندصد نشریه دیگر، چت‌بات جدیدی به نام DeeperDive راه‌اندازی کرده است. این ابزار با همکاری شرکت تبلیغاتی Taboola ساخته شده و هدفش افزایش تعامل خواننده است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/usa-today-%D9%88%D8%A7%D8%B1%D8%AF-%D8%B9%D8%B5%D8%B1-ai-%D9%85%D9%88%D9%84%D8%AF-%D8%B4%D8%AF-%D8%A8%D8%A7-%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%DA%86%D8%AA%D8%A8/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/usa-today-%D9%88%D8%A7%D8%B1%D8%AF-%D8%B9%D8%B5%D8%B1-ai-%D9%85%D9%88%D9%84%D8%AF-%D8%B4%D8%AF-%D8%A8%D8%A7-%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%DA%86%D8%AA%D8%A8/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/usa-today-%D9%88%D8%A7%D8%B1%D8%AF-%D8%B9%D8%B5%D8%B1-ai-%D9%85%D9%88%D9%84%D8%AF-%D8%B4%D8%AF-%D8%A8%D8%A7-%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%DA%86%D8%AA%D8%A8/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/usa-today-%D9%88%D8%A7%D8%B1%D8%AF-%D8%B9%D8%B5%D8%B1-ai-%D9%85%D9%88%D9%84%D8%AF-%D8%B4%D8%AF-%D8%A8%D8%A7-%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%DA%86%D8%AA%D8%A8/"}],["$","meta","16",{"property":"og:title","content":"USA Today وارد عصر AI مولد شد با راه‌اندازی چت‌بات «DeeperDive»"}],["$","meta","17",{"property":"og:description","content":"شرکت Gannett صاحب USA Today و چندصد نشریه دیگر، چت‌بات جدیدی به نام DeeperDive راه‌اندازی کرده است. این ابزار با همکاری شرکت تبلیغاتی Taboola ساخته شده و هدفش افزایش تعامل خواننده است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/usa-today-%D9%88%D8%A7%D8%B1%D8%AF-%D8%B9%D8%B5%D8%B1-ai-%D9%85%D9%88%D9%84%D8%AF-%D8%B4%D8%AF-%D8%A8%D8%A7-%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%DA%86%D8%AA%D8%A8/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"USA Today وارد عصر AI مولد شد با راه‌اندازی چت‌بات «DeeperDive»"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-09-16T10:06:45.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-09-16T10:07:33.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"USA Today وارد عصر AI مولد شد با راه‌اندازی چت‌بات «DeeperDive»"}]
+20:["$","meta","30",{"name":"twitter:description","content":"شرکت Gannett صاحب USA Today و چندصد نشریه دیگر، چت‌بات جدیدی به نام DeeperDive راه‌اندازی کرده است. این ابزار با همکاری شرکت تبلیغاتی Taboola ساخته شده و هدفش افزایش تعامل خواننده است."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"USA Today وارد عصر AI مولد شد با راه‌اندازی چت‌بات «DeeperDive»"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

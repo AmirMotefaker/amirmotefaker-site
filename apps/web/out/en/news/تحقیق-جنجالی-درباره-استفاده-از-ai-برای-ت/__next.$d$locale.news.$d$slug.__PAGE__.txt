@@ -1,0 +1,330 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7bd,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/تحقیق-جنجالی-درباره-استفاده-از-ai-برای-ت#article","headline":"تحقیق جنجالی درباره استفاده از AI برای تعیین قیمت بلیط هواپیما","description":"قانونگذارانی مانند Greg Casar و Rashida Tlaib در آمریکا لایحه‌ای معرفی کرده‌اند که استفاده از AI برای تعیین قیمت یا دستمزدهای شخصی‌سازی‌شده را ممنوع کند. همچنین وزیر حمل‌ونقل آمریکا تاکید کرده برای بررسی استفاده از AI در قیمت‌گذاری بلیط‌ها تحقیقاتی را آغاز کرده است.","inLanguage":"en-US","datePublished":"2025-08-06T14:48:10.000Z","dateModified":"2025-08-06T14:56:39.000Z","articleSection":"هوش مصنوعی","keywords":"AI, Airlines, Delta Air Lines, Fetcherr, PROS, هوش مصنوعی","wordCount":2000,"timeRequired":"PT10M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/تحقیق-جنجالی-درباره-استفاده-از-ai-برای-ت"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/تحقیق-جنجالی-درباره-استفاده-از-ai-برای-ت#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/تحقیق-جنجالی-درباره-استفاده-از-ai-برای-ت"}]}]}4:T5fed,<ul>
+<li>قانونگذارانی مانند <a href="https://fortune.com/2025/07/16/delta-moves-toward-eliminating-set-prices-in-favor-of-ai-that-determines-how-much-you-personally-will-pay-for-a-ticket/" target="_blank">Greg Casar و Rashida Tlaib</a> در آمریکا لایحه‌ای معرفی کرده‌اند که استفاده از AI برای تعیین قیمت یا <a href="https://www.npr.org/2025/08/01/nx-s1-5479180/use-of-ai-in-airlines-ticket-pricing-raise-concerns" target="_blank">دستمزدهای شخصی‌سازی‌شده</a> را ممنوع کند.</li>
+
+<li>همچنین وزیر حمل‌ونقل آمریکا تاکید کرده برای بررسی استفاده از AI در <a href="https://www.reuters.com/world/us/us-criticizes-use-ai-personalize-airline-ticket-prices-would-investigate-2025-08-05/" target="_blank">قیمت‌گذاری بلیط‌ها تحقیقاتی</a> را آغاز کرده است.</li>
+
+<li><strong>تحلیل:</strong> این پیشرفت قانونی نشان می‌دهد نگرانی‌های اخلاقی و مصرف‌کننده درباره AI تجاری در حال افزایش است. بسیاری از شرکت‌های حمل‌ونقل برای شخصی‌سازی قیمت چشم به فناوری هوشمند دارند؛ اما این حرکت می‌تواند کنترل‌ بیشتری را شکل دهد.</li>
+</ul>
+
+<h3>زمینه برخورد جنجالی</h3>
+
+<ul>
+<li><strong>مجلس‌نزدیکان آمریکایی</strong> از جمله سناتورهای Ruben Gallego، Mark Warner و Richard Blumenthal نگرانی خود را در مورد استفاده از هوش مصنوعی برای ارائه قیمت‌های شخصی‌سازی‌شده بلیط — به عبارتی &#8220;surveillance pricing&#8221; — ابراز کردند که ممکن است به سطوحی برسد که قیمت‌ها تا آستانه تحمل مصرف‌کننده افزایش یابند.</li>
+
+<li><strong>وزیر حمل‌ونقل آمریکا، Sean Duffy</strong> اعلام کرد هر گونه استفاده از داده‌های شخصی برای قیمت‌گذاری فردی مورد پیگرد قرار خواهد گرفت و تحقیقات فدرال آغاز می‌شود.</li>
+</ul>
+<hr>
+<h3>آنچه دلتا و Fetcherr می‌گویند</h3>
+
+<ul>
+<li>شرکت Delta با همکاری ارائه‌دهنده فناوری Fetcherr قصد دارد تا پایان ۲۰۲۵ در <strong>۲۰٪ از پروازهای داخلی</strong> از AI برای مدیریت درآمد استفاده کند—در حال حاضر این فناوری فقط روی ۳٪ بلیط‌ها اعمال شده است.</li>
+
+<li>با وجود الهام‌گیری از قیمت‌گذاری پویا (dynamic pricing) سنتی، Delta تأکید کرد که داده‌های شخصی یا رفتارهای فردی مسافران برای تنظیم قیمت مورد استفاده قرار نمی‌گیرد، بلکه تحلیل بازار کلی و داده‌های تجمعی مبنای قیمت‌گذاری است.</li>
+</ul>
+<hr>
+<h3>تحلیل فنی مدل AI</h3>
+
+<ul>
+<li>مدل هوش مصنوعی Fetcherr بر اساس <strong>تحلیل داده‌های تجمعی بازار</strong> مانند روند رزرو، رقابت مسیرها، قیمت سوخت، و تقاضا قیمت‌ها را پیشنهاد می‌دهد، نه بر اساس شناسه یا سابقه فردی مصرف‌کننده.</li>
+
+<li>هدف اصلی، <strong>بهینه‌سازی درآمد با سرعت و دقت بالاتر</strong> نسبت به سیستم‌های پویای قدیمی است. این سیستم به‌صورت پیشنهاد قیمتی عمل می‌کند که توسط تحلیل‌گران انسانی یا سیستم نهایی تأیید می‌شود.</li>
+</ul>
+<hr>
+<h3>ریسک‌ها و نگرانی‌های قانونی</h3>
+
+<ol>
+<li><strong>اتهام قیمت‌گذاری تبعیضی</strong>: منتقدان عنوان می‌کنند استفاده از الگوریتم‌هایی که بر اساس نوع مرورگری یا سابقه ممکن است نشان‌دهنده درآمد یا موقعیت فرد باشد، می‌تواند به نرخ‌های بالاتر برای مصرف‌کنندگان آسیب‌پذیر منجر شود، حتی اگر داده‌ها مستقیماً در مدل باشند یا نشده باشند.</li>
+
+<li><strong>قوانین پیشنهادی کنگره</strong>: نمایندگان Greg Casar و Rashida Tlaib لایحه‌ای تحت عنوان «Stop AI Price Gouging and Wage Fixing Act» ارائه کرده‌اند که استفاده از AI برای تنظیم قیمت یا دست‌مزد بر اساس داده‌های شخصی را ممنوع می‌کند.</li>
+
+<li><strong>خطر از دست دادن اعتماد مشتری</strong>: مدیرعامل American Airlines، Robert Isom، این گونه قیمت‌گذاری را &#8220;غیر اخلاقی و گمراه‌کننده&#8221; خوانده و تاکید کرده قصد ندارند برای قیمت‌گذاری از AI استفاده کنند تا اعتماد مشتریانشان حفظ شود.</li>
+</ol>
+<hr>
+<h3>پیامدهای احتمالی برای صنعت و مصرف‌کننده</h3>
+
+<ul>
+<li>طبق برخی تحلیل‌ها، AI در صورت شفاف و اخلاقی استفاده شدن می‌تواند به <strong>کاهش کلی هزینه پروازها</strong> کمک کند، چرا که امکان بهینه‌سازی درآمد و افزایش رقابت بین مسیرها وجود دارد. در واقع، قیمت بلیط در سال ۲۰۲۵ پایین‌ترین نرخ واقعی در یک دهه گذشته را داشته است.</li>
+
+<li>اما استفاده بدون کنترل یا نظارت می‌تواند منجر به فشار قیمت بر برخی گروه‌ها و افزایش نابرابری در دسترسی به تخفیف‌ها شود.</li>
+
+<li>نظارتی که FTC یا بحث‌های قانون‌گذاری در اروپا با GDPR انجام خواهند داد ممکن است استفاده از داده‌های مصرف‌کننده را محدود کنند و مدل‌های AI را مجبور به شفافیت و گزارش‌گیری بیشتر کنند.</li>
+</ul>
+<hr>
+<h3>خلاصه نهایی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>جنبه</th>
+<th>تحلیل</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>هدف سیستم AI</strong></td>
+<td>بهینه‌سازی قیمت بر اساس داده‌های بازار، نه فرد</td>
+</tr>
+<tr>
+<td><strong>وضعیت فعلی</strong></td>
+<td>استفاده روی ۳٪ بلیط‌ها، توسعه تا ۲۰٪</td>
+</tr>
+<tr>
+<td><strong>استخراج داده شخصی؟</strong></td>
+<td><strong>نه</strong>، فقط داده تجمعی و ناشناس</td>
+</tr>
+<tr>
+<td><strong>نگرانی قانون‌گذاری</strong></td>
+<td>بله – احتمال تبعیض، طرح ممنوعیت در کنگره</td>
+</tr>
+<tr>
+<td><strong>مزیت قدرتمند</strong></td>
+<td>درآمد بهتر، پاسخ سریع‌تر به تقاضا</td>
+</tr>
+<tr>
+<td><strong>محدودیت‌های اخلاقی و اعتماد</strong></td>
+<td>ریسک کاهش اعتماد مصرف‌کننده و واکنش عمومی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>توصیه برای آینده</h3>
+
+<ul>
+<li><strong>شفاف‌سازی عمومی</strong>: شرکت‌ها باید به‌وضوح مشخص کنند داده‌ای از رفتار کاربران استفاده نمی‌شود و نتایج خود را به‌صورت قابل فهم گزارش دهند.</li>
+
+<li><strong>نظارت داخلی</strong>: مکانیزمی برای بررسی تغییرات قیمت و تضمین عدالت در نظر گرفته شود.</li>
+
+<li><strong>هشیاری قانونی</strong>: پیگیری لایحه‌های پیشنهادی و چارچوب‌های قانونی مانند FTC یا GDPR برای جلوگیری از استفاده ناعادلانه AI ضرورت دارد.</li>
+
+<li><strong>تعادل بین درآمد و اعتماد</strong>: حتی اگر تکنولوژی قادر به کسب درآمد بیشتر باشد، حفظ اعتماد مشتری در بلند‌مدت مزیت رقابتی مهم‌تر خواهد بود.</li>
+</ul>
+
+<h3>مدل‌های AI پیشرفته در پویارسازی قیمت پرواز</h3>
+
+<h3><strong>Fetcherr (Delta Air Lines و دیگران)</strong></h3>
+
+<ul>
+<li><strong>مدل Large Market (GenAI):</strong> مصرف حجم عظیمی از داده‌های بازار (سرعت رزرو، رقابت مسیرها، رویدادها، شرایط آب‌و‌هوا و وضعیت مالی) برای پیشنهاد قیمت دقیق در هر لحظه.</li>
+
+<li>ابزار به‌عنوان «super analyst» عمل می‌کند—به صورت خودکار پیشنهاد قیمت می‌دهد، ولی تحلیل‌گر انسانی همچنان کنترل دارد.</li>
+
+<li>شفافیت نسبی: قابلیت توضیح دلایل پیشنهاد قیمت یا عرضه آن در قالب محیط گفتگو یا داشبورد تحلیلی.</li>
+</ul>
+
+<h3><strong>PROS (Lufthansa Group، airBaltic و دیگران)</strong></h3>
+
+<ul>
+<li>استفاده ترکیبی از <strong>Request‑Specific Pricing</strong> و <strong>WTP (Willingness-to-Pay)</strong>: تنظیم قیمت بر اساس ویژگی سفر، خواست مشتری، و شرایط بازار بدون استفاده از داده شناسه مشتری.</li>
+
+<li>افزایش فروش ancillary (مانند انتخاب صندلی یا اتصال) با اتوماسیون پیشنهاد و تست A/B بلادرنگ.</li>
+
+<li>هدف نه تضمین قیمت شخصی بلکه بهینه‌سازی درآمد از سطح گروه‌های تقاضا.</li>
+</ul>
+
+<h3><strong>سیستم‌های مبتنی بر تقویت یادگیری (Reinforcement Learning)</strong></h3>
+
+<ul>
+<li>پیاده‌سازی RL برای کنترل قیمت بلیط (تا یک سال قبل از پرواز) با آموزش بر داده‌های واقعی تحلیل تبلیغ قیمت و رفتار خرید مشتری.</li>
+
+<li>همچنین الگوریتم‌هایی وجود دارند که همزمان به درآمد و عدالت (fairness) توجه دارند، با بشریت تقویت قیمی متوسط و فروش بهینه با اجتناب از تبعیض.</li>
+
+<li>مدل‌های مشابه برای کنترل inventory و overbooking با Deep Q‑learning استفاده شده‌اند.</li>
+</ul>
+
+<h3><strong>سیستم‌های کلاسیک و Yield Management</strong></h3>
+
+<ul>
+<li>مدل‌های کلاسیک yield management همچنان پایه استراتژی قیمت‌گذاری هستند—با استفاده از forecast تقاضا، کنترل کلاس‌های تور و تولید درآمد incremental‎ 3–7٪.</li>
+
+<li>مدل‌های AI جدید با ترکیب این اصل همواره در حال تلفیق برای سطوح خودکارسازی بیشتر هستند.</li>
+</ul>
+<hr>
+<h3>مقایسه Steersheet: ویژگی‌ها و تفاوت‌ها</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>مدل AI / سیستم</th>
+<th>نوع روش</th>
+<th>استفاده از داده‌ی شخصی</th>
+<th>سطح اتوماسیون</th>
+<th>شفافیت و کنترل انسانی</th>
+<th>مزایا کلیدی</th>
+<th>محدودیت‌ها</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Fetcherr (Delta)</strong></td>
+<td>GenAI + big-market learning</td>
+<td>خیر (فقط داده تجمعی)</td>
+<td>نیمه‌خودکار</td>
+<td>human-in-loop</td>
+<td>پاسخ سریع، داده گسترده</td>
+<td>ریسک تبعیض احتمالی، تنش قانونی</td>
+</tr>
+<tr>
+<td><strong>PROS (Lufthansa, airBaltic)</strong></td>
+<td>WTP &amp; Request‑Specific Pricing</td>
+<td>خیر</td>
+<td>نیمه‌خودکار</td>
+<td>تنظیم‌های قیمت‌گذاری قابل کنترل</td>
+<td>بهبود درآمد ancillary، مشتری- محور</td>
+<td>پیاده‌سازی پیچیده در کورپ</td>
+</tr>
+<tr>
+<td><strong>RL-based dynamic pricing</strong></td>
+<td>یادگیری تقویتی</td>
+<td>گاهی براساس سطوح گروهی</td>
+<td>خودران</td>
+<td>شرط fairness قابل تعریف</td>
+<td>بهینه‌سازی بلندمدت، عدالت</td>
+<td>نیاز به داده‌ زیاد، تست سخت</td>
+</tr>
+<tr>
+<td><strong>سیستم yield management کلاسیک</strong></td>
+<td>قواعد ثابت + forecast</td>
+<td>خیر</td>
+<td>نیمه‌خودکار</td>
+<td>تحلیل‌گر نهایی تصمیم‌ می‌گیرد</td>
+<td>ساده، قابل فهم</td>
+<td>انعطاف کمتر، تأخیر در تنظیم قیمت</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>تحلیل راهبردی</h3>
+
+<ul>
+<li><strong>Fetcherr</strong> ترکیبی از دقت بالا و سرعت با دخالت انسانی محتاطانه است؛ مناسب شرکت‌هایی که هنوز نمی‌خواهند کنترل کامل را به AI بسپارند، ولی می‌خواهند سرعت تصمیم‌گیری را افزایش دهند.</li>
+
+<li><strong>PROS</strong> با تمرکز بر ancillaries و پیشنهادات درخواست‌محور، گزینه مناسبی برای بهینه‌سازی و درآمد جانبی (مثل انتخاب صندلی، بسته‌های خدمات) است که دقت قابل قبول و احترام به انصاف را حفظ می‌کند.</li>
+
+<li><strong>RL-based مدل‌ها</strong> در محیط‌هایی پراکنده برای فرصت‌های بلندمدت مناسب‌اند؛ این مدل‌ها به‌ویژه اگر fairness به‌صورت بخشی از تابع هدف لحاظ شود جذاب‌اند.</li>
+
+<li>ییلد منیجمنت کلاسیک اگرچه مربوط به گذشته است، اما به‌عنوان ریشه هر استراتژی پیشرفته مهم است و می‌تواند پایه مدلی جدید با AI باشد.</li>
+</ul>
+<hr>
+<h3>توصیه‌های اجرایی قابل‌توجه</h3>
+
+<ol>
+<li><strong>انتخاب مرحله‌ای</strong>: برای شروع، پیشنهاد قیمت به‌صورت انسانی کنترل‌شده توسط مدل Fetcherr یا PROS ارائه شود تا شفافیت و تحمل خطر کنترل شود.</li>
+
+<li><strong>استفاده از RL همراه مقررات fairness</strong> اگر هدف بلندمدت افزایش درآمد با تضمین عدالت باشد، خصوصاً در محیطی با تنوع گروهی یا اجتماعی بالاتر.</li>
+
+<li><strong>ترکیب چند مدل</strong>: به‌عنوان مثال، Fetcherr برای تصمیم‌گیری قیمت اصلی و PROS برای پیشنهاد ancillary در کنار سیستم RL برای کنترل گروهی قیمت‌ها.</li>
+
+<li><strong>ایجاد نظارت قانونی و شفافیت</strong>: انتشار چارچوب استفاده از AI، محدود کردن تغییرات قیمت، و گزارش‌گیری منظم برای جلوگیری از تبعیض و از دست رفتن اعتماد مصرف‌کننده.</li>
+</ol>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<ul>
+<li>فناوری‌های AI داخلی در قیمت‌گذاری هوشمند، شامل Fetcherr، PROS و RL-based مدل‌ها هستند که همگی به سمت افزایش درآمد و کاهش مداخله انسانی حرکت می‌کنند.</li>
+
+<li>هر گزینه، تعادلی میان سرعت، دقت و کنترل انسانی برقرار می‌کند.</li>
+
+<li>برای شرکتی که تمرکز بر رشد درآمد و حفظ اعتماد مشتری دارد، استفاده از ترکیب Fetcherr (برای قیمت‌گذاری پویا) و PROS (برای خدمات پس از فروش و ancillaries)، در کنار چارچوب نظارتی مناسب، یک ترکیب قوی به‌شمار می‌آید.</li>
+</ul>
+
+<h3><strong>ترجمه مقاله: دلتا به جنجال قیمت‌گذاری هوش مصنوعی پاسخ می‌دهد</strong></h3>
+
+<p><strong>عنوان</strong>: دلتا به جنجال قیمت‌گذاری هوش مصنوعی پاسخ می‌دهد</p>
+
+<p><strong>متن اصلی</strong>:<br>دلتا از هوش مصنوعی برای تولید قیمت‌گذاری پویا در زمان واقعی استفاده می‌کند. (اعتبار عکس: چاد اسلتری/دلتا)</p>
+
+<p>دلتا در برابر اتهامات استفاده از هوش مصنوعی برای قیمت‌گذاری تبعیض‌آمیز دفاع می‌کند.</p>
+
+<p>پیتر کارتر، مدیر ارشد امور خارجی دلتا، در نامه‌ای در تاریخ ۳۱ جولای به سؤالات مفصل مطرح‌شده توسط سناتورهای دموکرات مارک وارنر از ویرجینیا، ریچارد بلومنتال از کنتیکت و روبن گایگو از آریزونا پاسخ داد.</p>
+
+<p>کارتر نوشت: «هیچ محصول کرایه‌ای وجود ندارد که دلتا تاکنون استفاده کرده باشد، در حال آزمایش باشد یا قصد استفاده از آن را داشته باشد که مشتریان را با قیمت‌های فردی بر اساس داده‌های شخصی هدف قرار دهد.»</p>
+
+<p>این جنجال از همکاری دلتا با شرکت فچر (Fetcherr) ناشی می‌شود که از هوش مصنوعی برای تولید قیمت‌گذاری پویا در زمان واقعی استفاده می‌کند. در تماس درآمد سه‌ماهه جولای، گلن هاونستین، رئیس دلتا، گفت که کرایه‌های پشتیبانی‌شده توسط فچر ۳٪ از شبکه داخلی دلتا را تشکیل می‌دهند و هدف این شرکت افزایش این مقدار به ۲۰٪ تا پایان سال است.</p>
+
+<p>در روز سرمایه‌گذار دلتا در نوامبر گذشته، هاونستین درباره فچر به تفصیل صحبت کرد و آن را «بازطراحی کامل نحوه قیمت‌گذاری و نحوه قیمت‌گذاری ما در آینده» نامید. او توضیح داد که شرکت‌های هواپیمایی به‌طور سنتی نقاط قیمتی را تعیین می‌کنند، سپس از مدیریت درآمد برای کنترل دسترسی به موجودی این نقاط قیمتی استفاده می‌کنند. اما با گذشت زمان، این عملکردها در یک فرآیند واحد مدیریت پیشنهاد ادغام خواهند شد.</p>
+
+<p>او افزود که شرکت هواپیمایی «قیمتی خواهد داشت که برای آن پرواز، در آن زمان، برای شما به‌صورت فردی در دسترس است.» هاونستین در آن زمان گفت که آزمایش‌های اولیه نتایج «بسیار مطلوب» درآمدی نسبت به قیمت‌گذاری سنتی نشان داده‌اند.</p>
+
+<p>اکنون برنامه دلتا برای تسریع سریع استفاده از قیمت‌گذاری با کمک هوش مصنوعی، همراه با اشاره هاونستین به قیمت‌گذاری فردی، واکنش‌هایی را برانگیخته است.</p>
+
+<p>در تماس درآمد شرکت هواپیمایی امریکن در ۲۴ جولای، رابرت آیزوم، مدیرعامل، گفت که امریکن از هوش مصنوعی فقط برای اموری استفاده خواهد کرد که به مسافران کمک می‌کند، مانند عملیات، نمایش محصول و کارایی کارکنان. او گفت: «این درباره فریب و گول زدن نیست. کسانی که درباره استفاده از هوش مصنوعی به این شکل صحبت می‌کنند، به نظر من مناسب نیست. و قطعاً از نظر امریکن، این چیزی نیست که ما انجام دهیم.»</p>
+
+<p>در همین حال، در نامه ۲۱ جولای، وارنر، بلومنتال و گایگو از دلتا خواستند توضیح دهد که از چه داده‌هایی برای تعیین قیمت‌ها استفاده می‌کند. آنها نوشتند: «روش‌های قیمت‌گذاری فردی فعلی و برنامه‌ریزی‌شده دلتا نه‌تنها نگرانی‌های حریم خصوصی داده‌ها را ایجاد می‌کند، بلکه احتمالاً به معنای افزایش کرایه‌ها تا نقطه تحمل شخصی هر مصرف‌کننده است، در زمانی که خانواده‌های آمریکایی قبلاً با افزایش هزینه‌ها دست‌وپنجه نرم می‌کنند.»</p>
+
+<p>کارتر در پاسخ گفت که دلتا هیچ تحملی برای قیمت‌گذاری تبعیض‌آمیز ندارد. موتور قیمت‌گذاری هوش مصنوعی دلتا از داده‌های تجمیعی استفاده می‌کند، از جمله داده‌های خرید و تقاضا برای مسیرها و پروازهای خاص. این ابزار همچنین می‌تواند به تحلیلگران داده دلتا کمک کند تا با شرایط جدید بازار سازگار شوند و هزاران متغیر را به‌طور همزمان در نظر بگیرند.</p>
+
+<p>کارتر افزود که ابزار قیمت‌گذاری، تنظیمات قیمتی را هم به سمت بالا و هم به سمت پایین پیشنهاد می‌دهد، «که هم به نفع مشتریان ما و هم به نفع کسب‌وکار ما است.»</p>
+
+<p>با این حال، گایگو راضی نشده است. در بیانیه‌ای که در ۱ آگوست منتشر شد، سناتور آریزونا گفت که دلتا به سرمایه‌گذاران یک چیز می‌گوید و به عموم چیز دیگری. او خواستار توضیح بیشتر شد که آیا هاونستین در روز سرمایه‌گذار اشتباه صحبت کرده است.</p>
+<hr>
+<h3><strong>خلاصه نکات مهم</strong>:</h3>
+
+<ul>
+<li><strong>دفاع دلتا</strong>: دلتا اتهامات استفاده از هوش مصنوعی برای قیمت‌گذاری تبعیض‌آمیز را رد کرد و اعلام کرد که از داده‌های شخصی برای قیمت‌گذاری فردی استفاده نمی‌کند.</li>
+
+<li><strong>همکاری با فچر</strong>: دلتا با شرکت فچر برای قیمت‌گذاری پویا در زمان واقعی همکاری می‌کند. این کرایه‌ها ۳٪ از شبکه داخلی را تشکیل می‌دهند و هدف، افزایش به ۲۰٪ تا پایان سال است.</li>
+
+<li><strong>اظهارات هاونستین</strong>: رئیس دلتا قیمت‌گذاری فردی را در روز سرمایه‌گذار مطرح کرد که به جنجال منجر شد، اما دلتا تأکید دارد که از داده‌های تجمیعی استفاده می‌کند.</li>
+
+<li><strong>نگرانی‌های سناتورها</strong>: سناتورهای دموکرات نگران حریم خصوصی داده‌ها و افزایش هزینه‌ها برای مصرف‌کنندگان هستند.</li>
+
+<li><strong>پاسخ امریکن</strong>: مدیرعامل امریکن ایرلاینز استفاده از هوش مصنوعی برای فریب را رد کرد و گفت که از آن فقط برای بهبود خدمات استفاده می‌کند.</li>
+
+<li><strong>ادعای دلتا</strong>: ابزار هوش مصنوعی دلتا با استفاده از داده‌های تقاضا و مسیر، تنظیمات قیمتی را به نفع مشتریان و شرکت پیشنهاد می‌دهد.</li>
+
+<li><strong>انتقاد گایگو</strong>: سناتور گایگو خواستار شفاف‌سازی درباره تناقض اظهارات دلتا به سرمایه‌گذاران و عموم شد.</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-06T14:48:10.000Z","children":"August 6, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["10"," ","min read"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"تحقیق جنجالی درباره استفاده از AI برای تعیین قیمت بلیط هواپیما"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"قانونگذارانی مانند Greg Casar و Rashida Tlaib در آمریکا لایحه‌ای معرفی کرده‌اند که استفاده از AI برای تعیین قیمت یا دستمزدهای شخصی‌سازی‌شده را ممنوع کند. همچنین وزیر حمل‌ونقل آمریکا تاکید کرده برای بررسی استفاده از AI در قیمت‌گذاری بلیط‌ها تحقیقاتی را آغاز کرده است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2e:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2f:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","airlines",{"children":["$","bdi",null,{"children":["#","Airlines"]}]}],["$","span","delta-air-lines",{"children":["$","bdi",null,{"children":["#","Delta Air Lines"]}]}],["$","span","fetcherr",{"children":["$","bdi",null,{"children":["#","Fetcherr"]}]}],["$","span","pros",{"children":["$","bdi",null,{"children":["#","PROS"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-12836",{"href":"/en/news/بوم-هوش-مصنوعی-در-مرحله-اولیه-حباب-است","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-11T08:29:06.000Z","children":"January 11, 2026"}],["$","h3",null,{"children":"بوم هوش مصنوعی در مرحله اولیه حباب است"}],["$","p",null,{"children":"سرمایه‌گذاری AI را محتاط‌تر می‌کند، ممکن است ۲۰٪ اصلاح سهام AI رخ دهد."}]]}],["$","$L3","legacy-12829",{"href":"/en/news/رشد-سهام-رهبر-چیپهای-ai-محاسباتی-چین","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-11T08:23:25.000Z","children":"January 11, 2026"}],["$","h3",null,{"children":"رشد سهام رهبر چیپ‌های AI محاسباتی چین"}],["$","p",null,{"children":"بازار چیپ AI را داغ می‌کند، ممکن است ۲۰٪ سرمایه‌گذاری در چیپ‌های محلی افزایش یابد."}]]}],["$","$L3","legacy-12823",{"href":"/en/news/ai-هنوز-در-وظایف-انسانی-ساده-ضعیف-است","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-11T08:16:23.000Z","children":"January 11, 2026"}],["$","h3",null,{"children":"AI هنوز در وظایف انسانی ساده ضعیف است"}],["$","p",null,{"children":"نوآوری AI را محتاط‌تر می‌کند، ممکن است ۲۵٪ تمرکز روی ایمنی افزایش یابد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/openai-دو-مدل-چتبات-را-بهصورت-رایگان-منتش","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"OpenAI دو مدل چت‌بات را به‌صورت رایگان منتشر کرد"}]]}],["$","$L3",null,{"href":"/en/news/project-ire-مایکروسافت-برای-تشخیص-بدافزار-بدون","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"Project Ire مایکروسافت برای تشخیص بدافزار بدون دخالت انسان"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"تحقیق جنجالی درباره استفاده از AI برای تعیین قیمت بلیط هواپیما | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"قانونگذارانی مانند Greg Casar و Rashida Tlaib در آمریکا لایحه‌ای معرفی کرده‌اند که استفاده از AI برای تعیین قیمت یا دستمزدهای شخصی‌سازی‌شده را ممنوع کند. همچنین وزیر حمل‌ونقل آمریکا تاکید کرده برای بررسی استفاده از AI در قیمت‌گذاری بلیط‌ها تحقیقاتی را آغاز کرده است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%AD%D9%82%DB%8C%D9%82-%D8%AC%D9%86%D8%AC%D8%A7%D9%84%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-ai-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D8%AD%D9%82%DB%8C%D9%82-%D8%AC%D9%86%D8%AC%D8%A7%D9%84%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-ai-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%AD%D9%82%DB%8C%D9%82-%D8%AC%D9%86%D8%AC%D8%A7%D9%84%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-ai-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%AD%D9%82%DB%8C%D9%82-%D8%AC%D9%86%D8%AC%D8%A7%D9%84%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-ai-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA/"}],["$","meta","16",{"property":"og:title","content":"تحقیق جنجالی درباره استفاده از AI برای تعیین قیمت بلیط هواپیما"}],["$","meta","17",{"property":"og:description","content":"قانونگذارانی مانند Greg Casar و Rashida Tlaib در آمریکا لایحه‌ای معرفی کرده‌اند که استفاده از AI برای تعیین قیمت یا دستمزدهای شخصی‌سازی‌شده را ممنوع کند. همچنین وزیر حمل‌ونقل آمریکا تاکید کرده برای بررسی استفاده از AI در قیمت‌گذاری بلیط‌ها تحقیقاتی را آغاز کرده است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%AA%D8%AD%D9%82%DB%8C%D9%82-%D8%AC%D9%86%D8%AC%D8%A7%D9%84%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-ai-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}]}],"$L2d"]}]
+f:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+15:true
+30:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1c:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1d:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1e:["$","meta","24",{"property":"og:image:alt","content":"تحقیق جنجالی درباره استفاده از AI برای تعیین قیمت بلیط هواپیما"}]
+1f:["$","meta","25",{"property":"og:type","content":"article"}]
+20:["$","meta","26",{"property":"article:published_time","content":"2025-08-06T14:48:10.000Z"}]
+21:["$","meta","27",{"property":"article:modified_time","content":"2025-08-06T14:56:39.000Z"}]
+22:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+23:["$","meta","29",{"name":"twitter:title","content":"تحقیق جنجالی درباره استفاده از AI برای تعیین قیمت بلیط هواپیما"}]
+24:["$","meta","30",{"name":"twitter:description","content":"قانونگذارانی مانند Greg Casar و Rashida Tlaib در آمریکا لایحه‌ای معرفی کرده‌اند که استفاده از AI برای تعیین قیمت یا دستمزدهای شخصی‌سازی‌شده را ممنوع کند. همچنین وزیر حمل‌ونقل آمریکا تاکید کرده برای بررسی استفاده از AI در قیمت‌گذاری بلیط‌ها تحقیقاتی را آغاز کرده است."}]
+25:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+26:["$","meta","32",{"name":"twitter:image:alt","content":"تحقیق جنجالی درباره استفاده از AI برای تعیین قیمت بلیط هواپیما"}]
+27:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+28:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+29:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2a:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2b:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2c:["$","$L30","38",{}]
+2d:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

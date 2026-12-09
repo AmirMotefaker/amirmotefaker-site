@@ -1,0 +1,147 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6f3,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/چین-کنترل-واردات-چیپهای-ai-انویدیا-را-ت#article","headline":"چین کنترل واردات چیپ‌های AI انویدیا را تشدید می‌کند","description":"سخت‌تر شدن کنترل واردات تراشه‌های NVIDIA توسط دولت چین نشان می‌دهد که پکن در حال تغییر موضع از مصرف‌کننده به کنترل‌کننده فناوری حیاتی در زنجیره جهانی AI است.","inLanguage":"en-US","datePublished":"2025-10-10T16:58:29.000Z","dateModified":"2025-10-10T16:59:57.000Z","articleSection":"تراشه","keywords":"AI, Birentech, Cambricon, H100, H800, Huawei, Nvidia, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/چین-کنترل-واردات-چیپهای-ai-انویدیا-را-ت"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/چین-کنترل-واردات-چیپهای-ai-انویدیا-را-ت#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"تراشه","item":"https://amirmotefaker.ir/en/news/چین-کنترل-واردات-چیپهای-ai-انویدیا-را-ت"}]}]}4:T26b4,<p>گزارش شده است که چین مرزهای خود را برای واردات <a href="https://www.reuters.com/world/china/china-steps-up-customs-crackdown-nvidia-ai-chips-ft-reports-2025-10-10/" target="_blank">تراشه‌های AI انویدیا</a> سخت‌تر کرده و نظارت بیشتری در بنادر کلیدی انجام می‌دهد.</p>
+
+<p><strong>تحلیل:</strong></p>
+
+<ul>
+<li>این اقدام می‌تواند تأثیر جدی بر زنجیره تأمین سخت‌افزار AI بگذارد، به‌ویژه برای شرکت‌های چینی یا آسیایی که به تراشه‌های خارجی وابسته‌اند.</li>
+
+<li>اما سیاست چین احتمالاً هدف دوگانه دارد: هم تشویق تولید داخل و هم کنترل فناوری حساس.</li>
+
+<li>شرکت‌های خارجی و واردکننده باید به دنبال راهکارهای جایگزین یا تولید داخلی باشند تا ریسک قیمت و تأخیر وارداتی کاهش یابد.</li>
+</ul>
+
+<p>این خبر از <strong>Reuters</strong> یکی از مهم‌ترین تحولات در جنگ تکنولوژیک میان ایالات متحده و چین را بازتاب می‌دهد — این بار نه از سمت واشنگتن، بلکه از سمت پکن.<br>سخت‌تر شدن کنترل واردات تراشه‌های <strong>NVIDIA</strong> توسط دولت چین نشان می‌دهد که پکن در حال <strong>تغییر موضع از مصرف‌کننده به کنترل‌کننده فناوری حیاتی</strong> در زنجیره جهانی AI است.</p>
+<hr>
+<h3>🔹 ۱. تغییر استراتژی چین از “خریدار” به “حاکم زنجیره تأمین”</h3>
+
+<p>تا امروز، چین یکی از بزرگ‌ترین واردکنندگان تراشه‌های AI جهان بود؛ به‌ویژه مدل‌های <strong>A100، H100 و H800</strong> که در سرورهای آموزشی مدل‌های بزرگ استفاده می‌شوند.<br>اما با افزایش محدودیت‌های صادراتی آمریکا، حالا پکن می‌خواهد <strong>واردات را خودش تنظیم کند</strong> — تا نظارت کامل‌تری بر ورود، توزیع و استفاده از تراشه‌ها داشته باشد.</p>
+
+<p>هدف اصلی:</p>
+
+<ul>
+<li>جلوگیری از <strong>نشت فناوری حساس</strong> به شرکت‌های غیرمجاز.</li>
+
+<li>اولویت دادن به پروژه‌های استراتژیک داخلی (مثل بایدو، علی‌بابا و SenseTime).</li>
+
+<li>و ایجاد فشار متقابل بر انویدیا و شرکت‌های غربی.</li>
+</ul>
+<hr>
+<h3>🔹 ۲. تأثیر مستقیم بر زنجیره تأمین AI در آسیا</h3>
+
+<p>این اقدام می‌تواند باعث <strong>افزایش قیمت و تأخیر در تحویل تراشه‌های AI</strong> در بازارهای هنگ‌کنگ، تایوان، کره‌جنوبی و حتی خاورمیانه شود.<br>بسیاری از استارتاپ‌ها و مراکز داده در منطقه از مسیر چین تراشه وارد می‌کنند یا از شبکه توزیع آن بهره می‌برند.<br>با سخت‌تر شدن کنترل‌ها:</p>
+
+<ul>
+<li>زمان ترخیص و واردات افزایش می‌یابد،</li>
+
+<li>عرضه محدودتر می‌شود،</li>
+
+<li>و قیمت تراشه‌ها در بازار خاکستری به‌شدت بالا می‌رود.</li>
+</ul>
+<hr>
+<h3>🔹 ۳. بُعد سیاسی و امنیتی تصمیم</h3>
+
+<p>چین با این تصمیم پیام روشنی به غرب داده است:</p>
+
+<blockquote>
+<p>«فناوری نیمه‌هادی فقط ابزار اقتصادی نیست؛ دارایی استراتژیک ملی است.»<br>در واقع پکن می‌خواهد نشان دهد که اگر آمریکا با تحریم فناوری فشار می‌آورد، چین هم می‌تواند <strong>از ابزار کنترل داخلی</strong> استفاده کند تا جریان تراشه‌ها را به‌صورت انتخابی هدایت کند.<br>این اقدام احتمالاً در واکنش به سیاست‌های اخیر واشنگتن درباره محدودسازی صادرات GPUهای خاص به چین انجام شده است.</p>
+</blockquote>
+<hr>
+<h3>🔹 ۴. فرصت برای تولیدکنندگان داخلی چین</h3>
+
+<p>سخت‌تر شدن واردات، عملاً به‌معنای <strong>فرصت طلایی برای شرکت‌های چینی سازنده تراشه</strong> مانند:</p>
+
+<ul>
+<li><strong>Huawei (Ascend series)</strong></li>
+
+<li><strong>Birentech (BR series)</strong></li>
+
+<li><strong>Cambricon</strong></li>
+
+<li><strong>Moore Threads</strong><br>است.<br>این شرکت‌ها احتمالاً با حمایت مالی دولت، پروژه‌های تولید تراشه‌های سازگار با مدل‌های بزرگ زبانی و پردازش تصویری را تسریع خواهند کرد.</li>
+</ul>
+
+<p>اما چالش بزرگ آن‌ها هنوز پابرجاست:<br><strong>کیفیت و بازده تولید تراشه‌های داخلی هنوز با GPUهای Nvidia فاصله قابل‌توجهی دارد.</strong></p>
+<hr>
+<h3>🔹 ۵. پیامد برای انویدیا و بازار جهانی</h3>
+
+<p>NVIDIA پیش‌تر نسخه‌های محدودشده‌ای از GPUهای خود (مثل H20 و L20) را برای بازار چین طراحی کرده بود، اما حالا حتی این محصولات نیز با تأخیر در ترخیص یا ارزیابی مواجه خواهند شد.<br>نتیجه؟</p>
+
+<ul>
+<li>کاهش درآمد انویدیا از بازار چین (که حدود ۲۰٪ فروش جهانی آن است).</li>
+
+<li>و احتمال افزایش تمرکز شرکت بر بازارهای جایگزین مثل خاورمیانه و هند.</li>
+</ul>
+<hr>
+<h3>🔹 جمع‌بندی تحلیلی</h3>
+
+<p>سخت‌گیری جدید چین در واردات تراشه‌های AI انویدیا یک <strong>حرکت دفاعی-تهاجمی هوشمندانه</strong> است:</p>
+
+<ul>
+<li>از یک‌سو وابستگی داخلی را کاهش می‌دهد،</li>
+
+<li>و از سوی دیگر فشار سیاسی متقابل به زنجیره جهانی تراشه وارد می‌کند.</li>
+</ul>
+
+<p>اما نتیجه نهایی بستگی دارد به اینکه آیا چین واقعاً می‌تواند <strong>در تولید GPUهای قدرتمند بومی به خودکفایی برسد یا خیر</strong>.<br>در کوتاه‌مدت، این سیاست احتمالاً منجر به افزایش هزینه و کندی پروژه‌های AI در آسیا می‌شود،<br>اما در بلندمدت، می‌تواند <strong>آغازگر عصر جدیدی از استقلال فناورانه چین در هوش مصنوعی</strong> باشد.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تراشه"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-10T16:58:29.000Z","children":"October 10, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["4"," ","min read"]}],[["$","span","تراشه",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تراشه"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"چین کنترل واردات چیپ‌های AI انویدیا را تشدید می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"سخت‌تر شدن کنترل واردات تراشه‌های NVIDIA توسط دولت چین نشان می‌دهد که پکن در حال تغییر موضع از مصرف‌کننده به کنترل‌کننده فناوری حیاتی در زنجیره جهانی AI است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","birentech",{"children":["$","bdi",null,{"children":["#","Birentech"]}]}],["$","span","cambricon",{"children":["$","bdi",null,{"children":["#","Cambricon"]}]}],["$","span","h100",{"children":["$","bdi",null,{"children":["#","H100"]}]}],["$","span","h800",{"children":["$","bdi",null,{"children":["#","H800"]}]}],["$","span","huawei",{"children":["$","bdi",null,{"children":["#","Huawei"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-9636",{"href":"/en/news/چین-واردات-gpuهای-انویدیا-را-سختتر-می","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-16T09:30:38.000Z","children":"October 16, 2025"}],["$","h3",null,{"children":"چین واردات GPUهای انویدیا را سخت‌تر می‌کند"}],["$","p",null,{"children":"چین در بنادر کلیدی کنترل واردات تراشه‌های AI انویدیا را تشدید کرده است، به‌ویژه مدل‌هایی مانند H20 و RTX Pro 6000D."}]]}],["$","$L3","legacy-10442",{"href":"/en/news/مدیرعامل-nvidia-درباره-رقابت-هوش-مصنوعی-چی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-06T08:52:50.000Z","children":"November 6, 2025"}],["$","h3",null,{"children":"مدیرعامل NVIDIA درباره رقابت هوش مصنوعی: «چین برنده خواهد شد»"}],["$","p",null,{"children":"وی اشاره کرده است که اختلاف بین آمریکا و چین دیگر در سطح ثانیه نیست، بلکه به “نانوثانیه” رسیده است."}]]}],["$","$L3","legacy-12164",{"href":"/en/news/آیا-nvidia-هوش-مصنوعی-نظامی-چین-را-تقویت-می","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-21T10:40:43.000Z","children":"December 21, 2025"}],["$","h3",null,{"children":"آیا Nvidia هوش مصنوعی نظامی چین را تقویت می‌کند؟"}],["$","p",null,{"children":"تنش‌های AI جهانی را افزایش می‌دهد، ممکن است ۲۰٪ سیاست‌های صادراتی را تغییر دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/تأمین-سرمایه-سنگین-برای-reflection-ai-توسط-انویدی","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"تأمین سرمایه سنگین برای Reflection AI توسط انویدیا"}]]}],["$","$L3",null,{"href":"/en/news/نظارت-مالی-جهانی-بر-ai-تقویت-میشود","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"نظارت مالی جهانی بر AI تقویت می‌شود"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"چین کنترل واردات چیپ‌های AI انویدیا را تشدید می‌کند | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"سخت‌تر شدن کنترل واردات تراشه‌های NVIDIA توسط دولت چین نشان می‌دهد که پکن در حال تغییر موضع از مصرف‌کننده به کنترل‌کننده فناوری حیاتی در زنجیره جهانی AI است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%DA%86%DB%8C%D9%86-%DA%A9%D9%86%D8%AA%D8%B1%D9%84-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%DA%86%DB%8C%D9%BE%D9%87%D8%A7%DB%8C-ai-%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%D8%B1%D8%A7-%D8%AA/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%DA%86%DB%8C%D9%86-%DA%A9%D9%86%D8%AA%D8%B1%D9%84-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%DA%86%DB%8C%D9%BE%D9%87%D8%A7%DB%8C-ai-%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%D8%B1%D8%A7-%D8%AA/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%DA%86%DB%8C%D9%86-%DA%A9%D9%86%D8%AA%D8%B1%D9%84-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%DA%86%DB%8C%D9%BE%D9%87%D8%A7%DB%8C-ai-%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%D8%B1%D8%A7-%D8%AA/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%DA%86%DB%8C%D9%86-%DA%A9%D9%86%D8%AA%D8%B1%D9%84-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%DA%86%DB%8C%D9%BE%D9%87%D8%A7%DB%8C-ai-%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%D8%B1%D8%A7-%D8%AA/"}],["$","meta","16",{"property":"og:title","content":"چین کنترل واردات چیپ‌های AI انویدیا را تشدید می‌کند"}],["$","meta","17",{"property":"og:description","content":"سخت‌تر شدن کنترل واردات تراشه‌های NVIDIA توسط دولت چین نشان می‌دهد که پکن در حال تغییر موضع از مصرف‌کننده به کنترل‌کننده فناوری حیاتی در زنجیره جهانی AI است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%DA%86%DB%8C%D9%86-%DA%A9%D9%86%D8%AA%D8%B1%D9%84-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-%DA%86%DB%8C%D9%BE%D9%87%D8%A7%DB%8C-ai-%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%D8%B1%D8%A7-%D8%AA/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"چین کنترل واردات چیپ‌های AI انویدیا را تشدید می‌کند"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-10-10T16:58:29.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-10-10T16:59:57.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"چین کنترل واردات چیپ‌های AI انویدیا را تشدید می‌کند"}]
+20:["$","meta","30",{"name":"twitter:description","content":"سخت‌تر شدن کنترل واردات تراشه‌های NVIDIA توسط دولت چین نشان می‌دهد که پکن در حال تغییر موضع از مصرف‌کننده به کنترل‌کننده فناوری حیاتی در زنجیره جهانی AI است."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"چین کنترل واردات چیپ‌های AI انویدیا را تشدید می‌کند"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

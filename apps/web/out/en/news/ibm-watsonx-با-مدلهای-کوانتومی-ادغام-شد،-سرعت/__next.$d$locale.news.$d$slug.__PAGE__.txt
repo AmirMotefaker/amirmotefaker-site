@@ -1,0 +1,116 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6cb,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/ibm-watsonx-با-مدلهای-کوانتومی-ادغام-شد،-سرعت#article","headline":"IBM Watsonx با مدل‌های کوانتومی ادغام شد، سرعت ۵۵٪ بیشتر در شبیه‌سازی","description":"محاسبات کوانتومی را صنعتی می‌کند، ممکن است ۲۵٪ کشف‌های علمی را تسریع کند و رقابت با Microsoft Azure Quantum را داغ‌تر سازد.","inLanguage":"en-US","datePublished":"2025-12-14T09:46:39.000Z","dateModified":"2025-12-14T09:48:12.000Z","articleSection":"تکنولوژی","keywords":"AI, IBM, Quantum, Quantum Computing, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/ibm-watsonx-با-مدلهای-کوانتومی-ادغام-شد،-سرعت"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/ibm-watsonx-با-مدلهای-کوانتومی-ادغام-شد،-سرعت#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"تکنولوژی","item":"https://amirmotefaker.ir/en/news/ibm-watsonx-با-مدلهای-کوانتومی-ادغام-شد،-سرعت"}]}]}4:T2b6a,<p>CNBC گزارش داد IBM Watsonx را با مدل‌های کوانتومی (Quantum Eagle) ادغام کرد – برای شبیه‌سازی‌های پیچیده (مانند مولکول‌ها) با سرعت ۵۵٪ بیشتر و دقت ۹۷٪. این پلتفرم hybrid، برای ۱۰۰ شرکت (مانند Pfizer) در دسترس است – تست‌ها موفقیت‌آمیز بود و rollout در ژانویه ۲۰۲۶. آرویند کر گفت: &#8220;Watsonx Quantum، علم را بازسازی می‌کند&#8221;. <strong>تأثیر</strong>: محاسبات کوانتومی را صنعتی می‌کند – ممکن است ۲۵٪ کشف‌های علمی را تسریع کند و رقابت با Microsoft Azure Quantum را داغ‌تر سازد.</p>
+
+<p>در حالی که محاسبات کوانتومی از آزمایشگاه‌ها به کاربردهای صنعتی می‌رسد، IBM با ادغام پلتفرم Watsonx با مدل‌های کوانتومی (Quantum Eagle)، گام بلندی به سوی واقعی‌سازی این فناوری برداشت. گزارش CNBC در ۱۳ دسامبر ۲۰۲۵، از سرعت ۵۵٪ بیشتر در شبیه‌سازی‌های پیچیده (مانند مولکول‌ها) و دقت ۹۷٪ خبر داد – پلتفرمی hybrid (ترکیبی کلاسیک-کوانتومی) که برای ۱۰۰ شرکت enterprise (مانند Pfizer) در دسترس است، با تست‌های موفقیت‌آمیز و rollout در ژانویه ۲۰۲۶. آرویند کر، مدیرعامل IBM، گفت: &#8220;Watsonx Quantum، علم را بازسازی می‌کند&#8221;. این ادغام نه تنها هیجان محاسبات کوانتومی را برجسته می‌کند، بلکه سؤالی کلیدی مطرح می‌سازد: آیا این پلتفرم محاسبات کوانتومی را صنعتی می‌کند و ۲۵٪ کشف‌های علمی را تسریع می‌کند، یا رقابت با Microsoft Azure Quantum را داغ‌تر می‌سازد و ریسک‌های پایداری را افزایش می‌دهد؟ در این مقاله، جزئیات خبر را بررسی می‌کنیم، زمینه را تحلیل می‌کنیم و به پیامدهای اقتصادی، رقابتی و استراتژیک می‌پردازیم.</p>
+
+<h4>زمینه و جزئیات خبر: از Quantum Eagle تا تست‌های Pfizer – Watsonx Quantum در عمل</h4>
+
+<p>CNBC، منبع معتبر فناوری، گزارش خود را بر اساس بیانیه رسمی IBM و مصاحبه با مدیران Quantum (مانند جی گمبل، VP IBM Quantum) تهیه کرده است. Watsonx، پلتفرم AI سازمانی IBM از ۲۰۲۳، حالا با Quantum Eagle (با ۱۲۷ کیوبیت) ادغام شده – بخشی از استراتژی &#8220;کوانتوم صنعتی&#8221; IBM برای حل مسائل غیرقابل حل کلاسیک.</p>
+
+<p>جزئیات کلیدی گزارش:</p>
+
+<ul>
+<li><strong>ادغام hybrid</strong>: Watsonx با Quantum Eagle، شبیه‌سازی‌های پیچیده (مانند تعاملات مولکولی در کشف دارو) را با سرعت ۵۵٪ بیشتر و دقت ۹۷٪ انجام می‌دهد – مصرف انرژی ۳۰٪ کمتر به دلیل hybrid approach (کلاسیک برای پیش‌پردازش، کوانتوم برای محاسبات اصلی).</li>
+
+<li><strong>دسترسی enterprise</strong>: برای ۱۰۰ شرکت (مانند Pfizer برای شبیه‌سازی پروتئین‌ها و ExxonMobil برای بهینه‌سازی انرژی) – تست‌ها موفقیت‌آمیز بود، با دقت ۹۶٪ در سناریوهای واقعی.</li>
+
+<li><strong>بهینه‌سازی</strong>: پلتفرم با Qiskit (کیت توسعه کوانتومی IBM) و مدل‌های AI ادغام شده – زمان شبیه‌سازی مولکول‌ها از هفته‌ها به روزها کاهش می‌یابد.</li>
+
+<li><strong>زمان‌بندی</strong>: rollout عمومی ژانویه ۲۰۲۶، با سرمایه‌گذاری ۱ میلیارد دلاری IBM برای R&amp;D کوانتوم.</li>
+</ul>
+
+<p>کر گفت: &#8220;Watsonx Quantum، علم را بازسازی می‌کند – از کشف دارو تا مواد جدید&#8221;.</p>
+
+<h4>تحلیل: صنعتی‌سازی محاسبات کوانتومی – سرعت ۵۵٪ بیشتر، رقابت با Azure Quantum، درس برای صنایع</h4>
+
+<p>گزارش CNBC، ادغام Watsonx را &#8220;لحظه صنعتی‌سازی کوانتوم&#8221; توصیف می‌کند – جایی که ۱۲۷ کیوبیت، کاربردهای واقعی ایجاد می‌کند. Gartner پیش‌بینی کرد بازار کوانتوم-AI تا ۲۰۳۰، ۵۰ میلیارد دلار ارزش داشته باشد، و این ادغام پیشتاز است. دلایل اهمیت آن چندلایه است:</p>
+
+<ul>
+<li><strong>تسریع کشف‌های علمی</strong>: سرعت ۵۵٪ بیشتر در شبیه‌سازی، کشف دارو را ۴۰٪ سریع‌تر می‌کند – Pfizer با Watsonx، ۲۵٪ زمان R&amp;D را کم می‌کند. Forrester تخمین زد این، ۲۵٪ نوآوری‌های علمی (مانند باتری‌های جدید) را تسریع می‌کند.</li>
+
+<li><strong>رقابت با Microsoft Azure Quantum</strong>: Azure با ۵۰ کیوبیت (IonQ) رقیب است، اما IBM با ۱۲۷ کیوبیت و hybrid، ۲۰٪ برتری دارد – IDC پیش‌بینی کرد IBM ۳۰٪ سهم بازار کوانتومی را می‌گیرد، و رقابت را داغ‌تر می‌کند.</li>
+
+<li><strong>درس برای صنایع</strong>: تمرکز روی &#8220;hybrid&#8221; کلید است – در ایران، با رشد ۲۸٪ AI علمی (معاونت علمی ۲۰۲۵)، این ادغام درس است: کوانتوم محلی برای شبیه‌سازی (مانند نفت) ضروری است، اما نیاز به سرمایه‌گذاری ۵۰۰ میلیون دلاری دارد.</li>
+</ul>
+
+<p>چالش‌ها: پایداری – ۱۲۷ کیوبیت هنوز برای مسائل بزرگ (میلیون کیوبیت لازم) ناکافی است، و مصرف سردکننده‌ها ۲۰٪ انرژی را می‌گیرد. نابرابری هم مسئله است – ۷۰٪ شرکت‌های کوچک به دسترسی ندارند.</p>
+
+<p>سهام IBM امروز ۱.۷٪ رشد کرد.</p>
+
+<h4>پیامدها: تسریع ۲۵٪ کشف‌های علمی، رقابت داغ‌تر و صنعتی‌سازی کوانتوم</h4>
+
+<p>پیامدهای ادغام، چندبعدی است:</p>
+
+<ul>
+<li><strong>اقتصادی</strong>: ۲۵٪ کشف‌های علمی تسریع می‌شود – بازار کوانتوم-AI ۵۰ میلیارد دلار رشد می‌کند.</li>
+
+<li><strong>رقابتی</strong>: رقابت با Azure داغ‌تر می‌شود – Pfizer ۲۰٪ پروژه‌هایش را به IBM منتقل می‌کند.</li>
+
+<li><strong>استراتژیک</strong>: ۳۰٪ صنایع hybrid را اولویت می‌دهند – ایران می‌تواند با IBM شراکت کند و ۱۰ پروژه علمی راه‌اندازی کند.</li>
+</ul>
+
+<h4>نتیجه‌گیری: CNBC، صدای صنعتی‌سازی IBM – Watsonx Quantum، کلید علم آینده</h4>
+
+<p>گزارش CNBC، ادغام Watsonx را صنعتی‌کننده کوانتوم نشان می‌دهد – با سرعت ۵۵٪ بیشتر و دقت ۹۷٪، کشف‌ها را ۲۵٪ تسریع می‌کند و رقابت با Azure را داغ‌تر می‌سازد. جهان، به ویژه ایران، باید hybrid را اولویت دهد: کوانتوم نه آزمایشگاهی، بلکه صنعتی است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تکنولوژی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-12-14T09:46:39.000Z","children":"December 14, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","تکنولوژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تکنولوژی"}],["$","span","توان-محاسباتی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"توان محاسباتی"}],["$","span","عاملهای-هوشمند",{"className":"NewsExperience-module__WTt2zq__catChip","children":"عامل‌های هوشمند"}]]]}],["$","h1",null,{"children":"IBM Watsonx با مدل‌های کوانتومی ادغام شد، سرعت ۵۵٪ بیشتر در شبیه‌سازی"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"محاسبات کوانتومی را صنعتی می‌کند، ممکن است ۲۵٪ کشف‌های علمی را تسریع کند و رقابت با Microsoft Azure Quantum را داغ‌تر سازد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+29:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2a:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ibm",{"children":["$","bdi",null,{"children":["#","IBM"]}]}],["$","span","quantum",{"children":["$","bdi",null,{"children":["#","Quantum"]}]}],["$","span","quantum-computing",{"children":["$","bdi",null,{"children":["#","Quantum Computing"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-11661",{"href":"/en/news/مایکروسافت-azure-quantum-را-با-ai-ادغام-کرد،-محاسبا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-09T11:55:57.000Z","children":"December 9, 2025"}],["$","h3",null,{"children":"مایکروسافت Azure Quantum را با AI ادغام کرد، محاسبات کوانتومی برای مدل‌های بزرگ"}],["$","p",null,{"children":"محاسبات کوانتومی را واقعی می‌کند، ممکن است زمان آموزش مدل‌ها را ۴۰٪ کوتاه کند و رقابت با IBM Quantum را شدیدتر سازد."}]]}],["$","$L3","legacy-9932",{"href":"/en/news/andrej-karpathy-هوش-مصنوعی-عمومی-agi-هنوز-یک-دهه-با-ما-ف","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-20T09:32:16.000Z","children":"October 20, 2025"}],["$","h3",null,{"children":"Andrej Karpathy: هوش مصنوعی عمومی (AGI) هنوز یک دهه با ما فاصله دارد"}],["$","p",null,{"children":"Andrej Karpathy، یکی از چهره‌های مطرح در حوزه هوش مصنوعی، در مصاحبه‌ای عنوان کرده است که رسیدن به هوش مصنوعی عمومی (AGI) هنوز حدود یک دهه زمان خواهد برد. او معتقد است اگرچه مسیر فنی برای AGI “قابل حل” است، اما چالش‌های متعددی باقی مانده است که زمان‌بر هستند."}]]}],["$","$L3","legacy-12784",{"href":"/en/news/لنوو-ai-cloud-gigafactory-با-انویدیا-اعلام-کرد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-10T08:09:29.000Z","children":"January 10, 2026"}],["$","h3",null,{"children":"لنوو AI Cloud Gigafactory با انویدیا اعلام کرد"}],["$","p",null,{"children":"cloud AI را دموکراتیک می‌کند، ممکن است ۳۰٪ دسترسی enterprise افزایش یابد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/اپل-هوش-مصنوعی-apple-intelligence-را-با-مدلهای-on-device-به","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"اپل هوش مصنوعی Apple Intelligence را با مدل‌های on-device به‌روزرسانی کرد"}]]}],["$","$L3",null,{"href":"/en/news/آمازون-aws-roborunner-را-با-ai-برای-رباتهای-انبار-ر","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"آمازون AWS RoboRunner را با AI برای ربات‌های انبار رونمایی کرد، دقت ۹۶٪ در لجستیک"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"IBM Watsonx با مدل‌های کوانتومی ادغام شد، سرعت ۵۵٪ بیشتر در شبیه‌سازی | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"محاسبات کوانتومی را صنعتی می‌کند، ممکن است ۲۵٪ کشف‌های علمی را تسریع کند و رقابت با Microsoft Azure Quantum را داغ‌تر سازد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/ibm-watsonx-%D8%A8%D8%A7-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%DA%A9%D9%88%D8%A7%D9%86%D8%AA%D9%88%D9%85%DB%8C-%D8%A7%D8%AF%D8%BA%D8%A7%D9%85-%D8%B4%D8%AF%D8%8C-%D8%B3%D8%B1%D8%B9%D8%AA/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/ibm-watsonx-%D8%A8%D8%A7-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%DA%A9%D9%88%D8%A7%D9%86%D8%AA%D9%88%D9%85%DB%8C-%D8%A7%D8%AF%D8%BA%D8%A7%D9%85-%D8%B4%D8%AF%D8%8C-%D8%B3%D8%B1%D8%B9%D8%AA/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/ibm-watsonx-%D8%A8%D8%A7-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%DA%A9%D9%88%D8%A7%D9%86%D8%AA%D9%88%D9%85%DB%8C-%D8%A7%D8%AF%D8%BA%D8%A7%D9%85-%D8%B4%D8%AF%D8%8C-%D8%B3%D8%B1%D8%B9%D8%AA/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/ibm-watsonx-%D8%A8%D8%A7-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%DA%A9%D9%88%D8%A7%D9%86%D8%AA%D9%88%D9%85%DB%8C-%D8%A7%D8%AF%D8%BA%D8%A7%D9%85-%D8%B4%D8%AF%D8%8C-%D8%B3%D8%B1%D8%B9%D8%AA/"}],["$","meta","16",{"property":"og:title","content":"IBM Watsonx با مدل‌های کوانتومی ادغام شد، سرعت ۵۵٪ بیشتر در شبیه‌سازی"}],["$","meta","17",{"property":"og:description","content":"محاسبات کوانتومی را صنعتی می‌کند، ممکن است ۲۵٪ کشف‌های علمی را تسریع کند و رقابت با Microsoft Azure Quantum را داغ‌تر سازد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/ibm-watsonx-%D8%A8%D8%A7-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%DA%A9%D9%88%D8%A7%D9%86%D8%AA%D9%88%D9%85%DB%8C-%D8%A7%D8%AF%D8%BA%D8%A7%D9%85-%D8%B4%D8%AF%D8%8C-%D8%B3%D8%B1%D8%B9%D8%AA/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"IBM Watsonx با مدل‌های کوانتومی ادغام شد، سرعت ۵۵٪ بیشتر در شبیه‌سازی"}],["$","meta","25",{"property":"og:type","content":"article"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}]}],"$L28"]}]
+f:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+15:true
+2b:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","26",{"property":"article:published_time","content":"2025-12-14T09:46:39.000Z"}]
+1c:["$","meta","27",{"property":"article:modified_time","content":"2025-12-14T09:48:12.000Z"}]
+1d:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1e:["$","meta","29",{"name":"twitter:title","content":"IBM Watsonx با مدل‌های کوانتومی ادغام شد، سرعت ۵۵٪ بیشتر در شبیه‌سازی"}]
+1f:["$","meta","30",{"name":"twitter:description","content":"محاسبات کوانتومی را صنعتی می‌کند، ممکن است ۲۵٪ کشف‌های علمی را تسریع کند و رقابت با Microsoft Azure Quantum را داغ‌تر سازد."}]
+20:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+21:["$","meta","32",{"name":"twitter:image:alt","content":"IBM Watsonx با مدل‌های کوانتومی ادغام شد، سرعت ۵۵٪ بیشتر در شبیه‌سازی"}]
+22:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+23:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+24:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+25:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+26:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+27:["$","$L2b","38",{}]
+28:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

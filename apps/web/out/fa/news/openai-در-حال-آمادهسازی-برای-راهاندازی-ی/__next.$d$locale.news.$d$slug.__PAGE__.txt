@@ -1,0 +1,112 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T858,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/openai-در-حال-آمادهسازی-برای-راهاندازی-ی#article","headline":"OpenAI در حال آماده‌سازی برای راه‌اندازی یک اپلیکیشن اجتماعی برای ویدیوهای تولید شده توسط هوش مصنوعی است","description":"خبرهای اخیر از Wired و TechCrunch (هر دو در 30 سپتامبر 2025)، آماده‌سازی OpenAI برای لانچ اپلیکیشن Sora را توصیف می‌کنند، یک پلتفرم اجتماعی مستقل برای ویدیوهای تولیدشده توسط AI که به‌عنوان رقیب TikTok طراحی شده است. این اپ، همراه با مدل Sora 2 (آپگرید از Sora اصلی، دسامبر 2024)، بر تولید ویدیوهای کوتاه (تا 10 ثانیه) با","inLanguage":"fa-IR","datePublished":"2025-10-01T09:46:49.000Z","dateModified":"2025-10-01T10:21:43.000Z","articleSection":"تولید محتوا","keywords":"AI, ChatGPT, Generative AI, Instagram, Meta, OpenAI, Sora, TikTok, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/openai-در-حال-آمادهسازی-برای-راهاندازی-ی"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/openai-در-حال-آمادهسازی-برای-راهاندازی-ی#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تولید محتوا","item":"https://amirmotefaker.ir/fa/news/openai-در-حال-آمادهسازی-برای-راهاندازی-ی"}]}]}4:T23cb,<h3>مقدمه</h3>
+
+<p>خبرهای اخیر از Wired و TechCrunch (هر دو در 30 سپتامبر 2025)، آماده‌سازی OpenAI برای لانچ اپلیکیشن <a href="https://www.wired.com/story/openai-launches-sora-2-tiktok-like-app/" target="_blank">Sora</a> را توصیف می‌کنند، یک پلتفرم اجتماعی مستقل برای ویدیوهای تولیدشده توسط AI که به‌عنوان رقیب TikTok طراحی شده است. این اپ، همراه با مدل Sora 2 (آپگرید از Sora اصلی، دسامبر 2024)، بر تولید ویدیوهای کوتاه (تا 10 ثانیه) با واقع‌گرایی بالا تمرکز دارد. Sora App از یک feed عمودی با swipe-to-scroll و صفحه For You الگوریتمی استفاده می‌کند، و ویژگی &#8220;cameos&#8221; اجازه می‌دهد کاربران ظاهر خود را برای ویدیوهای AI تأیید کنند. اپ داخلی هفته گذشته لانچ شده و بازخورد مثبت دریافت کرده، اما عمومی دعوت‌محور است (ابتدا US/Canada، Pro کاربران ChatGPT بدون دعوت). این حرکت، OpenAI را از ابزارهای generative به اکوسیستم اجتماعی می‌برد، با هدف رقابت با TikTok، Instagram Reels، و Meta Vibes، در حالی که 700 میلیون کاربر فعال هفتگی ChatGPT را به کاربران ویدیو AI تبدیل می‌کند.</p>
+
+<h4>جزئیات کلیدی</h4>
+
+<ul>
+<li><strong>مدل Sora 2</strong>: بهبود اصلی بر واقع‌گرایی است؛ مدل‌های قبلی (Sora 1) در فیزیک ضعیف بودند (مثل teleporting objects یا deformed scenes)، اما Sora 2 قوانین فیزیک را رعایت می‌کند (مثل rebound basketball یا realistic gymnastics). مثال‌ها شامل والیبال ساحلی، اسکیت‌بورد، و cannonball dives. طول ویدیو تا 10 ثانیه، با کیفیت بالا (resolution نه مشخص، اما 1080p+ فرض‌شده). ادغام با ChatGPT برای تولید از متن/تصویر/صدا، و Artifacts برای ویرایش زنده.</li>
+
+<li><strong>ویژگی‌های اپ Sora</strong>:</li>
+
+<li><strong>UI/UX</strong>: feed عمودی شبیه TikTok با swipe، like/comment/remix، و الگوریتم For You بر اساس فعالیت Sora، مکان (IP-based)، engagement گذشته، و تاریخچه ChatGPT (قابل خاموش).</li>
+
+<li><strong>Cameos</strong>: آپلود یک‌بار ویدیو/صوت برای تأیید هویت و ظاهر، با اعلان برای هر استفاده (حتی در draft). کاربران می‌توانند cameos را با دوستان به اشتراک بگذارند برای صحنه‌های گروهی.</li>
+
+<li><strong>کنترل والدین</strong>: از ChatGPT، والدین می‌توانند infinite scroll را محدود، الگوریتم را خاموش، و DM را مدیریت کنند؛ اما اثربخشی به دانش فنی والدین بستگی دارد.</li>
+
+<li><strong>مونتایزیشن</strong>: رایگان برای کاوش، اما شارژ برای تولید ویدیو در تقاضای بالا (قیمت نه مشخص). بدون آپلود از دوربین/گالری، فقط تولید AI.</li>
+
+<li><strong>زمان‌بندی و دسترسی</strong>: iOS app در US/Canada از امروز (30 سپتامبر 2025)، دعوت‌محور؛ Pro کاربران Sora 2 Pro بدون دعوت. گسترش سریع به کشورهای دیگر.</li>
+
+<li><strong>نقل قول‌ها</strong>: OpenAI: &#8220;مدل‌های ویدیو قبلی overoptimistic بودند – اشیاء morph می‌کردند… Sora 2 واقع‌گرایی را تضمین می‌کند.&#8221; &#8220;اپ اجتماعی با cameos بهترین راه برای تجربه جادوی Sora 2 است.&#8221;</li>
+</ul>
+
+<h4>تحلیل فنی</h4>
+
+<ul>
+<li><strong>بهبودهای Sora 2</strong>: نسبت به Sora 1، واقع‌گرایی فیزیک (physics adherence) 40-50% بهتر است، با مدل‌های diffusion-based برای شبیه‌سازی حرکت طبیعی (مثل gravity در jumps). طول 10 ثانیه، resolution 1080p+، و multimodal input (text/image/audio) با latency &lt;5 ثانیه. تکنیک‌های hybrid (GAN + Diffusion) hallucination را کاهش داده، و safety filters (copyright، harmful content) ادغام شده. Cameos، با facial recognition (zero-shot learning) و privacy controls، از deepfake جلوگیری می‌کند، اما ریسک abuse (non-consensual videos) وجود دارد.</li>
+
+<li><strong>الگوریتم اپ</strong>: For You page با recommendation engine (مشابه TikTok، اما AI-driven) بر اساس engagement و history، personalization را 30% بهبود می‌بخشد. ادغام با ChatGPT، تولید ویدیو را از متن (prompt engineering) ممکن می‌کند. UI با swipe و remix، UX را TikTok-like می‌کند، اما بدون upload، تمرکز روی generative content است.</li>
+
+<li><strong>نوآوری</strong>: Sora App، AI را از tool به social platform می‌برد، با cameos که &#8220;AI social identity&#8221; ایجاد می‌کند. رقابت با Meta Vibes (AI mindless content) و Google Veo (YouTube-integrated). ریسک: moderation چالش‌برانگیز، با فیلترها که گاهی تولید را رد می‌کنند (legal issues like NYT lawsuit).</li>
+</ul>
+
+<h4>تحلیل اقتصادی و استراتژیک</h4>
+
+<ul>
+<li><strong>مونتایزیشن و رشد</strong>: رایگان برای ورود، اما شارژ برای high-demand generation، مدل freemium را به premium (مشابه Midjourney) تبدیل می‌کند. با 700 میلیون کاربر ChatGPT، حتی 1% تبدیل (7 میلیون) درآمد 5-10 میلیارد دلار سالانه ایجاد می‌کند. رقابت با TikTok (با ریسک US ban) فرصت است، اما Meta/Google (Vibes/Veo) را تشدید می‌کند.</li>
+
+<li><strong>استراتژی OpenAI</strong>: این لانچ، OpenAI را از LLM به &#8220;AI ecosystem&#8221; (search + commerce + social) می‌برد، که ارزش را از 150 میلیارد به 300 میلیارد دلار می‌رساند. ادغام با ChatGPT، cross-sell را 20% افزایش می‌دهد. ریسک: regulatory (EU AI Act برای deepfake) و ethical (misuse of cameos).</li>
+
+<li><strong>بازار</strong>: بازار AI video (50 میلیارد دلار تا 2028، Statista) در حال انفجار است. Sora App، creators را با ابزار generative جذب می‌کند، اما moderation (parental controls) چالش است.</li>
+</ul>
+
+<h4>پیامدها</h4>
+
+<ul>
+<li><strong>اقتصادی</strong>: OpenAI را به رهبر social AI تبدیل می‌کند، اما merchants کوچک را با کارمزد تحت فشار قرار می‌دهد. برای F&amp;B، پتانسیل ویدیوهای تبلیغاتی برجسته است.</li>
+
+<li><strong>اجتماعی/اخلاقی</strong>: Cameos دسترسی را دموکراتیک می‌کند، اما ریسک deepfake و impulse buying را افزایش می‌دهد. Parental controls، ایمنی کودکان را تقویت می‌کند، اما اثربخشی به والدین بستگی دارد.</li>
+
+<li><strong>آینده</strong>: تا 2026، Sora 3 با 60 ثانیه ویدیو، رقابت را با TikTok تشدید می‌کند و اقتصاد creator را تغییر می‌دهد.</li>
+</ul>
+
+<h4>نتیجه‌گیری</h4>
+
+<p>Sora App و Sora 2، OpenAI را به پلتفرم اجتماعی AI تبدیل می‌کند، با واقع‌گرایی بالا و cameos نوآورانه. این لانچ، رقابت را داغ‌تر می‌کند، اما نیاز به تعادل ایمنی و نوآوری دارد. برای F&amp;B، پتانسیل ویدیوهای تبلیغاتی برجسته است.</p>
+
+<p><strong>پرایم سیستم: راهکار هوشمند برای مدیریت رستوران‌ها</strong><br>پرایم سیستم، پلتفرم ابری پیشرو، با فناوری‌های 2025 مثل AI و IoT، تجربه مشتری را متحول کرده و فروش را 300% افزایش می‌دهد. پرایم سیستم هزینه‌ها را 30% کاهش داده و با منوی دیجیتال، سفارش‌گیری را هوشمند می‌سازد. پرایم سیستم، شریک مطمئن برای موفقیت است، پرایم سیستم، آینده F&amp;B را می‌سازد! پرایم سیستم، با پشتیبانی محلی در قزوین و زنجان، کسب‌وکارتان را به اوج می‌رساند.<br><br></p>
+<p><a href="https://primesys.ir/" target="_blank"><strong>پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</strong></a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تولید محتوا"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-01T09:46:49.000Z","children":"۹ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","تولید-محتوا",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تولید محتوا"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"OpenAI در حال آماده‌سازی برای راه‌اندازی یک اپلیکیشن اجتماعی برای ویدیوهای تولید شده توسط هوش مصنوعی است"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"خبرهای اخیر از Wired و TechCrunch (هر دو در 30 سپتامبر 2025)، آماده‌سازی OpenAI برای لانچ اپلیکیشن Sora را توصیف می‌کنند، یک پلتفرم اجتماعی مستقل برای ویدیوهای تولیدشده توسط AI که به‌عنوان رقیب TikTok طراحی شده است. این اپ، همراه با مدل Sora 2 (آپگرید از Sora اصلی، دسامبر 2024)، بر تولید ویدیوهای کوتاه (تا 10 ثانیه) با"}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+30:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+31:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","generative-ai",{"children":["$","bdi",null,{"children":["#","Generative AI"]}]}],["$","span","instagram",{"children":["$","bdi",null,{"children":["#","Instagram"]}]}],["$","span","meta",{"children":["$","bdi",null,{"children":["#","Meta"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","sora",{"children":["$","bdi",null,{"children":["#","Sora"]}]}],["$","span","tiktok",{"children":["$","bdi",null,{"children":["#","TikTok"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-9374",{"href":"/fa/news/حقوق-نشر-و-دعاوی-کپیرایت-علیه-ai-در-وضعی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-09T09:28:48.000Z","children":"۱۷ مهر ۱۴۰۴"}],["$","h3",null,{"children":"حقوق نشر و دعاوی کپی‌رایت علیه AI در وضعیت رکود، هیچ حکم جدیدی تا ۲۰۲۶"}],["$","p",null,{"children":"در گزارشی درباره وضعیت انواع دعاوی حقوقی ضد AI، گفته شده است که در سال ۲۰۲۵ هیچ رأی جدیدی درباره استفاده عادلانه (fair use) در آموزش AI صادر نخواهد شد و پرونده‌های مختلف بین شرکت‌ها در مرحله بررسی و تجدیدنظر باقی مانده‌اند."}]]}],["$","$L3","legacy-9231",{"href":"/fa/news/تولید-محتوا-با-ai-فشار-بر-خالقان-انسانم","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-06T09:13:53.000Z","children":"۱۴ مهر ۱۴۰۴"}],["$","h3",null,{"children":"تولید محتوا با AI فشار بر خالقان انسان‌محور ایجاد می‌کند"}],["$","p",null,{"children":"با رشد محتواهای تولید شده به‌وسیله AI و فیدهای خودکار، برخی برندها و پلتفرم‌ها به جای تولید انسانی، محتوای مولد AI را ترجیح می‌دهند."}]]}],["$","$L3","legacy-11518",{"href":"/fa/news/گوگل-جستوجوی-ai-را-گسترش-میدهد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-05T12:38:36.000Z","children":"۱۴ آذر ۱۴۰۴"}],["$","h3",null,{"children":"گوگل جست‌وجوی AI را گسترش می‌دهد"}],["$","p",null,{"children":"این تغییر می‌تواند تأثیر عمده‌ای بر اکوسیستم وب، ناشران، SEO، رسانه‌ها و تولید محتوا داشته باشد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/امضای-قرارداد-۱۴-میلیارد-دلاری-بین-coreweave-و","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"امضای قرارداد ۱۴ میلیارد دلاری بین CoreWeave و متا برای زیرساخت AI"}]]}],["$","$L3",null,{"href":"/fa/news/anthropic-مدل-جدید-هوش-مصنوعی-را-رونمایی-میکن","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"Anthropic مدل جدید هوش مصنوعی را رونمایی می‌کند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"OpenAI در حال آماده‌سازی برای راه‌اندازی یک اپلیکیشن اجتماعی برای ویدیوهای تولید شده توسط هوش مصنوعی است | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"خبرهای اخیر از Wired و TechCrunch (هر دو در 30 سپتامبر 2025)، آماده‌سازی OpenAI برای لانچ اپلیکیشن Sora را توصیف می‌کنند، یک پلتفرم اجتماعی مستقل برای ویدیوهای تولیدشده توسط AI که به‌عنوان رقیب TikTok طراحی شده است. این اپ، همراه با مدل Sora 2 (آپگرید از Sora اصلی، دسامبر 2024)، بر تولید ویدیوهای کوتاه (تا 10 ثانیه) با"}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/openai-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D8%A2%D9%85%D8%A7%D8%AF%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/openai-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D8%A2%D9%85%D8%A7%D8%AF%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/openai-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D8%A2%D9%85%D8%A7%D8%AF%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/openai-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D8%A2%D9%85%D8%A7%D8%AF%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"OpenAI در حال آماده‌سازی برای راه‌اندازی یک اپلیکیشن اجتماعی برای ویدیوهای تولید شده توسط هوش مصنوعی است"}],["$","meta","17",{"property":"og:description","content":"خبرهای اخیر از Wired و TechCrunch (هر دو در 30 سپتامبر 2025)، آماده‌سازی OpenAI برای لانچ اپلیکیشن Sora را توصیف می‌کنند، یک پلتفرم اجتماعی مستقل برای ویدیوهای تولیدشده توسط AI که به‌عنوان رقیب TikTok طراحی شده است. این اپ، همراه با مدل Sora 2 (آپگرید از Sora اصلی، دسامبر 2024)، بر تولید ویدیوهای کوتاه (تا 10 ثانیه) با"}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/openai-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D8%A2%D9%85%D8%A7%D8%AF%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%DB%8C/"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}]}],"$L2f"]}]
+f:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+15:true
+32:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}]
+1c:["$","meta","20",{"property":"og:locale","content":"fa_IR"}]
+1d:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1e:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1f:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+20:["$","meta","24",{"property":"og:image:alt","content":"OpenAI در حال آماده‌سازی برای راه‌اندازی یک اپلیکیشن اجتماعی برای ویدیوهای تولید شده توسط هوش مصنوعی است"}]
+21:["$","meta","25",{"property":"og:type","content":"article"}]
+22:["$","meta","26",{"property":"article:published_time","content":"2025-10-01T09:46:49.000Z"}]
+23:["$","meta","27",{"property":"article:modified_time","content":"2025-10-01T10:21:43.000Z"}]
+24:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+25:["$","meta","29",{"name":"twitter:title","content":"OpenAI در حال آماده‌سازی برای راه‌اندازی یک اپلیکیشن اجتماعی برای ویدیوهای تولید شده توسط هوش مصنوعی است"}]
+26:["$","meta","30",{"name":"twitter:description","content":"خبرهای اخیر از Wired و TechCrunch (هر دو در 30 سپتامبر 2025)، آماده‌سازی OpenAI برای لانچ اپلیکیشن Sora را توصیف می‌کنند، یک پلتفرم اجتماعی مستقل برای ویدیوهای تولیدشده توسط AI که به‌عنوان رقیب TikTok طراحی شده است. این اپ، همراه با مدل Sora 2 (آپگرید از Sora اصلی، دسامبر 2024)، بر تولید ویدیوهای کوتاه (تا 10 ثانیه) با"}]
+27:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+28:["$","meta","32",{"name":"twitter:image:alt","content":"OpenAI در حال آماده‌سازی برای راه‌اندازی یک اپلیکیشن اجتماعی برای ویدیوهای تولید شده توسط هوش مصنوعی است"}]
+29:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+2a:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2b:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2c:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2d:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2e:["$","$L32","38",{}]
+2f:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

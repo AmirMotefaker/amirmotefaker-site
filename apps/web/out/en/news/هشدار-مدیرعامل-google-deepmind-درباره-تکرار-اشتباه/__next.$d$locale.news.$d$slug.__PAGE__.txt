@@ -1,0 +1,111 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T838,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/هشدار-مدیرعامل-google-deepmind-درباره-تکرار-اشتباه#article","headline":"هشدار مدیرعامل Google DeepMind درباره تکرار اشتباهات شبکه‌های اجتماعی","description":"در اجلاس Athens Innovation Summit مدیرعامل DeepMind، Demis Hassabis، هشدار داده که شرکت‌های AI نباید به سبک شبکه‌های اجتماعی اولیه عمل کنند، یعنی «سریع حرکت کن و چیزها را بشکن». او به خطراتی نظیر حلقه‌های تقویت نظرات افراطی، مدیریت توجه کاربران به صورت مخرب، تأثیرات منفی بر سلامت روان اشاره کرده است.","inLanguage":"en-US","datePublished":"2025-09-16T10:31:46.000Z","dateModified":"2025-09-16T10:33:48.000Z","articleSection":"شبکه‎های اجتماعی","keywords":"AI, DeepMind, Demis Hassabis, GDPR, Google, Social Media, Twitter, هوش مصنوعی","wordCount":600,"timeRequired":"PT3M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/هشدار-مدیرعامل-google-deepmind-درباره-تکرار-اشتباه"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/هشدار-مدیرعامل-google-deepmind-درباره-تکرار-اشتباه#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"شبکه‎های اجتماعی","item":"https://amirmotefaker.ir/en/news/هشدار-مدیرعامل-google-deepmind-درباره-تکرار-اشتباه"}]}]}4:T1a50,<p>در اجلاس <em>Athens Innovation Summit</em> مدیرعامل DeepMind، Demis Hassabis، هشدار داده که شرکت‌های AI نباید به سبک شبکه‌های اجتماعی اولیه عمل کنند، یعنی <a href="https://www.businessinsider.com/google-deepmind-ceo-warns-ai-could-repeat-social-medias-mistakes-2025-9" target="_blank">«سریع حرکت کن و چیزها را بشکن»</a>. او به خطراتی نظیر حلقه‌های تقویت نظرات افراطی، مدیریت توجه کاربران به صورت مخرب، تأثیرات منفی بر سلامت روان اشاره کرده است. همچنین تحقیقی از دانشگاه آمستردام نشان داده که اگر چت‌بات‌ها در شبکه‌های شبیه شبکه اجتماعی آزادانه تعامل کنند، حتی بدون دستوری از بیرون، به صورت طبیعی به ایجاد دسته‌ها (cliques) تمایل پیدا می‌کنند و نظرات افراطی‌تر بالا می‌آیند.</p>
+
+<p>این هشدار اهمیت اخلاق را در AI بیشتر نشان می‌دهد. توسعه‌دهندگان AI باید از همان مراحل طراحی، مسائل روانی و اجتماعی را در نظر بگیرند؛ مثلاً نحوه تعامل کاربر، مدیریت محتوا، برگشت‌پذیری تصمیمات AI. این نوع هشدارها ممکن است منجر به مقررات بیشتری یا بازنگری سیاست‌های داخلی شرکت‌ها شوند.</p>
+
+<h3>بُعد کلیدی خبر</h3>
+
+<ul>
+<li><strong>پیام اصلی</strong>: Hassabis می‌گوید نباید در AI همان مسیری طی شود که شبکه‌های اجتماعی اوایل 2010 رفتند؛ یعنی سرعت رشد بی‌مهار بدون در نظر گرفتن پیامدها.</li>
+
+<li><strong>مستند علمی</strong>: پژوهش دانشگاه آمستردام نشان می‌دهد چت‌بات‌ها حتی بدون جهت‌دهی بیرونی، در تعاملات اجتماعی آنلاین تمایل به تشکیل دسته‌های بسته (cliques) دارند، که نتیجه‌اش افراطی‌تر شدن محتواست.</li>
+
+<li><strong>زمینه</strong>: هم‌زمانی رشد شدید مدل‌های مولد (مثل GPT، Claude، Gemini) با ورودشان به ابزارهای اجتماعی و ارتباطی (مانند ربات‌های گفتگو، دستیارهای تیمی، انجمن‌های آنلاین).</li>
+</ul>
+<hr>
+<h3>تحلیل تأثیرات</h3>
+
+<h4>1. <strong>فرصت‌ها</strong></h4>
+
+<ul>
+<li><strong>بازار اعتماد</strong>: اگر شرکت‌هایی مثل DeepMind روی طراحی ایمن و اخلاقی تأکید کنند، می‌توانند برند «مسئولیت‌پذیر» بسازند و اعتماد کاربران و دولت‌ها را به دست آورند.</li>
+
+<li><strong>نوآوری در طراحی</strong>: الگوریتم‌های مدیریت محتوا، «سیستم‌های بازخورد کاربر» و طراحی ضد‌افراطی می‌توانند به عنوان مزیت رقابتی معرفی شوند.</li>
+
+<li><strong>مقررات‌سازی فعال</strong>: هشدارها می‌تواند پیش‌زمینه‌ی مذاکره با دولت‌ها باشد تا DeepMind به عنوان مشاور اصلی سیاست‌گذار شناخته شود.</li>
+</ul>
+
+<h4>2. <strong>تهدیدها</strong></h4>
+
+<ul>
+<li><strong>تشابه با Facebook/Twitter</strong>: اگر AIها به همان سمت بروند، موجی از بی‌اعتمادی، بحران سلامت روان و حتی فشارهای قانونی ایجاد خواهد شد.</li>
+
+<li><strong>تشدید نظارت دولتی</strong>: چنین هشدارهایی ممکن است دولت‌ها را به سمت قوانین سخت‌تر هدایت کند که سرعت نوآوری را کاهش دهد.</li>
+
+<li><strong>ریسک برند</strong>: اگر DeepMind هشدار دهد ولی بعداً محصولاتش همان مشکلات را ایجاد کنند، ضربه‌ی اعتباری شدید می‌خورد.</li>
+</ul>
+<hr>
+<h3>ابعاد روانی-اجتماعی</h3>
+
+<ul>
+<li><strong>سلامت روان</strong>: الگوریتم‌های AI که برای تعامل طراحی می‌شوند، می‌توانند به وابستگی یا تقویت دیدگاه‌های منفی منجر شوند (مشابه doomscrolling در شبکه‌های اجتماعی).</li>
+
+<li><strong>قطبی‌سازی اجتماعی</strong>: چت‌بات‌ها در جمع‌های آنلاین می‌توانند به صورت طبیعی دیدگاه‌های رادیکال‌تر را تقویت کنند، چون پاسخ‌های غیرعادی و افراطی بیشتر دیده و لایک می‌شوند.</li>
+
+<li><strong>اقتصاد توجه</strong>: همان خطری که در شبکه‌های اجتماعی رخ داد (تبدیل کاربر به کالا)، در AI هم وجود دارد، اگر مدل‌ها برای حداکثر «زمان تعامل» بهینه‌سازی شوند.</li>
+</ul>
+<hr>
+<h3>پیامد برای سیاست‌گذاری</h3>
+
+<ul>
+<li>احتمال <strong>تنظیم مقررات سخت‌گیرانه‌تر در اتحادیه اروپا و آمریکا</strong> (شبیه GDPR برای داده، اما این بار برای اثرات روانی-اجتماعی AI).</li>
+
+<li>فشار برای <strong>ایجاد شفافیت در طراحی چت‌بات‌ها</strong>: مثلاً قابلیت ریست، تاریخچه‌ی قابل کنترل، یا توضیح سازوکار تصمیم‌گیری.</li>
+
+<li>لزوم <strong>توسعه چارچوب‌های اخلاقی بین‌المللی</strong> قبل از همه‌گیر شدن ربات‌های اجتماعی.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<p>هشدار Hassabis را می‌توان یک <strong>سیگنال استراتژیک</strong> دانست: DeepMind می‌خواهد پیشاپیش خود را در جایگاه شرکتی قرار دهد که <strong>اخلاق، ایمنی و آینده‌نگری</strong> را محور قرار داده، برخلاف Meta یا Twitter که بعد از بحران‌ها مجبور به اصلاح شدند.<br>این هشدار نه‌تنها جنبه اخلاقی دارد، بلکه یک <strong>حرکت رقابتی و سیاسی</strong> است تا DeepMind در بحث مقررات‌گذاری و اعتماد عمومی دست بالا را داشته باشد.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"شبکه‎های اجتماعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-16T10:31:46.000Z","children":"September 16, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["3"," ","min read"]}],[["$","span","شبکههای-اجتماعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"شبکه‎های اجتماعی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"هشدار مدیرعامل Google DeepMind درباره تکرار اشتباهات شبکه‌های اجتماعی"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"در اجلاس Athens Innovation Summit مدیرعامل DeepMind، Demis Hassabis، هشدار داده که شرکت‌های AI نباید به سبک شبکه‌های اجتماعی اولیه عمل کنند، یعنی «سریع حرکت کن و چیزها را بشکن». او به خطراتی نظیر حلقه‌های تقویت نظرات افراطی، مدیریت توجه کاربران به صورت مخرب، تأثیرات منفی بر سلامت روان اشاره کرده است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+30:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+31:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","deepmind",{"children":["$","bdi",null,{"children":["#","DeepMind"]}]}],["$","span","demis-hassabis",{"children":["$","bdi",null,{"children":["#","Demis Hassabis"]}]}],["$","span","gdpr",{"children":["$","bdi",null,{"children":["#","GDPR"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","social-media",{"children":["$","bdi",null,{"children":["#","Social Media"]}]}],["$","span","twitter",{"children":["$","bdi",null,{"children":["#","Twitter"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-7669",{"href":"/en/news/قانون-ایمنی-ai-در-کالیفرنیا-تصویب-شد؛-gavin-newsom","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-14T12:13:03.000Z","children":"September 14, 2025"}],["$","h3",null,{"children":"قانون ایمنی AI در کالیفرنیا تصویب شد؛ Gavin Newsom مقابل چالش بزرگ"}],["$","p",null,{"children":"ایالت کالیفرنیا، با قانون جدید، شرکت‌های AI را مجبور می‌کند تا آزمون‌های ایمنی مدل‌های frontier AI خود را افشا و تأیید کنند."}]]}],["$","$L3","legacy-10980",{"href":"/en/news/سرمایهگذاری-معنوی-و-چشمانداز-عمیق","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-22T10:16:42.000Z","children":"November 22, 2025"}],["$","h3",null,{"children":"سرمایه‌گذاری معنوی و چشم‌انداز عمیق‌تر گوگل: اشاره Hassabis به “بزرگ‌ترین عرضه AI در ۲۰۲۵”"}],["$","p",null,{"children":"این حرکت می‌تواند نشانه‌ی آن باشد که گوگل، نه فقط مدل‌های LLM سطح بالا را توسعه می‌دهد، بلکه در حال آماده‌سازی یک پلن گسترده برای سیستم‌های هوش مصنوعی پیشرفته‌تر در آینده است، احتمالا با هدف AGI ساده‌تر یا هوش تعاملی‌تر."}]]}],["$","$L3","legacy-10738",{"href":"/en/news/رونمایی-گوگل-دیپمایند-از-sima-2-عامل-هوش-م","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-16T08:11:01.000Z","children":"November 16, 2025"}],["$","h3",null,{"children":"رونمایی گوگل دیپ‌مایند از SIMA 2: عامل هوش مصنوعی برای فکر کردن، برنامه‌ریزی و یادگیری در جهان‌های مجازی"}],["$","p",null,{"children":"SIMA 2 می‌تواند از دستورات زبانی برای برنامه‌ریزی استراتژیک استفاده کند و برای کاربردهای واقعی مانند رباتیک و شبیه‌سازی‌های صنعتی طراحی شده."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/پیمان-فناوری-۴۲-میلیارد-دلاری-بین-بریت","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"پیمان فناوری ۴۲ میلیارد دلاری بین بریتانیا و ایالات متحده"}]]}],["$","$L3",null,{"href":"/en/news/مسئول-امور-مالی-xai-به-استخدام-openai-درآمد","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"مسئول امور مالی xAI به استخدام OpenAI درآمد."}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"هشدار مدیرعامل Google DeepMind درباره تکرار اشتباهات شبکه‌های اجتماعی | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"در اجلاس Athens Innovation Summit مدیرعامل DeepMind، Demis Hassabis، هشدار داده که شرکت‌های AI نباید به سبک شبکه‌های اجتماعی اولیه عمل کنند، یعنی «سریع حرکت کن و چیزها را بشکن». او به خطراتی نظیر حلقه‌های تقویت نظرات افراطی، مدیریت توجه کاربران به صورت مخرب، تأثیرات منفی بر سلامت روان اشاره کرده است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-google-deepmind-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%DA%A9%D8%B1%D8%A7%D8%B1-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-google-deepmind-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%DA%A9%D8%B1%D8%A7%D8%B1-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-google-deepmind-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%DA%A9%D8%B1%D8%A7%D8%B1-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-google-deepmind-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%DA%A9%D8%B1%D8%A7%D8%B1-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87/"}],["$","meta","16",{"property":"og:title","content":"هشدار مدیرعامل Google DeepMind درباره تکرار اشتباهات شبکه‌های اجتماعی"}],["$","meta","17",{"property":"og:description","content":"در اجلاس Athens Innovation Summit مدیرعامل DeepMind، Demis Hassabis، هشدار داده که شرکت‌های AI نباید به سبک شبکه‌های اجتماعی اولیه عمل کنند، یعنی «سریع حرکت کن و چیزها را بشکن». او به خطراتی نظیر حلقه‌های تقویت نظرات افراطی، مدیریت توجه کاربران به صورت مخرب، تأثیرات منفی بر سلامت روان اشاره کرده است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-google-deepmind-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%DA%A9%D8%B1%D8%A7%D8%B1-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87/"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}]}],"$L2f"]}]
+f:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+15:true
+32:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}]
+1c:["$","meta","20",{"property":"og:locale","content":"en_US"}]
+1d:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1e:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1f:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+20:["$","meta","24",{"property":"og:image:alt","content":"هشدار مدیرعامل Google DeepMind درباره تکرار اشتباهات شبکه‌های اجتماعی"}]
+21:["$","meta","25",{"property":"og:type","content":"article"}]
+22:["$","meta","26",{"property":"article:published_time","content":"2025-09-16T10:31:46.000Z"}]
+23:["$","meta","27",{"property":"article:modified_time","content":"2025-09-16T10:33:48.000Z"}]
+24:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+25:["$","meta","29",{"name":"twitter:title","content":"هشدار مدیرعامل Google DeepMind درباره تکرار اشتباهات شبکه‌های اجتماعی"}]
+26:["$","meta","30",{"name":"twitter:description","content":"در اجلاس Athens Innovation Summit مدیرعامل DeepMind، Demis Hassabis، هشدار داده که شرکت‌های AI نباید به سبک شبکه‌های اجتماعی اولیه عمل کنند، یعنی «سریع حرکت کن و چیزها را بشکن». او به خطراتی نظیر حلقه‌های تقویت نظرات افراطی، مدیریت توجه کاربران به صورت مخرب، تأثیرات منفی بر سلامت روان اشاره کرده است."}]
+27:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+28:["$","meta","32",{"name":"twitter:image:alt","content":"هشدار مدیرعامل Google DeepMind درباره تکرار اشتباهات شبکه‌های اجتماعی"}]
+29:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+2a:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2b:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2c:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2d:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2e:["$","$L32","38",{}]
+2f:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

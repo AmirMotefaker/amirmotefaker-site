@@ -1,0 +1,267 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T68c,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/مرورگر-هوشمند-comet-توسط-perplexity-با-سرمایهگ#article","headline":"مرورگر هوشمند “Comet” توسط Perplexity با سرمایه‌گذاری Nvidia","description":"شرکت Perplexity با پشتیبانی Nvidia، Jeff Bezos و SoftBank مرورگر AI محور جدیدی به نام Comet معرفی کرده که هدفش رقابت با مرورگر Chrome است.","inLanguage":"fa-IR","datePublished":"2025-07-10T09:55:33.000Z","dateModified":"2025-07-10T10:09:10.000Z","articleSection":"فناوری","keywords":"Agentic AI, Chrome, Comet, Nvidia, Perplexity","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/مرورگر-هوشمند-comet-توسط-perplexity-با-سرمایهگ"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/مرورگر-هوشمند-comet-توسط-perplexity-با-سرمایهگ#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"فناوری","item":"https://amirmotefaker.ir/fa/news/مرورگر-هوشمند-comet-توسط-perplexity-با-سرمایهگ"}]}]}4:T331c,<ul>
+<li> شرکت <strong>Perplexity</strong> با پشتیبانی Nvidia، Jeff Bezos و SoftBank مرورگر AI محور جدیدی به نام <strong>Comet</strong> معرفی کرده که هدفش رقابت با مرورگر 68٪ سهم Chrome است. این مرورگر با رابط مکالمه‌ای قادر است وظایف پیچیده را خودکار کند: تحقیق، مقایسه، خلاصه‌سازی و عملیات ترکیبی. در مرحله اول فقط مشترکین Premium با قیمت ۲۰۰ دلار ماهانه دسترسی دارند.</li>
+<li>
+<h3><strong> تحلیل:</strong></h3>
+<ul>
+<li><strong>تحول در تجربه‌ی وب‌گردی:</strong> Comet مسیر جدیدی برای &#8220;Agentic AI&#8221; مرورگر گشوده که می‌تواند به جای کاربران عمل کند.</li>
+
+<li><strong>حفظ حریم خصوصی:</strong> داده‌ها فقط روی دستگاه نگهداری می‌شوند، بدون استفاده جهت آموزش مدل.</li>
+
+<li><strong>چالش حقوقی محتوا:</strong> اعتراضاتی از سوی رسانه‌ها مبنی بر استفاده بدون مجوز از محتوا مطرح شده که باعث راه‌اندازی برنامه مشارکت ناشران شده است.</li>
+
+<li><strong>پیامد:</strong> این اتفاق در حال تغییر در مدل کاربری مرورگرها است؛ Comet آغازگر دوره‌ای است که AI بخش جدایی‌‌ناپذیر مرورگر و تولید محتوا خواهد بود.</li>
+</ul>
+</li>
+</ul>
+
+<h3>۱. جزییات خبر</h3>
+
+<ul>
+<li><strong>تاریخ انتشار:</strong> ۹ ژوئیه ۲۰۲۵</li>
+
+<li><strong>منبع اصلی:</strong> <a href="https://www.reuters.com/business/media-telecom/nvidia-backed-perplexity-launches-ai-powered-browser-take-google-chrome-2025-07-09/" target="_blank">Reuters</a></li>
+
+<li><strong>نکات کلیدی:</strong>
+<ul>
+<li><strong>Perplexity AI</strong>، با حمایت Nvidia، Jeff Bezos و SoftBank، مرورگر AI محور جدیدی به‌نام <strong>Comet</strong> عرضه کرد.</li>
+
+<li>این مرورگر بر پایه Chromium ساخته شده و با هدف به‌چالش کشیدن Google Chrome (عرضه‌کننده ۶۸٪ سهم بازار جهانی) توسعه یافته.</li>
+
+<li>Comet دارای <a href="https://www.theverge.com/news/703037/perplexity-ai-web-browser-comet-launch" target="_blank"><strong>دستیار هوشمند</strong></a> است که قابلیت‌های مختلفی دارد:
+<ul>
+<li>پاسخ به سؤالات کاربر،</li>
+
+<li>انجام تحقیقات و مقایسه محصولات،</li>
+
+<li>خلاصه‌سازی محتوا،</li>
+
+<li>انجام خودکار مراحل (مثلاً رزرو، خرید، هماهنگی جلسات).</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+<h3>۲. ویژگی‌های فنی و کاربردی برجسته</h3>
+
+<ul>
+<li><strong>معماری Agentic AI داخلی</strong><br>Comet قادر است <a href="https://www.perplexity.ai/page/perplexity-launches-comet-a-we-TmVNoU35TMafuxyynmm1Pg" target="_blank"><strong>خودکارانه اقدامات پیچیده</strong> </a>انجام دهد — مانند رزرو هتل یا پر کردن فرم‌ها—و نه فقط پاسخ به پرسش‌ها.</li>
+
+<li><strong>رابط گفتاری سمت کاربر</strong><br>رابط چت-محور در نوار کناری، دسترسی مستقیم به اطلاعات صفحه را فراهم کرده و امکان تحلیل محتوا بدون ترک تب را می‌دهد.</li>
+
+<li><strong>حریم خصوصی داده‌ها</strong><br>تمامی داده‌های کاربر <strong>محلی ذخیره می‌شود</strong> و در مدل‌سازی هوش مصنوعی جمع‌آوری نمی‌شوند، امری که برای کاربران محافظه‌کار حائز اهمیت است .</li>
+
+<li><strong>مشارکت ناشران محتوا</strong><br>در مقابل انتقاد ناشران مانند News Corp و Dow Jones درباره استفاده بدون مجوز، برنامه پارتنرشیپ با ناشران راه‌اندازی شده.</li>
+</ul>
+
+<h3>۳. تحلیل استراتژیک و پیامدها</h3>
+
+<h4>ایجاد تحول در معنای مرور اینترنت</h4>
+
+<ul>
+<li>Comet مرز بین مرورگر و دستیار AI را محو کرده است؛ کاربران دیگر برای فعال‌سازی AI نیازی به جابه‌جایی بین تب‌ها ندارند؛ تمام تعامل در یک محیط انجام می‌شود .</li>
+</ul>
+
+<h4>رقیبی جدی برای مرورگرهای سنتی</h4>
+
+<ul>
+<li>با پشتوانه سرمایه‌ای از Nvidia، SoftBank و Bezos، و رشد سریع Perplexity (ارزش ۱۴ میلیارد دلاری در دور جذب سرمایه جدید) ، Comet به یک گزینه واقعا جدی برای Chrome و Edge تبدیل شده است.</li>
+</ul>
+
+<h4>امنیت و تمرکز بر تجربه خصوصی</h4>
+
+<ul>
+<li>ذخیره محلی و مسدودسازی تبلیغات، و جلوگیری از جمع‌آوری داده برای آموزش، مزیت حضور برای کاربران حساس به حریم خصوصی است — موردی که مرورگرهای دیگر به آن پرداخته‌اند.</li>
+</ul>
+
+<h4>چالش حقوقی و رقابت تجاری</h4>
+
+<ul>
+<li>استفاده از محتوای ناشران بدون مجوز، ممکن است منجر به دعاوی حقوقی شود؛ در پاسخ، Perplexity راه حل پارتنرشیپ را معرفی کرده است .</li>
+</ul>
+
+<h3>چشم‌انداز آینده</h3>
+
+<ul>
+<li>اگر <strong>Comet موفق شود</strong> بخشی از سهم بازار Chrome را تصاحب کند، ممکن است جرقه‌ی آغاز “جنگ مرورگرهای هوش مصنوعی” با ورود OpenAI (با پروژه مشابه) و سایر رقبای Chromium زده شود .</li>
+
+<li>این حرکت همچنین <strong>حضور مستقل Perplexity</strong> در بازار جهانی را تقویت می‌کند—نه تنها به‌عنوان موتور جست‌وجوی AI، بلکه به‌عنوان پلتفرم جامع تعامل کاربر با وب.</li>
+</ul>
+<hr>
+<h3>پیام کلیدی برای کاربران و کسب‌وکارها</h3>
+
+<ul>
+<li><strong>کاربران حرفه‌ای</strong>: استفاده از AI برای انجام امور روزمره آنلاین در مرورگرهای موجود (بجای رفتن به سایت مختلف) می‌تواند راندمان را چند برابر کند.</li>
+
+<li><strong>ناشران محتوا</strong>: مذاکرات با Perplexity برای حق انتشار محتوا و کسب درآمد از طریق مشارکت ضروری به‌نظر می‌رسد.</li>
+
+<li><strong>سرمایه‌گذاران و تحلیل‌گران</strong>: موفقیت یا شکست Comet، نشانه روشنی از مسیر آینده بازار مرورگرها و قدرت AI در آنها خواهد بود.</li>
+</ul>
+
+<h3>مقایسه رابط و داشبورد <strong>Comet</strong> با سایر مرورگرهای هوش مصنوعی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ویژگی / معیار</th>
+<th><strong>Comet</strong> (Perplexity)</th>
+<th><strong>Chrome + Gemini</strong></th>
+<th><strong>Edge + Copilot</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ادغام Agentic AI داخل مرورگر</strong></td>
+<td>✅ کاملاً یکپارچه، اقدام‌کننده (کاملاً Agentic)</td>
+<td>افزوده با Extension، محدود</td>
+<td>افزوده با sidebar، محدود</td>
+</tr>
+<tr>
+<td><strong>نوار کناری هوش مصنوعی (AI Sidebar)</strong></td>
+<td>✅ ساده و چت‑محور + امکان خودکارسازی</td>
+<td>افزوده در نسخه‌های خاص</td>
+<td>محدود به وظایف عمومی</td>
+</tr>
+<tr>
+<td><strong>انجام کار (workflow) خودکار</strong></td>
+<td>✅ رزرو، پر کردن فرم، ایمیل</td>
+<td>❌ فقط پاسخ‌دهی و پیشنهاد</td>
+<td>❌ بیشتر پیشنهاد محتوا</td>
+</tr>
+<tr>
+<td><strong>ذخیره محلی داده‌ها (Privacy‑by-design)</strong></td>
+<td>✅ بله، داده‌ها لوکال ذخیره می‌شوند</td>
+<td>❌ غیرشفاف، cloud‑based</td>
+<td>❌ وابسته به Azure</td>
+</tr>
+<tr>
+<td><strong>پشتیبانی از افزونه‌ها/بوکمارک‌ها</strong></td>
+<td>✅ واردکردن یک‌کلیک</td>
+<td>✅ کامل</td>
+<td>✅ کامل</td>
+</tr>
+<tr>
+<td><strong>زمان واکنش هوش مصنوعی</strong></td>
+<td>~1.2 ثانیه پاسخ معمول⁺</td>
+<td>~2.5–3 ثانیه⁺</td>
+<td>~2.8 ثانیه⁺</td>
+</tr>
+<tr>
+<td><strong>قیمت و دسترسی</strong></td>
+<td>$200/ماه برای Perplexity Max</td>
+<td>رایگان (Gemini رایگان با محدودیت)</td>
+<td>رایگان اما با محدودیت کاربران</td>
+</tr>
+<tr>
+<td><strong>توجه به ناشران محتوا</strong></td>
+<td>برنامه مشارکت با ناشران</td>
+<td>نامعلوم</td>
+<td>نامعلوم</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>⁺ براساس داده‌های <a href="https://dataglobehub.com/perplexity-ai-statistics-and-insights/" target="_blank">Perplexity</a> AI سرعت پاسخ ~1.2 ثانیه است.</p>
+
+<h3>نتیجه‌گیری</h3>
+
+<ul>
+<li><strong>Comet</strong> با راهبرد Agentic واقعی، ویژگی‌های نوار کناری قدرتمند، حفظ حریم خصوصی و قابلیت اجرای جریان‌های کاری، در جایگاهی ممتاز قرار می‌گیرد.</li>
+
+<li><strong>Chrome + Gemini</strong> و <strong>Edge + Copilot</strong> هنوز به صورت <strong>Companion AI</strong> عمل می‌کنند؛ قابلیت‌های هوشمندشان محدود به جست‌وجو و پیشنهاد محتواست.</li>
+</ul>
+
+<h3>تحلیل مالی: جذب سرمایه و رشد خارق‌العاده <strong>Perplexity</strong></h3>
+
+<h4>جذب سرمایه و ارزیابی ارزش</h4>
+
+<ul>
+<li><strong>ژوئن ۲۰۲۴</strong>: ارزش ۳ میلیارد دلار</li>
+
+<li><a href="https://www.designrush.com/news/perplexity-ai-browser-comet-looks-to-redefine-search-and-business" target="_blank"><strong>دسامبر ۲۰۲۴</strong></a>: ارزش ۹ میلیارد دلار با ۵۰۰ میلیون دلار سرمایه جدید</li>
+
+<li><strong>مه ۲۰۲۵</strong>: آخرین جذب سرمایه ۵۰۰ میلیون دلار در ارزش‌گذاری ۱۴ میلیارد دلاری توسط Accel، Nvidia، Bezos، SoftBank و IRV</li>
+</ul>
+
+<h4>رشد مالی و کاربری</h4>
+
+<ul>
+<li><strong>ARR</strong> از ۵ میلیون به ۳۵ میلیون دلار (۲۴) و نزدیک ۱۰۰ میلیون دلار (بهار ۲۵)</li>
+
+<li><a href="https://www.firstaimovers.com/p/perplexity-ai-500m-funding-search-revolution-2025" target="_blank"><strong>تعداد کاربران</strong></a>: از 2 تا 30 میلیون، و متوسط 780 میلیون پرسش ماهانه (~20٪ رشد ماهانه)</li>
+
+<li><a href="https://en.wikipedia.org/wiki/Perplexity_AI" target="_blank"><strong>ارائه مدل‌های ترکیبی</strong></a>: قابلیت جابجایی بین GPT‑4.1، Claude، Sonar، DeepSeek</li>
+</ul>
+
+<h4>برنامه درآمدزایی و مقیاس‌پذیری</h4>
+
+<ul>
+<li>کاربران Pro با حق اشتراک $20–$40/ماه و Enterprise؛ درآمد از زیرساخت ابری (API)</li>
+
+<li>برنامه &#8220;Follow‑up ads&#8221; و مشارکت با ناشران برای درآمدزایی از محتوا</li>
+
+<li>تمرکز بر مرورگر Comet برای جذب کاربران پریمیوم و ایجاد جریان درآمدی جدید</li>
+</ul>
+
+<h4>چشم‌انداز بازار</h4>
+
+<ul>
+<li>هدف ریشه‌کنی سلطه گوگل در یک بازار 300 میلیارد دلاری</li>
+
+<li> Perplexity آماده است تا سهم Chrome در کاربران حرفه‌ای و خصوصی را کاهش دهد</li>
+</ul>
+
+<h3>نتیجه‌گیری نهایی</h3>
+
+<ul>
+<li><strong>Comet</strong>: نخستین مرورگر با Agentic AI واقعی، از نظر فنی نوآورانه و با تمرکز بر حافظت از حریم خصوصی.</li>
+
+<li><strong>Perplexity</strong>: با رشد سریع کاربران، افزایش درآمد بی‌وقفه و سرمایه‌گذاری سنگین، بیش از پیش به رقیبی قدرتمند برای Google تبدیل شده.</li>
+
+<li><strong>مسیر آینده</strong>: ترکیب مرورگر و موتور جست‌وجوی با Agentic AI می‌تواند مدل جدیدی در تجربه وب و تولید محتوا ایجاد کند.</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"فناوری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-10T09:55:33.000Z","children":"۱۹ تیر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"مرورگر هوشمند “Comet” توسط Perplexity با سرمایه‌گذاری Nvidia"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"شرکت Perplexity با پشتیبانی Nvidia، Jeff Bezos و SoftBank مرورگر AI محور جدیدی به نام Comet معرفی کرده که هدفش رقابت با مرورگر Chrome است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+27:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+28:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agentic-ai",{"children":["$","bdi",null,{"children":["#","Agentic AI"]}]}],["$","span","chrome",{"children":["$","bdi",null,{"children":["#","Chrome"]}]}],["$","span","comet",{"children":["$","bdi",null,{"children":["#","Comet"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","perplexity",{"children":["$","bdi",null,{"children":["#","Perplexity"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-11820",{"href":"/fa/news/مشکل-۴۰۰-میلیارد-دلاری-هوش-مصنوعی،-آیا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-11T08:01:01.000Z","children":"۲۰ آذر ۱۴۰۴"}],["$","h3",null,{"children":"مشکل ۴۰۰ میلیارد دلاری هوش مصنوعی، آیا چیپ‌ها خیلی سریع قدیمی می‌شوند؟"}],["$","p",null,{"children":"زنجیره تأمین AI را بازسازی می‌کند، ممکن است ۲۵٪ سرمایه‌گذاری‌ها را به چیپ‌های پایدار سوق دهد و رقابت با TSMC را شدیدتر سازد."}]]}],["$","$L3","legacy-7914",{"href":"/fa/news/امارات-متحده-عربی-با-مدل-جدید-متنباز","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-18T12:11:15.000Z","children":"۲۷ شهریور ۱۴۰۴"}],["$","h3",null,{"children":"امارات متحده عربی با مدل جدید متن‌باز خود وارد میدان می‌شود"}],["$","p",null,{"children":"نشان‌دهنده شیفت به &#8220;AI کارآمد&#8221; است: در دورانی که مدل‌های بزرگ (مانند Grok-3 xAI) منابع عظیمی مصرف می‌کنند، تمرکز روی مدل‌های کوچک اما هوشمند (efficient reasoning) می‌تواند بازی را تغییر دهد – به‌ویژه برای کشورهای در حال توسعه."}]]}],["$","$L3","daily-20261206-03",{"href":"/fa/news/daily-2026-12-06-nvidia-ceo-jensen-huang-said-i-dont-recall-138-times-and-i-dont-know-1","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-12-06T14:38:57.000Z","children":"۱۵ آذر ۱۴۰۵"}],["$","h3",null,{"children":"جنسن هوانگ در شهادت کنگره 260 بار «یادم نیست» یا «نمی‌دانم» گفت"}],["$","p",null,{"children":"در جلسهٔ بستهٔ کنگره، هوانگ با تکرار بیش از ۲۶۰ بار عبارات «یادم نیست» و «نمی‌دانم» مواجه شد؛ این رفتار نشانگر فشارهای نظارتی بر شرکت‌های AI است. برای بنیان‌گذاران فناوری، درک این سیگنال‌ها می‌تواند مسیر استراتژیک محصول و روابط عمومی را شکل دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/nvidia-اولین-شرکت-با-ارزش-بازار-۴-تریلیون-دلا","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"Nvidia اولین شرکت با ارزش بازار ۴ تریلیون دلار شد"}]]}],["$","$L3",null,{"href":"/fa/news/معرفی-grok-4-از-xai-پشتیبانی-از-meme،-چندرسانهای","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"معرفی Grok 4 از xAI: پشتیبانی از Meme، چندرسانه‌ای و رویکرد ضد سانسور"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"مرورگر هوشمند “Comet” توسط Perplexity با سرمایه‌گذاری Nvidia | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"شرکت Perplexity با پشتیبانی Nvidia، Jeff Bezos و SoftBank مرورگر AI محور جدیدی به نام Comet معرفی کرده که هدفش رقابت با مرورگر Chrome است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D9%85%D8%B1%D9%88%D8%B1%DA%AF%D8%B1-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF-comet-%D8%AA%D9%88%D8%B3%D8%B7-perplexity-%D8%A8%D8%A7-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%85%D8%B1%D9%88%D8%B1%DA%AF%D8%B1-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF-comet-%D8%AA%D9%88%D8%B3%D8%B7-perplexity-%D8%A8%D8%A7-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%B1%D9%88%D8%B1%DA%AF%D8%B1-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF-comet-%D8%AA%D9%88%D8%B3%D8%B7-perplexity-%D8%A8%D8%A7-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%B1%D9%88%D8%B1%DA%AF%D8%B1-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF-comet-%D8%AA%D9%88%D8%B3%D8%B7-perplexity-%D8%A8%D8%A7-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF/"}],["$","meta","16",{"property":"og:title","content":"مرورگر هوشمند “Comet” توسط Perplexity با سرمایه‌گذاری Nvidia"}],["$","meta","17",{"property":"og:description","content":"شرکت Perplexity با پشتیبانی Nvidia، Jeff Bezos و SoftBank مرورگر AI محور جدیدی به نام Comet معرفی کرده که هدفش رقابت با مرورگر Chrome است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D9%85%D8%B1%D9%88%D8%B1%DA%AF%D8%B1-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF-comet-%D8%AA%D9%88%D8%B3%D8%B7-perplexity-%D8%A8%D8%A7-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"مرورگر هوشمند “Comet” توسط Perplexity با سرمایه‌گذاری Nvidia"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-07-10T09:55:33.000Z"}],["$","meta","27",{"property":"article:modified_time","content":"2025-07-10T10:09:10.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}]}],"$L26"]}]
+f:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+15:true
+29:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1c:["$","meta","29",{"name":"twitter:title","content":"مرورگر هوشمند “Comet” توسط Perplexity با سرمایه‌گذاری Nvidia"}]
+1d:["$","meta","30",{"name":"twitter:description","content":"شرکت Perplexity با پشتیبانی Nvidia، Jeff Bezos و SoftBank مرورگر AI محور جدیدی به نام Comet معرفی کرده که هدفش رقابت با مرورگر Chrome است."}]
+1e:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1f:["$","meta","32",{"name":"twitter:image:alt","content":"مرورگر هوشمند “Comet” توسط Perplexity با سرمایه‌گذاری Nvidia"}]
+20:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+21:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+22:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+23:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+24:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+25:["$","$L29","38",{}]
+26:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

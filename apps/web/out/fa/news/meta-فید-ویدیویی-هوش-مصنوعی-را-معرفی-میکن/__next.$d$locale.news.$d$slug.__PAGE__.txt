@@ -1,0 +1,163 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7f3,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/meta-فید-ویدیویی-هوش-مصنوعی-را-معرفی-میکن#article","headline":"META فید ویدیویی هوش مصنوعی را معرفی می‌کند","description":"Vibes یک فید پیش‌نمایش (early preview) هست که در اپ Meta AI و وبسایت meta.ai راه‌اندازی شده. این فید جایگزین &#8220;Discover feed&#8221; قبلی می‌شه که روی پرامپت‌ها تمرکز داشت، و حالا کاملاً به ویدیوهای کوتاه AI-تولیدشده اختصاص داره. هدف اصلی: الهام‌بخشی خلاقانه و آزمایش آسان ابزارهای رسانه‌ای AI، بدون نیاز به شروع از ","inLanguage":"fa-IR","datePublished":"2025-09-29T09:10:47.000Z","dateModified":"2025-09-30T18:58:55.000Z","articleSection":"هوش مصنوعی","keywords":"Agentic AI, AI, Meta, Midjourney, Superintelligence, TikTok, Vibes, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/meta-فید-ویدیویی-هوش-مصنوعی-را-معرفی-میکن"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/meta-فید-ویدیویی-هوش-مصنوعی-را-معرفی-میکن#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/meta-فید-ویدیویی-هوش-مصنوعی-را-معرفی-میکن"}]}]}4:T2a13,<h4>۱. معرفی و هدف اصلی</h4>
+
+<p><a href="https://about.fb.com/news/2025/09/introducing-vibes-ai-videos/" target="_blank">Vibes</a> یک <strong>فید پیش‌نمایش (early preview)</strong> هست که در اپ Meta AI و وبسایت meta.ai راه‌اندازی شده. این فید جایگزین &#8220;Discover feed&#8221; قبلی می‌شه که روی پرامپت‌ها تمرکز داشت، و حالا کاملاً به <a href="https://www.theverge.com/news/786499/meta-ai-vibes-feed-discover-videos" target="_blank"><strong>ویدیوهای کوتاه AI-تولیدشده</strong></a> اختصاص داره. هدف اصلی:<a href="https://www.reuters.com/business/meta-unveils-new-ai-video-feed-vibes-2025-09-25/" target="_blank"> <strong>الهام‌بخشی خلاقانه</strong></a> و آزمایش آسان ابزارهای رسانه‌ای AI، بدون نیاز به شروع از صفر.</p>
+
+<ul>
+<li><strong>هدف</strong>: متا می‌گه Vibes &#8220;راه جدیدی برای کشف، ایجاد و به اشتراک‌گذاری ویدیوهای AI&#8221; هست و کاربران رو تشویق می‌کنه تا ویدیوهای &#8220;creators and communities&#8221; رو remix کنن. این ویژگی، AI رو از ابزار ساده به پلتفرمی اجتماعی تبدیل می‌کنه، با تمرکز روی محتوای کاربرمحور (UGC).</li>
+
+<li><strong>زمان‌بندی و دسترسی</strong>: از ۲۵ سپتامبر، در اپ موبایل و وب در دسترسه. کاربران می‌تونن ویدیوها رو مستقیم به Vibes پست کنن یا به Instagram/Facebook (Stories/Reels) کراس‌پست کنن.</li>
+
+<li><strong>تفاوت با قبل</strong>: Discover feed فقط پرامپت‌ها رو نشون می‌داد؛ Vibes حالا ویدیوها رو با پرامپت‌های مربوطه نمایش می‌ده و remix رو آسان‌تر می‌کنه.</li>
+</ul>
+
+<p>از منبع Meta: این &#8220;اولین قدم به سمت ابزارهای قدرتمندتر ایجاد&#8221; هست. The Verge تأکید می‌کنه که Vibes &#8220;ویدیوهای AI رو همه‌جا&#8221; می‌کنه، و Reuters به عنوان &#8220;fast-track AI&#8221; توصیفش می‌کنه.</p>
+
+<h4>۲. ویژگی‌های کلیدی</h4>
+
+<p>Vibes بر پایه <strong>remix و شخصی‌سازی</strong> ساخته شده. بیاید جزئیات رو در یک جدول خلاصه کنیم:</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ویژگی</th>
+<th>توضیح</th>
+<th>مثال از منابع</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>کشف و الهام</strong></td>
+<td>فید شخصی‌سازی‌شده از ویدیوهای AI creators؛ با گذشت زمان، بر اساس علایق شخصی می‌شه.</td>
+<td>ویدیوهای کوهستانی با بزهای عضلانی در برف، با پرامپت &#8220;mountain goats leaping through deep snow… &#8211;stylize 200&#8221;.</td>
+</tr>
+<tr>
+<td><strong>ایجاد از صفر یا remix</strong></td>
+<td>شروع با ایده‌های خود، محتوای موجود یا remix ویدیوهای فید؛ اضافه کردن visuals، موسیقی یا تغییر سبک/انیمیشن.</td>
+<td>تغییر موسیقی یا سبک یک ویدیو برای تطبیق با سلیقه شخصی.</td>
+</tr>
+<tr>
+<td><strong>اشتراک‌گذاری</strong></td>
+<td>پست مستقیم به Vibes، DM به دوستان، یا کراس‌پست به Instagram/Facebook؛ از Instagram، مستقیم به Meta AI برای remix.</td>
+<td>اگر ویدیویی در Reels ببینید، tap کنید و remix کنید.</td>
+</tr>
+<tr>
+<td><strong>ادغام با ابزارهای Meta AI</strong></td>
+<td>استفاده از مدل‌های AI برای تولید ویدیو؛ همکاری با artists برای ابزارهای آینده.</td>
+<td>لایه‌بندی موسیقی یا visuals جدید.</td>
+</tr>
+<tr>
+<td><strong>شخصی‌سازی و ایمنی</strong></td>
+<td>فید بر اساس تعاملات شخصی می‌شه؛ تمرکز روی محتوای ایمن و خلاقانه.</td>
+<td>ویدیوها کنار پرامپت نمایش داده می‌شن برای شفافیت.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>این ویژگی‌ها Vibes رو به یک &#8220;TikTok-like&#8221; برای AI تبدیل می‌کنن، با تمرکز روی remix به جای تولید کاملاً جدید.</p>
+
+<h4>۳. مثال‌های عملی و استفاده real-world</h4>
+
+<p>منابع مثال‌های جالبی دادن:</p>
+
+<ul>
+<li><strong>از Meta</strong>: یک کاروسل تصویری نشون می‌ده چطور از الهام (browsing فید) به ایجاد (remix با موسیقی/سبک) برسید، و بعد به اشتراک‌گذاری (پست به Stories). مثلاً، remix یک ویدیو کوهستانی با اضافه کردن انیمیشن‌های جدید.</li>
+
+<li><strong>از The Verge</strong>: ویدیویی از &#8220;بزهای پشمالو و عضلانی که در برف می‌پرن&#8221; با پرامپت پیچیده (شامل style references مثل &#8211;sref). کاربران می‌تونن این رو remix کنن، مثلاً موسیقی اضافه کنن یا سبک رو به &#8220;کارتونی&#8221; تغییر بدن.</li>
+
+<li><strong>از Reuters</strong>: کاربران می‌تونن ویدیوهای کوتاه بسازن و مستقیم به Reels پست کنن، که نشون‌دهنده ادغام با اکوسیستم متاست.</li>
+</ul>
+
+<p>در تست‌های اولیه، کاربران گزارش دادن که remix آسان (مثل تغییر انیمیشن) خلاقیت رو افزایش می‌ده، و همکاری با visual artists (مثل Midjourney partnership اخیر) ابزارها رو غنی‌تر می‌کنه.</p>
+
+<h4>۴. محدودیت‌ها و چالش‌ها</h4>
+
+<p>هرچند نوآورانه، Vibes چالش‌هایی داره:</p>
+
+<ul>
+<li><strong>کیفیت AI (AI Slop)</strong>: بسیاری از ویدیوها &#8220;تصادفی و بی‌کیفیت&#8221; هستن، مثل محتوای تولیدشده بدون عمق. TechCrunch و Business Insider بهش &#8220;AI slop&#8221; می‌گن، چون فید پر از ویدیوهای بی‌معنی مثل &#8220;wombat ice skating on the moon&#8221; می‌شه.</li>
+
+<li><strong>پیش‌نمایش محدود</strong>: فعلاً early preview، و ممکنه فید شخصی‌سازی کامل نداشته باشه. Reuters اشاره می‌کنه به setbacks اخیر Llama 4، که ممکنه روی کیفیت تأثیر بذاره.</li>
+
+<li><strong>حریم خصوصی و اخلاقی</strong>: با افزایش محتوای synthetic، خطر misinformation یا deepfakes وجود داره. متا چک‌های ایمنی داره، اما کاربران نگران remix بدون attribution هستن.</li>
+
+<li><strong>وابستگی به اکوسیستم</strong>: فقط در Meta AI، و نیاز به اپ Meta برای دسترسی کامل.</li>
+</ul>
+
+<h4>۵. استراتژی متا و زمینه بزرگ‌تر</h4>
+
+<ul>
+<li><strong>تغییر پارادایم</strong>: متا داره AI رو به &#8220;Superintelligence Labs&#8221; (راه‌اندازی ژوئن ۲۰۲۵) متمرکز می‌کنه، با هدف درآمدزایی از Meta AI app، ابزارهای تبلیغاتی image-to-video و smart glasses. Vibes بخشی از اینه، با تمرکز روی UGC و remix برای رقابت با TikTok/Reels.</li>
+
+<li><strong>رقابت</strong>: مستقیم با TikTok (short-form video) و ابزارهای AI مثل Midjourney (تصویر به ویدیو). The Verge می‌گه این &#8220;تشویق به remix AI videos&#8221; هست، و Reuters به revenue ۱۶۵ میلیارد دلاری سال گذشته اشاره می‌کنه که AI می‌تونه افزایشش بده.</li>
+
+<li><strong>همکاری‌ها</strong>: partnership با Midjourney (آگوست ۲۰۲۵) برای ابزارهای بهتر، و تمرکز روی creators برای محتوای باکیفیت.</li>
+</ul>
+
+<h4>۶. واکنش‌های عمومی (تا ۲۹ سپتامبر ۲۰۲۵)</h4>
+
+<p>واکنش‌ها مخلوطه: مثبت برای نوآوری، اما انتقادی برای کیفیت. از جستجوهای وب و X:</p>
+
+<ul>
+<li><strong>مثبت</strong>: Social Media Today و MLQ.ai Vibes رو &#8220;چالش برای TikTok&#8221; می‌دونن، با پتانسیل برای creators. در X، پست‌هایی مثل @aijobsai (۳ سپتامبر) به عنوان &#8220;short-form AI video feed&#8221; ستایش کردن، و @auaimusic به remix در موسیقی AI اشاره کردن.</li>
+
+<li><strong>منفی/طنزآمیز</strong>: TechCrunch و Business Insider &#8220;AI slop&#8221; می‌گن، با واکنش‌های آنلاین مثل &#8220;random AI videos&#8221; که اعتیادآوره اما بی‌معنی. در X، @FaustinoBerlin (۲۸ سپتامبر) می‌گه &#8220;sloppifying sloppy shit&#8221;، و @Astrodevil_ به &#8220;addictive but harmful&#8221; برای بچه‌ها اشاره می‌کنه. Hindustan Times به &#8220;mixed reactions&#8221; می‌پردازه، با برخی کاربران که پرامپت‌های خوب رو تست کردن.</li>
+
+<li><strong>عمومی</strong>: بیش از ۱۵ پست X در ۴ روز اخیر، بیشتر خبری (مثل @ctgptlb که Vibes رو با ChatGPT Pulse مقایسه کرد)، و ۱۰ نتیجه وب با تمرکز روی launch. KnowYourMeme حتی memeهایی در مورد &#8220;AI Vibes Feed&#8221; ساخته.</li>
+</ul>
+
+<h4>۷. تأثیرات آینده و نظر من</h4>
+
+<p>Vibes می‌تونه متا رو به رهبر AI video تبدیل کنه، با پتانسیل برای ابزارهای agentic (مثل remix خودکار) و درآمد از ads در فید. اما اگر &#8220;slop&#8221; حل نشه، ممکنه کاربران رو دلسرد کنه – متا نیاز به مدل‌های بهتر (مثل Llama 5) داره. تصور کنید: فید شخصی با ویدیوهای remix‌شده برای برندها یا آموزش، اما چالش اصلی تعادل خلاقیت و اصالته. در کل، قدم مثبتیه، اما موفقیتش به feedback بستگی داره.<br><br></p>
+<p><a href="https://primesys.ir/" target="_blank"><strong>پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</strong></a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-29T09:10:47.000Z","children":"۷ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"META فید ویدیویی هوش مصنوعی را معرفی می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"Vibes یک فید پیش‌نمایش (early preview) هست که در اپ Meta AI و وبسایت meta.ai راه‌اندازی شده. این فید جایگزین &#8220;Discover feed&#8221; قبلی می‌شه که روی پرامپت‌ها تمرکز داشت، و حالا کاملاً به ویدیوهای کوتاه AI-تولیدشده اختصاص داره. هدف اصلی: الهام‌بخشی خلاقانه و آزمایش آسان ابزارهای رسانه‌ای AI، بدون نیاز به شروع از "}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2e:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2f:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agentic-ai",{"children":["$","bdi",null,{"children":["#","Agentic AI"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","meta",{"children":["$","bdi",null,{"children":["#","Meta"]}]}],["$","span","midjourney",{"children":["$","bdi",null,{"children":["#","Midjourney"]}]}],["$","span","superintelligence",{"children":["$","bdi",null,{"children":["#","Superintelligence"]}]}],["$","span","tiktok",{"children":["$","bdi",null,{"children":["#","TikTok"]}]}],["$","span","vibes",{"children":["$","bdi",null,{"children":["#","Vibes"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12551",{"href":"/fa/news/متا-استارتآپ-ai-چینی-manus-را-خرید-تا-کاربرا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-03T08:00:58.000Z","children":"۱۳ دی ۱۴۰۴"}],["$","h3",null,{"children":"متا استارت‌آپ AI چینی Manus را خرید تا کاربران پولی اضافه کند"}],["$","p",null,{"children":"رقابت AI را شدیدتر می‌کند، ممکن است ۲۵٪ کاربران آسیایی را به متا سوق دهد."}]]}],["$","$L3","legacy-12152",{"href":"/fa/news/مدلهای-جدید-هوش-مصنوعی-متا-چالش-جدید","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-21T09:54:09.000Z","children":"۳۰ آذر ۱۴۰۴"}],["$","h3",null,{"children":"مدل‌های جدید هوش مصنوعی متا چالش جدیدی برای گوگل و OpenAI ایجاد می‌کند"}],["$","p",null,{"children":"رقابت در generative AI را شدیدتر می‌کند، ممکن است ۲۰٪ سهم بازار را به متا منتقل کند."}]]}],["$","$L3","legacy-12014",{"href":"/fa/news/meta-مدل-llama-4-1-را-با-قابلیتهای-agentic-پیشرفته-منتش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-17T10:37:03.000Z","children":"۲۶ آذر ۱۴۰۴"}],["$","h3",null,{"children":"Meta مدل Llama 4.1 را با قابلیت‌های agentic پیشرفته منتشر کرد، دقت ۹۸٪ در وظایف زنجیره‌ای"}],["$","p",null,{"children":"مدل‌های باز را پیشرفته‌تر می‌کند، ممکن است ۲۵٪ توسعه‌دهندگان را به Llama سوق دهد و رقابت با Claude را داغ‌تر سازد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/اسپاتیفای-محافظتهای-هوش-مصنوعی-را-بر","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"اسپاتیفای محافظت‌های هوش مصنوعی را برای هنرمندان، ترانه‌سرایان و تهیه‌کنندگان تقویت می‌کند"}]]}],["$","$L3",null,{"href":"/fa/news/chatgpt-یک-ابزار-اطلاعرسانی-صبحگاهی-دریاف","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"ChatGPT یک ابزار اطلاع‌رسانی صبحگاهی دریافت می‌کند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"META فید ویدیویی هوش مصنوعی را معرفی می‌کند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"Vibes یک فید پیش‌نمایش (early preview) هست که در اپ Meta AI و وبسایت meta.ai راه‌اندازی شده. این فید جایگزین &#8220;Discover feed&#8221; قبلی می‌شه که روی پرامپت‌ها تمرکز داشت، و حالا کاملاً به ویدیوهای کوتاه AI-تولیدشده اختصاص داره. هدف اصلی: الهام‌بخشی خلاقانه و آزمایش آسان ابزارهای رسانه‌ای AI، بدون نیاز به شروع از "}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/meta-%D9%81%DB%8C%D8%AF-%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B1%D8%A7-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%85%DB%8C%DA%A9%D9%86/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/meta-%D9%81%DB%8C%D8%AF-%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B1%D8%A7-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%85%DB%8C%DA%A9%D9%86/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/meta-%D9%81%DB%8C%D8%AF-%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B1%D8%A7-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%85%DB%8C%DA%A9%D9%86/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/meta-%D9%81%DB%8C%D8%AF-%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B1%D8%A7-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%85%DB%8C%DA%A9%D9%86/"}],["$","meta","16",{"property":"og:title","content":"META فید ویدیویی هوش مصنوعی را معرفی می‌کند"}],["$","meta","17",{"property":"og:description","content":"Vibes یک فید پیش‌نمایش (early preview) هست که در اپ Meta AI و وبسایت meta.ai راه‌اندازی شده. این فید جایگزین &#8220;Discover feed&#8221; قبلی می‌شه که روی پرامپت‌ها تمرکز داشت، و حالا کاملاً به ویدیوهای کوتاه AI-تولیدشده اختصاص داره. هدف اصلی: الهام‌بخشی خلاقانه و آزمایش آسان ابزارهای رسانه‌ای AI، بدون نیاز به شروع از "}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/meta-%D9%81%DB%8C%D8%AF-%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B1%D8%A7-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%85%DB%8C%DA%A9%D9%86/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}]}],"$L2d"]}]
+f:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+15:true
+30:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1c:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1d:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1e:["$","meta","24",{"property":"og:image:alt","content":"META فید ویدیویی هوش مصنوعی را معرفی می‌کند"}]
+1f:["$","meta","25",{"property":"og:type","content":"article"}]
+20:["$","meta","26",{"property":"article:published_time","content":"2025-09-29T09:10:47.000Z"}]
+21:["$","meta","27",{"property":"article:modified_time","content":"2025-09-30T18:58:55.000Z"}]
+22:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+23:["$","meta","29",{"name":"twitter:title","content":"META فید ویدیویی هوش مصنوعی را معرفی می‌کند"}]
+24:["$","meta","30",{"name":"twitter:description","content":"Vibes یک فید پیش‌نمایش (early preview) هست که در اپ Meta AI و وبسایت meta.ai راه‌اندازی شده. این فید جایگزین &#8220;Discover feed&#8221; قبلی می‌شه که روی پرامپت‌ها تمرکز داشت، و حالا کاملاً به ویدیوهای کوتاه AI-تولیدشده اختصاص داره. هدف اصلی: الهام‌بخشی خلاقانه و آزمایش آسان ابزارهای رسانه‌ای AI، بدون نیاز به شروع از "}]
+25:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+26:["$","meta","32",{"name":"twitter:image:alt","content":"META فید ویدیویی هوش مصنوعی را معرفی می‌کند"}]
+27:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+28:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+29:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2a:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2b:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2c:["$","$L30","38",{}]
+2d:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

@@ -1,0 +1,189 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6fa,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/هند-نسبت-به-اتکا-بیش-از-حد-به-ai-در-دادگاه#article","headline":"هند نسبت به اتکا بیش از حد به AI در دادگاه‌ها هشدار داد","description":"این اتفاق یادآوری می‌کند که هرچند AI می‌تواند ابزار کمکی قوی باشد، در حوزه‌هایی مثل قانون و عدالت که «دقت، صحت و مسئولیت» حیاتی است، ریسک اشتباهات جدی دارد.","inLanguage":"fa-IR","datePublished":"2025-11-30T09:01:47.000Z","dateModified":"2025-11-30T09:02:29.000Z","articleSection":"قوانین","keywords":"AI, ChatGPT, Gemini, India, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/هند-نسبت-به-اتکا-بیش-از-حد-به-ai-در-دادگاه"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/هند-نسبت-به-اتکا-بیش-از-حد-به-ai-در-دادگاه#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"قوانین","item":"https://amirmotefaker.ir/fa/news/هند-نسبت-به-اتکا-بیش-از-حد-به-ai-در-دادگاه"}]}]}4:T2af7,<p>در کنفرانسی قضایی در جنوب هند، قاضیان نسبت به استفاده بیش از حد از AI در صدور حکم هشدار دادند، چرا که نمونه‌هایی از <a href="https://timesofindia.indiatimes.com/city/bengaluru/judges-caution-against-artificial-intelligence-in-courts-flag-hallucinated-citations/articleshow/125662932.cms" target="_blank">«استناد خیالی» (hallucinated citations) و حکم‌های ساختگی</a> گزارش شده‌اند.</p>
+
+<p>آن‌ها تأکید کردند که AI نباید جای قضاوت انسانی را بگیرد و نیاز به بازبینی دقیق انسانی دارد.<br><strong>تحلیل:</strong> این اتفاق یادآوری می‌کند که هرچند AI می‌تواند ابزار کمکی قوی باشد، در حوزه‌هایی مثل قانون و عدالت که «دقت، صحت و مسئولیت» حیاتی است، ریسک اشتباهات جدی دارد. استفاده کورکورانه — حتی به نفع سرعت — می‌تواند اعتماد عمومی و مشروعیت نظام عدالت را خدشه‌دار کند.</p>
+
+<h2><strong>1) مسئله اصلی چیست؟</strong></h2>
+
+<p>قاضیان هندی گزارش داده‌اند که استفاده از AI در برخی پرونده‌ها باعث بروز <strong>استنادهای ساختگی (Hallucinated Citations)</strong> و حتی <strong>احکام جعلی</strong> شده است.<br>این یعنی مدل‌های زبانی — که گاهی تصور می‌شود «همه چیز را می‌دانند» — ممکن است اسنادی بسازند که در دنیای واقعی وجود خارجی ندارد.</p>
+
+<p>این مشکل در سیستم قضایی بسیار خطرناک‌تر از حوزه‌های عادی است چون:</p>
+
+<ul>
+<li>هر جمله اشتباه می‌تواند <strong>سرنوشت یک انسان</strong> را تغییر دهد.</li>
+
+<li>استنادهای ساختگی می‌توانند روند دادرسی را <strong>گمراه یا منحرف</strong> کنند.</li>
+
+<li>اشتباهات AI می‌تواند روی <strong>سابقه قضایی، حقوق اجتماعی، یا حتی آزادی افراد</strong> تأثیر بگذارد.</li>
+</ul>
+<hr>
+🔥 2) چرا این هشدار مهم است؟
+
+<h3><strong>قوه قضاییه، حساس‌ترین حوزه برای دقت و صحت است.</strong></h3>
+
+<p>در پزشکی ممکن است نسخه اشتباه قابل اصلاح باشد.<br>در کسب‌وکار ممکن است ضرر مالی جبران شود.<br>اما در عدالت قضایی:<br><strong>یک اشتباه = نقض حق یک انسان + آسیب به اعتماد عمومی.</strong></p>
+
+<p>سیستم قضایی روی سه ستون استوار است:</p>
+
+<ul>
+<li>دقت</li>
+
+<li>شفافیت</li>
+
+<li>مسئولیت‌پذیری</li>
+</ul>
+
+<p>AI هیچ‌کدام از این سه را ذاتاً تضمین نمی‌کند.</p>
+<hr>
+⚠️ 3) ریشه مشکل: «توهم واقعیت» در مدل‌های زبانی
+
+<p>مدل‌های زبانی مثل ChatGPT، Gemini و… همیشه بر اساس <strong>احتمال کلمات تولید می‌کنند</strong> نه بر اساس «دانش قطعی و تأییدشده».<br>بنابراین ممکن است:</p>
+
+<ul>
+<li>نام یک پرونده واقعی را با پرونده ساختگی ترکیب کند</li>
+
+<li>متنی شبیه یک حکم رسمی بسازد</li>
+
+<li>عنوان مقاله علمی اختراع کند</li>
+
+<li>بندهای قانونی غیرواقعی تولید کند</li>
+</ul>
+
+<p>برای حوزه حقوق، این <strong>توهم دقت</strong> یک تهدید واقعی است.</p>
+<hr>
+🧠 4) چرا با وجود خطرها، قاضیان به AI گرایش پیدا کرده‌اند؟
+
+<p>سه دلیل اصلی:</p>
+
+<h3><strong>1. حجم عظیم پرونده‌ها</strong></h3>
+
+<p>کشورهایی مثل هند، آمریکا، برزیل و حتی ایران با <strong>ترافیک بالای پرونده</strong> مواجه‌اند.<br>AI می‌تواند خلاصه‌سازی، تحلیل متن، دسته‌بندی و جست‌وجوی سریع انجام دهد.</p>
+
+<h3><strong>2. فشار برای افزایش سرعت دادرسی</strong></h3>
+
+<p>هوش مصنوعی می‌تواند پیش‌نویس رأی یا تحلیل حقوقی تولید کند و باعث کاهش زمان پردازش پرونده شود.</p>
+
+<h3><strong>3. کمبود نیروی متخصص در برخی مناطق</strong></h3>
+
+<p>به‌خصوص در مناطق دورافتاده.</p>
+
+<p>اما مشکل اینجاست:<br><strong>سرعت بیشتر ≠ دقت بیشتر</strong></p>
+<hr>
+🛑 5) پیامدهای استفاده نابجای AI در دادگاه‌ها
+
+<h3><strong>الف) کاهش اعتماد عمومی</strong></h3>
+
+<p>اگر مردم حس کنند «ماشین» دارد برایشان رأی می‌دهد، اعتماد به عدالت کاهش می‌یابد.</p>
+
+<h3><strong>ب) گسترش احکام نادرست</strong></h3>
+
+<p>AI می‌تواند اشتباه کند اما «با اعتماد کامل» اشتباه را ارائه دهد — که خطرناک‌تر است.</p>
+
+<h3><strong>ج) مشکلات اخلاقی و حقوقی</strong></h3>
+
+<p>چه کسی مسئول اشتباه است؟<br>قاضی؟<br>سازنده مدل؟<br>دولت؟</p>
+
+<p>در جهان هنوز قانون مشخصی برای این مسائل وجود ندارد.</p>
+<hr>
+🛠 6) راه‌حل چیست؟ (آنچه هند گفت + آنچه باید انجام شود)
+
+<h3><strong>۱. Human-in-the-loop به‌عنوان شرط الزامی</strong></h3>
+
+<p>AI می‌تواند پیشنهاد بدهد، نه حکم صادر کند.</p>
+
+<h3><strong>2. ایجاد نسخه‌های بومی‌شده و قانونی</strong></h3>
+
+<p>مدل‌هایی که مخصوص قوانین یک کشور آموزش دیده‌اند — نه مدل‌های عمومی.</p>
+
+<h3><strong>3. ابزارهای AI با قابلیت Citation Verification</strong></h3>
+
+<p>مدل‌هایی که استناد را از دیتابیس رسمی حقوقی استخراج کنند نه تولید کنند.</p>
+
+<h3><strong>4. آموزش رسمی برای قاضیان و وکلا</strong></h3>
+
+<p>در نظرسنجی‌های مشابه دیده شده:</p>
+
+<blockquote>
+<p>فقط ۱۸٪ کارمندان آموزش رسمی AI دریافت کرده‌اند.<br>این برای حوزه حقوقی بسیار ناکافی است.</p>
+</blockquote>
+
+<h3><strong>5. تدوین قوانین اخلاقی و چارچوب حکمرانی AI</strong></h3>
+
+<p>مثل:</p>
+
+<ul>
+<li>شفافیت</li>
+
+<li>قابل audit بودن</li>
+
+<li>جلوگیری از تبعیض الگوریتمی</li>
+
+<li>ثبت کامل «منطق تصمیم‌گیری» AI</li>
+</ul>
+<hr>
+📌 جمع‌بندی کوتاه
+
+<p>استفاده از AI در دادگاه‌ها می‌تواند سرعت دادرسی را بالا ببرد اما <strong>ریسک اشتباهات قضایی، استنادهای ساختگی و احکام نادرست</strong> بسیار بالاست. هشدار قاضیان هند نشان می‌دهد که هوش مصنوعی باید <strong>ابزار کمکی</strong> باشد، نه <strong>مرجع اصلی قضاوت</strong>.<br>بدون آموزش، قوانین شفاف و نظارت انسانی، استفاده از AI در قوه قضاییه می‌تواند به جای عدالت، <strong>بی‌عدالتی سریع‌تر</strong> ایجاد کند.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"قوانین"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-30T09:01:47.000Z","children":"۹ آذر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","قوانین",{"className":"NewsExperience-module__WTt2zq__catChip","children":"قوانین"}],["$","span","دادگاه",{"className":"NewsExperience-module__WTt2zq__catChip","children":"دادگاه"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"هند نسبت به اتکا بیش از حد به AI در دادگاه‌ها هشدار داد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این اتفاق یادآوری می‌کند که هرچند AI می‌تواند ابزار کمکی قوی باشد، در حوزه‌هایی مثل قانون و عدالت که «دقت، صحت و مسئولیت» حیاتی است، ریسک اشتباهات جدی دارد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","india",{"children":["$","bdi",null,{"children":["#","India"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12557",{"href":"/fa/news/چین-قوانین-پیشنهادی-برای-تنظیم-ai-با-تعا-2","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-03T08:05:54.000Z","children":"۱۳ دی ۱۴۰۴"}],["$","h3",null,{"children":"چین قوانین پیشنهادی برای تنظیم AI با تعامل انسانی صادر کرد"}],["$","p",null,{"children":"استانداردهای جهانی را تحت تأثیر قرار می‌دهد، ممکن است ۲۰٪ مقررات اخلاقی را تغییر دهد."}]]}],["$","$L3","legacy-12352",{"href":"/fa/news/چین-قوانین-پیشنهادی-برای-تنظیم-هوش-مصن","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-28T08:00:09.000Z","children":"۷ دی ۱۴۰۴"}],["$","h3",null,{"children":"چین قوانین پیشنهادی برای تنظیم هوش مصنوعی با تعامل انسانی صادر کرد"}],["$","p",null,{"children":"مقررات AI را جهانی‌تر می‌کند، ممکن است ۲۰٪ استانداردهای بین‌المللی را تحت تأثیر قرار دهد."}]]}],["$","$L3","legacy-9725",{"href":"/fa/news/google-سرمایهگذاری-عظیم-۲۴-میلیارد-دلار-د","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-19T09:19:53.000Z","children":"۲۷ مهر ۱۴۰۴"}],["$","h3",null,{"children":"Google سرمایه‌گذاری عظیم ۲۴ میلیارد دلار در هند و آمریکا برای زیرساخت‌های AI اعلام کرد"}],["$","p",null,{"children":"گوگل گفت که برنامه دارد ۱۵ میلیارد دلار در هند و ۹ میلیارد دلار در ایالات متحده برای توسعه زیرساخت داده و هوش مصنوعی سرمایه‌گذاری کند. این سرمایه‌گذاری شامل ایجاد مراکز داده جدید و کابل‌های بین‌مللی نیز می‌شود."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/رشد-سرمایهگذاری-در-استارتاپهای-ai-آم","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"رشد سرمایه‌گذاری در استارتاپ‌های AI آمریکا"}]]}],["$","$L3",null,{"href":"/fa/news/آمازون-۵۰-میلیارد-دلار-برای-گسترش-ابرر","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"آمازون ۵۰ میلیارد دلار برای گسترش ابررایانه‌های AI سرمایه‌گذاری می‌کند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"هند نسبت به اتکا بیش از حد به AI در دادگاه‌ها هشدار داد | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این اتفاق یادآوری می‌کند که هرچند AI می‌تواند ابزار کمکی قوی باشد، در حوزه‌هایی مثل قانون و عدالت که «دقت، صحت و مسئولیت» حیاتی است، ریسک اشتباهات جدی دارد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D9%87%D9%86%D8%AF-%D9%86%D8%B3%D8%A8%D8%AA-%D8%A8%D9%87-%D8%A7%D8%AA%DA%A9%D8%A7-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AD%D8%AF-%D8%A8%D9%87-ai-%D8%AF%D8%B1-%D8%AF%D8%A7%D8%AF%DA%AF%D8%A7%D9%87/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%87%D9%86%D8%AF-%D9%86%D8%B3%D8%A8%D8%AA-%D8%A8%D9%87-%D8%A7%D8%AA%DA%A9%D8%A7-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AD%D8%AF-%D8%A8%D9%87-ai-%D8%AF%D8%B1-%D8%AF%D8%A7%D8%AF%DA%AF%D8%A7%D9%87/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%87%D9%86%D8%AF-%D9%86%D8%B3%D8%A8%D8%AA-%D8%A8%D9%87-%D8%A7%D8%AA%DA%A9%D8%A7-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AD%D8%AF-%D8%A8%D9%87-ai-%D8%AF%D8%B1-%D8%AF%D8%A7%D8%AF%DA%AF%D8%A7%D9%87/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%87%D9%86%D8%AF-%D9%86%D8%B3%D8%A8%D8%AA-%D8%A8%D9%87-%D8%A7%D8%AA%DA%A9%D8%A7-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AD%D8%AF-%D8%A8%D9%87-ai-%D8%AF%D8%B1-%D8%AF%D8%A7%D8%AF%DA%AF%D8%A7%D9%87/"}],["$","meta","16",{"property":"og:title","content":"هند نسبت به اتکا بیش از حد به AI در دادگاه‌ها هشدار داد"}],["$","meta","17",{"property":"og:description","content":"این اتفاق یادآوری می‌کند که هرچند AI می‌تواند ابزار کمکی قوی باشد، در حوزه‌هایی مثل قانون و عدالت که «دقت، صحت و مسئولیت» حیاتی است، ریسک اشتباهات جدی دارد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D9%87%D9%86%D8%AF-%D9%86%D8%B3%D8%A8%D8%AA-%D8%A8%D9%87-%D8%A7%D8%AA%DA%A9%D8%A7-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AD%D8%AF-%D8%A8%D9%87-ai-%D8%AF%D8%B1-%D8%AF%D8%A7%D8%AF%DA%AF%D8%A7%D9%87/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"هند نسبت به اتکا بیش از حد به AI در دادگاه‌ها هشدار داد"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-11-30T09:01:47.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-11-30T09:02:29.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"هند نسبت به اتکا بیش از حد به AI در دادگاه‌ها هشدار داد"}]
+20:["$","meta","30",{"name":"twitter:description","content":"این اتفاق یادآوری می‌کند که هرچند AI می‌تواند ابزار کمکی قوی باشد، در حوزه‌هایی مثل قانون و عدالت که «دقت، صحت و مسئولیت» حیاتی است، ریسک اشتباهات جدی دارد."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"هند نسبت به اتکا بیش از حد به AI در دادگاه‌ها هشدار داد"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

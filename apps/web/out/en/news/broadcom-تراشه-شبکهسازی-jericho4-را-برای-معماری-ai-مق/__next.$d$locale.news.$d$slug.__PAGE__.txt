@@ -1,0 +1,383 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7ac,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/broadcom-تراشه-شبکهسازی-jericho4-را-برای-معماری-ai-مق#article","headline":"Broadcom تراشه شبکه‌سازی Jericho4 را برای معماری AI مقیاس‌پذیر رونمایی کرد","description":"Broadcom تراشه جدید Jericho4 را معرفی کرد؛ هدف آن پشتیبانی از زیرساخت شبکه‌ای برای AI در دیتاسنترهای توزیع‌شده تا شعاع ۹۶ کیلومتر است. تراشه از حافظه HBM استفاده می‌کند و با تولید روی فرآیند ۳ نانومتری TSMC ساخته شده.","inLanguage":"en-US","datePublished":"2025-08-05T17:17:57.000Z","dateModified":"2025-08-05T17:30:08.000Z","articleSection":"هوش مصنوعی","keywords":"AI, AMD, Broadcom, ByteDance, Google, HBM, Jericho4, Meta, Nvidia, OpenAI, RoCE, هوش مصنوعی","wordCount":2000,"timeRequired":"PT10M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/broadcom-تراشه-شبکهسازی-jericho4-را-برای-معماری-ai-مق"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/broadcom-تراشه-شبکهسازی-jericho4-را-برای-معماری-ai-مق#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/broadcom-تراشه-شبکهسازی-jericho4-را-برای-معماری-ai-مق"}]}]}4:T5dbc,<ul>
+<li>Broadcom تراشه جدید <a href="https://www.networkworld.com/article/4034136/broadcom-expands-ai-networking-portfolio-with-jericho4-ethernet-fabric-router.html" target="_blank"><strong>Jericho4</strong></a> را معرفی کرد؛ هدف آن پشتیبانی از زیرساخت شبکه‌ای برای <a href="https://www.techpowerup.com/339620/broadcom-ships-jericho4-51-2-tbps-ai-router-chip-with-3-2-tbps-hyperports" target="_blank"><strong>AI در دیتاسنترهای توزیع‌شده</strong></a> تا شعاع ۹۶ کیلومتر است.</li>
+
+<li>تراشه از حافظه <a href="https://www.techzine.eu/news/infrastructure/133530/broadcom-launches-jericho4-for-scalable-data-center-networks/" target="_blank"><strong>HBM</strong></a> استفاده می‌کند و با تولید روی فرآیند <a href="https://www.capacitymedia.com/article/jericho-broadcom-chip-to-advance-ai-data-centre-networks" target="_blank"><strong>۳ نانومتری TSMC</strong></a> ساخته شده.</li>
+
+<li>هر سیستم دارای ظرفیت اتصال تا <a href="https://www.reuters.com/business/media-telecom/broadcom-launches-jericho-chip-advance-ai-data-center-networks-2025-08-04/" target="_blank"><strong>۴۵۰۰ تراشه</strong> </a>است و قابلیت رمزگذاری انتقال داده برای امنیت بالا فراهم شده.</li>
+</ul>
+
+<h4>تحلیل:</h4>
+
+<ul>
+<li>Jericho4 گامی کلیدی برای رهایی دیتاسنترها از محدودیت‌های شبکه‌ای و حمایت از <a href="https://www.sdxcentral.com/news/broadcom-unveils-jericho4-chip-to-connect-ai-workloads-across-data-centers/" target="_blank"><strong>AI hyperscale</strong></a> محسوب می‌شود.</li>
+
+<li>تاخیر کمتر و پهنای باند بالا باعث کاهش bottleneck در انتقال داده‌های AI می‌شود.</li>
+
+<li>امکان تکثیر شبکه‌های AI بین دیتاسنترهای مختلف و تقویت امنیت داده دارد.</li>
+</ul>
+
+<h3>معرفی کلی تراشه Jericho 4</h3>
+
+<p>Broadcom در تاریخ ۴ اوت ۲۰۲۵ از نسل جدید تراشه شبکه Jericho 4 رونمایی کرد که به‌طور ویژه برای پشتیبانی از زیرساخت‌های مقیاس‌پذیر هوش مصنوعی طراحی شده است. این تراشه در کنار خانواده Tomahawk 6 و Tomahawk Ultra، بخشی از پورتفولیوی کامل شبکه AI Broadcom است.</p>
+<hr>
+<h3>قابلیت‌های فنی کلیدی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ویژگی</th>
+<th>مقدار / توضیح</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>سرعت HyperPort</td>
+<td>3.2 ترابیت بر ثانیه (Tbps) بر هر پورت</td>
+</tr>
+<tr>
+<td>تعداد پورت‌ها در یک سیستم</td>
+<td>تا 36,000 HyperPorts (معادل ~1 میلیون XPU)</td>
+</tr>
+<tr>
+<td>حافظه داخلی تراشه</td>
+<td>حافظه HBM مشابه آنچه در GPUهای Nvidia / AMD استفاده می‌شود؛ تا 160 برابر بافر بیشتر نسبت به حافظه استاندارد</td>
+</tr>
+<tr>
+<td>فناوری ساخت</td>
+<td>فرآیند 3 نانومتری TSMC برای افزایش چگالی ترانزیستور و بهره‌وری انرژی </td>
+</tr>
+<tr>
+<td>قابلیت مسافت شبکه‌بندی</td>
+<td>انتقال داده بدون افت بسته (lossless) و پشتیبانی از RoCE تا بیش از 100 کیلومتر</td>
+</tr>
+<tr>
+<td>امنیت ارتباط</td>
+<td>رمزنگاری در سطح MACsec روی تمامی پورت‌ها با سرعت کامل خط (line-rate) بدون افت عملکرد</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>اهمیت در زمینه AI توزیع‌شده</h3>
+
+<ul>
+<li>با رشد مدل‌های بزرگ هوش مصنوعی، نیاز به لینک‌های شبکه‌ای با <strong>تاخیر بسیار پایین، پهنای باند بالا و انتقال بدون خطا</strong> بین مراکز داده افزایشی داشته است.</li>
+
+<li>Jericho 4 با پشتیبانی از چند دیتاسنتر تا شعاع ۱۰۰+ کیلومتر، امکان آموزش و اجرای AI در مناطق مختلف جغرافیایی را فراهم می‌کند؛ بدون آنکه حرکت داده‌ها تنگنا ایجاد کند.</li>
+
+<li>ترکیب با Tomahawk Ultra و Tomahawk 6 امکان طراحی زیربنای شبکه‌ای باز و مقیاس‌پذیر روی Rack و مناطق گسترده را ایجاد می‌کند.</li>
+</ul>
+<hr>
+<h3>مزایا و دستاوردهای اقتصادی و فنی</h3>
+
+<h4>عملکرد بالا</h4>
+
+<p>با تراشه‌ای که می‌تواند حجم ترافیک شبکه را بلاک‌کرده تا congestion رفع شود و سپس ادامه حرکت بدون packet loss دارد، عملکرد AI به شکل چشم‌گیری بهبود می‌یابد.</p>
+
+<h4>کاهش هزینه‌های زیرساخت</h4>
+
+<p>با تمرکز توزیع مراکز داده، نیاز به ساخت دیتاسنترهای بزرگ متمرکز کاهش می‌یابد. این امکان ایجاد مراکز نزدیک‌تر به کاربر نهایی (برای کاهش latency) را بدون افزایش پیچیدگی مدیریت فراهم می‌کند.</p>
+
+<h4>امنیت در سطح سخت‌افزار</h4>
+
+<p>رمزنگاری مادامی‌که در حد خط کامل در MACsec انجام شود، بدون هزینه عملکردی افزوده قابل توجه، باعث افزایش امنیت داده‌ها می‌شود.</p>
+
+<h4>بازار پویا برای Broadcom</h4>
+
+<p>پس انتشار سهام Broadcom در روز رونمایی Jericho 4 افزایش ۳.۲٪ داشت و در لیست‌های برجسته بورس قرار گرفت.</p>
+<hr>
+<h3>موقعیت معماری و نقشه راه شبکه AI</h3>
+
+<ul>
+<li><strong>سطح Rack:</strong> Tomahawk Ultra</li>
+
+<li><strong>سطح Cross-Rack یا دیتا‌سنتر:</strong> Tomahawk 6</li>
+
+<li><strong>سطح بین دیتاسنتر (Distributed AI Fabric):</strong> Jericho 4</li>
+</ul>
+
+<p>این ساختار امکان ایجاد ابرخواری شبکه‌ای در مقیاس ملی یا بین‌شهری را برای AI فراهم می‌کند.</p>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<p>Broadcom با Jericho 4 نه صرفا یک سوئیچ شبکه سریع‌تر را معرفی کرده، بلکه <strong>زیربنا و ستون فقرات سخت‌افزاری AI توزیع‌شده آینده را پایه‌ریزی کرده است</strong>. این امکان:</p>
+
+<ul>
+<li>اتصال تا یک میلیون XPU میان دیتاسنترها،</li>
+
+<li>کاهش شدید تنگناهای شبکه،</li>
+
+<li>انتقال امن و بدون بافر خطا،</li>
+
+<li>و طراحی بر مبنای استانداردهای باز (UEC)</li>
+</ul>
+
+<p>را فراهم می‌کند.</p>
+
+<p>برای شرکت‌هایی مانند AWS، Microsoft و Google که مراکز داده گسترده برای AI دارند، این فناوری امکان تسریع توسعه و مدیریت توزیع‌شده را بدون نیاز به تغییر بنیادین در طراحی فراهم می‌کند. همچنین برای بازار ایران، الگویی الهام‌بخش برای طراحی شبکه داخلی AI با اتصال چند دیتا‌سنتر در استان‌ها است.</p>
+
+<h3> </h3>
+<hr>
+<h3><strong>نکات کلیدی</strong></h3>
+
+<ol>
+<li><strong>معرفی جریکو۴</strong>:</li>
+</ol>
+
+<ul>
+<li>شرکت برادکام اعلام کرد که عرضه روتر اترنت جریکو۴ را آغاز کرده است. این پلتفرم برای اتصال بیش از یک میلیون شتاب‌دهنده (مانند GPU و TPU) در چندین مرکز داده طراحی شده و از بارهای کاری هوش مصنوعی توزیع‌شده پشتیبانی می‌کند.</li>
+
+<li>جریکو۴ با ارائه پهنای باند بالاتر، امنیت بهبودیافته و عملکرد بدون افت بسته (lossless) موانع مقیاس‌پذیری زیرساخت‌های هوش مصنوعی را برطرف می‌کند.</li>
+
+<li>این محصول مکمل تراشه‌های Tomahawk 6 و Tomahawk Ultra برادکام است و مجموعه کاملی برای محاسبات با کارایی بالا (HPC) و محیط‌های هوش مصنوعی ارائه می‌دهد.</li>
+</ul>
+
+<ol>
+<li><strong>ویژگی‌های فنی جریکو۴</strong>:</li>
+</ol>
+
+<ul>
+<li><strong>حافظه با پهنای باند بالا (HBM)</strong>: جریکو۴ از حافظه HBM برای بافرینگ بسته‌ها استفاده می‌کند که تا ۱۶۰ برابر ظرفیت بافرینگ بیشتری نسبت به حافظه روی تراشه فراهم می‌کند. این ویژگی عملکرد بدون افت بسته را در شبکه‌های با ترافیک سنگین تضمین می‌کند.</li>
+
+<li><strong>پشتیبانی از HyperPort</strong>: هر سیستم جریکو۴ می‌تواند تا ۳۶,۰۰۰ پورت HyperPort با سرعت ۳.۲ ترابیت بر ثانیه (Tbps) را پشتیبانی کند.</li>
+
+<li><strong>اتصال بلندبرد</strong>: جریکو۴ از پروتکل RoCE (RDMA over Converged Ethernet) برای انتقال داده در مسافت‌های بیش از ۱۰۰ کیلومتر پشتیبانی می‌کند.</li>
+
+<li><strong>امنیت</strong>: رمزنگاری MACsec در سطح خط (line-rate) برای ترافیک بین مراکز داده ارائه می‌دهد.</li>
+
+<li><strong>مصرف انرژی پایین</strong>: استفاده از فرآیند ۳ نانومتری شرکت TSMC (تایوان) باعث افزایش چگالی ترانزیستورها، تعداد پورت‌های بیشتر و بهره‌وری انرژی بالاتر می‌شود.</li>
+</ul>
+
+<ol>
+<li><strong>مزایای جریکو۴ برای هوش مصنوعی</strong>:</li>
+</ol>
+
+<ul>
+<li><strong>پردازش سریع‌تر داده‌ها</strong>: استفاده از HBM ظرفیت حافظه را افزایش داده و مصرف انرژی رابط حافظه را کاهش می‌دهد، که منجر به پردازش سریع‌تر داده‌ها نسبت به روش‌های سنتی بافرینگ می‌شود.</li>
+
+<li><strong>حذف گلوگاه‌ها</strong>: جریکو۴ با مدیریت تراکم محلی و در زمان واقعی، نیاز به سیگنالینگ پیچیده بین گره‌ها را در عملیات‌های پرترافیک هوش مصنوعی از بین می‌برد.</li>
+
+<li><strong>مقیاس‌پذیری بی‌سابقه</strong>: این محصول برای هماهنگی پردازش هوش مصنوعی توزیع‌شده در مزارع بزرگ GPU (GPU farms) ایده‌آل است و از توپولوژی‌های پیشرفته مانند hyper-mesh و سوپرکلاسترهای GPU پشتیبانی می‌کند.</li>
+</ul>
+
+<ol>
+<li><strong>تفاوت با جریکو۳</strong>:</li>
+</ol>
+
+<ul>
+<li>جریکو۴ برای اتصال بلندبرد (long-haul interconnect) بین مراکز داده در مکان‌های مختلف طراحی شده است، در حالی که جریکو۳ برای اتصال درون یک مرکز داده متمرکز بود.</li>
+
+<li>این ویژگی برای شرکت‌ها و ارائه‌دهندگان خدمات ابری که مراکز داده هوش مصنوعی را در مناطق جغرافیایی مختلف گسترش می‌دهند، حیاتی است.</li>
+</ul>
+
+<ol>
+<li><strong>تأثیر بر مراکز داده</strong>:</li>
+</ol>
+
+<ul>
+<li>جریکو۴ امکان جداسازی منابع محاسباتی و ذخیره‌سازی در فواصل مقیاس شهری (بیش از ۱۰۰ کیلومتر) را فراهم می‌کند و مناطق هوش مصنوعی منطقه‌ای انعطاف‌پذیرتر و مقاوم‌تری ایجاد می‌کند.</li>
+
+<li>پشتیبانی از سوئیچ‌های هوشمند (smart switches) با ادغام محاسبات، بافرینگ حافظه و تحلیل درون‌خطی در شبکه، رویکردی نوین به شبکه‌سازی ارائه می‌دهد.</li>
+
+<li>رمزنگاری روی تراشه امکان شبکه‌سازی با اعتماد صفر (zero-trust) را در سطح سخت‌افزار فراهم می‌کند و وابستگی به شبکه‌های روکش پیچیده یا فابریک‌های اختصاصی را کاهش می‌دهد.</li>
+</ul>
+
+<ol>
+<li><strong>تأثیر بر بازار</strong>:</li>
+</ol>
+
+<ul>
+<li>جریکو۴ می‌تواند طراحی مراکز داده متمرکز بر هوش مصنوعی را، به‌ویژه برای غول‌های ابری مانند AWS، مایکروسافت آژور و گوگل کلود، متحول کند.</li>
+
+<li>ترکیب جریکو۴ با تراشه‌های Tomahawk Ultra و Tomahawk 6 به شرکت‌ها و ارائه‌دهندگان خدمات ابری امکان می‌دهد تا بارهای کاری هوش مصنوعی را در شبکه‌ای از مراکز داده با کارایی بالا توزیع کنند، به‌جای تمرکز در یک مرکز داده واحد.</li>
+</ul>
+<hr>
+<h3><strong>نقل‌قول‌های کلیدی</strong>:</h3>
+
+<ul>
+<li><strong>رام ولاگا</strong> (معاون ارشد و مدیر کل گروه سوئیچینگ هسته‌ای برادکام):</li>
+
+<li>«خانواده جریکو۴ برای گسترش فابریک‌های اترنت در مقیاس هوش مصنوعی فراتر از مراکز داده طراحی شده و با RoCE بدون تراکم و HyperPort با سرعت ۳.۲ ترابیت بر ثانیه، بازدهی بی‌سابقه‌ای در اتصال ارائه می‌دهد.»</li>
+
+<li>«Scale Up Ethernet (SUE)، Tomahawk Ultra، Tomahawk 6 و جریکو۴ نقش مهمی در امکان‌پذیر کردن سیستم‌های محاسباتی توزیع‌شده در مقیاس بزرگ در داخل رک‌ها، بین رک‌ها و بین مراکز داده به‌صورت باز و سازگار ایفا می‌کنند.»</li>
+
+<li><strong>لیان جی سو</strong> (تحلیلگر ارشد اومدیا):</li>
+
+<li>«جریکو۴ از جریکو۳ بسیار متفاوت است. جریکو۴ برای اتصال بلندبرد طراحی شده، در حالی که جریکو۳ بر اتصال درون یک مرکز داده متمرکز بود. با گسترش مراکز داده هوش مصنوعی در مکان‌های مختلف، شرکت‌ها به اتصال‌های پایدار برای توزیع بارهای کاری هوش مصنوعی به‌صورت انعطاف‌پذیر و قابل اعتماد نیاز دارند.»</li>
+
+<li>«ترکیب جریکو۴ با سایر تراشه‌های برادکام به شرکت‌ها امکان سرمایه‌گذاری در مراکز داده hyperscale در مناطق جغرافیایی گسترده‌تر را می‌دهد.»</li>
+
+<li><strong>منیش راوات</strong> (تحلیلگر نیمه‌هادی TechInsights):</li>
+
+<li>«جریکو۴ امکان مقیاس‌پذیری بی‌سابقه‌ای را فراهم می‌کند و برای هماهنگی پردازش هوش مصنوعی توزیع‌شده در مزارع بزرگ GPU ایده‌آل است. HBM یکپارچه مدیریت تراکم محلی و در زمان واقعی را تسهیل می‌کند و رمزنگاری روی تراشه امنیت ترافیک بین مراکز داده را بدون افت عملکرد تضمین می‌کند.»</li>
+
+<li>«این پیشرفت‌ها جریکو۴ را فراتر از یک سوئیچ با کارایی بالا قرار داده و به‌عنوان پایه‌ای برای فابریک‌های شبکه هوش مصنوعی، از جمله توپولوژی‌های hyper-mesh و سوپرکلاسترهای GPU، مطرح می‌کند.»</li>
+</ul>
+<hr>
+<h3><strong>توضیحات فنی تکمیلی</strong>:</h3>
+
+<ul>
+<li><strong>فرآیند ساخت</strong>: جریکو۴ با استفاده از فرآیند ۳ نانومتری TSMC ساخته شده که چگالی ترانزیستور بالاتر، پورت‌های بیشتر و بهره‌وری انرژی بهتر را فراهم می‌کند.</li>
+
+<li><strong>پشتیبانی از RoCE</strong>: پروتکل RoCE امکان انتقال داده با تأخیر کم و بازدهی بالا را فراهم می‌کند که برای آموزش و استنتاج مدل‌های هوش مصنوعی حیاتی است.</li>
+
+<li><strong>مزایای HBM</strong>: حافظه HBM نسبت به حافظه‌های سنتی (مانند DDR) مصرف انرژی کمتری دارد و ظرفیت بالاتری ارائه می‌دهد، که برای مدیریت بارهای کاری سنگین هوش مصنوعی ضروری است.</li>
+
+<li><strong>امنیت</strong>: رمزنگاری MACsec در سطح سخت‌افزار امنیت بالایی را برای انتقال داده‌ها بین مراکز داده فراهم می‌کند، که در محیط‌های هوش مصنوعی حساس حیاتی است.</li>
+</ul>
+<hr>
+<h3><strong>تأثیر بر صنعت</strong>:</h3>
+
+<ul>
+<li>جریکو۴ با امکان اتصال مراکز داده در فواصل طولانی، انعطاف‌پذیری بیشتری در طراحی زیرساخت‌های هوش مصنوعی فراهم می‌کند.</li>
+
+<li>این محصول به hyperscalerها (مانند AWS، آژور و گوگل کلود) امکان می‌دهد تا بارهای کاری هوش مصنوعی را در شبکه‌ای از مراکز داده توزیع کنند، که باعث افزایش بهره‌وری و کاهش تمرکز جغرافیایی می‌شود.</li>
+
+<li>رویکرد &#8220;سوئیچ هوشمند&#8221; جریکو۴ با ادغام محاسبات، حافظه و تحلیل درون شبکه، نیاز به زیرساخت‌های پیچیده و اختصاصی را کاهش می‌دهد.</li>
+</ul>
+<hr><hr>
+<h3>رقبا و موقعیت Broadcom در بازار تراشه‌ها</h3>
+
+<p>بروادکام (Broadcom| AVGO) یکی از <strong>تولیدکنندگان پیشرو تراشه‌های AI سفارشی (ASIC)</strong> برای مراکز داده بزرگ است. با این حال در قلمرو تولید GPU عمومی، رقیب مستقیمی مثل Nvidia ندارد.</p>
+
+<h3>🔹 رقبا اصلی:</h3>
+
+<ul>
+<li><strong>Nvidia (NVDA):</strong> با سهم حدود 40٪ از بازار تراشه‌های AI در Q1 2025، رهبر بازار جهانی محسوب می‌شود.</li>
+
+<li><strong>AMD:</strong> با تمرکز بر CPU / GPU برای AI دیتاسنتر، در حال تصاحب سهم بازار Broadcom است.</li>
+
+<li><strong>Marvell Technology:</strong> فعال در ASICهای سفارشی برای کلاد و شبکه‌های AI، رقیب ضعیف‌تر ولی رو به رشد.</li>
+
+<li><strong>Qualcomm، TSMC (تولید تراشه طراحی‌شده توسط Broadcom)</strong> و سایر شرکت‌های fabless و foundry در حاشیه‌اند.</li>
+</ul>
+<hr>
+<h3>سهم بازار Broadcom و سهم‌بندی صنعت</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>شرکت</th>
+<th>سهم بازار تراشه AI (Q1 2025)</th>
+<th>نکات کلیدی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Broadcom (AVGO)</strong></td>
+<td>حدود <strong>15٪</strong> از کل فروش تراشه‌های AI و شبکه‌ای</td>
+<td>پیشرو در ASICهای کلاد با پیمانکاران بزرگ</td>
+</tr>
+<tr>
+<td><strong>Nvidia (NVDA)</strong></td>
+<td>حدود <strong>40٪</strong> از بازار تراشه‌های AI</td>
+<td>رهبر روشن در طراحی GPU عمومی برای AI</td>
+</tr>
+<tr>
+<td><strong>Intel</strong></td>
+<td>حدود <strong>15٪</strong> از بازار تراشه منطقی، تلاش برای ورود به تولید ASIC با همکاری با Broadcom و Nvidia</td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>AMD</strong></td>
+<td>حدود <strong>5–6٪</strong> افزایش پیش‌بینی‌شده تا پایان دهه</td>
+<td>رقیب جدی Broadcom در بخش AI CPU و FPGA</td>
+</tr>
+<tr>
+<td><strong>Marvell Technology</strong></td>
+<td>حدود <strong>3.7٪</strong> بازار AI ASIC تا 2030</td>
+<td>ممکن است سهم خود را افزایش دهد</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<h4>📍 Broadcom حدود ۷٪ بازار AI و ASIC را در سال‌های اخیر در اختیار داشته که تحلیل‌ها پیش‌بینی می‌کنند به حدود ۶٫۱٪ کاهش پیدا کند اما همچنان رتبه دوم پس از Nvidia را حفظ نماید.</h4>
+<h3>منافع اقتصادی Broadcom</h3>
+
+<ul>
+<li>درآمد AI در سال مالی ۲۰۲۴ بیش از <strong>۱۲٫۲ میلیارد دلار</strong> بود؛ تقریباً <strong>سه‌برابر رشد سالانه</strong> نسبت به ۲۰۲۳ و افزایش کل فروش به <strong>۵۱ میلیارد دلار</strong>.</li>
+
+<li>پیش‌بینی می‌شود درآمد AI به <strong>۳۶ میلیارد دلار تا سال ۲۰۲۷</strong> برسد و شاید در دهه آینده به <strong>۷۰ میلیارد دلار</strong> افزایش یابد.</li>
+
+<li>ASICهای Broadcom در حوزه کلاد برای شرکت‌هایی مانند <strong>Google، Meta، ByteDance و OpenAI</strong> استفاده می‌شوند و با مصرف توان کمتر و عملکرد سفارشی، هزینه را کاهش می‌دهند.</li>
+
+<li>همچنین با ادغام‌هایی مانند مالکیت <strong>VMware</strong>، درآمد نرم‌افزاری پایداری دارد که نوسانات سخت‌افزار را تعدیل می‌کند.</li>
+</ul>
+<hr>
+<h3>فرصت‌ها و موانع</h3>
+
+<p><strong>فرصت‌ها:</strong></p>
+
+<ul>
+<li>تقاضای فزاینده از سوی ظرفیت‌های ذخیره‌سازی کلاد و تامین‌کنندگان بزرگ AI.</li>
+
+<li>نیاز به چیپ‌های سفارشی پرتوان با مصرف انرژی محدودتر نسبت به GPUهای عمومی.</li>
+</ul>
+
+<p><strong>چالش‌ها:</strong></p>
+
+<ul>
+<li>Dominance Nvidia در طراحی GPU عمومی.</li>
+
+<li><strong>رقابت با AMD و Marvell</strong> که در حوزه ASIC یا FPGA فعال‌اند.</li>
+
+<li>ریسک تحریم تراشه و نیازBroadcom به تنوع بخشی در زنجیره تأمین (آزمایش با Intel Foundry و مشارکت‌های بین‌المللی).</li>
+</ul>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<p>رقبایی نظیر <strong>AMD و Marvell</strong> در حال کسب بخشی از بازارند، اما Broadcom به‌واسطه همکاری با بزرگانی مانند Google و Meta در جایگاه مستحکمی قرار دارد.</p>
+
+<p><strong>Broadcom</strong> با داشتن حدود <strong>۱۵٪ سهم بازار تراشه‌های AI شبکه‌ای و ASIC</strong>، پس از <strong>Nvidia</strong> دومین بازیگر مهم در حوزه AI chip‌ها است.</p>
+
+<p>سهم بازار آن نسبت به Nvidia کوچک‌تر اما در حال رشد است، و احتمالا مزایای AI ساختاری و شبکه‌ای را به‌دلیل قابلیت سفارشی‌سازی چیپ‌ها حفظ خواهد کرد.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-05T17:17:57.000Z","children":"August 5, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["10"," ","min read"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Broadcom تراشه شبکه‌سازی Jericho4 را برای معماری AI مقیاس‌پذیر رونمایی کرد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"Broadcom تراشه جدید Jericho4 را معرفی کرد؛ هدف آن پشتیبانی از زیرساخت شبکه‌ای برای AI در دیتاسنترهای توزیع‌شده تا شعاع ۹۶ کیلومتر است. تراشه از حافظه HBM استفاده می‌کند و با تولید روی فرآیند ۳ نانومتری TSMC ساخته شده."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2c:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2d:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","amd",{"children":["$","bdi",null,{"children":["#","AMD"]}]}],["$","span","broadcom",{"children":["$","bdi",null,{"children":["#","Broadcom"]}]}],["$","span","bytedance",{"children":["$","bdi",null,{"children":["#","ByteDance"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","hbm",{"children":["$","bdi",null,{"children":["#","HBM"]}]}],["$","span","jericho4",{"children":["$","bdi",null,{"children":["#","Jericho4"]}]}],["$","span","meta",{"children":["$","bdi",null,{"children":["#","Meta"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10238",{"href":"/en/news/بازار-سرمایه-هوش-مصنوعی-به-اوجهای-جد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-29T09:08:52.000Z","children":"October 29, 2025"}],["$","h3",null,{"children":"بازار سرمایه هوش مصنوعی به اوج‌های جدید رسید؛ اپل به ارزش ۴ تریلیون دلار نزدیک شد"}],["$","p",null,{"children":"بازار AI و سهام شرکت‌های فن‌آوری در روز جاری رشد چشمگیری داشتند؛ اپل به آستانه ارزش بازار ۴ تریلیون دلار رسید و سهام Nvidia حدود ۵٪ افزایش یافت."}]]}],["$","$L3","legacy-12116",{"href":"/en/news/وزارت-انرژی-آمریکا-قراردادهای-همکاری-ai","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-20T09:06:38.000Z","children":"December 20, 2025"}],["$","h3",null,{"children":"وزارت انرژی آمریکا قراردادهای همکاری AI با شرکت‌های بزرگ فناوری امضا کرد"}],["$","p",null,{"children":"تحقیق AI را دولتی‌تر می‌کند، ممکن است ۲۰٪ بودجه انرژی را به AI اختصاص دهد و نوآوری سبز را افزایش دهد."}]]}],["$","$L3","legacy-7460",{"href":"/en/news/طبق-گزارشها،-شرکت-openai-نرخ-هدررفت-نقدین","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-07T13:00:53.000Z","children":"September 7, 2025"}],["$","h3",null,{"children":"طبق گزارش‌ها، شرکت OpenAI نرخ هدررفت نقدینگی خود را ۸۰ میلیارد دلار اشتباه محاسبه کرده است."}],["$","p",null,{"children":"این افزایش به دلیل سرمایه‌گذاری عظیم در زیرساخت‌های محاسباتی برای تقویت هوش مصنوعی (AI) پشت ChatGPT است. OpenAI، که یکی از بزرگ‌ترین اجاره‌کنندگان سرورهای ابری جهان است، در سال ۲۰۲۵ بیش از ۸ میلیارد دلار هزینه خواهد کرد (۱.۵ میلیارد دلار بیشتر از پیش‌بینی قبلی) و این رقم تا سال ۲۰۲۸ به ۴۵ میلیارد دلار می‌رسد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/character-ai-اولین-فید-اجتماعی-بومی-هوش-مصنوعی-جه","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Character.AI اولین فید اجتماعی بومی هوش مصنوعی جهان را راه‌اندازی می‌کند"}]]}],["$","$L3",null,{"href":"/en/news/رکورد-تاریخی-در-ma-جهانی-با-رشد-چشمگیر-ن","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"رکورد تاریخی در M&A جهانی با رشد چشمگیر ناشی از هوش مصنوعی"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Broadcom تراشه شبکه‌سازی Jericho4 را برای معماری AI مقیاس‌پذیر رونمایی کرد | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"Broadcom تراشه جدید Jericho4 را معرفی کرد؛ هدف آن پشتیبانی از زیرساخت شبکه‌ای برای AI در دیتاسنترهای توزیع‌شده تا شعاع ۹۶ کیلومتر است. تراشه از حافظه HBM استفاده می‌کند و با تولید روی فرآیند ۳ نانومتری TSMC ساخته شده."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/broadcom-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-%D8%B4%D8%A8%DA%A9%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-jericho4-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B9%D9%85%D8%A7%D8%B1%DB%8C-ai-%D9%85%D9%82/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/broadcom-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-%D8%B4%D8%A8%DA%A9%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-jericho4-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B9%D9%85%D8%A7%D8%B1%DB%8C-ai-%D9%85%D9%82/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/broadcom-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-%D8%B4%D8%A8%DA%A9%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-jericho4-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B9%D9%85%D8%A7%D8%B1%DB%8C-ai-%D9%85%D9%82/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/broadcom-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-%D8%B4%D8%A8%DA%A9%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-jericho4-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B9%D9%85%D8%A7%D8%B1%DB%8C-ai-%D9%85%D9%82/"}],["$","meta","16",{"property":"og:title","content":"Broadcom تراشه شبکه‌سازی Jericho4 را برای معماری AI مقیاس‌پذیر رونمایی کرد"}],["$","meta","17",{"property":"og:description","content":"Broadcom تراشه جدید Jericho4 را معرفی کرد؛ هدف آن پشتیبانی از زیرساخت شبکه‌ای برای AI در دیتاسنترهای توزیع‌شده تا شعاع ۹۶ کیلومتر است. تراشه از حافظه HBM استفاده می‌کند و با تولید روی فرآیند ۳ نانومتری TSMC ساخته شده."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/broadcom-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-%D8%B4%D8%A8%DA%A9%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-jericho4-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B9%D9%85%D8%A7%D8%B1%DB%8C-ai-%D9%85%D9%82/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}]}],"$L2b"]}]
+f:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+15:true
+2e:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1c:["$","meta","24",{"property":"og:image:alt","content":"Broadcom تراشه شبکه‌سازی Jericho4 را برای معماری AI مقیاس‌پذیر رونمایی کرد"}]
+1d:["$","meta","25",{"property":"og:type","content":"article"}]
+1e:["$","meta","26",{"property":"article:published_time","content":"2025-08-05T17:17:57.000Z"}]
+1f:["$","meta","27",{"property":"article:modified_time","content":"2025-08-05T17:30:08.000Z"}]
+20:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+21:["$","meta","29",{"name":"twitter:title","content":"Broadcom تراشه شبکه‌سازی Jericho4 را برای معماری AI مقیاس‌پذیر رونمایی کرد"}]
+22:["$","meta","30",{"name":"twitter:description","content":"Broadcom تراشه جدید Jericho4 را معرفی کرد؛ هدف آن پشتیبانی از زیرساخت شبکه‌ای برای AI در دیتاسنترهای توزیع‌شده تا شعاع ۹۶ کیلومتر است. تراشه از حافظه HBM استفاده می‌کند و با تولید روی فرآیند ۳ نانومتری TSMC ساخته شده."}]
+23:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+24:["$","meta","32",{"name":"twitter:image:alt","content":"Broadcom تراشه شبکه‌سازی Jericho4 را برای معماری AI مقیاس‌پذیر رونمایی کرد"}]
+25:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+26:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+27:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+28:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+29:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2a:["$","$L2e","38",{}]
+2b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

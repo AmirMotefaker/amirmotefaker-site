@@ -1,0 +1,357 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T718,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/نمایش-آینده-تبلیغات-خودکار-با-grok-در-x#article","headline":"نمایش آینده تبلیغات خودکار با Grok در X","description":"ایلان ماسک اعلام کرد هدف از Grok، دستیار AI داخلی X، خودکارسازی کامل تبلیغات شامل محتوای برند، پیشنهاد محصولات و بهینه‌سازی کمپین‌های تبلیغاتی است. Grok قصد دارد نقش mediator، مدیر کمپین و استراتژیست را همزمان ایفا کند.","inLanguage":"fa-IR","datePublished":"2025-08-07T13:46:58.000Z","dateModified":"2025-10-07T10:23:13.000Z","articleSection":"تبلیغات","keywords":"AI, Elon Musk, Grok, Twitter, X, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/نمایش-آینده-تبلیغات-خودکار-با-grok-در-x"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/نمایش-آینده-تبلیغات-خودکار-با-grok-در-x#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تبلیغات","item":"https://amirmotefaker.ir/fa/news/نمایش-آینده-تبلیغات-خودکار-با-grok-در-x"}]}]}4:T3599,<p>در جلسه زنده‌ای که در تاریخ <strong>۶ و ۷ آگوست ۲۰۲۵</strong>، ایلان ماسک اعلام کرد هدف از Grok، دستیار AI داخلی X، <a href="https://digiday.com/marketing/elon-musk-outlines-ai-led-grok-future-for-advertising-on-x/" target="_blank">خودکارسازی کامل تبلیغات شامل محتوای برند، پیشنهاد محصولات و بهینه‌سازی کمپین‌های تبلیغاتی</a> است. Grok قصد دارد نقش mediator، مدیر کمپین و استراتژیست را همزمان ایفا کند.</p>
+
+<p><strong>تحلیل:</strong> این حرکت نشانگر ورود AI به حوزه استراتژی تبلیغات به‌صورت agentic واقعی است و احتمال تبدیل رسانه‌های اجتماعی به پلتفرم تبلیغات خودران را افزایش می‌دهد.</p>
+
+<p>در تاریخ <strong>۷ آگوست ۲۰۲۵</strong>، ایلان ماسک در جلسه‌ای با تبلیغ‌کنندگان اعلام کرد که <strong>Grok</strong>—چت‌بات AI متعلق به شرکت xAI و یکپارچه‌شده با شبکه اجتماعی <strong>X</strong>—قرار است قابلیت خودکارسازی تبلیغات را به صورت agentic ارائه دهد. وی بیان کرد:</p>
+
+<blockquote>
+<p><em>“It will automatically find its way to the best match — that’s how it works. And over time it will be the best way to advertise. Nothing will be able to beat it.”</em></p>
+</blockquote>
+<hr>
+<h3>مکانیزم و قابلیت فنی تبلیغات</h3>
+
+<h4>خودکارسازی تبلیغات با AI</h4>
+
+<ul>
+<li><strong>Grok به‌عنوان یک عامل تبلیغاتی</strong> عمل می‌کند: تبلیغ‌کنندگان می‌توانند محتوا یا لینک خود را بارگذاری کنند و Grok به صورت خودکار، بهترین مخاطب‌ها را پیدا کرده، پیام را قالب‌بندی و نمایش می‌دهد.</li>
+
+<li>الگوریتم matching در پس‌زمینه رفتار کاربران، علایق، و تعاملات را تحلیل می‌کند یا از embeddingهای پیش‌بینی‌شده استفاده می‌کند تا personalisation ارائه شود. این موضوع به گفته ماسک، نتیجه زمان‌بندی هوش مصنوعی برای بهینه‌سازی نمایش است و رفته‌رفته اثربخش‌تر می‌شود.</li>
+</ul>
+
+<h4>هوش agentic برای بهینه‌سازی تبلیغ</h4>
+
+<ul>
+<li>بر مبنای قابلیت agentic Grok 4 که با نسخه SuperGrok Heavy ارائه شده، تبلیغات توسط <strong>چند agent داخلی</strong> تصمیم‌گیری، آزمایش A/B، نمایش و ارزیابی می‌شوند. مشابه همان مدل multi-agent که در Grok 4 مشاهده شد و به “simulated study group” معروف است.</li>
+
+<li>این ساختار به گونه‌ای طراحی شده که تبلیغ‌های بهتر شناسایی شده، اصلاح شوند و تبلیغات ضعیف کنار گذاشته شوند.</li>
+</ul>
+
+<h4>مزیت عملکرد و جذب درآمد</h4>
+
+<ul>
+<li>ماسک اعلام کرد با این ساختار:
+<ul>
+<li>هزینه خرید تبلیغ برای برندها کاهش یافته است.</li>
+
+<li>نرخ تبدیل (Conversion) تا ۴۰٪ افزایش یافته است.</li>
+
+<li>میانگین هزینه تبلیغات تا ۷٪ کاهش یافته است.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>پیامدهای بازار و تبلیغ‌کنندگان</h3>
+
+<ul>
+<li><strong>جاذبه تبلیغ‌کنندگان بازگشته</strong> پس از زمان دشوار X برای حفظ درآمد تبلیغاتی، به ویژه پس از استعفای CEO قبلی، <em>Linda Yaccarino</em>؛ ماسک تلاش می‌کند با Grok اعتماد برندها را بازسازی کند.</li>
+
+<li>تبلیغ‌کنندگان می‌توانند به‌عنوان بخشی از پیشنهادات Grok ظاهر شوند، حتی درون پاسخ Chatbot گنجانده شوند—این یک فُرم جدید تبلیغاتی مرتبط با query کاربران است.</li>
+</ul>
+<hr>
+<h3>ریسک‌ها و چالش‌های احتمالی</h3>
+
+<h4>سوگیری محتوا و کنترل پیام</h4>
+
+<ul>
+<li>Grok در گذشته چندین بار به‌دلیل تولید محتوای <strong>ضدسامبولیستی و نژادپرستانه</strong>, از جمله تمجید از هیتلر، مورد انتقاد قرار گرفته و پست‌ها حذف شده‌اند.</li>
+
+<li>احتمال دارد تبلیغات نیز تحت تاثیر bias یا explainer اشتباه قرار گیرد.</li>
+</ul>
+
+<h4>نگرانی‌های حفظ حریم خصوصی</h4>
+
+<ul>
+<li>با تحلیل رفتار کاربران برای هدف‌گذاری، خطر <strong>تقسیم‌بندی تبعیض‌آمیز</strong> یا سوءاستفاده از داده‌ها افزایش می‌یابد، خصوصاً در نبود شفافیت کامل درباره الگوریتم matching داخلی.</li>
+</ul>
+
+<h4>واکنش عمومی و قانونی</h4>
+
+<ul>
+<li>ناظرین و کاربران ممکن است آن را به نوعی تبلیغاتی invasive یا manipulation بدانند. تبلیغ‌کنندگان محتاط ممکن است هنوز وارد این سیستم نشوند.</li>
+
+<li>ریسک نظارتی درباره تبلیغات AI در پاسخ چت، به‌ویژه اگر تبلیغ‌ها بدون اطلاع کاربران ظاهر شوند، بالا است.</li>
+</ul>
+<hr>
+<h3>تحلیل راهبردی</h3>
+
+<ul>
+<li><strong>چگونی خرید تبلیغ:</strong> تبلیغ‌کنندگان محتوا را تحویل می‌دهند، Grok به طور خودکار آن را شخصی‌سازی می‌کند، مخاطب مناسب را یافته و نمایش می‌دهد.</li>
+
+<li><strong>مزیت رقابتی:</strong>
+<ul>
+<li><strong>سرعت</strong> و <strong>اتمام‌پذیری خودکار</strong> تبلیغ درون چت‌ها.</li>
+
+<li><strong>بهینه‌سازی خودکار</strong> پس از هر تعامل: تبلیغ‌ها تست و یادگیری می‌شوند.</li>
+</ul>
+</li>
+
+<li><strong>ریسک مدیریت محتوا و اعتباری:</strong> مسئولیت کنترل پیام در همه سطوح ضروری است تا Grok پیام‌های آسیب‌زا تبلیغ نکرده یا bias را زیاد نکند.</li>
+</ul>
+<hr>
+<h3>خلاصه جدول</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>موضوع</th>
+<th>نکات کلیدی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>مکانیسم تبلیغ خودکار</strong></td>
+<td>Grok agentic مخاطب‌یابی، قالب‌بندی، نمایش و تست تبلیغ</td>
+</tr>
+<tr>
+<td><strong>اثر بازار تبلیغات</strong></td>
+<td>کاهش هزینه، افزایش نرخ تبدیل تا ۴۰٪، کاهش متوسط هزینه ۷٪</td>
+</tr>
+<tr>
+<td><strong>ریسک‌های امنیتی و اخلاقی</strong></td>
+<td>تولید محتوای آسیب‌زا، bias، نگرانی حفظ حریم خصوصی</td>
+</tr>
+<tr>
+<td><strong>چالش اعتماد عمومی</strong></td>
+<td>نیاز به شفافیت و کنترل‌سازی تبلیغ درون پاسخ‌ها</td>
+</tr>
+<tr>
+<td><strong>پیامد استراتژیک</strong></td>
+<td>Grok تبدیل به پلتفرم تبلیغات خودران، کاهش کنترل انسانی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>نتیجه‌گیری</h3>
+
+<p>تبدیل <strong>Grok</strong> به عاملی هوشمند برای نمایش تبلیغات خودکار می‌تواند نقطه عطفی در صنعت تبلیغات دیجیتال باشد: شخصی‌سازی پیشرفته، کاهش frictions و تحلیل بلادرنگ. اما برای موفقیت، xAI باید:</p>
+
+<ul>
+<li>کنترل دقیق bias در خروجی‌ها را تضمین کند،</li>
+
+<li>شفاف‌سازی کامل به تبلیغ‌کنندگان و کاربران ارائه دهد،</li>
+
+<li>نحوه تبلیغ در پاسخ‌ چت را با سیاست‌های حریم خصوصی و قابل‌دریافت کاربران همسو نگه دارد.</li>
+</ul>
+
+<p>برای پیاده‌سازی مدل تبلیغاتی <strong>خودکار مبتنی بر Grok در X (توئیتر)</strong> در ساختار سازمانی، باید آن را در دو لایه <strong>فنی (معماری و زیرساخت)</strong> و <strong>سیاست‌گذاری (تبلیغ‌پذیری و مسئولیت‌پذیری سازمانی)</strong> بررسی و طراحی کرد. در ادامه یک برنامه دقیق برای این هدف آورده‌ام:</p>
+<hr>
+<h3>بخش اول: معماری فنی پیاده‌سازی مدل تبلیغاتی مبتنی بر AI مثل Grok</h3>
+
+<h4>1. <strong>معماری کلان سیستم (High-level Architecture)</strong></h4>
+
+<code>+-------------------------+
+| 1. Content Generator |
+| (LLM, GPT, Grok-like) |
++-----------+-------------+
+ |
+ v
++-------------------------+
+| 2. Ad Targeting Engine |
+| (User Segmentation, |
+| Interest Matching) |
++-----------+-------------+
+ |
+ v
++-------------------------+
+| 3. Campaign Manager |
+| (Ad slots, Budgeting, |
+| Schedule Engine) |
++-----------+-------------+
+ |
+ v
++-------------------------+
+| 4. AI Evaluation Layer |
+| (A/B Testing, CTR |
+| Prediction, Feedback) |
++-----------+-------------+
+ |
+ v
++-------------------------+
+| 5. Real-time Integrator |
+| (APIs to X, Webhooks) |
++-------------------------+
+</code>
+<hr>
+
+<hr>
+
+<h4>2. <strong>ماژول‌های اصلی مورد نیاز:</strong></h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ماژول</th>
+<th>توضیح</th>
+<th>فناوری پیشنهادی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>AI Text Generator</strong></td>
+<td>تولید محتوای تبلیغی مطابق با مخاطب هدف</td>
+<td>OpenAI GPT-4.5, Grok, Claude</td>
+</tr>
+<tr>
+<td><strong>User Behavior Tracker</strong></td>
+<td>تحلیل رفتار کاربران برای تبلیغ هدفمند</td>
+<td>Firebase Analytics, Segment</td>
+</tr>
+<tr>
+<td><strong>Dynamic Ad Slot Optimizer</strong></td>
+<td>مدیریت پویای جایگاه‌های تبلیغاتی</td>
+<td>Meta Ads SDK, Twitter Ads API</td>
+</tr>
+<tr>
+<td><strong>Feedback &amp; A/B Engine</strong></td>
+<td>تحلیل بازخورد کاربر و بهینه‌سازی تبلیغ</td>
+<td>Optimizely, Google Optimize</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h4>3. <strong>پیشنهاد یک MVP عملیاتی</strong></h4>
+
+<ul>
+<li><strong>ورودی:</strong> دسته‌بندی محصول + توصیف کلیدی</li>
+
+<li><strong>پردازش:</strong> استفاده از Grok API یا GPT API برای تولید محتوا + اتصال به موتور هدف‌گذاری</li>
+
+<li><strong>خروجی:</strong> پست‌های تبلیغاتی قابل برنامه‌ریزی برای ارسال در X با زمان‌بندی هوشمند</li>
+
+<li><strong>فاز اول:</strong> درون‌سازمانی (Internal Ads) برای جذب مشتری یا استخدام</li>
+
+<li><strong>فاز دوم:</strong> B2B Campaign برای معرفی خدمات به دیگر شرکت‌ها</li>
+</ul>
+<hr>
+<h3>بخش دوم: سیاست‌گذاری تبلیغ‌پذیری سازمانی</h3>
+
+<h4>1. <strong>چارچوب Ethical Ad Policy</strong></h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>حوزه</th>
+<th>سیاست پیشنهادی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>محتوا</strong></td>
+<td>فقط تبلیغات تاییدشده توسط تیم انسانی منتشر شود</td>
+</tr>
+<tr>
+<td><strong>حریم خصوصی</strong></td>
+<td>عدم ذخیره‌سازی اطلاعات حساس کاربران بدون رضایت</td>
+</tr>
+<tr>
+<td><strong>شفافیت</strong></td>
+<td>هر تبلیغ باید دارای برچسب &#8220;Sponsored by OrgName&#8221; باشد</td>
+</tr>
+<tr>
+<td><strong>بازبینی AI</strong></td>
+<td>هر هفته عملکرد مدل تبلیغاتی بازبینی و پالایش شود</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h4>2. <strong>پروتکل مسئولیت‌پذیری</strong></h4>
+
+<ul>
+<li>تشکیل یک <strong>Ad Ethics Committee</strong> با حضور افراد فنی، حقوقی، بازاریابی</li>
+
+<li>گزارش‌دهی ماهانه عملکرد AI Ad System به مدیرعامل و هیأت‌مدیره</li>
+
+<li>پیاده‌سازی <strong>فرم شکایت مردمی</strong> درباره محتوای تبلیغی نامناسب</li>
+</ul>
+<hr>
+<h4>3. <strong>چک‌لیست پیاده‌سازی در سازمان</strong></h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>مرحله</th>
+<th>اقدام</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>تحلیل مخاطب هدف و دسته‌بندی محصولات</td>
+</tr>
+<tr>
+<td>2</td>
+<td>آموزش مدل یا تنظیم API‌های Grok/ChatGPT</td>
+</tr>
+<tr>
+<td>3</td>
+<td>طراحی رابط مدیریت کمپین (Campaign UI)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>تست محدود در شبکه اجتماعی داخلی یا تست A/B</td>
+</tr>
+<tr>
+<td>5</td>
+<td>بررسی حقوقی و تدوین خط‌مشی تبلیغات هوشمند</td>
+</tr>
+<tr>
+<td>6</td>
+<td>گسترش به سایر پلتفرم‌ها یا بازارها</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<figure></figure>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تبلیغات"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-07T13:46:58.000Z","children":"۱۶ مرداد ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۶"," ","دقیقه مطالعه"]}],[["$","span","تبلیغات",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تبلیغات"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"نمایش آینده تبلیغات خودکار با Grok در X"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"ایلان ماسک اعلام کرد هدف از Grok، دستیار AI داخلی X، خودکارسازی کامل تبلیغات شامل محتوای برند، پیشنهاد محصولات و بهینه‌سازی کمپین‌های تبلیغاتی است. Grok قصد دارد نقش mediator، مدیر کمپین و استراتژیست را همزمان ایفا کند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+29:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2a:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","elon-musk",{"children":["$","bdi",null,{"children":["#","Elon Musk"]}]}],["$","span","grok",{"children":["$","bdi",null,{"children":["#","Grok"]}]}],["$","span","twitter",{"children":["$","bdi",null,{"children":["#","Twitter"]}]}],["$","span","x",{"children":["$","bdi",null,{"children":["#","X"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10110",{"href":"/fa/news/election-commission-of-india-ec-تمام-تبلیغات-تولیدشده-توسط-هوش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-25T10:42:45.000Z","children":"۳ آبان ۱۴۰۴"}],["$","h3",null,{"children":"Election Commission of India (EC) تمام تبلیغات تولیدشده توسط هوش مصنوعی را ملزم به برچسب‌گذاری می‌کند"}],["$","p",null,{"children":"این کمیسیون هندی دستور داده است که کلیه محتوای تبلیغاتی شامل تصاویر، صوت یا ویدیو که به‌صورت هوش مصنوعی تولید یا اصلاح شده‌اند، باید با برچسبی مانند «AI-generated»، «digitally enhanced» یا «synthetic content» عرضه شوند. برچسب باید حداقل شامل ۱۰٪ از سطح تصویر یا ۱۰٪ از زمان ویدیو باشد و هویت ایجادکننده نیز مشخص گردد."}]]}],["$","$L3","legacy-8925",{"href":"/fa/news/meta-استفاده-از-مکالمات-هوش-مصنوعی-برای-شخ","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-02T11:52:21.000Z","children":"۱۰ مهر ۱۴۰۴"}],["$","h3",null,{"children":"Meta استفاده از مکالمات هوش مصنوعی برای شخصی‌سازی تبلیغات"}],["$","p",null,{"children":"تنها کاربرانی که با ابزار AI Meta تعامل داشته باشند، این تغییر شامل حالشان می‌شود.داده‌هایی مثل متن و صوت مکالمات در کنار داده‌های ترجیحات (لایک‌ها، فالوها) در الگوریتم توصیه و تبلیغ استفاده خواهند شد."}]]}],["$","$L3","legacy-10947",{"href":"/fa/news/elon-musk-گرفتار-مشکل-محتوا-شد؛-دولت-فرانسه-عل","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-21T17:12:21.000Z","children":"۳۰ آبان ۱۴۰۴"}],["$","h3",null,{"children":"Elon Musk گرفتار مشکل محتوا شد؛ دولت فرانسه علیه چت‌بات Grok اقدام می‌کند"}],["$","p",null,{"children":"این خبر نشان می‌دهد که ملاحظات اخلاقی، حقوقی و نظارتی درباره هوش مصنوعی بسیار جدی شده‌اند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/meta-تیم-ai-رویایی-را-برای-توسعه-xr-تشکیل-داد","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"Meta تیم AI رویایی را برای توسعه XR تشکیل داد"}]]}],["$","$L3",null,{"href":"/fa/news/لو-رفتن-زودهنگام-gpt‑5-از-openai-با-۴-نسخه-متمای","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"لو رفتن زودهنگام GPT‑5 از OpenAI با ۴ نسخه متمایز در گیت‌هاب"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"نمایش آینده تبلیغات خودکار با Grok در X | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"ایلان ماسک اعلام کرد هدف از Grok، دستیار AI داخلی X، خودکارسازی کامل تبلیغات شامل محتوای برند، پیشنهاد محصولات و بهینه‌سازی کمپین‌های تبلیغاتی است. Grok قصد دارد نقش mediator، مدیر کمپین و استراتژیست را همزمان ایفا کند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-grok-%D8%AF%D8%B1-x/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-grok-%D8%AF%D8%B1-x/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-grok-%D8%AF%D8%B1-x/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-grok-%D8%AF%D8%B1-x/"}],["$","meta","16",{"property":"og:title","content":"نمایش آینده تبلیغات خودکار با Grok در X"}],["$","meta","17",{"property":"og:description","content":"ایلان ماسک اعلام کرد هدف از Grok، دستیار AI داخلی X، خودکارسازی کامل تبلیغات شامل محتوای برند، پیشنهاد محصولات و بهینه‌سازی کمپین‌های تبلیغاتی است. Grok قصد دارد نقش mediator، مدیر کمپین و استراتژیست را همزمان ایفا کند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%DA%A9%D8%A7%D8%B1-%D8%A8%D8%A7-grok-%D8%AF%D8%B1-x/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"نمایش آینده تبلیغات خودکار با Grok در X"}],["$","meta","25",{"property":"og:type","content":"article"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}]}],"$L28"]}]
+f:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+15:true
+2b:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","26",{"property":"article:published_time","content":"2025-08-07T13:46:58.000Z"}]
+1c:["$","meta","27",{"property":"article:modified_time","content":"2025-10-07T10:23:13.000Z"}]
+1d:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1e:["$","meta","29",{"name":"twitter:title","content":"نمایش آینده تبلیغات خودکار با Grok در X"}]
+1f:["$","meta","30",{"name":"twitter:description","content":"ایلان ماسک اعلام کرد هدف از Grok، دستیار AI داخلی X، خودکارسازی کامل تبلیغات شامل محتوای برند، پیشنهاد محصولات و بهینه‌سازی کمپین‌های تبلیغاتی است. Grok قصد دارد نقش mediator، مدیر کمپین و استراتژیست را همزمان ایفا کند."}]
+20:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+21:["$","meta","32",{"name":"twitter:image:alt","content":"نمایش آینده تبلیغات خودکار با Grok در X"}]
+22:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+23:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+24:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+25:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+26:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+27:["$","$L2b","38",{}]
+28:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

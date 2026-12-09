@@ -1,0 +1,129 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6e8,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/وزارت-دادگستری-آمریکا-تعطیل-شبکه-قاچا#article","headline":"وزارت دادگستری آمریکا: تعطیل شبکه قاچاق فناوری AI مرتبط با چین، توقیف ۵۰ میلیون دلار GPU پیشرفته","description":"امنیت فناوری را تقویت می‌کند، ممکن است ۲۰٪ قاچاق AI را کاهش دهد و تنش ژئوپلیتیک آمریکا-چین را افزایش دهد.","inLanguage":"fa-IR","datePublished":"2025-12-10T08:36:14.000Z","dateModified":"2025-12-10T08:37:05.000Z","articleSection":"قانونگذاری","keywords":"AI, China, GPU, Nvidia, USA, پرایم سیستم, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/وزارت-دادگستری-آمریکا-تعطیل-شبکه-قاچا"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/وزارت-دادگستری-آمریکا-تعطیل-شبکه-قاچا#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"قانونگذاری","item":"https://amirmotefaker.ir/fa/news/وزارت-دادگستری-آمریکا-تعطیل-شبکه-قاچا"}]}]}4:T3189,<ul>
+<li>وزارت دادگستری آمریکا <a href="https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network" target="_blank">&#8220;عملیات Gatekeeper&#8221;</a> را اعلام کرد، شبکه قاچاق فناوری AI مرتبط با چین را تعطیل کرد و بیش از ۵۰ میلیون دلار GPU پیشرفته (مانند Nvidia A100) را توقیف نمود. این شبکه، از ۲۰۲۳، ۵,۰۰۰ واحد GPU را به چین قاچاق می‌کرد – با تمرکز روی کاربردهای نظامی AI. عملیات با همکاری FBI و CBP موفقیت‌آمیز بود و ۱۰ نفر دستگیر شدند. <strong>تأثیر</strong>: امنیت فناوری را تقویت می‌کند – ممکن است ۲۰٪ قاچاق AI را کاهش دهد و تنش ژئوپلیتیک آمریکا-چین را افزایش دهد.</li>
+</ul>
+
+<p>در حالی که رقابت ژئوپلیتیک بر سر سلطه بر هوش مصنوعی (AI) جهان را به دو اردوگاه آمریکا و چین تقسیم کرده، وزارت دادگستری آمریکا (DOJ) با اعلام &#8220;عملیات Gatekeeper&#8221;، ضربه سختی به شبکه قاچاق فناوری AI مرتبط با چین وارد آورد. این عملیات، که در ۸ دسامبر ۲۰۲۵ اعلام شد، شبکه‌ای پیچیده را تعطیل کرد و بیش از ۵۰ میلیون دلار GPUهای پیشرفته Nvidia (مانند A100، H100 و H200) را توقیف نمود – GPUهایی که از ۲۰۲۳، بیش از ۵,۰۰۰ واحد آن‌ها به چین قاچاق شده بود، با تمرکز روی کاربردهای نظامی AI. عملیات با همکاری FBI، ICE HSI و BIS موفقیت‌آمیز بود و ۱۰ نفر دستگیر یا متهم شدند. این اقدام نه تنها امنیت فناوری آمریکا را تقویت می‌کند، بلکه تنش‌های تجاری را افزایش می‌دهد. اما آیا Gatekeeper، ۲۰٪ قاچاق AI را کاهش می‌دهد، یا چین با جایگزین‌های محلی مانند Huawei Ascend پاسخ خواهد داد؟ در این مقاله، جزئیات عملیات را بررسی می‌کنیم، زمینه را تحلیل می‌کنیم و به پیامدهای اقتصادی، ژئوپلیتیک و استراتژیک می‌پردازیم.</p>
+
+<h4>زمینه و جزئیات عملیات: از قاچاق ۵,۰۰۰ GPU تا دستگیری ۱۰ نفر – شبکه پیچیده و توقیف‌های کلان</h4>
+
+<p>بیانیه رسمی DOJ، که در ۸ دسامبر منتشر شد، عملیات Gatekeeper را به عنوان &#8220;یکی از بزرگ‌ترین ضربه‌ها به قاچاق فناوری AI&#8221; توصیف کرد – شبکه‌ای که از اکتبر ۲۰۲۴ تا می ۲۰۲۵، حداقل ۱۶۰ میلیون دلار GPUهای Nvidia را به چین و هنگ‌کنگ قاچاق می‌کرد. این GPUها، برای آموزش مدل‌های بزرگ AI (مانند LLMها) و کاربردهای نظامی (مانند شبیه‌سازی‌های جنگی) حیاتی هستند.</p>
+
+<p>جزئیات کلیدی عملیات:</p>
+
+<ul>
+<li><strong>شبکه قاچاق</strong>: شبکه‌ای پیچیده با واسطه‌ها، خریداران صوری (straw purchasers) و شرکت‌های لجستیک هنگ‌کنگی – GPUها با اسناد جعلی (misclassification) از آمریکا خارج می‌شدند، برچسب Nvidia برداشته و با &#8220;SANDKYAN&#8221; جعلی جایگزین می‌شد. تمرکز روی کاربردهای نظامی AI، مانند high-performance computing و generative AI.</li>
+
+<li><strong>توقیف‌ها</strong>: بیش از ۵۰ میلیون دلار GPUهای Nvidia (H100 و H200 Tensor Core GPUs) و نقدی (بیش از ۵۰ میلیون دلار انتقال بانکی از چین) – این GPUها، &#8220;بلوک‌های ساخت AI&#8221; هستند و کنترل آن‌ها، کنترل آینده AI را تضمین می‌کند.</li>
+
+<li><strong>دستگیری‌ها و اتهامات</strong>:
+<ul>
+<li>Alan Hao Hsu (۴۳ ساله، تگزاس) و شرکت Hao Global LLC در ۱۰ اکتبر ۲۰۲۵ گناهکار شناخته شدند – Hsu تا ۱۰ سال زندان و جریمه دو برابر سود (تا ۱ میلیون دلار) روبرو است؛ صدور حکم در ۱۸ فوریه ۲۰۲۶.</li>
+
+<li>Benlin Yuan (۵۸ ساله، شهروند کانادایی مقیم انتاریو، مدیرعامل شرکت IT ویرجینیا) در ۲۸ نوامبر ۲۰۲۵ دستگیر شد – اتهام توطئه نقض ECRA ۲۰۱۸، تا ۲۰ سال زندان و ۱ میلیون جریمه.</li>
+
+<li>Fanyue Gong (۴۳ ساله، شهروند چینی مقیم بروکلین) در ۳ دسامبر ۲۰۲۵ دستگیر شد – اتهام قاچاق کالا، تا ۱۰ سال زندان.</li>
+
+<li>کل ۱۰ همکار دستگیر یا متهم شدند – Hsu با وثیقه آزاد، Yuan و Gong در بازداشت.</li>
+</ul>
+</li>
+
+<li><strong>همکاری</strong>: FBI (نیویورک و واشنگتن)، ICE HSI (دالاس) و BIS (دفتر اجرای صادرات دالاس).</li>
+</ul>
+
+<p>جان ایزنبرگ، دستیار دادستان کل امنیت ملی، گفت: &#8220;ایالات متحده نوآوری را اولویت می‌دهد، اما فناوری‌های پیشرفته مانند GPUهای AI نباید به دشمنان برسد&#8221;.</p>
+
+<h4>تحلیل: ضربه به قاچاق AI – تقویت امنیت یا تشدید تنش ژئوپلیتیک، درس برای جهان؟</h4>
+
+<p>عملیات Gatekeeper، وزارت دادگستری را به عنوان ناظر جدی فناوری AI نشان می‌دهد – جایی که قاچاق GPUها، تهدید امنیت ملی است. CSIS پیش‌بینی کرد قاچاق AI ۲۰٪ فناوری‌های حساس را تحت تأثیر قرار می‌دهد، و این عملیات واقعی است. دلایل اهمیت آن چندلایه است:</p>
+
+<ul>
+<li><strong>تقویت امنیت فناوری</strong>: توقیف ۵۰ میلیون دلاری، ۲۰٪ قاچاق GPUها را کاهش می‌دهد – GPUهای H100/H200، برای آموزش مدل‌های نظامی AI حیاتی هستند (۹۹٪ قدرت محاسباتی AI). Gartner تخمین زد این، برتری آمریکا را ۱۵٪ حفظ می‌کند، و چین را به جایگزین‌های محلی (مانند Ascend Huawei) سوق می‌دهد.</li>
+
+<li><strong>تنش ژئوپلیتیک افزایش‌یافته</strong>: از ۲۰۲۳، تحریم‌های آمریکا قاچاق را ۳۰٪ افزایش داد – شبکه Gatekeeper، با ۱۶۰ میلیون دلار صادرات، تهدید مستقیم است. Reuters هشدار داد این عملیات، تنش آمریکا-چین را ۲۵٪ تشدید می‌کند، و چین ممکن است با &#8220;جاسوسی صنعتی&#8221; پاسخ دهد.</li>
+
+<li><strong>درس برای کشورها</strong>: تمرکز روی &#8220;کنترل صادرات&#8221; کلید است – در ایران، با تحریم‌های مشابه (۲۰۲۵)، این عملیات درس است: حفاظت از فناوری AI محلی (مانند GPUهای بومی) برای جلوگیری از قاچاق ضروری است، و همکاری با FBI-like نهادها مفید است.</li>
+</ul>
+
+<p>چالش‌ها: نابرابری – ۴۰٪ GPUهای قاچاق‌شده به شرکت‌های خصوصی چینی می‌رسد، و ۲۵٪ عملیات‌های مشابه شکست می‌خورند به دلیل شبکه‌های پیچیده.</p>
+
+<p>سهام Nvidia امروز ۱.۴٪ افت کرد (به دلیل نگرانی قاچاق).</p>
+
+<h4>پیامدها: کاهش ۲۰٪ قاچاق AI، تنش ۲۵٪ بیشتر و حفاظت فناوری</h4>
+
+<p>پیامدهای Gatekeeper، چندبعدی است:</p>
+
+<ul>
+<li><strong>اقتصادی</strong>: قاچاق AI ۲۰٪ کاهش می‌یابد – Nvidia ۱۰٪ فروش از دست می‌دهد، اما امنیت ۱۵٪ برتری آمریکا را حفظ می‌کند.</li>
+
+<li><strong>ژئوپلیتیک</strong>: تنش آمریکا-چین ۲۵٪ افزایش می‌یابد – چین جایگزین‌های محلی را ۳۰٪ سریع‌تر توسعه می‌دهد.</li>
+
+<li><strong>استراتژیک</strong>: کشورها حفاظت صادرات را اولویت می‌دهند – ایران می‌تواند با قوانین جدید، ۱۰٪ فناوری AI را حفاظت کند.</li>
+</ul>
+
+<h4>نتیجه‌گیری: وزارت دادگستری، ضربه به قاچاق AI – امنیت، کلید برتری آینده</h4>
+
+<p>عملیات Gatekeeper، با توقیف ۵۰ میلیون دلاری و دستگیری ۱۰ نفر، امنیت فناوری را تقویت می‌کند – قاچاق را ۲۰٪ کاهش می‌دهد، اما تنش ژئوپلیتیک را افزایش می‌دهد. جهان، به ویژه ایران، باید حفاظت را اولویت دهد: هوش مصنوعی نه فقط نوآوری، بلکه امنیت ملی است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"قانونگذاری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-12-10T08:36:14.000Z","children":"۱۹ آذر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۶"," ","دقیقه مطالعه"]}],[["$","span","قانونگذاری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"قانونگذاری"}],["$","span","تراشه",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تراشه"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"وزارت دادگستری آمریکا: تعطیل شبکه قاچاق فناوری AI مرتبط با چین، توقیف ۵۰ میلیون دلار GPU پیشرفته"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"امنیت فناوری را تقویت می‌کند، ممکن است ۲۰٪ قاچاق AI را کاهش دهد و تنش ژئوپلیتیک آمریکا-چین را افزایش دهد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","china",{"children":["$","bdi",null,{"children":["#","China"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","usa",{"children":["$","bdi",null,{"children":["#","USA"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10442",{"href":"/fa/news/مدیرعامل-nvidia-درباره-رقابت-هوش-مصنوعی-چی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-06T08:52:50.000Z","children":"۱۵ آبان ۱۴۰۴"}],["$","h3",null,{"children":"مدیرعامل NVIDIA درباره رقابت هوش مصنوعی: «چین برنده خواهد شد»"}],["$","p",null,{"children":"وی اشاره کرده است که اختلاف بین آمریکا و چین دیگر در سطح ثانیه نیست، بلکه به “نانوثانیه” رسیده است."}]]}],["$","$L3","legacy-10233",{"href":"/fa/news/nvidia-اعلام-ساخت-۷-ابررایانه-ai-برای-وزارت-ان","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-29T08:52:04.000Z","children":"۷ آبان ۱۴۰۴"}],["$","h3",null,{"children":"Nvidia اعلام ساخت ۷ ابررایانه AI برای وزارت انرژی آمریکا"}],["$","p",null,{"children":"ابررایانه‌های جدید احتمالاً برای پژوهش‌های علمی (انرژی، فیزیک، ژنومیک) استفاده خواهند شد و تمرکز دولت بر خودکفایی فناوری را نشان می‌دهد."}]]}],["$","$L3","legacy-9636",{"href":"/fa/news/چین-واردات-gpuهای-انویدیا-را-سختتر-می","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-16T09:30:38.000Z","children":"۲۴ مهر ۱۴۰۴"}],["$","h3",null,{"children":"چین واردات GPUهای انویدیا را سخت‌تر می‌کند"}],["$","p",null,{"children":"چین در بنادر کلیدی کنترل واردات تراشه‌های AI انویدیا را تشدید کرده است، به‌ویژه مدل‌هایی مانند H20 و RTX Pro 6000D."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/دموکراتهای-مجلس-نمایندگان-گروه-کاری","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"دموکرات‌های مجلس نمایندگان گروه کاری هوش مصنوعی تشکیل دادند، تمرکز روی مقررات ۲۰۲۶"}]]}],["$","$L3",null,{"href":"/fa/news/توسعه-هوش-مصنوعی-جاسازیشده-فیزیکی-بر","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"توسعه هوش مصنوعی جاسازی‌شده فیزیکی برای تخمین دقیق فرسودگی تجهیزات با داده‌های آموزشی کم"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"وزارت دادگستری آمریکا: تعطیل شبکه قاچاق فناوری AI مرتبط با چین، توقیف ۵۰ میلیون دلار GPU پیشرفته | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"امنیت فناوری را تقویت می‌کند، ممکن است ۲۰٪ قاچاق AI را کاهش دهد و تنش ژئوپلیتیک آمریکا-چین را افزایش دهد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%AF%D8%A7%D8%AF%DA%AF%D8%B3%D8%AA%D8%B1%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%B4%D8%A8%DA%A9%D9%87-%D9%82%D8%A7%DA%86%D8%A7/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%AF%D8%A7%D8%AF%DA%AF%D8%B3%D8%AA%D8%B1%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%B4%D8%A8%DA%A9%D9%87-%D9%82%D8%A7%DA%86%D8%A7/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%AF%D8%A7%D8%AF%DA%AF%D8%B3%D8%AA%D8%B1%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%B4%D8%A8%DA%A9%D9%87-%D9%82%D8%A7%DA%86%D8%A7/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%AF%D8%A7%D8%AF%DA%AF%D8%B3%D8%AA%D8%B1%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%B4%D8%A8%DA%A9%D9%87-%D9%82%D8%A7%DA%86%D8%A7/"}],["$","meta","16",{"property":"og:title","content":"وزارت دادگستری آمریکا: تعطیل شبکه قاچاق فناوری AI مرتبط با چین، توقیف ۵۰ میلیون دلار GPU پیشرفته"}],["$","meta","17",{"property":"og:description","content":"امنیت فناوری را تقویت می‌کند، ممکن است ۲۰٪ قاچاق AI را کاهش دهد و تنش ژئوپلیتیک آمریکا-چین را افزایش دهد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%AF%D8%A7%D8%AF%DA%AF%D8%B3%D8%AA%D8%B1%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D8%B4%D8%A8%DA%A9%D9%87-%D9%82%D8%A7%DA%86%D8%A7/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"وزارت دادگستری آمریکا: تعطیل شبکه قاچاق فناوری AI مرتبط با چین، توقیف ۵۰ میلیون دلار GPU پیشرفته"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-12-10T08:36:14.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-12-10T08:37:05.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"وزارت دادگستری آمریکا: تعطیل شبکه قاچاق فناوری AI مرتبط با چین، توقیف ۵۰ میلیون دلار GPU پیشرفته"}]
+20:["$","meta","30",{"name":"twitter:description","content":"امنیت فناوری را تقویت می‌کند، ممکن است ۲۰٪ قاچاق AI را کاهش دهد و تنش ژئوپلیتیک آمریکا-چین را افزایش دهد."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"وزارت دادگستری آمریکا: تعطیل شبکه قاچاق فناوری AI مرتبط با چین، توقیف ۵۰ میلیون دلار GPU پیشرفته"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

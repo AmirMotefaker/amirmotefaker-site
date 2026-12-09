@@ -1,0 +1,272 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T79e,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/مدیرعامل-nvidia-در-پکن؛-دوباره-صادرات-h20-به-چی#article","headline":"مدیرعامل Nvidia در پکن؛ دوباره صادرات H20 به چین آغاز شد","description":"جنسن هوانگ سومین سفرش به چین در سال جاری را انجام داد، همزمان با موافقت دولت آمریکا برای بازگشایی مجدد صادرات تراشه‌های H20 به چین پس از ممنوعیت قبلی. وی به چین سفر کرد تا علاقه به همکاری و احترام به رقبا (Deepseek، Alibaba، Tencent و Huawei) را نشان دهد.","inLanguage":"en-US","datePublished":"2025-07-21T16:19:29.000Z","dateModified":"2025-07-21T16:31:26.000Z","articleSection":"هوش مصنوعی","keywords":"AI, Alibaba, DeepSeek, Huawei, Nvidia, SMIC, Tencent, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/مدیرعامل-nvidia-در-پکن؛-دوباره-صادرات-h20-به-چی"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/مدیرعامل-nvidia-در-پکن؛-دوباره-صادرات-h20-به-چی#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/مدیرعامل-nvidia-در-پکن؛-دوباره-صادرات-h20-به-چی"}]}]}4:T2f04,<p>جنسن هوانگ سومین سفرش به چین در سال جاری را انجام داد، همزمان با موافقت دولت آمریکا برای<a href="https://www.reuters.com/world/china/nvidia-ceos-china-charm-offensive-underscores-rock-star-status-key-market-2025-07-21/" target="_blank"> <strong>بازگشایی مجدد صادرات تراشه‌های H20</strong> </a>به چین پس از ممنوعیت قبلی. وی به چین سفر کرد تا علاقه به همکاری و احترام به رقبا (Deepseek، Alibaba، Tencent و Huawei) را نشان دهد.</p>
+
+<h4><strong>تحلیل:</strong></h4>
+
+<ol>
+<li><strong>ظهور دیپلماسی فناوری:</strong> این سفر نشانه اهتمام Nvidia به حفظ بازار کلیدی چین است. همچنین گفت‌وگوی هوانگ با ترامپ جهت اخذ مجوز اشاره به اهمیت سیاسی این فناوری دارد.</li>
+
+<li><strong>پیامدهای اقتصادی:</strong> ازسرگیری صادرات می‌تواند موجب <a href="https://www.pcgamer.com/hardware/the-us-squeezed-nvidias-ai-chip-export-deal-with-china-into-negotiations-over-important-rare-earth-elements-bizarrely-claiming-we-put-that-in-the-trade-deal-with-the-magnets/" target="_blank">جبران درآمد قابل‌توجه (تا ۱۸ میلیارد دلار) و رقابت داخلی چین</a> شود. اما این احتمالاً راه را برای تولید چیپ‌ست‌های داخلی (مثل Huawei یا SMIC) باز می‌کند.</li>
+
+<li><strong>چالش‌های ژئوپلتیک:</strong> علی‌رغم صدور مجوز، آینده روشن نیست، ممکن <a href="https://www.reuters.com/commentary/breakingviews/trump-can-turn-huawei-into-an-nvidia-nightmare-2025-07-15/" target="_blank">تحریم‌های جدید</a> در راه باشند یا حمایت چین از رقبای داخلی شدت گیرد.</li>
+</ol>
+
+<h3>اهمیت تراشه H20 چیست؟</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>مشخصات</th>
+<th>H20</th>
+<th>مقایسه با H100</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>قدرت پردازشی</td>
+<td>کمتر از H100 (در حدود 60-70%)</td>
+<td>H100 برای مدل‌های زبانی بزرگ و آموزش AI حیاتی است</td>
+</tr>
+<tr>
+<td>مصرف انرژی</td>
+<td>بهینه‌شده برای بازار چین</td>
+<td>H100 قدرت‌محور است</td>
+</tr>
+<tr>
+<td>محدودیت</td>
+<td>طراحی‌شده برای رعایت تحریم‌های آمریکا</td>
+<td>بدون محدودیت صادراتی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p><strong>H20 به‌نوعی نسخه &#8220;تحریم‌شده اما کارا&#8221; از H100 است</strong> که هنوز توانایی‌های پیشرفته‌ای در اجرای مدل‌های AI دارد، ولی برای رقابت با برترین مدل‌های جهانی (مثلاً GPT-4o یا Gemini 1.5) کافی نیست.</p>
+
+<h3>آثار <strong>مثبت صادرات H20 به چین</strong></h3>
+
+<h4>الف) افزایش توان AI در چین</h4>
+
+<ul>
+<li>شرکت‌های چینی مثل <strong>Alibaba, Baidu, Tencent</strong> حالا دوباره به سخت‌افزار مناسب برای آموزش مدل‌های زبان بزرگ (LLM) دسترسی دارند.</li>
+
+<li>مدل‌های بومی مثل <strong>Ernie (Baidu)</strong> یا <strong>Tongyi Qianwen (Alibaba)</strong> می‌توانند دوباره رقابت کنند.</li>
+</ul>
+
+<h4>ب) رشد اقتصادی در حوزه AI</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>شاخص</th>
+<th>قبل از ممنوعیت (2022)</th>
+<th>بعد از ممنوعیت (2024)</th>
+<th>پیش‌بینی با H20</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>نرخ رشد AI چین</td>
+<td>18٪</td>
+<td>افت به زیر 10٪</td>
+<td>بازگشت به ~15٪</td>
+</tr>
+<tr>
+<td>سرمایه‌گذاری شرکت‌ها</td>
+<td>رشد بالا</td>
+<td>توقف موقت</td>
+<td>شروع دوباره</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>این بازگشت تراشه‌ها مثل <strong>سوخت دوباره برای موتور AI چین</strong> است.</p>
+
+<h4>ج) کاهش وابستگی به تراشه‌سازان بومی (مثل SMIC)</h4>
+
+<ul>
+<li>با وجود تلاش برای ساخت تراشه داخلی، چین هنوز چند سال با تراشه‌های انویدیا فاصله دارد.</li>
+
+<li>H20 فرصتی برای چین ایجاد می‌کند تا مدل‌های خود را تقویت کرده و زمان بخرد.</li>
+</ul>
+
+<h3>آثار <strong>منفی یا ریسک‌های احتمالی</strong></h3>
+
+<h4>الف) فشار مجدد از سوی دولت آمریکا</h4>
+
+<ul>
+<li>صادرات H20 ممکن است باعث <strong>واکنش واشنگتن و اعمال تحریم‌های بیشتر</strong> بر انویدیا یا حتی مشتریان چینی شود.</li>
+
+<li>خطر <strong>ممنوعیت کامل در آینده نزدیک</strong> برای چین هنوز بالاست.</li>
+</ul>
+
+<h4>ب) وابستگی دوباره چین به Nvidia</h4>
+
+<ul>
+<li>این صادرات، هرچند مفید، <strong>مسیر خودکفایی چین را کند می‌کند</strong>.</li>
+
+<li>احتمال دارد شرکت‌های چینی توسعه تراشه‌های بومی را عقب بیندازند.</li>
+</ul>
+
+<h4>ج) رقابت ژئوپلیتیکی تشدید می‌شود</h4>
+
+<ul>
+<li>تایوان، کره‌جنوبی، آمریکا و چین همگی درگیر رقابت تراشه‌اند.</li>
+
+<li>صادرات مجدد ممکن است به <strong>افزایش تنش در زنجیره تأمین جهانی تراشه</strong> بین غرب و شرق منجر شود.</li>
+</ul>
+
+<h3>نتیجه‌گیری کلان برای دنیای AI</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>بُعد</th>
+<th>تأثیر مستقیم</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>بازار جهانی AI</strong></td>
+<td>رقابت بین چین و آمریکا تداوم پیدا می‌کند، با شانس بازگشت چین به بازی</td>
+</tr>
+<tr>
+<td><strong>سرمایه‌گذاری</strong></td>
+<td>شرکت‌های چینی دوباره جسورانه‌تر روی AI سرمایه‌گذاری می‌کنند</td>
+</tr>
+<tr>
+<td><strong>نوآوری جهانی</strong></td>
+<td>ممکن است شاهد انتشار مدل‌های قوی‌تر از چین در سال‌های آینده باشیم</td>
+</tr>
+<tr>
+<td><strong>فناوری بومی ایران و سایر کشورها</strong></td>
+<td>رقابت انویدیا و AMD و سیاست‌های صادراتی می‌تواند فرصت دسترسی به تراشه‌های میان‌رده برای بازارهایی مثل ایران ایجاد کند</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>واکنش واشنگتن و احتمال تحریم‌های بیشتر</h3>
+
+<ul>
+<li>پس از مجوز صادرات H20، گروهی از نمایندگان کنگره، از جمله <strong>جان مولنار</strong>، کمیته چین، به‌شدت به این تصمیم اعتراض کردند و خواستار شفافیت در روند صدور مجوز شدند.</li>
+
+<li><strong>دموکرات‌ها و جمهوری‌خواهان</strong> در کنگره هشدار داده‌اند که مبادرت به چنین مجوزهایی مغایر با استراتژی‌های امنیت ملی است.</li>
+
+<li>همچنین <strong>وزارت بازرگانی آمریکا</strong> نقض احتمالی حاکمیت فناوری را مورد بررسی قرار داده و هم‌زمان توافق‌هایی را در زمینه <strong>مواد معدنی کمیاب (rare earth)</strong> دنبال کرده‌اند تا به‌صورت مشروط این مجوز صادر شود.</li>
+
+<li>احتمال اعمال <strong>تحریم‌های جدید سخت‌تر</strong> بر انویدیا، سیستم‌های مبتنی بر CUDA یا همکاری‌های وابسته وجود دارد.</li>
+</ul>
+<hr>
+<h3>ممنوعیت کامل در آینده نزدیک برای چین؟</h3>
+
+<ul>
+<li>بسته فعلی شامل <strong>محدودسازی H20</strong> است، اما چنان‌که وزارت بازرگانی تصریح کرده، هنوز نیاز به <strong>هر تراکنش جداگانه برای صدور مجوز</strong> وجود دارد.</li>
+
+<li>با افزایش نگرانی‌های امنیتی، احتمال دارد که صادرات حتی تراشه‌ای مانند RTX 6000D یا سایر نسخه‌های محدودشده نیز در آینده ممنوع شوند.</li>
+
+<li>در صورت تشدید تنش‌ها، برخی قوانین می‌توانند شامل تراشه‌های ارزان‌تر یا نرم‌افزار مربوط به CUDA نیز شوند، به‌خصوص اگر نقش تجاری یا امنیتی چینی‌ها افزایش یابد.</li>
+</ul>
+<hr>
+<h3>کند شدن مسیر خودکفایی چین به دلیل صادرات H20</h3>
+
+<ul>
+<li>بازگشت H20 می‌تواند منجر به <strong>تاخیر در سرمایه‌گذاری ظاهری چین در R&amp;D داخلی</strong> و تراشه‌سازی بومی شود، زیرا شرکت‌ها ممکن است ترجیح دهند به جای وضعیت بالقوه داخلی، از تراشه‌های مجاز انویدیا استفاده کنند.</li>
+
+<li>با این حال، چین با انگیزه‌ای مضاعف به‌دنبال توسعه تراشه‌های خود (مثل Huawei و SMIC) است که بتوانند جایگزین سیستم‌های مبتنی بر CUDA شوند.</li>
+
+<li>طبق گزارش Reuters، دفتر ضدانحصار چین در حال بررسی انویدیا به عنوان تهدیدی برای فناوری داخلی خود است.</li>
+</ul>
+<hr>
+<h3>افزایش تنش در زنجیره تأمین جهانی تراشه</h3>
+
+<ul>
+<li>ترکیب H20 با مبادله مواد معدنی باعث شده که این موضوع به <strong>مسئله‌ای چندجانبه بین‌المللی</strong> تبدیل شود.</li>
+
+<li>محدودیت‌ها و اعطای مجوزها به‌صورت نقطه‌ای، <strong>زنجیره تأمین را پیچیده کرده</strong> و <strong>هزینه‌های تولید و زمان تحویل</strong> را افزایش می‌دهد.</li>
+
+<li>کشورهای دیگری مانند ژاپن و هلند نیز ممکن است با اتخاذ مواضع مشابه، شرایط تأمین تراشه و ابزار تولید را در سطح بین‌المللی تحت تاثیر قرار دهند.</li>
+</ul>
+
+<h3>جمع‌بندی تحلیلی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>موضوع</th>
+<th>تحلیل و نتیجه‌گیری</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>واکنش واشنگتن</strong></td>
+<td>با وجود حمایت به‌ظاهر نرم دولت ترامپ، کنگره فشار زیادی برای اعمال تحریم‌ مجدد وارد می‌آورد.</td>
+</tr>
+<tr>
+<td><strong>ممنوعیت احتمالی</strong></td>
+<td>صدور مجوز فعلی ممکن است ترمزی بر پیشرفت چین نباشد اما قابل بازگشت است.</td>
+</tr>
+<tr>
+<td><strong>خودکفایی چین</strong></td>
+<td>عرضه H20 مسیر داخلی‌سازی را کند می‌کند، اما باعث شتاب بیشتر چین در توسعه جایگزین‌های بومی خواهد شد.</td>
+</tr>
+<tr>
+<td><strong>زنجیره تأمین</strong></td>
+<td>تداوم وضعیت پیچیده منجر به تغییر استراتژیک در سراسر زنجیره تراشه می‌شود و وابستگی کشورهای تولیدکننده را افزایش می‌دهد.</td>
+</tr>
+</tbody>
+</table>
+</figure>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-21T16:19:29.000Z","children":"July 21, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"مدیرعامل Nvidia در پکن؛ دوباره صادرات H20 به چین آغاز شد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"جنسن هوانگ سومین سفرش به چین در سال جاری را انجام داد، همزمان با موافقت دولت آمریکا برای بازگشایی مجدد صادرات تراشه‌های H20 به چین پس از ممنوعیت قبلی. وی به چین سفر کرد تا علاقه به همکاری و احترام به رقبا (Deepseek، Alibaba، Tencent و Huawei) را نشان دهد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","alibaba",{"children":["$","bdi",null,{"children":["#","Alibaba"]}]}],["$","span","deepseek",{"children":["$","bdi",null,{"children":["#","DeepSeek"]}]}],["$","span","huawei",{"children":["$","bdi",null,{"children":["#","Huawei"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","smic",{"children":["$","bdi",null,{"children":["#","SMIC"]}]}],["$","span","tencent",{"children":["$","bdi",null,{"children":["#","Tencent"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10589",{"href":"/en/news/جنگ-سرد-ai-که-همهچیز-را-بازتعریف-میکن","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-11T08:32:02.000Z","children":"November 11, 2025"}],["$","h3",null,{"children":"جنگ سرد AI که همه‌چیز را بازتعریف می‌کند"}],["$","p",null,{"children":"این خبر نشان می‌دهد AI دیگر فقط تکنولوژی نیست بلکه میدان ژئوپلیتیکی است. برای کشورها، شرکت‌ها و سرمایه‌گذاران پیام روشن است: «تسخیر زنجیره تأمین AI و تراشه‌ها به‌مثابه قدرت ملی است»."}]]}],["$","$L3","legacy-9518",{"href":"/en/news/کنترل-شدیدتر-چین-بر-واردات-چیپهای-ai-ان","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-13T09:26:50.000Z","children":"October 13, 2025"}],["$","h3",null,{"children":"کنترل شدیدتر چین بر واردات چیپ‌های AI انویدیا"}],["$","p",null,{"children":"دولت چین در بنادر مهم نظارت وارداتی کارت‌های AI انویدیا را افزایش داده است. به‌ویژه GPUهایی مانند H20 و RTX Pro 6000D هدف قرار گرفته‌اند."}]]}],["$","$L3","legacy-8474",{"href":"/en/news/nvidia-با-alibaba-در-حوزه-هوش-مصنوعی-قرارداد-امضا-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-26T18:27:51.000Z","children":"September 26, 2025"}],["$","h3",null,{"children":"NVIDIA با Alibaba در حوزه هوش مصنوعی قرارداد امضا کرد"}],["$","p",null,{"children":"اعلام کرده است که ابزارهای توسعه فیزیکی AI شرکت Nvidia را در پلتفرم ابری خود (Cloud/AI Platform) ادغام می‌کند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/tsmc-به-باشگاه-تریلیون-دلاری-پیوست؛-خوشب","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"TSMC به باشگاه تریلیون دلاری پیوست؛ خوش‌بینی نسبت به تقاضای AI"}]]}],["$","$L3",null,{"href":"/en/news/والاستریت-گزارش-میدهد-کاربرد-ai-فرات","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"وال‌استریت گزارش می‌دهد: کاربرد AI فراتر از فناوری در کاهش هزینه‌ها"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"مدیرعامل Nvidia در پکن؛ دوباره صادرات H20 به چین آغاز شد | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"جنسن هوانگ سومین سفرش به چین در سال جاری را انجام داد، همزمان با موافقت دولت آمریکا برای بازگشایی مجدد صادرات تراشه‌های H20 به چین پس از ممنوعیت قبلی. وی به چین سفر کرد تا علاقه به همکاری و احترام به رقبا (Deepseek، Alibaba، Tencent و Huawei) را نشان دهد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-nvidia-%D8%AF%D8%B1-%D9%BE%DA%A9%D9%86%D8%9B-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-h20-%D8%A8%D9%87-%DA%86%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-nvidia-%D8%AF%D8%B1-%D9%BE%DA%A9%D9%86%D8%9B-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-h20-%D8%A8%D9%87-%DA%86%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-nvidia-%D8%AF%D8%B1-%D9%BE%DA%A9%D9%86%D8%9B-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-h20-%D8%A8%D9%87-%DA%86%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-nvidia-%D8%AF%D8%B1-%D9%BE%DA%A9%D9%86%D8%9B-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-h20-%D8%A8%D9%87-%DA%86%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"مدیرعامل Nvidia در پکن؛ دوباره صادرات H20 به چین آغاز شد"}],["$","meta","17",{"property":"og:description","content":"جنسن هوانگ سومین سفرش به چین در سال جاری را انجام داد، همزمان با موافقت دولت آمریکا برای بازگشایی مجدد صادرات تراشه‌های H20 به چین پس از ممنوعیت قبلی. وی به چین سفر کرد تا علاقه به همکاری و احترام به رقبا (Deepseek، Alibaba، Tencent و Huawei) را نشان دهد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-nvidia-%D8%AF%D8%B1-%D9%BE%DA%A9%D9%86%D8%9B-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-h20-%D8%A8%D9%87-%DA%86%DB%8C/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}]
+f:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+15:true
+2f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1c:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1d:["$","meta","24",{"property":"og:image:alt","content":"مدیرعامل Nvidia در پکن؛ دوباره صادرات H20 به چین آغاز شد"}]
+1e:["$","meta","25",{"property":"og:type","content":"article"}]
+1f:["$","meta","26",{"property":"article:published_time","content":"2025-07-21T16:19:29.000Z"}]
+20:["$","meta","27",{"property":"article:modified_time","content":"2025-07-21T16:31:26.000Z"}]
+21:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","29",{"name":"twitter:title","content":"مدیرعامل Nvidia در پکن؛ دوباره صادرات H20 به چین آغاز شد"}]
+23:["$","meta","30",{"name":"twitter:description","content":"جنسن هوانگ سومین سفرش به چین در سال جاری را انجام داد، همزمان با موافقت دولت آمریکا برای بازگشایی مجدد صادرات تراشه‌های H20 به چین پس از ممنوعیت قبلی. وی به چین سفر کرد تا علاقه به همکاری و احترام به رقبا (Deepseek، Alibaba، Tencent و Huawei) را نشان دهد."}]
+24:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+25:["$","meta","32",{"name":"twitter:image:alt","content":"مدیرعامل Nvidia در پکن؛ دوباره صادرات H20 به چین آغاز شد"}]
+26:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+27:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+28:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+29:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2a:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2b:["$","$L2f","38",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

@@ -1,0 +1,116 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T73a,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/تصویب-توافق-حقوقی-بزرگ-بین-یک-شرکت-ai-و-نو#article","headline":"تصویب توافق حقوقی بزرگ بین یک شرکت AI و نویسندگان","description":"دادگاه فدرال تصویب یک سازش حقوقی بزرگ (حدود ۱.۵ میلیارد دلار در گزارش‌ها) بین شرکت AI و نویسندگان/مدعیان را تأیید کرده اس، ادعاها متکی بر استفاده از کتاب‌ها/محتوای دارای حق مؤلف برای آموزش مدل‌ها بودند.","inLanguage":"fa-IR","datePublished":"2025-09-26T13:26:07.000Z","dateModified":"2025-09-30T19:11:38.000Z","articleSection":"حقوق","keywords":"AI, Anthropic, GDPR, Meta, OpenAI, Stability AI, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/تصویب-توافق-حقوقی-بزرگ-بین-یک-شرکت-ai-و-نو"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/تصویب-توافق-حقوقی-بزرگ-بین-یک-شرکت-ai-و-نو#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"حقوق","item":"https://amirmotefaker.ir/fa/news/تصویب-توافق-حقوقی-بزرگ-بین-یک-شرکت-ai-و-نو"}]}]}4:T21e6,<p>دادگاه فدرال تصویب یک <a href="https://www.mariettatimes.com/news/2025/09/judge-approves-1-5-billion-copyright-settlement-between-ai-company-anthropic-and-authors/" target="_blank">سازش حقوقی بزرگ</a> (حدود ۱.۵ میلیارد دلار در گزارش‌ها) بین شرکت AI و نویسندگان/مدعیان را تأیید کرده است—ادعاها متکی بر استفاده از کتاب‌ها/محتوای دارای حق مؤلف برای آموزش مدل‌ها بودند.<br>چرا مهم است: این‌گونه احکام/سازش‌ها مرزهای مالکیت فکری برای داده‌های آموزشی را بازتعریف می‌کنند و هزینه‌های حقوقی و جبران خسارت را برای شرکت‌های آموزشی مدل افزایش می‌دهند. همچنین الگوی حقوقی برای پرونده‌های مشابه در دیگر حوزه‌ها (موسیقی، تصویر، داده‌های تخصصی) شکل می‌دهد.<br>تأثیر فوری/میانی: شرکت‌های مدل‌ساز باید استراتژی‌های جمع‌آوری داده (لایسنس، پاک‌سازی، ممیزی) و ذخیره اسناد رضایت/لایسنس را تقویت کنند؛ ممکن است بازار خرید قانونی داده/لایسنس رشد کند.<br>توصیه عملی: بررسی حقوقی داده‌ها و تهیه بودجه ریسک حقوقی باید فوریت یابد؛ سرمایه‌گذاری در مجموعه‌های داده لایسنس‌شده و قراردادهای شفاف به‌صرفه‌تر خواهد بود.</p>
+
+<h3>۱) بستر و جزئیات پرونده</h3>
+
+<p>پرونده حقوقی <strong>نویسندگان علیه Anthropic (یا موارد مشابه)</strong> یکی از اولین و مهم‌ترین دعواهای قضایی درباره استفاده از آثار دارای حق مؤلف برای آموزش مدل‌های هوش مصنوعی بود.</p>
+
+<ul>
+<li>مدعیان: اتحادیه‌ها و گروهی از نویسندگان مستقل/مشهور که معتقد بودند آثارشان بدون اجازه در مجموعه‌داده‌های آموزشی استفاده شده است.</li>
+
+<li>موضوع دعوی: نقض حق مؤلف در فرآیند آموزش مدل‌های زبانی.</li>
+
+<li>رأی نهایی: دادگاه فدرال سازش حقوقی بزرگ حدود <strong>۱.۵ میلیارد دلار</strong> را تصویب کرده است. این مبلغ شامل جبران خسارت به نویسندگان و تأمین صندوقی برای موارد مشابه آینده خواهد بود.</li>
+</ul>
+
+<p>این پرونده در ادامه موجی از شکایت‌های مشابه علیه دیگر شرکت‌های AI (OpenAI، Stability AI، Meta و غیره) مطرح شد و می‌تواند مسیر آینده دعاوی حقوقی را تعیین کند.</p>
+<hr>
+<h3>۲) چرا این موضوع مهم است؟</h3>
+
+<ol>
+<li><strong>مرزهای حقوقی جدید</strong>: این حکم رسماً نشان می‌دهد که استفاده از داده‌های دارای حق مؤلف برای آموزش مدل، بدون مجوز، می‌تواند به جبران خسارت سنگین منجر شود.</li>
+
+<li><strong>هزینه‌های سرسام‌آور</strong>: ۱.۵ میلیارد دلار فقط یک پرونده است؛ اگر الگو تکرار شود، هزینه‌های حقوقی می‌تواند به اندازه هزینه محاسباتی (GPU) یا حتی بیشتر برای شرکت‌های AI سنگین باشد.</li>
+
+<li><strong>تأثیر روی صنایع موازی</strong>: این فقط شروع است. موسیقی، هنرهای تصویری، محتوای علمی و حتی داده‌های تخصصی صنایع (مثل پزشکی یا حقوقی) می‌توانند وارد موج جدید شکایت‌ها شوند.</li>
+
+<li><strong>ایجاد بازار داده قانونی</strong>: شرکت‌ها برای اجتناب از ریسک مجبور به خرید یا لایسنس داده‌های شفاف خواهند شد. این می‌تواند یک صنعت میلیارد دلاری جدید ایجاد کند.</li>
+</ol>
+<hr>
+<h3>۳) تأثیرات کوتاه‌مدت و میان‌مدت</h3>
+
+<ul>
+<li><strong>شرکت‌های مدل‌ساز</strong>: باید فرآیند جمع‌آوری داده را بازبینی و اسناد رضایت یا قراردادهای لایسنس را بایگانی کنند.</li>
+
+<li><strong>سرمایه‌گذاران</strong>: توجه ویژه به ریسک حقوقی شرکت‌های AI، که ممکن است روی ارزش‌گذاری و امکان جذب سرمایه تأثیر بگذارد.</li>
+
+<li><strong>رسانه‌ها و نویسندگان</strong>: این پیروزی می‌تواند موجی از شکایت‌های جدید را تشویق کند؛ سازمان‌های صنفی احتمالاً فعال‌تر می‌شوند.</li>
+
+<li><strong>بازار داده</strong>: استارتاپ‌ها و پلتفرم‌هایی که داده‌های لایسنس‌شده ارائه می‌دهند، با رشد سریع تقاضا روبه‌رو خواهند شد.</li>
+</ul>
+<hr>
+<h3>۴) پیامدهای بلندمدت</h3>
+
+<ul>
+<li><strong>استانداردسازی آموزش مدل</strong>: احتمالاً در آینده استفاده از داده‌های عمومی بدون بررسی حقوقی دیگر قابل‌قبول نخواهد بود.</li>
+
+<li><strong>قراردادهای گسترده داده</strong>: شرکت‌های AI به سمت انعقاد قراردادهای انبوه با ناشران، خبرگزاری‌ها، شرکت‌های موسیقی و حتی پلتفرم‌های آموزشی خواهند رفت.</li>
+
+<li><strong>تقویت مدل‌های متن‌باز مبتنی بر داده‌های مجاز</strong>: احتمالاً مدل‌های اوپن‌سورس با داده‌های قانونی بیشتر مورد استقبال قرار می‌گیرند چون ریسک کمتری دارند.</li>
+
+<li><strong>تغییر استراتژی رقابت</strong>: شرکت‌هایی که امروز روی «زیرساخت داده قانونی» سرمایه‌گذاری کنند، فردا دست بالا را خواهند داشت.</li>
+</ul>
+<hr>
+<h3>۵) توصیه‌های عملی برای سازمان‌ها و شرکت‌ها</h3>
+
+<ol>
+<li><strong>ممیزی فوری داده‌ها</strong>: هر مجموعه داده آموزشی باید بررسی شود تا محتوای دارای حق مؤلف بدون مجوز حذف یا جایگزین شود.</li>
+
+<li><strong>بودجه‌گذاری ریسک حقوقی</strong>: شرکت‌ها باید صندوق یا ذخیره مالی برای جبران خسارت احتمالی در آینده کنار بگذارند.</li>
+
+<li><strong>سرمایه‌گذاری در داده‌های لایسنس‌شده</strong>: خرید یا عقد قرارداد با ناشران، پلتفرم‌های محتوایی و ارائه‌دهندگان داده به یک مزیت رقابتی تبدیل می‌شود.</li>
+
+<li><strong>شفافیت در زنجیره داده</strong>: انتشار گزارش‌های عمومی درباره منابع داده می‌تواند اعتماد بازار و دولت‌ها را افزایش دهد.</li>
+
+<li><strong>آمادگی برای دعاوی آینده</strong>: تیم حقوقی متخصص در زمینه IP (مالکیت فکری) و AI باید در ساختار هر شرکت فناوری حضور داشته باشد.</li>
+</ol>
+<hr>
+<p>✅ جمع‌بندی:<br>این حکم یک نقطه عطف تاریخی است. از این پس <strong>داده‌های آموزشی دیگر «رایگان و بدون ریسک» تلقی نمی‌شوند</strong>. همان‌طور که استانداردهای GDPR حریم خصوصی داده‌ها را تغییر داد، این پرونده می‌تواند «GDPR مالکیت فکری» برای AI باشد. هر کسب‌وکار AI که بخواهد بقا داشته باشد، باید از همین امروز استراتژی داده‌های شفاف و قانونی را در هسته خود بگنجاند.<br><br></p>
+<p><a href="https://primesys.ir/" target="_blank"><strong>پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</strong></a></p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"حقوق"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-26T13:26:07.000Z","children":"۴ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","حقوق",{"className":"NewsExperience-module__WTt2zq__catChip","children":"حقوق"}],["$","span","نویسندگان",{"className":"NewsExperience-module__WTt2zq__catChip","children":"نویسندگان"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"تصویب توافق حقوقی بزرگ بین یک شرکت AI و نویسندگان"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"دادگاه فدرال تصویب یک سازش حقوقی بزرگ (حدود ۱.۵ میلیارد دلار در گزارش‌ها) بین شرکت AI و نویسندگان/مدعیان را تأیید کرده اس، ادعاها متکی بر استفاده از کتاب‌ها/محتوای دارای حق مؤلف برای آموزش مدل‌ها بودند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2c:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2d:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","gdpr",{"children":["$","bdi",null,{"children":["#","GDPR"]}]}],["$","span","meta",{"children":["$","bdi",null,{"children":["#","Meta"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","stability-ai",{"children":["$","bdi",null,{"children":["#","Stability AI"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L3","fahmio",{"href":"/fa/products/fahmio","children":["فهمیو"," ↗"]}],["$","$L3","zobdino",{"href":"/fa/products/zobdino","children":["زبدینو"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-9374",{"href":"/fa/news/حقوق-نشر-و-دعاوی-کپیرایت-علیه-ai-در-وضعی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-09T09:28:48.000Z","children":"۱۷ مهر ۱۴۰۴"}],["$","h3",null,{"children":"حقوق نشر و دعاوی کپی‌رایت علیه AI در وضعیت رکود، هیچ حکم جدیدی تا ۲۰۲۶"}],["$","p",null,{"children":"در گزارشی درباره وضعیت انواع دعاوی حقوقی ضد AI، گفته شده است که در سال ۲۰۲۵ هیچ رأی جدیدی درباره استفاده عادلانه (fair use) در آموزش AI صادر نخواهد شد و پرونده‌های مختلف بین شرکت‌ها در مرحله بررسی و تجدیدنظر باقی مانده‌اند."}]]}],["$","$L3","legacy-8317",{"href":"/fa/news/حقوقی-شدن-ai-ایتالیا-اولین-قانون-کامل-ات","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-24T14:27:21.000Z","children":"۲ مهر ۱۴۰۴"}],["$","h3",null,{"children":"حقوقی شدن AI: ایتالیا اولین قانون کامل اتحادیه اروپا"}],["$","p",null,{"children":"ایتالیا اولین کشور عضو اتحادیه اروپا است که قانونی جامع برای استفاده از هوش مصنوعی به تصویب رسانده است."}]]}],["$","$L3","legacy-7669",{"href":"/fa/news/قانون-ایمنی-ai-در-کالیفرنیا-تصویب-شد؛-gavin-newsom","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-14T12:13:03.000Z","children":"۲۳ شهریور ۱۴۰۴"}],["$","h3",null,{"children":"قانون ایمنی AI در کالیفرنیا تصویب شد؛ Gavin Newsom مقابل چالش بزرگ"}],["$","p",null,{"children":"ایالت کالیفرنیا، با قانون جدید، شرکت‌های AI را مجبور می‌کند تا آزمون‌های ایمنی مدل‌های frontier AI خود را افشا و تأیید کنند."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/قراردادهای-بزرگ-خدمات-محاسباتی-و-گستر","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"قراردادهای بزرگ خدمات محاسباتی و گسترش شراکت‌ها"}]]}],["$","$L3",null,{"href":"/fa/news/پروژه-عظیم-stargate-سرمایهگذاری-گسترش-ز","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"پروژه عظیم «Stargate» — سرمایه‌گذاری/گسترش زیرساختی بزرگ با نقش OpenAI، Oracle، SoftBank و شرکای سخت‌افزاری"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"تصویب توافق حقوقی بزرگ بین یک شرکت AI و نویسندگان | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"دادگاه فدرال تصویب یک سازش حقوقی بزرگ (حدود ۱.۵ میلیارد دلار در گزارش‌ها) بین شرکت AI و نویسندگان/مدعیان را تأیید کرده اس، ادعاها متکی بر استفاده از کتاب‌ها/محتوای دارای حق مؤلف برای آموزش مدل‌ها بودند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D8%B5%D9%88%DB%8C%D8%A8-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%AD%D9%82%D9%88%D9%82%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%A8%DB%8C%D9%86-%DB%8C%DA%A9-%D8%B4%D8%B1%DA%A9%D8%AA-ai-%D9%88-%D9%86%D9%88/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D8%B5%D9%88%DB%8C%D8%A8-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%AD%D9%82%D9%88%D9%82%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%A8%DB%8C%D9%86-%DB%8C%DA%A9-%D8%B4%D8%B1%DA%A9%D8%AA-ai-%D9%88-%D9%86%D9%88/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%B5%D9%88%DB%8C%D8%A8-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%AD%D9%82%D9%88%D9%82%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%A8%DB%8C%D9%86-%DB%8C%DA%A9-%D8%B4%D8%B1%DA%A9%D8%AA-ai-%D9%88-%D9%86%D9%88/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%B5%D9%88%DB%8C%D8%A8-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%AD%D9%82%D9%88%D9%82%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%A8%DB%8C%D9%86-%DB%8C%DA%A9-%D8%B4%D8%B1%DA%A9%D8%AA-ai-%D9%88-%D9%86%D9%88/"}],["$","meta","16",{"property":"og:title","content":"تصویب توافق حقوقی بزرگ بین یک شرکت AI و نویسندگان"}],["$","meta","17",{"property":"og:description","content":"دادگاه فدرال تصویب یک سازش حقوقی بزرگ (حدود ۱.۵ میلیارد دلار در گزارش‌ها) بین شرکت AI و نویسندگان/مدعیان را تأیید کرده اس، ادعاها متکی بر استفاده از کتاب‌ها/محتوای دارای حق مؤلف برای آموزش مدل‌ها بودند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%AA%D8%B5%D9%88%DB%8C%D8%A8-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%AD%D9%82%D9%88%D9%82%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%A8%DB%8C%D9%86-%DB%8C%DA%A9-%D8%B4%D8%B1%DA%A9%D8%AA-ai-%D9%88-%D9%86%D9%88/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}]}],"$L2b"]}]
+10:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+16:true
+2e:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","24",{"property":"og:image:alt","content":"تصویب توافق حقوقی بزرگ بین یک شرکت AI و نویسندگان"}]
+1d:["$","meta","25",{"property":"og:type","content":"article"}]
+1e:["$","meta","26",{"property":"article:published_time","content":"2025-09-26T13:26:07.000Z"}]
+1f:["$","meta","27",{"property":"article:modified_time","content":"2025-09-30T19:11:38.000Z"}]
+20:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+21:["$","meta","29",{"name":"twitter:title","content":"تصویب توافق حقوقی بزرگ بین یک شرکت AI و نویسندگان"}]
+22:["$","meta","30",{"name":"twitter:description","content":"دادگاه فدرال تصویب یک سازش حقوقی بزرگ (حدود ۱.۵ میلیارد دلار در گزارش‌ها) بین شرکت AI و نویسندگان/مدعیان را تأیید کرده اس، ادعاها متکی بر استفاده از کتاب‌ها/محتوای دارای حق مؤلف برای آموزش مدل‌ها بودند."}]
+23:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+24:["$","meta","32",{"name":"twitter:image:alt","content":"تصویب توافق حقوقی بزرگ بین یک شرکت AI و نویسندگان"}]
+25:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+26:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+27:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+28:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+29:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2a:["$","$L2e","38",{}]
+2b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

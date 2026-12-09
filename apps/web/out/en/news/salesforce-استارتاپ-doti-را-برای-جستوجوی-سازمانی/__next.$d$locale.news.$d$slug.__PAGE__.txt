@@ -1,0 +1,288 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T729,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/salesforce-استارتاپ-doti-را-برای-جستوجوی-سازمانی#article","headline":"Salesforce استارتاپ Doti را برای جست‌وجوی سازمانی مبتنی بر AI خریداری می‌کند","description":"این خرید بخشی از استراتژی Salesforce برای ترکیب ابزارهای Slack با قابلیت‌های Agentic AI و اتوماسیون فرآیندهای سازمانی است.","inLanguage":"en-US","datePublished":"2025-11-14T17:22:56.000Z","dateModified":"2025-11-14T17:27:47.000Z","articleSection":"استارتاپ","keywords":"Agentic AI, AI, Doti, IBM, Knowledge Management, Microsoft, Microsoft 365, Orby AI, Salesforce, ServiceNow, Slack, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/salesforce-استارتاپ-doti-را-برای-جستوجوی-سازمانی"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/salesforce-استارتاپ-doti-را-برای-جستوجوی-سازمانی#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"استارتاپ","item":"https://amirmotefaker.ir/en/news/salesforce-استارتاپ-doti-را-برای-جستوجوی-سازمانی"}]}]}4:T31d9,<p>Salesforce قراردادی امضا کرده تا استارتاپ اسرائیلی Doti را بخرد. Doti در زمینه جست‌وجوی سازمانی مبتنی بر هوش مصنوعی فعالیت دارد و برای پلتفرم Slack خدمات ارائه می‌دهد.</p>
+
+<p>این خرید بخشی از<a href="https://www.cio.com/article/4090123/salesforce-to-acquire-doti-to-boost-ai-based-enterprise-search-via-slack-2.html" target="_blank"> استراتژی Salesforce برای ترکیب ابزارهای Slack با قابلیت‌های Agentic AI و اتوماسیون فرآیندهای سازمانی</a> است.<br><strong>تحلیل:</strong><br>این حرکت نشان می‌دهد که کاربردهای AI در سطح سازمانی (Enterprise) وارد فاز <strong>ادغام و مالکیت فناوری</strong> شده‌اند. شرکت‌ها دیگر فقط مدل یا سرویس نمی‌خرند، بلکه بسترها، زیرساخت‌ها و شرکت‌های تخصصی را تصاحب می‌کنند تا مزیت رقابتی ایجاد کنند. برای شرکت‌های منطقه‌ای نیز فرصت هست تا در حوزه جست‌وجوی سازمانی، مدیریت دانش و اتوماسیون داخلی سرمایه‌گذاری کنند، پیش از آنکه بخواهند وارد سطح بین‌المللی شوند.</p>
+
+<h3><strong>خلاصه جزئیات مهم</strong></h3>
+
+<ul>
+<li>Salesforce در حال خرید <strong>Doti</strong> است؛ یک استارتاپ اسرائیلی که روی <strong>جست‌وجوی سازمانی (Enterprise Search)</strong> و <strong>AI-Search for Slack</strong> کار می‌کند.</li>
+
+<li>هدف Salesforce:<br><strong>تقویت Slack + اضافه‌کردن Agentic AI + اتوماسیون داخلی شرکت‌ها</strong><br>به‌ویژه در حوزه دانش سازمانی و پاسخ‌گویی هوشمند.</li>
+</ul>
+<hr>
+<h3><strong>چرا این خرید مهم است؟ ۵ دلیل کلیدی</strong></h3>
+
+<h3><strong>۱) جست‌وجوی سازمانی تبدیل به «ورودی اصلی تعامل با AI» می‌شود</strong></h3>
+
+<p>در سازمان‌های مدرن، مسئله اصلی این نیست که AI چقدر هوشمند باشد؛<br>بلکه این است که <strong>AI بتواند دانش پراکنده سازمان را پیدا و ساختاردهی کند</strong>.</p>
+
+<p>Doti دقیقاً همین کار را می‌کند:</p>
+
+<ul>
+<li>جست‌وجو در Slack</li>
+
+<li>جست‌وجو در اسناد داخلی</li>
+
+<li>جست‌وجو در ابزارهای ارتباطی</li>
+
+<li>ایجاد پاسخ هوشمند &#8220;context-aware&#8221;</li>
+</ul>
+
+<p>Salesforce با خرید Doti، به‌دنبال تبدیل <strong>Slack → مرکز فرماندهی هوش مصنوعی سازمانی</strong> است.</p>
+<hr>
+<h3><strong>۲) رقابت مستقیم با Microsoft Copilot + Teams</strong></h3>
+
+<p>این خرید نشان می‌دهد Salesforce نمی‌خواهد Slack از رقابت باز بماند.</p>
+
+<p>Microsoft Teams + Copilot یکی از خط‌سازترین محصولات در سال ۲۰۲۴–۲۰۲۶ شده است.</p>
+
+<p>Salesforce باید پاسخ دهد:</p>
+
+<ul>
+<li>Copilot → با داده‌های Microsoft 365</li>
+
+<li>Doti-powered AI → با داده‌های Slack + Salesforce + ابزارهای سازمانی</li>
+</ul>
+
+<p>این رقابت تعیین می‌کند که «محیط کار مبتنی بر AI» در آینده دست چه کسی باشد.</p>
+<hr>
+<h3><strong>۳) حرکت از “چت‌بات” به “Agentic AI”</strong></h3>
+
+<p>Salesforce اکنون روی <strong>Agentic AI</strong> تمرکز دارد:<br>یعنی AI که خودش:</p>
+
+<ul>
+<li>داده جمع می‌کند</li>
+
+<li>جست‌وجو می‌کند</li>
+
+<li>تحلیل می‌کند</li>
+
+<li>اقدام انجام می‌دهد (Action-taking)</li>
+</ul>
+
+<p>برای این مدل، نیاز به <strong>جست‌وجوی بسیار دقیق سازمانی</strong> وجود دارد.<br>Doti دقیقاً این قطعه از پازل را تکمیل می‌کند.</p>
+<hr>
+<h3><strong>۴) موج جدید خرید استارتاپ‌های AI سازمانی</strong></h3>
+
+<p>این خرید بخشی از یک روند بزرگ‌تر است:</p>
+
+<ul>
+<li>Microsoft خریدار Orby AI</li>
+
+<li>IBM خریدار Manta + StreamSets</li>
+
+<li>ServiceNow خریدار G2K</li>
+
+<li>Amazon خریدار Perplexity Enterprise (شایعه)</li>
+</ul>
+
+<p>پیام اصلی:</p>
+
+<blockquote>
+<p><strong>ارزش‌مندترین بخش بازار AI، شرکت‌های Enterprise AI کوچک اما تخصصی هستند.</strong></p>
+</blockquote>
+
+<p>در سال ۲۰۲۶ احتمالاً ده‌ها خرید مشابه انجام خواهد شد.</p>
+<hr>
+<h3><strong>۵) Slack در حال تبدیل شدن به «Operating System شرکت‌ها» است</strong></h3>
+
+<p>Slack دیگر فقط پیام‌رسان نیست.<br>با این خرید:</p>
+
+<ul>
+<li>Slack → مرکز جست‌وجو</li>
+
+<li>Slack → مرکز دانش سازمانی</li>
+
+<li>Slack → مرکز اتوماسیون فرآیند</li>
+
+<li>Slack → مرکز Agentic AI</li>
+</ul>
+
+<p>این یعنی Salesforce روی آینده‌ای سرمایه‌گذاری می‌کند که در آن <strong>کارمندان با AI تعامل می‌کنند، نه با اپلیکیشن‌ها</strong>.</p>
+<hr>
+<h3><strong>تحلیل اثرات استراتژیک</strong></h3>
+
+<h3><strong>۱) مدیریت دانش (Knowledge Management) وارد عصر جدیدی می‌شود</strong></h3>
+
+<p>در گذشته KM شامل:</p>
+
+<ul>
+<li>ویکی‌ها</li>
+
+<li>سیستم‌های اسنادی</li>
+
+<li>SharePoint</li>
+
+<li>فایل‌های پراکنده</li>
+</ul>
+
+<p>بود.</p>
+
+<p>با Doti:</p>
+
+<ul>
+<li>AI خودش دانش را پیدا و خلاصه می‌کند</li>
+
+<li>کاربر دیگر دنبال «فایل» نیست</li>
+
+<li>فقط با AI صحبت می‌کند</li>
+</ul>
+
+<p>این یک تغییر پارادایم است.</p>
+<hr>
+<h3><strong>۲) شرکت‌ها باید «AI Search داخلی» بسازند؛ نه فقط چت‌بات</strong></h3>
+
+<p>پیام واضح به مدیران فناوری (CTO/CIO):</p>
+
+<blockquote>
+<p>آینده متعلق به سازمان‌هایی است که «موتور جست‌وجوی داخلی مبتنی بر AI» دارند.</p>
+</blockquote>
+
+<p>نه فقط یک چت‌بات ساده.</p>
+<hr>
+<h3><strong>۳) ارزش اصلی AI در داده‌های اختصاصی سازمان است</strong></h3>
+
+<p>Doti نشان می‌دهد که مدل‌ها مهم نیستند؛<br><strong>دسترسی به داده سازمان مهم است.</strong></p>
+
+<p>Slack به میلیاردها پیام، فایل و گفتگو دسترسی دارد.<br>Doti این داده‌ها را هوشمند می‌کند.</p>
+<hr>
+<h3><strong>پیامدهای مهم برای ایران و خاورمیانه</strong></h3>
+
+<p>این بخش برای شما بسیار مهم است — مخصوصاً با سابقه کار شما در <em>HR-Tech، Smart Assistant، و Enterprise Software</em>.</p>
+
+<h3><strong>۱) بزرگ‌ترین فرصت بازار: «Enterprise AI Search» در شرکت‌های ایرانی</strong></h3>
+
+<p>هیچ شرکت ایرانی الآن محصولی در این حوزه ندارد:</p>
+
+<ul>
+<li>جست‌وجوی هوشمند در پیام‌رسان داخلی</li>
+
+<li>جست‌وجوی هوشمند در اسناد شرکت</li>
+
+<li>خلاصه‌ساز جلسات</li>
+
+<li>پاسخ‌گویی مبتنی بر دانش سازمانی</li>
+</ul>
+
+<p>این خلأ یک <strong>فرصت طلایی</strong> است.</p>
+<hr>
+<h3><strong>۲) شرکت‌هایی مثل Karjooplus، Datamoon یا بانک‌ها می‌توانند زود وارد شوند</strong></h3>
+
+<p>نمونه‌ها:</p>
+
+<ul>
+<li>جست‌وجوی هوشمند بین رزومه‌ها</li>
+
+<li>جست‌وجوی هوشمند در پیام‌های واحد پشتیبانی</li>
+
+<li>AI که بر اساس اسناد فنی پاسخ می‌دهد</li>
+
+<li>خلاصه‌ساز جلسات سازمانی</li>
+
+<li>موتور پاسخ‌گویی هوشمند برای سازمان‌ها</li>
+</ul>
+<hr>
+<h3><strong>۳) می‌توان یک نسخه ایرانی Doti ساخت</strong></h3>
+
+<p>با تکیه بر مدل‌های چینی یا مدل‌های open-source مثل Qwen، Llama و DeepSeek:</p>
+
+<ul>
+<li>Indexing</li>
+
+<li>Retrieval</li>
+
+<li>Query Understanding</li>
+
+<li>Multi-modal Search</li>
+
+<li>Response Generation</li>
+</ul>
+
+<p>بازاری میلیاردی دارد و تقریباً بدون رقیب است.</p>
+<hr>
+<h3><strong>۴) فرصت همکاری منطقه‌ای</strong></h3>
+
+<p>کشورهایی مثل:</p>
+
+<ul>
+<li>امارات</li>
+
+<li>عربستان</li>
+
+<li>قطر</li>
+</ul>
+
+<p>به‌شدت روی «AI برای سازمان‌ها» سرمایه‌گذاری می‌کنند.<br>یک محصول ایرانی/منطقه‌ای می‌تواند وارد این بازار شود.</p>
+<hr>
+<h3><strong>جمع‌بندی نهایی</strong></h3>
+
+<p>خرید Doti توسط Salesforce نشان‌دهنده این است که:</p>
+
+<blockquote>
+<p>آینده سازمان‌ها نه در «سرویس‌های ارتباطی»، بلکه در «AI که بتواند دانش شرکت را پیدا و اجرا کند» است.</p>
+</blockquote>
+
+<p>این خبر یک سیگنال بسیار مهم برای استارتاپ‌ها و شرکت‌های تکنولوژی در منطقه است:<br>بازار Enterprise AI در ۵ سال آینده چند برابر خواهد شد، و جست‌وجوی سازمانی یکی از مهم‌ترین ستون‌های آن است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"استارتاپ"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-14T17:22:56.000Z","children":"November 14, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","استارتاپ",{"className":"NewsExperience-module__WTt2zq__catChip","children":"استارتاپ"}],["$","span","سازمان",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سازمان"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Salesforce استارتاپ Doti را برای جست‌وجوی سازمانی مبتنی بر AI خریداری می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این خرید بخشی از استراتژی Salesforce برای ترکیب ابزارهای Slack با قابلیت‌های Agentic AI و اتوماسیون فرآیندهای سازمانی است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2b:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2c:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agentic-ai",{"children":["$","bdi",null,{"children":["#","Agentic AI"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","doti",{"children":["$","bdi",null,{"children":["#","Doti"]}]}],["$","span","ibm",{"children":["$","bdi",null,{"children":["#","IBM"]}]}],["$","span","knowledge-management",{"children":["$","bdi",null,{"children":["#","Knowledge Management"]}]}],["$","span","microsoft",{"children":["$","bdi",null,{"children":["#","Microsoft"]}]}],["$","span","microsoft-365",{"children":["$","bdi",null,{"children":["#","Microsoft 365"]}]}],["$","span","orby-ai",{"children":["$","bdi",null,{"children":["#","Orby AI"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"Linked portfolio products"}],["$","div",null,{"children":[["$","$L3","idehjo",{"href":"/en/products/idehjo","children":["IdehJo"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-12033",{"href":"/en/news/مایکروسافت-azure-ai-studio-را-با-ابزارهای-agentic-بهروز","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-17T11:41:55.000Z","children":"December 17, 2025"}],["$","h3",null,{"children":"مایکروسافت Azure AI Studio را با ابزارهای Agentic به‌روزرسانی کرد، دقت ۹۷٪ در Workflow"}],["$","p",null,{"children":"workflow سازمانی را اتوماتیک می‌کند، ممکن است ۲۵٪ شرکت‌ها را به Azure سوق دهد و رقابت با AWS را داغ‌تر سازد."}]]}],["$","$L3","legacy-9193",{"href":"/en/news/نوآوریهای-ai-در-مجموعه-نرمافزار-microsoft-365","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-05T09:24:27.000Z","children":"October 5, 2025"}],["$","h3",null,{"children":"نوآوری‌های AI در مجموعه نرم‌افزار Microsoft 365"}],["$","p",null,{"children":"این حرکت نشان می‌دهد مایکروسافت قصد دارد AI را نه فقط به عنوان افزونه بلکه به هسته اصلی تجربه کاری (کار با Excel، Word، PowerPoint) بیاورد."}]]}],["$","$L3","legacy-11310",{"href":"/en/news/رشد-سرمایهگذاری-در-استارتاپهای-ai-آم","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-30T09:32:03.000Z","children":"November 30, 2025"}],["$","h3",null,{"children":"رشد سرمایه‌گذاری در استارتاپ‌های AI آمریکا"}],["$","p",null,{"children":"این موج سرمایه‌گذاری ‌نشان‌دهنده اعتماد سرمایه‌گذاران به آینده AI است. اما در عین حال، فشار بر بازگشت سرمایه (ROI) زیاد خواهد بود."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/ضعفهای-امنیتی-جدی-در-فریمورکهای-ا","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"ضعف‌های امنیتی جدی در فریم‌ورک‌های استنتاج AI کشف شد"}]]}],["$","$L3",null,{"href":"/en/news/baidu-تراشههای-ai-جدید-خود-را-رونمایی-کرد","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"Baidu تراشه‌های AI جدید خود را رونمایی کرد"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Salesforce استارتاپ Doti را برای جست‌وجوی سازمانی مبتنی بر AI خریداری می‌کند | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"این خرید بخشی از استراتژی Salesforce برای ترکیب ابزارهای Slack با قابلیت‌های Agentic AI و اتوماسیون فرآیندهای سازمانی است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/salesforce-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE-doti-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%B3%D8%AA%D9%88%D8%AC%D9%88%DB%8C-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/salesforce-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE-doti-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%B3%D8%AA%D9%88%D8%AC%D9%88%DB%8C-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/salesforce-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE-doti-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%B3%D8%AA%D9%88%D8%AC%D9%88%DB%8C-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/salesforce-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE-doti-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%B3%D8%AA%D9%88%D8%AC%D9%88%DB%8C-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"Salesforce استارتاپ Doti را برای جست‌وجوی سازمانی مبتنی بر AI خریداری می‌کند"}],["$","meta","17",{"property":"og:description","content":"این خرید بخشی از استراتژی Salesforce برای ترکیب ابزارهای Slack با قابلیت‌های Agentic AI و اتوماسیون فرآیندهای سازمانی است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/salesforce-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE-doti-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%B3%D8%AA%D9%88%D8%AC%D9%88%DB%8C-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86%DB%8C/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"Salesforce استارتاپ Doti را برای جست‌وجوی سازمانی مبتنی بر AI خریداری می‌کند"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]}]}],"$L2a"]}]
+10:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+16:true
+2d:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","25",{"property":"og:type","content":"article"}]
+1d:["$","meta","26",{"property":"article:published_time","content":"2025-11-14T17:22:56.000Z"}]
+1e:["$","meta","27",{"property":"article:modified_time","content":"2025-11-14T17:27:47.000Z"}]
+1f:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+20:["$","meta","29",{"name":"twitter:title","content":"Salesforce استارتاپ Doti را برای جست‌وجوی سازمانی مبتنی بر AI خریداری می‌کند"}]
+21:["$","meta","30",{"name":"twitter:description","content":"این خرید بخشی از استراتژی Salesforce برای ترکیب ابزارهای Slack با قابلیت‌های Agentic AI و اتوماسیون فرآیندهای سازمانی است."}]
+22:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+23:["$","meta","32",{"name":"twitter:image:alt","content":"Salesforce استارتاپ Doti را برای جست‌وجوی سازمانی مبتنی بر AI خریداری می‌کند"}]
+24:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+25:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+26:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+27:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+28:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+29:["$","$L2d","38",{}]
+2a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

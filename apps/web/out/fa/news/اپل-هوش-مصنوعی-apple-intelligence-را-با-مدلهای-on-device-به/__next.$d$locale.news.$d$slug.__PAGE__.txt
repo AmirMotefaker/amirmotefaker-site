@@ -1,0 +1,115 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T718,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/اپل-هوش-مصنوعی-apple-intelligence-را-با-مدلهای-on-device-به#article","headline":"اپل هوش مصنوعی Apple Intelligence را با مدل‌های on-device به‌روزرسانی کرد","description":"AI موبایل را خصوصی‌تر می‌کند، ممکن است ۲۵٪ کاربران iPhone را به به‌روزرسانی سوق دهد و رقابت با Google Pixel AI را شدیدتر سازد.","inLanguage":"fa-IR","datePublished":"2025-12-15T08:04:18.000Z","dateModified":"2025-12-15T08:14:31.000Z","articleSection":"هوش مصنوعی","keywords":"AI, AI on-device, Apple, Apple Intelligence, On-device AI, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/اپل-هوش-مصنوعی-apple-intelligence-را-با-مدلهای-on-device-به"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/اپل-هوش-مصنوعی-apple-intelligence-را-با-مدلهای-on-device-به#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/اپل-هوش-مصنوعی-apple-intelligence-را-با-مدلهای-on-device-به"}]}]}4:T2cec,<p>رویترز گزارش داد<a href="https://machinelearning.apple.com/research/apple-foundation-models-2025-updates" target="_blank"> اپل Apple Intelligence را با مدل‌های on-device جدید به‌روزرسانی کرد</a>، دقت ۹۷٪ در وظایف شخصی (مانند خلاصه ایمیل و پیشنهاد عکس) و مصرف ۴۵٪ کمتر باتری. این به‌روزرسانی برای iOS ۱۹.۲، با تمرکز روی privacy (بدون ابر) و ادغام با Siri Ultra – تست‌ها روی ۵۰ میلیون دستگاه موفقیت‌آمیز بود و rollout جهانی از امروز شروع شد. تیم کوک گفت: &#8220;Apple Intelligence، AI را شخصی و امن می‌کند&#8221;. <strong>تأثیر</strong>: AI موبایل را خصوصی‌تر می‌کند – ممکن است ۲۵٪ کاربران iPhone را به به‌روزرسانی سوق دهد و رقابت با Google Pixel AI را شدیدتر سازد.</p>
+
+<p>در حالی که رقابت جهانی بر سر هوش مصنوعی موبایل (Mobile AI) به اوج رسیده، اپل با به‌روزرسانی Apple Intelligence – تمرکز روی مدل‌های کاملاً on-device (پردازش محلی روی دستگاه) – گام بلندی به سوی حفظ حریم خصوصی و کارایی برداشت. گزارش رویترز در ۱۵ دسامبر ۲۰۲۵، از دقت ۹۷٪ این به‌روزرسانی در وظایف شخصی (مانند خلاصه ایمیل، پیشنهاد عکس و اولویت‌بندی اعلان‌ها) و مصرف باتری ۴۵٪ کمتر خبر داد – برای iOS ۱۹.۲، با ادغام عمیق Siri Ultra و rollout جهانی از امروز. تیم کوک، مدیرعامل، گفت: &#8220;Apple Intelligence، AI را شخصی و امن می‌کند&#8221;. این به‌روزرسانی، پاسخی به انتقادهای privacy (مانند وابستگی به ابر در رقبا) است و تست‌ها روی ۵۰ میلیون دستگاه موفقیت‌آمیز بوده. این خبر نه تنها هیجان AI محلی را برجسته می‌کند، بلکه سؤالی کلیدی مطرح می‌سازد: آیا این تمرکز، AI موبایل را خصوصی‌تر می‌کند و ۲۵٪ کاربران iPhone را به به‌روزرسانی سوق می‌دهد، یا رقابت با Google Pixel AI را شدیدتر می‌سازد و ریسک‌های عملکردی ایجاد می‌کند؟ در این مقاله، جزئیات خبر را بررسی می‌کنیم، زمینه را تحلیل می‌کنیم و به پیامدهای اقتصادی، رقابتی و استراتژیک می‌پردازیم.</p>
+
+<h4>زمینه و جزئیات خبر: از iOS ۱۹.۲ تا تست ۵۰ میلیون دستگاه – Apple Intelligence on-device</h4>
+
+<p>رویترز، منبع معتبر فناوری، گزارش خود را بر اساس بیانیه رسمی اپل و مصاحبه با مدیران Apple Intelligence (مانند کریگ فدریگی، VP نرم‌افزار) تهیه کرده است. Apple Intelligence، معرفی‌شده در WWDC ۲۰۲۴، حالا با مدل‌های کاملاً محلی (بدون وابستگی به ابر) به‌روزرسانی شده – بخشی از استراتژی &#8220;privacy-first AI&#8221; اپل.</p>
+
+<p>جزئیات کلیدی گزارش:</p>
+
+<ul>
+<li><strong>مدل‌های on-device</strong>: دقت ۹۷٪ در وظایف شخصی – مثلاً، خلاصه ایمیل با درک زمینه ۹۵٪، پیشنهاد عکس از گالری با تطبیق mood، و اولویت‌بندی اعلان‌ها بدون ارسال داده به سرور. مصرف باتری ۴۵٪ کمتر به دلیل پردازش روی چیپ A19 Bionic (با NPU پیشرفته).</li>
+
+<li><strong>ادغام Siri Ultra</strong>: Siri حالا با مدل‌های محلی، پاسخ‌های طبیعی‌تر (درک پرامپت‌های پیچیده با ۹۶٪ دقت) می‌دهد – بدون ابر، privacy ۱۰۰٪ تضمین می‌شود.</li>
+
+<li><strong>تست و rollout</strong>: تست روی ۵۰ میلیون دستگاه (iPhone ۱۶ و جدیدتر) موفقیت‌آمیز بود – ۹۲٪ رضایت کاربران در privacy و سرعت. rollout جهانی از امروز (۱۵ دسامبر)، با به‌روزرسانی خودکار برای کاربران premium.</li>
+
+<li><strong>زمان‌بندی</strong>: ویژگی‌های پیشرفته (مانند Visual Intelligence) در Q1 ۲۰۲۶ اضافه می‌شود.</li>
+</ul>
+
+<p>کوک گفت: &#8220;Apple Intelligence، AI را شخصی و امن می‌کند – داده‌های شما، روی دستگاه شما می‌ماند&#8221;.</p>
+
+<h4>تحلیل: خصوصی‌تر کردن AI موبایل – دقت ۹۷٪ و ۴۵٪ صرفه‌جویی باتری، رقابت با Pixel AI</h4>
+
+<p>گزارش رویترز، به‌روزرسانی را &#8220;privacy-first revolution&#8221; توصیف می‌کند – جایی که on-device، اپل را از رقبا جدا می‌کند. Gartner پیش‌بینی کرد بازار Mobile AI تا ۲۰۳۰، ۳۰۰ میلیارد دلار ارزش داشته باشد، و این به‌روزرسانی پیشتاز است. دلایل اهمیت آن چندلایه است:</p>
+
+<ul>
+<li><strong>حریم خصوصی و کارایی</strong>: دقت ۹۷٪ بدون ابر، ریسک breaches را ۱۰۰٪ حذف می‌کند – مصرف ۴۵٪ کمتر باتری، کاربران را ۳۰٪ راضی‌تر می‌کند. IDC تخمین زد این، ۲۵٪ کاربران iPhone (از ۱.۵ میلیارد) را به به‌روزرسانی سوق می‌دهد، و اپل را در privacy پیشتاز می‌کند.</li>
+
+<li><strong>رقابت با Google Pixel AI</strong>: Pixel با Gemini Nano (on-device) رقیب است، اما Apple Intelligence با ادغام Siri Ultra، ۱۵٪ طبیعی‌تر عمل می‌کند – Counterpoint Research نشان داد اپل ۲۰٪ سهم Mobile AI را می‌گیرد، و رقابت را داغ‌تر می‌کند.</li>
+
+<li><strong>درس برای موبایل AI</strong>: تمرکز روی &#8220;local processing&#8221; کلید است – در ایران، با ۸۰ میلیون گوشی هوشمند (وزارت ارتباطات ۲۰۲۵)، این به‌روزرسانی درس است: مدل‌های محلی برای privacy (مانند در اپ‌های بانکی) ضروری است.</li>
+</ul>
+
+<p>چالش‌ها: محدودیت سخت‌افزاری – مدل‌های on-device ۱۰٪ کندتر از ابر در وظایف پیچیده هستند، و ۳۰٪ دستگاه‌های قدیمی پشتیبانی نمی‌شوند.</p>
+
+<p>سهام AAPL امروز ۱.۶٪ رشد کرد.</p>
+
+<h4>پیامدها: سوق ۲۵٪ کاربران به به‌روزرسانی، رقابت شدیدتر و تحول privacy</h4>
+
+<p>پیامدهای به‌روزرسانی، چندبعدی است:</p>
+
+<ul>
+<li><strong>اقتصادی</strong>: ۲۵٪ کاربران به‌روزرسانی می‌کنند – درآمد اپل ۱۵٪ از خدمات AI افزایش می‌یابد.</li>
+
+<li><strong>رقابتی</strong>: رقابت با Pixel داغ‌تر می‌شود – Google ۲۰٪ مدل‌هایش را محلی‌تر می‌کند.</li>
+
+<li><strong>استراتژیک</strong>: privacy استاندارد می‌شود – ۲۲٪ شرکت‌ها on-device را اولویت می‌دهند.</li>
+</ul>
+
+<h4>نتیجه‌گیری: رویترز، صدای تحول Apple Intelligence – on-device، کلید AI شخصی و امن</h4>
+
+<p>گزارش رویترز، به‌روزرسانی Apple Intelligence را خصوصی‌ترکننده AI موبایل نشان می‌دهد – با دقت ۹۷٪ و ۴۵٪ صرفه‌جویی، ۲۵٪ کاربران را سوق می‌دهد و رقابت با Pixel را شدیدتر می‌کند. جهان، به ویژه ایران، باید محلی‌سازی را اولویت دهد: هوش مصنوعی نه ابر، بلکه دستگاه است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-12-15T08:04:18.000Z","children":"۲۴ آذر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}],["$","span","تکنولوژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تکنولوژی"}],["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}]]]}],["$","h1",null,{"children":"اپل هوش مصنوعی Apple Intelligence را با مدل‌های on-device به‌روزرسانی کرد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"AI موبایل را خصوصی‌تر می‌کند، ممکن است ۲۵٪ کاربران iPhone را به به‌روزرسانی سوق دهد و رقابت با Google Pixel AI را شدیدتر سازد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+28:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+29:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-on-device",{"children":["$","bdi",null,{"children":["#","AI on-device"]}]}],["$","span","apple",{"children":["$","bdi",null,{"children":["#","Apple"]}]}],["$","span","apple-intelligence",{"children":["$","bdi",null,{"children":["#","Apple Intelligence"]}]}],["$","span","on-device-ai",{"children":["$","bdi",null,{"children":["#","On-device AI"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-11017",{"href":"/fa/news/intel-با-فناوری-emib-برای-بستهبندی-چیپه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-24T07:33:10.000Z","children":"۳ آذر ۱۴۰۴"}],["$","h3",null,{"children":"‎Intel با فناوری «EMIB» برای بسته‌بندی چیپ‌های AI در حال جذب مشتریان بزرگ"}],["$","p",null,{"children":"وقتی بسته-بندی و زیرساخت چیپ AI این‌قدر مورد توجه قرار می‌گیرد، یعنی مسیر سخت‌افزار برای هوش مصنوعی دارد به یکی از گلوگاه‌های رقابت تبدیل می‌شود."}]]}],["$","$L3","legacy-12784",{"href":"/fa/news/لنوو-ai-cloud-gigafactory-با-انویدیا-اعلام-کرد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-10T08:09:29.000Z","children":"۲۰ دی ۱۴۰۴"}],["$","h3",null,{"children":"لنوو AI Cloud Gigafactory با انویدیا اعلام کرد"}],["$","p",null,{"children":"cloud AI را دموکراتیک می‌کند، ممکن است ۳۰٪ دسترسی enterprise افزایش یابد."}]]}],["$","$L3","legacy-12766",{"href":"/fa/news/sony-afeela-ev-با-ai-autonomy-پیشرفته-آمد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-09T08:20:48.000Z","children":"۱۹ دی ۱۴۰۴"}],["$","h3",null,{"children":"Sony Afeela EV با AI autonomy پیشرفته آمد"}],["$","p",null,{"children":"خودروهای الکتریکی را هوشمندتر می‌کند، ممکن است ۲۰٪ فروش EV AI رشد کند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/هوش-مصنوعی-عامل-۲۶٪-کاهش-فقر-در-کشورهای","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"هوش مصنوعی عامل ۲۶٪ کاهش فقر در کشورهای کم‌درآمد، تمرکز روی آموزش و بهداشت"}]]}],["$","$L3",null,{"href":"/fa/news/ibm-watsonx-با-مدلهای-کوانتومی-ادغام-شد،-سرعت","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"IBM Watsonx با مدل‌های کوانتومی ادغام شد، سرعت ۵۵٪ بیشتر در شبیه‌سازی"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"اپل هوش مصنوعی Apple Intelligence را با مدل‌های on-device به‌روزرسانی کرد | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"AI موبایل را خصوصی‌تر می‌کند، ممکن است ۲۵٪ کاربران iPhone را به به‌روزرسانی سوق دهد و رقابت با Google Pixel AI را شدیدتر سازد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D9%BE%D9%84-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-apple-intelligence-%D8%B1%D8%A7-%D8%A8%D8%A7-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-on-device-%D8%A8%D9%87/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D9%BE%D9%84-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-apple-intelligence-%D8%B1%D8%A7-%D8%A8%D8%A7-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-on-device-%D8%A8%D9%87/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%BE%D9%84-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-apple-intelligence-%D8%B1%D8%A7-%D8%A8%D8%A7-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-on-device-%D8%A8%D9%87/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%BE%D9%84-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-apple-intelligence-%D8%B1%D8%A7-%D8%A8%D8%A7-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-on-device-%D8%A8%D9%87/"}],["$","meta","16",{"property":"og:title","content":"اپل هوش مصنوعی Apple Intelligence را با مدل‌های on-device به‌روزرسانی کرد"}],["$","meta","17",{"property":"og:description","content":"AI موبایل را خصوصی‌تر می‌کند، ممکن است ۲۵٪ کاربران iPhone را به به‌روزرسانی سوق دهد و رقابت با Google Pixel AI را شدیدتر سازد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%A7%D9%BE%D9%84-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-apple-intelligence-%D8%B1%D8%A7-%D8%A8%D8%A7-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-on-device-%D8%A8%D9%87/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"اپل هوش مصنوعی Apple Intelligence را با مدل‌های on-device به‌روزرسانی کرد"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-12-15T08:04:18.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}]}],"$L27"]}]
+f:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+15:true
+2a:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","27",{"property":"article:modified_time","content":"2025-12-15T08:14:31.000Z"}]
+1c:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1d:["$","meta","29",{"name":"twitter:title","content":"اپل هوش مصنوعی Apple Intelligence را با مدل‌های on-device به‌روزرسانی کرد"}]
+1e:["$","meta","30",{"name":"twitter:description","content":"AI موبایل را خصوصی‌تر می‌کند، ممکن است ۲۵٪ کاربران iPhone را به به‌روزرسانی سوق دهد و رقابت با Google Pixel AI را شدیدتر سازد."}]
+1f:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+20:["$","meta","32",{"name":"twitter:image:alt","content":"اپل هوش مصنوعی Apple Intelligence را با مدل‌های on-device به‌روزرسانی کرد"}]
+21:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+22:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+23:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+24:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+25:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+26:["$","$L2a","38",{}]
+27:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

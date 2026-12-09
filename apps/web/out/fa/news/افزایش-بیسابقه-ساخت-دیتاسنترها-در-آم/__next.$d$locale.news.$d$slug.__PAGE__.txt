@@ -1,0 +1,146 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7bb,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/افزایش-بیسابقه-ساخت-دیتاسنترها-در-آم#article","headline":"افزایش بی‌سابقه ساخت دیتاسنترها در آمریکا به دلیل تقاضا برای زیرساخت AI","description":"این خبر دو جنبه دارد: یکی فرصت بزرگ برای شرکت‌های زیرساختی و تأمین برق، شبکه، خنک‌کننده‌ها و ممیزی مصرف انرژی، و دوم چالش‌های مرتبط با مصرف انرژی، هزینه‌های عملیاتی زیاد، و احتمال محدودیت‌های زیست‌محیطی یا مقرراتی برای مدیریت این رشد.","inLanguage":"fa-IR","datePublished":"2025-09-14T11:05:11.000Z","dateModified":"2025-09-14T11:09:03.000Z","articleSection":"دیتاسنتر","keywords":"AI, ASIC, Big Tech, Data Center, ETF, GPU, ModelAsAService, Nvidia, OPEX, هوش مصنوعی","wordCount":400,"timeRequired":"PT2M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/افزایش-بیسابقه-ساخت-دیتاسنترها-در-آم"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/افزایش-بیسابقه-ساخت-دیتاسنترها-در-آم#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"دیتاسنتر","item":"https://amirmotefaker.ir/fa/news/افزایش-بیسابقه-ساخت-دیتاسنترها-در-آم"}]}]}4:T1691,<p>طبق گزارش بانک آمریکا، هزینه ساخت دیتاسنترها در ایالات متحده در ژوئن به نرخ سالانه $40 میلیارد رسید،<a href="https://www.reuters.com/business/us-data-center-build-hits-record-ai-demand-surges-bank-america-institute-says-2025-09-10/" target="_blank"> افزایشی ۳۰٪ نسبت به سال گذشته</a>. این افزایش ناشی از سرمایه‌گذاری سنگین شرکت‌های فناوری برای تأمین نیاز زیرساختی هوش مصنوعی است.</p>
+
+<p><strong>تحلیل:</strong> این خبر دو جنبه دارد: یکی فرصت بزرگ برای شرکت‌های زیرساختی و تأمین برق، شبکه، خنک‌کننده‌ها و ممیزی مصرف انرژی، و دوم چالش‌های مرتبط با مصرف انرژی، هزینه‌های عملیاتی زیاد، و احتمال محدودیت‌های زیست‌محیطی یا مقرراتی برای مدیریت این رشد.</p>
+
+<h3>جزئیات کلیدی</h3>
+
+<ul>
+<li><strong>نرخ سرمایه‌گذاری:</strong> ~40 میلیارد دلار سالانه در ژوئن ۲۰۲۵</li>
+
+<li><strong>رشد:</strong> ~۳۰٪ نسبت به سال قبل</li>
+
+<li><strong>عامل محرک:</strong> نیاز فزاینده به زیرساخت‌های پردازش هوش مصنوعی (AI training &amp; inference)</li>
+
+<li><strong>منبع:</strong> گزارش بانک آمریکا – Reuters</li>
+</ul>
+<hr>
+<h3>بُعد اقتصادی</h3>
+
+<ul>
+<li><strong>فرصت‌های عظیم برای صنایع جانبی:</strong>
+<ul>
+<li>ساخت‌وساز، تأمین‌کنندگان سرور و GPU، شرکت‌های انرژی، تولیدکنندگان سیستم‌های خنک‌کننده و شبکه فیبر نوری.</li>
+
+<li>بازارهای محلی اطراف دیتاسنترها (مسکن، خدمات شهری، اشتغال مستقیم و غیرمستقیم).</li>
+</ul>
+</li>
+
+<li><strong>ریسک‌ها:</strong>
+<ul>
+<li>افزایش هزینه‌های عملیاتی شرکت‌های فناوری (CapEx + OpEx) → فشار بر سودآوری کوتاه‌مدت.</li>
+
+<li>احتمال افزایش قیمت انرژی و رقابت بین صنایع برای تأمین برق.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>بُعد فناورانه</h3>
+
+<ul>
+<li><strong>راننده اصلی رشد:</strong> مدل‌های بزرگ AI مانند <strong>Frontier AI</strong> و نیاز به GPU/TPUهای پرقدرت (NVIDIA H100/H200, AMD MI300, custom ASICs).</li>
+
+<li><strong>چالش‌ها:</strong>
+<ul>
+<li>نیاز به <strong>خنک‌سازی پیشرفته</strong> (liquid cooling, immersion cooling).</li>
+
+<li>مدیریت <strong>Data locality</strong> و کاهش Latency برای inference در مقیاس جهانی.</li>
+
+<li>توسعه راهکارهای <strong>Green AI infrastructure</strong> (renewable-powered datacenters).</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>بُعد سیاست‌گذاری و اجتماعی</h3>
+
+<ul>
+<li><strong>فشار زیست‌محیطی:</strong>
+<ul>
+<li>دیتاسنترها مصرف‌کننده‌های عظیم آب و برق هستند (یک دیتاسنتر بزرگ معادل یک شهر کوچک مصرف دارد).</li>
+
+<li>احتمال وضع محدودیت‌های جدید برای مدیریت اثرات کربنی و مصرف منابع.</li>
+</ul>
+</li>
+
+<li><strong>امنیت و ژئوپلیتیک:</strong>
+<ul>
+<li>تمرکز بیش‌ازحد دیتاسنترها در آمریکا → نقطه قوت در رقابت با چین و اروپا، اما همراه با ریسک‌های امنیتی (حملات سایبری و نیاز به redundancy).</li>
+
+<li>دولت‌ها ممکن است یارانه و مشوق‌های مالیاتی بیشتری برای ساخت دیتاسنترهای &#8220;سبز&#8221; ارائه دهند.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>پیامدهای استراتژیک</h3>
+
+<ul>
+<li><strong>برای شرکت‌های فناوری بزرگ (Big Tech):</strong>
+<ul>
+<li>ایجاد مزیت انحصاری زیرساختی → استارتاپ‌ها و رقبا مجبور به اجاره زیرساخت از آنها می‌شوند.</li>
+
+<li>اما فشار روی سهامداران به دلیل هزینه‌های عظیم سرمایه‌ای.</li>
+</ul>
+</li>
+
+<li><strong>برای سرمایه‌گذاران:</strong>
+<ul>
+<li>فرصت سرمایه‌گذاری در ETFها و شرکت‌های مرتبط با دیتاسنتر، انرژی‌های تجدیدپذیر، و سازندگان تجهیزات خنک‌سازی.</li>
+</ul>
+</li>
+
+<li><strong>برای استارتاپ‌ها:</strong>
+<ul>
+<li>دسترسی سخت‌تر به GPU و منابع محاسباتی → رشد بازار <strong>cloud AI services</strong> و <strong>model-as-a-service</strong>.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<p><strong>جمع‌بندی:</strong><br>این رشد ۳۰٪ نه فقط یک نشانه از <strong>هیجان سرمایه‌گذاری AI</strong>، بلکه یک هشدار جدی درباره <strong>پایداری انرژی و محیط‌زیست</strong> است. اگر ایالات متحده نتواند این زیرساخت را به سمت <strong>انرژی پاک و خنک‌سازی پایدار</strong> ببرد، موج مخالفت‌های اجتماعی و مقررات سخت‌گیرانه می‌تواند سرعت توسعه را کند کند. در عین حال، این روند به معنای تثبیت موقعیت آمریکا به‌عنوان <strong>مرکز ثقل جهانی AI</strong> در برابر چین و اتحادیه اروپا است.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"دیتاسنتر"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-14T11:05:11.000Z","children":"۲۳ شهریور ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۲"," ","دقیقه مطالعه"]}],[["$","span","دیتاسنتر",{"className":"NewsExperience-module__WTt2zq__catChip","children":"دیتاسنتر"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"افزایش بی‌سابقه ساخت دیتاسنترها در آمریکا به دلیل تقاضا برای زیرساخت AI"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این خبر دو جنبه دارد: یکی فرصت بزرگ برای شرکت‌های زیرساختی و تأمین برق، شبکه، خنک‌کننده‌ها و ممیزی مصرف انرژی، و دوم چالش‌های مرتبط با مصرف انرژی، هزینه‌های عملیاتی زیاد، و احتمال محدودیت‌های زیست‌محیطی یا مقرراتی برای مدیریت این رشد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","asic",{"children":["$","bdi",null,{"children":["#","ASIC"]}]}],["$","span","big-tech",{"children":["$","bdi",null,{"children":["#","Big Tech"]}]}],["$","span","data-center",{"children":["$","bdi",null,{"children":["#","Data Center"]}]}],["$","span","etf",{"children":["$","bdi",null,{"children":["#","ETF"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","modelasaservice",{"children":["$","bdi",null,{"children":["#","ModelAsAService"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-9956",{"href":"/fa/news/خودکارسازی-خنکسازی-مراکز-داده-با-ربا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-21T09:07:05.000Z","children":"۲۹ مهر ۱۴۰۴"}],["$","h3",null,{"children":"خودکارسازی خنک‌سازی مراکز داده با ربات‌های AI معرفی شد"}],["$","p",null,{"children":"در نمایشگاه OCP Summit در سن‌خوزه، شرکت‌هایی از تایوان شامل Auras Technology ربات‌هایی معرفی کردند که می‌توانند سیستم‌های خنک‌سازی مایع مراکز داده را به‌طور خودکار پر کنند. همچنین سامانه‌های پیشرفته دیگر برای مدیریت حرارت و توان در مراکز داده AI ارائه شدند"}]]}],["$","$L3","legacy-9736",{"href":"/fa/news/فناوری-برق-و-خنکسازی-مراکز-داده-به-عن-2","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-19T09:35:43.000Z","children":"۲۷ مهر ۱۴۰۴"}],["$","h3",null,{"children":"فناوری برق و خنک‌سازی مراکز داده به عنوان گلوگاه AI معرفی می‌شود"}],["$","p",null,{"children":"یک تحلیل سرمایه‌گذاری منتشر شده مدعی است که یکی از بزرگ‌ترین موانع پیشروی هوش مصنوعی در دهه آینده «انرژی و سیستم‌های خنک‌سازی مراکز داده» خواهد بود. در این گزارش، چند سهم مرتبط با برق و خنک‌سازی برای رصد پیشنهاد شده‌اند."}]]}],["$","$L3","legacy-8251",{"href":"/fa/news/شراکت-عظیم-انویدیا-با-اوپنایآی-تا-۱","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-23T12:10:22.000Z","children":"۱ مهر ۱۴۰۴"}],["$","h3",null,{"children":"شراکت NVIDIA با OpenAI: تا ۱۰۰ میلیارد دلار سرمایه‌گذاری و استقرار حداقل ۱۰ گیگاوات زیرساخت‌‌های AI"}],["$","p",null,{"children":"تأمین مقیاس محاسباتی عملاً تعیین‌کنندهٔ برنده در مسابقهٔ مدل‌های بزرگ است. این معامله می‌تواند موانع ورود را بالاتر ببرد (فقط بازیگران بسیار بزرگ توان تأمین این سطح زیرساخت را خواهند داشت) و در عین حال سرعت نوآوری و عرضهٔ قابلیت‌های پیشرفته‌تر (مثلاً مدل‌های agentic، بلادرنگ و چندرسانه‌ای) را افزایش دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/عرضه-عمومی-ai-agents-توسط-adobe-برای-بهینهسازی-تج","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"عرضه عمومی AI Agents توسط Adobe برای بهینه‌سازی تجربه مشتریان"}]]}],["$","$L3",null,{"href":"/fa/news/کالیفرنیا-و-نیویورک-در-مسیر-قوانین-پیش","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"کالیفرنیا و نیویورک در مسیر قوانین پیشگیرانه برای AI مرزی (Frontier AI)"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"افزایش بی‌سابقه ساخت دیتاسنترها در آمریکا به دلیل تقاضا برای زیرساخت AI | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این خبر دو جنبه دارد: یکی فرصت بزرگ برای شرکت‌های زیرساختی و تأمین برق، شبکه، خنک‌کننده‌ها و ممیزی مصرف انرژی، و دوم چالش‌های مرتبط با مصرف انرژی، هزینه‌های عملیاتی زیاد، و احتمال محدودیت‌های زیست‌محیطی یا مقرراتی برای مدیریت این رشد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A8%DB%8C%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%AF%DB%8C%D8%AA%D8%A7%D8%B3%D9%86%D8%AA%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D8%A2%D9%85/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A8%DB%8C%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%AF%DB%8C%D8%AA%D8%A7%D8%B3%D9%86%D8%AA%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D8%A2%D9%85/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A8%DB%8C%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%AF%DB%8C%D8%AA%D8%A7%D8%B3%D9%86%D8%AA%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D8%A2%D9%85/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A8%DB%8C%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%AF%DB%8C%D8%AA%D8%A7%D8%B3%D9%86%D8%AA%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D8%A2%D9%85/"}],["$","meta","16",{"property":"og:title","content":"افزایش بی‌سابقه ساخت دیتاسنترها در آمریکا به دلیل تقاضا برای زیرساخت AI"}],["$","meta","17",{"property":"og:description","content":"این خبر دو جنبه دارد: یکی فرصت بزرگ برای شرکت‌های زیرساختی و تأمین برق، شبکه، خنک‌کننده‌ها و ممیزی مصرف انرژی، و دوم چالش‌های مرتبط با مصرف انرژی، هزینه‌های عملیاتی زیاد، و احتمال محدودیت‌های زیست‌محیطی یا مقرراتی برای مدیریت این رشد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A8%DB%8C%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%AF%DB%8C%D8%AA%D8%A7%D8%B3%D9%86%D8%AA%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D8%A2%D9%85/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}]
+f:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+15:true
+2f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1c:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1d:["$","meta","24",{"property":"og:image:alt","content":"افزایش بی‌سابقه ساخت دیتاسنترها در آمریکا به دلیل تقاضا برای زیرساخت AI"}]
+1e:["$","meta","25",{"property":"og:type","content":"article"}]
+1f:["$","meta","26",{"property":"article:published_time","content":"2025-09-14T11:05:11.000Z"}]
+20:["$","meta","27",{"property":"article:modified_time","content":"2025-09-14T11:09:03.000Z"}]
+21:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","29",{"name":"twitter:title","content":"افزایش بی‌سابقه ساخت دیتاسنترها در آمریکا به دلیل تقاضا برای زیرساخت AI"}]
+23:["$","meta","30",{"name":"twitter:description","content":"این خبر دو جنبه دارد: یکی فرصت بزرگ برای شرکت‌های زیرساختی و تأمین برق، شبکه، خنک‌کننده‌ها و ممیزی مصرف انرژی، و دوم چالش‌های مرتبط با مصرف انرژی، هزینه‌های عملیاتی زیاد، و احتمال محدودیت‌های زیست‌محیطی یا مقرراتی برای مدیریت این رشد."}]
+24:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+25:["$","meta","32",{"name":"twitter:image:alt","content":"افزایش بی‌سابقه ساخت دیتاسنترها در آمریکا به دلیل تقاضا برای زیرساخت AI"}]
+26:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+27:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+28:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+29:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2a:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2b:["$","$L2f","38",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

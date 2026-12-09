@@ -1,0 +1,1141 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+3:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+4:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"LoadingBoundaryProvider"]
+7:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+8:"$Sreact.suspense"
+b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+d:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+f:I[68027,["/_next/static/chunks/3fntmmi971322.js"],"default",1]
+:HL["/_next/static/chunks/3cl9xq3hg508n.css","style"]
+:HL["/_next/static/chunks/0kh2lu9yhgwuu.css","style"]
+:HL["/_next/static/media/Estedad_VF-s.p.1-r_6sihtuk5o.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/_next/static/chunks/3n-_ysbefg9v_.css","style"]
+a:X
+0:{"P":null,"c":["","fa","resume",""],"q":"","i":false,"f":[[["",{"children":[["locale","fa","d",["api","d292034187738bc1bd6f36a8405bc819.txt","feed.xml","fonts","llms.txt","status"]],{"children":["resume",{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4612]},"$undefined","$undefined",4632],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3cl9xq3hg508n.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3fntmmi971322.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"fa","dir":"rtl","suppressHydrationWarning":true,"className":"estedad_e2c8ea79-module__iHMyOq__variable","style":{"--font-fa":"var(--font-estedad)"},"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){if(location.protocol==='http:'&&!/^(localhost|127\\.0\\.0\\.1|\\[::1\\])(:|$)/.test(location.hostname)){location.replace(location.href.replace(/^http:/,'https:'))}})();"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n    (function(){\n      try {\n        var key = \"am-theme\";\n        var stored = localStorage.getItem(key);\n        var theme = stored === \"light\" || stored === \"dark\"\n          ? stored\n          : (window.matchMedia && window.matchMedia(\"(prefers-color-scheme: dark)\").matches ? \"dark\" : \"light\");\n        document.documentElement.dataset.theme = theme;\n      } catch (e) {\n        document.documentElement.dataset.theme = \"dark\";\n      }\n    })();\n  "}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}],{"children":[["$","$L4",null,{"loading":[["$","div","l",{"children":"Loading..."}],[],null],"children":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0kh2lu9yhgwuu.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/37rzlwb27_o0z.js","async":true,"nonce":"$undefined"}]],"$L5"]}]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L6",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3n-_ysbefg9v_.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]]}],{},null,false,null]},null,false,"$a"]},null,false,null]},null,false,null],["$","$1","h",{"children":[null,["$","$Lb",null,{"children":"$Lc"}],["$","div",null,{"hidden":true,"children":["$","$Ld",null,{"children":["$","$8",null,{"name":"Next.Metadata","children":"$Le"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],false]],"m":"$undefined","G":["$f",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3cl9xq3hg508n.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"CfYJzDVHjqHJiKpzmM_Ms"}
+10:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+11:I[5500,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"Image"]
+a:C
+5:["$","div",null,{"className":"founder-site FounderShell-module__amgdVa__shell MobileFinal-module__z_6HnG__mobileFinal","lang":"fa","dir":"rtl","children":[["$","header",null,{"className":"FounderShell-module__amgdVa__header","children":["$","nav",null,{"className":"wrap FounderShell-module__amgdVa__nav","children":[["$","$L10",null,{"href":"/fa","className":"FounderShell-module__amgdVa__brand","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__avatar","children":["$","$L11",null,{"src":"/assets/profile/amir-motefaker.png","alt":"امیر متفکر","width":40,"height":40,"priority":true}]}],["$","span",null,{"className":"FounderShell-module__amgdVa__brandCopy","children":[["$","strong",null,{"children":"امیر متفکر"}],["$","small",null,{"children":"کارآفرین، علاقه‌مند به فناوری"}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__links","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__productsMenu FounderMegaMenuFix-module__0fHEiW__menu","children":[["$","$L10",null,{"href":"/fa/products","className":"FounderShell-module__amgdVa__productsTrigger","aria-haspopup":"true","children":["محصولات",["$","span",null,{"className":"FounderShell-module__amgdVa__chevron"}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__megaBridge","aria-hidden":"true"}],["$","div",null,{"className":"FounderShell-module__amgdVa__megaMenu","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__megaHead","children":[["$","div",null,{"children":[["$","strong",null,{"children":"پرتفوی محصولات"}],["$","span",null,{"children":["۱۱"," ","محصول مستقل"]}]]}],["$","$L10",null,{"href":"/fa/products","className":"FounderShell-module__amgdVa__megaAll","children":["مشاهده همه محصولات",["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__megaGrid","children":[["$","$L10","restyar",{"href":"/fa/products/restyar","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۱"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"رستیار"}],["$","small",null,{"dir":"ltr","children":"RestYar"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L10","primesys",{"href":"/fa/products/primesys","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۲"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"پرایم‌سیستم"}],["$","small",null,{"dir":"ltr","children":"PrimeSYS"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L10","linkresan",{"href":"/fa/products/linkresan","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۳"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"لینک‌رسان"}],["$","small",null,{"dir":"ltr","children":"LinkResan"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L10","farsio",{"href":"/fa/products/farsio","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۴"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"فارسیو"}],["$","small",null,{"dir":"ltr","children":"Farsio"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L10","fahmio",{"href":"/fa/products/fahmio","className":"FounderShell-module__amgdVa__megaProduct","children":["$L12","$L13","$L14"]}],"$L15","$L16","$L17","$L18","$L19","$L1a"]}]]}]]}],["$L1b","$L1c","$L1d","$L1e","$L1f","$L20"]]}],"$L21","$L22"]}]}],["$L23","$L24"],"$L25"]}]
+6:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"ProfilePage\",\"@id\":\"https://amirmotefaker.ir/fa/resume#career-profile\",\"url\":\"https://amirmotefaker.ir/fa/resume\",\"name\":\"مسیر حرفه‌ای امیر متفکر\",\"inLanguage\":\"fa-IR\",\"about\":{\"@id\":\"https://amirmotefaker.ir/fa/#person\"},\"mainEntity\":{\"@id\":\"https://amirmotefaker.ir/fa/#person\"},\"isPartOf\":{\"@id\":\"https://amirmotefaker.ir/fa/#website\"}}"}}],["$","main",null,{"className":"CareerPage-module__PHuRtq__page","children":[["$","section",null,{"className":"wrap CareerPage-module__PHuRtq__hero","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__heroCopy","children":[["$","span",null,{"className":"CareerPage-module__PHuRtq__eyebrow","children":"مسیر حرفه‌ای"}],["$","h1",null,{"children":"از زیرساخت فناوری تا فروش، داده، هوش مصنوعی و ساخت محصول"}],["$","p",null,{"className":"CareerPage-module__PHuRtq__lead","children":"همراه فناوری از ۱۳۷۰؛ از DOS و سخت‌افزار تا داده، هوش مصنوعی و ساخت محصول."}],["$","p",null,{"className":"CareerPage-module__PHuRtq__headline","children":"بنیان‌گذار و مدیرعامل PrimeSYS | شبکه‌ساز کسب‌وکار | مذاکره‌کننده | منظم و پیگیر"}],["$","div",null,{"className":"CareerPage-module__PHuRtq__actions","children":[["$","$L10",null,{"className":"CareerPage-module__PHuRtq__primaryAction","href":"/fa/contact","children":"گفت‌وگو برای همکاری"}],["$","$L10",null,{"className":"CareerPage-module__PHuRtq__secondaryAction","href":"/fa/about","children":"داستان من"}]]}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__metrics","aria-label":"خلاصه مسیر حرفه‌ای","children":[["$","article",null,{"children":[["$","strong",null,{"children":"۳۰+"}],["$","span",null,{"children":"سال همراهی با فناوری"}]]}],["$","article",null,{"children":[["$","strong",null,{"children":["۴۹","+"]}],["$","span",null,{"children":"سابقه و شاهد ثبت‌شده"}]]}],["$","article",null,{"children":[["$","strong",null,{"children":"۲۴"}],["$","span",null,{"children":"گواهی و دوره ثبت‌شده"}]]}],["$","article",null,{"children":[["$","strong",null,{"children":"۷"}],["$","span",null,{"children":"مجوز و صلاحیت حرفه‌ای"}]]}]]}]]}],["$","section",null,{"className":"wrap CareerInfographic-module__JhjdAW__section","aria-label":"اینفوگرافی مسیر حرفه‌ای","children":[["$","div",null,{"className":"CareerInfographic-module__JhjdAW__head","children":[["$","span",null,{"children":"اینفوگرافی"}],["$","h2",null,{"children":"۳۰ سال مسیر حرفه‌ای در یک نگاه"}],["$","p",null,{"children":"از ترمینال DOS تا هوش مصنوعی و بنیان‌گذاری؛ پنج فصل از یک مسیر پیوسته."}]]}],["$","div",null,{"className":"CareerInfographic-module__JhjdAW__timeline","children":[["$","div",null,{"className":"CareerInfographic-module__JhjdAW__track","aria-hidden":"true","children":["$","i",null,{"className":"CareerInfographic-module__JhjdAW__trackGlow"}]}],["$","ol",null,{"className":"CareerInfographic-module__JhjdAW__eras","children":[["$","li","1990",{"className":"CareerInfographic-module__JhjdAW__era","children":[["$","div",null,{"className":"CareerInfographic-module__JhjdAW__node","children":[["$","span",null,{"className":"CareerInfographic-module__JhjdAW__dot","aria-hidden":"true"}],["$","span",null,{"className":"CareerInfographic-module__JhjdAW__nodeIcon","children":["$","svg",null,{"viewBox":"0 0 24 24","aria-hidden":"true","children":[["$","rect",null,{"x":"2.5","y":"4","width":"19","height":"16","rx":"2.5","fill":"none","stroke":"currentColor","strokeWidth":1.6,"strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M6.5 9l2.2 3-2.2 3M12 15h5","fill":"none","stroke":"currentColor","strokeWidth":1.6,"strokeLinecap":"round","strokeLinejoin":"round"}]]}]}]]}],["$","div",null,{"className":"CareerInfographic-module__JhjdAW__card","children":[["$","span",null,{"className":"CareerInfographic-module__JhjdAW__year","children":"۱۳۷۰"}],["$","h3",null,{"children":"آغاز مسیر"}],["$","p",null,{"children":"ورود به دنیای فناوری با DOS، سخت‌افزار و شبکه؛ همان‌جا که ۳۰ سال عشق به تکنولوژی شروع شد."}],["$","span",null,{"className":"CareerInfographic-module__JhjdAW__chapter","children":"۰۱"}]]}]]}],["$","li","1997–2006",{"className":"CareerInfographic-module__JhjdAW__era","children":[["$","div",null,{"className":"CareerInfographic-module__JhjdAW__node","children":["$L26","$L27"]}],"$L28"]}],"$L29","$L2a","$L2b"]}]]}],"$L2c"]}],"$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36"]}]]
+37:I[91684,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"default"]
+38:I[25422,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"default"]
+39:I[35880,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"default"]
+12:["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۵"}]
+13:["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"فهمیو"}],["$","small",null,{"dir":"ltr","children":"Fahmio"}]]}]
+14:["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]
+15:["$","$L10","zobdino",{"href":"/fa/products/zobdino","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۶"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"زبدینو"}],["$","small",null,{"dir":"ltr","children":"Zobdino"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+16:["$","$L10","idehjo",{"href":"/fa/products/idehjo","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۷"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"ایده‌جو"}],["$","small",null,{"dir":"ltr","children":"IdehJo"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+17:["$","$L10","tasvia",{"href":"/fa/products/tasvia","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۸"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"تسوین"}],["$","small",null,{"dir":"ltr","children":"Tasvin"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+18:["$","$L10","vayran",{"href":"/fa/products/vayran","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۹"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"وایران"}],["$","small",null,{"dir":"ltr","children":"Vairan"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+19:["$","$L10","darmic",{"href":"/fa/products/darmic","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۱۰"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"دارمیک"}],["$","small",null,{"dir":"ltr","children":"Darmic"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1a:["$","$L10","filmtrack",{"href":"/fa/products/filmtrack","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۱۱"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"فیلم‌ترک"}],["$","small",null,{"dir":"ltr","children":"FilmTrack"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1b:["$","$L10","/fa/news",{"href":"/fa/news","children":"اخبار فناوری"}]
+1c:["$","$L10","/fa/notes",{"href":"/fa/notes","children":"یادداشت‌ها"}]
+1d:["$","$L10","/fa/thesis",{"href":"/fa/thesis","children":"نگاه من"}]
+1e:["$","$L10","/fa/resume",{"href":"/fa/resume","children":"مسیر حرفه‌ای"}]
+1f:["$","$L10","/fa/about",{"href":"/fa/about","children":"درباره"}]
+20:["$","$L10","/fa/contact",{"href":"/fa/contact","children":"تماس با ما"}]
+21:["$","div",null,{"className":"FounderShell-module__amgdVa__actions","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__themeAction","children":["$","$L37",null,{"locale":"fa"}]}],["$","$L38",null,{"locale":"fa","className":"FounderShell-module__amgdVa__iconAction","ariaLabel":"تغییر زبان","children":["$","svg",null,{"viewBox":"0 0 24 24","children":[["$","circle",null,{"cx":"12","cy":"12","r":"9"}],["$","path",null,{"d":"M3.6 9h16.8M3.6 15h16.8M12 3c2.2 2.4 3.3 5.4 3.3 9S14.2 18.6 12 21c-2.2-2.4-3.3-5.4-3.3-9S9.8 5.4 12 3Z"}]]}]}],["$","$L10",null,{"href":"/fa/contact","className":"FounderShell-module__amgdVa__iconAction","aria-label":"تماس با ما","children":["$","svg",null,{"viewBox":"0 0 24 24","children":["$","path",null,{"d":"M4 5h16v14H4zM4 7l8 6 8-6"}]}]}],["$","$L39",null,{"locale":"fa","className":"FounderShell-module__amgdVa__iconAction"}]]}]
+22:["$","details",null,{"className":"FounderShell-module__amgdVa__mobile","children":[["$","summary",null,{"aria-label":"منو","children":["$","span",null,{"className":"FounderShell-module__amgdVa__menuIcon","children":[["$","i",null,{}],["$","i",null,{}],["$","i",null,{}]]}]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobilePanel","children":[["$","nav",null,{"children":[["$","$L10",null,{"href":"/fa/products","children":"محصولات"}],[["$","$L10","/fa/news",{"href":"/fa/news","children":"اخبار فناوری"}],["$","$L10","/fa/notes",{"href":"/fa/notes","children":"یادداشت‌ها"}],["$","$L10","/fa/thesis",{"href":"/fa/thesis","children":"نگاه من"}],["$","$L10","/fa/resume",{"href":"/fa/resume","children":"مسیر حرفه‌ای"}],["$","$L10","/fa/about",{"href":"/fa/about","children":"درباره"}],["$","$L10","/fa/contact",{"href":"/fa/contact","children":"تماس با ما"}]],["$","$L39",null,{"locale":"fa","variant":"mobile"}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobileProducts","children":[["$","$L10","restyar",{"href":"/fa/products/restyar","children":[["$","strong",null,{"children":"رستیار"}],["$","small",null,{"dir":"ltr","children":"RestYar"}]]}],["$","$L10","primesys",{"href":"/fa/products/primesys","children":[["$","strong",null,{"children":"پرایم‌سیستم"}],["$","small",null,{"dir":"ltr","children":"PrimeSYS"}]]}],["$","$L10","linkresan",{"href":"/fa/products/linkresan","children":[["$","strong",null,{"children":"لینک‌رسان"}],["$","small",null,{"dir":"ltr","children":"LinkResan"}]]}],["$","$L10","farsio",{"href":"/fa/products/farsio","children":[["$","strong",null,{"children":"فارسیو"}],["$","small",null,{"dir":"ltr","children":"Farsio"}]]}],["$","$L10","fahmio",{"href":"/fa/products/fahmio","children":[["$","strong",null,{"children":"فهمیو"}],["$","small",null,{"dir":"ltr","children":"Fahmio"}]]}],["$","$L10","zobdino",{"href":"/fa/products/zobdino","children":[["$","strong",null,{"children":"زبدینو"}],["$","small",null,{"dir":"ltr","children":"Zobdino"}]]}],["$","$L10","idehjo",{"href":"/fa/products/idehjo","children":[["$","strong",null,{"children":"ایده‌جو"}],["$","small",null,{"dir":"ltr","children":"IdehJo"}]]}],["$","$L10","tasvia",{"href":"/fa/products/tasvia","children":[["$","strong",null,{"children":"تسوین"}],["$","small",null,{"dir":"ltr","children":"Tasvin"}]]}],["$","$L10","vayran",{"href":"/fa/products/vayran","children":[["$","strong",null,{"children":"وایران"}],["$","small",null,{"dir":"ltr","children":"Vairan"}]]}],["$","$L10","darmic",{"href":"/fa/products/darmic","children":[["$","strong",null,{"children":"دارمیک"}],["$","small",null,{"dir":"ltr","children":"Darmic"}]]}],["$","$L10","filmtrack",{"href":"/fa/products/filmtrack","children":[["$","strong",null,{"children":"فیلم‌ترک"}],["$","small",null,{"dir":"ltr","children":"FilmTrack"}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobileTheme","children":["$","$L37",null,{"locale":"fa"}]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobileUtilities","children":["$","$L38",null,{"locale":"fa","ariaLabel":"تغییر زبان","children":"تغییر زبان"}]}]]}]]}]
+3a:T2442,{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://amirmotefaker.ir/fa/#person","name":"امیر متفکر","alternateName":"Amir Motefaker","url":"https://amirmotefaker.ir/fa/about","mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/about#profile"},"image":{"@type":"ImageObject","url":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"},"description":"امیر متفکر، کارآفرین و سازنده مجموعه‌ای از محصولات مستقل فناوری در حوزه‌های هوش مصنوعی، فناوری مالی، آموزش، سلامت، گردشگری، رسانه و زیرساخت دیجیتال است.","jobTitle":"کارآفرین و سازنده محصولات فناوری","sameAs":["https://github.com/AmirMotefaker","https://linkedin.com/in/amirmotefaker","https://x.com/AmirMotefaker","https://www.kaggle.com/amirmotefaker","https://www.instagram.com/amirmotefaker.ir","https://t.me/AmirMotefaker","https://wa.me/989127893644","https://ble.ir/amir_motefaker","https://rubika.ir/@AmirMotefaker","https://splus.ir/AmirMotefaker"],"knowsAbout":["کارآفرینی فناوری","هوش مصنوعی","طراحی و توسعه محصول دیجیتال","فناوری مالی","فناوری آموزشی","فناوری سلامت","فناوری گردشگری","رسانه دیجیتال","زیرساخت نرم‌افزار","تجربه کاربری"],"owns":[{"@id":"https://amirmotefaker.ir/fa/products/restyar#product"},{"@id":"https://amirmotefaker.ir/fa/products/primesys#product"},{"@id":"https://amirmotefaker.ir/fa/products/linkresan#product"},{"@id":"https://amirmotefaker.ir/fa/products/farsio#product"},{"@id":"https://amirmotefaker.ir/fa/products/fahmio#product"},{"@id":"https://amirmotefaker.ir/fa/products/zobdino#product"},{"@id":"https://amirmotefaker.ir/fa/products/idehjo#product"},{"@id":"https://amirmotefaker.ir/fa/products/tasvia#product"},{"@id":"https://amirmotefaker.ir/fa/products/vayran#product"},{"@id":"https://amirmotefaker.ir/fa/products/darmic#product"},{"@id":"https://amirmotefaker.ir/fa/products/filmtrack#product"}],"subjectOf":[{"@id":"https://amirmotefaker.ir/fa/products/restyar#product"},{"@id":"https://amirmotefaker.ir/fa/products/primesys#product"},{"@id":"https://amirmotefaker.ir/fa/products/linkresan#product"},{"@id":"https://amirmotefaker.ir/fa/products/farsio#product"},{"@id":"https://amirmotefaker.ir/fa/products/fahmio#product"},{"@id":"https://amirmotefaker.ir/fa/products/zobdino#product"},{"@id":"https://amirmotefaker.ir/fa/products/idehjo#product"},{"@id":"https://amirmotefaker.ir/fa/products/tasvia#product"},{"@id":"https://amirmotefaker.ir/fa/products/vayran#product"},{"@id":"https://amirmotefaker.ir/fa/products/darmic#product"},{"@id":"https://amirmotefaker.ir/fa/products/filmtrack#product"}]},{"@type":"WebSite","@id":"https://amirmotefaker.ir/fa/#website","name":"وب‌سایت رسمی امیر متفکر","alternateName":"Amir Motefaker","url":"https://amirmotefaker.ir/fa","inLanguage":"fa-IR","publisher":{"@id":"https://amirmotefaker.ir/fa/#person"},"about":{"@id":"https://amirmotefaker.ir/fa/#person"},"hasPart":[{"@type":"CollectionPage","name":"پرتفوی محصولات","url":"https://amirmotefaker.ir/fa/products"},{"@type":"ProfilePage","name":"درباره امیر متفکر","url":"https://amirmotefaker.ir/fa/about"},{"@type":"CollectionPage","name":"اخبار فناوری","url":"https://amirmotefaker.ir/fa/news"},{"@type":"CollectionPage","name":"یادداشت‌ها","url":"https://amirmotefaker.ir/fa/notes"}]},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/restyar#product","name":"رستیار","url":"https://amirmotefaker.ir/fa/products/restyar","description":"رستیار نرم‌افزار هوشمند مدیریت کافه و رستوران است که فروش، موجودی، مشتری، شعب و عملیات روزانه را در یک تجربه یکپارچه مدیریت می‌کند.","applicationCategory":"Cloud SaaS","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/primesys#product","name":"پرایم‌سیستم","url":"https://amirmotefaker.ir/fa/products/primesys","description":"پرایم‌سیستم مجموعه‌ای از راهکارهای فناوری برای نرم‌افزار، هوش مصنوعی و بینایی ماشین، سخت‌افزار و زیرساخت‌های شناسایی و عملیات کسب‌وکار است.","applicationCategory":"Technology Company / Solutions","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/linkresan#product","name":"لینک‌رسان","url":"https://amirmotefaker.ir/fa/products/linkresan","description":"لینک‌رسان پلتفرم مدیریت لینک است؛ از کوتاه‌سازی و تحلیل کلیک تا لینک‌در‌بیو، QR، دامنه اختصاصی، تیم و API.","applicationCategory":"Link Management","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/farsio#product","name":"فارسیو","url":"https://amirmotefaker.ir/fa/products/farsio","description":"فارسیو مجموعه ابزارهای هوش مصنوعی فارسی‌محور برای نوشتن، فهم، اصلاح، ترجمه، خلاصه‌سازی و مصرف محتوای فارسی است.","applicationCategory":"Persian AI Platform","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/fahmio#product","name":"فهمیو","url":"https://amirmotefaker.ir/fa/products/fahmio","description":"فهمیو پلتفرم یادگیری تطبیقی با معلم هوشمند است که آموزش، تمرین و مسیر یادگیری را با نیاز هر دانش‌آموز هماهنگ می‌کند.","applicationCategory":"Adaptive Learning System","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/zobdino#product","name":"زبدینو","url":"https://amirmotefaker.ir/fa/products/zobdino","description":"زبدینو پلتفرم هوش کتاب برای تبدیل کتاب و فایل‌های خواندنی به خلاصه فارسی، تجربه شنیداری و مسیر سریع‌تر فهم محتواست.","applicationCategory":"AI Book Intelligence","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/idehjo#product","name":"ایده‌جو","url":"https://amirmotefaker.ir/fa/products/idehjo","description":"ایده‌جو پلتفرم کشف ایده‌های به‌روز استارتاپی دنیاست؛ برای پیدا کردن الگوهای محصول، بازار و فرصت‌های قابل بررسی.","applicationCategory":"Innovation Intelligence","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/tasvia#product","name":"تسوین","url":"https://amirmotefaker.ir/fa/products/tasvia","description":"تسوین پلتفرم دستیار مالی برای شفاف‌ترکردن جریان‌های مالی، تسویه و عملیات مالی کسب‌وکارهاست.","applicationCategory":"Business Settlement Platform","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/vayran#product","name":"وایران","url":"https://amirmotefaker.ir/fa/products/vayran","description":"وایران همراه هوشمند سفر برای کشف مقصد، برنامه‌ریزی سفر و دسترسی بهتر به تجربه‌های واقعی ایران است.","applicationCategory":"AI Tourism Platform","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/darmic#product","name":"دارمیک","url":"https://amirmotefaker.ir/fa/products/darmic","description":"دارمیک هوش سلامت شخصی برای ارائه اطلاعات سلامت ساختاریافته، پاسخ‌های تحلیلی و کمک به درک بهتر موضوعات پزشکی است.","applicationCategory":"Personal Health Intelligence","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/filmtrack#product","name":"فیلم‌ترک","url":"https://amirmotefaker.ir/fa/products/filmtrack","description":"فیلم‌ترک دستیار هوشمند فیلم و سریال برای کشف، دنبال‌کردن و ساخت تجربه شخصی‌تر از تماشای محتواست.","applicationCategory":"Movie & TV Platform","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"}]}23:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$3a"}}]
+24:["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]
+3b:T69f,M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z25:["$","footer",null,{"className":"FounderShell-module__amgdVa__footer","children":[["$","div",null,{"className":"wrap FounderShell-module__amgdVa__footerTop","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__footerIdentity","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__footerBrandTop","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__footerAvatar","children":["$","$L11",null,{"src":"/assets/profile/amir-motefaker.png","alt":"امیر متفکر","width":52,"height":52}]}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerBrandCopy","children":[["$","strong",null,{"children":"امیر متفکر"}],["$","small",null,{"children":"کارآفرین، علاقه‌مند به فناوری"}]]}]]}],["$","p",null,{"children":"ساخت و توسعه محصولات دیجیتال با تمرکز بر مسئله واقعی، تجربه کاربر و استفاده عملی از فناوری."}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerSocials","aria-label":"همراه من در شبکه‌ها","children":[["$","a","linkedin",{"href":"https://www.linkedin.com/in/amirmotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"لینکدین","aria-label":"لینکدین","children":["$","svg",null,{"role":"img","aria-label":"LinkedIn","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"}]}]}],["$","a","instagram",{"href":"https://www.instagram.com/amirmotefaker.ir","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"اینستاگرام","aria-label":"اینستاگرام","children":["$","svg",null,{"role":"img","aria-label":"Instagram","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"$3b"}]}]}],"$L3c","$L3d","$L3e","$L3f","$L40","$L41","$L42","$L43"]}],"$L44"]}],"$L45","$L46","$L47"]}],"$L48"]}]
+26:["$","span",null,{"className":"CareerInfographic-module__JhjdAW__dot","aria-hidden":"true"}]
+27:["$","span",null,{"className":"CareerInfographic-module__JhjdAW__nodeIcon","children":["$","svg",null,{"viewBox":"0 0 24 24","aria-hidden":"true","children":[["$","circle",null,{"cx":"8.5","cy":"14","r":"4.5","fill":"none","stroke":"currentColor","strokeWidth":1.6,"strokeLinecap":"round","strokeLinejoin":"round"}],["$","circle",null,{"cx":"15.5","cy":"14","r":"4.5","fill":"none","stroke":"currentColor","strokeWidth":1.6,"strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M6 6.5c1.8-2 4.2-3 6.7-3m4.6 2.4c.9.8 1.7 1.8 2.2 2.9","fill":"none","stroke":"currentColor","strokeWidth":1.6,"strokeLinecap":"round","strokeLinejoin":"round"}]]}]}]
+28:["$","div",null,{"className":"CareerInfographic-module__JhjdAW__card","children":[["$","span",null,{"className":"CareerInfographic-module__JhjdAW__year","children":"۱۳۷۶–۸۵"}],["$","h3",null,{"children":"نمایندگی برندهای جهانی"}],["$","p",null,{"children":"نمایندگی و فروش LG، Samsung، HP، ASUS، GIGABYTE و Transcend در بازار ایران."}],["$","span",null,{"className":"CareerInfographic-module__JhjdAW__chapter","children":"۰۲"}]]}]
+29:["$","li","2010s",{"className":"CareerInfographic-module__JhjdAW__era","children":[["$","div",null,{"className":"CareerInfographic-module__JhjdAW__node","children":[["$","span",null,{"className":"CareerInfographic-module__JhjdAW__dot","aria-hidden":"true"}],["$","span",null,{"className":"CareerInfographic-module__JhjdAW__nodeIcon","children":["$","svg",null,{"viewBox":"0 0 24 24","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"3.5","width":"18","height":"7","rx":"2","fill":"none","stroke":"currentColor","strokeWidth":1.6,"strokeLinecap":"round","strokeLinejoin":"round"}],["$","rect",null,{"x":"3","y":"13.5","width":"18","height":"7","rx":"2","fill":"none","stroke":"currentColor","strokeWidth":1.6,"strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M6.5 7h.01M6.5 17h.01M17 7h.01M17 17h.01","fill":"none","stroke":"currentColor","strokeWidth":2.4,"strokeLinecap":"round","strokeLinejoin":"round"}]]}]}]]}],["$","div",null,{"className":"CareerInfographic-module__JhjdAW__card","children":[["$","span",null,{"className":"CareerInfographic-module__JhjdAW__year","children":"۱۳۹۰s"}],["$","h3",null,{"children":"زیرساخت و فروش سازمانی"}],["$","p",null,{"children":"راه‌اندازی زیرساخت، امنیت و فروش سازمانی؛ از گیم‌سرور تا اتوماسیون و بهینه‌سازی بودجه IT."}],["$","span",null,{"className":"CareerInfographic-module__JhjdAW__chapter","children":"۰۳"}]]}]]}]
+2a:["$","li","2024",{"className":"CareerInfographic-module__JhjdAW__era","children":[["$","div",null,{"className":"CareerInfographic-module__JhjdAW__node","children":[["$","span",null,{"className":"CareerInfographic-module__JhjdAW__dot","aria-hidden":"true"}],["$","span",null,{"className":"CareerInfographic-module__JhjdAW__nodeIcon","children":["$","svg",null,{"viewBox":"0 0 24 24","aria-hidden":"true","children":[["$","path",null,{"d":"M12 3a4.2 4.2 0 0 0-4.2 4.2c0 .5.1 1 .3 1.5A4.2 4.2 0 0 0 5 12.8a4.2 4.2 0 0 0 2.5 3.9c-.1.5-.2 1-.2 1.4A4.2 4.2 0 0 0 12 21a4.2 4.2 0 0 0 3.4-1.8","fill":"none","stroke":"currentColor","strokeWidth":1.6,"strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M12 3a4.2 4.2 0 0 1 4.2 4.2c0 .5-.1 1-.3 1.5A4.2 4.2 0 0 1 19 12.8c0 1.4-.6 2.6-1.6 3.4M12 3v0","fill":"none","stroke":"currentColor","strokeWidth":1.6,"strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M12 8.5v0M8.8 11.3v0M15.2 11.3v0M10 15.5v0M14 15.5v0","fill":"none","stroke":"currentColor","strokeWidth":2.3,"strokeLinecap":"round","strokeLinejoin":"round"}]]}]}]]}],["$","div",null,{"className":"CareerInfographic-module__JhjdAW__card","children":[["$","span",null,{"className":"CareerInfographic-module__JhjdAW__year","children":"۱۴۰۳"}],["$","h3",null,{"children":"داده و هوش مصنوعی"}],["$","p",null,{"children":"مدیریت فروش و بازاریابی در شرکت دانش‌بنیان هوش مصنوعی دیتامون؛ تشخیص پلاک، چهره و کد کانتینر."}],["$","span",null,{"className":"CareerInfographic-module__JhjdAW__chapter","children":"۰۴"}]]}]]}]
+2b:["$","li","2025",{"className":"CareerInfographic-module__JhjdAW__era","children":[["$","div",null,{"className":"CareerInfographic-module__JhjdAW__node","children":[["$","span",null,{"className":"CareerInfographic-module__JhjdAW__dot","aria-hidden":"true"}],["$","span",null,{"className":"CareerInfographic-module__JhjdAW__nodeIcon","children":["$","svg",null,{"viewBox":"0 0 24 24","aria-hidden":"true","children":[["$","path",null,{"d":"M12 2.5c2.8 2.3 4.3 5.4 4.3 9.1 0 1.2-.15 2.4-.45 3.5l1.65 2.4c.6.9.2 2.1-.9 2.3l-1.9.4c-.9 1.1-2.3 1.8-3.8 1.8h-1.6c-1.5 0-2.9-.7-3.8-1.8l-1.9-.4c-1.1-.2-1.5-1.4-.9-2.3l1.65-2.4A12.6 12.6 0 0 1 7.7 11.6c0-3.7 1.5-6.8 4.3-9.1Z","fill":"none","stroke":"currentColor","strokeWidth":1.6,"strokeLinecap":"round","strokeLinejoin":"round"}],["$","circle",null,{"cx":"12","cy":"10","r":"2.2","fill":"none","stroke":"currentColor","strokeWidth":1.6,"strokeLinecap":"round","strokeLinejoin":"round"}]]}]}]]}],["$","div",null,{"className":"CareerInfographic-module__JhjdAW__card","children":[["$","span",null,{"className":"CareerInfographic-module__JhjdAW__year","children":"۱۴۰۴"}],["$","h3",null,{"children":"بنیان‌گذاری PrimeSYS"}],["$","p",null,{"children":"بنیان‌گذاری PrimeSYS با مدل شریک فناوری و ساخت پرتفوی ۱۱ محصول مستقل دیجیتال."}],["$","span",null,{"className":"CareerInfographic-module__JhjdAW__chapter","children":"۰۵"}]]}]]}]
+2c:["$","div",null,{"className":"CareerInfographic-module__JhjdAW__stats","children":[["$","div","Years in technology",{"className":"CareerInfographic-module__JhjdAW__stat","children":[["$","strong",null,{"children":"+۳۰"}],["$","span",null,{"children":"سال همراهی با فناوری"}]]}],["$","div","Independent digital products",{"className":"CareerInfographic-module__JhjdAW__stat","children":[["$","strong",null,{"children":"۱۱"}],["$","span",null,{"children":"محصول مستقل دیجیتال"}]]}],["$","div","Brands represented",{"className":"CareerInfographic-module__JhjdAW__stat","children":[["$","strong",null,{"children":"۱۳"}],["$","span",null,{"children":"برند نمایندگی‌شده"}]]}],["$","div","Certificates & licenses",{"className":"CareerInfographic-module__JhjdAW__stat","children":[["$","strong",null,{"children":"۲۴"}],["$","span",null,{"children":"گواهی و مجوز حرفه‌ای"}]]}]]}]
+2d:["$","section",null,{"className":"wrap CareerPage-module__PHuRtq__section","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__sectionHead","children":[["$","span",null,{"children":"پروفایل"}],["$","h2",null,{"children":"ترکیب فناوری، فروش و تفکر سیستمی"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__narrativeGrid","children":[["$","article","مسیر من با کامپیوترهای IBM و DOS آغاز شد و با تحصیل در مهندسی سخت‌افزار و معماری سیستم‌های کامپیوتری ادامه پیدا کرد.",{"className":"CareerPage-module__PHuRtq__narrativeCard","children":[["$","span",null,{"children":"۰۱"}],["$","p",null,{"children":"مسیر من با کامپیوترهای IBM و DOS آغاز شد و با تحصیل در مهندسی سخت‌افزار و معماری سیستم‌های کامپیوتری ادامه پیدا کرد."}]]}],["$","article","در سال‌های بعد، تجربه زیرساخت و پشتیبانی فناوری اطلاعات با فروش، مذاکره، توسعه بازار و مدیریت تیم ترکیب شد.",{"className":"CareerPage-module__PHuRtq__narrativeCard","children":[["$","span",null,{"children":"۰۲"}],["$","p",null,{"children":"در سال‌های بعد، تجربه زیرساخت و پشتیبانی فناوری اطلاعات با فروش، مذاکره، توسعه بازار و مدیریت تیم ترکیب شد."}]]}],["$","article","از ۱۳۹۷ به بعد، برنامه‌نویسی و تحلیل داده به بخش جدی‌تری از مسیرم تبدیل شد؛ با SQL، Python، R، Power BI و Tableau.",{"className":"CareerPage-module__PHuRtq__narrativeCard","children":[["$","span",null,{"children":"۰۳"}],["$","p",null,{"children":"از ۱۳۹۷ به بعد، برنامه‌نویسی و تحلیل داده به بخش جدی‌تری از مسیرم تبدیل شد؛ با SQL، Python، R، Power BI و Tableau."}]]}],["$","article","امروز تمرکز من روی ساخت محصولات، پلتفرم‌ها و اکوسیستم‌هایی است که فناوری، داده، فروش و رشد را به هم متصل می‌کنند.",{"className":"CareerPage-module__PHuRtq__narrativeCard","children":[["$","span",null,{"children":"۰۴"}],["$","p",null,{"children":"امروز تمرکز من روی ساخت محصولات، پلتفرم‌ها و اکوسیستم‌هایی است که فناوری، داده، فروش و رشد را به هم متصل می‌کنند."}]]}]]}]]}]
+2e:["$","section",null,{"className":"wrap CareerPage-module__PHuRtq__section","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__sectionHead","children":[["$","span",null,{"children":"تجربه"}],["$","h2",null,{"children":"خط زمانی اصلی تجربه‌های حرفه‌ای"}],["$","p",null,{"children":"نقش‌های جدید و هم‌پوشان بر اساس سوابق حرفه‌ای فعلی نمایش داده می‌شوند؛ سوابق قدیمی‌تر رزومه در آرشیو جداگانه پایین صفحه حفظ شده‌اند."}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__timeline","children":[["$","article","primesys-founder-ceo",{"className":"CareerPage-module__PHuRtq__timelineCard","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineMeta","children":[["$","span",null,{"children":"مارس ۲۰۲۵ – اکنون"}],["$","small",null,{"children":"استان قزوین، ایران"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineBody","children":[["$","h3",null,{"children":"پرایم سیستم | PrimeSYS"}],["$","strong",null,{"children":"بنیان‌گذار و مدیرعامل"}],["$","p",null,{"children":"شریک فناوری برای کسب‌وکارها با تمرکز بر افزایش بهره‌وری و تحول دیجیتال؛ تلفیقی از راهکارهای سخت‌افزاری، SaaS و اتوماسیون زنجیره تأمین و لجستیک."}],["$","div",null,{"className":"CareerPage-module__PHuRtq__detailBlock","children":[["$","h4",null,{"children":"مسئولیت‌ها"}],["$","ul",null,{"children":[["$","li","Deliver digital-transformation and productivity solutions.",{"children":"ارائه راهکارهای تحول دیجیتال و افزایش بهره‌وری کسب‌وکار."}],["$","li","Combine software, hardware and AIDC solutions in a broader technology offering.",{"children":"ترکیب راهکارهای نرم‌افزاری، سخت‌افزاری و AIDC در یک پیشنهاد تجاری جامع."}]]}]]}],null]}]]}],["$","article","datamoon-sales-marketing-manager",{"className":"CareerPage-module__PHuRtq__timelineCard","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineMeta","children":[["$","span",null,{"children":"ژوئیه ۲۰۲۴ – اکنون"}],["$","small",null,{"children":"استان قزوین، ایران"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineBody","children":[["$","h3",null,{"children":"دیتامون | DataMoon"}],["$","strong",null,{"children":"مدیر فروش و بازاریابی"}],["$","p",null,{"children":"فعالیت در شرکت دانش‌بنیان هوش مصنوعی با محصولات تشخیص پلاک، چهره و کد کانتینر در حوزه سیستم‌های حمل‌ونقل هوشمند."}],["$","div",null,{"className":"CareerPage-module__PHuRtq__detailBlock","children":[["$","h4",null,{"children":"مسئولیت‌ها"}],["$","ul",null,{"children":[["$","li","Conduct market research to uncover trends and opportunities in ITS.",{"children":"تحقیق بازار برای کشف روندها و فرصت‌های حوزه ITS."}],["$","li","Develop and execute targeted marketing strategies for ITS stakeholders.",{"children":"توسعه و اجرای استراتژی‌های بازاریابی هدفمند برای ذی‌نفعان ITS."}],["$","li","Optimize sales processes and materials to improve lead conversion and revenue.",{"children":"بهینه‌سازی فرایندها و ابزارهای فروش برای افزایش تبدیل سرنخ و درآمد."}]]}]]}],null]}]]}],["$","article","karjooplus-sales-marketing-manager",{"className":"CareerPage-module__PHuRtq__timelineCard","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineMeta","children":[["$","span",null,{"children":"ژوئن ۲۰۲۴ – اوت ۲۰۲۵"}],["$","small",null,{"children":"استان قزوین، ایران"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineBody","children":[["$","h3",null,{"children":"کارجوپلاس | KARJOO+"}],["$","strong",null,{"children":"مدیر فروش و بازاریابی"}],["$","p",null,{"children":"فعالیت در استودیوی منابع انسانی و اکوسیستم بازار کار با تمرکز بر محصولات و خدمات تخصصی منابع انسانی و رویدادهای کاریابی."}],null,null]}]]}],["$","article","bonasia-business-consultant",{"className":"CareerPage-module__PHuRtq__timelineCard","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineMeta","children":[["$","span",null,{"children":"اوت ۲۰۲۴ – ژوئیه ۲۰۲۵"}],["$","small",null,{"children":"استان قزوین، ایران"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineBody","children":[["$","h3",null,{"children":"بُناسیا | Bonasia"}],"$L49","$L4a","$L4b",null]}]]}],"$L4c","$L4d","$L4e","$L4f","$L50","$L51","$L52","$L53","$L54","$L55","$L56","$L57","$L58","$L59"]}]]}]
+2f:["$","section",null,{"className":"wrap CareerPage-module__PHuRtq__section","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__sectionHead","children":[["$","span",null,{"children":"دستاوردها"}],["$","h2",null,{"children":"چند شاخص قابل استناد از تجربه‌های کاری"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__achievementGrid","children":[["$","article","100%-Sales growth",{"className":"CareerPage-module__PHuRtq__achievementCard","children":[["$","strong",null,{"children":"۱۰۰%"}],["$","h3",null,{"children":"رشد فروش"}],["$","p",null,{"children":"افزایش فروش در پایان ماه چهارم در AB EVAN."}]]}],["$","article","40%-Conversion improvement",{"className":"CareerPage-module__PHuRtq__achievementCard","children":[["$","strong",null,{"children":"۴۰%"}],["$","h3",null,{"children":"بهبود نرخ تبدیل"}],["$","p",null,{"children":"افزایش نرخ تبدیل مشتری با استقرار CRM در AB EVAN."}]]}],["$","article","45%-Customer satisfaction",{"className":"CareerPage-module__PHuRtq__achievementCard","children":[["$","strong",null,{"children":"۴۵%"}],["$","h3",null,{"children":"رضایت مشتری"}],["$","p",null,{"children":"افزایش رضایت مشتری با تحلیل داده‌های پرسونای مشتری در ImenPlus."}]]}],["$","article","43%-Sales growth",{"className":"CareerPage-module__PHuRtq__achievementCard","children":[["$","strong",null,{"children":"۴۳%"}],["$","h3",null,{"children":"رشد فروش"}],["$","p",null,{"children":"افزایش فروش با ارتباط بیشتر با مشتریان قدیمی در City IT."}]]}],["$","article","45%-Networking-led sales",{"className":"CareerPage-module__PHuRtq__achievementCard","children":[["$","strong",null,{"children":"۴۵%"}],["$","h3",null,{"children":"فروش از شبکه‌سازی"}],["$","p",null,{"children":"افزایش فروش با شبکه‌سازی در LinkedIn در MizeKhedmat."}]]}],["$","article","25%-IT budget saving",{"className":"CareerPage-module__PHuRtq__achievementCard","children":[["$","strong",null,{"children":"۲۵%"}],["$","h3",null,{"children":"صرفه‌جویی بودجه IT"}],["$","p",null,{"children":"صرفه‌جویی در بودجه IT با پیاده‌سازی میزبانی ابری روی دارایی‌های موجود در Nikstarter."}]]}]]}]]}]
+30:["$","section",null,{"className":"wrap CareerPage-module__PHuRtq__section","children":["$","div",null,{"className":"CareerPage-module__PHuRtq__twoColumn","children":[["$","div",null,{"children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__sectionHead","children":[["$","span",null,{"children":"تحصیلات"}],["$","h2",null,{"children":"پایه دانشگاهی و مهندسی"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__stack","children":[["$","article","msc-computer-systems-architecture",{"className":"CareerPage-module__PHuRtq__compactCard","children":[["$","h3",null,{"children":"کارشناسی ارشد مهندسی کامپیوتر – معماری سیستم‌های کامپیوتری"}],["$","p",null,{"children":"دانشگاه آزاد اسلامی قزوین – دانشکده برق، رایانه و فناوری اطلاعات"}],["$","small",null,{"children":"پایان: ۱۴۰۰"}]]}],["$","article","bsc-computer-hardware",{"className":"CareerPage-module__PHuRtq__compactCard","children":[["$","h3",null,{"children":"کارشناسی مهندسی کامپیوتر – سخت‌افزار"}],["$","p",null,{"children":"دانشگاه آزاد اسلامی قزوین – دانشکده برق، رایانه و فناوری اطلاعات"}],["$","small",null,{"children":"پایان: ۱۳۹۰"}]]}],["$","article","pre-university-math",{"className":"CareerPage-module__PHuRtq__compactCard","children":[["$","h3",null,{"children":"ریاضی و فیزیک"}],["$","p",null,{"children":"پیش‌دانشگاهی ولیعصر (عج)"}],["$","small",null,{"children":"۱۳۷۶"}]]}],["$","article","high-school-math",{"className":"CareerPage-module__PHuRtq__compactCard","children":[["$","h3",null,{"children":"دیپلم ریاضی فیزیک"}],["$","p",null,{"children":"دبیرستان دکتر علی شریعتی"}],["$","small",null,{"children":"۱۳۷۵"}]]}]]}]]}],["$","div",null,{"children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__sectionHead","children":[["$","span",null,{"children":"مهارت و زبان"}],["$","h2",null,{"children":"توانمندی‌های محوری"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__skillCloud","children":[["$","span","راهبرد محصول",{"children":"راهبرد محصول"}],["$","span","معماری سیستم",{"children":"معماری سیستم"}],["$","span","هوش مصنوعی",{"children":"هوش مصنوعی"}],["$","span","تحلیل داده",{"children":"تحلیل داده"}],["$","span","توسعه کسب‌وکار",{"children":"توسعه کسب‌وکار"}],["$","span","فروش سازمانی",{"children":"فروش سازمانی"}],["$","span","تجربه کاربری",{"children":"تجربه کاربری"}],["$","span","مدیریت محصول",{"children":"مدیریت محصول"}],["$","span","زیرساخت فناوری",{"children":"زیرساخت فناوری"}],["$","span","تفکر سیستمی",{"children":"تفکر سیستمی"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__languageList","children":[["$","div","Persian",{"children":[["$","strong",null,{"children":"فارسی"}],["$","span",null,{"children":"زبان مادری / دوزبانه"}]]}],["$","div","English",{"children":[["$","strong",null,{"children":"انگلیسی"}],["$","span",null,{"children":"حرفه‌ای کامل"}]]}],["$","div","German",{"children":[["$","strong",null,{"children":"آلمانی"}],["$","span",null,{"children":"مقدماتی"}]]}]]}]]}]]}]}]
+31:["$","section",null,{"className":"wrap CareerPage-module__PHuRtq__section","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__sectionHead","children":[["$","span",null,{"children":"گواهی‌نامه‌ها"}],["$","h2",null,{"children":"داده، فناوری اطلاعات، شبکه، رایانش ابری، فروش و امنیت اطلاعات"}],["$","p",null,{"children":"نام مدارک از سوابق حرفه‌ای و رزومه مهر ۱۴۰۲ استخراج شده است. تصاویر اسکن‌شده مدارک در رزومه قدیمی وجود دارد، اما پرونده خام آن به مخزن عمومی اضافه نمی‌شود."}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__credentialGrid","children":[["$","article","Prepare Data for Exploration-Google / Coursera",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"Prepare Data for Exploration"}],null]}],["$","article","Ask Questions to Make Data-Driven Decisions-Google / Coursera",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"Ask Questions to Make Data-Driven Decisions"}],null]}],["$","article","Share Data Through the Art of Visualization-Google / Coursera",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"Share Data Through the Art of Visualization"}],null]}],["$","article","The Fundamentals of Digital Marketing-Google",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"The Fundamentals of Digital Marketing"}],null]}],["$","article","Inbound Sales Certificate-HubSpot",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"Inbound Sales Certificate"}],null]}],["$","article","IBM Data Science Professional Certificate-IBM",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"IBM Data Science Professional Certificate"}],null]}],["$","article","Google IT Support Professional Certificate-Google",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"Google IT Support Professional Certificate"}],null]}],["$","article","Google Data Analytics Certificate-Google",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"Google Data Analytics Certificate"}],null]}],["$","article","CompTIA A+-CompTIA",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"CompTIA A+"}],null]}],["$","article","CompTIA Network+-CompTIA",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"CompTIA Network+"}],null]}],["$","article","AWS Fundamentals-Amazon",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"AWS Fundamentals"}],null]}],["$","article","Microsoft Azure Fundamentals-Microsoft",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"Microsoft Azure Fundamentals"}],null]}],["$","article","CCNA Certificate-مجتمع فنی تهران / Tehran Institute of Technology",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"گواهی‌نامه CCNA"}],null]}],["$","article","Taxation and Tax Return Preparation-سازمان نظام صنفی رایانه‌ای",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"آشنایی با مالیات و نحوه تنظیم اظهارنامه مالیاتی"}],null]}],["$","article","Freehand Skills Certificate-وزارت فرهنگ و ارشاد اسلامی",{"className":"CareerPage-module__PHuRtq__credentialCard","children":["$L5a","$L5b",null]}],"$L5c","$L5d","$L5e","$L5f","$L60","$L61","$L62","$L63","$L64"]}]]}]
+32:["$","section",null,{"className":"wrap CareerPage-module__PHuRtq__section","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__sectionHead","children":[["$","span",null,{"children":"مجوزها"}],["$","h2",null,{"children":"صلاحیت‌ها و مجوزهای حرفه‌ای ثبت‌شده"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__credentialGrid","children":[["$","article","Activity Ranking and Qualification Certificate",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","h3",null,{"children":"گواهی رتبه‌بندی و احراز صلاحیت فعالیت"}],["$","p",null,{"children":"شورای عالی انفورماتیک کشور"}]]}],["$","article","National Information Security Management System Activity License",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","h3",null,{"children":"پروانه فعالیت در نظام ملی مدیریت امنیت اطلاعات (نما)"}],["$","p",null,{"children":"سازمان فناوری اطلاعات ایران"}]]}],["$","article","First computer-gaming license holder recorded in Qazvin Province (1382)",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","h3",null,{"children":"اولین دارنده مجوز بازی‌های رایانه‌ای در استان قزوین (۱۳۸۲)"}],["$","p",null,{"children":"اداره کل فرهنگ و ارشاد اسلامی استان قزوین"}]]}],["$","article","Qazvin ICT Guild Organization Activity License",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","h3",null,{"children":"مجوز فعالیت سازمان نظام صنفی رایانه‌ای استان قزوین"}],["$","p",null,{"children":"سازمان نظام صنفی رایانه‌ای"}]]}],["$","article","Computer and IT Trades Union Activity License",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","h3",null,{"children":"مجوز فعالیت اتحادیه صنف رایانه و رسته‌های وابسته IT"}],["$","p",null,{"children":"اتحادیه صنف رایانه"}]]}],["$","article","Consulting and Supervision Qualification — Network and Internet Engineering",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","h3",null,{"children":"صلاحیت مشاوره و نظارت مرتبط با مهندسی شبکه و اینترنت"}],["$","p",null,{"children":"سازمان نظام صنفی رایانه‌ای"}]]}],["$","article","Consulting and Supervision Qualification — Computer Hardware Engineering",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","h3",null,{"children":"صلاحیت مشاوره و نظارت مرتبط با مهندسی کامپیوتر سخت‌افزار"}],["$","p",null,{"children":"سازمان نظام صنفی رایانه‌ای"}]]}]]}]]}]
+33:["$","section",null,{"className":"wrap CareerPage-module__PHuRtq__section","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__sectionHead","children":[["$","span",null,{"children":"آرشیو تاریخی"}],["$","h2",null,{"children":"سوابق تکمیلی رزومه مهر ۱۴۰۲"}],["$","p",null,{"children":"این رکوردها با همان تاریخ‌های ثبت‌شده در رزومه قدیمی نگهداری شده‌اند. هرجا با سوابق حرفه‌ای جدید اختلاف وجود دارد، ادغام یا اصلاح خودکار انجام نشده است."}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__archiveGrid","children":[["$","article","resume-imenplus-sales-manager-1401",{"className":"CareerPage-module__PHuRtq__archiveCard","children":[["$","span",null,{"children":"دی ۱۴۰۱ – زمان ثبت رزومه مهر ۱۴۰۲"}],["$","h3",null,{"children":"شرکت ایمن پلاس"}],["$","strong",null,{"children":"مدیر فروش"}],["$","p",null,{"children":"رکورد متعارض تاریخی که عیناً از رزومه مهر ۱۴۰۲ حفظ شده و با بازه زمانی LinkedIn ادغام نشده است."}]]}],["$","article","resume-ashena-hesab-sales-manager-1402",{"className":"CareerPage-module__PHuRtq__archiveCard","children":[["$","span",null,{"children":"فروردین ۱۴۰۲ – مهر ۱۴۰۲"}],["$","h3",null,{"children":"شرکت آشناحساب"}],["$","strong",null,{"children":"مدیر فروش"}],["$","p",null,{"children":"رکورد متعارض تاریخی که جدا از تاریخ ثبت‌شده در LinkedIn نگهداری می‌شود."}]]}],["$","article","resume-yegane-ertebatat",{"className":"CareerPage-module__PHuRtq__archiveCard","children":[["$","span",null,{"children":"آذر ۱۴۰۰ – دی ۱۴۰۱"}],["$","h3",null,{"children":"شرکت یگانه ارتباطات پیشرو"}],["$","strong",null,{"children":"مدیر فروش"}],["$","p",null,{"children":"سابقه تاریخی ثبت‌شده در رزومه مهر ۱۴۰۲؛ بدون همسان‌سازی تاریخ با LinkedIn."}]]}],["$","article","resume-nikstarter-sales-manager-1399",{"className":"CareerPage-module__PHuRtq__archiveCard","children":[["$","span",null,{"children":"فروردین ۱۳۹۹ – مهر ۱۴۰۰"}],["$","h3",null,{"children":"شرکت نیک استارتر"}],["$","strong",null,{"children":"مدیر فروش"}],["$","p",null,{"children":"رکورد متعارض تاریخی که جدا از بازه زمانی LinkedIn حفظ شده است."}]]}],["$","article","resume-yalda-kavir-kashan",{"className":"CareerPage-module__PHuRtq__archiveCard","children":[["$","span",null,{"children":"دی ۱۳۹۶ – اسفند ۱۳۹۸"}],["$","h3",null,{"children":"شرکت یلدای کویر کاشان"}],["$","strong",null,{"children":"کارشناس ارشد فروش"}],["$","p",null,{"children":"سابقه تاریخی ثبت‌شده در رزومه مهر ۱۴۰۲."}]]}],["$","article","resume-emam-khomeini-relief-it",{"className":"CareerPage-module__PHuRtq__archiveCard","children":[["$","span",null,{"children":"۱۳۹۷ – ۱۳۹۸"}],["$","h3",null,{"children":"کمیته امداد حضرت امام خمینی (ره) استان قزوین"}],["$","strong",null,{"children":"کارشناس ارشد پشتیبانی فناوری اطلاعات"}],["$","p",null,{"children":"سابقه تاریخی پشتیبانی فناوری اطلاعات."}]]}],["$","article","resume-damavand-qazvin-sales-manager",{"className":"CareerPage-module__PHuRtq__archiveCard","children":[["$","span",null,{"children":"۱۳۹۵ – ۱۳۹۹"}],["$","h3",null,{"children":"شرکت تهویه دماوند"}],["$","strong",null,{"children":"مدیر فروش استان قزوین"}],["$","p",null,{"children":"رکورد متعارض تاریخی که همان‌طور که در رزومه مهر ۱۴۰۲ ثبت شده، جدا از رکورد LinkedIn نگهداری می‌شود."}]]}],["$","article","resume-karvan-andishe-ebara",{"className":"CareerPage-module__PHuRtq__archiveCard","children":[["$","span",null,{"children":"۱۳۹۳ – ۱۳۹۷"}],["$","h3",null,{"children":"شرکت کارواندیشه – EBARA"}],["$","strong",null,{"children":"مدیر فروش استان قزوین"}],["$","p",null,{"children":"سابقه تاریخی مدیریت فروش استانی."}]]}],["$","article","resume-imen-rayan-net-tadbir",{"className":"CareerPage-module__PHuRtq__archiveCard","children":[["$","span",null,{"children":"۱۳۹۱ – ۱۳۹۶"}],["$","h3",null,{"children":"شرکت ایمن رایان نت تدبیر"}],["$","strong",null,{"children":"مهندس پشتیبانی فناوری اطلاعات"}],["$","p",null,{"children":"سابقه تاریخی پشتیبانی فناوری اطلاعات."}]]}],["$","article","resume-qazvin-electricity",{"className":"CareerPage-module__PHuRtq__archiveCard","children":[["$","span",null,{"children":"۱۳۹۰ – ۱۳۹۱"}],["$","h3",null,{"children":"شرکت توزیع نیروی برق استان قزوین"}],["$","strong",null,{"children":"مهندس پشتیبانی فناوری اطلاعات"}],["$","p",null,{"children":"این عنوان/تاریخ همان‌طور که در رزومه ۱۴۰۲ ثبت شده حفظ شده و با رکورد LinkedIn ادغام نشده است."}]]}],"$L65","$L66","$L67","$L68"]}]]}]
+34:["$","section",null,{"className":"wrap CareerPage-module__PHuRtq__section","children":["$","div",null,{"className":"CareerPage-module__PHuRtq__twoColumn","children":[["$","div",null,{"children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__sectionHead","children":[["$","span",null,{"children":"نمایندگی‌ها"}],["$","h2",null,{"children":"سابقه فروش و نمایندگی برندها"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__representationList","children":[["$","div","تکین الکترونیک آرکا-1402 – current at the time of the resume",{"children":[["$","strong",null,{"children":"تکین الکترونیک آرکا"}],["$","span",null,{"children":"۱۴۰۲ – زمان ثبت رزومه"}]]}],["$","div","طرح و پردازش غدیر-1402 – current at the time of the resume",{"children":[["$","strong",null,{"children":"طرح و پردازش غدیر"}],["$","span",null,{"children":"۱۴۰۲ – زمان ثبت رزومه"}]]}],["$","div","امن پرداز-1392 – 1394",{"children":[["$","strong",null,{"children":"امن پرداز"}],["$","span",null,{"children":"۱۳۹۲ – ۱۳۹۴"}]]}],["$","div","شبکه گستر-1392 – 1394",{"children":[["$","strong",null,{"children":"شبکه گستر"}],["$","span",null,{"children":"۱۳۹۲ – ۱۳۹۴"}]]}],["$","div","LG / مادیران-1376 – 1381",{"children":[["$","strong",null,{"children":"LG / مادیران"}],["$","span",null,{"children":"۱۳۷۶ – ۱۳۸۱"}]]}],["$","div","Samsung / سام‌سرویس-1376 – 1381",{"children":[["$","strong",null,{"children":"Samsung / سام‌سرویس"}],["$","span",null,{"children":"۱۳۷۶ – ۱۳۸۱"}]]}],["$","div","HP-1378 – 1382",{"children":[["$","strong",null,{"children":"HP"}],["$","span",null,{"children":"۱۳۷۸ – ۱۳۸۲"}]]}],["$","div","Genius / A4Tech-1378 – 1382",{"children":[["$","strong",null,{"children":"Genius / A4Tech"}],["$","span",null,{"children":"۱۳۷۸ – ۱۳۸۲"}]]}],["$","div","Creative-1378 – 1382",{"children":[["$","strong",null,{"children":"Creative"}],["$","span",null,{"children":"۱۳۷۸ – ۱۳۸۲"}]]}],["$","div","Transcend-1382 – 1385",{"children":[["$","strong",null,{"children":"Transcend"}],["$","span",null,{"children":"۱۳۸۲ – ۱۳۸۵"}]]}],["$","div","ASUS-1380 – 1385",{"children":[["$","strong",null,{"children":"ASUS"}],["$","span",null,{"children":"۱۳۸۰ – ۱۳۸۵"}]]}],["$","div","GIGABYTE-1381 – 1384",{"children":[["$","strong",null,{"children":"GIGABYTE"}],["$","span",null,{"children":"۱۳۸۱ – ۱۳۸۴"}]]}],["$","div","Maxtor-1378 – 1385",{"children":[["$","strong",null,{"children":"Maxtor"}],["$","span",null,{"children":"۱۳۷۸ – ۱۳۸۵"}]]}]]}]]}],["$","div",null,{"children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__sectionHead","children":[["$","span",null,{"children":"نقاط عطف"}],["$","h2",null,{"children":"فعالیت‌های تاریخی تکمیلی"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__stack","children":[["$","article","Participated in four Qazvin Elecomp exhibitions",{"className":"CareerPage-module__PHuRtq__compactCard","children":[["$","h3",null,{"children":"چهار دوره حضور در نمایشگاه الکامپ استان قزوین"}],["$","p",null,{"children":"طبق رزومه مهر ۱۴۰۲، همراه با دریافت لوح تقدیر غرفه برتر."}]]}],["$","article","Launched Cactus and Black gaming / online game-server initiatives",{"className":"CareerPage-module__PHuRtq__compactCard","children":[["$","h3",null,{"children":"راه‌اندازی گیمنت و گیم‌سرورهای آنلاین کاکتوس و بلک"}],["$","p",null,{"children":"ثبت‌شده برای سال‌های ۱۳۸۲ تا ۱۳۸۴ در رزومه مهر ۱۴۰۲."}]]}],["$","article","Private Windows and Office installation classes in Qazvin",{"className":"CareerPage-module__PHuRtq__compactCard","children":[["$","h3",null,{"children":"برگزاری کلاس‌های خصوصی نصب Windows و Office در قزوین"}],["$","p",null,{"children":"در رزومه مهر ۱۴۰۲ به‌عنوان یکی از سوابق اولیه آموزشی ثبت شده است."}]]}],["$","article","Computer-industry guild participation",{"className":"CareerPage-module__PHuRtq__compactCard","children":[["$","h3",null,{"children":"عضویت و نقش‌های صنفی در حوزه رایانه"}],["$","p",null,{"children":"عضویت اتحادیه صنف رایانه و نقش‌های نمایندگی/بازرسی در سازمان نظام صنفی رایانه‌ای."}]]}]]}]]}]]}]}]
+69:T9115,<p>من علاقه‌مند به تکنولوژی و فروش هستم. از سال 1370 با کامپیوتر کار می‌کنم و با DOS شروع به کار کردم. پس از گذراندن دوره‌های کامپیوتر و علاقه نشان دادن، پدرم یک کامپیوتر IBM برایم خرید. در دوران دبیرستان عاشق ریاضیات شدم و تصمیم گرفتم در این رشته ادامه تحصیل دهم. از سال دوم دبیرستان هدفم قبولی در رشته کامپیوتر دانشگاه بود و بلافاصله پس از اتمام دبیرستان در کنکور شرکت کرده و در رشته مهندسی سخت‌افزار کامپیوتر پذیرفته شدم. با توجه به تجربیات کاری در حوزه IT، برای بهبود دانش فنی و علمی خود، در آزمون ورودی کارشناسی ارشد معماری سیستم‌های کامپیوتری شرکت کردم و در سال اول پذیرفته شدم.</p>
+
+<p>در طول این سال‌ها به عنوان مهندس پشتیبانی IT در دفاتر و شرکت‌های مختلفی کار کردم، از جمله نصب سیستم‌عامل، سخت‌افزار، نرم‌افزار، عیب‌یابی شبکه، مدیریت Active Directory و نرم‌افزارهای تیکتینگ مانند Service Desk Plus. تسلط کامل به محصولات آفیس دارم. علاقه زیادی به فروش محصولات سخت‌افزاری و نرم‌افزاری داشتم و در چندین مرحله از کارم به عنوان کارشناس فروش فعالیت کردم.</p>
+
+<p>از سال 2018 با درک اینکه آینده کامپیوتر در برنامه‌نویسی است، تصمیم به شروع برنامه‌نویسی گرفتم. پس از تحقیقات زیاد، پایتون را انتخاب کردم. تقریباً در یک سال، دوره پایتون را به صورت خودآموز گذراندم و چندین پروژه کوچک مانند ماشین حساب و حدس کلمات را با پایتون نوشتم. سپس متوجه شدم که برای ادامه مسیر در برنامه‌نویسی به یک نقشه راه نیاز دارم. تصمیم گرفتم حوزه تحلیل داده را انتخاب کنم.</p>
+
+<p>از آنجایی که اکسل را می‌دانستم و به صورت مقدماتی با SQL در سازمان‌های مختلف کار کرده بودم، تصمیم گرفتم SQL خود را بهبود بخشم و برنامه‌نویسی زبان R و کتابخانه‌های پایتون مورد نیاز هر تحلیلگر داده مانند Numpy، BeautifulSoup، Pandas، SciPy، Matplotlib، scikit-learn و Seaborn را یاد بگیرم. جبر خطی را آموختم و در حدود 9 ماه تلاش و تمرین مستمر موفق شدم که نتایج آن در GitHub من موجود است. در نهایت، با انجام پروژه‌های مختلف در پلتفرم‌های Kaggle، Google Collab و Jupyter Notebook توانستم مسیر خود را پیدا کنم. همچنین، اصول Power BI و Tableau را نیز یاد گرفتم تا بتوانم گزارش‌های کامل با بصری‌سازی داده‌ها را با این نرم‌افزارها تهیه کنم.</p>
+
+<h3><strong>مهارت‌های برتر (Top Skills)</strong></h3>
+
+<ul>
+<li>مدیریت فروش (Sales Management)</li>
+<li>فروش و بازاریابی (Sales &amp; Marketing)</li>
+<li>شبکه‌سازی (Networking)</li>
+
+<li>مذاکره (Negotiation)</li>
+
+<li>اکسل (Excel)</li>
+
+<li>SQL</li>
+
+<li>پایتون (Python)</li>
+
+<li>R</li>
+
+<li>Power BI</li>
+
+<li>Tableau</li>
+</ul>
+
+<h3><strong>زبان‌ها (Languages)</strong></h3>
+
+<ul>
+<li>انگلیسی (Full Professional)</li>
+
+<li>فارسی (Native or Bilingual)</li>
+
+<li>آلمانی (Elementary)</li>
+</ul>
+
+<h3><strong>گواهینامه‌ها (Certifications)</strong></h3>
+
+<ul>
+<li>آماده‌سازی داده‌ها برای کاوش (Prepare Data for Exploration)</li>
+
+<li>پرسیدن سؤالات برای تصمیم‌گیری مبتنی بر داده (Ask Questions to Make Data-Driven Decisions)</li>
+
+<li>به اشتراک‌گذاری داده‌ها از طریق هنر بصری‌سازی (Share Data Through the Art of Visualization)</li>
+
+<li>اصول بازاریابی دیجیتال (The Fundamentals of Digital Marketing)</li>
+</ul>
+
+<h3> </h3>
+<h3><strong>تجربیات کاری (Experience)<br><br></strong></h3>
+<h4><strong>Founder &amp; CEO</strong></h4>
+<h3><strong></strong></h3>
+<h5><a href="https://primesys.ir/" target="_blank">PrimeSYS | پرایم سیستم</a></h5>
+<h3><strong></strong></h3>
+<p>اردیبهشت 1404 &#8211; تا کنون<br>استان قزوین، ایران</p>
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>تعیین چشم‌انداز، مسیر و استراتژی کلان</li>
+
+<li>ساخت، هدایت و مدیریت تیم‌های کلیدی</li>
+<li>نظارت بر عملکرد و تأمین رشد پایدار کسب‌وکار</li>
+</ul>
+</li>
+</ul>
+<h3><strong> </strong></h3>
+
+<h4><strong>Business Consultant</strong></h4>
+
+<h5><a href="https://datamoon.ir/" target="_blank"><strong>هوش داده مهتاب | دیتامون</strong></a></h5>
+
+<p>تیر 1403 &#8211; تا کنون (1 سال و 5 ماه)</p>
+
+<p>استان قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>انجام تحلیل عمیق بازار برای کشف روندها و فرصت‌ها در ITS.</li>
+
+<li>توسعه و اجرای استراتژی‌های بازاریابی هدفمند برای جذب ذینفعان ITS.</li>
+
+<li>بهبود فرآیندها و مواد فروش ITS برای افزایش تبدیل سرنخ و درآمد.</li>
+</ul>
+</li>
+</ul>
+
+<h4> </h4>
+<h4><strong>Business Consultant</strong></h4>
+
+<h5><a href="https://bonasia.net" target="_blank">کشت بنآسیا | BonAsia</a></h5>
+
+<p>مهر 1403 &#8211; اردیبهشت 1404</p>
+
+<p>استان قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>مهارت‌های مذاکره تخصصی با درک قوی از بازار نهاده‌های کشاورزی و شرکت‌های چندملیتی درگیر در تولید و عرضه آن‌ها.</li>
+
+<li>آشنایی با سیستم عامل داخلی و زنجیره تامین تامین‌کنندگان اصلی چندملیتی مانند Agri-Tech، Syngenta، Bayer، BASF، Perinova.</li>
+
+<li>آشنایی کامل با طیف وسیعی از نهاده‌های کشاورزی: کودها، سموم و بذرها.</li>
+
+<li>توانایی ارزیابی استراتژی‌های کسب‌وکار، پیش‌بینی رشد و ارائه ارزش.</li>
+
+<li>تجربه کاری در سطح اجرایی در بازار نهاده‌های کشاورزی.</li>
+</ul>
+</li>
+</ul>
+
+<h4> </h4>
+<h4><strong>بنیانگذار</strong></h4>
+
+<h5><a href="https://www.linkedin.com/company/lernzi" target="_blank"><strong>لرنزی | LernZI</strong></a></h5>
+
+<p>اردیبهشت 1401 &#8211; اردیبهشت 1404</p>
+
+<p>تهران، استان تهران، ایران</p>
+
+<ul>
+<li><strong>توضیحات:</strong> پس از حدود یک سال تحقیق در مورد ویژگی‌های نسل Z (شامل علایق، انگیزه‌ها، سبک یادگیری و چالش‌های منحصر به فرد این نسل)، و همچنین بر اساس جمع‌آوری داده‌ها و مصاحبه با افراد این نسل (12 تا 27 سال)، محصول &#8220;lernZI&#8221; را که یک محصول آموزشی مبتنی بر میکرولرنینگ از طریق گیمیفیکیشن و با تکیه بر نسل Z است، در حال توسعه و تکمیل هستیم.</li>
+
+<li>lernZi، اولین پلتفرم آموزشی نسل Z (Gen Z) با هوش مصنوعی در ایران.</li>
+
+<li>lernZi، میکرولرنینگ گیمیفیکیشن برای نسل Z است.</li>
+</ul>
+
+<h4> </h4>
+<h4><strong>Sales Marketing Manager</strong></h4>
+
+<h5><a href="https://karjoo.plus" target="_blank">کارجوپلاس | KarjooPlus</a></h5>
+
+<p>خرداد 1403 &#8211; خرداد 1404 </p>
+
+<p>استان قزوین، ایران</p>
+
+<h4> </h4>
+<h4><strong>Sales Marketing Manager</strong></h4>
+
+<h5><a href="https://evanab.com" target="_blank">اندیشه نوین آب اوان | EvanAB</a></h5>
+
+<p>تیر 1402 &#8211; مرداد 1403</p>
+
+<p>استان قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>تمرکز بر افزایش فروش، بهبود نرخ تبدیل و تقویت وفاداری به برند.</li>
+
+<li>تحقیقات بازار همسو با استراتژی افزایش فروش.</li>
+
+<li>تشکیل تیم قوی برای بهبود عملکرد و پیشی گرفتن از رقبا.</li>
+
+<li>تفکر استراتژیک و حل مسئله.</li>
+
+<li>آشنایی با اصول و فنون مذاکره.</li>
+
+<li>افزایش کارایی و بهره‌وری، بهبود روحیه و انگیزه همکاران و ایجاد محیطی منظم (5S).</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>100% افزایش فروش در پایان ماه چهارم.</li>
+
+<li>40% افزایش نرخ تبدیل مشتری با استفاده از استقرار CRM.</li>
+
+<li>35% افزایش فروش به مشتریان قدیمی از طریق ارتباط موثر و قوی.</li>
+
+<li>30% کاهش هزینه‌های بازاریابی و فروش از طریق شبکه‌سازی در لینکدین و اینستاگرام.</li>
+
+<li>25% افزایش سرنخ‌های جدید با برگزاری جلسات هفتگی مستمر با تیم فروش و بازاریابی.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>Sales Marketing Manager</strong></h4>
+
+<h5><strong>ایمن پلاس</strong></h5>
+
+<p>اسفند 1401 &#8211; فروردین 1403</p>
+
+<p>استان تهران، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>تحلیل و درک بینش‌های بازار.</li>
+
+<li>یافتن بهترین راه حل بر اساس نیاز مشتری.</li>
+
+<li>حفظ و تقویت روابط با مشتریان فعلی.</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>28% افزایش ارتباط با مشتریان با استفاده از تحلیل داده‌های فروش.</li>
+
+<li>35% افزایش فروش با اجرای طرح فروش در مقایسه با سال 2022.</li>
+
+<li>45% افزایش رضایت مشتری با تحلیل داده‌های پرسونای آن‌ها.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>Sales Data Analyst</strong></h4>
+
+<h5><strong>ایمن پلاس</strong></h5>
+
+<p>دی 1401 &#8211; شهریور 1402</p>
+
+<p>استان تهران، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>استفاده از ابزارهای خودکار برای استخراج داده‌های فروش.</li>
+
+<li>استفاده از ابزارهای آماری برای تحلیل داده‌های فروش جهت پیش‌بینی.</li>
+
+<li>تهیه گزارش‌های تحلیلی برای درک تحلیل داده‌های فروش.</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>25% افزایش فروش با تحلیل موثر تعاملات مشتریان توسط CRM.</li>
+
+<li>90% دستیابی به نرخ تکمیل سفارش با کاهش نرخ رد سفارش.</li>
+
+<li>20% افزایش مشتریان جدید از طریق تماس‌های B2B با مشتریان بالقوه.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>Sales Marketing Manager</strong></h4>
+
+<h5>شهر فناوری</h5>
+
+<p>اسفند 1400 &#8211; فروردین 1402</p>
+
+<p>استان قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>درک اهداف شرکت و انجام تحقیقات بازار.</li>
+
+<li>ایجاد و اجرای استراتژی‌های بازاریابی.</li>
+
+<li>تحلیل عملکرد بازاریابی و گزارش آن به مدیریت.</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>36% افزایش رضایت فروش با استقرار CRM.</li>
+
+<li>43% افزایش فروش از طریق ارتباط بیشتر با مشتریان قدیمی.</li>
+
+<li>25% افزایش نرخ تبدیل سرنخ به مشتری جدید.</li>
+
+<li>27% افزایش سرنخ‌های جدید از طریق ایمیل و بازاریابی پیامکی.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>Sales Marketing Manager</strong></h4>
+
+<h5>آشنا حساب</h5>
+
+<p>دی 1399 &#8211; بهمن 1400</p>
+
+<p>استان قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>رهبری و توسعه تیم.</li>
+
+<li>مدیریت روابط با مشتری.</li>
+
+<li>مذاکره و بستن قراردادها.</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>80% دستیابی به اهداف فروش با تحلیل داده‌های فروش.</li>
+
+<li>20% افزایش فروش با پیگیری مشتریان قبلی.</li>
+
+<li>30% افزایش فروش با استفاده از مذاکرات حضوری.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>Sales Marketing Manager</strong></h4>
+
+<h5>یگانه ارتباطات پیشرو | میزخدمت</h5>
+
+<p>آبان 1398 &#8211; آذر 1399</p>
+
+<p>استان قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>جمع‌آوری و تحلیل داده‌های فروش.</li>
+
+<li>استفاده از نمودارها برای بصری‌سازی داده‌های فروش.</li>
+
+<li>استفاده از KPIها برای اندازه‌گیری اثربخشی تصمیمات کسب‌وکار.</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>100% دستیابی به KPA در 6 ماه.</li>
+
+<li>45% افزایش فروش با شبکه‌سازی از طریق لینکدین.</li>
+
+<li>35% افزایش فروش با برگزاری وبینارهای تخصصی.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>Sales Engineer</strong></h4>
+
+<h5>یگانه ارتباطات پیشرو | میزخدمت</h5>
+
+<p>شهریور 1398 &#8211; آبان 1398</p>
+
+<p>قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>ارائه کمک فنی پیش‌فروش.</li>
+
+<li>رسیدن به اهداف فروش منظم.</li>
+
+<li>ارائه خدمات پشتیبانی پس از فروش.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>IT Support Engineer</strong></h4>
+
+<h5>یگانه ارتباطات پیشرو | میزخدمت</h5>
+
+<p>تیر 1398 &#8211; شهریور 1398</p>
+
+<p>قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>پشتیبانی Help Desk IT با مدیریت دارایی (Service Desk Plus).</li>
+
+<li>نصب و مدیریت پایگاه داده: Microsoft SQL Server، PostgreSQL.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>Sales Marketing Manager</strong></h4>
+
+<h5><strong>نیک‌استارتر</strong></h5>
+
+<p>اسفند 1395 &#8211; مرداد 1398</p>
+
+<p>تهران، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>شناسایی فرصت‌های کسب‌وکار جدید.</li>
+
+<li>عیب‌یابی و حل مسائل فنی.</li>
+
+<li>تولید سرنخ.</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>30% افزایش فروش در یک سال با استفاده از شبکه‌سازی.</li>
+
+<li>25% صرفه‌جویی در بودجه IT با پیاده‌سازی هاستینگ ابری با استفاده از دارایی‌های IT فعلی.</li>
+
+<li>40% افزایش تنوع محصول با تحقیقات بازار.</li>
+</ul>
+</li>
+</ul>
+
+<h4> </h4>
+<h4><strong>بنیانگذار و مدیرعامل</strong></h4>
+
+<h5><strong>ایمن رایان نت تدبیر</strong></h5>
+
+<p>بهمن 1389 &#8211; فروردین 1396</p>
+
+<p>قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>وظیفه برنامه‌ریزی، سازماندهی، رهبری، هماهنگی و کنترل تیم و همکاران.</li>
+
+<li>نقش رهبر و منبع اطلاعات، تصمیم‌گیرنده نهایی و روابط بین اعضای گروه.</li>
+
+<li>عملیات آگاهانه و مستمر برای موفقیت سازمان.</li>
+
+<li>تخمین هزینه و مراقبت و نگهداری سرمایه شرکت.</li>
+
+<li>داشتن تفکر سیستمی.</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>30% افزایش مشارکت کارکنان در تعیین اهداف شرکت.</li>
+
+<li>25% افزایش توانمندسازی و انگیزه همکاران.</li>
+
+<li>20% افزایش توانایی عالی در برقراری ارتباط.</li>
+
+<li>15% افزایش پاداش به کارکنان.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>IT Support Engineer</strong></h4>
+
+<h5><strong>شرکت توزیع نیروی برق قزوین</strong></h5>
+
+<p>مرداد 1388 &#8211; فروردین 1390</p>
+
+<p>قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>مونتاژ و دمونتاژ کامپیوترها.</li>
+
+<li>پیگیری و حل درخواست‌های کاربران از طریق سیستم تیکتینگ.</li>
+
+<li>نصب، نگهداری و پشتیبانی قطعات IT.</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>به طور متوسط 30% از مسائل IT روزانه با نصب نرم‌افزار Help Desk حل شد.</li>
+
+<li>20% کاهش مصرف پهنای باند اینترنت با راه‌اندازی Microsoft WSUS.</li>
+
+<li>استفاده از سرور وب‌میل منجر به کاهش 30% مصرف کاغذ برای فرآیندهای داخلی شد.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>Regional Sales Manager</strong></h4>
+
+<h5><strong>تهویه دماوند</strong></h5>
+
+<p>مهر 1384 &#8211; تیر 1388</p>
+
+<p>استان تهران، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>توسعه و اجرای استراتژی‌های بازاریابی منطقه‌ای.</li>
+
+<li>شرکت در نمایشگاه‌های تجاری و رویدادهای صنعتی.</li>
+
+<li>تحقیق در مورد رقبا و توسعه استراتژی‌های رقابتی.</li>
+
+<li>ارائه آموزش مشتری در مورد محصولات و خدمات شرکت.</li>
+
+<li>تهیه گزارش‌های فروش و بازاریابی.</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>12% افزایش در سود ناخالص منطقه که منجر به 20% افزایش سود شد.</li>
+
+<li>25% افزایش در تیم فروش و نرخ نگهداری 10% بالاتر از میانگین صنعت.</li>
+
+<li>افزایش آگاهی از برند در منطقه از طریق افزایش 20% سرنخ‌های جدید، 30% ترافیک وب‌سایت و 50% سهم برند در رسانه‌های اجتماعی.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>IT Support Technician</strong></h4>
+
+<h5><strong>مرکز کامپیوتر امیر</strong></h5>
+
+<p>اردیبهشت 1377 &#8211; مهر 1384</p>
+
+<p>قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>خرید، نصب و پشتیبانی تجهیزات IT.</li>
+
+<li>پشتیبانی IT برای کاربران خانگی.</li>
+
+<li>شناسایی و رفع مشکلات پیکربندی و اتصال کامپیوتر.</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>تسهیل در جایگزینی 40% کامپیوترهای قدیمی، 30% لپ‌تاپ‌ها و 20% چاپگرها در دفتر مرکزی.</li>
+
+<li>ارتقاء بیش از 60% سیستم عامل کامپیوترها از ویندوز XP به ویندوز ویستا.</li>
+
+<li>100% حفاظت از بودجه با استراتژی &#8220;بازیابی فاجعه&#8221; بدون هزینه با جمع‌آوری انبوه تمام تجهیزات استفاده نشده.</li>
+</ul>
+</li>
+</ul>
+
+<h3><strong>تحصیلات (Education)</strong></h3>
+
+<p><strong>دانشگاه آزاد اسلامی قزوین</strong></p>
+
+<p>کارشناسی ارشد، معماری سیستم‌های کامپیوتری</p>
+
+<p><strong>دانشگاه آزاد اسلامی قزوین</strong></p>
+
+<p>کارشناسی، مهندسی سخت‌افزار کامپیوتر</p>
+ 
+ 
+ 
+ 
+ </strong></h3>
+<p>اردیبهشت 1404 &#8211; تا کنون<br>استان قزوین، ایران</p>
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>تعیین چشم‌انداز، مسیر و استراتژی کلان</li>
+
+<li>ساخت، هدایت و مدیریت تیم‌های کلیدی</li>
+<li>نظارت بر عملکرد و تأمین رشد پایدار کسب‌وکار</li>
+</ul>
+</li>
+</ul>
+<h3><strong> </strong></h3>
+
+<h4><strong>Business Consultant</strong></h4>
+
+<h5><a href="https://datamoon.ir/" target="_blank"><strong>هوش داده مهتاب | دیتامون</strong></a></h5>
+
+<p>تیر 1403 &#8211; تا کنون (1 سال و 5 ماه)</p>
+
+<p>استان قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>انجام تحلیل عمیق بازار برای کشف روندها و فرصت‌ها در ITS.</li>
+
+<li>توسعه و اجرای استراتژی‌های بازاریابی هدفمند برای جذب ذینفعان ITS.</li>
+
+<li>بهبود فرآیندها و مواد فروش ITS برای افزایش تبدیل سرنخ و درآمد.</li>
+</ul>
+</li>
+</ul>
+
+<h4> </h4>
+<h4><strong>Business Consultant</strong></h4>
+
+<h5><a href="https://bonasia.net" target="_blank">کشت بنآسیا | BonAsia</a></h5>
+
+<p>مهر 1403 &#8211; اردیبهشت 1404</p>
+
+<p>استان قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>مهارت‌های مذاکره تخصصی با درک قوی از بازار نهاده‌های کشاورزی و شرکت‌های چندملیتی درگیر در تولید و عرضه آن‌ها.</li>
+
+<li>آشنایی با سیستم عامل داخلی و زنجیره تامین تامین‌کنندگان اصلی چندملیتی مانند Agri-Tech، Syngenta، Bayer، BASF، Perinova.</li>
+
+<li>آشنایی کامل با طیف وسیعی از نهاده‌های کشاورزی: کودها، سموم و بذرها.</li>
+
+<li>توانایی ارزیابی استراتژی‌های کسب‌وکار، پیش‌بینی رشد و ارائه ارزش.</li>
+
+<li>تجربه کاری در سطح اجرایی در بازار نهاده‌های کشاورزی.</li>
+</ul>
+</li>
+</ul>
+
+<h4> </h4>
+<h4><strong>بنیانگذار</strong></h4>
+
+<h5><a href="https://www.linkedin.com/company/lernzi" target="_blank"><strong>لرنزی | LernZI</strong></a></h5>
+
+<p>اردیبهشت 1401 &#8211; اردیبهشت 1404</p>
+
+<p>تهران، استان تهران، ایران</p>
+
+<ul>
+<li><strong>توضیحات:</strong> پس از حدود یک سال تحقیق در مورد ویژگی‌های نسل Z (شامل علایق، انگیزه‌ها، سبک یادگیری و چالش‌های منحصر به فرد این نسل)، و همچنین بر اساس جمع‌آوری داده‌ها و مصاحبه با افراد این نسل (12 تا 27 سال)، محصول &#8220;lernZI&#8221; را که یک محصول آموزشی مبتنی بر میکرولرنینگ از طریق گیمیفیکیشن و با تکیه بر نسل Z است، در حال توسعه و تکمیل هستیم.</li>
+
+<li>lernZi، اولین پلتفرم آموزشی نسل Z (Gen Z) با هوش مصنوعی در ایران.</li>
+
+<li>lernZi، میکرولرنینگ گیمیفیکیشن برای نسل Z است.</li>
+</ul>
+
+<h4> </h4>
+<h4><strong>Sales Marketing Manager</strong></h4>
+
+<h5><a href="https://karjoo.plus" target="_blank">کارجوپلاس | KarjooPlus</a></h5>
+
+<p>خرداد 1403 &#8211; خرداد 1404 </p>
+
+<p>استان قزوین، ایران</p>
+
+<h4> </h4>
+<h4><strong>Sales Marketing Manager</strong></h4>
+
+<h5><a href="https://evanab.com" target="_blank">اندیشه نوین آب اوان | EvanAB</a></h5>
+
+<p>تیر 1402 &#8211; مرداد 1403</p>
+
+<p>استان قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>تمرکز بر افزایش فروش، بهبود نرخ تبدیل و تقویت وفاداری به برند.</li>
+
+<li>تحقیقات بازار همسو با استراتژی افزایش فروش.</li>
+
+<li>تشکیل تیم قوی برای بهبود عملکرد و پیشی گرفتن از رقبا.</li>
+
+<li>تفکر استراتژیک و حل مسئله.</li>
+
+<li>آشنایی با اصول و فنون مذاکره.</li>
+
+<li>افزایش کارایی و بهره‌وری، بهبود روحیه و انگیزه همکاران و ایجاد محیطی منظم (5S).</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>100% افزایش فروش در پایان ماه چهارم.</li>
+
+<li>40% افزایش نرخ تبدیل مشتری با استفاده از استقرار CRM.</li>
+
+<li>35% افزایش فروش به مشتریان قدیمی از طریق ارتباط موثر و قوی.</li>
+
+<li>30% کاهش هزینه‌های بازاریابی و فروش از طریق شبکه‌سازی در لینکدین و اینستاگرام.</li>
+
+<li>25% افزایش سرنخ‌های جدید با برگزاری جلسات هفتگی مستمر با تیم فروش و بازاریابی.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>Sales Marketing Manager</strong></h4>
+
+<h5><strong>ایمن پلاس</strong></h5>
+
+<p>اسفند 1401 &#8211; فروردین 1403</p>
+
+<p>استان تهران، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>تحلیل و درک بینش‌های بازار.</li>
+
+<li>یافتن بهترین راه حل بر اساس نیاز مشتری.</li>
+
+<li>حفظ و تقویت روابط با مشتریان فعلی.</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>28% افزایش ارتباط با مشتریان با استفاده از تحلیل داده‌های فروش.</li>
+
+<li>35% افزایش فروش با اجرای طرح فروش در مقایسه با سال 2022.</li>
+
+<li>45% افزایش رضایت مشتری با تحلیل داده‌های پرسونای آن‌ها.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>Sales Data Analyst</strong></h4>
+
+<h5><strong>ایمن پلاس</strong></h5>
+
+<p>دی 1401 &#8211; شهریور 1402</p>
+
+<p>استان تهران، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>استفاده از ابزارهای خودکار برای استخراج داده‌های فروش.</li>
+
+<li>استفاده از ابزارهای آماری برای تحلیل داده‌های فروش جهت پیش‌بینی.</li>
+
+<li>تهیه گزارش‌های تحلیلی برای درک تحلیل داده‌های فروش.</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>25% افزایش فروش با تحلیل موثر تعاملات مشتریان توسط CRM.</li>
+
+<li>90% دستیابی به نرخ تکمیل سفارش با کاهش نرخ رد سفارش.</li>
+
+<li>20% افزایش مشتریان جدید از طریق تماس‌های B2B با مشتریان بالقوه.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>Sales Marketing Manager</strong></h4>
+
+<h5>شهر فناوری</h5>
+
+<p>اسفند 1400 &#8211; فروردین 1402</p>
+
+<p>استان قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>درک اهداف شرکت و انجام تحقیقات بازار.</li>
+
+<li>ایجاد و اجرای استراتژی‌های بازاریابی.</li>
+
+<li>تحلیل عملکرد بازاریابی و گزارش آن به مدیریت.</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>36% افزایش رضایت فروش با استقرار CRM.</li>
+
+<li>43% افزایش فروش از طریق ارتباط بیشتر با مشتریان قدیمی.</li>
+
+<li>25% افزایش نرخ تبدیل سرنخ به مشتری جدید.</li>
+
+<li>27% افزایش سرنخ‌های جدید از طریق ایمیل و بازاریابی پیامکی.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>Sales Marketing Manager</strong></h4>
+
+<h5>آشنا حساب</h5>
+
+<p>دی 1399 &#8211; بهمن 1400</p>
+
+<p>استان قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>رهبری و توسعه تیم.</li>
+
+<li>مدیریت روابط با مشتری.</li>
+
+<li>مذاکره و بستن قراردادها.</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>80% دستیابی به اهداف فروش با تحلیل داده‌های فروش.</li>
+
+<li>20% افزایش فروش با پیگیری مشتریان قبلی.</li>
+
+<li>30% افزایش فروش با استفاده از مذاکرات حضوری.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>Sales Marketing Manager</strong></h4>
+
+<h5>یگانه ارتباطات پیشرو | میزخدمت</h5>
+
+<p>آبان 1398 &#8211; آذر 1399</p>
+
+<p>استان قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>جمع‌آوری و تحلیل داده‌های فروش.</li>
+
+<li>استفاده از نمودارها برای بصری‌سازی داده‌های فروش.</li>
+
+<li>استفاده از KPIها برای اندازه‌گیری اثربخشی تصمیمات کسب‌وکار.</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>100% دستیابی به KPA در 6 ماه.</li>
+
+<li>45% افزایش فروش با شبکه‌سازی از طریق لینکدین.</li>
+
+<li>35% افزایش فروش با برگزاری وبینارهای تخصصی.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>Sales Engineer</strong></h4>
+
+<h5>یگانه ارتباطات پیشرو | میزخدمت</h5>
+
+<p>شهریور 1398 &#8211; آبان 1398</p>
+
+<p>قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>ارائه کمک فنی پیش‌فروش.</li>
+
+<li>رسیدن به اهداف فروش منظم.</li>
+
+<li>ارائه خدمات پشتیبانی پس از فروش.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>IT Support Engineer</strong></h4>
+
+<h5>یگانه ارتباطات پیشرو | میزخدمت</h5>
+
+<p>تیر 1398 &#8211; شهریور 1398</p>
+
+<p>قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>پشتیبانی Help Desk IT با مدیریت دارایی (Service Desk Plus).</li>
+
+<li>نصب و مدیریت پایگاه داده: Microsoft SQL Server، PostgreSQL.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>Sales Marketing Manager</strong></h4>
+
+<h5><strong>نیک‌استارتر</strong></h5>
+
+<p>اسفند 1395 &#8211; مرداد 1398</p>
+
+<p>تهران، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>شناسایی فرصت‌های کسب‌وکار جدید.</li>
+
+<li>عیب‌یابی و حل مسائل فنی.</li>
+
+<li>تولید سرنخ.</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>30% افزایش فروش در یک سال با استفاده از شبکه‌سازی.</li>
+
+<li>25% صرفه‌جویی در بودجه IT با پیاده‌سازی هاستینگ ابری با استفاده از دارایی‌های IT فعلی.</li>
+
+<li>40% افزایش تنوع محصول با تحقیقات بازار.</li>
+</ul>
+</li>
+</ul>
+
+<h4> </h4>
+<h4><strong>بنیانگذار و مدیرعامل</strong></h4>
+
+<h5><strong>ایمن رایان نت تدبیر</strong></h5>
+
+<p>بهمن 1389 &#8211; فروردین 1396</p>
+
+<p>قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>وظیفه برنامه‌ریزی، سازماندهی، رهبری، هماهنگی و کنترل تیم و همکاران.</li>
+
+<li>نقش رهبر و منبع اطلاعات، تصمیم‌گیرنده نهایی و روابط بین اعضای گروه.</li>
+
+<li>عملیات آگاهانه و مستمر برای موفقیت سازمان.</li>
+
+<li>تخمین هزینه و مراقبت و نگهداری سرمایه شرکت.</li>
+
+<li>داشتن تفکر سیستمی.</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>30% افزایش مشارکت کارکنان در تعیین اهداف شرکت.</li>
+
+<li>25% افزایش توانمندسازی و انگیزه همکاران.</li>
+
+<li>20% افزایش توانایی عالی در برقراری ارتباط.</li>
+
+<li>15% افزایش پاداش به کارکنان.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>IT Support Engineer</strong></h4>
+
+<h5><strong>شرکت توزیع نیروی برق قزوین</strong></h5>
+
+<p>مرداد 1388 &#8211; فروردین 1390</p>
+
+<p>قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>مونتاژ و دمونتاژ کامپیوترها.</li>
+
+<li>پیگیری و حل درخواست‌های کاربران از طریق سیستم تیکتینگ.</li>
+
+<li>نصب، نگهداری و پشتیبانی قطعات IT.</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>به طور متوسط 30% از مسائل IT روزانه با نصب نرم‌افزار Help Desk حل شد.</li>
+
+<li>20% کاهش مصرف پهنای باند اینترنت با راه‌اندازی Microsoft WSUS.</li>
+
+<li>استفاده از سرور وب‌میل منجر به کاهش 30% مصرف کاغذ برای فرآیندهای داخلی شد.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>Regional Sales Manager</strong></h4>
+
+<h5><strong>تهویه دماوند</strong></h5>
+
+<p>مهر 1384 &#8211; تیر 1388</p>
+
+<p>استان تهران، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>توسعه و اجرای استراتژی‌های بازاریابی منطقه‌ای.</li>
+
+<li>شرکت در نمایشگاه‌های تجاری و رویدادهای صنعتی.</li>
+
+<li>تحقیق در مورد رقبا و توسعه استراتژی‌های رقابتی.</li>
+
+<li>ارائه آموزش مشتری در مورد محصولات و خدمات شرکت.</li>
+
+<li>تهیه گزارش‌های فروش و بازاریابی.</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>12% افزایش در سود ناخالص منطقه که منجر به 20% افزایش سود شد.</li>
+
+<li>25% افزایش در تیم فروش و نرخ نگهداری 10% بالاتر از میانگین صنعت.</li>
+
+<li>افزایش آگاهی از برند در منطقه از طریق افزایش 20% سرنخ‌های جدید، 30% ترافیک وب‌سایت و 50% سهم برند در رسانه‌های اجتماعی.</li>
+</ul>
+</li>
+</ul>
+
+<h4><strong>IT Support Technician</strong></h4>
+
+<h5><strong>مرکز کامپیوتر امیر</strong></h5>
+
+<p>اردیبهشت 1377 &#8211; مهر 1384</p>
+
+<p>قزوین، ایران</p>
+
+<ul>
+<li><strong>مسئولیت‌ها:</strong>
+<ul>
+<li>خرید، نصب و پشتیبانی تجهیزات IT.</li>
+
+<li>پشتیبانی IT برای کاربران خانگی.</li>
+
+<li>شناسایی و رفع مشکلات پیکربندی و اتصال کامپیوتر.</li>
+</ul>
+</li>
+
+<li><strong>دستاوردهای کلیدی:</strong>
+<ul>
+<li>تسهیل در جایگزینی 40% کامپیوترهای قدیمی، 30% لپ‌تاپ‌ها و 20% چاپگرها در دفتر مرکزی.</li>
+
+<li>ارتقاء بیش از 60% سیستم عامل کامپیوترها از ویندوز XP به ویندوز ویستا.</li>
+
+<li>100% حفاظت از بودجه با استراتژی &#8220;بازیابی فاجعه&#8221; بدون هزینه با جمع‌آوری انبوه تمام تجهیزات استفاده نشده.</li>
+</ul>
+</li>
+</ul>
+
+<h3><strong>تحصیلات (Education)</strong></h3>
+
+<p><strong>دانشگاه آزاد اسلامی قزوین</strong></p>
+
+<p>کارشناسی ارشد، معماری سیستم‌های کامپیوتری</p>
+
+<p><strong>دانشگاه آزاد اسلامی قزوین</strong></p>
+
+<p>کارشناسی، مهندسی سخت‌افزار کامپیوتر</p>35:["$","section",null,{"className":"wrap CareerPage-module__PHuRtq__legacySection","children":["$","details",null,{"children":[["$","summary",null,{"children":"نمایش محتوای آرشیوی رزومه از سایت قبلی"}],["$","section",null,{"className":"wrap legacy-page-section","children":[["$","div",null,{"className":"legacy-section-meta","children":[["$","span",null,{"children":"محتوای کامل سایت قبلی"}],["$","time",null,{"dateTime":"01/27/2026 13:15:39","children":"۷ بهمن ۱۴۰۴"}]]}],["$","article",null,{"className":"wp-content","dangerouslySetInnerHTML":{"__html":"$69"}}]]}]]}]}]
+36:["$","section",null,{"className":"wrap CareerPage-module__PHuRtq__cta","children":[["$","div",null,{"children":[["$","span",null,{"children":"همکاری"}],["$","h2",null,{"children":"برای ساخت محصول، سیستم فروش یا تحول دیجیتال گفت‌وگو کنیم."}]]}],["$","$L10",null,{"className":"CareerPage-module__PHuRtq__primaryAction","href":"/fa/contact","children":"تماس با من"}]]}]
+3c:["$","a","telegram",{"href":"https://t.me/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"تلگرام","aria-label":"تلگرام","children":["$","svg",null,{"role":"img","aria-label":"Telegram","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"}]}]}]
+6a:T450,M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z3d:["$","a","whatsapp",{"href":"https://wa.me/989127893644","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"واتس‌اپ","aria-label":"واتس‌اپ","children":["$","svg",null,{"role":"img","aria-label":"WhatsApp","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"$6a"}]}]}]
+3e:["$","a","github",{"href":"https://github.com/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"گیت‌هاب","aria-label":"گیت‌هاب","children":["$","svg",null,{"role":"img","aria-label":"GitHub","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"}]}]}]
+6b:T511,M18.825 23.846c-.132.09-.264.09-.396.09-.198 0-.396-.03-.663-.03-.24 0-.462.015-.705.015-.132 0-.24-.075-.396-.255-2.286-3.313-4.981-7.489-6.574-10.244l-.001 7.124c0 .327.007.653.02.982.007.226.029.454.056.687.013.11-.036.177-.134.177l-.031.003s-.867.052-2.013.052c-1.036 0-1.733-.055-1.733-.055l-.03-.003c-.083 0-.137-.068-.129-.17.028-.234.044-.469.057-.705.013-.325.02-.654.02-.98l.001-.622c.001-3.164.003-5.81-.003-9.146 0-.414-.009-.828-.022-1.241a11.14 11.14 0 0 0-.064-.866c-.012-.087.037-.164.127-.164h.031s.959-.056 2.112-.056c1.014 0 1.634.056 1.634.056l.031.003c.083 0 .136.075.129.17a13.717 13.717 0 0 0-.062.817 30.08 30.08 0 0 0-.02 1.163v4.933h.004l6.443-6.524a5.55 5.55 0 0 0 .454-.508.7.7 0 0 1 .561-.279c.216 0 .435.014.651.014.135 0 .334-.023.671-.023.312 0 .615.008.922.008.08 0 .351-.014.528-.014.085 0 .144.052.144.124 0 .068-.029.142-.086.213a17.99 17.99 0 0 1-.768.896c-.44.48-1.031 1.034-1.67 1.681l-4.625 4.661-.011.017 5.654 7.635a.928.928 0 0 1 .164.325.215.215 0 0 1-.072.178zM7.272 3.417l-.887-.866c-.247-.241-.532-.513-.744-.754l-.03-.037c-.194-.227-.16-.39-.059-.529.265-.366.911-.776 1.791-.882a.727.727 0 0 1 .084-.005c.14 0 .27.056.372.167.161.172.47.788.616 1.084a.426.426 0 0 1 .042.177c0 .123-.064.235-.173.293a.597.597 0 0 1-.292.075.447.447 0 0 1-.256-.074z3f:["$","a","kaggle",{"href":"https://www.kaggle.com/amirmotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"کگل","aria-label":"کگل","children":["$","svg",null,{"role":"img","aria-label":"Kaggle","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"$6b"}]}]}]
+40:["$","a","x",{"href":"https://x.com/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"ایکس","aria-label":"ایکس","children":["$","svg",null,{"role":"img","aria-label":"X","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"}]}]}]
+41:["$","a","bale",{"href":"https://ble.ir/amir_motefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"بله","aria-label":"بله","children":["$","svg",null,{"role":"img","aria-label":"Bale","viewBox":"0 0 24 24","width":17,"height":17,"className":"$undefined","style":"$undefined","children":[["$","rect",null,{"x":"0","y":"0","width":"24","height":"24","rx":"7","fill":"#5FBE80"}],["$","text",null,{"x":"12","y":"16.6","textAnchor":"middle","fontSize":"12.5","fontWeight":"700","fill":"#ffffff","fontFamily":"inherit","children":"ب"}]]}]}]
+42:["$","a","rubika",{"href":"https://rubika.ir/@AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"روبیکا","aria-label":"روبیکا","children":["$","svg",null,{"role":"img","aria-label":"Rubika","viewBox":"0 0 24 24","width":17,"height":17,"className":"$undefined","style":"$undefined","children":[["$","rect",null,{"x":"0","y":"0","width":"24","height":"24","rx":"7","fill":"#5B54E8"}],["$","text",null,{"x":"12","y":"16.6","textAnchor":"middle","fontSize":"12.5","fontWeight":"700","fill":"#ffffff","fontFamily":"inherit","children":"ر"}]]}]}]
+43:["$","a","soroush",{"href":"https://splus.ir/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"سروش پلاس","aria-label":"سروش پلاس","children":["$","svg",null,{"role":"img","aria-label":"Soroush Plus","viewBox":"0 0 24 24","width":17,"height":17,"className":"$undefined","style":"$undefined","children":[["$","rect",null,{"x":"0","y":"0","width":"24","height":"24","rx":"7","fill":"#F0823A"}],["$","text",null,{"x":"12","y":"16.6","textAnchor":"middle","fontSize":"12.5","fontWeight":"700","fill":"#ffffff","fontFamily":"inherit","children":"س"}]]}]}]
+44:["$","div",null,{"className":"FounderShell-module__amgdVa__footerPortfolioBadge","children":[["$","strong",null,{"children":"۱۱"}],["$","span",null,{"children":"محصول مستقل"}]]}]
+45:["$","nav",null,{"className":"FounderShell-module__amgdVa__footerNavBlock","aria-label":"دسترسی سریع","children":[["$","h3",null,{"children":"دسترسی سریع"}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerNavLinks","children":[[["$","$L10","/fa/news",{"href":"/fa/news","children":["اخبار فناوری",["$","span",null,{"children":"↗"}]]}],["$","$L10","/fa/notes",{"href":"/fa/notes","children":["یادداشت‌ها",["$","span",null,{"children":"↗"}]]}],["$","$L10","/fa/thesis",{"href":"/fa/thesis","children":["نگاه من",["$","span",null,{"children":"↗"}]]}],["$","$L10","/fa/resume",{"href":"/fa/resume","children":["مسیر حرفه‌ای",["$","span",null,{"children":"↗"}]]}],["$","$L10","/fa/about",{"href":"/fa/about","children":["درباره",["$","span",null,{"children":"↗"}]]}],["$","$L10","/fa/contact",{"href":"/fa/contact","children":["تماس با ما",["$","span",null,{"children":"↗"}]]}]],["$","$L10",null,{"href":"/fa","children":["خانه",["$","span",null,{"children":"↗"}]]}]]}]]}]
+46:["$","div",null,{"className":"FounderShell-module__amgdVa__footerProductsBlock","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__footerProductsHead","children":[["$","h3",null,{"children":"پرتفوی محصولات"}],["$","$L10",null,{"href":"/fa/products","children":["مشاهده همه محصولات",["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerProductGrid","children":[["$","$L10","restyar",{"href":"/fa/products/restyar","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"رستیار"}],["$","small",null,{"dir":"ltr","children":"RestYar"}]]}],["$","$L10","primesys",{"href":"/fa/products/primesys","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"پرایم‌سیستم"}],["$","small",null,{"dir":"ltr","children":"PrimeSYS"}]]}],["$","$L10","linkresan",{"href":"/fa/products/linkresan","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"لینک‌رسان"}],["$","small",null,{"dir":"ltr","children":"LinkResan"}]]}],["$","$L10","farsio",{"href":"/fa/products/farsio","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"فارسیو"}],["$","small",null,{"dir":"ltr","children":"Farsio"}]]}],["$","$L10","fahmio",{"href":"/fa/products/fahmio","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"فهمیو"}],["$","small",null,{"dir":"ltr","children":"Fahmio"}]]}],["$","$L10","zobdino",{"href":"/fa/products/zobdino","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"زبدینو"}],["$","small",null,{"dir":"ltr","children":"Zobdino"}]]}]]}]]}]
+47:["$","div",null,{"className":"FounderShell-module__amgdVa__footerContact","children":[["$","h3",null,{"children":"ارتباط"}],["$","a",null,{"href":"mailto:info@amirmotefaker.ir","dir":"ltr","children":"info@amirmotefaker.ir"}],["$","a",null,{"href":"tel:+989127893644","dir":"ltr","children":"۰۹۱۲۷۸۹۳۶۴۴"}],["$","span",null,{"children":"قزوین، ایران"}],["$","$L10",null,{"href":"/fa/contact","className":"FounderShell-module__amgdVa__footerContactCta","children":["تماس با ما",["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]]}],["$","$L10",null,{"href":"/fa/status","className":"FounderShell-module__amgdVa__footerStatusLink","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__statusDot","aria-hidden":"true"}],"وضعیت سایت"]}]]}]
+48:["$","div",null,{"className":"wrap FounderShell-module__amgdVa__footerBottom","children":[["$","span",null,{"children":["© ","۱۴۰۵"," ","امیر متفکر، کارآفرین و علاقه‌مند به فناوری",". ","تمام حقوق محفوظ است."]}],["$","nav",null,{"className":"FounderShell-module__amgdVa__footerLegal","aria-label":"صفحات حقوقی","children":[["$","$L10",null,{"href":"/fa/privacy","children":"حریم خصوصی"}],["$","$L10",null,{"href":"/fa/terms","children":"شرایط استفاده"}],["$","$L10",null,{"href":"/fa/cookies","children":"خط‌مشی کوکی‌ها"}],["$","$L10",null,{"href":"/fa/press","children":"برای رسانه‌ها"}],["$","a",null,{"href":"/sitemap.xml","children":"نقشه سایت"}],["$","a",null,{"href":"/feed.xml","children":"خوراک RSS"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__footerDomain","children":"AmirMotefaker.ir"}]]}]
+49:["$","strong",null,{"children":"مشاور کسب‌وکار"}]
+4a:["$","p",null,{"children":"مشاوره کسب‌وکار در بازار نهاده‌های کشاورزی و زنجیره تأمین، با تمرکز بر مذاکره، ارزیابی استراتژی و پیش‌بینی رشد."}]
+4b:["$","div",null,{"className":"CareerPage-module__PHuRtq__detailBlock","children":[["$","h4",null,{"children":"مسئولیت‌ها"}],["$","ul",null,{"children":[["$","li","Negotiate within the agricultural-input market and understand multinational suppliers.",{"children":"مذاکره در بازار نهاده‌های کشاورزی و شناخت تأمین‌کنندگان چندملیتی."}],["$","li","Evaluate business strategies and forecast growth.",{"children":"ارزیابی استراتژی‌های کسب‌وکار و پیش‌بینی رشد."}]]}]]}]
+4c:["$","article","lernzi-founder",{"className":"CareerPage-module__PHuRtq__timelineCard","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineMeta","children":[["$","span",null,{"children":"مه ۲۰۲۳ – ژوئیه ۲۰۲۵"}],["$","small",null,{"children":"تهران، ایران"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineBody","children":[["$","h3",null,{"children":"lernZI"}],["$","strong",null,{"children":"بنیان‌گذار"}],["$","p",null,{"children":"محصول آموزشی برای نسل Z بر پایه میکرو-یادگیری و گیمیفیکیشن؛ توسعه‌یافته پس از پژوهش درباره علایق، انگیزه‌ها، سبک یادگیری و چالش‌های این نسل."}],["$","div",null,{"className":"CareerPage-module__PHuRtq__detailBlock","children":[["$","h4",null,{"children":"مسئولیت‌ها"}],["$","ul",null,{"children":[["$","li","Research Gen Z behavior and design a learning experience around those findings.",{"children":"پژوهش و جمع‌آوری داده درباره نسل Z و طراحی تجربه یادگیری متناسب با آن."}]]}]]}],null]}]]}]
+4d:["$","article","ab-evan-sales-marketing-manager",{"className":"CareerPage-module__PHuRtq__timelineCard","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineMeta","children":[["$","span",null,{"children":"ژوئیه ۲۰۲۳ – اوت ۲۰۲۴"}],["$","small",null,{"children":"استان قزوین، ایران"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineBody","children":[["$","h3",null,{"children":"اندیشه نوین آب اوان | AB EVAN"}],["$","strong",null,{"children":"مدیر فروش و بازاریابی"}],["$","p",null,{"children":"تمرکز بر افزایش فروش، نرخ تبدیل، وفاداری برند، تحقیقات بازار، تیم‌سازی و بهبود بهره‌وری."}],null,["$","div",null,{"className":"CareerPage-module__PHuRtq__detailBlock","children":[["$","h4",null,{"children":"دستاوردهای ثبت‌شده"}],["$","ul",null,{"children":[["$","li","100% increase in sales by the end of the fourth month.",{"children":"افزایش ۱۰۰٪ فروش در پایان ماه چهارم."}],["$","li","40% increase in customer conversion rate using CRM deployment.",{"children":"افزایش ۴۰٪ نرخ تبدیل مشتری با استقرار CRM."}],["$","li","35% increase in sales to existing customers through stronger communication.",{"children":"افزایش ۳۵٪ فروش به مشتریان قدیمی با ارتباط مؤثر."}],["$","li","30% reduction in marketing and sales costs through networking on LinkedIn and Instagram.",{"children":"کاهش ۳۰٪ هزینه‌های فروش و بازاریابی از طریق شبکه‌سازی در LinkedIn و Instagram."}],["$","li","25% increase in new leads through ongoing weekly sales and marketing meetings.",{"children":"افزایش ۲۵٪ سرنخ‌های جدید با جلسات هفتگی تیم فروش و بازاریابی."}]]}]]}]]}]]}]
+6c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+4e:["$","article","imenplus-sales-marketing-manager-2023",{"className":"CareerPage-module__PHuRtq__timelineCard","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineMeta","children":[["$","span",null,{"children":"مارس ۲۰۲۳ – آوریل ۲۰۲۴"}],["$","small",null,{"children":"استان تهران، ایران"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineBody","children":[["$","h3",null,{"children":"ایمن پلاس | ImenPlus"}],["$","strong",null,{"children":"مدیر فروش و بازاریابی"}],["$","p",null,{"children":"تحلیل بازار، انتخاب راهکار متناسب با نیاز مشتری و تقویت روابط با مشتریان موجود."}],null,["$","div",null,{"className":"CareerPage-module__PHuRtq__detailBlock","children":[["$","h4",null,{"children":"دستاوردهای ثبت‌شده"}],["$","ul",null,{"children":[["$","li","28% increase in client communication using sales data analysis.",{"children":"افزایش ۲۸٪ ارتباط با مشتریان با استفاده از تحلیل داده‌های فروش."}],["$","li","35% increase in sales by implementing the sales plan compared with 2022.",{"children":"افزایش ۳۵٪ فروش با اجرای برنامه فروش نسبت به ۲۰۲۲."}],["$","li","45% increase in customer satisfaction using persona data analysis.",{"children":"افزایش ۴۵٪ رضایت مشتری با تحلیل داده‌های پرسونای مشتری."}]]}]]}]]}]]}]
+4f:["$","article","imenplus-sales-data-analyst",{"className":"CareerPage-module__PHuRtq__timelineCard","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineMeta","children":[["$","span",null,{"children":"ژانویه ۲۰۲۳ – سپتامبر ۲۰۲۳"}],["$","small",null,{"children":"استان تهران، ایران"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineBody","children":[["$","h3",null,{"children":"ایمن پلاس | ImenPlus"}],["$","strong",null,{"children":"تحلیلگر داده فروش"}],["$","p",null,{"children":"استخراج خودکار داده فروش، تحلیل آماری برای پیش‌بینی و تهیه گزارش‌های تحلیلی."}],null,["$","div",null,{"className":"CareerPage-module__PHuRtq__detailBlock","children":[["$","h4",null,{"children":"دستاوردهای ثبت‌شده"}],["$","ul",null,{"children":[["$","li","25% increase in sales through effective analysis of CRM customer interactions.",{"children":"افزایش ۲۵٪ فروش با تحلیل مؤثر تعاملات مشتری در CRM."}],["$","li","Achieved a 90% order fill rate while reducing the order rejection rate.",{"children":"دستیابی به ۹۰٪ نرخ تکمیل سفارش همراه با کاهش نرخ رد سفارش."}],["$","li","20% increase in new customers through B2B contacts with potential customers.",{"children":"افزایش ۲۰٪ مشتریان جدید از طریق ارتباطات B2B."}]]}]]}]]}]]}]
+50:["$","article","city-it-sales-marketing-manager",{"className":"CareerPage-module__PHuRtq__timelineCard","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineMeta","children":[["$","span",null,{"children":"مارس ۲۰۲۲ – آوریل ۲۰۲۳"}],["$","small",null,{"children":"استان قزوین، ایران"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineBody","children":[["$","h3",null,{"children":"شهر فناوری | City IT"}],["$","strong",null,{"children":"مدیر فروش و بازاریابی"}],["$","p",null,{"children":"تحقیق بازار، طراحی و اجرای استراتژی بازاریابی و گزارش عملکرد به مدیریت."}],null,["$","div",null,{"className":"CareerPage-module__PHuRtq__detailBlock","children":[["$","h4",null,{"children":"دستاوردهای ثبت‌شده"}],["$","ul",null,{"children":[["$","li","36% increase in sales satisfaction with CRM deployment.",{"children":"افزایش ۳۶٪ رضایت فروش با استقرار CRM."}],["$","li","43% increase in sales through stronger communication with existing customers.",{"children":"افزایش ۴۳٪ فروش از طریق ارتباط بیشتر با مشتریان قدیمی."}],["$","li","25% increase in lead-to-new-customer conversion.",{"children":"افزایش ۲۵٪ تبدیل سرنخ به مشتری جدید."}],["$","li","27% increase in new leads through email and SMS marketing.",{"children":"افزایش ۲۷٪ سرنخ‌های جدید با ایمیل و SMS مارکتینگ."}]]}]]}]]}]]}]
+51:["$","article","ashena-hesab-sales-marketing-manager",{"className":"CareerPage-module__PHuRtq__timelineCard","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineMeta","children":[["$","span",null,{"children":"ژانویه ۲۰۲۱ – فوریه ۲۰۲۲"}],["$","small",null,{"children":"استان قزوین، ایران"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineBody","children":[["$","h3",null,{"children":"آشناحساب | AshenaHesab"}],["$","strong",null,{"children":"مدیر فروش و بازاریابی"}],["$","p",null,{"children":"رهبری و توسعه تیم، مدیریت ارتباط با مشتری و مذاکره و نهایی‌سازی قراردادها."}],null,["$","div",null,{"className":"CareerPage-module__PHuRtq__detailBlock","children":[["$","h4",null,{"children":"دستاوردهای ثبت‌شده"}],["$","ul",null,{"children":[["$","li","80% sales achievement using sales data analysis.",{"children":"دستیابی به ۸۰٪ اهداف فروش با تحلیل داده فروش."}],["$","li","20% increase in sales by following up with previous customers.",{"children":"افزایش ۲۰٪ فروش با پیگیری مشتریان قبلی."}],["$","li","30% increase in sales using face-to-face negotiations.",{"children":"افزایش ۳۰٪ فروش با مذاکرات حضوری."}]]}]]}]]}]]}]
+52:["$","article","mizekhedmat-sales-marketing-manager",{"className":"CareerPage-module__PHuRtq__timelineCard","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineMeta","children":[["$","span",null,{"children":"نوامبر ۲۰۱۹ – دسامبر ۲۰۲۰"}],["$","small",null,{"children":"استان قزوین، ایران"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineBody","children":[["$","h3",null,{"children":"میز خدمت | MizeKhedmat"}],["$","strong",null,{"children":"مدیر فروش و بازاریابی"}],["$","p",null,{"children":"جمع‌آوری و تحلیل داده فروش، مصورسازی داده و استفاده از KPI برای ارزیابی تصمیم‌های کسب‌وکار."}],null,["$","div",null,{"className":"CareerPage-module__PHuRtq__detailBlock","children":[["$","h4",null,{"children":"دستاوردهای ثبت‌شده"}],["$","ul",null,{"children":[["$","li","100% achievement of KPA within six months.",{"children":"دستیابی ۱۰۰٪ به KPA در شش ماه."}],["$","li","45% increase in sales through LinkedIn networking.",{"children":"افزایش ۴۵٪ فروش از طریق شبکه‌سازی در LinkedIn."}],["$","li","35% increase in sales through specialized webinars.",{"children":"افزایش ۳۵٪ فروش با برگزاری وبینارهای تخصصی."}]]}]]}]]}]]}]
+53:["$","article","mizekhedmat-sales-engineer",{"className":"CareerPage-module__PHuRtq__timelineCard","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineMeta","children":[["$","span",null,{"children":"سپتامبر ۲۰۱۹ – نوامبر ۲۰۱۹"}],["$","small",null,{"children":"قزوین، ایران"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineBody","children":[["$","h3",null,{"children":"میز خدمت | MizeKhedmat"}],["$","strong",null,{"children":"مهندس فروش"}],["$","p",null,{"children":"پشتیبانی فنی پیش از فروش، تحقق اهداف فروش و ارائه خدمات پس از فروش."}],null,null]}]]}]
+54:["$","article","mizekhedmat-it-support",{"className":"CareerPage-module__PHuRtq__timelineCard","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineMeta","children":[["$","span",null,{"children":"ژوئیه ۲۰۱۹ – سپتامبر ۲۰۱۹"}],["$","small",null,{"children":"قزوین، ایران"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineBody","children":[["$","h3",null,{"children":"میز خدمت | MizeKhedmat"}],["$","strong",null,{"children":"مهندس پشتیبانی فناوری اطلاعات"}],["$","p",null,{"children":"پشتیبانی Help Desk و مدیریت دارایی با ServiceDesk Plus و نصب و مدیریت Microsoft SQL Server و PostgreSQL."}],null,null]}]]}]
+55:["$","article","nikstarter-sales-marketing-manager",{"className":"CareerPage-module__PHuRtq__timelineCard","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineMeta","children":[["$","span",null,{"children":"مارس ۲۰۱۷ – اوت ۲۰۱۹"}],["$","small",null,{"children":"تهران، ایران"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineBody","children":[["$","h3",null,{"children":"نیک استارتر | NikstarterOfficial"}],["$","strong",null,{"children":"مدیر فروش و بازاریابی"}],["$","p",null,{"children":"شناسایی فرصت‌های جدید کسب‌وکار، حل مسائل فنی و تولید سرنخ."}],null,["$","div",null,{"className":"CareerPage-module__PHuRtq__detailBlock","children":[["$","h4",null,{"children":"دستاوردهای ثبت‌شده"}],["$","ul",null,{"children":[["$","li","30% increase in sales in one year using networking.",{"children":"افزایش ۳۰٪ فروش در یک سال با شبکه‌سازی."}],["$","li","25% IT-budget saving by implementing cloud hosting using existing IT assets.",{"children":"صرفه‌جویی ۲۵٪ در بودجه IT با پیاده‌سازی میزبانی ابری بر دارایی‌های موجود."}],["$","li","40% increase in product variety through market research.",{"children":"افزایش ۴۰٪ تنوع محصول با تحقیقات بازار."}]]}]]}]]}]]}]
+56:["$","article","imenplus-founder-ceo",{"className":"CareerPage-module__PHuRtq__timelineCard","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineMeta","children":[["$","span",null,{"children":"فوریه ۲۰۱۱ – آوریل ۲۰۱۷"}],["$","small",null,{"children":"قزوین، ایران"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineBody","children":[["$","h3",null,{"children":"ایمن پلاس | ImenPlus"}],["$","strong",null,{"children":"بنیان‌گذار و مدیرعامل"}],["$","p",null,{"children":"برنامه‌ریزی، سازمان‌دهی، رهبری، هماهنگی و کنترل تیم با رویکرد تفکر سیستمی و مدیریت منابع."}],null,["$","div",null,{"className":"CareerPage-module__PHuRtq__detailBlock","children":[["$","h4",null,{"children":"دستاوردهای ثبت‌شده"}],["$","ul",null,{"children":[["$","li","30% increase in employee participation in defining company goals.",{"children":"افزایش ۳۰٪ مشارکت کارکنان در تعیین اهداف شرکت."}],["$","li","25% increase in colleague empowerment and motivation.",{"children":"افزایش ۲۵٪ توانمندسازی و انگیزش همکاران."}]]}]]}]]}]]}]
+57:["$","article","great-tehran-electricity-it-support",{"className":"CareerPage-module__PHuRtq__timelineCard","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineMeta","children":[["$","span",null,{"children":"اوت ۲۰۰۹ – آوریل ۲۰۱۱"}],["$","small",null,{"children":"قزوین، ایران"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineBody","children":[["$","h3",null,{"children":"شرکت توزیع نیروی برق تهران بزرگ"}],["$","strong",null,{"children":"مهندس پشتیبانی فناوری اطلاعات"}],["$","p",null,{"children":"مونتاژ و عیب‌یابی سیستم‌ها، پیگیری درخواست کاربران با Ticketing و نصب و نگهداری اجزای IT."}],null,["$","div",null,{"className":"CareerPage-module__PHuRtq__detailBlock","children":[["$","h4",null,{"children":"دستاوردهای ثبت‌شده"}],["$","ul",null,{"children":[["$","li","Closed an average of 30% of daily IT issues by implementing help desk software.",{"children":"بستن متوسط ۳۰٪ مسائل IT روزانه با راه‌اندازی نرم‌افزار Help Desk."}],["$","li","Freed 20% of internet-bandwidth usage by setting up Microsoft WSUS.",{"children":"آزادسازی ۲۰٪ پهنای باند اینترنت با راه‌اندازی Microsoft WSUS."}],["$","li","Reduced paper usage for internal processes by 30% through webmail.",{"children":"کاهش ۳۰٪ مصرف کاغذ در فرایندهای داخلی با استفاده از Webmail."}]]}]]}]]}]]}]
+58:["$","article","damavand-hvac-regional-sales-manager",{"className":"CareerPage-module__PHuRtq__timelineCard","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineMeta","children":[["$","span",null,{"children":"اکتبر ۲۰۰۵ – ژوئیه ۲۰۰۹"}],["$","small",null,{"children":"استان تهران، ایران"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineBody","children":[["$","h3",null,{"children":"تهویه دماوند | Damavand HVAC"}],["$","strong",null,{"children":"مدیر فروش منطقه‌ای"}],["$","p",null,{"children":"توسعه استراتژی بازاریابی منطقه‌ای، حضور در نمایشگاه‌ها، تحلیل رقبا، آموزش مشتری و گزارش‌دهی فروش و بازاریابی."}],null,["$","div",null,{"className":"CareerPage-module__PHuRtq__detailBlock","children":[["$","h4",null,{"children":"دستاوردهای ثبت‌شده"}],["$","ul",null,{"children":[["$","li","12% increase in regional gross profit, resulting in a 20% profit increase.",{"children":"افزایش ۱۲٪ سود ناخالص منطقه که به افزایش ۲۰٪ سود منجر شد."}],["$","li","25% increase in the sales team and a retention rate 10% above the industry average.",{"children":"افزایش ۲۵٪ تیم فروش و نرخ نگهداشت ۱۰٪ بالاتر از میانگین صنعت."}]]}]]}]]}]]}]
+59:["$","article","amir-computer-center-it-support",{"className":"CareerPage-module__PHuRtq__timelineCard","children":[["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineMeta","children":[["$","span",null,{"children":"مه ۱۹۹۸ – اکتبر ۲۰۰۵"}],["$","small",null,{"children":"قزوین، ایران"}]]}],["$","div",null,{"className":"CareerPage-module__PHuRtq__timelineBody","children":[["$","h3",null,{"children":"مرکز کامپیوتر امیر"}],["$","strong",null,{"children":"کارشناس پشتیبانی فناوری اطلاعات"}],["$","p",null,{"children":"تأمین، نصب و پشتیبانی تجهیزات IT، پشتیبانی کاربران خانگی و رفع مشکلات پیکربندی و اتصال رایانه."}],null,["$","div",null,{"className":"CareerPage-module__PHuRtq__detailBlock","children":[["$","h4",null,{"children":"دستاوردهای ثبت‌شده"}],["$","ul",null,{"children":[["$","li","Facilitated replacement of 40% of aged PCs, 30% of laptops and 20% of printers in the central office.",{"children":"کمک به جایگزینی ۴۰٪ رایانه‌های فرسوده، ۳۰٪ لپ‌تاپ‌ها و ۲۰٪ پرینترهای دفتر مرکزی."}],["$","li","Upgraded more than 60% of computer operating systems from Windows XP to Windows Vista.",{"children":"ارتقای سیستم‌عامل بیش از ۶۰٪ رایانه‌ها از Windows XP به Windows Vista."}]]}]]}]]}]]}]
+5a:["$","span",null,{"children":"گواهی حرفه‌ای"}]
+5b:["$","h3",null,{"children":"مهارت Freehand"}]
+5c:["$","article","Photoshop Skills Certificate-سازمان آموزش فنی و حرفه‌ای کشور",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"مهارت Photoshop"}],null]}]
+5d:["$","article","CorelDraw Skills Certificate-سازمان آموزش فنی و حرفه‌ای کشور",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"مهارت CorelDraw"}],null]}]
+5e:["$","article","ICDL — Basic and Advanced-وزارت فرهنگ و ارشاد اسلامی",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"ICDL مقدماتی و پیشرفته"}],null]}]
+5f:["$","article","ISO 27001:2013-USAS / ICS",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"ISO 27001:2013"}],null]}]
+60:["$","article","Information Security Management Standard-ثبت‌شده در رزومه مهر ۱۴۰۲",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"استاندارد مدیریت امنیت اطلاعات"}],null]}]
+61:["$","article","Management System Concepts and Documentation Principles-ثبت‌شده در رزومه مهر ۱۴۰۲",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"مفاهیم سیستم مدیریت و اصول مستندسازی"}],null]}]
+62:["$","article","ISO/IEC 27001:2013 ISMS Implementation-ثبت‌شده در رزومه مهر ۱۴۰۲",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"پیاده‌سازی سیستم مدیریت امنیت اطلاعات ISO/IEC 27001:2013"}],null]}]
+63:["$","article","ISO/IEC 27005:2011 Risk Identification, Assessment and Management-ثبت‌شده در رزومه مهر ۱۴۰۲",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"مبانی شناسایی، ارزیابی و مدیریت ریسک ISO/IEC 27005:2011"}],null]}]
+64:["$","article","ISO/IEC 27001 ISMS Consulting-ثبت‌شده در رزومه مهر ۱۴۰۲",{"className":"CareerPage-module__PHuRtq__credentialCard","children":[["$","span",null,{"children":"گواهی حرفه‌ای"}],["$","h3",null,{"children":"مشاوره سیستم مدیریت امنیت اطلاعات ISO/IEC 27001"}],null]}]
+65:["$","article","resume-zero-one",{"className":"CareerPage-module__PHuRtq__archiveCard","children":[["$","span",null,{"children":"۱۳۸۸ – ۱۳۹۰"}],["$","h3",null,{"children":"دفتر فنی و مهندسی صفر و یک"}],["$","strong",null,{"children":"مهندس پشتیبانی فناوری اطلاعات"}],["$","p",null,{"children":"سابقه تاریخی پشتیبانی فناوری اطلاعات."}]]}]
+66:["$","article","resume-negin-pardaz-alborz",{"className":"CareerPage-module__PHuRtq__archiveCard","children":[["$","span",null,{"children":"۱۳۸۵ – ۱۳۸۸"}],["$","h3",null,{"children":"شرکت نگین پرداز البرز"}],["$","strong",null,{"children":"مهندس پشتیبانی فناوری اطلاعات"}],["$","p",null,{"children":"سابقه تاریخی پشتیبانی فناوری اطلاعات."}]]}]
+67:["$","article","resume-sigma-system",{"className":"CareerPage-module__PHuRtq__archiveCard","children":[["$","span",null,{"children":"۱۳۸۱ – ۱۳۸۵"}],["$","h3",null,{"children":"فروشگاه سیگما سیستم"}],["$","strong",null,{"children":"کارشناس پشتیبانی فناوری اطلاعات"}],["$","p",null,{"children":"سابقه تاریخی پشتیبانی فناوری اطلاعات."}]]}]
+68:["$","article","resume-amir-computer",{"className":"CareerPage-module__PHuRtq__archiveCard","children":[["$","span",null,{"children":"۱۳۷۶ – ۱۳۸۱"}],["$","h3",null,{"children":"مرکز کامپیوتر امیر"}],["$","strong",null,{"children":"کارشناس پشتیبانی فناوری اطلاعات"}],["$","p",null,{"children":"رکورد تاریخی رزومه ۱۴۰۲؛ تاریخ آن جدا از تاریخ ثبت‌شده در LinkedIn نمایش داده می‌شود."}]]}]
+c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+9:null
+e:[["$","title","0",{"children":"مسیر حرفه‌ای امیر متفکر | بیش از ۳۰ سال در فناوری"}],["$","meta","1",{"name":"description","content":"مسیر حرفه‌ای و شواهد سابقه امیر متفکر در بیش از ۳۰ سال فعالیت فناوری؛ از فناوری اطلاعات و فروش تا داده، هوش مصنوعی، محصول، تحصیلات و مدارک حرفه‌ای."}],["$","meta","2",{"name":"author","content":"Amir Motefaker"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","4",{"name":"keywords","content":"رزومه امیر متفکر,سوابق امیر متفکر,مسیر حرفه‌ای امیر متفکر,کارآفرین فناوری ایران,هوش مصنوعی,محصول دیجیتال"}],["$","meta","5",{"name":"creator","content":"Amir Motefaker"}],["$","meta","6",{"name":"robots","content":"index, follow"}],["$","meta","7",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","8",{"name":"geo.region","content":"IR-07"}],["$","meta","9",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","10",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","11",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/resume/"}],["$","link","12",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/resume/"}],["$","link","13",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/resume/"}],["$","link","14",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/resume/"}],["$","meta","15",{"property":"og:title","content":"مسیر حرفه‌ای امیر متفکر | بیش از ۳۰ سال در فناوری"}],["$","meta","16",{"property":"og:description","content":"مسیر حرفه‌ای و شواهد سابقه امیر متفکر در بیش از ۳۰ سال فعالیت فناوری؛ از فناوری اطلاعات و فروش تا داده، هوش مصنوعی، محصول، تحصیلات و مدارک حرفه‌ای."}],["$","meta","17",{"property":"og:url","content":"https://amirmotefaker.ir/fa/resume/"}],["$","meta","18",{"property":"og:locale","content":"fa_IR"}],["$","meta","19",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","20",{"property":"og:type","content":"profile"}],["$","meta","21",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","22",{"name":"twitter:title","content":"مسیر حرفه‌ای امیر متفکر | بیش از ۳۰ سال در فناوری"}],["$","meta","23",{"name":"twitter:description","content":"مسیر حرفه‌ای و شواهد سابقه امیر متفکر در بیش از ۳۰ سال فعالیت فناوری؛ از فناوری اطلاعات و فروش تا داده، هوش مصنوعی، محصول، تحصیلات و مدارک حرفه‌ای."}],["$","link","24",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","25",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}],["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}],["$","$L6c","27",{}]]

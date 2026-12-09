@@ -1,0 +1,295 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6c6,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/اجرای-گام-بعدی-قانون-ai-اتحادیه-اروپا-در#article","headline":"اجرای گام بعدی قانون AI اتحادیه اروپا در رابطه با مدل‌های GPAI","description":"جریمه‌های احتمالی برای عدم انطباق شامل سقف مالیاتی تا ۳۵ میلیون یورو یا ۷٪ از گردش مالی جهانی خواهد بود.","inLanguage":"fa-IR","datePublished":"2025-08-04T15:39:37.000Z","dateModified":"2025-08-04T17:54:50.000Z","articleSection":"هوش مصنوعی","keywords":"AI, European Union, Global Partnership on Artificial Intelligence, GPAI, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/اجرای-گام-بعدی-قانون-ai-اتحادیه-اروپا-در"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/اجرای-گام-بعدی-قانون-ai-اتحادیه-اروپا-در#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/اجرای-گام-بعدی-قانون-ai-اتحادیه-اروپا-در"}]}]}4:T35bb,<ul>
+<li>از <a href="https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai" target="_blank"><strong>۲ آگوست ۲۰۲۵</strong></a>، شرکت‌هایی که مدل‌های هوش مصنوعی عمومی ارائه می‌دهند (مثل ChatGPT‑5، Claude، Gemini) باید استانداردهای جدید را رعایت کنند:
+<ul>
+<li><a href="https://dataconomy.com/2025/08/01/eu-ai-act-takes-effect-for-gpai-providers-august-2/" target="_blank">مستندسازی فنی و داده‌ها</a> (Training Data Summaries)</li>
+
+<li>هزینه مصرف انرژی و ریسک‌سنجی پسا‌بازاری</li>
+
+<li>مطابقت با اصول حاکمیت و گزارش‌دهی به نهادهای ملی و اتحادیه‌ای</li>
+</ul>
+</li>
+
+<li>دوره گذار تا <strong>۲ آگوست ۲۰۲۶</strong> در نظر گرفته شده تا شرکت‌ها فرصت تطبیق داشته باشند.</li>
+</ul>
+
+<h4>تحلیل:</h4>
+
+<ul>
+<li>این قانون می‌تواند به استاندارد جهانی تبدیل شود؛ شرکت‌هایی مثل ایران برای صادرات AI باید از ابتدا به این الزامات توجه کنند.</li>
+
+<li>پلتفرم‌های IA ایرانی (مانند هوما AI یا Qwen فارسی) که قصد تعامل با بازار اروپا را دارند، باید زیرساخت مناسب برای گزارش‌دهی انرژی و داده را فراهم کنند.</li>
+</ul>
+
+<h3>اجرای گام بعدی قانون AI اتحادیه اروپا در رابطه با مدل‌های GPAI</h3>
+
+<h4>چه تغییراتی از ۲ اوت ۲۰۲۵ اجرا می‌شود؟</h4>
+
+<ul>
+<li>طبق زمان‌بندی قطعی اتحادیه اروپا، <strong>الزامات مرتبط با مدل‌های GPAI</strong> شامل گزارش‌گیری، شفاف‌سازی الگوریتم، شرح داده‌های آموزشی، و رعایت حقوق نشر از ۲ اوت ۲۰۲۵ الزامی می‌شود.</li>
+
+<li>علاوه بر این، مقررات مربوط به ساختار حاکمیتی ملی و اتحادیه‌ای نیز لازم‌الاجرا می‌شود.</li>
+
+<li>جریمه‌های احتمالی برای عدم انطباق شامل سقف مالیاتی تا <strong>۳۵ میلیون یورو یا ۷٪ از گردش مالی جهانی</strong> خواهد بود.</li>
+</ul>
+<hr>
+<h3>ابزارهای حمایتی و راهنمای کلیدهایی برای انطباق</h3>
+
+<h4>▪ <strong>Code of Practice for GPAI</strong></h4>
+
+<ul>
+<li>منتشر شده در ۱۰ ژوئیه ۲۰۲۵، یک چارچوب داوطلبانه برای کمک به انطباق شفاف، حقوق نشر و ایمنی سیستم‌های GPAI است. شرکت‌هایی نظیر گوگل، OpenAI و Mistral آن را امضا کرده‌اند، اما Meta از امضا خودداری کرده است.</li>
+</ul>
+
+<h4>▪ <strong>Guidelines on Scope</strong></h4>
+
+<ul>
+<li>راهنمایی منتشرشده در ۱۸ ژوئیه، دامنه، تعاریف قانونی و مراحل اجرایی برای شناسایی دقیق مدل‌های GPAI را مشخص می‌کند.</li>
+</ul>
+
+<h4>▪ <strong>Template for Public Summary of Training Data</strong></h4>
+
+<ul>
+<li>الزامی برای پرکردن فرم خلاصه عمومی داده‌های آموزشی به‌منظور شفاف‌سازی زنجیره داده مدل‌هاست.</li>
+</ul>
+<hr>
+<h3>چه کسانی باید انطباق داشته باشند؟</h3>
+
+<ul>
+<li>ارائه‌دهندگان مدل‌های عمومی مانند <strong>ChatGPT، Gemini، Claude</strong> و شرکت‌هایی که این مدل‌ها را در بازار اروپا عرضه می‌کنند، مشمول قوانین جدید خواهند بود.</li>
+
+<li>حتی مدل‌های منبع‌باز نیز ملزم‌اند سیاست‌های حقوق نشر و شفاف‌سازی داده‌ها را لحاظ کنند.</li>
+</ul>
+<hr>
+<h3>ریسک‌ها و تأثیرات محتمل</h3>
+
+<ul>
+<li>عدم انطباق از ۲ اوت ۲۰۲۶ قابل پیگیری قضایی است؛ جریمه مالی ممکن است براساس گردش مالی جهانی نیز اعمال شود.</li>
+
+<li>گروه‌هایی مانند شرکت‌های بزرگ فناوری و برخی دولت‌های اروپایی نگرانی‌هایی درباره تأخیر و پیچیدگی‌های اجرای مقررات داشته‌اند، اما کمیسیون عقب‌نشینی نکرده است.</li>
+</ul>
+<hr>
+<h3>جدول خلاصه الزامات GPAI</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>نوع الزام</th>
+<th>توضیحات برجسته</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>مستندسازی فنی</strong></td>
+<td>گزارش کامل فرایند آموزش، معماری، ارزیابی عملکرد</td>
+</tr>
+<tr>
+<td><strong>شفافیت مدل</strong></td>
+<td>شرح عملکرد، محدودیت‌ها و کاربردها منتشر شود</td>
+</tr>
+<tr>
+<td><strong>حقوق نشر (کپی‌رایت)</strong></td>
+<td>سیاست‌های قانونی استفاده از منابع آموزشی را مستند کنند</td>
+</tr>
+<tr>
+<td><strong>مدیریت ریسک سیستمی</strong></td>
+<td>مدل‌های عظیم (&gt;10^25 FLOPS) نیاز به ارزیابی و گزارش خطر دارند</td>
+</tr>
+<tr>
+<td><strong>حاکمیت داخلی</strong></td>
+<td>تنظیم مقام‌های مسئول در سطح ملی برای نظارت و اجرای AI Act</td>
+</tr>
+<tr>
+<td><strong>گزارش‌ دهی حوادث جدی</strong></td>
+<td>هر حادثه خطا یا تهدید باید سریعاً گزارش شود</td>
+</tr>
+<tr>
+<td><strong>انطباق مرحله‌بندی‌شده</strong></td>
+<td>مدل‌های پیش‌از-۲۰۲۵: تا ۲ اوت ۲۰۲۷ فرصت دارند انطباق را کامل کنند</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>پیامدهای جهانی و منطقه‌ای</h3>
+
+<ul>
+<li>این مقررات به سرعت به استانداردی جهانی برای جامعه AI تبدیل می‌شوند و شرکت‌هایی که در اروپا فعالیت دارند، باید با آن همسو شوند.</li>
+
+<li>ریسک غیرقانونی بودن مدل‌هایی که بدون رعایت AI Act در اروپا عرضه شوند، بالا خواهد بود.</li>
+</ul>
+<hr>
+<h3>پیامدها برای ایران</h3>
+
+<ul>
+<li>شرکت‌ها و استارتاپ‌هایی که قصد ورود یا ارائه خدمات AI در بازار اروپا یا کاربران اروپایی را دارند، باید سیستم‌های GPAI خود را از الان آماده انطباق کنند.</li>
+
+<li>ایران می‌تواند با تطبیق چارچوب بومی نظارتی GPAI در قوانین داخلی، گام موثرتری در رقابت جهانی بردارد.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی تحلیلی نهایی</h3>
+
+<ul>
+<li>از <strong>۲ اوت ۲۰۲۵</strong> بخش عمده‌ای از مقررات GPAI قانون AI اتحادیه اروپا اجباری خواهد شد.</li>
+
+<li>ابزارهایی مانند “Code of Practice”، راهنماها و قالب‌های شفاف‌سازی منتشر شده‌اند تا انطباق را تسهیل کنند.</li>
+
+<li>شرکت‌های GPAI سازنده یا deployer، ملزم به انطباق، مستندسازی و خوداظهاری هستند.</li>
+
+<li>ایران برای حضور مؤثر در بازارهای جهانی AI باید به‌روزرسانی مقررات داخلی و آماده‌سازی شرکت‌ها در راستای انطباق با این استاندارد بپردازد.</li>
+</ul>
+
+<h3>معرفی GPAI چیست؟</h3>
+
+<ul>
+<li><strong>GPAI</strong> (Global Partnership on Artificial Intelligence) یک ابتکار بین‌المللی چندذینفعه است که در <strong>ژوئن ۲۰۲۰</strong> توسط کانادا و فرانسه شکل گرفت با هدف ترویج توسعه مسئولانه هوش مصنوعی بر اساس ارزش‌هایی مانند حقوق بشر، شمول اجتماعی و نوآوری اقتصادی.</li>
+
+<li>دارای ۲۹ عضو از کشورهای توسعه‌یافته و بازار در حال ظهور است، که از جمله شامل اتحادیه اروپا، هند،، ترکیه، برزیل و کره جنوبی می‌شود.</li>
+
+<li>دبیرخانه آن در OECD (پاریس و مونترآل) مستقر است و فعالیت‌ها در قالب ۴ گروه کاری: AI مسئولانه، حکمرانی داده، آینده کار و نوآوری انجام می‌شود.</li>
+</ul>
+<hr>
+<h3>تکالیف مدل‌های GPAI بر مبنای قانون AI اتحادیه اروپا از ۲ اوت ۲۰۲۵</h3>
+
+<h4>الزامات کلیدی:</h4>
+
+<ul>
+<li>تمامی ارائه‌دهندگان مدل‌های GPAI باید تا <strong>۲ اوت ۲۰۲۵</strong> اطلاع‌رسانی فنی، ارزیابی ریسک، شفافیت، نظارت انسانی و مستندسازی تولید و تست را فراهم کنند.</li>
+
+<li>مدل‌هایی که قبل از تاریخ اعلام‌شده منتشر شده‌اند، یک دوره انتقالی تا <strong>۲ اوت ۲۰۲۷</strong> برای انطباق دارند.</li>
+
+<li>انتشار کد رفتار GPAI به شرکت‌ها امکان کاهش جرایم اداری (تا €۱۵ میلیون یا ۳٪ فروش جهانی) و اطمینان حقوقی بیشتر می‌دهد.</li>
+
+<li>مدل‌هایی با تمرین بالا (بیش از ۱۰²³ FLOP در آموزش) و قابلیت انجام گسترده وظایف به‌عنوان GPAI شناخته می‌شوند.</li>
+</ul>
+<hr>
+<h3>اهمیت GPAI و درس‌هایی برای ایران</h3>
+
+<h4>مزایا:</h4>
+
+<ul>
+<li>هم‌راستایی با استاندارد جهانی AI و تسهیل دسترسی به بازارهای بین‌المللی.</li>
+
+<li>الگوبرداری از چارچوب‌های شفاف، مستندسازی و ارزیابی ریسک برای توسعه داخلی.</li>
+
+<li>مشارکت در گروه‌های کاری مانند AI مسئولانه، فناوری و تجارت هوشمند، سلامت دیجیتال، مهمان‌پذیری و آینده کار.</li>
+</ul>
+
+<h4>چالش‌ها:</h4>
+
+<ul>
+<li>الزامات قانونی سنگین در مستندسازی و ارزیابی ریسک.</li>
+
+<li>لزوم داوری حقوقی برای پشتیبانی صادرات مدل‌ها به EU.</li>
+
+<li>نیاز به حضور مستقل در سالنت‌های مدیریتی GPAI برای کسب سهم تصمیم‌گیری.</li>
+</ul>
+<hr>
+<h3>پیشنهاد مشارکت ایران و مدل حکمرانی متناظر</h3>
+
+<h4>الف) مراحل پیوستن ایران:</h4>
+
+<ol>
+<li>تقاضای رسمی عضویت GPAI به دولت کانادا یا فرانسه (بنیان‌گذاران).</li>
+
+<li>اعلام تعهد به اصول OECD.AI مانند رعایت حقوق بشر، تنوع و شفافیت <a href="https://www.gpai.ai/projects/responsible-ai/gpai-responsible-ai-wg-report-2022.pdf?utm_source=chatgpt.com" target="_blank">gpai.ai</a>.</li>
+
+<li>انتخاب نماینده ملی برای گروه Steering Committee.</li>
+</ol>
+
+<h4>ب) مدل حکمرانی داخلی پیشنهادی:</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>رکن</th>
+<th>عملکرد</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>کمیته ملی AI</strong></td>
+<td>مسئول هماهنگی GPAI و سیاستگذاری ملی</td>
+</tr>
+<tr>
+<td><strong>مرکز داده و شفافیت</strong></td>
+<td>ایجاد registre مدل‌های GPAI تولید داخلی</td>
+</tr>
+<tr>
+<td><strong>گروه RLHF فارسی</strong></td>
+<td>ارزیابی ریسک، انحراف اخلاقی و bias مدل‌های فارسی</td>
+</tr>
+<tr>
+<td><strong>واحد ممیزی دیجیتال</strong></td>
+<td>نظارت اجرای قواعد AI Act و بررسی شکایات</td>
+</tr>
+<tr>
+<td><strong>طرح همایش‌های منطقه‌ای</strong></td>
+<td>انتقال تجربیات GPAI به کشورهای همسایه و توسعه همکاری منطقه‌ای</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h4>ج) منطق اجرایی:</h4>
+
+<ul>
+<li>ایران می‌تواند در گروه‌های Data Governance و AI Responsible مشارکت فعال داشته باشد.</li>
+
+<li>مدل‌هایی مانند «ChatGPT فارسی» یا AI مولد با حجم FLOP بالا، نیازمند رعایت مقررات GPAI EU هستند، لذا سندهای اداری، فنی و گزارشات فنی باید استاندارد باشند.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی تحلیلی</h3>
+
+<ol>
+<li>GPAI فاز جدیدی از حاکمیت بین‌المللی AI است که ابزار تحقق اصول ارزش‌های انسانی را فراهم می‌کند.</li>
+
+<li>اجرای مقررات AI Act در اتحادیه اروپا، تمرینی عملی است که ایران می‌تواند از آن استفاده کند—خصوصاً در صادرات AI و ساخت چارچوب‌های انطباق.</li>
+
+<li>مشارکت فعال ایران در GPAI فرصت ایجاد موقعیت منطقه‌ای در حکمرانی فناوری را فراهم می‌آورد، به شرط طراحی مدل حکمرانی مناسب متناسب با ظرفیت داخلی.</li>
+</ol>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-04T15:39:37.000Z","children":"۱۳ مرداد ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۶"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"اجرای گام بعدی قانون AI اتحادیه اروپا در رابطه با مدل‌های GPAI"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"جریمه‌های احتمالی برای عدم انطباق شامل سقف مالیاتی تا ۳۵ میلیون یورو یا ۷٪ از گردش مالی جهانی خواهد بود."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+28:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+29:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","european-union",{"children":["$","bdi",null,{"children":["#","European Union"]}]}],["$","span","global-partnership-on-artificial-intelligence",{"children":["$","bdi",null,{"children":["#","Global Partnership on Artificial Intelligence"]}]}],["$","span","gpai",{"children":["$","bdi",null,{"children":["#","GPAI"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-779",{"href":"/fa/news/تاخیر-احتمالی-اجرای-ai-act-اتحادیه-اروپا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-07-03T13:33:52.000Z","children":"۱۲ تیر ۱۴۰۴"}],["$","h3",null,{"children":"تاخیر احتمالی اجرای AI Act اتحادیه اروپا"}],["$","p",null,{"children":"شرکت‌های اروپایی از جمله ASML Holding NV، SAP SE و Mistral AI از اتحادیه اروپا درخواست کرده‌اند که اجرای مقررات مهم هوش مصنوعی خود را به تعویق بیندازد."}]]}],["$","$L3","legacy-10276",{"href":"/fa/news/انتشار-راهنمای-جدید-edps-درباره-استفاده-م","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-01T08:38:39.000Z","children":"۱۰ آبان ۱۴۰۴"}],["$","h3",null,{"children":"انتشار راهنمای جدید EDPS درباره استفاده مولد AI توسط نهادهای اتحادیه اروپا"}],["$","p",null,{"children":"این اقدام نشان‌دهنده‌ی فشار فزاینده مقرراتی در اروپا برای کنترل هوش مصنوعی است — نه فقط در سطح فناوری بلکه در سطح حاکمیت داده و شفافیت."}]]}],["$","$L3","legacy-9351",{"href":"/fa/news/اتحادیه-اروپا-برنامه-۱٫۱-میلیارد-یورو","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-09T08:30:12.000Z","children":"۱۷ مهر ۱۴۰۴"}],["$","h3",null,{"children":"اتحادیه اروپا برنامه ۱٫۱ میلیارد یورویی را برای گسترش AI در صنایع کلیدی اعلام می‌کند"}],["$","p",null,{"children":"کمیسیون اروپا یک برنامه ۱٫۱ میلیارد یورویی (۱ میلیارد یورویی) با نام توسعه «Apply AI» را برای تقویت پیاده‌سازی هوش مصنوعی در بخش‌هایی مانند سلامت، انرژی، خودروسازی، داروسازی و تولید اعلام کرد تا وابستگی اروپا به فناوری‌های آمریکایی و چینی را کاهش دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/شکلگیری-یک-نهاد-ویژه-ai-در-sec-آمریکا","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"شکل‌گیری یک نهاد ویژه AI در SEC آمریکا"}]]}],["$","$L3",null,{"href":"/fa/news/بازگشت-اعتماد-سرمایهگذاران-به-حوزه-ai","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"بازگشت اعتماد سرمایه‌گذاران به حوزه AI با بازده واقعی سرمایه‌گذاری"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"اجرای گام بعدی قانون AI اتحادیه اروپا در رابطه با مدل‌های GPAI | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"جریمه‌های احتمالی برای عدم انطباق شامل سقف مالیاتی تا ۳۵ میلیون یورو یا ۷٪ از گردش مالی جهانی خواهد بود."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%DA%AF%D8%A7%D9%85-%D8%A8%D8%B9%D8%AF%DB%8C-%D9%82%D8%A7%D9%86%D9%88%D9%86-ai-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%AF%D8%B1/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%DA%AF%D8%A7%D9%85-%D8%A8%D8%B9%D8%AF%DB%8C-%D9%82%D8%A7%D9%86%D9%88%D9%86-ai-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%AF%D8%B1/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%DA%AF%D8%A7%D9%85-%D8%A8%D8%B9%D8%AF%DB%8C-%D9%82%D8%A7%D9%86%D9%88%D9%86-ai-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%AF%D8%B1/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%DA%AF%D8%A7%D9%85-%D8%A8%D8%B9%D8%AF%DB%8C-%D9%82%D8%A7%D9%86%D9%88%D9%86-ai-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%AF%D8%B1/"}],["$","meta","16",{"property":"og:title","content":"اجرای گام بعدی قانون AI اتحادیه اروپا در رابطه با مدل‌های GPAI"}],["$","meta","17",{"property":"og:description","content":"جریمه‌های احتمالی برای عدم انطباق شامل سقف مالیاتی تا ۳۵ میلیون یورو یا ۷٪ از گردش مالی جهانی خواهد بود."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%DA%AF%D8%A7%D9%85-%D8%A8%D8%B9%D8%AF%DB%8C-%D9%82%D8%A7%D9%86%D9%88%D9%86-ai-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%AF%D8%B1/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"اجرای گام بعدی قانون AI اتحادیه اروپا در رابطه با مدل‌های GPAI"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-08-04T15:39:37.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}]}],"$L27"]}]
+f:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+15:true
+2a:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","27",{"property":"article:modified_time","content":"2025-08-04T17:54:50.000Z"}]
+1c:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1d:["$","meta","29",{"name":"twitter:title","content":"اجرای گام بعدی قانون AI اتحادیه اروپا در رابطه با مدل‌های GPAI"}]
+1e:["$","meta","30",{"name":"twitter:description","content":"جریمه‌های احتمالی برای عدم انطباق شامل سقف مالیاتی تا ۳۵ میلیون یورو یا ۷٪ از گردش مالی جهانی خواهد بود."}]
+1f:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+20:["$","meta","32",{"name":"twitter:image:alt","content":"اجرای گام بعدی قانون AI اتحادیه اروپا در رابطه با مدل‌های GPAI"}]
+21:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+22:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+23:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+24:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+25:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+26:["$","$L2a","38",{}]
+27:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

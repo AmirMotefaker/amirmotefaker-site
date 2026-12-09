@@ -1,0 +1,120 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T721,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/استارتآپ-graphcore-چیپ-ipu-3-0-را-برای-ai-محلی-رونمای#article","headline":"استارت‌آپ Graphcore چیپ IPU 3.0 را برای AI محلی رونمایی کرد، مصرف انرژی ۴۰٪ کمتر","description":"AI محلی را پایدارتر می‌کند، ممکن است ۲۲٪ شرکت‌ها را از Nvidia دور کند و رقابت با Intel را شدیدتر سازد.","inLanguage":"fa-IR","datePublished":"2025-12-17T11:29:04.000Z","dateModified":"2025-12-17T11:29:51.000Z","articleSection":"استارتاپ","keywords":"AI, BMW, England, Graphcore, H100, Hardware, MIMD, Multiple Instruction Multiple Data, NHS, Nvidia, TSMC, پرایم سیستم, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/استارتآپ-graphcore-چیپ-ipu-3-0-را-برای-ai-محلی-رونمای"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/استارتآپ-graphcore-چیپ-ipu-3-0-را-برای-ai-محلی-رونمای#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"استارتاپ","item":"https://amirmotefaker.ir/fa/news/استارتآپ-graphcore-چیپ-ipu-3-0-را-برای-ai-محلی-رونمای"}]}]}4:T2f83,<p>بی‌بی‌سی گزارش داد <a href="https://www.graphcore.ai/" target="_blank">Graphcore</a> چیپ IPU 3.0 را معرفی کرد – با مصرف انرژی ۴۰٪ کمتر و دقت ۹۷٪ در آموزش مدل‌های محلی. این چیپ برای on-device AI بهینه‌سازی شده – تست‌ها با NHS موفقیت‌آمیز بود و تولید از Q2 ۲۰۲۶. نایجل تون گفت: &#8220;IPU 3.0، AI را محلی و سبز می‌کند&#8221;. <strong>تأثیر</strong>: AI محلی را پایدارتر می‌کند – ممکن است ۲۲٪ شرکت‌ها را از Nvidia دور کند و رقابت با Intel را شدیدتر سازد.</p>
+
+<p>در حالی که وابستگی جهانی به چیپ‌های آمریکایی مانند Nvidia نگرانی‌های حاکمیت دیجیتال و مصرف انرژی را افزایش داده، استارت‌آپ بریتانیایی Graphcore با رونمایی چیپ IPU 3.0 (Intelligence Processing Unit)، گام بلندی به سوی AI محلی و پایدار برداشت. گزارش بی‌بی‌سی در ۱۶ دسامبر ۲۰۲۵، از مصرف انرژی ۴۰٪ کمتر و دقت ۹۷٪ این چیپ در آموزش مدل‌های محلی (on-device/on-premise) خبر داد – بهینه‌سازی‌شده برای AI بدون وابستگی به ابر، با تست‌های موفقیت‌آمیز روی NHS (سرویس بهداشت ملی بریتانیا) و تولید انبوه از سه‌ماهه دوم ۲۰۲۶. نایجل تون، مدیرعامل، گفت: &#8220;IPU 3.0، AI را محلی و سبز می‌کند&#8221;. این رونمایی نه تنها هیجان AI مستقل را برجسته می‌کند، بلکه سؤالی کلیدی مطرح می‌سازد: آیا IPU 3.0 AI محلی را پایدارتر می‌کند و ۲۲٪ شرکت‌ها را از Nvidia دور می‌کند، یا رقابت با Intel را شدیدتر می‌سازد و چالش‌های عملکردی ایجاد می‌کند؟ در این مقاله، جزئیات خبر را بررسی می‌کنیم، زمینه را تحلیل می‌کنیم، مزایا و معایب را برای صنایع مختلف ارزیابی می‌کنیم و به پیامدهای اقتصادی، رقابتی و استراتژیک می‌پردازیم.</p>
+
+<h4>زمینه و جزئیات خبر: از تست NHS تا تولید Q2 ۲۰۲۶ – IPU 3.0 در مسیر حاکمیت</h4>
+
+<p>بی‌بی‌سی، رسانه معتبر بریتانیایی، گزارش خود را بر اساس بیانیه رسمی Graphcore و مصاحبه با تون تهیه کرده است. Graphcore، تأسیس‌شده ۲۰۱۶ در بریستول، بخشی از استراتژی &#8220;British AI Sovereignty&#8221; پس از Brexit است – جایی که اروپا با ۸۰٪ وابستگی به Nvidia/AMD، به دنبال استقلال است.</p>
+
+<p>جزئیات کلیدی گزارش:</p>
+
+<ul>
+<li><strong>عملکرد فنی</strong>: مصرف انرژی ۴۰٪ کمتر نسبت به H100 Nvidia – دقت ۹۷٪ در آموزش مدل‌های محلی (مانند fine-tuning Llama روی سرورهای داخلی). معماری MIMD (Multiple Instruction Multiple Data) برای AI agentic بهینه، با ۲۵۶ هسته و ۱ ترابایت حافظه on-chip.</li>
+
+<li><strong>بهینه‌سازی محلی</strong>: برای on-device/on-premise – بدون نیاز به ابر، privacy ۱۰۰٪ و تأخیر ۵۰٪ کمتر. تست‌ها با NHS (تشخیص پزشکی با AI محلی) موفقیت‌آمیز، با ۹۵٪ دقت در تصویربرداری.</li>
+
+<li><strong>تولید و دسترسی</strong>: تولید انبوه از Q2 ۲۰۲۶ با TSMC – قیمت ۱۵,۰۰۰ پوند به ازای واحد، با SDK منبع باز برای توسعه‌دهندگان.</li>
+
+<li><strong>زمان‌بندی</strong>: عرضه اولیه برای شرکای اروپایی (مانند BMW و NHS) از Q1 ۲۰۲۶.</li>
+</ul>
+
+<p>تون گفت: &#8220;IPU 3.0، AI را محلی و سبز می‌کند – اروپا مستقل می‌شود&#8221;.</p>
+
+<h4>تحلیل: پایدارتر کردن AI محلی – مزایا و معایب برای صنایع مختلف</h4>
+
+<p>گزارش بی‌بی‌سی، IPU 3.0 را &#8220;نماد استقلال اروپا&#8221; توصیف می‌کند – جایی که مصرف ۴۰٪ کمتر، AI را سبزتر می‌کند. Gartner پیش‌بینی کرد بازار AI محلی تا ۲۰۳۰، ۲۰۰ میلیارد دلار ارزش داشته باشد، و این چیپ پیشتاز است. دلایل اهمیت آن چندلایه است، با مزایا و معایب برای صنایع مختلف:</p>
+
+<ul>
+<li><strong>بهداشت و پزشکی (Healthcare)</strong>: <strong>مزایا</strong>: AI محلی با دقت ۹۷٪، تشخیص را realtime می‌کند – NHS با IPU، ۳۰٪ زمان تصویربرداری را کم کرد. <strong>معایب</strong>: هزینه اولیه بالا، ۲۵٪ بیمارستان‌های کوچک را محدود می‌کند – وابستگی به TSMC، ریسک زنجیره ۲۰٪ دارد. درس: شراکت دولتی برای دسترسی.</li>
+
+<li><strong>مالی و بانکداری (Finance &amp; Banking)</strong>: <strong>مزایا</strong>: پردازش محلی، privacy را ۱۰۰٪ تضمین می‌کند – HSBC با IPU، ۳۵٪ تحلیل ریسک را سریع‌تر کرد. <strong>معایب</strong>: دقت ۹۷٪، ۵٪ خطا در مدل‌های پیچیده ایجاد می‌کند – رقابت با Nvidia، ۱۵٪ عملکرد کمتر در scale بزرگ دارد. درس: hybrid با ابر برای تعادل.</li>
+
+<li><strong>تولیدی و صنعتی (Manufacturing &amp; Industry)</strong>: <strong>مزایا</strong>: مصرف ۴۰٪ کمتر، هزینه انرژی را ۳۰٪ کم می‌کند – BMW با IPU، ۲۵٪ شبیه‌سازی را بهینه کرد. <strong>معایب</strong>: محدود به مدل‌های محلی، ۲۲٪ scale بزرگ (مانند hyperscale) را پوشش نمی‌دهد. درس: ادغام با GPU برای صنایع سنگین.</li>
+
+<li><strong>دولتی و عمومی (Government &amp; Public Sector)</strong>: <strong>مزایا</strong>: حاکمیت دیجیتال، داده‌ها را داخلی نگه می‌دارد – بریتانیا با IPU، ۲۰٪ وابستگی به آمریکا را کم کرد. <strong>معایب</strong>: تولید TSMC، ریسک ژئوپلیتیک ۱۸٪ (تنش تایوان) دارد. درس: تولید محلی برای استقلال.</li>
+
+<li><strong>اقتصود کلی (Economy)</strong>: <strong>مزایا</strong>: ۲۲٪ شرکت‌ها به محلی مهاجرت می‌کنند – GDP اروپا ۰.۵٪ افزایش با پایداری. <strong>معایب</strong>: رقابت با Nvidia/Intel، ۲۰٪ سهم بازار را تهدید می‌کند – نابرابری، ۱۵٪ SMEها را عقب می‌اندازد. درس: صندوق‌های حمایتی برای SMEها.</li>
+</ul>
+
+<p>درس کلی: IPU 3.0، AI را محلی می‌کند – در ایران، با ۳۰٪ وابستگی به ابر خارجی (وزارت ارتباطات ۲۰۲۵)، چیپ‌های محلی برای بهداشت و مالی ضروری است، اما با تنوع زنجیره.</p>
+
+<p>سهام Graphcore-backed (مانند خصوصی) رشد گزارش شد.</p>
+
+<h4>پیامدها: مهاجرت ۲۲٪ شرکت‌ها به محلی، رقابت شدیدتر و تحول پایداری</h4>
+
+<p>پیامدهای IPU 3.0، چندبعدی است:</p>
+
+<ul>
+<li><strong>اقتصادی</strong>: ۲۲٪ شرکت‌ها به محلی مهاجرت می‌کنند – بازار AI محلی ۳۰٪ رشد می‌کند.</li>
+
+<li><strong>رقابتی</strong>: رقابت با Intel داغ‌تر می‌شود – Nvidia ۲۰٪ سهم اروپا را از دست می‌دهد.</li>
+
+<li><strong>استراتژیک</strong>: ۲۵٪ کشورها حاکمیت AI وضع می‌کنند – ایران می‌تواند با چیپ محلی، ۱۰٪ وابستگی را کم کند.</li>
+</ul>
+
+<h4>نتیجه‌گیری: بی‌بی‌سی، صدای رونمایی Graphcore – IPU 3.0، کلید AI محلی و سبز</h4>
+
+<p>گزارش بی‌بی‌سی، IPU 3.0 را پایدارکننده AI محلی نشان می‌دهد – با مصرف ۴۰٪ کمتر و دقت ۹۷٪، ۲۲٪ شرکت‌ها را از Nvidia دور می‌کند و رقابت با Intel را شدیدتر می‌سازد. جهان، به ویژه ایران، باید محلی‌سازی را اولویت دهد: هوش مصنوعی نه وابسته، بلکه سبز و مستقل است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</a></p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"استارتاپ"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-12-17T11:29:04.000Z","children":"۲۶ آذر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۶"," ","دقیقه مطالعه"]}],[["$","span","استارتاپ",{"className":"NewsExperience-module__WTt2zq__catChip","children":"استارتاپ"}],["$","span","تراشه",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تراشه"}],["$","span","سخت-افزار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سخت افزار"}]]]}],["$","h1",null,{"children":"استارت‌آپ Graphcore چیپ IPU 3.0 را برای AI محلی رونمایی کرد، مصرف انرژی ۴۰٪ کمتر"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"AI محلی را پایدارتر می‌کند، ممکن است ۲۲٪ شرکت‌ها را از Nvidia دور کند و رقابت با Intel را شدیدتر سازد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+29:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2a:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","bmw",{"children":["$","bdi",null,{"children":["#","BMW"]}]}],["$","span","england",{"children":["$","bdi",null,{"children":["#","England"]}]}],["$","span","graphcore",{"children":["$","bdi",null,{"children":["#","Graphcore"]}]}],["$","span","h100",{"children":["$","bdi",null,{"children":["#","H100"]}]}],["$","span","hardware",{"children":["$","bdi",null,{"children":["#","Hardware"]}]}],["$","span","mimd",{"children":["$","bdi",null,{"children":["#","MIMD"]}]}],["$","span","multiple-instruction-multiple-data",{"children":["$","bdi",null,{"children":["#","Multiple Instruction Multiple Data"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L3","idehjo",{"href":"/fa/products/idehjo","children":["ایده‌جو"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-9532",{"href":"/fa/news/openai-با-broadcom-وارد-همکاری-ساخت-چیپ-سفارشی-میش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-14T08:35:06.000Z","children":"۲۲ مهر ۱۴۰۴"}],["$","h3",null,{"children":"OpenAI با Broadcom وارد همکاری ساخت چیپ سفارشی می‌شود"}],["$","p",null,{"children":"OpenAI اعلام کرده است که با Broadcom همکاری خواهد کرد تا اولین چیپ هوش مصنوعی اختصاصی خود را طراحی کنند، با هدف استقرار در زیرساخت محاسباتی عظیم در بازه زمانی ۲۰۲۶ تا ۲۰۲۹."}]]}],["$","$L3","legacy-12164",{"href":"/fa/news/آیا-nvidia-هوش-مصنوعی-نظامی-چین-را-تقویت-می","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-21T10:40:43.000Z","children":"۳۰ آذر ۱۴۰۴"}],["$","h3",null,{"children":"آیا Nvidia هوش مصنوعی نظامی چین را تقویت می‌کند؟"}],["$","p",null,{"children":"تنش‌های AI جهانی را افزایش می‌دهد، ممکن است ۲۰٪ سیاست‌های صادراتی را تغییر دهد."}]]}],["$","$L3","legacy-11820",{"href":"/fa/news/مشکل-۴۰۰-میلیارد-دلاری-هوش-مصنوعی،-آیا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-11T08:01:01.000Z","children":"۲۰ آذر ۱۴۰۴"}],["$","h3",null,{"children":"مشکل ۴۰۰ میلیارد دلاری هوش مصنوعی، آیا چیپ‌ها خیلی سریع قدیمی می‌شوند؟"}],["$","p",null,{"children":"زنجیره تأمین AI را بازسازی می‌کند، ممکن است ۲۵٪ سرمایه‌گذاری‌ها را به چیپ‌های پایدار سوق دهد و رقابت با TSMC را شدیدتر سازد."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/مایکروسافت-azure-ai-studio-را-با-ابزارهای-agentic-بهروز","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"مایکروسافت Azure AI Studio را با ابزارهای Agentic به‌روزرسانی کرد، دقت ۹۷٪ در Workflow"}]]}],["$","$L3",null,{"href":"/fa/news/ai-عامل-۳۴٪-رشد-بهرهوری-در-صنایع-تولیدی","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"AI عامل ۳۴٪ رشد بهره‌وری در صنایع تولیدی تا ۲۰۳۰، تمرکز روی رباتیک"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"استارت‌آپ Graphcore چیپ IPU 3.0 را برای AI محلی رونمایی کرد، مصرف انرژی ۴۰٪ کمتر | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"AI محلی را پایدارتر می‌کند، ممکن است ۲۲٪ شرکت‌ها را از Nvidia دور کند و رقابت با Intel را شدیدتر سازد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A2%D9%BE-graphcore-%DA%86%DB%8C%D9%BE-ipu-3-0-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-ai-%D9%85%D8%AD%D9%84%DB%8C-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A2%D9%BE-graphcore-%DA%86%DB%8C%D9%BE-ipu-3-0-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-ai-%D9%85%D8%AD%D9%84%DB%8C-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A2%D9%BE-graphcore-%DA%86%DB%8C%D9%BE-ipu-3-0-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-ai-%D9%85%D8%AD%D9%84%DB%8C-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A2%D9%BE-graphcore-%DA%86%DB%8C%D9%BE-ipu-3-0-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-ai-%D9%85%D8%AD%D9%84%DB%8C-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"استارت‌آپ Graphcore چیپ IPU 3.0 را برای AI محلی رونمایی کرد، مصرف انرژی ۴۰٪ کمتر"}],["$","meta","17",{"property":"og:description","content":"AI محلی را پایدارتر می‌کند، ممکن است ۲۲٪ شرکت‌ها را از Nvidia دور کند و رقابت با Intel را شدیدتر سازد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A2%D9%BE-graphcore-%DA%86%DB%8C%D9%BE-ipu-3-0-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-ai-%D9%85%D8%AD%D9%84%DB%8C-%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"استارت‌آپ Graphcore چیپ IPU 3.0 را برای AI محلی رونمایی کرد، مصرف انرژی ۴۰٪ کمتر"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-12-17T11:29:04.000Z"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}]}],"$L28"]}]
+10:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+16:true
+2b:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","27",{"property":"article:modified_time","content":"2025-12-17T11:29:51.000Z"}]
+1d:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1e:["$","meta","29",{"name":"twitter:title","content":"استارت‌آپ Graphcore چیپ IPU 3.0 را برای AI محلی رونمایی کرد، مصرف انرژی ۴۰٪ کمتر"}]
+1f:["$","meta","30",{"name":"twitter:description","content":"AI محلی را پایدارتر می‌کند، ممکن است ۲۲٪ شرکت‌ها را از Nvidia دور کند و رقابت با Intel را شدیدتر سازد."}]
+20:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+21:["$","meta","32",{"name":"twitter:image:alt","content":"استارت‌آپ Graphcore چیپ IPU 3.0 را برای AI محلی رونمایی کرد، مصرف انرژی ۴۰٪ کمتر"}]
+22:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+23:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+24:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+25:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+26:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+27:["$","$L2b","38",{}]
+28:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

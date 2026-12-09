@@ -1,0 +1,142 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7ab,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/پذیرش-هوش-مصنوعی،-استخدام-در-سطوح-پایی#article","headline":"پذیرش هوش مصنوعی، استخدام در سطوح پایین را مختل می‌کند","description":"این مقاله نشان می‌دهد که پذیرش AI مولد می‌تواند به عنوان یک تغییر تکنولوژیک biased به سمت seniority عمل کند. این یعنی AI بیشتر بر کارگران junior (با سابقه کم) تأثیر منفی می‌گذارد، در حالی که کارگران senior (با سابقه بالا) کمتر آسیب می‌بینند یا حتی سود می‌برند.","inLanguage":"en-US","datePublished":"2025-09-02T17:04:28.000Z","dateModified":"2025-09-02T17:07:03.000Z","articleSection":"استخدام","keywords":"AI, ChatGPT, Generative AI, HR, Human Resources, Skill-Biased Technological Change, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/پذیرش-هوش-مصنوعی،-استخدام-در-سطوح-پایی"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/پذیرش-هوش-مصنوعی،-استخدام-در-سطوح-پایی#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"استخدام","item":"https://amirmotefaker.ir/en/news/پذیرش-هوش-مصنوعی،-استخدام-در-سطوح-پایی"}]}]}4:T2b4e,<p>در دنیای امروز که هوش مصنوعی مولد (Generative AI) به سرعت در حال گسترش است، بحث‌های زیادی در مورد تأثیر آن بر بازار کار مطرح می‌شود. یکی از جنبه‌های کلیدی این تأثیر، تغییر در ساختار استخدام بر اساس سطح seniority (سابقه کاری) است. مطالعه اخیر با عنوان <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5425555" target="_blank">&#8220;Generative AI as Seniority-Biased Technological Change: Evidence from U.S. Resume and Job Posting Data&#8221; توسط سید محمد حسین (Seyed M. Hosseini) و گای لیختینگر (Guy Lichtinger)</a> از دانشگاه هاروارد، که در آگوست ۲۰۲۵ منتشر شده، نشان می‌دهد که پذیرش AI مولد می‌تواند به عنوان یک تغییر تکنولوژیک biased به سمت seniority عمل کند. این یعنی AI بیشتر بر کارگران junior (با سابقه کم) تأثیر منفی می‌گذارد، در حالی که کارگران senior (با سابقه بالا) کمتر آسیب می‌بینند یا حتی سود می‌برند. این مقاله بر اساس داده‌های عظیم رزومه و آگهی‌های شغلی از ۶۲ میلیون کارگر در ۲۸۵,۰۰۰ شرکت آمریکایی (از ۲۰۱۵ تا ۲۰۲۵) انجام شده و شواهد اولیه‌ای از این پدیده ارائه می‌دهد. در این مقاله جامع، زمینه، روش‌شناسی، نتایج، مکانیسم‌ها، و پیامدهای این مطالعه را بررسی می‌کنم، با تمرکز بر اینکه چگونه AI می‌تواند پله‌های پایین نردبان شغلی را از بین ببرد و تأثیرات بلندمدت آن بر نابرابری و پویایی بازار کار.</p>
+
+<p><strong>زمینه تئوریک و اهمیت موضوع</strong></p>
+
+<p>تغییر تکنولوژیک biased به سمت مهارت (Skill-Biased Technological Change یا SBTC) از دهه‌ها پیش مورد مطالعه بوده است. مطالعات کلاسیک مانند Autor et al. (2003) نشان می‌دهند که فناوری‌هایی مانند کامپیوترها، کارهای روتین را جایگزین می‌کنند و تقاضا برای کارهای پیچیده را افزایش می‌دهند، که منجر به قطبی‌شدن بازار کار (کاهش کارهای میان‌مهارتی و افزایش کارهای بالا و پایین‌مهارتی) می‌شود. حالا، AI مولد – مانند ChatGPT یا مدل‌های مشابه – این مفهوم را به سطح seniority گسترش می‌دهد. کارهای junior اغلب شامل وظایف روتین اما شناختی (مانند دیباگ کد، بررسی اسناد قانونی یا تحلیل داده‌های ساده) هستند که AI می‌تواند آن‌ها را اتومات کند. در مقابل، کارهای senior بیشتر بر حل مسائل پیچیده، مدیریت و تصمیم‌گیری تمرکز دارند که AI هنوز نمی‌تواند کامل جایگزین کند.</p>
+
+<p>اهمیت این موضوع فراتر از شغل‌های از دست‌رفته است. رشد دستمزد مادام‌العمر فارغ‌التحصیلان دانشگاهی عمدتاً از پیشرفت درون‌شرکتی (از junior به senior) ناشی می‌شود (Deming, 2023). اگر AI پله‌های پایین را از بین ببرد، این می‌تواند به کاهش پرمیوم دانشگاهی، کاهش تحرک اجتماعی و افزایش نابرابری منجر شود. مطالعات تجربی اخیر مانند Noy and Zhang (2023) نشان می‌دهند که AI بهره‌وری juniorها را افزایش می‌دهد، اما این مطالعه نشان می‌دهد که در عمل، شرکت‌ها ممکن است استخدام junior را کاهش دهند.</p>
+
+<p><strong>روش‌شناسی مطالعه</strong></p>
+
+<p>نویسندگان از داده‌های LinkedIn (از Revelio Labs) استفاده کرده‌اند، که شامل ۱۵۶ میلیون موقعیت شغلی از ۶۲ میلیون کارگر در ۲۸۵,۰۰۰ شرکت آمریکایی از ۲۰۱۵ تا ۲۰۲۵ است. این داده‌ها با ۲۴۵ میلیون آگهی شغلی ترکیب شده تا پویایی درون‌شرکتی بر اساس seniority بررسی شود.</p>
+
+<ul>
+<li><strong>تعریف seniority</strong>: سطوح standardized به Entry/Junior (junior) و Associate+ (senior) تقسیم شده‌اند.</li>
+
+<li><strong>شناسایی شرکت‌های adopter AI</strong>: با تحلیل متن آگهی‌ها برای نقش‌های &#8220;AI integrator&#8221; (مانند استخدام متخصصان برای ادغام AI در عملیات شرکت). ۱۰,۵۹۹ شرکت (۳.۷%) adopter شناسایی شدند، عمدتاً از ۲۰۲۳ به بعد.</li>
+
+<li><strong>روش‌های آماری</strong>:
+<ul>
+<li>Difference-in-Differences (DiD): مقایسه adopter و non-adopter در استخدام junior و senior.</li>
+
+<li>Triple-Differences: کنترل شوک‌های شرکتی با fixed effects.</li>
+
+<li>تجزیه تغییرات: به inflows (hiring)، outflows (separations) و promotions.</li>
+</ul>
+</li>
+
+<li><strong>heterogeneity</strong>: بر اساس صنعت، آموزش (کیفیت دانشگاه با مقیاس ۱-۵) بررسی شده.</li>
+</ul>
+
+<p>این روش‌شناسی قوی است، اما محدودیت‌هایی مانند عدم تصادفی بودن adopterها و تمرکز بر شرکت‌های بزرگ دارد.</p>
+
+<p><strong>نتایج کلیدی</strong></p>
+
+<ul>
+<li><strong>الگوی کلی</strong>: از ۲۰۱۵ تا ۲۰۲۲، استخدام junior و senior مشابه بود. از Q1 ۲۰۲۳ (شروع انتشار AI مولد مانند ChatGPT)، استخدام junior در adopterها ۷.۷% کاهش یافت، در حالی که senior افزایش یافت (شکل ۳ PDF).</li>
+
+<li><strong>مکانیسم‌ها</strong>: کاهش junior عمدتاً از کند شدن hiring (۳.۷ نفر کمتر در هر فصل) ناشی می‌شود، نه separations (که حتی کاهش یافت). promotions juniorها افزایش یافت (۰.۴ نفر بیشتر)، نشان‌دهنده تلاش شرکت‌ها برای حفظ talent موجود (جدول ۲ PDF).</li>
+
+<li><strong>تفاوت‌های بخشی</strong>: بیشترین کاهش در wholesale/retail (۴۰%)، جایی که وظایف junior (مانند خدمات مشتریان) با AI اتومات می‌شود (شکل ۵ PDF).</li>
+
+<li><strong>heterogeneity آموزشی</strong>: الگوی U-shaped: بیشترین کاهش در mid-tier (tier ۲ و ۳)، کمترین در elite (tier ۱) و low-tier (tier ۵). این نشان می‌دهد AI mid-tier را بیشتر جایگزین می‌کند، در حالی که eliteها ارزشمندتر و low-tierها ارزان‌تر هستند (شکل ۶ و ۷ PDF).</li>
+</ul>
+
+<p>این نتایج شواهد اولیه‌ای از AI به عنوان تغییر biased به سمت seniority ارائه می‌دهند.</p>
+
+<p><strong>تحلیل و مکانیسم‌ها</strong></p>
+
+<p>تحلیل نشان می‌دهد AI مولد کارهای روتین شناختی juniorها را جایگزین می‌کند، که منجر به کاهش استخدام می‌شود. مکانیسم‌ها:</p>
+
+<ul>
+<li><strong>کاهش hiring</strong>: شرکت‌ها با AI نیاز کمتری به juniorهای جدید دارند.</li>
+
+<li><strong>افزایش promotions</strong>: juniorهای موجود ممکن است سریع‌تر ارتقا یابند، زیرا AI وظایف پایه را بر عهده می‌گیرد.</li>
+
+<li><strong>تأثیر نابرابری</strong>: کاهش استخدام junior می‌تواند پرمیوم دانشگاهی را کاهش دهد و نابرابری را افزایش دهد، زیرا شروع شغلی سخت‌تر می‌شود.</li>
+
+<li><strong>مقایسه با SBTC</strong>: مانند SBTC که mid-skill را کاهش داد، AI seniority را biased می‌کند و juniorها را آسیب‌پذیر می‌سازد.</li>
+</ul>
+
+<p><strong>پیامدهای اقتصادی و اجتماعی</strong></p>
+
+<ul>
+<li><strong>اقتصادی</strong>: کاهش استخدام junior می‌تواند رشد دستمزد مادام‌العمر را کاهش دهد و نابرابری را افزایش دهد (Guvenen et al., 2022). شرکت‌ها ممکن است بهره‌وری را افزایش دهند، اما بازار کار برای جوانان سخت‌تر می‌شود.</li>
+
+<li><strong>اجتماعی</strong>: کاهش فرصت‌های شغلی برای فارغ‌التحصیلان می‌تواند تحرک اجتماعی را کاهش دهد. U-shaped نشان می‌دهد mid-tier (اکثریت) بیشترین آسیب را می‌بینند، که می‌تواند طبقه متوسط را تضعیف کند.</li>
+</ul>
+
+<p><strong>چالش‌ها و محدودیت‌ها</strong></p>
+
+<ul>
+<li><strong>تصادفی نبودن</strong>: adopterها شرکت‌های بزرگ‌تر و دانش‌محور هستند، که ممکن است نتایج را biased کند.</li>
+
+<li><strong>دوره کوتاه</strong>: مطالعه تا ۲۰۲۵ است و اثرات بلندمدت ناشناخته.</li>
+
+<li><strong>تعریف AI</strong>: تمرکز بر &#8220;AI integrator&#8221; ممکن است adopterهای بدون آگهی را از دست بدهد.</li>
+</ul>
+
+<p><strong>چشم‌انداز آینده و پیشنهادها</strong></p>
+
+<p>با گسترش AI، انتظار می‌رود تأثیر بر juniorها افزایش یابد. پیشنهادها:</p>
+
+<ul>
+<li><strong>برای شرکت‌ها</strong>: تمرکز بر آموزش juniorها برای نقش‌های senior.</li>
+
+<li><strong>برای سیاست‌گذاران</strong>: برنامه‌های آموزشی برای مقابله با بیکاری جوانان و قوانین برای توزیع عادلانه مزایای AI.</li>
+
+<li><strong>برای محققان</strong>: مطالعات بلندمدت برای بررسی اثرات بر نابرابری.</li>
+</ul>
+
+<p><strong>نتیجه‌گیری</strong></p>
+
+<p>این مطالعه شواهد محکمی ارائه می‌دهد که AI مولد استخدام junior را مختل می‌کند و بازار کار را biased به سمت senior می‌کند. این می‌تواند پیامدهای عمیقی برای نابرابری داشته باشد، اما با سیاست‌های مناسب، فرصت‌هایی برای نوآوری ایجاد می‌کند.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"استخدام"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-02T17:04:28.000Z","children":"September 2, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","استخدام",{"className":"NewsExperience-module__WTt2zq__catChip","children":"استخدام"}],["$","span","منابع-انسانی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"منابع انسانی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"پذیرش هوش مصنوعی، استخدام در سطوح پایین را مختل می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این مقاله نشان می‌دهد که پذیرش AI مولد می‌تواند به عنوان یک تغییر تکنولوژیک biased به سمت seniority عمل کند. این یعنی AI بیشتر بر کارگران junior (با سابقه کم) تأثیر منفی می‌گذارد، در حالی که کارگران senior (با سابقه بالا) کمتر آسیب می‌بینند یا حتی سود می‌برند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","generative-ai",{"children":["$","bdi",null,{"children":["#","Generative AI"]}]}],["$","span","hr",{"children":["$","bdi",null,{"children":["#","HR"]}]}],["$","span","human-resources",{"children":["$","bdi",null,{"children":["#","Human Resources"]}]}],["$","span","skill-biased-technological-change",{"children":["$","bdi",null,{"children":["#","Skill-Biased Technological Change"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10574",{"href":"/en/news/کارکنان-عادی-به-کاربران-قدرتمند-ai-تبدی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-10T09:39:24.000Z","children":"November 10, 2025"}],["$","h3",null,{"children":"کارکنان عادی به “کاربران قدرتمند AI” تبدیل می‌شوند و همکاران را پشت سر می‌گذارند"}],["$","p",null,{"children":"این روند، شکاف مهارتی در محیط کار را عمیق‌تر کرده و شرکت‌ها را وادار به آموزش اجباری AI می‌کند. با ۱۶ لایک و ۱ ریتوییت در X، این خبر ترند شده و بر تحول شغلی AI تأکید دارد."}]]}],["$","$L3","legacy-12207",{"href":"/en/news/اخراجهای-ناشی-از-هوش-مصنوعی-در-آمازو","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-23T10:38:30.000Z","children":"December 23, 2025"}],["$","h3",null,{"children":"اخراج‌های ناشی از هوش مصنوعی در آمازون و مایکروسافت در ۲۰۲۵"}],["$","p",null,{"children":"بازار کار را تغییر می‌دهد، ممکن است بحث‌های UBI را ۳۰٪ افزایش دهد."}]]}],["$","$L3","legacy-12110",{"href":"/en/news/گوگل-۲۰٪-مهندسان-نرمافزار-ai-خود-را-از-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-20T08:08:20.000Z","children":"December 20, 2025"}],["$","h3",null,{"children":"گوگل ۲۰٪ مهندسان نرم‌افزار AI خود را از کارمندان سابق استخدام کرد"}],["$","p",null,{"children":"رقابت برای استعدادهای AI را شدیدتر می‌کند، ممکن است ۲۵٪ شرکت‌های فناوری را به استخدام مجدد وامی‌دارد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/تب-طلای-هوش-مصنوعی-فراتر-از-تراشهها-م","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"تب طلای هوش مصنوعی فراتر از تراشه‌ها می‌رود"}]]}],["$","$L3",null,{"href":"/en/news/تلاش-چین-برای-خودکفایی-در-هوش-مصنوعی،-ب","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"تلاش چین برای خودکفایی در هوش مصنوعی، برندگان غیرمنتظره‌ای را به همراه دارد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"پذیرش هوش مصنوعی، استخدام در سطوح پایین را مختل می‌کند | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"این مقاله نشان می‌دهد که پذیرش AI مولد می‌تواند به عنوان یک تغییر تکنولوژیک biased به سمت seniority عمل کند. این یعنی AI بیشتر بر کارگران junior (با سابقه کم) تأثیر منفی می‌گذارد، در حالی که کارگران senior (با سابقه بالا) کمتر آسیب می‌بینند یا حتی سود می‌برند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D9%BE%D8%B0%DB%8C%D8%B1%D8%B4-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%D8%8C-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%AF%D8%B1-%D8%B3%D8%B7%D9%88%D8%AD-%D9%BE%D8%A7%DB%8C%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%BE%D8%B0%DB%8C%D8%B1%D8%B4-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%D8%8C-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%AF%D8%B1-%D8%B3%D8%B7%D9%88%D8%AD-%D9%BE%D8%A7%DB%8C%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%BE%D8%B0%DB%8C%D8%B1%D8%B4-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%D8%8C-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%AF%D8%B1-%D8%B3%D8%B7%D9%88%D8%AD-%D9%BE%D8%A7%DB%8C%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%BE%D8%B0%DB%8C%D8%B1%D8%B4-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%D8%8C-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%AF%D8%B1-%D8%B3%D8%B7%D9%88%D8%AD-%D9%BE%D8%A7%DB%8C%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"پذیرش هوش مصنوعی، استخدام در سطوح پایین را مختل می‌کند"}],["$","meta","17",{"property":"og:description","content":"این مقاله نشان می‌دهد که پذیرش AI مولد می‌تواند به عنوان یک تغییر تکنولوژیک biased به سمت seniority عمل کند. این یعنی AI بیشتر بر کارگران junior (با سابقه کم) تأثیر منفی می‌گذارد، در حالی که کارگران senior (با سابقه بالا) کمتر آسیب می‌بینند یا حتی سود می‌برند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D9%BE%D8%B0%DB%8C%D8%B1%D8%B4-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%D8%8C-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%AF%D8%B1-%D8%B3%D8%B7%D9%88%D8%AD-%D9%BE%D8%A7%DB%8C%DB%8C/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}]
+f:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+15:true
+2f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1c:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1d:["$","meta","24",{"property":"og:image:alt","content":"پذیرش هوش مصنوعی، استخدام در سطوح پایین را مختل می‌کند"}]
+1e:["$","meta","25",{"property":"og:type","content":"article"}]
+1f:["$","meta","26",{"property":"article:published_time","content":"2025-09-02T17:04:28.000Z"}]
+20:["$","meta","27",{"property":"article:modified_time","content":"2025-09-02T17:07:03.000Z"}]
+21:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","29",{"name":"twitter:title","content":"پذیرش هوش مصنوعی، استخدام در سطوح پایین را مختل می‌کند"}]
+23:["$","meta","30",{"name":"twitter:description","content":"این مقاله نشان می‌دهد که پذیرش AI مولد می‌تواند به عنوان یک تغییر تکنولوژیک biased به سمت seniority عمل کند. این یعنی AI بیشتر بر کارگران junior (با سابقه کم) تأثیر منفی می‌گذارد، در حالی که کارگران senior (با سابقه بالا) کمتر آسیب می‌بینند یا حتی سود می‌برند."}]
+24:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+25:["$","meta","32",{"name":"twitter:image:alt","content":"پذیرش هوش مصنوعی، استخدام در سطوح پایین را مختل می‌کند"}]
+26:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+27:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+28:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+29:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2a:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2b:["$","$L2f","38",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

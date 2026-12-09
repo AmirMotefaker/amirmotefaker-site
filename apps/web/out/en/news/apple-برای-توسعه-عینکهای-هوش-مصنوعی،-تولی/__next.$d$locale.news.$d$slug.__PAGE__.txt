@@ -1,0 +1,158 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T867,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/apple-برای-توسعه-عینکهای-هوش-مصنوعی،-تولی#article","headline":"Apple برای توسعه عینک‌های هوش مصنوعی، تولید Vision Pro را متوقف کرده است.","description":"اپل، که Vision Pro رو در فوریه ۲۰۲۴ با قیمت ۳۴۹۹ دلار عرضه کرد، حالا پروژه N100 (نسخه ارزان‌تر و سبک‌تر هدست برای عرضه در ۲۰۲۷) رو متوقف کرده تا روی عینک‌های هوشمند AI تمرکز کنه. این عینک‌ها دو مدل دارن: N50 (بدون نمایشگر، جفت‌شونده با آیفون، رونمایی احتمالی سال آینده و عرضه ۲۰۲۷) و مدل پیشرفته با نمایشگر (عرضه ۲۰۲۸، ر","inLanguage":"en-US","datePublished":"2025-10-04T09:19:39.000Z","dateModified":"2025-10-04T09:21:31.000Z","articleSection":"دستگاه پوشیدنی","keywords":"AI, AI Glasses, Apple, N50, Project Astra, Ray-Ban, Siri, Vision Pro, Wearables, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/apple-برای-توسعه-عینکهای-هوش-مصنوعی،-تولی"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/apple-برای-توسعه-عینکهای-هوش-مصنوعی،-تولی#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"دستگاه پوشیدنی","item":"https://amirmotefaker.ir/en/news/apple-برای-توسعه-عینکهای-هوش-مصنوعی،-تولی"}]}]}4:T2da7,<p>این خبر بر اساس گزارش بلومبرگ و تأیید رویترز منتشر شده و یکی از تغییرات استراتژیک بزرگ اپل در حوزه واقعیت ترکیبی و پوشیدنی‌هاست. در تاریخ ۱ اکتبر ۲۰۲۵ گزارش شد که اپل پروژه ارتقای هدست Vision Pro رو موقتاً متوقف کرده و منابعش رو به سمت توسعه <a href="https://www.bloomberg.com/news/articles/2025-10-01/apple-shelves-vision-headset-revamp-to-prioritize-meta-like-ai-smart-glasses" target="_blank">عینک‌های هوشمند مبتنی بر AI</a> هدایت می‌کنه – شبیه به محصولات متا. این تصمیم داخلی هفته گذشته اعلام شده و نشون‌دهنده اولویت‌بندی اپل برای ورود سریع‌تر به بازار <a href="https://www.reuters.com/technology/apple-halts-vision-pro-overhaul-focus-ai-glasses-bloomberg-news-reports-2025-10-01/" target="_blank">عینک‌های AI</a>ه، جایی که متا پیشتازه. در ادامه، این خبر رو با جزئیات کامل تحلیل می‌کنم: از زمینه و دلایل گرفته تا جزئیات فنی، timelines، رقابت و تأثیرات آینده. تحلیل بر اساس محتوای دو منبع رسمیه و سعی کردم جنبه‌های استراتژیک، بازاری و فنی رو پوشش بدم.</p>
+
+<h4>چیستی و زمینه خبر</h4>
+
+<p>اپل، که Vision Pro رو در فوریه ۲۰۲۴ با قیمت ۳۴۹۹ دلار عرضه کرد، حالا پروژه N100 (نسخه ارزان‌تر و سبک‌تر هدست برای عرضه در ۲۰۲۷) رو متوقف کرده تا روی عینک‌های هوشمند AI تمرکز کنه. این عینک‌ها دو مدل دارن: N50 (بدون نمایشگر، جفت‌شونده با آیفون، رونمایی احتمالی سال آینده و عرضه ۲۰۲۷) و مدل پیشرفته با نمایشگر (عرضه ۲۰۲۸، رقیب مستقیم Ray-Ban Display متا با قیمت ۸۰۰ دلار). دلیل اصلی: فروش ضعیف Vision Pro به خاطر محتوای محدود و رقابت با گزینه‌های ارزان‌تر مثل Quest متا، در حالی که بازار عینک‌های AI در حال رشده.</p>
+
+<p>این تغییر بخشی از تلاش اپل برای جبران عقب‌ماندگی در AIه – مثلاً در رویداد اخیرشون، ارتقاهای آیفون (مثل iPhone Air) رو معرفی کردن اما کمتر به AI پرداختن، در حالی که گوگل با Gemini AI پیشتازه. اپل با این pivot، می‌خواد منابع (از جمله کارکنان) رو از N100 به عینک‌ها منتقل کنه تا سرعت توسعه رو بالا ببره.</p>
+
+<h4>دلایل توقف Vision Pro و تمرکز روی عینک‌ها</h4>
+
+<p>دلایل کلیدی:</p>
+
+<ul>
+<li><strong>عملکرد ضعیف Vision Pro</strong>: بعد از هیجان اولیه، فروشش افت کرده به خاطر کمبود محتوای主流 و رقابت با هدست‌های ارزان‌تر متا. این باعث شده اپل اولویت رو به محصولاتی بده که پتانسیل بازار بالاتری دارن.</li>
+
+<li><strong>فرصت در بازار AI glasses</strong>: متا اخیراً در سپتامبر ۲۰۲۵، عینک‌های Ray-Ban Display (با نمایشگر) و Oakley Vanguard (برای ورزشکاران) رو رونمایی کرد. اپل می‌خواد با عینک‌های AI محور (تمرکز روی تعامل صوتی و هوش مصنوعی) وارد این بازار بشه و عقب‌ماندگی رو جبران کنه.</li>
+
+<li><strong>بهینه‌سازی منابع</strong>: اعلام داخلی هفته گذشته، کارکنان N100 رو به پروژه عینک‌ها منتقل کرده تا timeline رو تسریع کنه.</li>
+</ul>
+
+<p>اپل در پاسخ به رویترز، از اظهارنظر خودداری کرده، اما منابع ناشناس بلومبرگ تأیید کردن که این تصمیم برای &#8220;رقابت مستقیم با متا&#8221; گرفته شده.</p>
+
+<h4>جزئیات پروژه‌ها و timelines</h4>
+
+<p>در جدول زیر، خلاصه‌ای از وضعیت پروژه‌ها رو می‌بینی:</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>پروژه</th>
+<th>توضیح</th>
+<th>timeline و وضعیت</th>
+<th>رقابت مستقیم</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Vision Pro (اصلی)</strong></td>
+<td>هدست واقعیت ترکیبی با قیمت ۳۴۹۹ دلار، عرضه فوریه ۲۰۲۴.</td>
+<td>در حال فروش، اما با چالش‌های محتوایی.</td>
+<td>Quest متا (ارزان‌تر).</td>
+</tr>
+<tr>
+<td><strong>N100 (ارتقای Vision Pro)</strong></td>
+<td>نسخه ارزان‌تر و سبک‌تر، بدون نمایشگر کامل.</td>
+<td>متوقف شده؛ منابع به عینک‌ها منتقل.</td>
+<td>&#8211;</td>
+</tr>
+<tr>
+<td><strong>عینک N50</strong></td>
+<td>بدون نمایشگر، جفت‌شونده با آیفون، تمرکز روی AI و تعامل صوتی.</td>
+<td>رونمایی احتمالی ۲۰۲۶، عرضه ۲۰۲۷.</td>
+<td>عینک‌های ساده متا.</td>
+</tr>
+<tr>
+<td><strong>عینک پیشرفته</strong></td>
+<td>با نمایشگر، AI محور، شبیه Ray-Ban Display.</td>
+<td>عرضه ۲۰۲۸، در حال تسریع توسعه.</td>
+<td>Ray-Ban Display متا (۸۰۰ دلار).</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>این timelines نشون می‌ده اپل می‌خواد زودتر از ۲۰۲۷ وارد بازار بشه، اما مدل پیشرفته هنوز دورتره.</p>
+
+<h4>مزایا و چالش‌ها برای اپل</h4>
+
+<p><strong>مزایا</strong>:</p>
+
+<ul>
+<li><strong>ورود سریع به بازار داغ</strong>: عینک‌های AI می‌تونن با اکوسیستم آیفون ادغام بشن و کاربران رو از متا دور کنن – مثلاً با ویژگی‌های صوتی AI که تعامل رو طبیعی‌تر می‌کنه.</li>
+
+<li><strong>جبران عقب‌ماندگی AI</strong>: این پروژه می‌تونه اپل رو در رقابت با گوگل و متا قوی‌تر کنه، به خصوص با تمرکز روی privacy و integration.</li>
+
+<li><strong>پتانسیل فروش</strong>: عینک‌ها سبک‌تر و ارزان‌تر از هدست‌ها هستن، که می‌تونه فروش رو تا ۲۰-۳۰% بالاتر ببره (بر اساس روندهای مشابه متا).</li>
+</ul>
+
+<p><strong>چالش‌ها</strong>:</p>
+
+<ul>
+<li><strong>تأخیر در Vision Pro</strong>: توقف N100 ممکنه هدست‌ها رو در بازار واقعیت ترکیبی ضعیف‌تر کنه، جایی که متا با Quest پیشتازه.</li>
+
+<li><strong>ریسک فنی</strong>: توسعه عینک‌های AI نیاز به پیشرفت‌های سخت‌افزاری داره، و اپل هنوز در AI عقبه.</li>
+
+<li><strong>واکنش بازار</strong>: سرمایه‌گذاران ممکنه این pivot رو مثبت ببینن (رشد در wearables)، اما اگر تأخیرها ادامه پیدا کنه، سهام اپل تحت تأثیر قرار بگیره.</li>
+</ul>
+
+<p>در کل، این استراتژی اپل رو به سمت &#8220;پوشیدنی‌های روزمره&#8221; می‌بره، نه هدست‌های سنگین.</p>
+
+<h4>تأثیرات آینده و implications</h4>
+
+<p>این خبر می‌تونه صنعت رو تغییر بده: اپل با ورود به عینک‌های AI، متا رو تحت فشار می‌ذاره و بازار wearables رو به سمت AI صوتی و بدون نمایشگر هل می‌ده. برای کاربران، یعنی گزینه‌های هوشمندانه‌تری مثل عینک‌هایی که با Siri ادغام می‌شن. اما اگر اپل نتونه timeline رو رعایت کنه، رقبا مثل گوگل (با Project Astra) جلو می‌زنن. در بلندمدت، این pivot نشون‌دهنده تمرکز اپل روی AI شخصی‌سازی‌شده‌ست و می‌تونه اکوسیستمش رو غنی‌تر کنه.</p>
+
+<h4>نتیجه‌گیری</h4>
+
+<p>توقف Vision Pro و تمرکز روی عینک‌های AI، یک تصمیم جسورانه از اپله که از ضعف‌های فعلیش درس می‌گیره و به فرصت‌های آینده چشم دوخته. این خبر نه تنها Vision Pro رو تحت‌الشعاع قرار می‌ده، بلکه آینده wearables رو هیجان‌انگیزتر می‌کنه.<br><br></p>
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"دستگاه پوشیدنی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-04T09:19:39.000Z","children":"October 4, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","دستگاه-پوشیدنی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"دستگاه پوشیدنی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Apple برای توسعه عینک‌های هوش مصنوعی، تولید Vision Pro را متوقف کرده است."}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"اپل، که Vision Pro رو در فوریه ۲۰۲۴ با قیمت ۳۴۹۹ دلار عرضه کرد، حالا پروژه N100 (نسخه ارزان‌تر و سبک‌تر هدست برای عرضه در ۲۰۲۷) رو متوقف کرده تا روی عینک‌های هوشمند AI تمرکز کنه. این عینک‌ها دو مدل دارن: N50 (بدون نمایشگر، جفت‌شونده با آیفون، رونمایی احتمالی سال آینده و عرضه ۲۰۲۷) و مدل پیشرفته با نمایشگر (عرضه ۲۰۲۸، ر"}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+30:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+31:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-glasses",{"children":["$","bdi",null,{"children":["#","AI Glasses"]}]}],["$","span","apple",{"children":["$","bdi",null,{"children":["#","Apple"]}]}],["$","span","n50",{"children":["$","bdi",null,{"children":["#","N50"]}]}],["$","span","project-astra",{"children":["$","bdi",null,{"children":["#","Project Astra"]}]}],["$","span","ray-ban",{"children":["$","bdi",null,{"children":["#","Ray-Ban"]}]}],["$","span","siri",{"children":["$","bdi",null,{"children":["#","Siri"]}]}],["$","span","vision-pro",{"children":["$","bdi",null,{"children":["#","Vision Pro"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-12653",{"href":"/en/news/افتتاح-نمایشگاه-فناوری-ces-2026-با-محوریت-هوش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-06T08:07:56.000Z","children":"January 6, 2026"}],["$","h3",null,{"children":"افتتاح نمایشگاه فناوری CES 2026 با محوریت هوش مصنوعی"}],["$","p",null,{"children":"نمایشگاه CES معمولاً روندهای فناوری سال آینده را مشخص می‌کند و تمرکز این دوره روی AI نشان می‌دهد که این فناوری همچنان نقش محوری در توسعه‌ی محصول، خدمات مصرفی و اینترنت اشیا خواهد داشت."}]]}],["$","$L3","legacy-10090",{"href":"/en/news/پلتفرم-عاملمحور-ai-وارد-محیط-مکنتریک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-24T16:48:44.000Z","children":"October 24, 2025"}],["$","h3",null,{"children":"پلتفرم عامل‌محور AI وارد محیط مک‌نتریکی می‌شود"}],["$","p",null,{"children":"شرکت OpenAI قصد دارد امکانات هوش مصنوعی مبتنی بر «عامل‌ها» (agentic AI) را برای کاربران Mac در محیط سازمانی معرفی کند و نرم‌افزاری به نام Sky را برای macOS به‌کار گیرد."}]]}],["$","$L3","legacy-9916",{"href":"/en/news/تیم-کوک-اعلام-کرد-apple-intelligence-ورود-سریعتری","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-20T08:55:16.000Z","children":"October 20, 2025"}],["$","h3",null,{"children":"تیم کوک اعلام کرد «Apple Intelligence» ورود سریع‌تری به بازار چین دارد"}],["$","p",null,{"children":"در کنفرانس شانگهای، مدیرعامل شرکت Apple از سرعت‌بخشی به طرح “Apple Intelligence” در چین خبر داد. او توسعه AI در محصولات اپل را مرتبط با بازار چین دانست و از نوآوری‌های توسعه‌دهندگان چینی تمجید کرد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/perplexity-مرورگر-comet-را-رایگان-میکند","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Perplexity مرورگر Comet را رایگان می‌کند"}]]}],["$","$L3",null,{"href":"/en/news/claude-به-slack-میآید-تا-کارهای-هوشمندانهتری","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"Claude به Slack می‌آید تا کارهای هوشمندانه‌تری انجام دهد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Apple برای توسعه عینک‌های هوش مصنوعی، تولید Vision Pro را متوقف کرده است. | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"اپل، که Vision Pro رو در فوریه ۲۰۲۴ با قیمت ۳۴۹۹ دلار عرضه کرد، حالا پروژه N100 (نسخه ارزان‌تر و سبک‌تر هدست برای عرضه در ۲۰۲۷) رو متوقف کرده تا روی عینک‌های هوشمند AI تمرکز کنه. این عینک‌ها دو مدل دارن: N50 (بدون نمایشگر، جفت‌شونده با آیفون، رونمایی احتمالی سال آینده و عرضه ۲۰۲۷) و مدل پیشرفته با نمایشگر (عرضه ۲۰۲۸، ر"}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/apple-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%B9%DB%8C%D9%86%DA%A9%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%D8%8C-%D8%AA%D9%88%D9%84%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/apple-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%B9%DB%8C%D9%86%DA%A9%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%D8%8C-%D8%AA%D9%88%D9%84%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/apple-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%B9%DB%8C%D9%86%DA%A9%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%D8%8C-%D8%AA%D9%88%D9%84%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/apple-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%B9%DB%8C%D9%86%DA%A9%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%D8%8C-%D8%AA%D9%88%D9%84%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"Apple برای توسعه عینک‌های هوش مصنوعی، تولید Vision Pro را متوقف کرده است."}],["$","meta","17",{"property":"og:description","content":"اپل، که Vision Pro رو در فوریه ۲۰۲۴ با قیمت ۳۴۹۹ دلار عرضه کرد، حالا پروژه N100 (نسخه ارزان‌تر و سبک‌تر هدست برای عرضه در ۲۰۲۷) رو متوقف کرده تا روی عینک‌های هوشمند AI تمرکز کنه. این عینک‌ها دو مدل دارن: N50 (بدون نمایشگر، جفت‌شونده با آیفون، رونمایی احتمالی سال آینده و عرضه ۲۰۲۷) و مدل پیشرفته با نمایشگر (عرضه ۲۰۲۸، ر"}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/apple-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%B9%DB%8C%D9%86%DA%A9%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%D8%8C-%D8%AA%D9%88%D9%84%DB%8C/"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}]}],"$L2f"]}]
+f:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+15:true
+32:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}]
+1c:["$","meta","20",{"property":"og:locale","content":"en_US"}]
+1d:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1e:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1f:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+20:["$","meta","24",{"property":"og:image:alt","content":"Apple برای توسعه عینک‌های هوش مصنوعی، تولید Vision Pro را متوقف کرده است."}]
+21:["$","meta","25",{"property":"og:type","content":"article"}]
+22:["$","meta","26",{"property":"article:published_time","content":"2025-10-04T09:19:39.000Z"}]
+23:["$","meta","27",{"property":"article:modified_time","content":"2025-10-04T09:21:31.000Z"}]
+24:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+25:["$","meta","29",{"name":"twitter:title","content":"Apple برای توسعه عینک‌های هوش مصنوعی، تولید Vision Pro را متوقف کرده است."}]
+26:["$","meta","30",{"name":"twitter:description","content":"اپل، که Vision Pro رو در فوریه ۲۰۲۴ با قیمت ۳۴۹۹ دلار عرضه کرد، حالا پروژه N100 (نسخه ارزان‌تر و سبک‌تر هدست برای عرضه در ۲۰۲۷) رو متوقف کرده تا روی عینک‌های هوشمند AI تمرکز کنه. این عینک‌ها دو مدل دارن: N50 (بدون نمایشگر، جفت‌شونده با آیفون، رونمایی احتمالی سال آینده و عرضه ۲۰۲۷) و مدل پیشرفته با نمایشگر (عرضه ۲۰۲۸، ر"}]
+27:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+28:["$","meta","32",{"name":"twitter:image:alt","content":"Apple برای توسعه عینک‌های هوش مصنوعی، تولید Vision Pro را متوقف کرده است."}]
+29:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+2a:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2b:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2c:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2d:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2e:["$","$L32","38",{}]
+2f:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

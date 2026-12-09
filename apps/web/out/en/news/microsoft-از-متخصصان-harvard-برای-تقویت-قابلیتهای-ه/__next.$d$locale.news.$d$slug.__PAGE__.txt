@@ -1,0 +1,114 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T8bd,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/microsoft-از-متخصصان-harvard-برای-تقویت-قابلیتهای-ه#article","headline":"Microsoft از متخصصان Harvard برای تقویت قابلیت‌های هوش مصنوعی پزشکی بهره می‌برد","description":"ماکروسافت، یک توافق لایسنسینگ است که به مایکروسافت اجازه می‌دهد از محتوای آموزشی و اطلاع‌رسانی سلامت هاروارد، شامل اطلاعات در مورد بیماری‌های خاص، درمان‌ها، پیشگیری و سبک زندگی سالم، استفاده کند. هاروارد محتوای خود را به عنوان منبع معتبر پزشکی ارائه می‌دهد، در حالی که مایکروسافت آن را در پلتفرم‌های AI خود ادغام می‌کند.","inLanguage":"en-US","datePublished":"2025-10-11T10:35:23.000Z","dateModified":"2025-10-11T10:37:43.000Z","articleSection":"پزشکی","keywords":"Agentic AI, AI, Apple, Copilot, Google, Harvard Health Publishing, Harvard Medical School, LLM, Med-PaLM, Microsoft, OpenAI, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/microsoft-از-متخصصان-harvard-برای-تقویت-قابلیتهای-ه"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/microsoft-از-متخصصان-harvard-برای-تقویت-قابلیتهای-ه#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"پزشکی","item":"https://amirmotefaker.ir/en/news/microsoft-از-متخصصان-harvard-برای-تقویت-قابلیتهای-ه"}]}]}4:T2b26,<p>مایکروسافت در تاریخ ۸ اکتبر ۲۰۲۵ (طبق گزارش‌های اولیه)، شراکت جدیدی با دانشکده پزشکی هاروارد (<a href="https://www.wsj.com/tech/ai/microsoft-healthcare-ai-harvard-health-36aca862" target="_blank">Harvard Medical School)</a> اعلام کرد تا محتوای سلامت مصرف‌کننده از انتشارات سلامت هاروارد (Harvard Health Publishing) را لایسنس کند. این همکاری، بخشی از استراتژی گسترده مایکروسافت برای کاهش وابستگی به OpenAI و تمرکز بر حوزه بهداشت و درمان به عنوان مسیری برای رهبری در هوش مصنوعی (AI) است. با ادغام محتوای معتبر هاروارد در دستیار Copilot، مایکروسافت به دنبال ارائه پاسخ‌های دقیق و قابل اعتماد به سؤالات پزشکی کاربران است، که این امر می‌تواند مایکروسافت را در رقابت با غول‌هایی مانند گوگل و اپن‌ای‌آی جلو بیندازد. در ادامه، بر اساس منابع معتبر، جزئیات را با ساختار تحلیل می‌کنم.</p>
+
+<h4>۱. ماهیت شراکت</h4>
+
+<p>این شراکت، یک توافق لایسنسینگ است که به مایکروسافت اجازه می‌دهد از محتوای آموزشی و اطلاع‌رسانی سلامت هاروارد – شامل اطلاعات در مورد بیماری‌های خاص، درمان‌ها، پیشگیری و سبک زندگی سالم – استفاده کند. هاروارد محتوای خود را به عنوان منبع معتبر پزشکی ارائه می‌دهد، در حالی که مایکروسافت آن را در پلتفرم‌های AI خود ادغام می‌کند. این همکاری، اولین گام جدی مایکروسافت برای &#8220;تنوع‌بخشی&#8221; منابع AI در حوزه سلامت است و به کاربران اجازه می‌دهد تا از طریق Copilot به اطلاعات پزشکی تأییدشده دسترسی داشته باشند، بدون نیاز به جستجوی دستی.</p>
+
+<h4>۲. اهداف و اهداف کلیدی</h4>
+
+<p>هدف اصلی، تقویت قابلیت‌های Copilot در پاسخ به سؤالات بهداشتی است، تا AI مایکروسافت بتواند &#8220;مشاوره سلامت قابل اعتماد&#8221; ارائه دهد. مایکروسافت این حوزه را به عنوان فرصتی برای &#8220;جلو زدن از رقبا&#8221; می‌بیند، زیرا بهداشت و درمان نیاز به دقت بالا و منابع معتبر دارد – جایی که مدل‌های عمومی مانند ChatGPT ممکن است خطاهای factual داشته باشند. این شراکت، بخشی از تلاش مایکروسافت برای استقلال از OpenAI است، که شامل افزایش کارکنان در آزمایشگاه داخلی AI تحت رهبری مصطفی سلیمان (CEO AI مایکروسافت) می‌شود. در نهایت، این اقدام به برندسازی Copilot به عنوان یک دستیار &#8220;قابل اعتماد در سلامت&#8221; کمک می‌کند.</p>
+
+<h4>۳. جزئیات فنی و ادغام</h4>
+
+<ul>
+<li><strong>ادغام در Copilot</strong>: نسخه جدید Copilot از محتوای هاروارد برای پاسخ به پرس‌وجوهای پزشکی استفاده خواهد کرد، مانند توضیح علائم بیماری یا توصیه‌های پیشگیری. این ادغام از طریق Azure (ابر مایکروسافت) انجام می‌شود و بر مدل‌های زبانی بزرگ (LLM) داخلی مایکروسافت تکیه دارد، نه صرفاً OpenAI.</li>
+
+<li><strong>فناوری‌های درگیر</strong>: تمرکز بر &#8220;AI agentic&#8221; برای تعاملات شخصی‌سازی‌شده، مانند پیشنهادهای سلامت بر اساس داده‌های کاربر (با حفظ حریم خصوصی). هیچ جزئیات فنی عمیقی مانند مدل‌های خاص (مثل Phi یا Llama) ذکر نشده، اما تأکید بر &#8220;تأییدشده بودن&#8221; محتوا برای کاهش هذیان‌های AI (hallucinations) است.</li>
+
+<li><strong>زمان‌بندی</strong>: به‌روزرسانی Copilot با این قابلیت‌ها &#8220;به زودی&#8221; منتشر می‌شود، اما تاریخ دقیق مشخص نیست. آزمایش‌های اولیه در حال انجام است.</li>
+</ul>
+
+<h4>۴. جنبه‌های مالی</h4>
+
+<p>مایکروسافت یک &#8220;هزینه لایسنسینگ&#8221; به هاروارد پرداخت خواهد کرد، اما مبلغ دقیق اعلام نشده (احتمالاً محرمانه). این توافق، بخشی از سرمایه‌گذاری‌های گسترده مایکروسافت در AI سلامت است، که قبلاً شامل میلیاردها دلار برای OpenAI و حالا تمرکز بر منابع داخلی می‌شود. هیچ جزئیات اضافی در مورد بودجه یا ROI ذکر نشده.</p>
+
+<h4>۵. نقل‌قول‌های کلیدی</h4>
+
+<ul>
+<li><strong>دومینیک کینگ، رئیس AI سلامت مایکروسافت</strong>: &#8220;هدف ما این است که Copilot بتواند مشاوره سلامت قابل اعتماد ارائه دهد، و شراکت با هاروارد این را ممکن می‌سازد.&#8221; (این نقل‌قول، بر اساس گزارش WSJ، بر اهمیت دقت در AI پزشکی تأکید دارد.)</li>
+
+<li><strong>از سوی هاروارد</strong>: هیچ نقل‌قول مستقیمی ذکر نشده، اما منابع اشاره می‌کنند که هاروارد این همکاری را فرصتی برای &#8220;رساندن تخصص پزشکی به میلیون‌ها کاربر از طریق AI&#8221; می‌بیند.</li>
+</ul>
+
+<h4>۶. تأثیرات بر بهداشت و درمان</h4>
+
+<ul>
+<li><strong>مثبت</strong>: دسترسی گسترده به اطلاعات پزشکی معتبر، کاهش misinformation در AI، و شتاب در ابزارهای تشخیصی/پیشگیری. این می‌تواند به میلیون‌ها کاربر Copilot (در اپلیکیشن‌های مایکروسافت مانند Teams یا Edge) کمک کند، به ویژه در کشورهای در حال توسعه.</li>
+
+<li><strong>چالش‌ها و انتقادها</strong>: نگرانی‌های حریم خصوصی داده‌های سلامت، خطر سوءاستفاده از AI در تشخیص (که نیاز به نظارت پزشکی دارد)، و اینکه مایکروسافت هنوز &#8220;در حال عقب‌ماندگی&#8221; از رقبا در AI پیشرفته است. همچنین، وابستگی به لایسنس‌ها ممکن است هزینه‌های بلندمدت ایجاد کند.</li>
+</ul>
+
+<h4>۷. زمینه و برنامه‌های آینده</h4>
+
+<p>این شراکت، ادامه تلاش مایکروسافت برای &#8220;استقلال AI&#8221; است، پس از تنش‌های اخیر با OpenAI (مانند اختلاف بر سر تبدیل به شرکت سودآور). مایکروسافت قبلاً در AI سلامت سرمایه‌گذاری کرده، مانند ابزارهای Nuance برای رونویسی پزشکی. آینده: گسترش به شراکت‌های بیشتر با دانشگاه‌ها، ادغام در Azure Health، و تمرکز بر AI multimodal (تصویربرداری پزشکی). با توجه به رقابت شدید (گوگل با Med-PaLM، اپل با HealthKit)، این گام می‌تواند مایکروسافت را به رهبر AI پزشکی تبدیل کند.</p>
+
+<p>در کل، این خبر نشان‌دهنده چرخش استراتژیک مایکروسافت به سوی AI تخصصی و قابل اعتماد است، با پتانسیل تحول در دسترسی به مراقبت‌های بهداشتی.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"پزشکی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-11T10:35:23.000Z","children":"October 11, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","پزشکی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"پزشکی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Microsoft از متخصصان Harvard برای تقویت قابلیت‌های هوش مصنوعی پزشکی بهره می‌برد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"ماکروسافت، یک توافق لایسنسینگ است که به مایکروسافت اجازه می‌دهد از محتوای آموزشی و اطلاع‌رسانی سلامت هاروارد، شامل اطلاعات در مورد بیماری‌های خاص، درمان‌ها، پیشگیری و سبک زندگی سالم، استفاده کند. هاروارد محتوای خود را به عنوان منبع معتبر پزشکی ارائه می‌دهد، در حالی که مایکروسافت آن را در پلتفرم‌های AI خود ادغام می‌کند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+31:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+32:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agentic-ai",{"children":["$","bdi",null,{"children":["#","Agentic AI"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","apple",{"children":["$","bdi",null,{"children":["#","Apple"]}]}],["$","span","copilot",{"children":["$","bdi",null,{"children":["#","Copilot"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","harvard-health-publishing",{"children":["$","bdi",null,{"children":["#","Harvard Health Publishing"]}]}],["$","span","harvard-medical-school",{"children":["$","bdi",null,{"children":["#","Harvard Medical School"]}]}],["$","span","llm",{"children":["$","bdi",null,{"children":["#","LLM"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"Linked portfolio products"}],["$","div",null,{"children":[["$","$L3","fahmio",{"href":"/en/products/fahmio","children":["Fahmio"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10500",{"href":"/en/news/microsoft-راهاندازی-تیم-سوپرهوش-با-تمرکز-ب","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-08T08:53:26.000Z","children":"November 8, 2025"}],["$","h3",null,{"children":"Microsoft راه‌اندازی تیم «سوپرهوش» با تمرکز بر تشخیص پزشکی"}],["$","p",null,{"children":"این حرکت نشان می‌دهد که مرحله‌ی بعدی AI، مدل‌های عمومی نیستند بلکه مدل‌های تخصصی و فوق‌پیشرفته هستند که در حوزه‌های خاص عملکرد انسان‌مانند یا فراترش خواهند داشت."}]]}],["$","$L3","legacy-11826",{"href":"/en/news/متا-مدل-ai-جدیدی-برای-رقابت-با-chatgpt-و-gemini-برنامه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-11T08:11:49.000Z","children":"December 11, 2025"}],["$","h3",null,{"children":"متا مدل AI جدیدی برای رقابت با ChatGPT و Gemini برنامه‌ریزی می‌کند"}],["$","p",null,{"children":"مدل‌های باز AI را رقابتی‌تر می‌کند، ممکن است ۲۲٪ توسعه‌دهندگان را از OpenAI دور کند و رقابت با Google را داغ‌تر سازد."}]]}],["$","$L3","legacy-10985",{"href":"/en/news/هشدار-تحلیلگر-bank-of-america-درباره-همکاری-شرکت","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-23T08:34:24.000Z","children":"November 23, 2025"}],["$","h3",null,{"children":"هشدار تحلیل‌گر Bank of America درباره همکاری شرکت‌های بزرگ با OpenAI"}],["$","p",null,{"children":"این خبر نشانه‌ است که صنعت هوش مصنوعی دارد از فاز «هیجان اولیه» عبور می‌کند و وارد فاز «ارزیابی ریسک و پایداری» شده است."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/مدل-استدلال-باز-و-جدید-محقق-هوش-مصنوعی-س","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"مدل استدلال باز و جدید محقق هوش مصنوعی سامسونگ، TRM، در مسائل خاص، از مدل‌هایی که ۱۰۰۰۰ برابر بزرگتر هستند، بهتر عمل می‌کند."}]]}],["$","$L3",null,{"href":"/en/news/xai-از-مدل-تولید-ویدیوی-هوش-مصنوعی-رونمای","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"xAI از مدل تولید ویدیوی هوش مصنوعی رونمایی می‌کند"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Microsoft از متخصصان Harvard برای تقویت قابلیت‌های هوش مصنوعی پزشکی بهره می‌برد | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"ماکروسافت، یک توافق لایسنسینگ است که به مایکروسافت اجازه می‌دهد از محتوای آموزشی و اطلاع‌رسانی سلامت هاروارد، شامل اطلاعات در مورد بیماری‌های خاص، درمان‌ها، پیشگیری و سبک زندگی سالم، استفاده کند. هاروارد محتوای خود را به عنوان منبع معتبر پزشکی ارائه می‌دهد، در حالی که مایکروسافت آن را در پلتفرم‌های AI خود ادغام می‌کند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/microsoft-%D8%A7%D8%B2-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A7%D9%86-harvard-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D9%82%D8%A7%D8%A8%D9%84%DB%8C%D8%AA%D9%87%D8%A7%DB%8C-%D9%87/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/microsoft-%D8%A7%D8%B2-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A7%D9%86-harvard-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D9%82%D8%A7%D8%A8%D9%84%DB%8C%D8%AA%D9%87%D8%A7%DB%8C-%D9%87/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/microsoft-%D8%A7%D8%B2-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A7%D9%86-harvard-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D9%82%D8%A7%D8%A8%D9%84%DB%8C%D8%AA%D9%87%D8%A7%DB%8C-%D9%87/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/microsoft-%D8%A7%D8%B2-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A7%D9%86-harvard-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D9%82%D8%A7%D8%A8%D9%84%DB%8C%D8%AA%D9%87%D8%A7%DB%8C-%D9%87/"}],["$","meta","16",{"property":"og:title","content":"Microsoft از متخصصان Harvard برای تقویت قابلیت‌های هوش مصنوعی پزشکی بهره می‌برد"}],["$","meta","17",{"property":"og:description","content":"ماکروسافت، یک توافق لایسنسینگ است که به مایکروسافت اجازه می‌دهد از محتوای آموزشی و اطلاع‌رسانی سلامت هاروارد، شامل اطلاعات در مورد بیماری‌های خاص، درمان‌ها، پیشگیری و سبک زندگی سالم، استفاده کند. هاروارد محتوای خود را به عنوان منبع معتبر پزشکی ارائه می‌دهد، در حالی که مایکروسافت آن را در پلتفرم‌های AI خود ادغام می‌کند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/microsoft-%D8%A7%D8%B2-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A7%D9%86-harvard-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D9%82%D8%A7%D8%A8%D9%84%DB%8C%D8%AA%D9%87%D8%A7%DB%8C-%D9%87/"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}]}],"$L30"]}]
+10:["$","$1","c",{"children":[null,["$","$L31",null,{"parallelRouterKey":"children","template":["$","$L32",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L31",null,{"parallelRouterKey":"children","template":["$","$L32",null,{}]}]]}]
+16:true
+33:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}]
+1d:["$","meta","20",{"property":"og:locale","content":"en_US"}]
+1e:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1f:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+20:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+21:["$","meta","24",{"property":"og:image:alt","content":"Microsoft از متخصصان Harvard برای تقویت قابلیت‌های هوش مصنوعی پزشکی بهره می‌برد"}]
+22:["$","meta","25",{"property":"og:type","content":"article"}]
+23:["$","meta","26",{"property":"article:published_time","content":"2025-10-11T10:35:23.000Z"}]
+24:["$","meta","27",{"property":"article:modified_time","content":"2025-10-11T10:37:43.000Z"}]
+25:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+26:["$","meta","29",{"name":"twitter:title","content":"Microsoft از متخصصان Harvard برای تقویت قابلیت‌های هوش مصنوعی پزشکی بهره می‌برد"}]
+27:["$","meta","30",{"name":"twitter:description","content":"ماکروسافت، یک توافق لایسنسینگ است که به مایکروسافت اجازه می‌دهد از محتوای آموزشی و اطلاع‌رسانی سلامت هاروارد، شامل اطلاعات در مورد بیماری‌های خاص، درمان‌ها، پیشگیری و سبک زندگی سالم، استفاده کند. هاروارد محتوای خود را به عنوان منبع معتبر پزشکی ارائه می‌دهد، در حالی که مایکروسافت آن را در پلتفرم‌های AI خود ادغام می‌کند."}]
+28:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+29:["$","meta","32",{"name":"twitter:image:alt","content":"Microsoft از متخصصان Harvard برای تقویت قابلیت‌های هوش مصنوعی پزشکی بهره می‌برد"}]
+2a:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+2b:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2c:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2d:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2e:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2f:["$","$L33","38",{}]
+30:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

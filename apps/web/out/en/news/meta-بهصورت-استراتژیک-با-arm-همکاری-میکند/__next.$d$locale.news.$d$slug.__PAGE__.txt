@@ -1,0 +1,181 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7fd,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/meta-بهصورت-استراتژیک-با-arm-همکاری-میکند#article","headline":"Meta به‌صورت استراتژیک با Arm همکاری می‌کند تا سیستم توصیه‌گر AI خود را مبتنی بر معماری Arm بسازد","description":"Meta اعلام کرده است که در پروژه‌ای جدید از پلتفرم‌های مبتنی بر معماری Arm در مراکز داده خود استفاده خواهد کرد تا سیستم‌های توصیه‌گر (AI ranking / personalization) در پلتفرم‌هایی مثل فیس‌بوک و اینستاگرام را با بهره‌وری بهتر به اجرا درآورد.","inLanguage":"en-US","datePublished":"2025-10-16T09:02:15.000Z","dateModified":"2025-10-16T09:02:54.000Z","articleSection":"سخت افزار","keywords":"AI, AMD, Arm, AWS, CUDA, GPU, Hardware, Intel, Meta, NVIDIA CUDA, Qualcomm, Recommendation Systems, RISC, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/meta-بهصورت-استراتژیک-با-arm-همکاری-میکند"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/meta-بهصورت-استراتژیک-با-arm-همکاری-میکند#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"سخت افزار","item":"https://amirmotefaker.ir/en/news/meta-بهصورت-استراتژیک-با-arm-همکاری-میکند"}]}]}4:T2c90,<p>Meta اعلام کرده است که در پروژه‌ای جدید از پلتفرم‌های مبتنی بر <a href="https://www.reuters.com/business/media-telecom/meta-taps-arm-holdings-power-ai-recommendations-across-facebook-instagram-2025-10-15" target="_blank"><strong>معماری Arm</strong></a> در مراکز داده خود استفاده خواهد کرد تا سیستم‌های توصیه‌گر (AI ranking / personalization) در پلتفرم‌هایی مثل فیس‌بوک و اینستاگرام را با بهره‌وری بهتر به اجرا درآورد.<br>هم‌زمان، متا متعهد شده است ۱.۵ میلیارد دلار برای یک مرکز داده در تگزاس سرمایه‌گذاری کند تا زیرساخت محاسبات AI خود را تقویت نماید.<br>همچنین Meta و Arm اعلام کرده‌اند برخی اجزای نرم‌افزاری خود را بازمتن خواهند کرد تا سازگاری میان اکوسیستم AI و معماری Arm را تسهیل کنند.</p>
+
+<p><strong>تحلیل:</strong></p>
+
+<ul>
+<li>این حرکت نشان می‌دهد که حتی شرکت‌هایی که توان محاسبات عظیم دارند، به دنبال کاهش هزینه انرژی و افزایش کارایی در لایه زیرساخت هستند — و معماری Arm می‌تواند کلید این کاهش هزینه باشد.</li>
+
+<li>با بازمتن‌سازی اجزای نرم‌افزاری، موانع پذیرش معماری جدید در مراکز داده کاهش می‌یابد و راه برای اکوسیستم نرم‌افزاری قوی‌تر باز می‌شود.</li>
+
+<li>اگر Meta بتواند بخشی از بار AI خود را روی معماری Arm منتقل کند، فشار رقابتی بر Intel و AMD افزایش می‌یابد.</li>
+
+<li>اما چالش این خواهد بود که نرم‌افزارهای بزرگ و مدل‌های موجود چگونه بهینه شوند تا در معماری Arm عملکرد نزدیک به x86 داشته باشند.</li>
+</ul>
+
+<p>اعلام همکاری استراتژیک بین <strong>Meta</strong> و <strong>Arm</strong>، یکی از مهم‌ترین تحولات زیرساختی در دنیای <strong>AI و دیتاسنترها</strong> در سال 2025 محسوب می‌شود. این همکاری نه‌تنها جنبه سخت‌افزاری دارد، بلکه بعد نرم‌افزاری و اقتصادی نیز دارد و می‌تواند روی کل صنعت محاسبات تأثیر بگذارد.</p>
+<hr>
+<h3>🔸 ۱. تغییر جهت متا از مصرف توان بالا به بهره‌وری انرژی</h3>
+
+<p>در سال‌های اخیر، <strong>سیستم‌های توصیه‌گر (Recommendation Systems)</strong> در فیس‌بوک، اینستاگرام و تردز، به یکی از سنگین‌ترین بارهای محاسباتی Meta تبدیل شده‌اند. این سیستم‌ها روزانه میلیاردها داده رفتاری را تحلیل می‌کنند.<br>در این مقیاس، کوچک‌ترین بهینه‌سازی سخت‌افزاری می‌تواند <strong>میلیون‌ها دلار صرفه‌جویی در هزینه انرژی</strong> ایجاد کند.<br>معماری <strong>Arm</strong> به‌دلیل طراحی <strong>RISC</strong> و بهره‌وری بالا در <strong>Performance-per-Watt</strong>، انتخابی هوشمندانه برای این هدف است.</p>
+
+<p>📉 نتیجه:</p>
+
+<blockquote>
+<p>هدف Meta از این همکاری، <strong>کاهش هزینه انرژی تا ۳۰٪</strong> در لایه inference (پیش‌بینی و رتبه‌بندی محتوا) است — نه لزوماً جایگزینی کامل x86 در لایه training.</p>
+</blockquote>
+<hr>
+<h3>🔸 ۲. بازمتن‌سازی برای ایجاد اکوسیستم باز AI روی Arm</h3>
+
+<p>بازمتن‌سازی بخشی از ابزارهای نرم‌افزاری Meta و Arm یک حرکت استراتژیک است.<br>در حال حاضر، بیشتر چارچوب‌های AI مانند PyTorch، TensorFlow و ONNX برای معماری‌های x86 و CUDA (NVIDIA) بهینه شده‌اند.<br>Meta با این اقدام می‌خواهد <strong>جامعه متن‌باز را تشویق کند تا ابزارهای یادگیری ماشین را برای Arm نیز بهینه کنند</strong> — مشابه کاری که اپل در تراشه‌های M-series انجام داد.</p>
+
+<p>🧠 تحلیل:</p>
+
+<blockquote>
+<p>این حرکت در بلندمدت می‌تواند اکوسیستم جدیدی از “AI-ready Arm servers” ایجاد کند، که به سازندگان تراشه‌های مبتنی بر Arm (مثل Ampere, AWS Graviton, Qualcomm Cloud AI) انگیزه می‌دهد سرمایه‌گذاری خود را گسترش دهند.</p>
+</blockquote>
+<hr>
+<h3>🔸 ۳. سرمایه‌گذاری ۱.۵ میلیارد دلاری در تگزاس: زیرساخت یا سیگنال سیاسی؟</h3>
+
+<p>این رقم برای Meta به معنای ساخت یک <strong>Hyper-scale Data Center</strong> است که احتمالاً ترکیبی از GPUهای NVIDIA و سرورهای Arm-based خواهد بود.<br>اما انتخاب <strong>تگزاس</strong> بی‌دلیل نیست:</p>
+
+<ul>
+<li>ایالت تگزاس در حال تبدیل شدن به قطب زیرساخت AI ایالات متحده است (به‌ویژه در Austin و Dallas).</li>
+
+<li>دسترسی به انرژی ارزان‌تر و زمین گسترده باعث کاهش هزینه‌های عملیاتی می‌شود.</li>
+
+<li>از منظر ژئوپلیتیکی، Meta با این حرکت پیام روشنی به قانون‌گذاران آمریکایی می‌دهد: «ما در حال سرمایه‌گذاری داخلی برای تقویت توان محاسباتی ملی هستیم.»</li>
+</ul>
+<hr>
+<h3>🔸 ۴. پیامد برای Intel، AMD و NVIDIA</h3>
+
+<p>این همکاری می‌تواند زنگ خطر مهمی برای شرکت‌های سنتی سازنده CPU باشد.<br>اگر Meta موفق شود workloadهای سنگین AI را روی معماری Arm اجرا کند:</p>
+
+<ul>
+<li>سهم Intel Xeon و AMD EPYC در دیتاسنترها ممکن است کاهش یابد.</li>
+
+<li>NVIDIA نیز با تهدید بالقوه در لایه inference مواجه می‌شود (به‌ویژه اگر Meta از GPUهای کوچک‌تر و پردازنده‌های AI سفارشی استفاده کند).</li>
+</ul>
+
+<p>📊 پیش‌بینی:</p>
+
+<blockquote>
+<p>تا پایان 2026، احتمالاً 10٪ از دیتاسنترهای جدید Meta بر پایه Arm طراحی خواهند شد.</p>
+</blockquote>
+<hr>
+<h3>🔸 ۵. چالش‌های فنی در مسیر مهاجرت به Arm</h3>
+
+<p>هرچند از نظر بهره‌وری انرژی Arm برتری دارد، اما مهاجرت واقعی از x86 بسیار پیچیده است:</p>
+
+<ul>
+<li>بسیاری از کتابخانه‌های AI هنوز برای Arm بهینه‌سازی نشده‌اند.</li>
+
+<li>مدیریت حافظه، موازی‌سازی و ابزارهای low-level نیاز به بازنویسی دارند.</li>
+
+<li>هزینه آموزش مهندسان و DevOps برای اکوسیستم جدید نیز قابل توجه است.</li>
+</ul>
+
+<p>💡 نکته:</p>
+
+<blockquote>
+<p>موفقیت این پروژه به میزان پشتیبانی اکوسیستم نرم‌افزاری وابسته است، نه فقط قدرت سخت‌افزار.</p>
+</blockquote>
+<hr>
+<h3>🔹 جمع‌بندی تحلیلی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>بُعد</th>
+<th>تأثیر</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>سخت‌افزاری</strong></td>
+<td>حرکت به‌سوی بهره‌وری بالاتر با معماری Arm</td>
+</tr>
+<tr>
+<td><strong>نرم‌افزاری</strong></td>
+<td>گسترش متن‌باز و افزایش سازگاری با Arm</td>
+</tr>
+<tr>
+<td><strong>اقتصادی</strong></td>
+<td>صرفه‌جویی عظیم در انرژی و هزینه مراکز داده</td>
+</tr>
+<tr>
+<td><strong>رقابتی</strong></td>
+<td>فشار بر Intel/AMD، فرصت برای Arm و Ampere</td>
+</tr>
+<tr>
+<td><strong>استراتژیک</strong></td>
+<td>تثبیت جایگاه Meta به‌عنوان رهبر در “AI Infrastructure Optimization”</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"سخت افزار"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-16T09:02:15.000Z","children":"October 16, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","سخت-افزار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سخت افزار"}],["$","span","مراکز-داده",{"className":"NewsExperience-module__WTt2zq__catChip","children":"مراکز داده"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Meta به‌صورت استراتژیک با Arm همکاری می‌کند تا سیستم توصیه‌گر AI خود را مبتنی بر معماری Arm بسازد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"Meta اعلام کرده است که در پروژه‌ای جدید از پلتفرم‌های مبتنی بر معماری Arm در مراکز داده خود استفاده خواهد کرد تا سیستم‌های توصیه‌گر (AI ranking / personalization) در پلتفرم‌هایی مثل فیس‌بوک و اینستاگرام را با بهره‌وری بهتر به اجرا درآورد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","amd",{"children":["$","bdi",null,{"children":["#","AMD"]}]}],["$","span","arm",{"children":["$","bdi",null,{"children":["#","Arm"]}]}],["$","span","aws",{"children":["$","bdi",null,{"children":["#","AWS"]}]}],["$","span","cuda",{"children":["$","bdi",null,{"children":["#","CUDA"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","hardware",{"children":["$","bdi",null,{"children":["#","Hardware"]}]}],["$","span","intel",{"children":["$","bdi",null,{"children":["#","Intel"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10194",{"href":"/en/news/qualcomm-تراشههای-جدید-ai-برای-مراکز-داده-معرف","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-28T08:42:02.000Z","children":"October 28, 2025"}],["$","h3",null,{"children":"Qualcomm تراشه‌های جدید AI برای مراکز داده معرفی کرد"}],["$","p",null,{"children":"این تراشه‌ها برای کاربردهای مراکز داده طراحی شده‌اند و Qualcomm قصد دارد وارد رقابت جدی با بازیگرانی مانند NVIDIA شود."}]]}],["$","$L3","legacy-9606",{"href":"/en/news/amd-رونمایی-از-پلتفرم-سختافزاری-helios-در-ocp","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-16T08:25:07.000Z","children":"October 16, 2025"}],["$","h3",null,{"children":"AMD رونمایی از پلتفرم سخت‌افزاری Helios در OCP"}],["$","p",null,{"children":"گره‌های Helios شامل ترکیبی از پردازنده‌های EPYC، شتاب‌دهنده‌های MI450، شبکه Pensando و استک نرم‌افزاری ROCm هستند. هر رک Helios می‌تواند تا ۷۲ واحد MI450 داشته باشد و مجموع حافظه آن به ۳۱ ترابایت HBM4 برسد، عملکردی معادل ۱.۴ اگزافلاپس در عدد FP8."}]]}],["$","$L3","legacy-11251",{"href":"/en/news/بازار-ai-و-سختافزار-تحت-فشار-سرمایهگذ","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-28T15:46:04.000Z","children":"November 28, 2025"}],["$","h3",null,{"children":"بازار AI و سخت‌افزار تحت فشار سرمایه‌گذاران بدهکار، نشانه هشدار برای حباب احتمالی"}],["$","p",null,{"children":"تحلیلگران تأکید کرده‌اند که با وجود رشد سریع در حوزه AI و زیرساخت، بخش عمده‌ای از آن با بدهی تأمین شده‌اند و اگر بازده سریع نباشد فشارها برای بازپرداخت سنگین خواهد بود."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/همکاری-۴۰-میلیارد-دلاری-برای-تسخیر-زیر","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"همکاری ۴۰ میلیارد دلاری برای تسخیر زیرساخت‌های AI"}]]}],["$","$L3",null,{"href":"/en/news/anthropic-مدل-ارزانقیمتتری-معرفی-میکند","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"Anthropic مدل ارزان‌قیمت‌تری معرفی می‌کند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Meta به‌صورت استراتژیک با Arm همکاری می‌کند تا سیستم توصیه‌گر AI خود را مبتنی بر معماری Arm بسازد | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"Meta اعلام کرده است که در پروژه‌ای جدید از پلتفرم‌های مبتنی بر معماری Arm در مراکز داده خود استفاده خواهد کرد تا سیستم‌های توصیه‌گر (AI ranking / personalization) در پلتفرم‌هایی مثل فیس‌بوک و اینستاگرام را با بهره‌وری بهتر به اجرا درآورد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/meta-%D8%A8%D9%87%D8%B5%D9%88%D8%B1%D8%AA-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%DA%98%DB%8C%DA%A9-%D8%A8%D8%A7-arm-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D9%85%DB%8C%DA%A9%D9%86%D8%AF/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/meta-%D8%A8%D9%87%D8%B5%D9%88%D8%B1%D8%AA-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%DA%98%DB%8C%DA%A9-%D8%A8%D8%A7-arm-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D9%85%DB%8C%DA%A9%D9%86%D8%AF/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/meta-%D8%A8%D9%87%D8%B5%D9%88%D8%B1%D8%AA-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%DA%98%DB%8C%DA%A9-%D8%A8%D8%A7-arm-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D9%85%DB%8C%DA%A9%D9%86%D8%AF/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/meta-%D8%A8%D9%87%D8%B5%D9%88%D8%B1%D8%AA-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%DA%98%DB%8C%DA%A9-%D8%A8%D8%A7-arm-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D9%85%DB%8C%DA%A9%D9%86%D8%AF/"}],["$","meta","16",{"property":"og:title","content":"Meta به‌صورت استراتژیک با Arm همکاری می‌کند تا سیستم توصیه‌گر AI خود را مبتنی بر معماری Arm بسازد"}],["$","meta","17",{"property":"og:description","content":"Meta اعلام کرده است که در پروژه‌ای جدید از پلتفرم‌های مبتنی بر معماری Arm در مراکز داده خود استفاده خواهد کرد تا سیستم‌های توصیه‌گر (AI ranking / personalization) در پلتفرم‌هایی مثل فیس‌بوک و اینستاگرام را با بهره‌وری بهتر به اجرا درآورد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/meta-%D8%A8%D9%87%D8%B5%D9%88%D8%B1%D8%AA-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%DA%98%DB%8C%DA%A9-%D8%A8%D8%A7-arm-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D9%85%DB%8C%DA%A9%D9%86%D8%AF/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}]
+f:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+15:true
+2f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1c:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1d:["$","meta","24",{"property":"og:image:alt","content":"Meta به‌صورت استراتژیک با Arm همکاری می‌کند تا سیستم توصیه‌گر AI خود را مبتنی بر معماری Arm بسازد"}]
+1e:["$","meta","25",{"property":"og:type","content":"article"}]
+1f:["$","meta","26",{"property":"article:published_time","content":"2025-10-16T09:02:15.000Z"}]
+20:["$","meta","27",{"property":"article:modified_time","content":"2025-10-16T09:02:54.000Z"}]
+21:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","29",{"name":"twitter:title","content":"Meta به‌صورت استراتژیک با Arm همکاری می‌کند تا سیستم توصیه‌گر AI خود را مبتنی بر معماری Arm بسازد"}]
+23:["$","meta","30",{"name":"twitter:description","content":"Meta اعلام کرده است که در پروژه‌ای جدید از پلتفرم‌های مبتنی بر معماری Arm در مراکز داده خود استفاده خواهد کرد تا سیستم‌های توصیه‌گر (AI ranking / personalization) در پلتفرم‌هایی مثل فیس‌بوک و اینستاگرام را با بهره‌وری بهتر به اجرا درآورد."}]
+24:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+25:["$","meta","32",{"name":"twitter:image:alt","content":"Meta به‌صورت استراتژیک با Arm همکاری می‌کند تا سیستم توصیه‌گر AI خود را مبتنی بر معماری Arm بسازد"}]
+26:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+27:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+28:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+29:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2a:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2b:["$","$L2f","38",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

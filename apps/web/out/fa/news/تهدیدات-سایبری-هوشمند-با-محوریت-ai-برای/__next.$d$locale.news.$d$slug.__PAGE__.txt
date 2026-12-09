@@ -1,0 +1,127 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T758,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/تهدیدات-سایبری-هوشمند-با-محوریت-ai-برای#article","headline":"تهدیدات سایبری هوشمند با محوریت AI برای زیرساخت‌ها در حال تشدید است","description":"گزارش امنیتی Trellix حاکی است که جاسوسی دولتی و حملات مالی مبتنی بر هوش مصنوعی همگرا شده‌اند و بخش صنعتی بیش از سایر بخش‌ها هدف قرار گرفته است.","inLanguage":"fa-IR","datePublished":"2025-10-24T16:36:55.000Z","dateModified":"2025-10-24T16:37:44.000Z","articleSection":"امنیت و هک","keywords":"AI, Behavioral AI Monitoring, Data Center, Defensive AI, Generative AI, ICS, LLM, SCADA, State-sponsored espionage, Trellix, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/تهدیدات-سایبری-هوشمند-با-محوریت-ai-برای"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/تهدیدات-سایبری-هوشمند-با-محوریت-ai-برای#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"امنیت و هک","item":"https://amirmotefaker.ir/fa/news/تهدیدات-سایبری-هوشمند-با-محوریت-ai-برای"}]}]}4:T2415,<p>گزارش امنیتی Trellix حاکی است که <a href="https://industrialcyber.co/industrial-cyber-attacks/trellix-reports-nation-state-espionage-and-ai-driven-financial-attacks-converging-as-industrial-sector-most-targeted/" target="_blank">جاسوسی دولتی و حملات مالی مبتنی بر هوش مصنوعی</a> همگرا شده‌اند و بخش صنعتی بیش از سایر بخش‌ها هدف قرار گرفته است.</p>
+
+<p>وقتی شرکت‌ها در حوزه AI فعالیت می‌کنند، تنها موضوع بهره‌وری نیست بلکه موضوع ایمنی و امنیت است. زیرساخت‌های صنعتی، انرژی، تولید، همه در معرض حملاتی هستند که از هوش مصنوعی بهره می‌برند. لذا ساختارهای امنیتی جدید، آموزش و پایش مداوم داده‌ها ضروری است.</p>
+
+<p>براساس گزارش تازه شرکت <strong>Trellix</strong>، موج جدیدی از حملات سایبری در حال ظهور است که با بهره‌گیری از <strong>هوش مصنوعی برای جاسوسی، نفوذ و اخاذی دیجیتال</strong> طراحی می‌شوند. در این گزارش آمده است که <strong>زیرساخت‌های صنعتی و حیاتی</strong> مانند انرژی، تولید و حمل‌ونقل بیش از سایر بخش‌ها هدف این حملات هستند.<br>آنچه نگران‌کننده است، همگرایی دو جریان خطرناک است:</p>
+
+<ol>
+<li><strong>جاسوسی سایبری با حمایت دولت‌ها (State-sponsored espionage)</strong></li>
+
+<li><strong>حملات مالی و باج‌افزاری توسط گروه‌های جنایتکار (Financially motivated attacks)</strong></li>
+</ol>
+
+<p>اکنون این دو جریان از فناوری‌های <strong>مولد هوش مصنوعی (Generative AI)</strong> برای طراحی بدافزارهای هوشمند، فیشینگ خودکار و حتی شبیه‌سازی صدای مدیران استفاده می‌کنند.</p>
+<hr>
+<h3>🔹 جزئیات فنی و روندهای کلیدی</h3>
+
+<ul>
+<li><strong>افزایش حملات مبتنی بر یادگیری ماشین:</strong> هکرها از مدل‌های ML برای تحلیل الگوهای دفاعی شرکت‌ها استفاده می‌کنند تا مسیرهای نفوذ را شناسایی کنند.</li>
+
+<li><strong>تولید خودکار بدافزار و ایمیل‌های فیشینگ:</strong> با ابزارهای AI زبانی مانند LLMها، پیام‌های فریبنده بسیار طبیعی‌تر و متناسب با هدف تولید می‌شوند.</li>
+
+<li><strong>شبیه‌سازی عمیق (Deepfake) برای مهندسی اجتماعی:</strong> ویدیو و صداهای جعلی از مدیران برای صدور دستور انتقال وجه یا باز کردن دسترسی تولید می‌شود.</li>
+
+<li><strong>نفوذ در شبکه‌های صنعتی (ICS/SCADA):</strong> سیستم‌های کنترل صنعتی به دلیل قدمت و ضعف در به‌روزرسانی امنیتی، اهداف اصلی هستند.</li>
+</ul>
+<hr>
+<h3>🔹 چرا این تهدید متفاوت است</h3>
+
+<ol>
+<li><strong>مقیاس‌پذیری بالا:</strong> یک مدل AI می‌تواند همزمان صدها حمله در نقاط مختلف جهان هدایت کند.</li>
+
+<li><strong>یادگیری پویا:</strong> برخلاف بدافزارهای سنتی، حملات جدید می‌توانند از پاسخ‌های دفاعی یاد بگیرند و خود را تطبیق دهند.</li>
+
+<li><strong>ابهام منبع:</strong> چون تولید محتوای حمله توسط مدل‌های مولد انجام می‌شود، تشخیص منشأ انسانی یا دولتی بسیار دشوار شده است.</li>
+</ol>
+<hr>
+<h3>🔹 تأثیرات اقتصادی و صنعتی</h3>
+
+<ul>
+<li><strong>افزایش هزینه امنیت سایبری:</strong> شرکت‌ها باید به‌طور پیوسته سامانه‌های پایش هوش مصنوعی دفاعی (Defensive AI) را به‌کار گیرند.</li>
+
+<li><strong>افزایش ریسک توقف عملیات:</strong> در صنایع تولیدی، یک حمله موفق می‌تواند تولید را برای روزها یا هفته‌ها متوقف کند.</li>
+
+<li><strong>فشار بر زنجیره تأمین:</strong> شرکت‌های کوچک‌تر که با صنایع بزرگ همکاری دارند، اغلب حلقهٔ ضعیف زنجیرهٔ امنیتی هستند.</li>
+</ul>
+<hr>
+<h3>🔹 مسیر واکنش و توصیه‌ها</h3>
+
+<ol>
+<li><strong>ایجاد معماری امنیتی مبتنی بر AI:</strong> همان‌طور که مهاجمان از AI استفاده می‌کنند، دفاع نیز باید هوشمند شود.</li>
+
+<li><strong>پایش پیوسته رفتار شبکه و کاربران:</strong> استفاده از سیستم‌های رفتارشناسی هوش مصنوعی (Behavioral AI Monitoring).</li>
+
+<li><strong>آموزش نیروی انسانی:</strong> بیش از ۶۰٪ حملات از طریق خطای انسانی آغاز می‌شوند؛ آگاهی، نخستین خط دفاع است.</li>
+
+<li><strong>همکاری میان‌سازمانی:</strong> صنایع حساس باید اطلاعات تهدید را با دولت و دیگر شرکت‌ها به اشتراک بگذارند.</li>
+</ol>
+<hr>
+<h3>🔹 جمع‌بندی</h3>
+
+<blockquote>
+<p><strong>AI به‌عنوان سلاح دو لبه عمل می‌کند: همان‌قدر که بهره‌وری را افزایش می‌دهد، سطح تهدید را نیز ارتقا می‌دهد.</strong></p>
+</blockquote>
+
+<p>در سال‌های پیش‌رو، مرز میان امنیت سایبری و هوش مصنوعی از بین می‌رود.<br>سازمان‌هایی که می‌خواهند در دنیای AI دوام بیاورند، باید همان‌قدر که روی توسعه مدل‌ها سرمایه‌گذاری می‌کنند، روی امنیت داده‌ها، زیرساخت و نیروی انسانی نیز سرمایه‌گذاری کنند — چون در عصر جدید، <strong>حمله‌ها یاد می‌گیرند</strong>.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"امنیت و هک"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-24T16:36:55.000Z","children":"۲ آبان ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","امنیت-و-هک",{"className":"NewsExperience-module__WTt2zq__catChip","children":"امنیت و هک"}],["$","span","مراکز-داده",{"className":"NewsExperience-module__WTt2zq__catChip","children":"مراکز داده"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"تهدیدات سایبری هوشمند با محوریت AI برای زیرساخت‌ها در حال تشدید است"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"گزارش امنیتی Trellix حاکی است که جاسوسی دولتی و حملات مالی مبتنی بر هوش مصنوعی همگرا شده‌اند و بخش صنعتی بیش از سایر بخش‌ها هدف قرار گرفته است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","behavioral-ai-monitoring",{"children":["$","bdi",null,{"children":["#","Behavioral AI Monitoring"]}]}],["$","span","data-center",{"children":["$","bdi",null,{"children":["#","Data Center"]}]}],["$","span","defensive-ai",{"children":["$","bdi",null,{"children":["#","Defensive AI"]}]}],["$","span","generative-ai",{"children":["$","bdi",null,{"children":["#","Generative AI"]}]}],["$","span","ics",{"children":["$","bdi",null,{"children":["#","ICS"]}]}],["$","span","llm",{"children":["$","bdi",null,{"children":["#","LLM"]}]}],["$","span","scada",{"children":["$","bdi",null,{"children":["#","SCADA"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12328",{"href":"/fa/news/حملات-سایبری-جدید-به-زیرساختهای-cloud-در","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-27T09:38:04.000Z","children":"۶ دی ۱۴۰۴"}],["$","h3",null,{"children":"حملات سایبری جدید به زیرساخت‌های cloud در پایان ۲۰۲۵ افزایش یافت"}],["$","p",null,{"children":"امنیت cloud را چالش می‌کند، ممکن است ۲۰٪ بودجه‌های امنیتی را افزایش دهد."}]]}],["$","$L3","legacy-12315",{"href":"/fa/news/توسعه-مراکز-داده-جدید-در-دسامبر-۲۰۲۵","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-26T08:48:09.000Z","children":"۵ دی ۱۴۰۴"}],["$","h3",null,{"children":"توسعه مراکز داده جدید در دسامبر ۲۰۲۵"}],["$","p",null,{"children":"زیرساخت فناوری را تقویت می‌کند، ممکن است ۲۰٪ ظرفیت cloud را افزایش دهد."}]]}],["$","$L3","legacy-11335",{"href":"/fa/news/پیشرفت-در-پذیرش-ai-و-داده-در-کسبوکارهای","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-01T08:51:17.000Z","children":"۱۰ آذر ۱۴۰۴"}],["$","h3",null,{"children":"پیشرفت در پذیرش AI و داده در کسب‌وکارهای سنگاپور، با چالش امنیت سایبری"}],["$","p",null,{"children":"این واقعیت که کسب‌وکارهای تجاری — نه فقط شرکت‌های فناوری، به AI روی آورده‌اند، نشان‌دهنده بلوغ بازار است. اما چالش امنیت سایبری هشدار می‌دهد که بدون سرمایه‌گذاری در محافظت داده و زیرساخت امن، این پذیرش می‌تواند آسیب‌پذیر باشد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/روابط-دانشگاه-و-صنعت-برای-هوش-مصنوعی-در","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"روابط دانشگاه و صنعت برای هوش مصنوعی در اروپا تقویت می‌شود"}]]}],["$","$L3",null,{"href":"/fa/news/سرمایهگذاران-به-سبک-عصرِ-داتکام-بر","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"سرمایه‌گذاران به سبک عصرِ دات‌کام برای اجتناب از حباب AI عمل می‌کنند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"تهدیدات سایبری هوشمند با محوریت AI برای زیرساخت‌ها در حال تشدید است | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"گزارش امنیتی Trellix حاکی است که جاسوسی دولتی و حملات مالی مبتنی بر هوش مصنوعی همگرا شده‌اند و بخش صنعتی بیش از سایر بخش‌ها هدف قرار گرفته است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D9%87%D8%AF%DB%8C%D8%AF%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D8%A8%D8%B1%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF-%D8%A8%D8%A7-%D9%85%D8%AD%D9%88%D8%B1%DB%8C%D8%AA-ai-%D8%A8%D8%B1%D8%A7%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D9%87%D8%AF%DB%8C%D8%AF%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D8%A8%D8%B1%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF-%D8%A8%D8%A7-%D9%85%D8%AD%D9%88%D8%B1%DB%8C%D8%AA-ai-%D8%A8%D8%B1%D8%A7%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AA%D9%87%D8%AF%DB%8C%D8%AF%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D8%A8%D8%B1%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF-%D8%A8%D8%A7-%D9%85%D8%AD%D9%88%D8%B1%DB%8C%D8%AA-ai-%D8%A8%D8%B1%D8%A7%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AA%D9%87%D8%AF%DB%8C%D8%AF%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D8%A8%D8%B1%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF-%D8%A8%D8%A7-%D9%85%D8%AD%D9%88%D8%B1%DB%8C%D8%AA-ai-%D8%A8%D8%B1%D8%A7%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"تهدیدات سایبری هوشمند با محوریت AI برای زیرساخت‌ها در حال تشدید است"}],["$","meta","17",{"property":"og:description","content":"گزارش امنیتی Trellix حاکی است که جاسوسی دولتی و حملات مالی مبتنی بر هوش مصنوعی همگرا شده‌اند و بخش صنعتی بیش از سایر بخش‌ها هدف قرار گرفته است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%AA%D9%87%D8%AF%DB%8C%D8%AF%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D8%A8%D8%B1%DB%8C-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF-%D8%A8%D8%A7-%D9%85%D8%AD%D9%88%D8%B1%DB%8C%D8%AA-ai-%D8%A8%D8%B1%D8%A7%DB%8C/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"تهدیدات سایبری هوشمند با محوریت AI برای زیرساخت‌ها در حال تشدید است"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-10-24T16:36:55.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-10-24T16:37:44.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"تهدیدات سایبری هوشمند با محوریت AI برای زیرساخت‌ها در حال تشدید است"}]
+20:["$","meta","30",{"name":"twitter:description","content":"گزارش امنیتی Trellix حاکی است که جاسوسی دولتی و حملات مالی مبتنی بر هوش مصنوعی همگرا شده‌اند و بخش صنعتی بیش از سایر بخش‌ها هدف قرار گرفته است."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"تهدیدات سایبری هوشمند با محوریت AI برای زیرساخت‌ها در حال تشدید است"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

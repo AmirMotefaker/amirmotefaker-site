@@ -1,0 +1,117 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T756,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/آمازون-۵۰-میلیارد-دلار-برای-گسترش-ابرر#article","headline":"آمازون ۵۰ میلیارد دلار برای گسترش ابررایانه‌های AI سرمایه‌گذاری می‌کند","description":"آمازون اعلام کرد تا ۵۰ میلیارد دلار برای گسترش AWS AI و ابررایانه‌های دولتی سرمایه‌گذاری می‌کند. این شامل ۱۰۰,۰۰۰ GPU جدید Nvidia B300 و TPUهای سفارشی برای آموزش مدل‌های frontier است.","inLanguage":"fa-IR","datePublished":"2025-11-30T08:22:37.000Z","dateModified":"2025-11-30T08:23:35.000Z","articleSection":"سرمایه‌گذاری","keywords":"AI, amazon, AWS, GPU, Nvidia, OpenAI, TPU, پرایم سیستم, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/آمازون-۵۰-میلیارد-دلار-برای-گسترش-ابرر"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/آمازون-۵۰-میلیارد-دلار-برای-گسترش-ابرر#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"سرمایه‌گذاری","item":"https://amirmotefaker.ir/fa/news/آمازون-۵۰-میلیارد-دلار-برای-گسترش-ابرر"}]}]}4:T3510,<p>آمازون اعلام کرد تا ۵۰ میلیارد دلار برای <a href="https://www.aboutamazon.com/news/company-news/amazon-ai-investment-us-federal-agencies" target="_blank">گسترش AWS AI و ابررایانه‌های دولتی</a> سرمایه‌گذاری می‌کند. این شامل ۱۰۰,۰۰۰ GPU جدید Nvidia B300 و TPUهای سفارشی برای آموزش مدل‌های frontier است. تمرکز روی امنیت ملی و قراردادهای فدرال آمریکا. <strong>تأثیر</strong>: AWS را به رهبر ابر AI تبدیل می‌کند، ممکن است سهم بازار را از Azure ۱۰٪ بگیرد و هزینه‌های دولتی را ۲۰٪ کاهش دهد.</p>
+
+<p>در میان رقابت نفس‌گیر ابرهای AI، آمازون با اعلام سرمایه‌گذاری عظیم ۵۰ میلیارد دلاری در گسترش زیرساخت‌های ابررایانه‌ای برای مشتریان دولتی آمریکا، گام بزرگی به سوی رهبری در حوزه امنیت ملی و قراردادهای فدرال برداشته است. این خبر که در ۳۰ نوامبر ۲۰۲۵ از وب‌سایت رسمی آمازون منتشر شد، نه تنها AWS را به عنوان پلتفرم اصلی AI دولتی تثبیت می‌کند، بلکه پاسخی مستقیم به چالش‌های رقابتی از سوی Microsoft Azure و Google Cloud است. با تمرکز روی مناطق محرمانه مانند AWS Top Secret، Secret و GovCloud (US)، آمازون وعده می‌دهد که این سرمایه‌گذاری مأموریت‌های حیاتی مانند امنیت سایبری، کشف دارو و تحقیقات علمی را از هفته‌ها به ساعت‌ها کاهش دهد. اما آیا این حرکت، AWS را به &#8220;رهبر مطلق ابر AI&#8221; تبدیل می‌کند، یا فقط یک قمار بزرگ در برابر رقبا است؟ بیایید جزئیات را بررسی کنیم.</p>
+
+<h4>جزئیات فنی و عملیاتی سرمایه‌گذاری</h4>
+
+<p>این ۵۰ میلیارد دلار، بزرگ‌ترین تعهد مالی آمازون به AI دولتی تا به امروز است و شامل <strong>۱.۳ گیگاوات ظرفیت محاسباتی جدید</strong> می‌شود – معادل انرژی مصرفی یک شهر کوچک. سرمایه‌گذاری بر پایه فناوری‌های پیشرفته بنا شده و شامل موارد زیر است:</p>
+
+<ul>
+<li><strong>گسترش مناطق محرمانه AWS</strong>: آمازون مناطق Top Secret، Secret و GovCloud را با زیرساخت‌های اختصاصی AI گسترش می‌دهد. این مناطق، که از سال ۲۰۱۹ وجود دارند، حالا با دسترسی کامل به خدمات AI برای آموزش مدل‌ها، سفارشی‌سازی، استقرار و مدل‌های open-weights (مانند Llama 3.1) تجهیز می‌شوند. هدف: اجازه به آژانس‌های فدرال برای توسعه راه‌حل‌های AI سفارشی بدون نگرانی از نشت داده.</li>
+
+<li><strong>زیرساخت NVIDIA و GPUهای B300</strong>: بخش عمده سرمایه‌گذاری به خرید <strong>۱۰۰,۰۰۰ GPU جدید Nvidia B300</strong> اختصاص یافته – نسل پیشرفته Blackwell که ۳۰٪ عملکرد بیشتر و ۱۵٪ مصرف انرژی کمتر نسبت به H100 دارد. آمازون تأکید کرده که این GPUها برای آموزش مدل‌های frontier (مانند مدل‌های امنیتی سایبری یا شبیه‌سازی تهدیدات) بهینه‌سازی شده‌اند. همچنین، دسترسی به &#8220;NVIDIA AI infrastructure&#8221; برای بهینه‌سازی داده‌ست‌های دولتی فراهم می‌شود.</li>
+
+<li><strong>TPUهای سفارشی آمازون</strong>: هرچند جزئیات دقیق TPUها در اعلامیه محدود است، آمازون به &#8220;AI chips سفارشی&#8221; اشاره کرده که احتمالاً شامل Trainium2 و Inferentia2 (نسخه‌های به‌روز شده) می‌شود. این چیپ‌ها، که ۴۰٪ ارزان‌تر از GPUهای Nvidia هستند، برای inference مدل‌های بزرگ (مانند مدل‌های تشخیص تهدید) طراحی شده‌اند. آمازون ادعا می‌کند این ترکیب، زمان تحلیل داده‌های امنیتی را از هفته‌ها به ساعت‌ها کاهش می‌دهد.</li>
+
+<li><strong>زمان‌بندی و اجرای پروژه</strong>: ساخت‌وساز از <strong>۲۰۲۶</strong> شروع می‌شود و قابلیت‌های جدید برای مشتریان فعلی و آینده فدرال در دسترس خواهد بود. آمازون با شرکای دولتی مانند وزارت دفاع (DoD) و آژانس‌های اطلاعاتی همکاری می‌کند، و تمرکز روی مأموریت‌هایی مانند امنیت ملی، کشف دارو (با شبیه‌سازی مولکولی) و تحقیقات علمی (مانند مدل‌سازی آب‌وهوا) است.</li>
+</ul>
+
+<p>CEO AWS، مت گارمن، در بیانیه رسمی گفت: «سرمایه‌گذاری ما در زیرساخت‌های AI دولتی، نحوه بهره‌برداری آژانس‌ها از ابررایانه را دگرگون می‌کند. ما دسترسی به قابلیت‌های AI پیشرفته را برای تسریع مأموریت‌های حیاتی از امنیت سایبری تا کشف دارو فراهم می‌کنیم. این سرمایه‌گذاری موانع فناوری را که دولت را عقب نگه داشته، برمی‌دارد و آمریکا را برای رهبری در عصر AI آماده می‌کند.»</p>
+
+<h4>تأثیرات اقتصادی و رقابتی: AWS به تاجدار ابر AI تبدیل می‌شود؟</h4>
+
+<p>این سرمایه‌گذاری، AWS را در موقعیتی برتر قرار می‌دهد و تأثیرات چندلایه‌ای دارد:</p>
+
+<ul>
+<li><strong>رهبری در ابر AI دولتی</strong>: AWS الان ۳۳٪ سهم بازار ابر دولتی آمریکا را دارد (طبق Synergy Research ۲۰۲۵)، و این ۵۰ میلیارد دلار می‌تواند آن را به ۴۵٪ برساند – ۱۰٪ بیشتر از Azure (۳۵٪). قراردادهای فدرال (مانند CIA و DoD) که سالانه ۲۰ میلیارد دلار ارزش دارند، حالا اولویت AWS خواهند بود. آمازون با تمرکز روی امنیت ملی، ریسک‌های Azure (که با OpenAI ادغام است) را خنثی می‌کند.</li>
+
+<li><strong>کاهش هزینه‌های دولتی</strong>: با GPUهای B300 و TPUهای سفارشی، هزینه‌های محاسباتی ۲۰٪ کاهش می‌یابد – مثلاً، آموزش یک مدل امنیتی که قبلاً ۱۰ میلیون دلار هزینه داشت، حالا ۸ میلیون می‌شود. این صرفه‌جویی، بودجه فدرال را آزاد می‌کند و آمازون را به شریک استراتژیک دولت تبدیل می‌کند.</li>
+
+<li><strong>رقابت با Nvidia و رقبا</strong>: خرید ۱۰۰,۰۰۰ B300، Nvidia را تقویت می‌کند اما TPUهای آمازون (که ۴۰٪ ارزان‌تر هستند) وابستگی به Nvidia را کاهش می‌دهد. این حرکت، Google Cloud (با TPU v6) را تحت فشار قرار می‌دهد و ممکن است جنگ قیمتی در ابر AI را آغاز کند – پیش‌بینی تحلیل‌گران: کاهش ۱۵٪ قیمت خدمات AI در ۲۰۲۶.</li>
+
+<li><strong>تأثیر جهانی</strong>: برای شرکت‌های غیردولتی، AWS با این زیرساخت، خدمات AI امن‌تر (با classification levels) ارائه می‌دهد – مثلاً، بانک‌ها یا شرکت‌های دارویی می‌توانند مدل‌های خصوصی آموزش دهند. اما نگرانی‌های privacy (به دلیل قراردادهای دولتی) ممکن است مشتریان اروپایی را دلسرد کند، به ویژه با AI Act جدید.</li>
+</ul>
+
+<p>سهام آمازون امروز ۲.۴٪ رشد کرد و به ۱۹۸ دلار رسید – بهترین عملکرد هفتگی از زمان Black Friday.</p>
+
+<h4>چالش‌ها و ریسک‌ها: آیا این سرمایه‌گذاری قمار است؟</h4>
+
+<p>هرچند این حرکت استراتژیک است، ریسک‌هایی دارد:</p>
+
+<ul>
+<li><strong>هزینه‌های پنهان</strong>: ۱.۳ گیگاوات ظرفیت نیاز به انرژی عظیم دارد – آمازون باید ۲۰٪ بیشتر برق تجدیدپذیر بخرد، که هزینه را ۵-۱۰٪ افزایش می‌دهد.</li>
+
+<li><strong>رقابت فدرال</strong>: Azure با قراردادهای DoD (مانند JEDI ۲.۰) رقابت می‌کند – اگر آمازون ببازد، ۳۰٪ سرمایه‌گذاری هدر می‌رود.</li>
+
+<li><strong>زمان‌بندی</strong>: تأخیر در ساخت (به دلیل مقررات فدرال) می‌تواند پروژه را تا ۲۰۲۷ عقب بیندازد.</li>
+</ul>
+
+<h4>نتیجه‌گیری: AWS، رهبر جدید عصر AI دولتی</h4>
+
+<p>سرمایه‌گذاری ۵۰ میلیارد دلاری آمازون، AWS را از یک ابر معمولی به <strong>ابررایانه ملی AI</strong> تبدیل می‌کند – با تمرکز روی امنیت و فدرال، آمریکا را در رقابت با چین جلو می‌اندازد. این نه تنها سهم بازار را ۱۰٪ افزایش می‌دهد، بلکه هزینه‌های دولتی را ۲۰٪ کاهش می‌دهد و نوآوری را تسریع می‌کند. اما موفقیت به اجرای سریع بستگی دارد – اگر آمازون موفق شود، Nvidia و Azure را به چالش می‌کشد و عصر &#8220;ابر امن AI&#8221; را آغاز می‌کند.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</a></p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"سرمایه‌گذاری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-30T08:22:37.000Z","children":"۹ آذر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۶"," ","دقیقه مطالعه"]}],[["$","span","سرمایهگذاری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سرمایه‌گذاری"}],["$","span","مراکز-داده",{"className":"NewsExperience-module__WTt2zq__catChip","children":"مراکز داده"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"آمازون ۵۰ میلیارد دلار برای گسترش ابررایانه‌های AI سرمایه‌گذاری می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"آمازون اعلام کرد تا ۵۰ میلیارد دلار برای گسترش AWS AI و ابررایانه‌های دولتی سرمایه‌گذاری می‌کند. این شامل ۱۰۰,۰۰۰ GPU جدید Nvidia B300 و TPUهای سفارشی برای آموزش مدل‌های frontier است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2c:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2d:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","amazon",{"children":["$","bdi",null,{"children":["#","amazon"]}]}],["$","span","aws",{"children":["$","bdi",null,{"children":["#","AWS"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","tpu",{"children":["$","bdi",null,{"children":["#","TPU"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L3","fahmio",{"href":"/fa/products/fahmio","children":["فهمیو"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10749",{"href":"/fa/news/سرمایهگذاری-۴۰-میلیارد-دلاری-گوگل-در","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-16T08:33:07.000Z","children":"۲۵ آبان ۱۴۰۴"}],["$","h3",null,{"children":"سرمایه‌گذاری ۴۰ میلیارد دلاری گوگل در مراکز داده تگزاس برای گسترش AI"}],["$","p",null,{"children":"این مراکز از انرژی تجدیدپذیر استفاده خواهند کرد و بر پایه مدل‌های Gemini طراحی شده‌اند تا تقاضای رو به رشد برای آموزش مدل‌های بزرگ AI را پاسخ دهند."}]]}],["$","$L3","legacy-10143",{"href":"/fa/news/reliance-industries-قصد-سرمایهگذاری-۱۲-تا-۱۵-میلیارد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-26T09:41:48.000Z","children":"۴ آبان ۱۴۰۴"}],["$","h3",null,{"children":"Reliance Industries قصد سرمایه‌گذاری ۱۲ تا ۱۵ میلیارد دلار در زیرساخت AI دارد"}],["$","p",null,{"children":"بر اساس گزارش منتشرشده، Reliance Industries در هندوستان برنامه دارد طی چند سال آینده مبلغی حدود ۱۲ تا ۱۵ میلیارد دلار برای ساخت زیرساخت‌های هوش مصنوعی – شامل مرکز داده ۱ گیگاواتی – هزینه کند."}]]}],["$","$L3","legacy-9590",{"href":"/fa/news/سرمایهگذاری-۱۵-میلیارد-دلاری-گوگل-در","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-15T09:21:18.000Z","children":"۲۳ مهر ۱۴۰۴"}],["$","h3",null,{"children":"سرمایه‌گذاری ۱۵ میلیارد دلاری گوگل در مراکز داده AI هندوستان"}],["$","p",null,{"children":"گوگل اعلام کرده است قصد دارد طی چند سال آینده ۱۵ میلیارد دلار برای ساخت یک هاب بزرگ داده AI در ایالت آندرا پرادش هند هزینه کند. این مرکز داده قرار است ۱ گیگاوات ظرفیت داشته باشد و بزرگ‌ترین مرکز داده AI گوگل خارج از آمریکا باشد."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/هند-نسبت-به-اتکا-بیش-از-حد-به-ai-در-دادگاه","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"هند نسبت به اتکا بیش از حد به AI در دادگاه‌ها هشدار داد"}]]}],["$","$L3",null,{"href":"/fa/news/ظرفیت-و-توان-محاسباتی-مدلهای-هوش-مصن","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"ظرفیت و توان محاسباتی مدل‌های هوش مصنوعی هر ۷ ماه دو برابر می‌شود"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"آمازون ۵۰ میلیارد دلار برای گسترش ابررایانه‌های AI سرمایه‌گذاری می‌کند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"آمازون اعلام کرد تا ۵۰ میلیارد دلار برای گسترش AWS AI و ابررایانه‌های دولتی سرمایه‌گذاری می‌کند. این شامل ۱۰۰,۰۰۰ GPU جدید Nvidia B300 و TPUهای سفارشی برای آموزش مدل‌های frontier است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%A2%D9%85%D8%A7%D8%B2%D9%88%D9%86-%DB%B5%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%AF%D8%B3%D8%AA%D8%B1%D8%B4-%D8%A7%D8%A8%D8%B1%D8%B1/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A2%D9%85%D8%A7%D8%B2%D9%88%D9%86-%DB%B5%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%AF%D8%B3%D8%AA%D8%B1%D8%B4-%D8%A7%D8%A8%D8%B1%D8%B1/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A2%D9%85%D8%A7%D8%B2%D9%88%D9%86-%DB%B5%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%AF%D8%B3%D8%AA%D8%B1%D8%B4-%D8%A7%D8%A8%D8%B1%D8%B1/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A2%D9%85%D8%A7%D8%B2%D9%88%D9%86-%DB%B5%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%AF%D8%B3%D8%AA%D8%B1%D8%B4-%D8%A7%D8%A8%D8%B1%D8%B1/"}],["$","meta","16",{"property":"og:title","content":"آمازون ۵۰ میلیارد دلار برای گسترش ابررایانه‌های AI سرمایه‌گذاری می‌کند"}],["$","meta","17",{"property":"og:description","content":"آمازون اعلام کرد تا ۵۰ میلیارد دلار برای گسترش AWS AI و ابررایانه‌های دولتی سرمایه‌گذاری می‌کند. این شامل ۱۰۰,۰۰۰ GPU جدید Nvidia B300 و TPUهای سفارشی برای آموزش مدل‌های frontier است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%A2%D9%85%D8%A7%D8%B2%D9%88%D9%86-%DB%B5%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%AF%D8%B3%D8%AA%D8%B1%D8%B4-%D8%A7%D8%A8%D8%B1%D8%B1/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}]}],"$L2b"]}]
+10:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+16:true
+2e:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","24",{"property":"og:image:alt","content":"آمازون ۵۰ میلیارد دلار برای گسترش ابررایانه‌های AI سرمایه‌گذاری می‌کند"}]
+1d:["$","meta","25",{"property":"og:type","content":"article"}]
+1e:["$","meta","26",{"property":"article:published_time","content":"2025-11-30T08:22:37.000Z"}]
+1f:["$","meta","27",{"property":"article:modified_time","content":"2025-11-30T08:23:35.000Z"}]
+20:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+21:["$","meta","29",{"name":"twitter:title","content":"آمازون ۵۰ میلیارد دلار برای گسترش ابررایانه‌های AI سرمایه‌گذاری می‌کند"}]
+22:["$","meta","30",{"name":"twitter:description","content":"آمازون اعلام کرد تا ۵۰ میلیارد دلار برای گسترش AWS AI و ابررایانه‌های دولتی سرمایه‌گذاری می‌کند. این شامل ۱۰۰,۰۰۰ GPU جدید Nvidia B300 و TPUهای سفارشی برای آموزش مدل‌های frontier است."}]
+23:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+24:["$","meta","32",{"name":"twitter:image:alt","content":"آمازون ۵۰ میلیارد دلار برای گسترش ابررایانه‌های AI سرمایه‌گذاری می‌کند"}]
+25:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+26:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+27:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+28:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+29:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2a:["$","$L2e","38",{}]
+2b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

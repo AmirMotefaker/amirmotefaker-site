@@ -1,0 +1,147 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T744,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/تب-طلای-هوش-مصنوعی-فراتر-از-تراشهها-م#article","headline":"تب طلای هوش مصنوعی فراتر از تراشه‌ها می‌رود","description":"&#8220;هجوم طلای هوش مصنوعی&#8221; به افزایش سریع سرمایه‌گذاری، نوآوری و پذیرش فناوری‌های هوش مصنوعی (AI) اشاره دارد که فراتر از نیمه‌رساناها، زیرساخت‌ها، کاربردها و خدمات را در بر می‌گیرد.","inLanguage":"fa-IR","datePublished":"2025-09-02T17:22:28.000Z","dateModified":"2025-09-02T17:24:19.000Z","articleSection":"تکنولوژی","keywords":"AI, AMD, Anthropic, Bittensor, ChatGPT, Chip, DeepSeek, Gemini, Google, Nvidia, Render Network, TSMC, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/تب-طلای-هوش-مصنوعی-فراتر-از-تراشهها-م"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/تب-طلای-هوش-مصنوعی-فراتر-از-تراشهها-م#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تکنولوژی","item":"https://amirmotefaker.ir/fa/news/تب-طلای-هوش-مصنوعی-فراتر-از-تراشهها-م"}]}]}4:T2676,<p><a href="https://www.pymnts.com/artificial-intelligence-2/2025/cfos-triple-down-on-gen-ai-roi-fueling-chip-to-server-surge/?utm_source=superhuman&amp;utm_medium=newsletter&amp;utm_campaign=ai-adoption-eats-entry-level-jobs&amp;_bhlid=e8c987759fbeecad7772b2d8c07dcf1e7b40e15e" target="_blank">&#8220;هجوم طلای هوش مصنوعی&#8221;</a> به افزایش سریع سرمایه‌گذاری، نوآوری و پذیرش فناوری‌های هوش مصنوعی (AI) اشاره دارد که فراتر از نیمه‌رساناها، زیرساخت‌ها، کاربردها و خدمات را در بر می‌گیرد. با الهام از هجوم طلای کالیفرنیا در سال ۱۸۴۸، که در آن تأمین‌کنندگانی مانند ساموئل برانان سود بیشتری نسبت به معدنچیان کسب کردند، این تحلیل بررسی می‌کند که چگونه اکوسیستم AI برندگان متنوعی از تولیدکنندگان چیپ تا ارائه‌دهندگان ابری و استارتاپ‌ها ایجاد می‌کند. با استفاده از منابعی مانند <em>Asia Tech Review</em> در مورد خودکفایی AI چین و مطالعه هاروارد درباره تأثیر AI بر بازار کار، این مقاله عوامل محرک، برندگان، چالش‌ها و آینده این روند تحول‌آفرین را بررسی می‌کند.</p>
+
+<p><strong>زمینه و تعریف</strong><br>هجوم طلای AI با سرمایه‌گذاری‌های کلان و رقابت در AI مشخص می‌شود که توسط پیشرفت‌هایی مانند ChatGPT (2022) و تغییرات ژئوپلیتیکی هدایت می‌شود. در تاریخ، هجوم‌های طلا به تأمین‌کنندگان ابزار (مانند شلوارهای مقاوم لوی اشتراوس) پاداش بیشتری نسبت به جویندگان طلا می‌دادند. به همین ترتیب، زنجیره ارزش AI شامل موارد زیر است:</p>
+
+<ul>
+<li><strong>نیمه‌رساناها</strong>: چیپ‌هایی از NVIDIA، TSMC و AMD که مدل‌های AI را قدرت می‌دهند.</li>
+
+<li><strong>زیرساخت‌ها</strong>: مراکز داده (Equinix، Digital Realty) و پلتفرم‌های ابری (AWS، Azure).</li>
+
+<li><strong>کاربردها</strong>: استارتاپ‌ها (Anthropic، DeepSeek) و غول‌های فناوری (مایکروسافت، گوگل).</li>
+
+<li><strong>پروتکل‌های غیرمتمرکز</strong>: Bittensor (TAO) و Render Network که آموزش AI توزیع‌شده را امکان‌پذیر می‌کنند.</li>
+</ul>
+
+<p>تلاش چین برای خودکفایی، ناشی از تعرفه‌های آمریکا، و اختلال AI در استخدام کارگران junior، تأثیر گسترده این هجوم را نشان می‌دهد.</p>
+
+<p><strong>توسعه‌های کلیدی و عوامل محرک</strong></p>
+
+<ol>
+<li><strong>رونق زیرساخت‌ها</strong>: پیش‌بینی می‌شود هزینه‌های زیرساختی AI جهانی تا سال ۲۰۳۰ به ۱.۸ تریلیون دلار برسد (CAGR 30.4%). ساخت مراکز داده در آمریکا تا سال ۲۰۲۹ به ۴۷.۷۲ میلیارد دلار خواهد رسید. متا تا سال ۲۰۲۵ بیش از ۶۰۰,۰۰۰ GPU H100 جمع‌آوری کرده است.</li>
+
+<li><strong>فراتر از چیپ‌ها</strong>: درآمد چیپ‌های AI شرکت TSMC در سال ۲۰۲۴ سه برابر شد، اما ابر (مایکروسافت، آمازون)، امنیت سایبری (Palantir) و رباتیک (تسلا) نیز حوزه‌های کلیدی رشد هستند.</li>
+
+<li><strong>خودکفایی چین</strong>: DeepSeek از چیپ‌های هواوی استفاده می‌کند و Kunlunxin بایدو کارایی را ۵۰ درصد افزایش می‌دهد. چین قصد دارد تولید چیپ‌های AI را تا سال ۲۰۲۶ سه برابر کند.</li>
+
+<li><strong>تغییر بازار کار</strong>: پذیرش AI از Q1 ۲۰۲۳ استخدام junior را در شرکت‌های adopter 7.7% کاهش داده، در حالی که نقش‌های senior رشد کرده‌اند، ناشی از اتوماسیون وظایف روتین.</li>
+
+<li><strong>AI غیرمتمرکز</strong>: پروتکل‌هایی مانند Bittensor (افزایش ۴۰۰ درصدی در ۲۰۲۵) از GPUهای جهانی استفاده می‌کنند و وابستگی به غول‌های فناوری را کاهش می‌دهند.</li>
+
+<li><strong>افزایش سرمایه‌گذاری</strong>: استارتاپ‌های AI در سال‌های ۲۰۲۴-۲۰۲۵، ۱۳۱.۵ میلیارد دلار جذب کردند، با ارزش‌گذاری‌هایی مانند ۱۷۰ میلیارد دلار برای Anthropic.</li>
+</ol>
+
+<p>عوامل محرک شامل شگفتی (تأثیر ChatGPT)، گسترش سریع اطلاعات و بازیگران اقتصادی عجول (غول‌های فناوری، استارتاپ‌ها) هستند.</p>
+
+<p><strong>برندگان کلیدی</strong></p>
+
+<ul>
+<li><strong>نیمه‌رساناها</strong>: TSMC (رشد درآمد ۴۰%)، NVIDIA (GPUهای H100)، AMD (سری MI300)، ASML (چیپ‌های ۳ نانومتری).</li>
+
+<li><strong>زیرساخت‌ها</strong>: Equinix، Digital Realty، مایکروسافت (Azure)، آمازون (AWS).</li>
+
+<li><strong>غول‌های فناوری</strong>: مایکروسافت (CoPilot)، گوگل (Gemini) که AI را در اکوسیستم‌های خود ادغام می‌کنند.</li>
+
+<li><strong>استارتاپ‌ها</strong>: Anthropic، Scale AI، DeepSeek، Cambricon (سود ۱۴۵ میلیون دلار).</li>
+
+<li><strong>فروشندگان ابزار</strong>: Applied Materials، Lam Research (تجهیزات تولید ویفر).</li>
+
+<li><strong>پروتکل‌های غیرمتمرکز</strong>: Bittensor، Render Network.</li>
+</ul>
+
+<p><strong>مزایا</strong></p>
+
+<ul>
+<li><strong>رشد اقتصادی</strong>: بازار AI تا سال ۲۰۳۲ به ۱.۳ تریلیون دلار می‌رسد و تولید ناخالص داخلی جهانی را ۷ درصد افزایش می‌دهد.</li>
+
+<li><strong>نوآوری</strong>: یادگیری سببی، نورو-سمبولیک و فدرال پیشرفت‌های AI را تقویت می‌کند.</li>
+
+<li><strong>دسترسی‌پذیری</strong>: مدل‌های متن‌باز و AI غیرمتمرکز موانع ورود را کاهش می‌دهند.</li>
+
+<li><strong>تاب‌آوری ژئوپلیتیکی</strong>: چیپ‌های محلی چین وابستگی به آمریکا را کاهش می‌دهند.</li>
+</ul>
+
+<p><strong>چالش‌ها و ریسک‌ها</strong></p>
+
+<ul>
+<li><strong>کمبود محاسبات</strong>: کمبود GPU و زمان انتظار ۱۸ ماهه برای H100.</li>
+
+<li><strong>ارزش‌گذاری بیش از حد</strong>: استارتاپ‌های با ارزش ۱-۱۰ میلیارد دلار در معرض خطر فروپاشی هستند.</li>
+
+<li><strong>اختلال در نیروی کار</strong>: کاهش ۷.۷ درصدی استخدام junior، افزایش نابرابری.</li>
+
+<li><strong>نگرانی‌های زیست‌محیطی</strong>: تقاضای انرژی مراکز داده پایداری را تهدید می‌کند.</li>
+
+<li><strong>مقررات</strong>: نیاز به حاکمیت ممکن است پذیرش را کند کند.</li>
+
+<li><strong>ریسک‌های ژئوپلیتیکی</strong>: رقابت چیپ آمریکا-چین.</li>
+</ul>
+
+<p><strong>تأثیرات اقتصادی و اجتماعی</strong></p>
+
+<ul>
+<li><strong>اقتصادی</strong>: بازار ۱.۳ تریلیون دلاری تا سال ۲۰۳۲، اما خطر حباب وجود دارد.</li>
+
+<li><strong>اجتماعی</strong>: کاهش استخدام junior می‌تواند تحرک اجتماعی را کاهش دهد؛ AI در مراقبت‌های بهداشتی/لجستیک می‌تواند زندگی را بهبود بخشد.</li>
+
+<li><strong>نظرات عمومی</strong>: پست‌های X هیجان برای AI غیرمتمرکز و نگرانی از کمبود محاسبات و شغل‌ها را نشان می‌دهند.</li>
+</ul>
+
+<p><strong>چشم‌انداز آینده و پیشنهادها</strong><br>تا سال ۲۰۳۰، AI تجسمی (رباتیک، وسایل نقلیه) با CAGR 39% به ۲۳.۰۶ میلیارد دلار می‌رسد.</p>
+
+<ul>
+<li><strong>سرمایه‌گذاران</strong>: ۷۰٪ به غول‌های فناوری، ۳۰٪ به استارتاپ‌های با مسیر درآمد.</li>
+
+<li><strong>شرکت‌ها</strong>: تمرکز بر حاکمیت و مراکز داده پایدار.</li>
+
+<li><strong>سیاست‌گذاران</strong>: بازآموزی کارگران junior، مقررات عادلانه.</li>
+
+<li><strong>چین</strong>: ادامه سرمایه‌گذاری در چیپ‌ها و پلتفرم‌ها.</li>
+</ul>
+
+<p><strong>نتیجه‌گیری</strong><br>هجوم طلای AI فراتر از چیپ‌ها به زیرساخت‌ها، کاربردها و پویایی نیروی کار گسترش یافته است. در حالی که TSMC و NVIDIA پیشرو هستند، ارائه‌دهندگان ابری، استارتاپ‌ها و پروتکل‌های غیرمتمرکز برندگان کلیدی هستند. چالش‌هایی مانند کمبود محاسبات و اختلال در نیروی کار نیازمند پاسخ‌های استراتژیک برای رشد پایدار است.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تکنولوژی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-02T17:22:28.000Z","children":"۱۱ شهریور ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","تکنولوژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تکنولوژی"}],["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"تب طلای هوش مصنوعی فراتر از تراشه‌ها می‌رود"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"&#8220;هجوم طلای هوش مصنوعی&#8221; به افزایش سریع سرمایه‌گذاری، نوآوری و پذیرش فناوری‌های هوش مصنوعی (AI) اشاره دارد که فراتر از نیمه‌رساناها، زیرساخت‌ها، کاربردها و خدمات را در بر می‌گیرد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","amd",{"children":["$","bdi",null,{"children":["#","AMD"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","bittensor",{"children":["$","bdi",null,{"children":["#","Bittensor"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","chip",{"children":["$","bdi",null,{"children":["#","Chip"]}]}],["$","span","deepseek",{"children":["$","bdi",null,{"children":["#","DeepSeek"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-9532",{"href":"/fa/news/openai-با-broadcom-وارد-همکاری-ساخت-چیپ-سفارشی-میش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-14T08:35:06.000Z","children":"۲۲ مهر ۱۴۰۴"}],["$","h3",null,{"children":"OpenAI با Broadcom وارد همکاری ساخت چیپ سفارشی می‌شود"}],["$","p",null,{"children":"OpenAI اعلام کرده است که با Broadcom همکاری خواهد کرد تا اولین چیپ هوش مصنوعی اختصاصی خود را طراحی کنند، با هدف استقرار در زیرساخت محاسباتی عظیم در بازه زمانی ۲۰۲۶ تا ۲۰۲۹."}]]}],["$","$L3","legacy-2810",{"href":"/fa/news/لغو-محدودیت-صادرات-چیپهای-h20-nvidia-به-چین","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-07-15T17:41:52.000Z","children":"۲۴ تیر ۱۴۰۴"}],["$","h3",null,{"children":"لغو محدودیت صادرات چیپ‌های H20 Nvidia به چین"}],["$","p",null,{"children":"این تحولات می‌تواند ارزش بازار Nvidia را بیش از ۲۰۰ میلیارد دلار افزایش دهد و باعث دومین پله صعودی بزرگ سهام این شرکت شود."}]]}],["$","$L3","legacy-11245",{"href":"/fa/news/افزایش-رقابت-زیرساخت-چیپ-ai،-فشار-بر-رهب","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-28T15:26:51.000Z","children":"۷ آذر ۱۴۰۴"}],["$","h3",null,{"children":"افزایش رقابت زیرساخت چیپ AI، فشار بر رهبری قدیمی بازار"}],["$","p",null,{"children":"این تغییر ساختار در بازار چیپ و زیرساخت AI می‌تواند رقابت را شدیدتر کند و باعث شود شرکت‌ها انتخاب‌های بیشتری داشته باشند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/salesforce-چهارهزار-شغل-پشتیبانی-را-با-کارشناس","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"Salesforce چهارهزار شغل پشتیبانی را با کارشناسان هوش مصنوعی جایگزین می‌کند"}]]}],["$","$L3",null,{"href":"/fa/news/پذیرش-هوش-مصنوعی،-استخدام-در-سطوح-پایی","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"پذیرش هوش مصنوعی، استخدام در سطوح پایین را مختل می‌کند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"تب طلای هوش مصنوعی فراتر از تراشه‌ها می‌رود | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"&#8220;هجوم طلای هوش مصنوعی&#8221; به افزایش سریع سرمایه‌گذاری، نوآوری و پذیرش فناوری‌های هوش مصنوعی (AI) اشاره دارد که فراتر از نیمه‌رساناها، زیرساخت‌ها، کاربردها و خدمات را در بر می‌گیرد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D8%A8-%D8%B7%D9%84%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%81%D8%B1%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B2-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7-%D9%85/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D8%A8-%D8%B7%D9%84%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%81%D8%B1%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B2-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7-%D9%85/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%A8-%D8%B7%D9%84%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%81%D8%B1%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B2-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7-%D9%85/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%A8-%D8%B7%D9%84%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%81%D8%B1%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B2-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7-%D9%85/"}],["$","meta","16",{"property":"og:title","content":"تب طلای هوش مصنوعی فراتر از تراشه‌ها می‌رود"}],["$","meta","17",{"property":"og:description","content":"&#8220;هجوم طلای هوش مصنوعی&#8221; به افزایش سریع سرمایه‌گذاری، نوآوری و پذیرش فناوری‌های هوش مصنوعی (AI) اشاره دارد که فراتر از نیمه‌رساناها، زیرساخت‌ها، کاربردها و خدمات را در بر می‌گیرد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%AA%D8%A8-%D8%B7%D9%84%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%81%D8%B1%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B2-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7-%D9%85/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"تب طلای هوش مصنوعی فراتر از تراشه‌ها می‌رود"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-09-02T17:22:28.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-09-02T17:24:19.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"تب طلای هوش مصنوعی فراتر از تراشه‌ها می‌رود"}]
+20:["$","meta","30",{"name":"twitter:description","content":"&#8220;هجوم طلای هوش مصنوعی&#8221; به افزایش سریع سرمایه‌گذاری، نوآوری و پذیرش فناوری‌های هوش مصنوعی (AI) اشاره دارد که فراتر از نیمه‌رساناها، زیرساخت‌ها، کاربردها و خدمات را در بر می‌گیرد."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"تب طلای هوش مصنوعی فراتر از تراشه‌ها می‌رود"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

@@ -1,0 +1,101 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7a6,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/قراردادهای-بزرگ-خدمات-محاسباتی-و-گستر#article","headline":"قراردادهای بزرگ خدمات محاسباتی و گسترش شراکت‌ها","description":"شرکت‌هایی مانند CoreWeave گزارش کرده‌اند قراردادهای جدید و بزرگ با OpenAI (افزایشی تا میلیاردها دلار) امضا کرده‌اند و به‌طور کلی بازار زیرساختِ اختصاصی AI شاهد افزایش قراردادهای عظیم است. این خبرها نشان‌دهنده‌ی تمرکز بیشتر سرمایه و تقاضا برای ظرفیت محاسباتی است.","inLanguage":"en-US","datePublished":"2025-09-26T13:29:29.000Z","dateModified":"2025-09-30T19:10:20.000Z","articleSection":"سرمایه‌گذاری","keywords":"AI, AWS, Azure, CoreWeave, GPU, OpenAI, TPU, هوش مصنوعی","wordCount":400,"timeRequired":"PT2M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/قراردادهای-بزرگ-خدمات-محاسباتی-و-گستر"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/قراردادهای-بزرگ-خدمات-محاسباتی-و-گستر#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"سرمایه‌گذاری","item":"https://amirmotefaker.ir/en/news/قراردادهای-بزرگ-خدمات-محاسباتی-و-گستر"}]}]}4:T1859,<p>شرکت‌هایی مانند <a href="https://www.pymnts.com/artificial-intelligence-2/2025/openai-coreweave-partnership-ai-hyperscalers" target="_blank">CoreWeave</a> گزارش کرده‌اند قراردادهای جدید و بزرگ با OpenAI (افزایشی تا میلیاردها دلار) امضا کرده‌اند و به‌طور کلی بازار زیرساختِ اختصاصی AI شاهد افزایش قراردادهای عظیم است. این خبرها نشان‌دهنده‌ی تمرکز بیشتر سرمایه و تقاضا برای ظرفیت محاسباتی است.<br>چرا مهم است: افزایش قراردادها با ارائه‌دهندگان تخصصی یعنی رقابت برای ظرفیت، اولویت‌دهی منابع محاسباتی و احتمالا تغییر ساختار قیمت‌گذاری برای مشتریان نهایی.<br>تأثیر فوری/میانی: قیمت‌ها و دسترسی به GPU/TPU ممکن است ناپایدار شود؛ اپلیکیشن‌هایی که به‌سرعت مقیاس می‌گیرند یا مدل‌های خاص نیاز به برنامه‌ریزی ظرفیت دارند.<br>توصیه عملی: اگر کسب‌وکارت تأمین محاسبات خارجی دارد، قراردادهای تأمین را بازبینی کن و گزینه‌های تهیه ظرفیت رزرو/چندابری (multi-cloud/hybrid) را ارزیابی کن.</p>
+
+<h3>جزئیات خبر</h3>
+
+<ul>
+<li><strong>CoreWeave</strong> (ارائه‌دهنده‌ی زیرساخت ابری تخصصی برای محاسبات AI) گزارش داده که قراردادهای جدید و چند میلیارد دلاری با <strong>OpenAI</strong> امضا کرده است.</li>
+
+<li>روند مشابهی در سایر شرکت‌ها و ارائه‌دهندگان ابر (cloud providers) دیده می‌شود؛ افزایش قراردادهای بلندمدت برای تأمین ظرفیت GPU و دیتاسنتر.</li>
+
+<li>این نشان می‌دهد که تقاضا برای زیرساخت‌های اختصاصی AI به‌طور مداوم رشد می‌کند و بازیگران بزرگ به دنبال قفل‌کردن منابع حیاتی (GPU، دیتاسنتر، شبکه‌های پرظرفیت) هستند.</li>
+</ul>
+<hr>
+<h3>چرا مهم است؟</h3>
+
+<ol>
+<li><strong>تمرکز سرمایه و منابع</strong>: ظرفیت‌های پردازشی در حال متمرکزشدن در دست تعداد محدودی ارائه‌دهنده (CoreWeave، Azure، AWS، Google Cloud).</li>
+
+<li><strong>اثر بر قیمت و دسترسی</strong>: افزایش قراردادهای بزرگ باعث می‌شود مشتریان کوچک‌تر یا استارتاپ‌ها برای دسترسی به GPU با هزینه بالاتر یا تأخیر مواجه شوند.</li>
+
+<li><strong>تغییر مدل اقتصادی AI</strong>: قراردادهای چند میلیارد دلاری نشان می‌دهد هزینه زیرساخت به یکی از موانع اصلی ورود در بازار AI تبدیل می‌شود.</li>
+
+<li><strong>مزیت استراتژیک برای شرکا</strong>: CoreWeave و مشابه آن با این قراردادها جایگاه استراتژیک خود را در اکوسیستم AI تثبیت می‌کنند.</li>
+</ol>
+<hr>
+<h3>تأثیر فوری و میان‌مدت</h3>
+
+<ul>
+<li><strong>بازار GPU/TPU ناپایدار می‌شود</strong>: قیمت و دسترسی ممکن است در کوتاه‌مدت به‌شدت تغییر کند.</li>
+
+<li><strong>رقابت در ظرفیت</strong>: مشتریان کوچک‌تر باید زودتر ظرفیت رزرو کنند یا در صف بمانند.</li>
+
+<li><strong>چندابری (Multi-cloud) رشد می‌کند</strong>: شرکت‌ها برای جلوگیری از قفل‌شدن روی یک ارائه‌دهنده به سمت ترکیب چند سرویس‌دهنده می‌روند.</li>
+
+<li><strong>مقیاس‌پذیری محدود برای استارتاپ‌ها</strong>: کسب‌وکارهای کوچک که نیاز به رشد سریع دارند، با ریسک جدی در تأمین زیرساخت مواجه می‌شوند.</li>
+</ul>
+<hr>
+<h3>توصیه عملی برای بازیگران صنعتی</h3>
+
+<ol>
+<li><strong>بازبینی قراردادهای فعلی</strong>: شرکت‌ها باید قراردادهای تأمین محاسبات را به‌روز کنند و بندهای مربوط به افزایش قیمت/تاخیر را بررسی کنند.</li>
+
+<li><strong>استراتژی ظرفیت رزرو</strong>: اگر برنامه مقیاس‌پذیری سریع دارید، باید ظرفیت GPU را از الان رزرو کنید.</li>
+
+<li><strong>چندابری و هیبریدی</strong>: استفاده همزمان از CoreWeave، Azure، AWS و دیتاسنترهای خصوصی، ریسک را کاهش می‌دهد.</li>
+
+<li><strong>نوآوری در بهره‌وری محاسباتی</strong>: بهینه‌سازی مدل‌ها (مثلاً quantization، pruning یا استفاده از معماری‌های کم‌هزینه‌تر) اهمیت بیشتری پیدا می‌کند.</li>
+
+<li><strong>پایش بازار GPU و دیتاسنتر</strong>: تصمیمات سرمایه‌گذاری باید با توجه به روند جهانی کمبود یا عرضه‌ی چیپ انجام شود.</li>
+</ol>
+<hr>
+<p><strong>جمع‌بندی</strong>:<br>این قراردادها نشانه‌ی ورود AI به فاز جدیدی از «انباشت سرمایه زیرساختی» هستند. برنده‌های اصلی، شرکت‌های دارای سرمایه‌ی کلان و دسترسی به قراردادهای بلندمدت خواهند بود. بازنده‌ها، استارتاپ‌ها و شرکت‌هایی هستند که بدون برنامه‌ریزی ظرفیت وارد رقابت می‌شوند.<br><br></p>
+<p><a href="https://primesys.ir/" target="_blank"><strong>پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</strong></a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"سرمایه‌گذاری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-26T13:29:29.000Z","children":"September 26, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["2"," ","min read"]}],[["$","span","سرمایهگذاری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سرمایه‌گذاری"}],["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"قراردادهای بزرگ خدمات محاسباتی و گسترش شراکت‌ها"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"شرکت‌هایی مانند CoreWeave گزارش کرده‌اند قراردادهای جدید و بزرگ با OpenAI (افزایشی تا میلیاردها دلار) امضا کرده‌اند و به‌طور کلی بازار زیرساختِ اختصاصی AI شاهد افزایش قراردادهای عظیم است. این خبرها نشان‌دهنده‌ی تمرکز بیشتر سرمایه و تقاضا برای ظرفیت محاسباتی است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","aws",{"children":["$","bdi",null,{"children":["#","AWS"]}]}],["$","span","azure",{"children":["$","bdi",null,{"children":["#","Azure"]}]}],["$","span","coreweave",{"children":["$","bdi",null,{"children":["#","CoreWeave"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","tpu",{"children":["$","bdi",null,{"children":["#","TPU"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-11322",{"href":"/en/news/اتحادیه-اروپا-با-تأخیر-در-پذیرش-ai-آینده","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-30T09:58:54.000Z","children":"November 30, 2025"}],["$","h3",null,{"children":"اتحادیه اروپا با تأخیر در پذیرش AI آینده‌اش را به خطر می‌اندازد"}],["$","p",null,{"children":"طی سخنرانی اخیر، رئیس ECB هشدار داد که اگر اتحادیه اروپا در سرمایه‌گذاری و توسعه زیرساخت AI عقب بماند، ممکن است فرصت بزرگ تحول تکنولوژیک را از دست بدهد."}]]}],["$","$L3","legacy-10764",{"href":"/en/news/سرمایهگذاریهای-ai-غولهای-فناوری-ر","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-17T07:33:13.000Z","children":"November 17, 2025"}],["$","h3",null,{"children":"سرمایه‌گذاری‌های AI غول‌های فناوری را ضعیف‌تر می‌کند"}],["$","p",null,{"children":"سرمایه‌گذاران را وادار به بازنگری در ارزش‌گذاری شرکت‌های tech می‌کند و ممکن است به تمرکز بیشتر بر AI سودآور (مانند ابزارهای کاربردی) منجر شود، در حالی که استارت‌آپ‌های کوچک‌تر فرصت رشد پیدا می‌کنند."}]]}],["$","$L3","legacy-11298",{"href":"/en/news/آمازون-۵۰-میلیارد-دلار-برای-گسترش-ابرر","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-30T08:22:37.000Z","children":"November 30, 2025"}],["$","h3",null,{"children":"آمازون ۵۰ میلیارد دلار برای گسترش ابررایانه‌های AI سرمایه‌گذاری می‌کند"}],["$","p",null,{"children":"آمازون اعلام کرد تا ۵۰ میلیارد دلار برای گسترش AWS AI و ابررایانه‌های دولتی سرمایه‌گذاری می‌کند. این شامل ۱۰۰,۰۰۰ GPU جدید Nvidia B300 و TPUهای سفارشی برای آموزش مدل‌های frontier است."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/توافقهای-صنعتی-و-محصولی-همکاریها-و","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"توافق‌های صنعتی و محصولی: همکاری‌ها و محصولات جدید"}]]}],["$","$L3",null,{"href":"/en/news/تصویب-توافق-حقوقی-بزرگ-بین-یک-شرکت-ai-و-نو","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"تصویب توافق حقوقی بزرگ بین یک شرکت AI و نویسندگان"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"قراردادهای بزرگ خدمات محاسباتی و گسترش شراکت‌ها | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"شرکت‌هایی مانند CoreWeave گزارش کرده‌اند قراردادهای جدید و بزرگ با OpenAI (افزایشی تا میلیاردها دلار) امضا کرده‌اند و به‌طور کلی بازار زیرساختِ اختصاصی AI شاهد افزایش قراردادهای عظیم است. این خبرها نشان‌دهنده‌ی تمرکز بیشتر سرمایه و تقاضا برای ظرفیت محاسباتی است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF%D9%87%D8%A7%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA%DB%8C-%D9%88-%DA%AF%D8%B3%D8%AA%D8%B1/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF%D9%87%D8%A7%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA%DB%8C-%D9%88-%DA%AF%D8%B3%D8%AA%D8%B1/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF%D9%87%D8%A7%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA%DB%8C-%D9%88-%DA%AF%D8%B3%D8%AA%D8%B1/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF%D9%87%D8%A7%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA%DB%8C-%D9%88-%DA%AF%D8%B3%D8%AA%D8%B1/"}],["$","meta","16",{"property":"og:title","content":"قراردادهای بزرگ خدمات محاسباتی و گسترش شراکت‌ها"}],["$","meta","17",{"property":"og:description","content":"شرکت‌هایی مانند CoreWeave گزارش کرده‌اند قراردادهای جدید و بزرگ با OpenAI (افزایشی تا میلیاردها دلار) امضا کرده‌اند و به‌طور کلی بازار زیرساختِ اختصاصی AI شاهد افزایش قراردادهای عظیم است. این خبرها نشان‌دهنده‌ی تمرکز بیشتر سرمایه و تقاضا برای ظرفیت محاسباتی است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF%D9%87%D8%A7%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA%DB%8C-%D9%88-%DA%AF%D8%B3%D8%AA%D8%B1/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}]
+f:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+15:true
+2f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1c:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1d:["$","meta","24",{"property":"og:image:alt","content":"قراردادهای بزرگ خدمات محاسباتی و گسترش شراکت‌ها"}]
+1e:["$","meta","25",{"property":"og:type","content":"article"}]
+1f:["$","meta","26",{"property":"article:published_time","content":"2025-09-26T13:29:29.000Z"}]
+20:["$","meta","27",{"property":"article:modified_time","content":"2025-09-30T19:10:20.000Z"}]
+21:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","29",{"name":"twitter:title","content":"قراردادهای بزرگ خدمات محاسباتی و گسترش شراکت‌ها"}]
+23:["$","meta","30",{"name":"twitter:description","content":"شرکت‌هایی مانند CoreWeave گزارش کرده‌اند قراردادهای جدید و بزرگ با OpenAI (افزایشی تا میلیاردها دلار) امضا کرده‌اند و به‌طور کلی بازار زیرساختِ اختصاصی AI شاهد افزایش قراردادهای عظیم است. این خبرها نشان‌دهنده‌ی تمرکز بیشتر سرمایه و تقاضا برای ظرفیت محاسباتی است."}]
+24:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+25:["$","meta","32",{"name":"twitter:image:alt","content":"قراردادهای بزرگ خدمات محاسباتی و گسترش شراکت‌ها"}]
+26:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+27:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+28:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+29:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2a:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2b:["$","$L2f","38",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

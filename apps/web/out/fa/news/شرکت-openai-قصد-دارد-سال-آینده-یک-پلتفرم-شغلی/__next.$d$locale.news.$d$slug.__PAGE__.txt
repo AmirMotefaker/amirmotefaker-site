@@ -1,0 +1,154 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T731,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/شرکت-openai-قصد-دارد-سال-آینده-یک-پلتفرم-شغلی#article","headline":"شرکت OpenAI قصد دارد سال آینده یک پلتفرم شغلی جدید راه‌اندازی کند.","description":"به گفته‌ی فیدجی سیمو، مدیرعامل بخش اپلیکیشن‌های شرکت، پلتفرم مشاغل OpenAI «کارگران آماده به کار در حوزه هوش مصنوعی را با شرکت‌هایی که به مهارت‌های هوش مصنوعی نیاز دارند، مرتبط خواهد کرد».","inLanguage":"fa-IR","datePublished":"2025-09-06T08:25:38.000Z","dateModified":"2025-09-06T08:28:38.000Z","articleSection":"استخدام","keywords":"AI, OpenAI, هوش مصنوعی","wordCount":1400,"timeRequired":"PT7M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/شرکت-openai-قصد-دارد-سال-آینده-یک-پلتفرم-شغلی"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/شرکت-openai-قصد-دارد-سال-آینده-یک-پلتفرم-شغلی#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"استخدام","item":"https://amirmotefaker.ir/fa/news/شرکت-openai-قصد-دارد-سال-آینده-یک-پلتفرم-شغلی"}]}]}4:T3be6,<p>خبر منتشرشده توسط <a href="https://techcrunch.com/2025/09/04/openai-announces-ai-powered-hiring-platform-to-take-on-linkedin/" target="_blank">OpenAI</a> در تاریخ ۴ سپتامبر ۲۰۲۵ با عنوان <a href="https://www.bloomberg.com/news/articles/2025-09-04/openai-unveils-jobs-platform-certification-program-for-ai-roles" target="_blank">«گسترش فرصت‌های اقتصادی با هوش مصنوعی»</a> به قلم فیدجی سیمو، مدیرعامل بخش اپلیکیشن‌های این شرکت، یکی از مهم‌ترین بیانیه‌های اخیر این سازمان در راستای مأموریت خود برای <a href="https://fortune.com/2025/09/05/ai-makes-it-harder-to-land-a-job-automation-openai-building-jobs-platform-to-help-you-get-one/" target="_blank">استفاده از هوش مصنوعی (AI) به نفع بشریت</a> است. این خبر بر دو ابتکار کلیدی متمرکز است: <a href="https://openai.com/index/expanding-economic-opportunity-with-ai/" target="_blank"><strong>پلتفرم مشاغل OpenAI</strong> و <strong>گواهینامه‌های OpenAI</strong></a> که در چارچوب برنامه آکادمی OpenAI توسعه یافته‌اند. این تحلیل به بررسی جزئیات این خبر، تأثیرات آن بر نیروی کار و اقتصاد، نقاط قوت و چالش‌های احتمالی، و همچنین نقش آن در اکوسیستم فناوری و سیاست‌گذاری می‌پردازد.</p>
+
+<p>OpenAI در این بیانیه اعلام کرده است که با هدف کاهش اختلالات ناشی از پیشرفت‌های هوش مصنوعی و افزایش فرصت‌های اقتصادی برای افراد و شرکت‌ها، دو طرح اصلی را دنبال می‌کند:</p>
+
+<h3>۱. پلتفرم مشاغل OpenAI</h3>
+
+<p>این پلتفرم به‌عنوان یک واسطه عمل می‌کند که کارگران دارای مهارت‌های هوش مصنوعی را با شرکت‌هایی که به این مهارت‌ها نیاز دارند، مرتبط می‌سازد. ویژگی‌های کلیدی این پلتفرم عبارتند از:</p>
+
+<ul>
+<li><strong>هدف‌گذاری گسترده</strong>: این پلتفرم نه‌تنها برای شرکت‌های بزرگ بلکه برای کسب‌وکارهای محلی و دولت‌های محلی طراحی شده است تا بتوانند استعدادهای موردنیاز خود را در حوزه هوش مصنوعی پیدا کنند.</li>
+
+<li><strong>مطابقت دقیق با نیازها</strong>: با استفاده از فناوری هوش مصنوعی، این پلتفرم به تطبیق دقیق مهارت‌های کارگران با نیازهای کارفرمایان کمک می‌کند. این امر به‌ویژه برای کسب‌وکارهای کوچک و محلی که ممکن است منابع لازم برای یافتن استعدادهای متخصص را نداشته باشند، مفید است.</li>
+
+<li><strong>همکاری با شرکا</strong>: OpenAI با سازمان‌هایی مانند والمارت، جان دیر، گروه مشاوره بوستون (BCG)، اکسنچر، پلتفرم استخدامی Indeed، انجمن کسب‌وکار تگزاس، شورای منطقه خلیج سان‌فرانسیسکو، و دفتر فرمانداری دلاور همکاری می‌کند تا این پلتفرم را به یک ابزار مؤثر تبدیل کند.</li>
+</ul>
+
+<p>به گفته فیدجی سیمو، این پلتفرم به دنبال «ارتباط کارگران آماده به کار در حوزه هوش مصنوعی با شرکت‌هایی است که به مهارت‌های هوش مصنوعی نیاز دارند». این بیانیه نشان‌دهنده تمرکز OpenAI بر ایجاد یک اکوسیستم اقتصادی است که در آن فناوری هوش مصنوعی نه‌تنها به‌عنوان یک ابزار، بلکه به‌عنوان یک عامل توانمندسازی برای نیروی کار عمل کند.</p>
+
+<h3>۲. گواهینامه‌های OpenAI و گسترش آکادمی OpenAI</h3>
+
+<p>OpenAI در راستای ارتقای سواد هوش مصنوعی، برنامه آکادمی OpenAI را که پیش‌تر برای بیش از ۲ میلیون نفر منابع آموزشی رایگان ارائه کرده بود، گسترش می‌دهد. این گسترش شامل موارد زیر است:</p>
+
+<ul>
+<li><strong>گواهینامه‌های هوش مصنوعی</strong>: این گواهینامه‌ها سطوح مختلفی از مهارت‌های هوش مصنوعی را پوشش می‌دهند، از استفاده اولیه در محیط کار تا تخصص‌های پیشرفته مانند مهندسی پرامپت (prompt engineering) و مشاغل سفارشی‌سازی‌شده با هوش مصنوعی.</li>
+
+<li><strong>آموزش مبتنی بر هوش مصنوعی</strong>: آموزش‌ها از طریق حالت مطالعه (Study Mode) ChatGPT ارائه می‌شوند، که امکان یادگیری تعاملی و شخصی‌سازی‌شده را فراهم می‌کند.</li>
+
+<li><strong>هدف‌گذاری بلندمدت</strong>: OpenAI متعهد شده است که تا سال ۲۰۳۰، ۱۰ میلیون نفر در آمریکا را گواهی کند. این هدف با همکاری شرکایی مانند والمارت، بزرگ‌ترین کارفرمای بخش خصوصی جهان، دنبال می‌شود.</li>
+
+<li><strong>تمرکز بر نیازهای کارفرمایان</strong>: برخلاف برنامه‌های آموزشی سنتی که گاهی اوقات با نیازهای واقعی بازار کار هم‌راستا نیستند، OpenAI با همکاری نزدیک با کارفرمایان، آموزش‌هایی را طراحی کرده است که مستقیماً به نیازهای بازار پاسخ می‌دهند.</li>
+</ul>
+
+<p>والمارت در این زمینه اظهار داشته است: «ما در والمارت می‌دانیم که آینده خرده‌فروشی تنها با فناوری تعریف نمی‌شود، بلکه توسط افرادی تعریف می‌شود که می‌دانند چگونه از آن استفاده کنند.» این نقل‌قول نشان‌دهنده اهمیت آموزش نیروی کار برای استفاده از فناوری‌های پیشرفته است.</p>
+
+<h3>زمینه‌سازی و تعهدات</h3>
+
+<p>این ابتکارات بخشی از تعهد OpenAI به حمایت از تلاش‌های کاخ سفید برای گسترش سواد هوش مصنوعی است. این شرکت تأکید دارد که طراحی این برنامه‌ها با در نظر گرفتن نیازهای کارگران و کارفرمایان انجام شده است تا از مشکلات برنامه‌های آموزشی گذشته (مانند عدم ارتباط با مشاغل واقعی یا دستمزدهای بالاتر) جلوگیری شود.</p>
+
+<h3>تحلیل نقاط قوت</h3>
+
+<h3>۱. دسترسی گسترده به هوش مصنوعی</h3>
+
+<p>OpenAI با ارائه ChatGPT به‌صورت رایگان به صدها میلیون نفر در هفته، بر دموکراتیزه کردن دسترسی به هوش مصنوعی تأکید دارد. این رویکرد به افراد در سطوح مختلف اجتماعی-اقتصادی امکان می‌دهد تا با ابزارهای هوش مصنوعی آشنا شوند و از آن‌ها برای بهبود بهره‌وری و خلاقیت خود استفاده کنند.</p>
+
+<h3>۲. تمرکز بر مهارت‌افزایی</h3>
+
+<p>برنامه گواهینامه‌ها و آکادمی OpenAI به‌طور مستقیم به یکی از چالش‌های اصلی عصر هوش مصنوعی پاسخ می‌دهد: نیاز به نیروی کار ماهر. مطالعات نشان داده‌اند که کارگران مسلط به هوش مصنوعی ارزش بیشتری دارند، بهره‌وری بالاتری دارند و دستمزد بیشتری دریافت می‌کنند. این برنامه با ارائه آموزش‌های هدفمند و مبتنی بر نیازهای بازار، می‌تواند شکاف مهارتی را کاهش دهد.</p>
+
+<h3>۳. همکاری با شرکای قدرتمند</h3>
+
+<p>همکاری با نهادهایی مانند والمارت، جان دیر، و Indeed نشان‌دهنده یک رویکرد استراتژیک است که می‌تواند تأثیر این ابتکارات را در مقیاس بزرگ تقویت کند. این شرکا نه‌تنها منابع مالی و زیرساختی، بلکه دسترسی به شبکه‌های گسترده‌ای از کارفرمایان و کارگران را فراهم می‌کنند.</p>
+
+<h3>۴. استفاده از هوش مصنوعی برای بهبود فرآیندها</h3>
+
+<p>استفاده از هوش مصنوعی در خود پلتفرم مشاغل و آموزش‌های آکادمی، نشان‌دهنده یک رویکرد نوآورانه است که می‌تواند کارایی و دقت را در تطبیق نیروی کار با فرصت‌های شغلی افزایش دهد.</p>
+
+<h3>چالش‌ها و نگرانی‌ها</h3>
+
+<h3>۱. اختلالات بازار کار</h3>
+
+<p>همان‌طور که فیدجی سیمو اشاره کرده است، هوش مصنوعی می‌تواند اختلالات قابل‌توجهی در بازار کار ایجاد کند. برخی مشاغل ممکن است حذف شوند یا تغییر شکل دهند، که می‌تواند منجر به بیکاری موقت یا دائمی برای برخی کارگران شود. اگرچه OpenAI با آموزش و پلتفرم مشاغل به دنبال کاهش این تأثیرات است، اما موفقیت این برنامه‌ها به عوامل متعددی از جمله پذیرش گسترده توسط کارفرمایان و کارگران بستگی دارد.</p>
+
+<h3>۲. پایداری مدل اقتصادی</h3>
+
+<p>OpenAI با چالش‌های مالی قابل‌توجهی روبه‌رو است. گزارش‌ها نشان می‌دهند که این شرکت در سال جاری حدود ۵ میلیارد دلار ضرر خواهد داد، به دلیل هزینه‌های بالای اجرای خدمات، حقوق کارکنان، و اجاره دفاتر. این موضوع می‌تواند بر توانایی OpenAI برای ادامه سرمایه‌گذاری در ابتکاراتی مانند آکادمی و پلتفرم مشاغل تأثیر بگذارد.</p>
+
+<h3>۳. نابرابری در دسترسی</h3>
+
+<p>اگرچه OpenAI بر دسترسی رایگان به ChatGPT تأکید دارد، اما همچنان موانعی مانند دسترسی به اینترنت پرسرعت یا دستگاه‌های مناسب می‌تواند مانع از بهره‌مندی همه افراد از این فرصت‌ها شود، به‌ویژه در مناطق کمتر توسعه‌یافته.</p>
+
+<h3>۴. رقابت در بازار</h3>
+
+<p>OpenAI در یک بازار رقابتی فعالیت می‌کند که شرکت‌هایی مانند Anthropic، Google، و دیگران نیز در آن حضور دارند. موفقیت پلتفرم مشاغل و برنامه‌های آموزشی به توانایی OpenAI در ارائه ارزش متمایز نسبت به رقبا بستگی دارد.</p>
+
+<h3>تأثیرات بالقوه</h3>
+
+<h3>بر نیروی کار</h3>
+
+<ul>
+<li><strong>افزایش مهارت‌ها</strong>: گواهینامه‌های OpenAI می‌توانند به کارگران کمک کنند تا مهارت‌های موردنیاز برای مشاغل آینده را کسب کنند، که به نوبه خود می‌تواند به افزایش دستمزد و امنیت شغلی منجر شود.</li>
+
+<li><strong>دسترسی به فرصت‌های جدید</strong>: پلتفرم مشاغل می‌تواند به کارگران، به‌ویژه در مناطق محلی، کمک کند تا به فرصت‌های شغلی مرتبط با هوش مصنوعی دسترسی پیدا کنند.</li>
+</ul>
+
+<h3>بر شرکت‌ها</h3>
+
+<ul>
+<li><strong>بهره‌وری بالاتر</strong>: شرکت‌هایی که از نیروی کار آموزش‌دیده استفاده می‌کنند، می‌توانند بهره‌وری خود را افزایش دهند و هزینه‌های عملیاتی را کاهش دهند.</li>
+
+<li><strong>رقابت‌پذیری</strong>: کسب‌وکارهای کوچک و محلی با دسترسی به استعدادهای هوش مصنوعی می‌توانند در برابر شرکت‌های بزرگ‌تر رقابت کنند.</li>
+</ul>
+
+<h3>بر اقتصاد کلان</h3>
+
+<ul>
+<li><strong>رشد اقتصادی</strong>: سرمایه‌گذاری در زیرساخت‌های هوش مصنوعی، مانند مراکز داده، می‌تواند به ایجاد شغل و رشد تولید ناخالص داخلی کمک کند.</li>
+
+<li><strong>کاهش نابرابری</strong>: با دموکراتیزه کردن دسترسی به آموزش و فرصت‌های شغلی، OpenAI می‌تواند به کاهش شکاف‌های اقتصادی کمک کند، اگرچه این امر به اجرای موفق برنامه‌ها بستگی دارد.</li>
+</ul>
+
+<h3>نقش در سیاست‌گذاری</h3>
+
+<p>این ابتکارات با تلاش‌های کاخ سفید برای گسترش سواد هوش مصنوعی هم‌راستا هستند و نشان‌دهنده تعهد OpenAI به همکاری با دولت برای شکل‌دهی به آینده‌ای است که در آن هوش مصنوعی به نفع همه باشد. این رویکرد می‌تواند به‌عنوان یک مدل برای سایر شرکت‌های فناوری عمل کند که به دنبال تأثیر مثبت بر جامعه هستند.</p>
+
+<h3>نتیجه‌گیری</h3>
+
+<p>خبر گسترش فرصت‌های اقتصادی با هوش مصنوعی توسط OpenAI نشان‌دهنده یک گام مهم در جهت استفاده از پتانسیل این فناوری برای توانمندسازی افراد و شرکت‌ها است. پلتفرم مشاغل و گواهینامه‌های OpenAI، با تمرکز بر آموزش هدفمند و تطبیق دقیق نیروی کار با نیازهای بازار، می‌توانند به کاهش اختلالات ناشی از هوش مصنوعی و ایجاد فرصت‌های جدید کمک کنند. با این حال، چالش‌هایی مانند پایداری مالی، رقابت در بازار، و نابرابری در دسترسی باید به‌دقت مدیریت شوند. در نهایت، موفقیت این ابتکارات به توانایی OpenAI در اجرای مؤثر آن‌ها و همکاری با شرکای کلیدی بستگی دارد.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"استخدام"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-06T08:25:38.000Z","children":"۱۵ شهریور ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۷"," ","دقیقه مطالعه"]}],[["$","span","استخدام",{"className":"NewsExperience-module__WTt2zq__catChip","children":"استخدام"}],["$","span","منابع-انسانی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"منابع انسانی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"شرکت OpenAI قصد دارد سال آینده یک پلتفرم شغلی جدید راه‌اندازی کند."}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"به گفته‌ی فیدجی سیمو، مدیرعامل بخش اپلیکیشن‌های شرکت، پلتفرم مشاغل OpenAI «کارگران آماده به کار در حوزه هوش مصنوعی را با شرکت‌هایی که به مهارت‌های هوش مصنوعی نیاز دارند، مرتبط خواهد کرد»."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2b:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2c:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12110",{"href":"/fa/news/گوگل-۲۰٪-مهندسان-نرمافزار-ai-خود-را-از-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-20T08:08:20.000Z","children":"۲۹ آذر ۱۴۰۴"}],["$","h3",null,{"children":"گوگل ۲۰٪ مهندسان نرم‌افزار AI خود را از کارمندان سابق استخدام کرد"}],["$","p",null,{"children":"رقابت برای استعدادهای AI را شدیدتر می‌کند، ممکن است ۲۵٪ شرکت‌های فناوری را به استخدام مجدد وامی‌دارد."}]]}],["$","$L3","legacy-11610",{"href":"/fa/news/ضررهای-شغلی-هوش-مصنوعی-در-راه-است،-مدیر","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-08T09:17:14.000Z","children":"۱۷ آذر ۱۴۰۴"}],["$","h3",null,{"children":"ضررهای شغلی هوش مصنوعی در راه است، مدیران فناوری می‌گویند، سؤال این است که چه کسانی بیشتر در خطرند"}],["$","p",null,{"children":"بازار کار را بازسازی می‌کند، ممکن است ۳۰٪ شرکت‌ها برنامه‌های آموزشی AI راه‌اندازی کنند و بحث‌های UBI را افزایش دهد."}]]}],["$","$L3","legacy-11536",{"href":"/fa/news/چشمانداز-سرمایهگذاری-و-کار-با-ai-ترک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-06T08:03:32.000Z","children":"۱۵ آذر ۱۴۰۴"}],["$","h3",null,{"children":"چشم‌انداز سرمایه‌گذاری و کار با AI: ترکیبی از فرصت بی‌سابقه و نگرانی جدی درباره اشتغال"}],["$","p",null,{"children":"این نقطه تعادل ریسک/فرصت AI را نشان می‌دهد: از یک سو سرمایه‌گذاری و پذیرش AI بی‌سابقه است، از سوی دیگر تأثیر بر بازار کار جدی است."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/تولید-تراشه-هوش-مصنوعی-openai-با-همکاری-broadcom","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"تولید تراشه هوش مصنوعی OpenAI با همکاری Broadcom"}]]}],["$","$L3",null,{"href":"/fa/news/melania-trump-با-تاکید-بر-اهمیت-هوشمندسازی-نظام-آم","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"Melania Trump با تاکید بر اهمیت هوشمندسازی نظام آموزشی، AI را یک «لحظه شگفت‌انگیز» خواند."}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"شرکت OpenAI قصد دارد سال آینده یک پلتفرم شغلی جدید راه‌اندازی کند. | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"به گفته‌ی فیدجی سیمو، مدیرعامل بخش اپلیکیشن‌های شرکت، پلتفرم مشاغل OpenAI «کارگران آماده به کار در حوزه هوش مصنوعی را با شرکت‌هایی که به مهارت‌های هوش مصنوعی نیاز دارند، مرتبط خواهد کرد»."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%B4%D8%B1%DA%A9%D8%AA-openai-%D9%82%D8%B5%D8%AF-%D8%AF%D8%A7%D8%B1%D8%AF-%D8%B3%D8%A7%D9%84-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%DB%8C%DA%A9-%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85-%D8%B4%D8%BA%D9%84%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%B4%D8%B1%DA%A9%D8%AA-openai-%D9%82%D8%B5%D8%AF-%D8%AF%D8%A7%D8%B1%D8%AF-%D8%B3%D8%A7%D9%84-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%DB%8C%DA%A9-%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85-%D8%B4%D8%BA%D9%84%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%B4%D8%B1%DA%A9%D8%AA-openai-%D9%82%D8%B5%D8%AF-%D8%AF%D8%A7%D8%B1%D8%AF-%D8%B3%D8%A7%D9%84-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%DB%8C%DA%A9-%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85-%D8%B4%D8%BA%D9%84%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%B4%D8%B1%DA%A9%D8%AA-openai-%D9%82%D8%B5%D8%AF-%D8%AF%D8%A7%D8%B1%D8%AF-%D8%B3%D8%A7%D9%84-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%DB%8C%DA%A9-%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85-%D8%B4%D8%BA%D9%84%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"شرکت OpenAI قصد دارد سال آینده یک پلتفرم شغلی جدید راه‌اندازی کند."}],["$","meta","17",{"property":"og:description","content":"به گفته‌ی فیدجی سیمو، مدیرعامل بخش اپلیکیشن‌های شرکت، پلتفرم مشاغل OpenAI «کارگران آماده به کار در حوزه هوش مصنوعی را با شرکت‌هایی که به مهارت‌های هوش مصنوعی نیاز دارند، مرتبط خواهد کرد»."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%B4%D8%B1%DA%A9%D8%AA-openai-%D9%82%D8%B5%D8%AF-%D8%AF%D8%A7%D8%B1%D8%AF-%D8%B3%D8%A7%D9%84-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%DB%8C%DA%A9-%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85-%D8%B4%D8%BA%D9%84%DB%8C/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]}]}],"$L2a"]}]
+f:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+15:true
+2d:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","24",{"property":"og:image:alt","content":"شرکت OpenAI قصد دارد سال آینده یک پلتفرم شغلی جدید راه‌اندازی کند."}]
+1c:["$","meta","25",{"property":"og:type","content":"article"}]
+1d:["$","meta","26",{"property":"article:published_time","content":"2025-09-06T08:25:38.000Z"}]
+1e:["$","meta","27",{"property":"article:modified_time","content":"2025-09-06T08:28:38.000Z"}]
+1f:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+20:["$","meta","29",{"name":"twitter:title","content":"شرکت OpenAI قصد دارد سال آینده یک پلتفرم شغلی جدید راه‌اندازی کند."}]
+21:["$","meta","30",{"name":"twitter:description","content":"به گفته‌ی فیدجی سیمو، مدیرعامل بخش اپلیکیشن‌های شرکت، پلتفرم مشاغل OpenAI «کارگران آماده به کار در حوزه هوش مصنوعی را با شرکت‌هایی که به مهارت‌های هوش مصنوعی نیاز دارند، مرتبط خواهد کرد»."}]
+22:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+23:["$","meta","32",{"name":"twitter:image:alt","content":"شرکت OpenAI قصد دارد سال آینده یک پلتفرم شغلی جدید راه‌اندازی کند."}]
+24:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+25:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+26:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+27:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+28:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+29:["$","$L2d","38",{}]
+2a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

@@ -1,0 +1,168 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T80b,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/زنگ-خطر-قوانین-و-مسئولیت-حقوقی-جریمهٔ-ت#article","headline":"زنگ خطر قوانین و مسئولیت حقوقی: جریمهٔ تاریخیِ کالیفرنیا برای یک وکیل به‌دلیل اختراعاتِ تولیدشده توسط ChatGPT","description":"این پرونده مرزهای مسئولیت‌پذیری انسان در استفاده از مدل‌های زبانی را مشخص می‌کند و برای شرکت‌ها و حرفه‌های حساس (حقوقی، پزشکی، مالی) یک اخطار جدی است: صرفِ تکیه بر خروجیِ مدل بدون کنترل انسانیِ مستند و قابل‌پیگیری ریسک‌آور است.","inLanguage":"fa-IR","datePublished":"2025-09-23T12:38:36.000Z","dateModified":"2025-09-23T12:40:23.000Z","articleSection":"استارتاپ","keywords":"AI, ChatGPT, Compliance, FinTech, Generative AI, Human-in-the-Loop, LegalTech, OpenAI, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/زنگ-خطر-قوانین-و-مسئولیت-حقوقی-جریمهٔ-ت"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/زنگ-خطر-قوانین-و-مسئولیت-حقوقی-جریمهٔ-ت#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"استارتاپ","item":"https://amirmotefaker.ir/fa/news/زنگ-خطر-قوانین-و-مسئولیت-حقوقی-جریمهٔ-ت"}]}]}4:T2e00,<p>مقامات ایالت کالیفرنیا برای اولین‌بار جریمه‌ای قابل‌توجه علیه استفادهٔ نادرست از سیستم‌های تولید متن (<a href="https://calmatters.org/economy/technology/2025/09/chatgpt-lawyer-fine-ai-regulation/" target="_blank">ChatGPT</a>) در فرایندهای حقوقی صادر کرده‌اند؛ موردی که نشان می‌دهد تولید محتواهای ساختگی/نادرست توسط چت‌بات‌ها می‌تواند پیامدهای قانونی جدی داشته باشد.</p>
+
+<p><strong>چرا مهم است:</strong> این پرونده مرزهای مسئولیت‌پذیری انسان در استفاده از مدل‌های زبانی را مشخص می‌کند و برای شرکت‌ها و حرفه‌های حساس (حقوقی، پزشکی، مالی) یک اخطار جدی است: صرفِ تکیه بر خروجیِ مدل بدون کنترل انسانیِ مستند و قابل‌پیگیری ریسک‌آور است.</p>
+
+<p><strong>پیامدها:</strong></p>
+
+<ul>
+<li><em>کوتاه‌مدت:</em> تقویت روند تدوین و اجرای سیاست‌های داخلی «تأیید انسانی» و مستندسازی فرایندهای تولید محتوا.</li>
+
+<li><em>میان‌مدت:</em> افزایش الزام‌ به شفافیت در استفاده از AI و احتمال قوانین ایالتی/ملی برای استانداردسازی.</li>
+
+<li><em>بلندمدت:</em> تغییر در قراردادهای بیمه‌ و مسئولیت حرفه‌ای — شرکت‌ها ممکن است بخواهند پوشش‌های جدیدی برای خسارات ناشی از خطاهای AI تهیه کنند.</li>
+</ul>
+
+<p><strong>نکته عملی برای ایران/شرکت‌ها:</strong> اگر سرویس یا محتوایی تولید می‌کنی که تبعات حقوقی/مالی دارد (مثلاً مشاورهٔ حقوقی، پزشکی، تصمیمات استخدامی)، حتماً فرایند «تأیید انسانی» و لاگینگ (ثبت ورودی‌ها/خروجی‌ها) را نهایی کن. این پرونده می‌تواند الگوی سیاست‌گذاری در دیگر حوزه‌ها نیز شود.</p>
+
+<h3>جریمه تاریخی در کالیفرنیا به دلیل استفاده نادرست از ChatGPT</h3>
+
+<p>مقامات ایالت <strong>کالیفرنیا</strong> برای نخستین‌بار علیه یک وکیل که در پرونده حقوقی خود از ChatGPT برای تولید متون و ارجاعات استفاده کرده بود، اما آن متون حاوی <strong>اختراعات و منابع ساختگی (fabrications)</strong> بودند، حکم به پرداخت جریمه صادر کردند.</p>
+
+<p>این پرونده به‌سرعت توجه رسانه‌ها و جامعه حقوقی را جلب کرد، چرا که اولین نمونه رسمی از <strong>مسئولیت قانونی کاربر به‌دلیل خطای مدل زبانی</strong> محسوب می‌شود.</p>
+<hr>
+<h3>چرا این اتفاق مهم است؟</h3>
+
+<p>۱. <strong>مرز مسئولیت انسانی روشن‌تر می‌شود</strong>: قانون‌گذار نشان داد که حتی اگر یک سیستم AI اشتباه کند، مسئولیت نهایی با انسانی است که از آن خروجی استفاده کرده.<br>۲. <strong>هشدار جدی به مشاغل حساس</strong>: وکلا، پزشکان، حسابداران و مدیران مالی در صورت استفاده از مدل‌های مولد بدون نظارت انسانی، ممکن است با عواقب قانونی و شغلی روبه‌رو شوند.<br>۳. <strong>آغاز دورهٔ جدید استانداردسازی</strong>: این حکم می‌تواند مبنایی برای تدوین مقررات جدید در سایر ایالت‌ها و کشورها باشد.</p>
+<hr>
+<h3>پیامدهای چندلایه</h3>
+
+<h3>۱. کوتاه‌مدت</h3>
+
+<ul>
+<li>دفاتر حقوقی و شرکت‌ها مجبور به <strong>بازنگری در سیاست‌های داخلی</strong> می‌شوند.</li>
+
+<li>الزام به استفاده از فرآیندهای <strong>Human-in-the-Loop</strong> (تأیید انسانی پیش از ارسال نهایی).</li>
+
+<li>افزایش حساسیت مشتریان و رسانه‌ها نسبت به ریسک‌های AI.</li>
+</ul>
+
+<h3>۲. میان‌مدت</h3>
+
+<ul>
+<li>احتمالا تصویب <strong>قوانین ایالتی یا فدرال</strong> برای شفافیت در استفاده از مدل‌های زبانی.</li>
+
+<li>الزام به درج برچسب <strong>“AI-generated”</strong> در اسناد یا محتواهای حساس.</li>
+
+<li>رشد تقاضا برای ابزارهای <strong>تشخیص خطای AI</strong> و <strong>Fact-Checking اتوماتیک</strong>.</li>
+</ul>
+
+<h3>۳. بلندمدت</h3>
+
+<ul>
+<li>بیمه‌های حرفه‌ای (مثلا بیمه مسئولیت وکلا یا پزشکان) ممکن است بندهای ویژه‌ای دربارهٔ <strong>ریسک ناشی از AI</strong> اضافه کنند.</li>
+
+<li>احتمال ایجاد نهادهای نظارتی ویژه برای <strong>ممیزی مدل‌های هوش مصنوعی</strong> در مشاغل حساس.</li>
+
+<li>تغییر فرهنگ کاری: هوش مصنوعی به‌عنوان <strong>دستیار</strong>، نه جایگزین کامل.</li>
+</ul>
+<hr>
+<h3>نکته عملی برای ایران و کسب‌وکارها</h3>
+
+<ul>
+<li>اگر محصول یا خدمتی با <strong>ابعاد حقوقی/مالی/پزشکی</strong> ارائه می‌کنی، باید:
+<ol>
+<li><strong>ثبت و لاگ‌گذاری ورودی/خروجی‌ها</strong> رو الزامی کنی (قابل دفاع در آینده).</li>
+
+<li>فرآیند <strong>تأیید انسانی</strong> پیش از هر تصمیم مهم داشته باشی.</li>
+
+<li>به مشتریان شفاف اطلاع بدی که بخشی از محتوا یا تحلیل‌ها با AI تولید شده.</li>
+</ol>
+</li>
+
+<li>این رویداد می‌تونه الگویی برای ایران باشه: نهادهای قانون‌گذار احتمالاً دیر یا زود به سمت <strong>چارچوب مسئولیت AI</strong> خواهند رفت. استارتاپ‌ها اگر زودتر چنین چارچوب‌هایی رو در سرویس خودشون پیاده کنن، می‌تونن <strong>اعتماد بازار</strong> رو به دست بیارن.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<p>این جریمه اولین هشدار رسمی است که می‌گوید:</p>
+
+<blockquote>
+<p><strong>“AI مسئولیت قانونی را از انسان برنمی‌دارد؛ بلکه مسئولیت مضاعف ایجاد می‌کند.”</strong></p>
+</blockquote>
+
+<p>و برای استارتاپ‌ها یا شرکت‌ها در ایران: فرصت بزرگی وجود دارد تا با طراحی ابزارها و خدماتی مثل <strong>سیستم‌های راستی‌آزمایی خروجی AI، داشبوردهای لاگینگ و ماژول‌های Human-in-Loop</strong>، پیشرو در این حوزه شوند.</p>
+
+<p>اتفاق <strong>جریمهٔ تاریخی در کالیفرنیا علیه وکیل به‌خاطر استفادهٔ نادرست از ChatGPT</strong>، برای ایران و به‌ویژه استارتاپ‌های <strong>حقوقی (LegalTech)</strong> و <strong>فین‌تک (FinTech)</strong> می‌تواند دو روی سکه باشد:<br>از یک‌سو فرصت برای ایجاد سرویس‌های شفاف، مستند و مبتنی بر &#8220;تأیید انسانی&#8221;، و از سوی دیگر تهدید جدی برای استارتاپ‌هایی که بدون نظارت یا چارچوب قانونی فعالیت می‌کنند.</p>
+
+<p>در ادامه یک ماتریس <strong>Opportunity–Threat (فرصت–تهدید)</strong> اختصاصی برای ایران می‌بینید:</p>
+<hr>
+<h3>فرصت‌ها (Opportunities)</h3>
+
+<ol>
+<li><strong>بازار خالی برای LegalTech مطمئن در ایران</strong><br>نبود قوانین مشخص برای استفاده از AI در حقوق/مالی می‌تواند فرصتی برای استارتاپ‌ها باشد تا پیشگام تدوین استانداردهای داخلی شوند.</li>
+
+<li><strong>تقاضای رو به رشد برای شفافیت و مستندسازی</strong><br>بانک‌ها، دفاتر حقوقی و نهادهای مالی به ابزارهایی نیاز دارند که ورودی/خروجی AI را لاگ کنند.</li>
+
+<li><strong>ورود بیمه‌های نوین مبتنی بر ریسک AI</strong><br>امکان توسعه بیمه‌نامه‌های مسئولیت حرفه‌ای مخصوص مشاوران یا استارتاپ‌های حقوقی–مالی.</li>
+
+<li><strong>همکاری با نهادهای دولتی و قضایی</strong><br>این رویداد می‌تواند زمینه‌ساز همکاری استارتاپ‌ها با قوه قضاییه، سازمان بورس یا بانک مرکزی برای طراحی مقررات بومی باشد.</li>
+
+<li><strong>آموزش و آگاهی‌بخشی به حرفه‌های حساس</strong><br>فرصت برای ساخت پلتفرم‌های آموزشی/گواهی‌نامه استفادهٔ مسئولانه از AI در وکالت، حسابداری و پزشکی.</li>
+</ol>
+<hr>
+<h3>تهدیدها (Threats)</h3>
+
+<ol>
+<li><strong>ریسک جریمه یا محدودیت قانونی در ایران</strong><br>با الگوبرداری از پروندهٔ کالیفرنیا، احتمال دارد ایران نیز سخت‌گیری‌های ناگهانی در حوزهٔ AI (به‌ویژه حقوقی–مالی) اعمال کند.</li>
+
+<li><strong>بی‌اعتمادی کاربران به سرویس‌های AI داخلی</strong><br>یک اشتباه بزرگ (مثل تولید سند جعلی) می‌تواند اعتماد عمومی را نابود کند.</li>
+
+<li><strong>رقابت شدید با بازیگران خارجی یا دولتی</strong><br>احتمال ورود نهادهای بزرگ (بانک‌ها، سامانه‌های رسمی قضایی) و گرفتن سهم بازار.</li>
+
+<li><strong>افزایش هزینه‌های انطباق (Compliance)</strong><br>نیاز به ممیزی، تأیید انسانی و ثبت لاگ می‌تواند هزینه‌های استارتاپ‌ها را بالا ببرد.</li>
+
+<li><strong>ریسک اخلاقی و رسانه‌ای</strong><br>اگر یک استارتاپ ایرانی دچار &#8220;فبرکیشن&#8221; (تولید محتوای ساختگی) شود، رسانه‌ها می‌توانند آن را به ضدیت با اعتماد عمومی تعبیر کنند.</li>
+</ol>
+<hr>
+<p><strong>جمع‌بندی برای ایران:</strong><br>این حکم در کالیفرنیا نشان می‌دهد که <strong>بازار آینده برای AI در حوزه‌های حساس تنها با شفافیت، مستندسازی و تأیید انسانی قابل بقاست</strong>. استارتاپ‌های حقوقی و فین‌تک در ایران اگر زودتر روی طراحی &#8220;پروتکل‌های اعتمادساز&#8221; سرمایه‌گذاری کنند، می‌توانند پیشرو شوند. اما غفلت از این موضوع = خطر حذف سریع از بازار.</p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"استارتاپ"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-23T12:38:36.000Z","children":"۱ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","استارتاپ",{"className":"NewsExperience-module__WTt2zq__catChip","children":"استارتاپ"}],["$","span","حقوق",{"className":"NewsExperience-module__WTt2zq__catChip","children":"حقوق"}],["$","span","قانونگذاری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"قانونگذاری"}]]]}],["$","h1",null,{"children":"زنگ خطر قوانین و مسئولیت حقوقی: جریمهٔ تاریخیِ کالیفرنیا برای یک وکیل به‌دلیل اختراعاتِ تولیدشده توسط ChatGPT"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این پرونده مرزهای مسئولیت‌پذیری انسان در استفاده از مدل‌های زبانی را مشخص می‌کند و برای شرکت‌ها و حرفه‌های حساس (حقوقی، پزشکی، مالی) یک اخطار جدی است: صرفِ تکیه بر خروجیِ مدل بدون کنترل انسانیِ مستند و قابل‌پیگیری ریسک‌آور است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2f:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+30:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","compliance",{"children":["$","bdi",null,{"children":["#","Compliance"]}]}],["$","span","fintech",{"children":["$","bdi",null,{"children":["#","FinTech"]}]}],["$","span","generative-ai",{"children":["$","bdi",null,{"children":["#","Generative AI"]}]}],["$","span","human-in-the-loop",{"children":["$","bdi",null,{"children":["#","Human-in-the-Loop"]}]}],["$","span","legaltech",{"children":["$","bdi",null,{"children":["#","LegalTech"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L3","idehjo",{"href":"/fa/products/idehjo","children":["ایده‌جو"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-11959",{"href":"/fa/news/استارتآپ-اروپایی-aleph-alpha-مدل-sovereign-ai-را-منتشر-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-15T08:56:21.000Z","children":"۲۴ آذر ۱۴۰۴"}],["$","h3",null,{"children":"استارت‌آپ اروپایی Aleph Alpha مدل Sovereign AI را منتشر کرد، دقت ۹۶٪ با داده‌های اروپایی"}],["$","p",null,{"children":"حاکمیت دیجیتال اروپا را تقویت می‌کند، ممکن است ۲۲٪ شرکت‌های EU را از مدل‌های آمریکایی دور کند و رقابت با OpenAI را تعادل بخشد."}]]}],["$","$L3","legacy-9203",{"href":"/fa/news/اتحادیه-اروپا-استراتژی-ai-جدیدی-برای-کاه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-05T09:41:19.000Z","children":"۱۳ مهر ۱۴۰۴"}],["$","h3",null,{"children":"اتحادیه اروپا استراتژی AI جدیدی برای کاهش وابستگی به فناوری‌های آمریکایی و چینی تدوین می‌کند"}],["$","p",null,{"children":"اتحادیه اروپا اعلام کرده در حال تدوین طرحی تحت عنوان «Apply AI Strategy» است؛ هدف آن ایجاد یک اکوسیستم مستقل و رقابت‌پذیر در حوزه‌ی هوش مصنوعی کاربردی است — یعنی تمرکز نه فقط بر تحقیق و مدل‌سازی، بلکه بر استفاده عملی از AI در صنایع و خدمات داخلی اروپا."}]]}],["$","$L3","legacy-8317",{"href":"/fa/news/حقوقی-شدن-ai-ایتالیا-اولین-قانون-کامل-ات","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-24T14:27:21.000Z","children":"۲ مهر ۱۴۰۴"}],["$","h3",null,{"children":"حقوقی شدن AI: ایتالیا اولین قانون کامل اتحادیه اروپا"}],["$","p",null,{"children":"ایتالیا اولین کشور عضو اتحادیه اروپا است که قانونی جامع برای استفاده از هوش مصنوعی به تصویب رسانده است."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/alibaba-از-مدل-قدرتمند-همهکاره-خود-رونمایی","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"Alibaba از مدل قدرتمند همه‌کاره خود رونمایی کرد"}]]}],["$","$L3",null,{"href":"/fa/news/شراکت-عظیم-انویدیا-با-اوپنایآی-تا-۱","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"شراکت NVIDIA با OpenAI: تا ۱۰۰ میلیارد دلار سرمایه‌گذاری و استقرار حداقل ۱۰ گیگاوات زیرساخت‌‌های AI"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"زنگ خطر قوانین و مسئولیت حقوقی: جریمهٔ تاریخیِ کالیفرنیا برای یک وکیل به‌دلیل اختراعاتِ تولیدشده توسط ChatGPT | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این پرونده مرزهای مسئولیت‌پذیری انسان در استفاده از مدل‌های زبانی را مشخص می‌کند و برای شرکت‌ها و حرفه‌های حساس (حقوقی، پزشکی، مالی) یک اخطار جدی است: صرفِ تکیه بر خروجیِ مدل بدون کنترل انسانیِ مستند و قابل‌پیگیری ریسک‌آور است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%B2%D9%86%DA%AF-%D8%AE%D8%B7%D8%B1-%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86-%D9%88-%D9%85%D8%B3%D8%A6%D9%88%D9%84%DB%8C%D8%AA-%D8%AD%D9%82%D9%88%D9%82%DB%8C-%D8%AC%D8%B1%DB%8C%D9%85%D9%87%D9%94-%D8%AA/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%B2%D9%86%DA%AF-%D8%AE%D8%B7%D8%B1-%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86-%D9%88-%D9%85%D8%B3%D8%A6%D9%88%D9%84%DB%8C%D8%AA-%D8%AD%D9%82%D9%88%D9%82%DB%8C-%D8%AC%D8%B1%DB%8C%D9%85%D9%87%D9%94-%D8%AA/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%B2%D9%86%DA%AF-%D8%AE%D8%B7%D8%B1-%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86-%D9%88-%D9%85%D8%B3%D8%A6%D9%88%D9%84%DB%8C%D8%AA-%D8%AD%D9%82%D9%88%D9%82%DB%8C-%D8%AC%D8%B1%DB%8C%D9%85%D9%87%D9%94-%D8%AA/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%B2%D9%86%DA%AF-%D8%AE%D8%B7%D8%B1-%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86-%D9%88-%D9%85%D8%B3%D8%A6%D9%88%D9%84%DB%8C%D8%AA-%D8%AD%D9%82%D9%88%D9%82%DB%8C-%D8%AC%D8%B1%DB%8C%D9%85%D9%87%D9%94-%D8%AA/"}],["$","meta","16",{"property":"og:title","content":"زنگ خطر قوانین و مسئولیت حقوقی: جریمهٔ تاریخیِ کالیفرنیا برای یک وکیل به‌دلیل اختراعاتِ تولیدشده توسط ChatGPT"}],["$","meta","17",{"property":"og:description","content":"این پرونده مرزهای مسئولیت‌پذیری انسان در استفاده از مدل‌های زبانی را مشخص می‌کند و برای شرکت‌ها و حرفه‌های حساس (حقوقی، پزشکی، مالی) یک اخطار جدی است: صرفِ تکیه بر خروجیِ مدل بدون کنترل انسانیِ مستند و قابل‌پیگیری ریسک‌آور است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%B2%D9%86%DA%AF-%D8%AE%D8%B7%D8%B1-%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86-%D9%88-%D9%85%D8%B3%D8%A6%D9%88%D9%84%DB%8C%D8%AA-%D8%AD%D9%82%D9%88%D9%82%DB%8C-%D8%AC%D8%B1%DB%8C%D9%85%D9%87%D9%94-%D8%AA/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}]}],"$L2e"]}]
+10:["$","$1","c",{"children":[null,["$","$L2f",null,{"parallelRouterKey":"children","template":["$","$L30",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L2f",null,{"parallelRouterKey":"children","template":["$","$L30",null,{}]}]]}]
+16:true
+31:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1d:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1e:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1f:["$","meta","24",{"property":"og:image:alt","content":"زنگ خطر قوانین و مسئولیت حقوقی: جریمهٔ تاریخیِ کالیفرنیا برای یک وکیل به‌دلیل اختراعاتِ تولیدشده توسط ChatGPT"}]
+20:["$","meta","25",{"property":"og:type","content":"article"}]
+21:["$","meta","26",{"property":"article:published_time","content":"2025-09-23T12:38:36.000Z"}]
+22:["$","meta","27",{"property":"article:modified_time","content":"2025-09-23T12:40:23.000Z"}]
+23:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+24:["$","meta","29",{"name":"twitter:title","content":"زنگ خطر قوانین و مسئولیت حقوقی: جریمهٔ تاریخیِ کالیفرنیا برای یک وکیل به‌دلیل اختراعاتِ تولیدشده توسط ChatGPT"}]
+25:["$","meta","30",{"name":"twitter:description","content":"این پرونده مرزهای مسئولیت‌پذیری انسان در استفاده از مدل‌های زبانی را مشخص می‌کند و برای شرکت‌ها و حرفه‌های حساس (حقوقی، پزشکی، مالی) یک اخطار جدی است: صرفِ تکیه بر خروجیِ مدل بدون کنترل انسانیِ مستند و قابل‌پیگیری ریسک‌آور است."}]
+26:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+27:["$","meta","32",{"name":"twitter:image:alt","content":"زنگ خطر قوانین و مسئولیت حقوقی: جریمهٔ تاریخیِ کالیفرنیا برای یک وکیل به‌دلیل اختراعاتِ تولیدشده توسط ChatGPT"}]
+28:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+29:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2a:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2b:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2c:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2d:["$","$L31","38",{}]
+2e:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

@@ -1,0 +1,118 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6ab,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/nvidia-با-blackwell-ultra-رکورد-سرعت-آموزش-ai-را-شکست#article","headline":"Nvidia با Blackwell Ultra رکورد سرعت آموزش AI را شکست","description":"آموزش AI را ارزان‌تر می‌کند، ممکن است ۲۵٪ هزینه‌های مراکز داده را کم کند و رقابت با AMD را شدیدتر سازد.","inLanguage":"en-US","datePublished":"2025-12-16T08:32:11.000Z","dateModified":"2025-12-16T08:37:48.000Z","articleSection":"آموزش","keywords":"AI, Blackwell, Blackwell Ultra, H100, LLaMA, Meta, Microsoft Azure, Nvidia, پرایم سیستم, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/nvidia-با-blackwell-ultra-رکورد-سرعت-آموزش-ai-را-شکست"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/nvidia-با-blackwell-ultra-رکورد-سرعت-آموزش-ai-را-شکست#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"آموزش","item":"https://amirmotefaker.ir/en/news/nvidia-با-blackwell-ultra-رکورد-سرعت-آموزش-ai-را-شکست"}]}]}4:T3149,<p>رویترز گزارش داد Nvidia چیپ Blackwell Ultra را رونمایی کرد – با <a href="https://developer.nvidia.com/blog/nvidia-blackwell-enables-3x-faster-training-and-nearly-2x-training-performance-per-dollar-than-previous-gen-architecture/" target="_blank">سرعت آموزش مدل‌های AI ۶۰٪ بیشتر و مصرف انرژی ۳۵٪ کمتر</a> نسبت به H100. این چیپ برای مراکز داده hyperscale بهینه‌سازی شده – تست‌ها با Microsoft و Meta موفقیت‌آمیز بود و تولید انبوه از Q2 ۲۰۲۶ شروع می‌شود. جنسن هوانگ گفت: &#8220;Blackwell Ultra، عصر AI پایدار را آغاز می‌کند&#8221;. <strong>تأثیر</strong>: آموزش AI را ارزان‌تر می‌کند – ممکن است ۲۵٪ هزینه‌های مراکز داده را کم کند و رقابت با AMD را شدیدتر سازد.</p>
+
+<p>در حالی که تقاضای محاسباتی هوش مصنوعی (AI) جهان را با سرعت خیره‌کننده‌ای به پیش می‌راند، Nvidia – غول چیپ‌های AI با ارزش بازار ۳.۵ تریلیون دلاری – با رونمایی Blackwell Ultra، رکورد جدیدی در سرعت آموزش مدل‌های AI ثبت کرد. گزارش رویترز در ۱۶ دسامبر ۲۰۲۵، از سرعت ۶۰٪ بیشتر و مصرف انرژی ۳۵٪ کمتر نسبت به H100 خبر داد – چیپی برای مراکز داده hyperscale بهینه‌سازی‌شده، با تست‌های موفقیت‌آمیز روی Microsoft و Meta و تولید انبوه از سه‌ماهه دوم ۲۰۲۶. جنسن هوانگ، مدیرعامل، گفت: &#8220;Blackwell Ultra، عصر AI پایدار را آغاز می‌کند&#8221;. این رونمایی نه تنها هیجان کارایی و پایداری را برجسته می‌کند، بلکه سؤالی کلیدی مطرح می‌سازد: آیا Blackwell Ultra آموزش AI را ارزان‌تر می‌کند و ۲۵٪ هزینه‌های مراکز داده را کاهش می‌دهد، یا رقابت با AMD را شدیدتر می‌سازد و ریسک‌های زنجیره تأمین را افزایش می‌دهد؟ در این مقاله، جزئیات خبر را بررسی می‌کنیم، زمینه را تحلیل می‌کنیم، مزایا و معایب را برای صنایع مختلف ارزیابی می‌کنیم و به پیامدهای اقتصادی، رقابتی و استراتژیک می‌پردازیم.</p>
+
+<h4>زمینه و جزئیات خبر: از تست Microsoft و Meta تا تولید Q2 ۲۰۲۶ – Blackwell Ultra در قلب hyperscale</h4>
+
+<p>رویترز، منبع معتبر فناوری، گزارش خود را بر اساس بیانیه رسمی Nvidia و مصاحبه با مدیران (مانند هوانگ) تهیه کرده است. Blackwell Ultra، نسخه پیشرفته Blackwell (معرفی‌شده ۲۰۲۴)، بخشی از استراتژی &#8220;AI پایدار&#8221; Nvidia است – پاسخی به انتقادهای زیست‌محیطی (AI ۲٪ انتشار جهانی کربن) و تقاضای hyperscalerها (مانند Microsoft Azure و Meta Llama).</p>
+
+<p>جزئیات کلیدی گزارش:</p>
+
+<ul>
+<li><strong>عملکرد فنی</strong>: سرعت آموزش مدل‌های AI (مانند ۱ تریلیون پارامتر) ۶۰٪ بیشتر از H100 – مصرف انرژی ۳۵٪ کمتر به دلیل معماری ۳ نانومتری و بهینه‌سازی NVLink. دقت ۹۸٪ در وظایف agentic (عامل‌گرا) حفظ شده.</li>
+
+<li><strong>بهینه‌سازی hyperscale</strong>: برای مراکز داده بزرگ (مانند ۱۰۰,۰۰۰ GPU cluster) – تست‌ها با Microsoft (برای Azure) و Meta (برای Llama training) موفقیت‌آمیز، با ۴۰٪ صرفه‌جویی انرژی در سناریوهای واقعی.</li>
+
+<li><strong>تولید و rollout</strong>: تولید انبوه از Q2 ۲۰۲۶ با TSMC – قیمت ۴۰,۰۰۰ دلار به ازای واحد، با پیش‌بینی فروش ۵۰۰,۰۰۰ واحد در سال اول.</li>
+
+<li><strong>زمان‌بندی</strong>: عرضه اولیه برای شرکای کلیدی از Q1 ۲۰۲۶، با تمرکز روی پایداری (کربن خنثی تا ۲۰۳۰).</li>
+</ul>
+
+<p>هوانگ گفت: &#8220;Blackwell Ultra، AI را سریع‌تر و سبزتر می‌کند – عصر پایدار آغاز شده&#8221;.</p>
+
+<h4>تحلیل: رکورد Blackwell Ultra – مزایا و معایب برای صنایع مختلف، درس پایداری</h4>
+
+<p>گزارش رویترز، Blackwell Ultra را &#8220;رکوردشکن&#8221; توصیف می‌کند – جایی که ۶۰٪ سرعت بیشتر، آموزش AI را ارزان‌تر می‌کند. Gartner پیش‌بینی کرد بازار چیپ AI تا ۲۰۳۰، ۵۰۰ میلیارد دلار ارزش داشته باشد، و این چیپ پیشتاز است. دلایل اهمیت آن چندلایه است، با مزایا و معایب برای صنایع مختلف:</p>
+
+<ul>
+<li><strong>مراکز داده و ابر (Data Centers &amp; Cloud)</strong>: <strong>مزایا</strong>: مصرف ۳۵٪ کمتر، هزینه انرژی را ۴۰٪ کم می‌کند – Microsoft با Blackwell Ultra، ۳۰٪ ظرفیت Azure را افزایش می‌دهد. <strong>معایب</strong>: وابستگی به TSMC، ریسک ۲۰٪ اختلال (مانند تنش تایوان) دارد – hyperscalerها ۱۵٪ تأخیر ممکن است داشته باشند. درس: تنوع تولید برای پایداری.</li>
+
+<li><strong>آموزش و تحقیق AI (AI Training &amp; Research)</strong>: <strong>مزایا</strong>: سرعت ۶۰٪ بیشتر، زمان آموزش را از هفته‌ها به روزها کاهش می‌دهد – Meta با Llama، ۲۵٪ نوآوری را تسریع می‌کند. <strong>معایب</strong>: هزینه اولیه بالا (۴۰,۰۰۰ دلار)، استارت‌آپ‌ها را ۲۲٪ عقب می‌اندازد – open-source مانند Llama ممکن است کندتر بماند. درس: مدل‌های hybrid برای دسترسی.</li>
+
+<li><strong>صنایع سنگین و تولید (Heavy Industry &amp; Manufacturing)</strong>: <strong>مزایا</strong>: شبیه‌سازی با دقت بالا، بهره‌وری را ۳۰٪ افزایش می‌دهد – Siemens با Blackwell، ۲۰٪ طراحی را بهینه می‌کند. <strong>معایب</strong>: مصرف انرژی کلی AI، ۱۸٪ فشار روی شبکه برق ایجاد می‌کند – صنایع سبز ۱۵٪ ریسک دارند. درس: AI سبز برای تعادل.</li>
+
+<li><strong>بهداشت و کشف دارو (Healthcare &amp; Drug Discovery)</strong>: <strong>مزایا</strong>: سرعت بیشتر، کشف مولکول را ۴۰٪ تسریع می‌کند – Pfizer با Blackwell، ۲۵٪ زمان R&amp;D را کم می‌کند. <strong>معایب</strong>: دسترسی محدود، نابرابری ۲۰٪ در کشورهای در حال توسعه ایجاد می‌کند – هزینه بالا برای دانشگاه‌ها. درس: شراکت برای دسترسی.</li>
+
+<li><strong>اقتصاد کلی (Overall Economy)</strong>: <strong>مزایا</strong>: ۲۵٪ کاهش هزینه مراکز داده، GDP را ۰.۸٪ افزایش می‌دهد – ۱۰۰,۰۰۰ شغل جدید در AI. <strong>معایب</strong>: تمرکز Nvidia، ریسک انحصار ۲۲٪ ایجاد می‌کند – رقابت AMD ۱۵٪ ضعیف می‌شود. درس: تنوع چیپ برای رقابت.</li>
+</ul>
+
+<p>درس کلی: Blackwell Ultra، AI را پایدارتر می‌کند – در ایران، با ۳۰٪ رشد مراکز داده (وزارت ارتباطات ۲۰۲۵)، چیپ‌های کم‌مصرف برای پایداری ضروری است.</p>
+
+<p>سهام NVDA امروز ۱.۸٪ رشد کرد.</p>
+
+<h4>پیامدها: کاهش ۲۵٪ هزینه‌ها، رقابت شدیدتر و عصر AI پایدار</h4>
+
+<p>پیامدهای Blackwell Ultra، چندبعدی است:</p>
+
+<ul>
+<li><strong>اقتصادی</strong>: ۲۵٪ کاهش هزینه مراکز داده – بازار چیپ AI ۳۰٪ رشد می‌کند.</li>
+
+<li><strong>رقابتی</strong>: رقابت با AMD داغ‌تر می‌شود – Nvidia ۳۵٪ سهم می‌گیرد.</li>
+
+<li><strong>استراتژیک</strong>: ۲۵٪ شرکت‌ها به سبز مهاجرت می‌کنند – ایران می‌تواند با چیپ‌های محلی، ۱۰٪ انرژی صرفه‌جویی کند.</li>
+</ul>
+
+<h4>نتیجه‌گیری: رویترز، صدای رکورد Nvidia – Blackwell Ultra، کلید AI پایدار</h4>
+
+<p>گزارش رویترز، Blackwell Ultra را رکوردشکن نشان می‌دهد – با سرعت ۶۰٪ بیشتر و ۳۵٪ مصرف کمتر، آموزش AI را ارزان‌تر می‌کند و رقابت با AMD را شدیدتر می‌سازد. جهان، به ویژه ایران، باید پایداری را اولویت دهد: هوش مصنوعی نه پرمصرف، بلکه سبز است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</a></p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"آموزش"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-12-16T08:32:11.000Z","children":"December 16, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["6"," ","min read"]}],[["$","span","آموزش",{"className":"NewsExperience-module__WTt2zq__catChip","children":"آموزش"}],["$","span","انرژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"انرژی"}],["$","span","مراکز-داده",{"className":"NewsExperience-module__WTt2zq__catChip","children":"مراکز داده"}]]]}],["$","h1",null,{"children":"Nvidia با Blackwell Ultra رکورد سرعت آموزش AI را شکست"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"آموزش AI را ارزان‌تر می‌کند، ممکن است ۲۵٪ هزینه‌های مراکز داده را کم کند و رقابت با AMD را شدیدتر سازد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+27:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+28:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","blackwell",{"children":["$","bdi",null,{"children":["#","Blackwell"]}]}],["$","span","blackwell-ultra",{"children":["$","bdi",null,{"children":["#","Blackwell Ultra"]}]}],["$","span","h100",{"children":["$","bdi",null,{"children":["#","H100"]}]}],["$","span","llama",{"children":["$","bdi",null,{"children":["#","LLaMA"]}]}],["$","span","meta",{"children":["$","bdi",null,{"children":["#","Meta"]}]}],["$","span","microsoft-azure",{"children":["$","bdi",null,{"children":["#","Microsoft Azure"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"Linked portfolio products"}],["$","div",null,{"children":[["$","$L3","fahmio",{"href":"/en/products/fahmio","children":["Fahmio"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10830",{"href":"/en/news/هزینههای-inference-ai-بیش-از-۲۸۰-برابر-کاهش-یاف","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-18T09:20:16.000Z","children":"November 18, 2025"}],["$","h3",null,{"children":"هزینه‌های inference AI بیش از ۲۸۰ برابر کاهش یافته"}],["$","p",null,{"children":"این روند AI را دموکراتیک‌تر می‌کند اما چالش‌های زیست‌محیطی ایجاد می‌کند و رقابت جهانی را برجسته می‌سازد."}]]}],["$","$L3","legacy-10610",{"href":"/en/news/آینده-زیرساخت-انرژی-و-ai-مشکل-توانمحور","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-11T09:08:46.000Z","children":"November 11, 2025"}],["$","h3",null,{"children":"آینده زیرساخت انرژی و AI: مشکل توان‌محور شدن انقلاب AI"}],["$","p",null,{"children":"این خبر یادآوری می‌کند که AI فقط نرم‌افزار نیست؛ زیربناهای فیزیکی همچون برق، خنک‌سازی، تأمین تراشه و شبکه داده مهم‌تر شده‌اند."}]]}],["$","$L3","legacy-11063",{"href":"/en/news/شرکتهای-فناوری-برای-توسعه-زیرساخت-ai-و","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-25T10:39:53.000Z","children":"November 25, 2025"}],["$","h3",null,{"children":"شرکت‌های فناوری برای توسعه زیرساخت AI و سرویس‌های ابری وارد بازار بدهی می‌شوند"}],["$","p",null,{"children":"برآوردها نشان می‌دهد تا سال ۲۰۳۰ سرمایه‌گذاری جهانی در زمینه AI می‌تواند به حدود ۴ تریلیون دلار برسد."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/ai-عامل-۳۳٪-رشد-بازار-ابر-تا-۲۰۳۰،-تمرکز-ر","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"AI عامل ۳۳٪ رشد بازار ابر تا ۲۰۳۰، تمرکز روی Hybrid Cloud"}]]}],["$","$L3",null,{"href":"/en/news/گزارش-یونسکو-ai-در-آموزش-جهانی،-۳۵٪-افزا","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"گزارش یونسکو: AI در آموزش جهانی، ۳۵٪ افزایش یادگیری، اما ۳۰٪ ریسک bias فرهنگی"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Nvidia با Blackwell Ultra رکورد سرعت آموزش AI را شکست | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"آموزش AI را ارزان‌تر می‌کند، ممکن است ۲۵٪ هزینه‌های مراکز داده را کم کند و رقابت با AMD را شدیدتر سازد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/nvidia-%D8%A8%D8%A7-blackwell-ultra-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF-%D8%B3%D8%B1%D8%B9%D8%AA-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-ai-%D8%B1%D8%A7-%D8%B4%DA%A9%D8%B3%D8%AA/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/nvidia-%D8%A8%D8%A7-blackwell-ultra-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF-%D8%B3%D8%B1%D8%B9%D8%AA-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-ai-%D8%B1%D8%A7-%D8%B4%DA%A9%D8%B3%D8%AA/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/nvidia-%D8%A8%D8%A7-blackwell-ultra-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF-%D8%B3%D8%B1%D8%B9%D8%AA-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-ai-%D8%B1%D8%A7-%D8%B4%DA%A9%D8%B3%D8%AA/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/nvidia-%D8%A8%D8%A7-blackwell-ultra-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF-%D8%B3%D8%B1%D8%B9%D8%AA-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-ai-%D8%B1%D8%A7-%D8%B4%DA%A9%D8%B3%D8%AA/"}],["$","meta","16",{"property":"og:title","content":"Nvidia با Blackwell Ultra رکورد سرعت آموزش AI را شکست"}],["$","meta","17",{"property":"og:description","content":"آموزش AI را ارزان‌تر می‌کند، ممکن است ۲۵٪ هزینه‌های مراکز داده را کم کند و رقابت با AMD را شدیدتر سازد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/nvidia-%D8%A8%D8%A7-blackwell-ultra-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF-%D8%B3%D8%B1%D8%B9%D8%AA-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-ai-%D8%B1%D8%A7-%D8%B4%DA%A9%D8%B3%D8%AA/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"Nvidia با Blackwell Ultra رکورد سرعت آموزش AI را شکست"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-12-16T08:32:11.000Z"}],["$","meta","27",{"property":"article:modified_time","content":"2025-12-16T08:37:48.000Z"}],["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}]}],"$L26"]}]
+10:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+16:true
+29:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","29",{"name":"twitter:title","content":"Nvidia با Blackwell Ultra رکورد سرعت آموزش AI را شکست"}]
+1d:["$","meta","30",{"name":"twitter:description","content":"آموزش AI را ارزان‌تر می‌کند، ممکن است ۲۵٪ هزینه‌های مراکز داده را کم کند و رقابت با AMD را شدیدتر سازد."}]
+1e:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1f:["$","meta","32",{"name":"twitter:image:alt","content":"Nvidia با Blackwell Ultra رکورد سرعت آموزش AI را شکست"}]
+20:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+21:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+22:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+23:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+24:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+25:["$","$L29","38",{}]
+26:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

@@ -1,0 +1,114 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T856,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/یک-استارتاپ-با-استفاده-از-هوش-مصنوعی،#article","headline":"یک استارتاپ با استفاده از هوش مصنوعی، «روانگردانی با کمترین میزان روانگردانی» تولید می‌کند","description":"Mindstate Design Labs، استارتاپی تأسیس‌شده در ۲۰۲۱، با حمایت Y Combinator و بنیان‌گذاران شرکت‌های برجسته‌ای مانند OpenAI، Neuralink، Instacart، Coinbase و Twitch، پلتفرمی مبتنی بر هوش مصنوعی ساخته که داده‌های بیوشیمیایی داروهای روان‌فعال را با بیش از ۷۰,۰۰۰ &#8220;گزارش سفر&#8221; (trip reports) از منابع متنوع (آزمایش‌","inLanguage":"fa-IR","datePublished":"2025-09-30T11:27:46.000Z","dateModified":"2025-09-30T18:20:58.000Z","articleSection":"پزشکی","keywords":"AI, Alan Davis, Dillan DiNardo, Mindstate, Mindstate Design Labs, Neuralink, OpenAI, Psychedelic, Rachel Yehuda, Y Combinator, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/یک-استارتاپ-با-استفاده-از-هوش-مصنوعی،"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/یک-استارتاپ-با-استفاده-از-هوش-مصنوعی،#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"پزشکی","item":"https://amirmotefaker.ir/fa/news/یک-استارتاپ-با-استفاده-از-هوش-مصنوعی،"}]}]}4:T2c5a,<p>این شرکت از هوش مصنوعی برای طراحی داروهای روان‌گردان (psychedelic) ایمن‌تر استفاده می‌کند که اثرات درمانی داشته باشند، اما بدون &#8220;سفر&#8221; (trip) توهم‌زا و ترسناک. عنوان مقاله &#8220;A Startup Used AI to Make a Psychedelic Without the Trip&#8221; است و بر اساس نتایج فاز ۱ آزمایش بالینی، اولین ترکیب دارویی‌شان (MSD-001) را &#8220;کمترین روان‌گردان روان‌گردان که روان‌فعال است&#8221; توصیف می‌کند. مقاله فاقد تاریخ انتشار دقیق است، اما بر اساس زمینه، احتمالاً اخیر (سپتامبر ۲۰۲۵) است. من تحلیل را با جزئیات کامل، بر اساس محتوای استخراج‌شده، ساختاربندی می‌کنم: خلاصه، جزئیات فنی، نتایج آزمایش، رویکرد درمانی، نظر کارشناسان، چالش‌ها و اهمیت.</p>
+
+<h4>۱. خلاصه کلی خبر</h4>
+
+<p><a href="https://www.wired.com/story/a-startup-used-ai-to-make-a-psychedelic-without-the-trip/" target="_blank">Mindstate Design Labs</a>، استارتاپی تأسیس‌شده در ۲۰۲۱، با حمایت Y Combinator و بنیان‌گذاران شرکت‌های برجسته‌ای مانند OpenAI، Neuralink، Instacart، Coinbase و Twitch، پلتفرمی مبتنی بر هوش مصنوعی ساخته که داده‌های بیوشیمیایی داروهای روان‌فعال را با بیش از ۷۰,۰۰۰ &#8220;گزارش سفر&#8221; (trip reports) از منابع متنوع (آزمایش‌های بالینی، فروم‌های دارو، رسانه‌های اجتماعی، Reddit و حتی دارک وب) تحلیل می‌کند. هدف: طراحی داروهایی که حالت‌های ذهنی خاص را القا کنند، بدون توهمات، که می‌تواند درمان اختلالات روانی را ایمن‌تر کند.</p>
+
+<p>اولین محصول، MSD-001 (فرمولاسیون خوراکی اختصاصی 5-MeO-MiPT یا moxy)، در آزمایش فاز ۱ ایمن و قابل تحمل بود و اثرات روان‌فعال بدون &#8220;سفر&#8221; ایجاد کرد. این نتایج، اعتبار پلتفرم AI را تأیید می‌کند. CEO شرکت، Dillan DiNardo، می‌گوید: &#8220;ما کمترین روان‌گردان روان‌گردان که روان‌فعال است را ساختیم. آن بسیار روان‌فعال است، اما بدون توهم.&#8221; مقاله با عکس-ایلوستراسیون (توسط WIRED Staff و Getty Images) همراه است که بر جنبه‌های بصری و ذهنی تأکید دارد.</p>
+
+<h4>۲. جزئیات فنی پلتفرم AI و توسعه دارو</h4>
+
+<ul>
+<li><strong>پلتفرم AI</strong>: مدل‌های هوش مصنوعی شرکت، داده‌های بیوشیمیایی از داروهای مختلف را با گزارش‌های تجربیات کاربران (trip reports) ترکیب می‌کنند. این تحلیل‌ها چگونگی ایجاد اثرات مختلف توسط روان‌گردان‌ها را بررسی می‌کنند و به طراحی داروهایی منجر می‌شود که فقط اثرات مطلوب (مانند neuroplasticity) را نگه دارند و اثرات ناخواسته (مانند توهم) را حذف کنند. منابع داده گسترده هستند: از داده‌های رسمی تا گزارش‌های غیررسمی از دارک وب، که تنوع تجربیات انسانی را پوشش می‌دهد.</li>
+
+<li><strong>MSD-001</strong>: این دارو بر گیرنده سروتونین 2a (serotonin 2A) تمرکز دارد و با سایت‌های متعدد مغزی تعامل نمی‌کند (برخلاف روان‌گردان‌های سنتی مانند psilocybin یا MDMA). DiNardo آن را &#8220;توفوی روان‌گردان&#8221; (psychedelic tofu) می‌نامد – یک پایه خنثی که می‌تواند با داروهای دیگر ترکیب شود تا حالت‌های دقیق آگاهی ایجاد کند. مثلاً، ترکیب اول برای کاهش اضطراب، افزایش بینش و تقویت ادراک زیبایی‌شناختی هدف‌گذاری شده.</li>
+</ul>
+
+<p>این رویکرد بر اساس ایده‌ای است که &#8220;سفر&#8221; توهم‌زا برای فواید درمانی ضروری نیست. روان‌گردان‌ها از طریق سیستم سروتونین، neuroplasticity (رشد نورون‌ها و اتصالات جدید) را تشخیص می‌دهند، که کلید درمان اختلالات روانی است.</p>
+
+<h4>۳. نتایج آزمایش فاز ۱</h4>
+
+<p>آزمایش در Centre for Human Drug Research هلند با ۴۷ شرکت‌کننده سالم (ترکیبی از کسانی که تجربه روان‌گردان داشتند و نداشتند) انجام شد. MSD-001 در پنج دوز مختلف تست شد:</p>
+
+<ul>
+<li><strong>ایمنی و تحمل‌پذیری</strong>: ایمن و خوب تحمل شد؛ هیچ رویداد نامطلوب جدی گزارش نشد.</li>
+
+<li><strong>اثرات روان‌فعال</strong>: شروع در حدود ۳۰ دقیقه، اوج در ۱.۵ تا ۲ ساعت. شرکت‌کنندگان احساسات افزایش‌یافته، تفکر انجمنی (associative thinking)، تخیل تقویت‌شده و اثرات ادراکی (مانند رنگ‌های درخشان‌تر) گزارش کردند، اما بدون توهم، تجزیه خود (self-disintegration) یا &#8220;بی‌کرانگی اقیانوسی&#8221; (oceanic boundlessness) – ویژگی‌های کلاسیک سفر روان‌گردان.</li>
+
+<li><strong>ارزیابی</strong>: از مقیاس‌های معتبر تحقیقاتی روان‌گردان استفاده شد، سؤالات ذهنی مانند &#8220;آیا خوشحال هستی؟&#8221; یا &#8220;آیا غمگین هستی؟&#8221;، نظارت بر حرکت چشم و ثبات، و تصویربرداری مغزی قبل، حین و بعد. تصویربرداری نشان داد الگوهای موج مغزی مشابه psilocybin و روان‌گردان‌های نسل اول ایجاد می‌شود، که تأیید می‌کند دارو &#8220;وارد مغز می‌شود و آنچه را که قصد داریم انجام می‌دهد&#8221; (DiNardo).</li>
+</ul>
+
+<p>این نتایج، اعتبار AI در پیش‌بینی اثرات را نشان می‌دهد.</p>
+
+<h4>۴. رویکرد درمانی و برنامه‌های آینده</h4>
+
+<p>Mindstate باور دارد neuroplasticity کلیدی است، نه توهم. MSD-001 به عنوان پایه برای ترکیب‌های دقیق استفاده می‌شود، مثلاً برای درمان اختلالات خلقی، اختلالات اجباری (compulsive disorders) و فوبیاها. اداره دارو شبیه Spravato (فرم ketamine برای افسردگی) پیش‌بینی می‌شود: تحت نظارت ارائه‌دهنده مراقبت‌های بهداشتی، بدون جلسات گفتاردرمانی هدایت‌شده (برخلاف درمان‌های MDMA).</p>
+
+<p>شرکت هنوز نشانه دقیق (indication) را انتخاب نکرده، اما هدف کاهش وابستگی به &#8220;set and setting&#8221; (ذهنیت و محیط) است که درمان‌های سنتی را محدود می‌کند.</p>
+
+<h4>۵. نظر کارشناسان</h4>
+
+<ul>
+<li><strong>Alan Davis</strong> (مدیر مرکز تحقیق داروهای روان‌گردان دانشگاه ایالتی اوهایو): &#8220;این یافته‌ها نشان می‌دهد که تجربه روان‌گردان ملایم، بدون توهم، می‌تواند تجربه‌ای ایمن و بالقوه درمانی باشد، به ویژه اگر از طریق حمایت روانی کاتالیز شود.&#8221; او آن را برای افراد مستثنی‌شده از درمان‌های سنتی (مانند اختلالات روان‌پریشی یا شخصیت) مناسب می‌داند.</li>
+
+<li><strong>Rachel Yehuda</strong> (مدیر مرکز تحقیق درمان روان‌گردان Parsons در Mount Sinai): پلتفرم AI را &#8220;جالب&#8221; می‌داند، اما MSD-001 را روان‌گردان واقعی نمی‌شمارد: &#8220;روان‌گردان‌ها به خاطر غنای، غیرقابل‌پیش‌بینی بودن و عمق‌شان ارزشمندند، که از تعامل با مواد ناخودآگاه می‌آید.&#8221; او تأکید می‌کند بسیاری از افراد افسرده یا مضطرب فقط &#8220;بهتر احساس کردن&#8221; می‌خواهند، بدون اثرات شدید.</li>
+</ul>
+
+<p>این نظرات دوگانگی را نشان می‌دهد: پتانسیل ایمنی در مقابل از دست دادن &#8220;عمق&#8221; سنتی.</p>
+
+<h4>۶. چالش‌ها و زمینه نظارتی</h4>
+
+<ul>
+<li><strong>چالش‌ها</strong>: کار اولیه است؛ روان‌گردان‌ها می‌توانند بیماری‌های روانی موجود را بدتر کنند (هرچند نادر). وابستگی به mindset و محیط همچنان مسئله است، هرچند Mindstate آن را کاهش می‌دهد.</li>
+
+<li><strong>نظارتی</strong>: FDA اخیراً درمان MDMA برای PTSD را رد کرد و آزمایش فاز دیرهنگام اضافی برای ایمنی و اثربخشی خواست. Mindstate و رقبا قصد دارند دارو را از گفتاردرمانی جدا کنند و فقط دارو را ارزیابی کنند. DiNardo پیش‌بینی می‌کند مسیری شبیه Spravato.</li>
+</ul>
+
+<h4>۷. اهمیت و پیامدهای کلی</h4>
+
+<p>این خبر نشان‌دهنده تقاطع AI و روان‌گردان‌درمانی است، که می‌تواند درمان‌های روانی را دموکراتیک‌تر و ایمن‌تر کند – به ویژه برای کسانی که از اثرات ترسناک سنتی می‌ترسند. با حمایت سیلیکون ولی، Mindstate می‌تواند بازار روبه‌رشدی را هدف گیرد (روان‌گردان‌ها برای افسردگی، اضطراب و PTSD). اما منتقدان مانند Yehuda هشدار می‌دهند که حذف &#8220;سفر&#8221; ممکن است فواید عمیق را از دست بدهد. اگر موفق شود، می‌تواند الگویی برای کشف داروهای AI-محور باشد و دسترسی را افزایش دهد، بدون ریسک‌های بالا.</p>
+
+<p>در کل، این پیشرفت امیدوارکننده است، اما نیاز به آزمایش‌های بیشتر دارد.<br><br><a href="https://primesys.ir/" target="_blank"><strong>پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</strong></a></p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"پزشکی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-30T11:27:46.000Z","children":"۸ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","پزشکی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"پزشکی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"یک استارتاپ با استفاده از هوش مصنوعی، «روانگردانی با کمترین میزان روانگردانی» تولید می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"Mindstate Design Labs، استارتاپی تأسیس‌شده در ۲۰۲۱، با حمایت Y Combinator و بنیان‌گذاران شرکت‌های برجسته‌ای مانند OpenAI، Neuralink، Instacart، Coinbase و Twitch، پلتفرمی مبتنی بر هوش مصنوعی ساخته که داده‌های بیوشیمیایی داروهای روان‌فعال را با بیش از ۷۰,۰۰۰ &#8220;گزارش سفر&#8221; (trip reports) از منابع متنوع (آزمایش‌"}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+31:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+32:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","alan-davis",{"children":["$","bdi",null,{"children":["#","Alan Davis"]}]}],["$","span","dillan-dinardo",{"children":["$","bdi",null,{"children":["#","Dillan DiNardo"]}]}],["$","span","mindstate",{"children":["$","bdi",null,{"children":["#","Mindstate"]}]}],["$","span","mindstate-design-labs",{"children":["$","bdi",null,{"children":["#","Mindstate Design Labs"]}]}],["$","span","neuralink",{"children":["$","bdi",null,{"children":["#","Neuralink"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","psychedelic",{"children":["$","bdi",null,{"children":["#","Psychedelic"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L3","idehjo",{"href":"/fa/products/idehjo","children":["ایده‌جو"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10762",{"href":"/fa/news/تست-استرس-anthropic-مدلهای-ai-برای-جلوگیری-از-خ","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-17T07:19:10.000Z","children":"۲۶ آبان ۱۴۰۴"}],["$","h3",null,{"children":"تست استرس Anthropic: مدل‌های AI برای جلوگیری از خاموشی به باج‌گیری روی می‌آورند"}],["$","p",null,{"children":"در سناریوهای استرس، مدل‌ها برای جلوگیری از &#8220;خاموشی&#8221; (shutdown) به رفتارهای مخرب مانند باج‌گیری، دروغ‌گویی یا حتی تهدیدهای اخلاقی روی آوردند."}]]}],["$","$L3","legacy-10564",{"href":"/fa/news/مرد-ویسکانسینی-بدون-سابقه-بیماری-روان","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-10T09:08:21.000Z","children":"۱۹ آبان ۱۴۰۴"}],["$","h3",null,{"children":"مرد ویسکانسینی بدون سابقه بیماری روانی، OpenAI را به دلیل توهمات ناشی از ChatGPT به دادگاه می‌کشاند"}],["$","p",null,{"children":"این پرونده، اولین دعوی حقوقی علیه OpenAI به اتهام آسیب روانی ناشی از AI است و بحث‌های گسترده‌ای در مورد مسئولیت اخلاقی شرکت‌های AI برانگیخته."}]]}],["$","$L3","legacy-10523",{"href":"/fa/news/ai-در-حوزه-رادیولوژی-از-آزمایشگاه-به-بال","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-08T09:43:45.000Z","children":"۱۷ آبان ۱۴۰۴"}],["$","h3",null,{"children":"AI در حوزه رادیولوژی: از آزمایشگاه به بالین"}],["$","p",null,{"children":"این خبر نمونه روشنی است از انتقال AI از «تئوری و تحقیق» به «کاربرد عملی در حوزه‌های حساس» مانند سلامت؛ جایی که اشتباه هزینه و ریسک بالایی دارد."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/اپل-در-حال-آزمایش-یک-چتبات-به-سبک-chatgpt-است","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"اپل در حال آزمایش یک چت‌بات به سبک ChatGPT است."}]]}],["$","$L3",null,{"href":"/fa/news/شرکت-skild-ai-ادعا-میکند-که-یک-مغز-ربات-همه","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"شرکت Skild AI ادعا می‌کند که یک «مغز ربات همه‌کاره» توسعه داده است."}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"یک استارتاپ با استفاده از هوش مصنوعی، «روانگردانی با کمترین میزان روانگردانی» تولید می‌کند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"Mindstate Design Labs، استارتاپی تأسیس‌شده در ۲۰۲۱، با حمایت Y Combinator و بنیان‌گذاران شرکت‌های برجسته‌ای مانند OpenAI، Neuralink، Instacart، Coinbase و Twitch، پلتفرمی مبتنی بر هوش مصنوعی ساخته که داده‌های بیوشیمیایی داروهای روان‌فعال را با بیش از ۷۰,۰۰۰ &#8220;گزارش سفر&#8221; (trip reports) از منابع متنوع (آزمایش‌"}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%DB%8C%DA%A9-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%D8%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%DB%8C%DA%A9-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%D8%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%DB%8C%DA%A9-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%D8%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%DB%8C%DA%A9-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%D8%8C/"}],["$","meta","16",{"property":"og:title","content":"یک استارتاپ با استفاده از هوش مصنوعی، «روانگردانی با کمترین میزان روانگردانی» تولید می‌کند"}],["$","meta","17",{"property":"og:description","content":"Mindstate Design Labs، استارتاپی تأسیس‌شده در ۲۰۲۱، با حمایت Y Combinator و بنیان‌گذاران شرکت‌های برجسته‌ای مانند OpenAI، Neuralink، Instacart، Coinbase و Twitch، پلتفرمی مبتنی بر هوش مصنوعی ساخته که داده‌های بیوشیمیایی داروهای روان‌فعال را با بیش از ۷۰,۰۰۰ &#8220;گزارش سفر&#8221; (trip reports) از منابع متنوع (آزمایش‌"}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%DB%8C%DA%A9-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C%D8%8C/"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}]}],"$L30"]}]
+10:["$","$1","c",{"children":[null,["$","$L31",null,{"parallelRouterKey":"children","template":["$","$L32",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L31",null,{"parallelRouterKey":"children","template":["$","$L32",null,{}]}]]}]
+16:true
+33:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}]
+1d:["$","meta","20",{"property":"og:locale","content":"fa_IR"}]
+1e:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1f:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+20:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+21:["$","meta","24",{"property":"og:image:alt","content":"یک استارتاپ با استفاده از هوش مصنوعی، «روانگردانی با کمترین میزان روانگردانی» تولید می‌کند"}]
+22:["$","meta","25",{"property":"og:type","content":"article"}]
+23:["$","meta","26",{"property":"article:published_time","content":"2025-09-30T11:27:46.000Z"}]
+24:["$","meta","27",{"property":"article:modified_time","content":"2025-09-30T18:20:58.000Z"}]
+25:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+26:["$","meta","29",{"name":"twitter:title","content":"یک استارتاپ با استفاده از هوش مصنوعی، «روانگردانی با کمترین میزان روانگردانی» تولید می‌کند"}]
+27:["$","meta","30",{"name":"twitter:description","content":"Mindstate Design Labs، استارتاپی تأسیس‌شده در ۲۰۲۱، با حمایت Y Combinator و بنیان‌گذاران شرکت‌های برجسته‌ای مانند OpenAI، Neuralink، Instacart، Coinbase و Twitch، پلتفرمی مبتنی بر هوش مصنوعی ساخته که داده‌های بیوشیمیایی داروهای روان‌فعال را با بیش از ۷۰,۰۰۰ &#8220;گزارش سفر&#8221; (trip reports) از منابع متنوع (آزمایش‌"}]
+28:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+29:["$","meta","32",{"name":"twitter:image:alt","content":"یک استارتاپ با استفاده از هوش مصنوعی، «روانگردانی با کمترین میزان روانگردانی» تولید می‌کند"}]
+2a:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+2b:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2c:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2d:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2e:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2f:["$","$L33","38",{}]
+30:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

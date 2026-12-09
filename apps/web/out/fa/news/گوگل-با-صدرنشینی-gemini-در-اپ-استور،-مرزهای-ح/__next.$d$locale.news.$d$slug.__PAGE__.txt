@@ -1,0 +1,142 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T81a,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/گوگل-با-صدرنشینی-gemini-در-اپ-استور،-مرزهای-ح#article","headline":"گوگل با صدرنشینی Gemini در اپ استور، مرزهای حریم خصوصی هوش مصنوعی را جابجا می‌کند","description":"این خبر نشان‌دهنده پیروزی Gemini است که نه تنها ChatGPT را به چالش می‌کشد، بلکه با پیشبرد حریم خصوصی (از طریق watermarking و کنترل‌های کاربر) استانداردهای جدیدی تعریف می‌کند. موفقیت Nano Banana &#8220;turning point&#8221; در adoption موبایل است، اما کاربران باید هوشیار باشند.","inLanguage":"fa-IR","datePublished":"2025-09-19T21:00:30.000Z","dateModified":"2025-09-19T21:02:11.000Z","articleSection":"هوش مصنوعی","keywords":"AI, AI CERTs, Apple, ChatGPT, Gemini, Google, Microsoft, Midjourney, Nano Banana, Nvidia, OpenAI, TikTok, هوش مصنوعی","wordCount":1800,"timeRequired":"PT9M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/گوگل-با-صدرنشینی-gemini-در-اپ-استور،-مرزهای-ح"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/گوگل-با-صدرنشینی-gemini-در-اپ-استور،-مرزهای-ح#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/گوگل-با-صدرنشینی-gemini-در-اپ-استور،-مرزهای-ح"}]}]}4:T49dd,<p>صعود اپلیکیشن <a href="https://www.marketwatch.com/story/googles-gemini-now-tops-the-app-store-on-nano-banana-frenzy-is-chatgpt-in-trouble-0cc69c4c" target="_blank">Gemini</a> گوگل به رتبه اول اپ‌های رایگان <a href="https://www.aicerts.ai/news/gemini-ai-image-breakthrough-climbing-to-the-top-of-the-app-store/" target="_blank">App Store</a> اپل چکوته اتفاق افتاد. این موفقیت عمدتاً به دلیل ویژگی ویرایش تصویر Nano Banana (بخشی از مدل Gemini 2.5 Flash Image) است، که بیش از ۵۰۰ میلیون تصویر را ویرایش کرده و ترندهای ویروسی مانند &#8220;saree trend&#8221; و 3D figurine ایجاد کرده. عنوان &#8220;Google pushes AI privacy frontier&#8221; بر جنبه‌های نوآورانه حریم خصوصی تمرکز دارد، جایی که گوگل با ابزارهایی مانند <a href="https://www.cnbc.com/2025/09/16/google-gemini-tops-apples-app-store-snagging-lead-spot-from-chatgpt.html" target="_blank">SynthID watermarking (علامت‌گذاری دیجیتال نامرئی) و metadata tags</a>، مرزهای ایمنی و شفافیت AI را پیش می‌برد، در حالی که نگرانی‌های privacy (مانند سوءاستفاده از تصاویر شخصی) افزایش یافته. تحلیل زیر بر اساس آمار، ویژگی‌ها، رقابت، و پیامدها انجام شده و نشان می‌دهد که این موج نه تنها ChatGPT را به چالش می‌کشد، بلکه استانداردهای جدیدی برای حریم خصوصی در AI generative تعریف می‌کند.</p>
+
+<h4>۱. زمینه تاریخی و معرفی Nano Banana</h4>
+
+<p>گوگل از زمان راه‌اندازی Gemini در دسامبر ۲۰۲۳ (به عنوان جانشین Bard) تلاش کرده تا در رقابت AI با OpenAI عقب‌ماندگی خود را جبران کند. Nano Banana، که در ۲۵ آگوست ۲۰۲۵ به صورت ناشناس (تحت pseudonym &#8220;nano-banana&#8221;) معرفی شد، بخشی از به‌روزرسانی Gemini 2.5 Flash Image است و بر ویرایش دقیق تصاویر با پرامپت‌های زبانی تمرکز دارد – مثلاً تغییر لباس، ترکیب عکس‌ها، یا ایجاد فیگورهای 3D. طبق Google Developers Blog، این مدل &#8220;سبک‌وزن&#8221; (lightweight) برای دستگاه‌های موبایل طراحی شده و در ۴ روز اول، ۱۳ میلیون کاربر جدید جذب کرد (مجموع ۲۳ میلیون از لانچ). ترندهای ویروسی مانند &#8220;Nano Banana saree&#8221; (تبدیل عکس‌ها به سبک بالیوود) و 3D figurine در اینستاگرام و TikTok، تقاضا را انفجاری کرد – به طوری که گوگل مجبور به اعمال محدودیت‌های موقت شد. این ویژگی در App Store iOS ادغام شده و Gemini را از رتبه دوم (پشت ChatGPT) به اول رساند، با بیش از ۴۵۰ میلیون کاربر فعال ماهانه تا جولای ۲۰۲۵.</p>
+
+<h4>۲. ویژگی‌های کلیدی Nano Banana و جنبه‌های حریم خصوصی</h4>
+
+<p>Nano Banana نه تنها ویرایش خلاقانه (مانند حفظ consistency چهره یا حیوانات در تغییرات) را ممکن می‌کند، بلکه بر حریم خصوصی تمرکز دارد – که عنوان خبر را توجیه می‌کند. ویژگی‌های اصلی بر اساس AI CERTs و Google Blog:</p>
+
+<ul>
+<li><strong>ویرایش سبک‌وزن و آفلاین</strong>: بهینه برای موبایل، با مصرف باتری کم و تولید تصاویر 4K در ۱-۲ ثانیه (بدون نیاز دائمی به اینترنت).</li>
+
+<li><strong>تنوع خلاقانه</strong>: ترکیب تا چند عکس، اعمال سبک‌ها (مانند 60’s beehive یا tutu روی سگ)، و تولید batch تصاویر هم‌خوان (مفید برای کمیک یا کمپین‌ها).</li>
+
+<li><strong>حریم خصوصی پیشرو</strong>: تمام تصاویر AI-generated با <strong>SynthID watermark نامرئی</strong> (علامت دیجیتال) و metadata tags علامت‌گذاری می‌شوند تا قابل شناسایی باشند – این نوآوری SynthID (از ۲۰۲۳) را به سطح جدیدی می‌برد و از سوءاستفاده (مانند deepfake) جلوگیری می‌کند. گوگل تأکید می‌کند که مدل روی داده‌های شخصی Google Photos آموزش ندیده، و کاربران می‌توانند AI training را در تنظیمات غیرفعال کنند.</li>
+</ul>
+
+<p>با این حال، نگرانی‌ها وجود دارد: کاربرانی مانند Jhalak Bhawnani در اینستاگرام تجربیات &#8220;creepy&#8221; (ترسناک) از ویرایش‌های ناخواسته گزارش کرده‌اند، و کارشناسان (مانند Times of India) به ریسک‌های scam و data misuse هشدار می‌دهند – مثلاً آپلود تصاویر شخصی می‌تواند به deepfake منجر شود. گوگل با visible watermark اضافی و سیاست‌های privacy (مانند عدم ذخیره تصاویر بدون اجازه) پاسخ می‌دهد، که آن را از رقبا متمایز می‌کند.</p>
+
+<h4>۳. دلایل صعود به صدر App Store و تأثیر بر کاربران</h4>
+
+<p>طبق MarketWatch و CNBC، Gemini در آخر هفته ۱۶ سپتامبر ۲۰۲۵ به رتبه اول اپ‌های رایگان رسید – اولین بار از زمان لانچ ChatGPT در ۲۰۲۲. عوامل کلیدی از AI CERTs:</p>
+
+<ul>
+<li><strong>رابط کاربری ساده</strong>: ویرایش با پرامپت‌های متنی آسان، بدون نیاز به ابزارهای پیچیده.</li>
+
+<li><strong>ادغام اجتماعی</strong>: اشتراک مستقیم در Instagram/TikTok، که ترندهای ویروسی (مانند saree یا 3D pet figurines) را تقویت کرد.</li>
+
+<li><strong>دسترسی‌پذیری</strong>: اشتراک ارزان (۰.۰۳۹ دلار per image) و نسخه رایگان، در مقابل مدل‌های دسکتاپ گران.</li>
+
+<li><strong>عملکرد موبایل</strong>: آفلاین و lag-free، که adoption را برای ۵۰۰ میلیون+ آپلود تصویر افزایش داد.</li>
+</ul>
+
+<p>جدولی از عوامل موفقیت بر اساس مقالات:</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>عامل موفقیت</th>
+<th>جزئیات (از AI CERTs/CNBC)</th>
+<th>آمار مرتبط</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>سهولت استفاده</strong></td>
+<td>UI ساده برای پرامپت‌ها و ویرایش real-time</td>
+<td>۱۳ میلیون کاربر جدید در ۴ روز</td>
+</tr>
+<tr>
+<td><strong>ادغام اجتماعی</strong></td>
+<td>اشتراک مستقیم در TikTok/Instagram</td>
+<td>۵۰۰ میلیون تصویر ویرایش‌شده</td>
+</tr>
+<tr>
+<td><strong>قیمت/دسترسی</strong></td>
+<td>رایگان/ارزان، آفلاین</td>
+<td>۴۵۰ میلیون MAU تا جولای ۲۰۲۵</td>
+</tr>
+<tr>
+<td><strong>حریم خصوصی</strong></td>
+<td>SynthID + metadata برای شناسایی AI</td>
+<td>کاهش ریسک deepfake (طبق Google)</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h4>۴. رقابت با ChatGPT و چشم‌انداز صنعت</h4>
+
+<p>آیا ChatGPT در خطر است؟ MarketWatch این سؤال را مطرح می‌کند: Gemini با Nano Banana، ChatGPT را (با DALL·E) به رتبه دوم App Store تنزل داد، و سهام Alphabet را ۳۳% در ۲۰۲۵ افزایش داد (بازار ۳ تریلیون دلاری، پشت Nvidia/Microsoft/Apple). رقبای دیگر مانند Stability AI و Midjourney سنگین‌تر هستند و کمتر موبایل‌محور، در حالی که Gemini با تمرکز روی on-device processing (کمتر وابسته به cloud) پیشتاز است. TechCrunch اشاره می‌کند که Nano Banana &#8220;دقت بالاتری در حفظ جزئیات&#8221; دارد، اما safeguards (مانند محدودیت محتوای حساس) را حفظ کرده.</p>
+
+<p>چالش‌ها: saturation بازار، مقررات (مانند AI Act اروپا)، و sustainability (مصرف انرژی). استفاده‌ها: مصرفی (آواتارهای شخصی، محتوای اجتماعی) و شرکتی (بازاریابی، پروتوتایپینگ).</p>
+
+<h4>۵. پیامدهای استراتژیک و انتقادی</h4>
+
+<ul>
+<li><strong>برای گوگل</strong>: این صعود Alphabet را به &#8220;باشگاه ۳ تریلیون&#8221; می‌رساند و Gemini را به ابزاری کلیدی برای اکوسیستم Android/iOS تبدیل می‌کند. تأکید بر privacy (SynthID) به گوگل کمک می‌کند تا انتقادات گذشته (مانند bias در Bard) را خنثی کند و با مقررات جهانی همخوانی داشته باشد. حکم ضدتراست اخیر (حفظ Chrome) نیز boost داد.</li>
+
+<li>خیلی خوب، می‌فهمم که می‌خوای متن ساده‌تر و مرتب‌تر باشه و از کلمات انگلیسی کمتر استفاده بشه. من متن تحلیل خبر مربوط به صعود Gemini به صدر App Store رو بازنویسی می‌کنم تا روان، کوتاه و بدون اصطلاحات غیرضروری انگلیسی باشه. تمرکز روی نکات کلیدیه: ویژگی‌های Nano Banana، دلایل موفقیت، رقابت با ChatGPT و مسائل حریم خصوصی. اگه نکته خاصی مدنظرت هست، بگو تا روش تمرکز کنم!<br><br>تحلیل خبر: صعود Gemini گوگل به رتبه اول App Store با Nano Banana<br>بر اساس گزارش‌های MarketWatch، AI CERTs و CNBC (۱۶-۱۷ سپتامبر ۲۰۲۵)، اپلیکیشن Gemini گوگل به لطف ویژگی جدید ویرایش تصویر به نام Nano Banana به رتبه اول اپ‌های رایگان App Store اپل رسیده و ChatGPT را به رتبه دوم فرستاده. این خبر نشون می‌ده که رقابت در دنیای هوش مصنوعی (AI) داره داغ‌تر می‌شه و گوگل با تمرکز روی حریم خصوصی و کاربردهای موبایل، گام بزرگی برداشته. در ادامه، این خبر رو ساده و مرتب تحلیل می‌کنم.<br>۱. داستان از کجا شروع شد؟<br>گوگل از وقتی Gemini رو در دسامبر ۲۰۲۳ معرفی کرد، سعی داشته از OpenAI و ChatGPT جلو بزنه. Nano Banana، که ۲۵ آگوست ۲۰۲۵ به‌عنوان بخشی از مدل Gemini 2.5 Flash Image رونمایی شد، یه ابزار ویرایش تصویره که با دستورات متنی کار می‌کنه. مثلاً می‌تونی یه عکس رو به سبک بالیوود تغییر بدی یا ازش یه فیگور سه‌بعدی بسازی. این ویژگی تو شبکه‌های اجتماعی مثل اینستاگرام و تیک‌تاک حسابی پرطرفدار شده و تو ۴ روز، ۱۳ میلیون کاربر جدید آورده. تا حالا ۵۰۰ میلیون تصویر با این ابزار ویرایش شده و Gemini حالا ۴۵۰ میلیون کاربر فعال ماهانه داره.<br>۲. Nano Banana چیه و چرا مهمه؟<br>Nano Banana یه ابزار سبک و سریع برای ویرایش تصویره که برای گوشی‌های موبایل طراحی شده. ویژگی‌هاش:<br><strong>سرعت بالا</strong>: تصاویر با کیفیت ۴K رو تو ۱-۲ ثانیه می‌سازه، حتی بدون اینترنت.<br><strong>کاربرد ساده</strong>: با چند کلمه می‌تونی عکس‌ها رو تغییر بدی (مثلاً لباس عوض کنی یا حیوانات رو به سبک کارتونی دربیاری).<br><strong>تنوع خلاقانه</strong>: می‌تونه چند عکس رو ترکیب کنه یا یه سری تصویر با سبک یکسان بسازه (مثلاً برای کمیک یا تبلیغات).<br><strong>حریم خصوصی</strong>: گوگل برای جلوگیری از سوءاستفاده (مثل ساخت تصاویر جعلی)، همه تصاویر رو با یه علامت دیجیتال نامرئی (به اسم SynthID) و برچسب‌های متادیتا مشخص می‌کنه. داده‌های شخصی (مثل Google Photos) هم برای آموزش استفاده نمی‌شن و کاربر می‌تونه تنظیم کنه که چیزی ذخیره نشه.<br>ولی یه سری نگرانی هم هست: بعضی کاربرا تو اینستاگرام گفتن که ویرایش‌ها گاهی عجیب یا ناخواسته می‌شن، و کارشناسان هشدار دادن که آپلود عکس‌های شخصی ممکنه خطراتی مثل کلاهبرداری یا تصاویر جعلی داشته باشه. گوگل با علامت‌گذاری تصاویر و سیاست‌های سخت‌گیرانه سعی کرده این مشکلات رو کم کنه.<br>۳. چرا Gemini به رتبه اول رسید؟<br>Gemini آخر هفته ۱۶ سپتامبر ۲۰۲۵ از ChatGPT تو App Store جلو زد. دلایلش:<br><strong>رابط کاربری ساده</strong>: هرکسی می‌تونه به‌راحتی باهاش کار کنه.<br><strong>اشتراک تو شبکه‌های اجتماعی</strong>: می‌تونی تصاویر رو مستقیم تو اینستاگرام یا تیک‌تاک بذاری، که باعث شده ترندهایی مثل &#8220;saree&#8221; یا فیگورهای سه‌بعدی پرطرفدار بشن.<br><strong>قیمت مناسب</strong>: نسخه رایگان داره و هر تصویر فقط ۰.۰۳۹ دلار هزینه داره، ارزون‌تر از خیلی ابزارهای دیگه.<br><strong>کارایی روی موبایل</strong>: سریع و بدون لگ کار می‌کنه، حتی آفلاین.<br>اینا باعث شد تقاضا انقدر زیاد بشه که گوگل موقتاً محدودیت استفاده اعمال کرد.<br>۴. رقابت با ChatGPT و بقیه<br>ChatGPT، که از ۲۰۲۲ بازار AI رو تکان داد، حالا با DALL·E رقابت می‌کنه، ولی Nano Banana چون روی موبایل بهینه‌ست و سریع‌تره، فعلاً جلو افتاده. رقبای دیگه مثل Stability AI یا Midjourney بیشتر برای دسکتاپن و کمتر برای گوشی مناسبن. گوگل با Nano Banana یه بازار جدید باز کرده: AI که همه جا همراهته. ولی رقابت هنوز داغه؛ OpenAI، Anthropic و ByteDance (با SeedDream 4.0) دارن با ابزارهای جدید خودشونو نشون می‌دن.<br>۵. تأثیرات و نکات مثبت و منفی<br><strong>برای گوگل</strong>: این موفقیت ارزش بازار Alphabet رو به ۳ تریلیون دلار رسونده (بعد از Nvidia، Microsoft و Apple). Nano Banana نشون می‌ده گوگل می‌تونه تو AI مصرفی قوی عمل کنه، مخصوصاً با سیاست‌های حریم خصوصی که اعتماد کاربرا رو جلب کرده.<br><strong>برای کاربرا</strong>: از آواتارهای شخصی تا تبلیغات حرفه‌ای، این ابزار خلاقیت رو برای همه آسون کرده. ولی باید مراقب بود: آپلود عکس‌های حساس می‌تونه خطرناک باشه، و کاربرا باید تنظیمات حریم خصوصی رو چک کنن.<br><strong>چالش‌ها</strong>: قوانین جدید (مثل AI Act اروپا) ممکنه محدودیت بیاره. مصرف انرژی AI هم یه نگرانی محیط‌زیستیه. ضمناً، گوگل باید دائم نوآوری کنه تا از OpenAI عقب نمونه.<br><strong>آینده</strong>: این صعود نشون می‌ده AI موبایل‌محور قراره بازار ۲۰۲۵ رو قبضه کنه. گوگل با SynthID و تمرکز روی اخلاق AI، یه قدم جلوتره، ولی رقابت سخته.<br>۶. چرا این خبر مهمه؟<br>این خبر فقط یه موفقیت برای گوگل نیست؛ یه تغییر بزرگ تو نحوه استفاده از AIه. Nano Banana AI رو از دسکتاپ به جیب همه آورده و با ابزارهای حریم خصوصی، سعی کرده اعتماد کاربرا رو نگه داره. اما هنوز خطراتی مثل سوءاستفاده از تصاویر هست، و گوگل باید محتاط باشه. برای ChatGPT، این یه زنگ خطره که باید سریع‌تر عمل کنه.<br><br>جمع‌بندی<br>صعود Gemini به رتبه اول App Store با Nano Banana نشون‌دهنده قدرت گوگل تو بازار AI مصرفیه. این ابزار با سرعت، سادگی و سیاست‌های حریم خصوصی، یه تجربه جدید خلق کرده و ChatGPT رو به چالش کشیده. اما نگرانی‌های امنیتی و رقابت سنگین یعنی گوگل باید همیشه یه قدم جلو باشه. اگه سؤالی داری یا می‌خوای روی یه بخش (مثلاً حریم خصوصی یا مقایسه با SeedDream) زوم کنم، بگو تا دقیق‌تر بنویسم!</li>
+
+<li><strong>نقاط قوت</strong>: سرعت، privacy نوآورانه، و viral appeal (۵۰۰M+ edits).</li>
+
+<li><strong>نقاط ضعف</strong>: ریسک‌های privacy (scams، creepy edits) و نیاز به نوآوری مداوم.</li>
+
+<li><strong>تأثیر بازار</strong>: سهام Alphabet +۳۳%، و Gemini می‌تواند به ۱ میلیارد MAU برسد – سیگنالی برای سرمایه‌گذاران که موبایل AI آینده است.</li>
+</ul>
+
+<p>در کل، این خبر نشان‌دهنده پیروزی Gemini است که نه تنها ChatGPT را به چالش می‌کشد، بلکه با پیشبرد حریم خصوصی (از طریق watermarking و کنترل‌های کاربر) استانداردهای جدیدی تعریف می‌کند. موفقیت Nano Banana &#8220;turning point&#8221; در adoption موبایل است، اما کاربران باید هوشیار باشند.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-19T21:00:30.000Z","children":"۲۹ شهریور ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۹"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"گوگل با صدرنشینی Gemini در اپ استور، مرزهای حریم خصوصی هوش مصنوعی را جابجا می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این خبر نشان‌دهنده پیروزی Gemini است که نه تنها ChatGPT را به چالش می‌کشد، بلکه با پیشبرد حریم خصوصی (از طریق watermarking و کنترل‌های کاربر) استانداردهای جدیدی تعریف می‌کند. موفقیت Nano Banana &#8220;turning point&#8221; در adoption موبایل است، اما کاربران باید هوشیار باشند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2f:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+30:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-certs",{"children":["$","bdi",null,{"children":["#","AI CERTs"]}]}],["$","span","apple",{"children":["$","bdi",null,{"children":["#","Apple"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","microsoft",{"children":["$","bdi",null,{"children":["#","Microsoft"]}]}],["$","span","midjourney",{"children":["$","bdi",null,{"children":["#","Midjourney"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-9374",{"href":"/fa/news/حقوق-نشر-و-دعاوی-کپیرایت-علیه-ai-در-وضعی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-09T09:28:48.000Z","children":"۱۷ مهر ۱۴۰۴"}],["$","h3",null,{"children":"حقوق نشر و دعاوی کپی‌رایت علیه AI در وضعیت رکود، هیچ حکم جدیدی تا ۲۰۲۶"}],["$","p",null,{"children":"در گزارشی درباره وضعیت انواع دعاوی حقوقی ضد AI، گفته شده است که در سال ۲۰۲۵ هیچ رأی جدیدی درباره استفاده عادلانه (fair use) در آموزش AI صادر نخواهد شد و پرونده‌های مختلف بین شرکت‌ها در مرحله بررسی و تجدیدنظر باقی مانده‌اند."}]]}],["$","$L3","legacy-7460",{"href":"/fa/news/طبق-گزارشها،-شرکت-openai-نرخ-هدررفت-نقدین","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-07T13:00:53.000Z","children":"۱۶ شهریور ۱۴۰۴"}],["$","h3",null,{"children":"طبق گزارش‌ها، شرکت OpenAI نرخ هدررفت نقدینگی خود را ۸۰ میلیارد دلار اشتباه محاسبه کرده است."}],["$","p",null,{"children":"این افزایش به دلیل سرمایه‌گذاری عظیم در زیرساخت‌های محاسباتی برای تقویت هوش مصنوعی (AI) پشت ChatGPT است. OpenAI، که یکی از بزرگ‌ترین اجاره‌کنندگان سرورهای ابری جهان است، در سال ۲۰۲۵ بیش از ۸ میلیارد دلار هزینه خواهد کرد (۱.۵ میلیارد دلار بیشتر از پیش‌بینی قبلی) و این رقم تا سال ۲۰۲۸ به ۴۵ میلیارد دلار می‌رسد."}]]}],["$","$L3","legacy-10937",{"href":"/fa/news/meta-platforms-پروژه-luna-را-برای-ارائه-خلاصههای-ص","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-21T16:47:40.000Z","children":"۳۰ آبان ۱۴۰۴"}],["$","h3",null,{"children":"Meta Platforms پروژه «Luna» را برای ارائه خلاصه‌های صباحگاهی مبتنی بر هوش مصنوعی راه‌اندازی می‌کند"}],["$","p",null,{"children":"شرکت‌های بزرگ فناوری دارند هوش مصنوعی را بسیار عمیق‌تر در تجربه روزمره کاربران جا می‌دهند (نه فقط چت‌بات)."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/تحول-در-ویرایش-تصاویر-با-هوش-مصنوعی-با-reve","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"تحول در ویرایش تصاویر با هوش مصنوعی با Reve"}]]}],["$","$L3",null,{"href":"/fa/news/asml-بزرگترین-سهامدار-mistral-ai-میشود","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"ASML بزرگترین سهامدار Mistral AI می‌شود"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"گوگل با صدرنشینی Gemini در اپ استور، مرزهای حریم خصوصی هوش مصنوعی را جابجا می‌کند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این خبر نشان‌دهنده پیروزی Gemini است که نه تنها ChatGPT را به چالش می‌کشد، بلکه با پیشبرد حریم خصوصی (از طریق watermarking و کنترل‌های کاربر) استانداردهای جدیدی تعریف می‌کند. موفقیت Nano Banana &#8220;turning point&#8221; در adoption موبایل است، اما کاربران باید هوشیار باشند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%DA%AF%D9%88%DA%AF%D9%84-%D8%A8%D8%A7-%D8%B5%D8%AF%D8%B1%D9%86%D8%B4%DB%8C%D9%86%DB%8C-gemini-%D8%AF%D8%B1-%D8%A7%D9%BE-%D8%A7%D8%B3%D8%AA%D9%88%D8%B1%D8%8C-%D9%85%D8%B1%D8%B2%D9%87%D8%A7%DB%8C-%D8%AD/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%DA%AF%D9%88%DA%AF%D9%84-%D8%A8%D8%A7-%D8%B5%D8%AF%D8%B1%D9%86%D8%B4%DB%8C%D9%86%DB%8C-gemini-%D8%AF%D8%B1-%D8%A7%D9%BE-%D8%A7%D8%B3%D8%AA%D9%88%D8%B1%D8%8C-%D9%85%D8%B1%D8%B2%D9%87%D8%A7%DB%8C-%D8%AD/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%DA%AF%D9%88%DA%AF%D9%84-%D8%A8%D8%A7-%D8%B5%D8%AF%D8%B1%D9%86%D8%B4%DB%8C%D9%86%DB%8C-gemini-%D8%AF%D8%B1-%D8%A7%D9%BE-%D8%A7%D8%B3%D8%AA%D9%88%D8%B1%D8%8C-%D9%85%D8%B1%D8%B2%D9%87%D8%A7%DB%8C-%D8%AD/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%DA%AF%D9%88%DA%AF%D9%84-%D8%A8%D8%A7-%D8%B5%D8%AF%D8%B1%D9%86%D8%B4%DB%8C%D9%86%DB%8C-gemini-%D8%AF%D8%B1-%D8%A7%D9%BE-%D8%A7%D8%B3%D8%AA%D9%88%D8%B1%D8%8C-%D9%85%D8%B1%D8%B2%D9%87%D8%A7%DB%8C-%D8%AD/"}],["$","meta","16",{"property":"og:title","content":"گوگل با صدرنشینی Gemini در اپ استور، مرزهای حریم خصوصی هوش مصنوعی را جابجا می‌کند"}],["$","meta","17",{"property":"og:description","content":"این خبر نشان‌دهنده پیروزی Gemini است که نه تنها ChatGPT را به چالش می‌کشد، بلکه با پیشبرد حریم خصوصی (از طریق watermarking و کنترل‌های کاربر) استانداردهای جدیدی تعریف می‌کند. موفقیت Nano Banana &#8220;turning point&#8221; در adoption موبایل است، اما کاربران باید هوشیار باشند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%DA%AF%D9%88%DA%AF%D9%84-%D8%A8%D8%A7-%D8%B5%D8%AF%D8%B1%D9%86%D8%B4%DB%8C%D9%86%DB%8C-gemini-%D8%AF%D8%B1-%D8%A7%D9%BE-%D8%A7%D8%B3%D8%AA%D9%88%D8%B1%D8%8C-%D9%85%D8%B1%D8%B2%D9%87%D8%A7%DB%8C-%D8%AD/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}]}],"$L2e"]}]
+f:["$","$1","c",{"children":[null,["$","$L2f",null,{"parallelRouterKey":"children","template":["$","$L30",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2f",null,{"parallelRouterKey":"children","template":["$","$L30",null,{}]}]]}]
+15:true
+31:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","20",{"property":"og:locale","content":"fa_IR"}]
+1c:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1d:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1e:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1f:["$","meta","24",{"property":"og:image:alt","content":"گوگل با صدرنشینی Gemini در اپ استور، مرزهای حریم خصوصی هوش مصنوعی را جابجا می‌کند"}]
+20:["$","meta","25",{"property":"og:type","content":"article"}]
+21:["$","meta","26",{"property":"article:published_time","content":"2025-09-19T21:00:30.000Z"}]
+22:["$","meta","27",{"property":"article:modified_time","content":"2025-09-19T21:02:11.000Z"}]
+23:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+24:["$","meta","29",{"name":"twitter:title","content":"گوگل با صدرنشینی Gemini در اپ استور، مرزهای حریم خصوصی هوش مصنوعی را جابجا می‌کند"}]
+25:["$","meta","30",{"name":"twitter:description","content":"این خبر نشان‌دهنده پیروزی Gemini است که نه تنها ChatGPT را به چالش می‌کشد، بلکه با پیشبرد حریم خصوصی (از طریق watermarking و کنترل‌های کاربر) استانداردهای جدیدی تعریف می‌کند. موفقیت Nano Banana &#8220;turning point&#8221; در adoption موبایل است، اما کاربران باید هوشیار باشند."}]
+26:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+27:["$","meta","32",{"name":"twitter:image:alt","content":"گوگل با صدرنشینی Gemini در اپ استور، مرزهای حریم خصوصی هوش مصنوعی را جابجا می‌کند"}]
+28:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+29:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2a:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2b:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2c:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2d:["$","$L31","38",{}]
+2e:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

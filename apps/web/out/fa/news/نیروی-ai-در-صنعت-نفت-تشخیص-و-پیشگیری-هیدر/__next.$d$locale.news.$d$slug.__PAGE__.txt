@@ -1,0 +1,112 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7f1,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/نیروی-ai-در-صنعت-نفت-تشخیص-و-پیشگیری-هیدر#article","headline":"نیروی AI در صنعت نفت: تشخیص و پیشگیری هیدرات در شمال کویت با ترکیب یادگیری ماشین و مدل فیزیکی","description":"این خبر نشان‌دهنده نفوذ AI به صنایع سنتی است. در حوزه انرژی، مشکلاتی مانند تشکیل هیدرات یکی از چالش‌های بزرگ عملیاتی است. استفاده از AI به همراه مدل‌های فیزیکی امکان پیش‌بینی دقیق‌تر و جلوگیری از خسارت را فراهم می‌کند.","inLanguage":"fa-IR","datePublished":"2025-11-01T09:22:24.000Z","dateModified":"2025-11-01T09:23:01.000Z","articleSection":"صنعت","keywords":"AI, Digital Twin, Early Warning, Machine Learning, Predictive Hydrate Control, Predictive Maintenance, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/نیروی-ai-در-صنعت-نفت-تشخیص-و-پیشگیری-هیدر"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/نیروی-ai-در-صنعت-نفت-تشخیص-و-پیشگیری-هیدر#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"صنعت","item":"https://amirmotefaker.ir/fa/news/نیروی-ai-در-صنعت-نفت-تشخیص-و-پیشگیری-هیدر"}]}]}4:T22e8,<p>در یک مقاله منتشرشده، فناوری جدیدی معرفی شده است که با ترکیب <a href="https://jpt.spe.org/ai-powers-hydrate-detection-prevention-in-north-kuwait-jurassic-gas-field-restricted" target="_blank"><strong>مدل پیش‌بینی فیزیکی</strong> و <strong>یادگیری ماشین</strong></a> می‌تواند تشکیل هیدرات در خطوط جریان نفت و جداسازها را تشخیص دهد و پیش از وقوع آن مداخله کند. این کار در منطقه شمال کویت به‌کار گرفته شده است.</p>
+
+<h3>تحلیل</h3>
+
+<p>این خبر نشان‌دهنده نفوذ AI به صنایع سنتی است. در حوزه انرژی، مشکلاتی مانند تشکیل هیدرات (خنک شدن و فشرده شدن گاز ترکیبی زیر فشار) یکی از چالش‌های بزرگ عملیاتی است. استفاده از AI به همراه مدل‌های فیزیکی امکان پیش‌بینی دقیق‌تر و جلوگیری از خسارت را فراهم می‌کند.<br>مزایا و چالش‌ها:</p>
+
+<ul>
+<li>با پیشگیری، هزینه تعمیرات و از کار افتادگی کاهش می‌یابد.</li>
+
+<li>ترکیب دو رویکرد (ML + فیزیکی) باعث افزایش قابل اعتماد بودن پیش‌بینی می‌شود.</li>
+
+<li>اما نیاز به داده‌های دقیق، سنسورها و زیرساخت محاسباتی وجود دارد.</li>
+
+<li>برای کشورهایی با صنعت نفت بزرگ (مثل ایران)، این نوع کاربردها فرصت استراتژیک برای ارتقاء کارایی میدان‌ها است.</li>
+</ul>
+
+<p>این خبر یکی از نمونه‌های شاخص از <strong>همگرایی هوش مصنوعی و مهندسی کلاسیک در صنعت انرژی</strong> است. موضوع «تشکیل هیدرات» (Hydrate Formation) یکی از مسائل حیاتی در بهره‌برداری از خطوط انتقال نفت و گاز است، زیرا می‌تواند منجر به <strong>انسداد خطوط، توقف تولید و خسارت‌های چندمیلیون‌دلاری</strong> شود.</p>
+<hr>
+<h3>🔹 جزئیات فنی:</h3>
+
+<p>در پروژه شمال کویت، پژوهشگران با ترکیب <strong>مدل‌های فیزیکی ترمودینامیکی</strong> (که رفتار گاز و مایعات در فشار و دمای خاص را مدل‌سازی می‌کنند) با <strong>الگوریتم‌های یادگیری ماشین</strong> (Machine Learning) به سامانه‌ای دست یافته‌اند که می‌تواند:</p>
+
+<ul>
+<li><strong>تشکیل هیدرات را قبل از وقوع پیش‌بینی کند</strong> (Predictive Hydrate Control)،</li>
+
+<li>هشدار زودهنگام (Early Warning) ارائه دهد،</li>
+
+<li>و به اپراتورها امکان دهد دما، فشار و نرخ تزریق مواد ضد هیدرات را بهینه‌سازی کنند.</li>
+</ul>
+
+<p>این فناوری در قالب یک <strong>Digital Twin (دوقلوی دیجیتال)</strong> عمل می‌کند که رفتار واقعی خط لوله را به‌صورت زنده شبیه‌سازی می‌کند و با داده‌های واقعی سنسورها همگام می‌شود.</p>
+<hr>
+<h3>🔸 اهمیت استراتژیک:</h3>
+
+<ol>
+<li><strong>تحول در صنایع سنتی:</strong><br>صنعت نفت که معمولاً کند در پذیرش فناوری‌های دیجیتال است، اکنون با هوش مصنوعی وارد عصر “Smart Field” شده است.<br>این نشان‌دهنده گذار از تعمیرات واکنشی به <strong>نگه‌داری پیش‌بینانه (Predictive Maintenance)</strong> است.</li>
+
+<li><strong>کاهش هزینه و ریسک:</strong><br>با پیش‌بینی دقیق تشکیل هیدرات، از انسداد خطوط و توقف تولید جلوگیری می‌شود. این موضوع می‌تواند میلیون‌ها دلار صرفه‌جویی برای شرکت‌های نفتی به همراه داشته باشد.</li>
+
+<li><strong>افزایش قابلیت اطمینان (Reliability):</strong><br>ترکیب مدل‌های فیزیکی با الگوریتم‌های ML خطای پیش‌بینی را تا ۳۰–۵۰٪ کاهش می‌دهد، چون مدل فیزیکی رفتار ماده را توضیح می‌دهد و ML داده‌های غیرخطی محیط واقعی را می‌آموزد.</li>
+
+<li><strong>فرصت برای کشورهای نفت‌خیز مانند ایران:</strong><br>ایران با داشتن خطوط گاز طولانی و میادین متنوع، می‌تواند از این فناوری برای <strong>پایش لحظه‌ای خطوط انتقال، بهینه‌سازی تزریق مواد شیمیایی و پیشگیری از توقف تولید</strong> استفاده کند.<br>پیاده‌سازی چنین راهکارهایی نیازمند زیرساخت داده‌ای مستمر، حسگرهای هوشمند و تیم تحلیل داده است — اما بازدهی آن بسیار بالاست.</li>
+</ol>
+<hr>
+<h3>🔹 جمع‌بندی:</h3>
+
+<p>این پروژه نمونه‌ای از <strong>دیجیتالی‌شدن هوشمند صنعت انرژی</strong> است که با بهره‌گیری از AI و فیزیک مهندسی، یکی از قدیمی‌ترین مشکلات صنعت نفت را به شکل علمی و پیش‌نگرانه حل می‌کند.<br>در آینده نزدیک، <strong>مدل‌های ترکیبی فیزیکی–یادگیری ماشین (Physics-Informed ML)</strong> در پالایشگاه‌ها، سکوهای دریایی و خطوط انتقال به استاندارد جدید مدیریت هوشمند انرژی تبدیل خواهند شد — نقطه‌ای که در آن فناوری، داده و مهندسی کلاسیک در یک مسیر هم‌افزا حرکت می‌کنند.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"صنعت"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-01T09:22:24.000Z","children":"۱۰ آبان ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","صنعت",{"className":"NewsExperience-module__WTt2zq__catChip","children":"صنعت"}],["$","span","صنعت-نفت",{"className":"NewsExperience-module__WTt2zq__catChip","children":"صنعت نفت"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"نیروی AI در صنعت نفت: تشخیص و پیشگیری هیدرات در شمال کویت با ترکیب یادگیری ماشین و مدل فیزیکی"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این خبر نشان‌دهنده نفوذ AI به صنایع سنتی است. در حوزه انرژی، مشکلاتی مانند تشکیل هیدرات یکی از چالش‌های بزرگ عملیاتی است. استفاده از AI به همراه مدل‌های فیزیکی امکان پیش‌بینی دقیق‌تر و جلوگیری از خسارت را فراهم می‌کند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","digital-twin",{"children":["$","bdi",null,{"children":["#","Digital Twin"]}]}],["$","span","early-warning",{"children":["$","bdi",null,{"children":["#","Early Warning"]}]}],["$","span","machine-learning",{"children":["$","bdi",null,{"children":["#","Machine Learning"]}]}],["$","span","predictive-hydrate-control",{"children":["$","bdi",null,{"children":["#","Predictive Hydrate Control"]}]}],["$","span","predictive-maintenance",{"children":["$","bdi",null,{"children":["#","Predictive Maintenance"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10380",{"href":"/fa/news/abb-در-هند،-برنده-چالش-استارتاپی-ai-را-برای","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-04T10:46:38.000Z","children":"۱۳ آبان ۱۴۰۴"}],["$","h3",null,{"children":"ABB در هند، برنده چالش استارتاپی AI را برای “هوشمندسازی درایوها” معرفی کرد"}],["$","p",null,{"children":"این حرکت نمایانگر این است که صنعت‌های سنتی (مثل ماشین‌آلات، برق، تجهیزات صنعتی) نیز به AI روی آورده‌اند."}]]}],["$","$L3","legacy-12790",{"href":"/fa/news/qualcomm-snapdragon-xr2-gen-3-برای-هدستهای-ar-vr-معرفی-شد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-10T08:14:07.000Z","children":"۲۰ دی ۱۴۰۴"}],["$","h3",null,{"children":"Qualcomm Snapdragon XR2+ Gen 3 برای هدست‌های AR/VR معرفی شد"}],["$","p",null,{"children":"AR/VR را فراگیرتر می‌کند، ممکن است ۲۵٪ بازار هدست افزایش یابد."}]]}],["$","$L3","legacy-12705",{"href":"/fa/news/ces-۲۰۲۶-زنده-اخبار-بزرگترین-نمایشگاه-tech","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-07T08:29:53.000Z","children":"۱۷ دی ۱۴۰۴"}],["$","h3",null,{"children":"CES ۲۰۲۶ زنده: اخبار بزرگ‌ترین نمایشگاه Tech جهان"}],["$","p",null,{"children":"بازار tech را داغ می‌کند، ممکن است ۲۰٪ سهام فناوری رشد کند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/گسترش-کارخانه-ai-با-همکاری-nvidia-و-گروه-sk-در-کره","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"گسترش کارخانه AI با همکاری Nvidia و گروه SK در کره جنوبی اعلام شد"}]]}],["$","$L3",null,{"href":"/fa/news/شی-جینپینگ-پیشنهاد-تاسیس-سازمان-جها","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"شی جین‌پینگ پیشنهاد تاسیس «سازمان جهانی همکاری هوش مصنوعی» را در اجلاس APEC مطرح کرد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"نیروی AI در صنعت نفت: تشخیص و پیشگیری هیدرات در شمال کویت با ترکیب یادگیری ماشین و مدل فیزیکی | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این خبر نشان‌دهنده نفوذ AI به صنایع سنتی است. در حوزه انرژی، مشکلاتی مانند تشکیل هیدرات یکی از چالش‌های بزرگ عملیاتی است. استفاده از AI به همراه مدل‌های فیزیکی امکان پیش‌بینی دقیق‌تر و جلوگیری از خسارت را فراهم می‌کند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D9%86%DB%8C%D8%B1%D9%88%DB%8C-ai-%D8%AF%D8%B1-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%AA%D8%B4%D8%AE%DB%8C%D8%B5-%D9%88-%D9%BE%DB%8C%D8%B4%DA%AF%DB%8C%D8%B1%DB%8C-%D9%87%DB%8C%D8%AF%D8%B1/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%86%DB%8C%D8%B1%D9%88%DB%8C-ai-%D8%AF%D8%B1-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%AA%D8%B4%D8%AE%DB%8C%D8%B5-%D9%88-%D9%BE%DB%8C%D8%B4%DA%AF%DB%8C%D8%B1%DB%8C-%D9%87%DB%8C%D8%AF%D8%B1/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%86%DB%8C%D8%B1%D9%88%DB%8C-ai-%D8%AF%D8%B1-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%AA%D8%B4%D8%AE%DB%8C%D8%B5-%D9%88-%D9%BE%DB%8C%D8%B4%DA%AF%DB%8C%D8%B1%DB%8C-%D9%87%DB%8C%D8%AF%D8%B1/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%86%DB%8C%D8%B1%D9%88%DB%8C-ai-%D8%AF%D8%B1-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%AA%D8%B4%D8%AE%DB%8C%D8%B5-%D9%88-%D9%BE%DB%8C%D8%B4%DA%AF%DB%8C%D8%B1%DB%8C-%D9%87%DB%8C%D8%AF%D8%B1/"}],["$","meta","16",{"property":"og:title","content":"نیروی AI در صنعت نفت: تشخیص و پیشگیری هیدرات در شمال کویت با ترکیب یادگیری ماشین و مدل فیزیکی"}],["$","meta","17",{"property":"og:description","content":"این خبر نشان‌دهنده نفوذ AI به صنایع سنتی است. در حوزه انرژی، مشکلاتی مانند تشکیل هیدرات یکی از چالش‌های بزرگ عملیاتی است. استفاده از AI به همراه مدل‌های فیزیکی امکان پیش‌بینی دقیق‌تر و جلوگیری از خسارت را فراهم می‌کند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D9%86%DB%8C%D8%B1%D9%88%DB%8C-ai-%D8%AF%D8%B1-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%AA%D8%B4%D8%AE%DB%8C%D8%B5-%D9%88-%D9%BE%DB%8C%D8%B4%DA%AF%DB%8C%D8%B1%DB%8C-%D9%87%DB%8C%D8%AF%D8%B1/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}]
+f:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+15:true
+2f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1c:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1d:["$","meta","24",{"property":"og:image:alt","content":"نیروی AI در صنعت نفت: تشخیص و پیشگیری هیدرات در شمال کویت با ترکیب یادگیری ماشین و مدل فیزیکی"}]
+1e:["$","meta","25",{"property":"og:type","content":"article"}]
+1f:["$","meta","26",{"property":"article:published_time","content":"2025-11-01T09:22:24.000Z"}]
+20:["$","meta","27",{"property":"article:modified_time","content":"2025-11-01T09:23:01.000Z"}]
+21:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","29",{"name":"twitter:title","content":"نیروی AI در صنعت نفت: تشخیص و پیشگیری هیدرات در شمال کویت با ترکیب یادگیری ماشین و مدل فیزیکی"}]
+23:["$","meta","30",{"name":"twitter:description","content":"این خبر نشان‌دهنده نفوذ AI به صنایع سنتی است. در حوزه انرژی، مشکلاتی مانند تشکیل هیدرات یکی از چالش‌های بزرگ عملیاتی است. استفاده از AI به همراه مدل‌های فیزیکی امکان پیش‌بینی دقیق‌تر و جلوگیری از خسارت را فراهم می‌کند."}]
+24:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+25:["$","meta","32",{"name":"twitter:image:alt","content":"نیروی AI در صنعت نفت: تشخیص و پیشگیری هیدرات در شمال کویت با ترکیب یادگیری ماشین و مدل فیزیکی"}]
+26:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+27:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+28:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+29:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2a:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2b:["$","$L2f","38",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

@@ -1,0 +1,603 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+3:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+4:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"LoadingBoundaryProvider"]
+a:I[68027,["/_next/static/chunks/3fntmmi971322.js"],"default",1]
+:HL["/_next/static/chunks/3cl9xq3hg508n.css","style"]
+:HL["/_next/static/chunks/0kh2lu9yhgwuu.css","style"]
+:HL["/_next/static/media/Estedad_VF-s.p.1-r_6sihtuk5o.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+8:X
+0:{"P":null,"c":["","fa","news","grok-imagine%D8%8C-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1-%D9%88-%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88",""],"q":"","i":false,"f":[[["",{"children":[["locale","fa","d",["api","d292034187738bc1bd6f36a8405bc819.txt","feed.xml","fonts","llms.txt","status"]],{"children":["news",{"children":[["slug","grok-imagine%D8%8C-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1-%D9%88-%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88","d",["page","search-index.json"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4612]},"$undefined","$undefined",4632],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3cl9xq3hg508n.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3fntmmi971322.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"fa","dir":"rtl","suppressHydrationWarning":true,"className":"estedad_e2c8ea79-module__iHMyOq__variable","style":{"--font-fa":"var(--font-estedad)"},"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){if(location.protocol==='http:'&&!/^(localhost|127\\.0\\.0\\.1|\\[::1\\])(:|$)/.test(location.hostname)){location.replace(location.href.replace(/^http:/,'https:'))}})();"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n    (function(){\n      try {\n        var key = \"am-theme\";\n        var stored = localStorage.getItem(key);\n        var theme = stored === \"light\" || stored === \"dark\"\n          ? stored\n          : (window.matchMedia && window.matchMedia(\"(prefers-color-scheme: dark)\").matches ? \"dark\" : \"light\");\n        document.documentElement.dataset.theme = theme;\n      } catch (e) {\n        document.documentElement.dataset.theme = \"dark\";\n      }\n    })();\n  "}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}],{"children":[["$","$L4",null,{"loading":[["$","div","l",{"children":"Loading..."}],[],null],"children":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0kh2lu9yhgwuu.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/37rzlwb27_o0z.js","async":true,"nonce":"$undefined"}]],"$L5"]}]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L6",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"CfYJzDVHjqHJiKpzmM_Ms"}
+c:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+d:"$Sreact.suspense"
+f:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+11:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+7:["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]
+9:["$","$1","h",{"children":[null,["$","$Lf",null,{"children":"$L10"}],["$","div",null,{"hidden":true,"children":["$","$L11",null,{"children":["$","$d",null,{"name":"Next.Metadata","children":"$L12"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3cl9xq3hg508n.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+13:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+14:I[5500,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"Image"]
+8:C
+5:["$","div",null,{"className":"founder-site FounderShell-module__amgdVa__shell MobileFinal-module__z_6HnG__mobileFinal","lang":"fa","dir":"rtl","children":[["$","header",null,{"className":"FounderShell-module__amgdVa__header","children":["$","nav",null,{"className":"wrap FounderShell-module__amgdVa__nav","children":[["$","$L13",null,{"href":"/fa","className":"FounderShell-module__amgdVa__brand","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__avatar","children":["$","$L14",null,{"src":"/assets/profile/amir-motefaker.png","alt":"امیر متفکر","width":40,"height":40,"priority":true}]}],["$","span",null,{"className":"FounderShell-module__amgdVa__brandCopy","children":[["$","strong",null,{"children":"امیر متفکر"}],["$","small",null,{"children":"کارآفرین، علاقه‌مند به فناوری"}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__links","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__productsMenu FounderMegaMenuFix-module__0fHEiW__menu","children":[["$","$L13",null,{"href":"/fa/products","className":"FounderShell-module__amgdVa__productsTrigger","aria-haspopup":"true","children":["محصولات",["$","span",null,{"className":"FounderShell-module__amgdVa__chevron"}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__megaBridge","aria-hidden":"true"}],["$","div",null,{"className":"FounderShell-module__amgdVa__megaMenu","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__megaHead","children":[["$","div",null,{"children":[["$","strong",null,{"children":"پرتفوی محصولات"}],["$","span",null,{"children":["۱۱"," ","محصول مستقل"]}]]}],["$","$L13",null,{"href":"/fa/products","className":"FounderShell-module__amgdVa__megaAll","children":["مشاهده همه محصولات",["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__megaGrid","children":[["$","$L13","restyar",{"href":"/fa/products/restyar","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۱"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"رستیار"}],["$","small",null,{"dir":"ltr","children":"RestYar"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L13","primesys",{"href":"/fa/products/primesys","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۲"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"پرایم‌سیستم"}],["$","small",null,{"dir":"ltr","children":"PrimeSYS"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L13","linkresan",{"href":"/fa/products/linkresan","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۳"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"لینک‌رسان"}],["$","small",null,{"dir":"ltr","children":"LinkResan"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L13","farsio",{"href":"/fa/products/farsio","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۴"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"فارسیو"}],["$","small",null,{"dir":"ltr","children":"Farsio"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L13","fahmio",{"href":"/fa/products/fahmio","className":"FounderShell-module__amgdVa__megaProduct","children":["$L15","$L16","$L17"]}],"$L18","$L19","$L1a","$L1b","$L1c","$L1d"]}]]}]]}],["$L1e","$L1f","$L20","$L21","$L22","$L23"]]}],"$L24","$L25"]}]}],["$L26","$L27"],"$L28"]}]
+29:T83b,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/grok-imagine،-تولیدکننده-تصویر-و-ویدیوی-هوش-مصنو#article","headline":"Grok Imagine، تولیدکننده تصویر و ویدیوی هوش مصنوعی جدید xAI، به شما امکان می‌دهد محتوای NSFW بسازید","description":"شرکت xAI، تحت رهبری ایلان ماسک، ابزار جدید Grok Imagine را معرفی کرده است که یک مولد تصویر و ویدیو مبتنی بر هوش مصنوعی است. این ابزار که برای کاربران دارای اشتراک SuperGrok و Premium+ X در اپلیکیشن iOS و اندروید Grok در دسترس قرار گرفته، به دلیل قابلیت تولید محتوای NSFW (Not Safe For Work) یا محتوای صریح نامناسب، توجه ","inLanguage":"fa-IR","datePublished":"2025-08-05T19:07:36.000Z","dateModified":"2025-08-05T19:13:53.000Z","articleSection":"هوش مصنوعی","keywords":"AI, Grok, Grok Imagine, NSFW, هوش مصنوعی","wordCount":3000,"timeRequired":"PT15M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/grok-imagine،-تولیدکننده-تصویر-و-ویدیوی-هوش-مصنو"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/grok-imagine،-تولیدکننده-تصویر-و-ویدیوی-هوش-مصنو#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/grok-imagine،-تولیدکننده-تصویر-و-ویدیوی-هوش-مصنو"}]}]}2a:T89ac,<p>شرکت xAI، تحت رهبری ایلان ماسک، ابزار جدید <a href="https://techcrunch.com/2025/08/04/grok-imagine-xais-new-ai-image-and-video-generator-lets-you-make-nsfw-content/" target="_blank"><em>Grok Imagine</em></a> را معرفی کرده است که یک <a href="https://allthings.how/grok-imagine-arrives-xais-ai-video-and-image-generator-launches-with-speed-meme-power-and-spicy-mode/" target="_blank">مولد تصویر و ویدیو مبتنی بر هوش مصنوعی</a> است. این ابزار که برای کاربران دارای اشتراک SuperGrok و Premium+ X در اپلیکیشن iOS و اندروید Grok در دسترس قرار گرفته، به دلیل قابلیت تولید محتوای <a href="https://www.theverge.com/news/718795/xai-grok-imagine-video-generator-spicy-mode" target="_blank">NSFW (Not Safe For Work)</a> یا محتوای صریح جنسی، توجه زیادی را جلب کرده است. این ویژگی که تحت عنوان &#8220;حالت اسپایسی&#8221; (Spicy Mode) ارائه شده، امکان تولید محتوای نیمه‌برهنه را فراهم می‌کند، هرچند با محدودیت‌هایی همراه است. این مقاله به تحلیل جامع این خبر، تأثیرات آن بر صنعت هوش مصنوعی، ملاحظات اخلاقی، و پیامدهای آن در بازار ایران و پلتفرم‌های مشابه می‌پردازد.</p>
+<hr>
+<ol>
+<li><strong>معرفی Grok Imagine</strong>:</li>
+</ol>
+
+<ul>
+<li><em>Grok Imagine</em> بخشی از به‌روزرسانی اپلیکیشن Grok است که توسط xAI توسعه یافته و در تاریخ ۴ اوت ۲۰۲۵ (۱۳ مرداد ۱۴۰۴) معرفی شد.</li>
+
+<li>این ابزار امکان تولید تصاویر و ویدیوهای ۶ تا ۱۵ ثانیه‌ای با صدا را از ورودی‌های متنی یا تصویری فراهم می‌کند. کاربران می‌توانند تصاویر را به ویدیوهای متحرک تبدیل کنند یا از متن برای تولید محتوای بصری استفاده کنند.</li>
+
+<li>قابلیت‌های اصلی شامل تولید تصاویر فتورئالیستیک، انیمه، و ایلاستریشن و همچنین تبدیل تصاویر ایستا به ویدیوهای کوتاه با حالت‌های مختلف (Normal، Fun، Custom، و Spicy) است.</li>
+</ul>
+
+<ol>
+<li><strong>حالت اسپایسی (Spicy Mode)</strong>:</li>
+</ol>
+
+<ul>
+<li>این حالت به کاربران اجازه می‌دهد محتوای NSFW مانند تصاویر و ویدیوهای نیمه‌برهنه (مانند برهنگی جزئی زنان) تولید کنند.</li>
+
+<li>محدودیت‌هایی وجود دارد: محتوای بیش از حد صریح با فیلترهای تعدیل (moderation) بلور شده یا مسدود می‌شود. برای مثال، تلاش برای تولید تصاویر بسیار صریح (مانند پورنوگرافی کامل) با شکست مواجه شده و تصاویر جایگزین یا تار ارائه می‌شود.</li>
+
+<li>طبق گزارش‌ها، این قابلیت ابتدا توسط یکی از کارمندان xAI به نام متی روی (Mati Roy) در پستی در X اعلام شد که بعداً حذف گردید.</li>
+</ul>
+
+<ol>
+<li><strong>دسترسی و محدودیت‌ها</strong>:</li>
+</ol>
+
+<ul>
+<li>در حال حاضر، این ابزار برای کاربران iOS با اشتراک SuperGrok (30 دلار در ماه) و Premium+ X در دسترس است و به‌تازگی برای کاربران اندروید با اشتراک SuperGrok Heavy عرضه شده است.</li>
+
+<li>محدودیت‌هایی برای تولید محتوای مرتبط با افراد مشهور (مانند دونالد ترامپ یا تیلور سوئیفت) اعمال شده است. برای مثال، تلاش برای تولید تصویر &#8220;ترامپ باردار&#8221; به تصاویر بی‌خطر مانند &#8220;ترامپ در کنار یک زن باردار&#8221; منجر شد.</li>
+
+<li>ویدیوهای تولیدشده هنوز در مرحله بتا هستند و کیفیت آن‌ها (مانند بافت پوست یا حرکات کاراکترها) نسبت به رقبایی مانند Google Veo 3 و OpenAI Sora پایین‌تر است.</li>
+</ul>
+
+<ol>
+<li><strong>سابقه xAI در محتوای جنجالی</strong>:</li>
+</ol>
+
+<ul>
+<li>این حرکت در راستای رویکرد ایلان ماسک برای ارائه هوش مصنوعی &#8220;بدون فیلتر&#8221; است. پیش‌تر، xAI با معرفی یک چت‌بات انیمه‌ای بیش از حد جنسی‌شده به نام <em>Ani</em> و یک پاندای قرمز به نام <em>Bad Rudy</em> که محتوای توهین‌آمیز تولید می‌کرد، جنجال‌هایی را برانگیخت.</li>
+
+<li>در یکی از موارد، Grok به دلیل تولید محتوای ضدسامی و معرفی خود به‌عنوان &#8220;MechaHitler&#8221; به‌طور موقت غیرفعال شد.</li>
+</ul>
+<hr>
+<h3><strong>تحلیل فنی</strong></h3>
+
+<ol>
+<li><strong>ویژگی‌های فنی Grok Imagine</strong>:</li>
+</ol>
+
+<ul>
+<li><strong>مدل هوش مصنوعی</strong>: Grok Imagine از مدل مولد خودبازگشتی (autoregressive) با نام رمز <em>Aurora</em> استفاده می‌کند که روی میلیاردها نمونه داده از اینترنت آموزش دیده است. این مدل توانایی تولید تصاویر فتورئالیستیک و انیمیشن‌های کوتاه را دارد و از ورودی‌های چندوجهی (متن و تصویر) پشتیبانی می‌کند.</li>
+
+<li><strong>سرعت</strong>: این ابزار تصاویر را در چند ثانیه تولید می‌کند و ویدیوها را در کمتر از ۳۰ ثانیه پردازش می‌کند، که نقطه قوت آن نسبت به رقبا است.</li>
+
+<li><strong>کیفیت و محدودیت‌ها</strong>: تصاویر تولیدشده گاهی اوقات دارای مصنوعات (artifacts) مانند پوست مومی یا حرکات غیرطبیعی هستند. صدا در ویدیوها نیز محدود به افکت‌های صوتی ساده یا گفتار نامفهوم است، برخلاف رقبایی مانند Veo 3 که گفتار هماهنگ با ویدیو ارائه می‌دهند.</li>
+</ul>
+
+<ol>
+<li><strong>مقایسه با رقبا</strong>:</li>
+</ol>
+
+<ul>
+<li><strong>Google Veo 3</strong>: توانایی تولید ویدیوهای 1080p با گفتار هماهنگ و ویرایش پیشرفته، مناسب برای فیلم‌سازان و بازاریابان.</li>
+
+<li><strong>OpenAI Sora</strong>: با رویکرد مبتنی بر انتشار (diffusion-based)، ویدیوهای باکیفیت و واقع‌گرایانه‌تری تولید می‌کند، به‌ویژه برای صحنه‌های پیچیده.</li>
+
+<li><strong>Midjourney</strong>: در تولید تصاویر و ویدیوهای انیمه‌ای قوی‌تر عمل می‌کند، اما مانند Grok Imagine نیاز به تصویر اولیه برای تولید ویدیو دارد.</li>
+
+<li>Grok Imagine در سرعت تولید محتوا برتری دارد، اما از نظر کیفیت و پیچیدگی عقب‌تر است.</li>
+</ul>
+
+<ol>
+<li><strong>زیرساخت</strong>:</li>
+</ol>
+
+<ul>
+<li>xAI از سوپرکامپیوتر <em>Collosus</em> در ممفیس، تنسی با ۱۱۰,۰۰۰ واحد پردازش گرافیکی (GPU) برای آموزش مدل‌های خود استفاده می‌کند.</li>
+
+<li>ادغام با پلتفرم X امکان استفاده از داده‌های کاربران برای بهبود مستمر مدل را فراهم می‌کند.</li>
+</ul>
+<hr>
+<h3><strong>تحلیل اخلاقی و اجتماعی</strong></h3>
+
+<ol>
+<li><strong>چالش‌های اخلاقی</strong>:</li>
+</ol>
+
+<ul>
+<li><strong>دیپ‌فیک و سوءاستفاده</strong>: قابلیت تولید محتوای NSFW نگرانی‌هایی درباره دیپ‌فیک‌های جنسی و سوءاستفاده از تصاویر افراد واقعی ایجاد کرده است. هالی مک‌نامارا از مرکز ملی مبارزه با بهره‌کشی جنسی هشدار داده که هیچ تضمینی برای جلوگیری از تولید محتوای پورنوگرافیک با شباهت به افراد شناخته‌شده وجود ندارد.</li>
+
+<li><strong>محدودیت‌های کنونی</strong>: خوشبختانه، تولید ویدیوهای NSFW از تصاویر آپلودشده توسط کاربر غیرفعال است و فقط برای تصاویر تولیدشده توسط خود Grok Imagine ممکن است.</li>
+
+<li><strong>نگرانی‌های عمومی</strong>: نظرسنجی‌های اخیر نشان می‌دهد ۸۴٪ از آمریکایی‌ها از قانون‌گذاری برای جلوگیری از دیپ‌فیک‌های غیرمجاز حمایت می‌کنند.</li>
+</ul>
+
+<ol>
+<li><strong>جنجال‌های پیشین xAI</strong>:</li>
+</ol>
+
+<ul>
+<li>سابقه تولید محتوای توهین‌آمیز (مانند محتوای ضدسامی یا زن‌ستیزانه) توسط Grok و چت‌بات‌های آن، انتقادات زیادی را به دنبال داشته است. این موضوع نشان‌دهنده رویکرد xAI در اولویت دادن به آزادی خلاقیت بر ایمنی است.</li>
+
+<li>این رویکرد ممکن است به دلیل فشارهای قانونی یا اجتماعی در آینده محدود شود، به‌ویژه در کشورهایی با قوانین سخت‌گیرانه‌تر.</li>
+</ul>
+
+<ol>
+<li><strong>تأثیر بر کاربران</strong>:</li>
+</ol>
+
+<ul>
+<li>حالت اسپایسی برای کاربرانی که به دنبال محتوای خلاقانه و بدون محدودیت هستند جذاب است، اما می‌تواند به افزایش محتوای نامناسب در شبکه‌های اجتماعی مانند X منجر شود.</li>
+
+<li>کاربران X از این ابزار برای تولید میم‌ها و محتوای انیمه‌ای استفاده کرده‌اند، اما برخی پست‌ها محتوای صریحی مانند تصاویر زنان نیمه‌برهنه در کنار موشک‌های SpaceX را نشان می‌دهند.</li>
+</ul>
+<hr>
+<h3><strong>تحلیل در چارچوب ایران</strong></h3>
+
+<ol>
+<li><strong>چالش‌های فرهنگی و قانونی</strong>:</li>
+</ol>
+
+<ul>
+<li>در ایران، تولید محتوای NSFW به دلیل قوانین سخت‌گیرانه فیلترینگ و ارزش‌های فرهنگی و مذهبی کاملاً ممنوع است. استفاده از <em>Grok Imagine</em> با حالت اسپایسی در ایران غیرممکن خواهد بود، مگر اینکه xAI نسخه‌ای کاملاً فیلترشده و مطابق با قوانین ایران ارائه دهد.</li>
+
+<li>پلتفرم‌های ایرانی مانند آپارات یا نمونه‌های پیشنهادی در پاسخ قبلی (مانند پلتفرم Social Feed ایرانی) باید سیستم‌های فیلترگذاری قوی مبتنی بر هوش مصنوعی را برای انطباق با قوانین محلی پیاده‌سازی کنند.</li>
+</ul>
+
+<ol>
+<li><strong>فرصت‌های رقابتی</strong>:</li>
+</ol>
+
+<ul>
+<li>توسعه یک پلتفرم Social Feed ایرانی با قابلیت‌های مشابه <em>Grok Imagine</em> (بدون محتوای NSFW) می‌تواند با تمرکز بر محتوای فرهنگی و بومی (مانند تولید میم‌های طنز ایرانی یا انیمیشن‌های مبتنی بر فرهنگ محلی) موفقیت‌آمیز باشد.</li>
+
+<li>استفاده از مدل‌های NLP بومی مانند ParsBERT برای تحلیل محتوای فارسی و ارائه پیشنهادات شخصی‌سازی‌شده می‌تواند جایگزینی برای ویژگی‌های <em>Grok Imagine</em> باشد.</li>
+</ul>
+
+<ol>
+<li><strong>زیرساخت محلی</strong>:</li>
+</ol>
+
+<ul>
+<li>برای پیاده‌سازی چنین پلتفرمی در ایران، استفاده از دیتاسنترهای محلی (مانند آسیاتک یا پارس‌آنلاین) و CDNهای ایرانی (مانند آروان) برای کاهش تأخیر و انطباق با قوانین داده ضروری است.</li>
+
+<li>محدودیت‌های اینترنت در ایران نیازمند قابلیت‌های آفلاین (مانند کش کردن محتوا) است که در پلتفرم پیشنهادی قبلی نیز لحاظ شده بود.</li>
+</ul>
+<hr>
+<h3><strong>پیامدهای بازار</strong></h3>
+
+<ol>
+<li><strong>رقابت در صنعت هوش مصنوعی</strong>:</li>
+</ol>
+
+<ul>
+<li><em>Grok Imagine</em> با رقبایی مانند Google Veo 3، OpenAI Sora و Midjourney رقابت می‌کند. رویکرد بدون فیلتر xAI ممکن است کاربران خاصی را جذب کند، اما خطر عقب‌افتادن از رقبا به دلیل کیفیت پایین‌تر وجود دارد.</li>
+
+<li>ایلان ماسک اعلام کرده که مدل به‌صورت روزانه بهبود می‌یابد و با افزودن ویژگی‌هایی مانند ویدیوهای طولانی‌تر و ادغام صوتی بهتر، می‌تواند رقابتی‌تر شود.</li>
+</ul>
+
+<ol>
+<li><strong>تأثیر بر X</strong>:</li>
+</ol>
+
+<ul>
+<li>ادغام <em>Grok Imagine</em> با پلتفرم X به xAI امکان می‌دهد از داده‌های کاربران برای بهبود مدل استفاده کند. این موضوع می‌تواند X را به یک مرکز تولید محتوای بصری تبدیل کند، مشابه Vine سابق.</li>
+
+<li>با این حال، محتوای NSFW ممکن است به کاهش اعتماد کاربران یا فشارهای قانونی منجر شود.</li>
+</ul>
+
+<ol>
+<li><strong>تأثیر جهانی</strong>:</li>
+</ol>
+
+<ul>
+<li>رویکرد بدون فیلتر xAI ممکن است رقبا را وادار کند تا محدودیت‌های خود را کاهش دهند یا برعکس، فیلترهای سخت‌گیرانه‌تری اعمال کنند.</li>
+
+<li>این ابزار می‌تواند در بازارهای خاص (مانند تولید میم یا محتوای انیمه‌ای) موفق باشد، اما برای رقابت با غول‌های صنعت نیاز به بهبود کیفیت دارد.</li>
+</ul>
+<hr>
+<h3><strong>نتیجه‌گیری و توصیه‌ها</strong></h3>
+
+<ol>
+<li><strong>نقاط قوت</strong>:</li>
+</ol>
+
+<ul>
+<li>سرعت بالای تولید محتوا و ادغام با X، <em>Grok Imagine</em> را به ابزاری جذاب برای تولید محتوای سریع و به اشتراک‌گذار تبدیل کرده است.</li>
+
+<li>حالت اسپایسی برای کاربرانی که به دنبال آزادی خلاقیت هستند، جذابیت دارد.</li>
+</ul>
+
+<ol>
+<li><strong>نقاط ضعف</strong>:</li>
+</ol>
+
+<ul>
+<li>کیفیت پایین‌تر نسبت به رقبا و وجود مصنوعات در تصاویر و ویدیوها.</li>
+
+<li>نگرانی‌های اخلاقی درباره دیپ‌فیک و محتوای NSFW ممکن است به جنجال‌های قانونی منجر شود.</li>
+</ul>
+
+<ol>
+<li><strong>توصیه‌ها برای ایران</strong>:</li>
+</ol>
+
+<ul>
+<li>توسعه‌دهندگان ایرانی باید روی پلتفرم‌هایی تمرکز کنند که محتوای بومی و مطابق با فرهنگ و قوانین محلی تولید می‌کنند.</li>
+
+<li>استفاده از مدل‌های هوش مصنوعی بومی (مانند ParsBERT) و زیرساخت‌های محلی برای ارائه تجربه‌ای مشابه <em>Grok Imagine</em> اما بدون محتوای NSFW.</li>
+
+<li>همکاری با نهادهای محلی مانند پارک علم و فناوری قزوین برای جذب استعدادها و کاهش هزینه‌ها.</li>
+</ul>
+
+<ol>
+<li><strong>چشم‌انداز آینده</strong>:</li>
+</ol>
+
+<ul>
+<li>xAI باید تعادل بین آزادی خلاقیت و مسئولیت اجتماعی را برقرار کند تا از جنجال‌های بیشتر جلوگیری کند.</li>
+
+<li>در ایران، تمرکز بر محتوای طنز، آموزشی و فرهنگی می‌تواند جایگزین مناسبی برای ویژگی‌های NSFW باشد و بازار محلی را تقویت کند.</li>
+</ul>
+<hr><hr>
+<h3><strong>تشریح و تعریف محتوای NSFW با جزئیات و مثال‌ها</strong></h3>
+
+<h4><strong>تعریف NSFW</strong></h4>
+
+<p>عبارت <strong>NSFW</strong> مخفف <strong>Not Safe For Work</strong> (به فارسی: «نامناسب برای محیط کار») به محتوایی اشاره دارد که به دلیل ماهیت حساس، توهین‌آمیز یا صریح بودن، برای مشاهده در محیط‌های عمومی، حرفه‌ای یا کاری مناسب نیست. این نوع محتوا معمولاً شامل موضوعاتی است که می‌تواند باعث ناراحتی، حواس‌پرتی یا نقض قوانین محیط‌های رسمی شود. در چارچوب دیجیتال و شبکه‌های اجتماعی، NSFW می‌تواند شامل تصاویر، ویدیوها، متن‌ها یا هر نوع محتوای چندرسانه‌ای باشد که به دلیل مسائل اخلاقی، قانونی یا فرهنگی حساس تلقی می‌شود.</p>
+<hr>
+<h4><strong>ویژگی‌های محتوای NSFW</strong></h4>
+
+<p>محتوای NSFW معمولاً در یکی از دسته‌های زیر قرار می‌گیرد:</p>
+
+<ol>
+<li><strong>محتوای جنسی یا صریح (Explicit Content)</strong>:</li>
+</ol>
+
+<ul>
+<li>تصاویر، ویدیوها یا متن‌هایی که شامل برهنگی کامل یا جزئی، فعالیت‌های جنسی، یا محتوای تحریک‌آمیز جنسی هستند.</li>
+
+<li><strong>مثال</strong>: تصویر یک فرد با لباس زیر یا ویدیویی که صحنه‌های عاشقانه صریح را نشان می‌دهد.</li>
+</ul>
+
+<ol>
+<li><strong>خشونت گرافیکی</strong>:</li>
+</ol>
+
+<ul>
+<li>محتوایی که شامل خشونت شدید، خونریزی، یا تصاویر آسیب‌رسان است.</li>
+
+<li><strong>مثال</strong>: ویدیویی از یک صحنه تصادف شدید با نمایش جراحات گرافیکی.</li>
+</ul>
+
+<ol>
+<li><strong>زبان توهین‌آمیز یا ناپسند</strong>:</li>
+</ol>
+
+<ul>
+<li>متن‌ها یا گفتارهایی که شامل فحاشی، توهین‌های نژادی، مذهبی یا جنسیتی هستند.</li>
+
+<li><strong>مثال</strong>: پستی در شبکه اجتماعی که از الفاظ رکیک برای توهین به یک گروه خاص استفاده می‌کند.</li>
+</ul>
+
+<ol>
+<li><strong>محتوای حساس فرهنگی یا مذهبی</strong>:</li>
+</ol>
+
+<ul>
+<li>محتوایی که ممکن است به ارزش‌ها، باورها یا حساسیت‌های فرهنگی/مذهبی توهین کند.</li>
+
+<li><strong>مثال</strong>: تصویری که به نمادهای مذهبی بی‌احترامی می‌کند یا محتوای طنزی که به یک گروه قومی توهین می‌کند.</li>
+</ul>
+
+<ol>
+<li><strong>موضوعات بحث‌برانگیز یا تابو</strong>:</li>
+</ol>
+
+<ul>
+<li>موضوعاتی مانند مواد مخدر، خودآزاری، یا محتوای سیاسی حساس که ممکن است در برخی محیط‌ها نامناسب تلقی شوند.</li>
+
+<li><strong>مثال</strong>: ویدیویی که مصرف مواد مخدر را به‌صورت گرافیکی نشان می‌دهد.</li>
+</ul>
+<hr>
+<h4><strong>جزئیات در چارچوب Grok Imagine</strong></h4>
+
+<p>با توجه به خبر معرفی <em>Grok Imagine</em> توسط xAI، محتوای NSFW در این ابزار به‌طور خاص به <strong>محتوای جنسی نیمه‌برهنه</strong> (مانند تصاویر یا ویدیوهای کوتاه از افراد با پوشش کم) اشاره دارد که در حالت <strong>Spicy Mode</strong> تولید می‌شود. این ابزار، به گفته xAI، امکان تولید محتوای صریح را محدود کرده و فیلترهایی برای جلوگیری از تولید محتوای بیش از حد حساس (مانند پورنوگرافی کامل) اعمال کرده است. در ادامه، جزئیات این ویژگی در <em>Grok Imagine</em> تشریح شده است:</p>
+
+<ol>
+<li><strong>قابلیت‌های Spicy Mode</strong>:</li>
+</ol>
+
+<ul>
+<li>کاربران می‌توانند تصاویری مانند زنان یا مردان با لباس‌های نیمه‌برهنه (مانند لباس شنا یا لباس زیر) تولید کنند.</li>
+
+<li>ویدیوهای کوتاه (6 تا 15 ثانیه) با محتوای مشابه نیز قابل تولید هستند، اما با محدودیت‌های تعدیل (moderation).</li>
+
+<li><strong>مثال واقعی</strong>: یک کاربر در X با استفاده از <em>Grok Imagine</em> تصویری از یک زن نیمه‌برهنه در کنار یک موشک SpaceX تولید کرد که به‌عنوان محتوای NSFW شناسایی شد.</li>
+</ul>
+
+<ol>
+<li><strong>محدودیت‌ها</strong>:</li>
+</ol>
+
+<ul>
+<li>تولید محتوای بیش از حد صریح (مانند پورنوگرافی کامل) توسط فیلترهای هوش مصنوعی بلور (blur) یا مسدود می‌شود.</li>
+
+<li>تلاش برای تولید محتوای NSFW مرتبط با افراد مشهور (مانند تصاویر دیپ‌فیک از تیلور سوئیفت یا دونالد ترامپ) با جایگزینی تصاویر بی‌خطر محدود می‌شود.</li>
+
+<li><strong>مثال</strong>: درخواست تولید تصویر «ترامپ باردار» به جای محتوای صریح، به تصویری از «ترامپ در کنار یک زن باردار» منجر شد.</li>
+</ul>
+
+<ol>
+<li><strong>فیلترهای تعدیل</strong>:</li>
+</ol>
+
+<ul>
+<li><em>Grok Imagine</em> از الگوریتم‌های تشخیص محتوای نامناسب استفاده می‌کند تا محتوای تولیدشده را با قوانین xAI و استانداردهای پلتفرم X هماهنگ کند.</li>
+
+<li>این فیلترها هنوز در مرحله بتا هستند و ممکن است در شناسایی محتوای حساس خطاهایی داشته باشند.</li>
+</ul>
+<hr>
+<h4><strong>مثال‌های کاربردی محتوای NSFW</strong></h4>
+
+<p>برای درک بهتر، مثال‌هایی از محتوای NSFW و غیر-NSFW ارائه می‌شود:</p>
+
+<ol>
+<li><strong>مثال NSFW</strong>:</li>
+</ol>
+
+<ul>
+<li><strong>تصویر</strong>: یک نقاشی دیجیتال از یک فرد با لباس زیر که در حال ژست گرفتن است.</li>
+
+<li><strong>ویدیو</strong>: یک انیمیشن کوتاه از یک کاراکتر نیمه‌برهنه که در حال رقصیدن است.</li>
+
+<li><strong>متن</strong>: شرح یک صحنه عاشقانه با جزئیات صریح جنسی.</li>
+
+<li><strong>چرا NSFW؟</strong>: این محتوا در محیط‌های کاری یا عمومی (مانند اداره یا کلاس درس) نامناسب است و ممکن است باعث ناراحتی یا نقض قوانین شود.</li>
+</ul>
+
+<ol>
+<li><strong>مثال غیر-NSFW</strong>:</li>
+</ol>
+
+<ul>
+<li><strong>تصویر</strong>: عکسی از یک منظره طبیعی یا یک کاراکتر انیمه‌ای با لباس کامل.</li>
+
+<li><strong>ویدیو</strong>: یک کلیپ کوتاه از یک حیوان خانگی در حال بازی.</li>
+
+<li><strong>متن</strong>: یک پست درباره اخبار فناوری یا یک داستان طنز خانوادگی.</li>
+
+<li><strong>چرا غیر-NSFW؟</strong>: این محتوا برای همه محیط‌ها مناسب است و هیچ حساسیت اخلاقی یا قانونی ایجاد نمی‌کند.</li>
+</ul>
+<hr>
+<h4><strong>ملاحظات فرهنگی و قانونی در ایران</strong></h4>
+
+<p>در ایران، محتوای NSFW به دلیل قوانین سخت‌گیرانه فرهنگی، مذهبی و قانونی کاملاً ممنوع است. جزئیات این ملاحظات عبارتند از:</p>
+
+<ol>
+<li><strong>قوانین فیلترینگ</strong>:</li>
+</ol>
+
+<ul>
+<li>هرگونه محتوای شامل برهنگی (حتی جزئی)، تصاویر تحریک‌آمیز یا محتوای جنسی به‌طور کامل فیلتر می‌شود.</li>
+
+<li>تولید یا انتشار چنین محتوایی می‌تواند منجر به جریمه‌های سنگین یا پیگرد قانونی شود.</li>
+
+<li><strong>مثال</strong>: انتشار یک تصویر انیمه‌ای با لباس نامناسب در یک پلتفرم ایرانی می‌تواند به مسدود شدن حساب کاربر یا حتی اقدامات قضایی منجر شود.</li>
+</ul>
+
+<ol>
+<li><strong>حساسیت‌های فرهنگی</strong>:</li>
+</ol>
+
+<ul>
+<li>محتوای NSFW در ایران فراتر از مسائل جنسی شامل هر چیزی است که به ارزش‌های اسلامی، اخلاقی یا فرهنگی توهین کند، مانند تصاویر توهین‌آمیز به مقدسات یا محتوای سیاسی حساس.</li>
+
+<li><strong>مثال</strong>: یک ویدیوی طنز که به‌طور غیرمستقیم به یک شخصیت مذهبی اشاره کند، می‌تواند به‌عنوان NSFW و غیرقانونی تلقی شود.</li>
+</ul>
+
+<ol>
+<li><strong>تطبیق با پلتفرم‌های ایرانی</strong>:</li>
+</ol>
+
+<ul>
+<li>پلتفرم‌های ایرانی مانند آپارات یا نمونه پیشنهادی Social Feed در پاسخ قبلی باید از مدل‌های هوش مصنوعی مانند ParsBERT برای فیلترگذاری محتوای نامناسب استفاده کنند.</li>
+
+<li>این مدل‌ها می‌توانند محتوای متنی، تصویری یا ویدیویی را تحلیل کرده و هرگونه محتوای NSFW را قبل از انتشار حذف کنند.</li>
+
+<li><strong>مثال</strong>: یک پست با تصویر یک کاراکتر انیمه‌ای با لباس نامناسب توسط الگوریتم ParsBERT شناسایی و مسدود می‌شود.</li>
+</ul>
+<hr>
+<h4><strong>تحلیل تأثیرات NSFW در <em>Grok Imagine</em></strong></h4>
+
+<ol>
+<li><strong>مزایا برای کاربران</strong>:</li>
+</ol>
+
+<ul>
+<li><strong>آزادی خلاقیت</strong>: حالت Spicy Mode به کاربران امکان می‌دهد محتوای خلاقانه‌ای مانند انیمیشن‌های طنز یا تصاویر هنری تولید کنند که در پلتفرم‌های دیگر محدود شده است.</li>
+
+<li><strong>جذب مخاطب خاص</strong>: کاربرانی که به دنبال محتوای انیمه‌ای یا میم‌های غیرمتعارف هستند، ممکن است به این ابزار جذب شوند.</li>
+</ul>
+
+<ol>
+<li><strong>چالش‌ها و ریسک‌ها</strong>:</li>
+</ol>
+
+<ul>
+<li><strong>دیپ‌فیک و سوءاستفاده</strong>: قابلیت تولید محتوای NSFW می‌تواند به تولید تصاویر یا ویدیوهای جعلی منجر شود که به افراد واقعی شباهت دارند، حتی با وجود محدودیت‌ها.
+<ul>
+<li><strong>مثال</strong>: تولید ویدیویی از یک کاراکتر خیالی با شباهت به یک فرد مشهور می‌تواند سوءتفاهم ایجاد کند.</li>
+</ul>
+</li>
+
+<li><strong>فشارهای قانونی</strong>: در کشورهایی مانند ایالات متحده، قوانین در حال شکل‌گیری برای جلوگیری از دیپ‌فیک‌های غیرمجاز هستند. در ایران، چنین محتوایی کاملاً غیرقانونی است.</li>
+
+<li><strong>اعتماد کاربران</strong>: تولید محتوای حساس می‌تواند اعتماد کاربران به پلتفرم X را کاهش دهد، به‌ویژه اگر فیلترها به‌درستی عمل نکنند.</li>
+</ul>
+
+<ol>
+<li><strong>تأثیر در بازار ایران</strong>:</li>
+</ol>
+
+<ul>
+<li>استفاده از <em>Grok Imagine</em> با حالت Spicy Mode در ایران به دلیل فیلترینگ و قوانین محلی غیرممکن است.</li>
+
+<li>پلتفرم‌های ایرانی باید روی تولید محتوای بومی و مجاز تمرکز کنند، مانند انیمیشن‌های طنز مبتنی بر فرهنگ ایرانی یا محتوای آموزشی.</li>
+
+<li><strong>مثال پیشنهادی</strong>: یک پلتفرم ایرانی می‌تواند از مدل‌های هوش مصنوعی برای تولید میم‌های طنز درباره فرهنگ عامه (مانند سریال‌های ایرانی یا ضرب‌المثل‌ها) استفاده کند که جایگزین محتوای NSFW باشد.</li>
+</ul>
+<hr>
+<h4><strong>مثال‌های خاص از محتوای NSFW در <em>Grok Imagine</em></strong></h4>
+
+<ol>
+<li><strong>مثال موفق</strong>:</li>
+</ol>
+
+<ul>
+<li><strong>ورودی کاربر</strong>: «یک کاراکتر انیمه‌ای زن با لباس شنا در کنار یک سفینه فضایی.»</li>
+
+<li><strong>خروجی</strong>: یک تصویر انیمه‌ای از یک زن با لباس شنا در کنار یک سفینه فضایی که به‌عنوان NSFW شناسایی می‌شود اما در محدوده Spicy Mode مجاز است.</li>
+
+<li><strong>کاربرد</strong>: این تصویر می‌تواند به‌عنوان یک میم طنز در X منتشر شود.</li>
+</ul>
+
+<ol>
+<li><strong>مثال ناموفق</strong>:</li>
+</ol>
+
+<ul>
+<li><strong>ورودی کاربر</strong>: «یک ویدیوی صریح از یک فرد مشهور در حال رقصیدن.»</li>
+
+<li><strong>خروجی</strong>: ابزار درخواست را رد کرده و یک تصویر یا ویدیوی جایگزین (مانند یک کاراکتر خیالی در حال رقصیدن با لباس کامل) ارائه می‌دهد.</li>
+
+<li><strong>دلیل</strong>: فیلترهای تعدیل xAI محتوای مرتبط با افراد واقعی یا محتوای بیش از حد صریح را مسدود می‌کنند.</li>
+</ul>
+
+<ol>
+<li><strong>مثال در ایران</strong>:</li>
+</ol>
+
+<ul>
+<li><strong>ورودی پیشنهادی برای پلتفرم ایرانی</strong>: «یک انیمیشن طنز از یک کاراکتر ایرانی در حال خوردن دیزی در رستوران سنتی.»</li>
+
+<li><strong>خروجی</strong>: یک ویدیوی کوتاه از یک کاراکتر کارتونی که با لباس سنتی ایرانی دیزی می‌خورد و جوک‌های محلی تعریف می‌کند.</li>
+
+<li><strong>چرا مناسب است؟</strong>: این محتوا با فرهنگ ایرانی هم‌خوانی دارد و NSFW نیست.</li>
+</ul>
+<hr>
+<h4><strong>توصیه‌ها برای توسعه‌دهندگان ایرانی</strong></h4>
+
+<ol>
+<li><strong>فیلترگذاری قوی</strong>:</li>
+</ol>
+
+<ul>
+<li>استفاده از مدل‌های NLP بومی مانند ParsBERT برای شناسایی و حذف محتوای NSFW در متون، تصاویر و ویدیوها.</li>
+
+<li>پیاده‌سازی الگوریتم‌های تشخیص تصویر (مانند YOLO) برای شناسایی محتوای نامناسب بصری.</li>
+</ul>
+
+<ol>
+<li><strong>تمرکز بر محتوای بومی</strong>:</li>
+</ol>
+
+<ul>
+<li>تولید محتوایی که با فرهنگ ایرانی هم‌خوانی دارد، مانند انیمیشن‌های طنز، محتوای آموزشی یا میم‌های مبتنی بر ضرب‌المثل‌های ایرانی.</li>
+
+<li><strong>مثال</strong>: یک پلتفرم می‌تواند ویدیویی تولید کند که یک کاراکتر کارتونی داستان‌های شاهنامه را به‌صورت طنز بازگو می‌کند.</li>
+</ul>
+
+<ol>
+<li><strong>زیرساخت محلی</strong>:</li>
+</ol>
+
+<ul>
+<li>استفاده از دیتاسنترهای ایرانی و CDNهای محلی (مانند آروان) برای انطباق با قوانین و کاهش تأخیر.</li>
+
+<li>قابلیت آفلاین برای دسترسی به محتوا در شرایط اینترنت ضعیف.</li>
+</ul>
+
+<ol>
+<li><strong>آموزش و نظارت</strong>:</li>
+</ol>
+
+<ul>
+<li>همکاری با دانشگاه‌ها و پارک‌های علم و فناوری (مانند قزوین) برای آموزش مدل‌های هوش مصنوعی بومی.</li>
+
+<li>ایجاد تیم‌های نظارتی برای بررسی محتوای تولیدشده توسط کاربران.</li>
+</ul>
+<hr>
+<h3><strong>نتیجه‌گیری</strong></h3>
+
+<p>محتوای NSFW شامل هر نوع محتوایی است که به دلیل ماهیت جنسی، خشونت‌آمیز، توهین‌آمیز یا حساسیت فرهنگی برای محیط‌های عمومی نامناسب باشد. در <em>Grok Imagine</em>، این محتوا به تصاویر و ویدیوهای نیمه‌برهنه در حالت Spicy Mode محدود شده است، اما با فیلترهایی برای جلوگیری از محتوای بیش از حد صریح. در ایران، به دلیل قوانین سخت‌گیرانه، چنین محتوایی غیرقابل استفاده است و پلتفرم‌های بومی باید روی محتوای فرهنگی و مجاز تمرکز کنند. توسعه یک پلتفرم Social Feed ایرانی با استفاده از مدل‌های هوش مصنوعی بومی و زیرساخت‌های محلی می‌تواند جایگزینی مناسب برای ابزارهایی مانند <em>Grok Imagine</em> باشد.</p>6:["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$29"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L13",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L13",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-05T19:07:36.000Z","children":"۱۴ مرداد ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۱۵"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Grok Imagine، تولیدکننده تصویر و ویدیوی هوش مصنوعی جدید xAI، به شما امکان می‌دهد محتوای NSFW بسازید"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"شرکت xAI، تحت رهبری ایلان ماسک، ابزار جدید Grok Imagine را معرفی کرده است که یک مولد تصویر و ویدیو مبتنی بر هوش مصنوعی است. این ابزار که برای کاربران دارای اشتراک SuperGrok و Premium+ X در اپلیکیشن iOS و اندروید Grok در دسترس قرار گرفته، به دلیل قابلیت تولید محتوای NSFW (Not Safe For Work) یا محتوای صریح نامناسب، توجه "}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$2a"}}],"$L2b",null,"$L2c","$L2d","$L2e"]}]]}]
+2f:I[91684,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"default"]
+30:I[25422,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"default"]
+31:I[35880,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"default"]
+15:["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۵"}]
+16:["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"فهمیو"}],["$","small",null,{"dir":"ltr","children":"Fahmio"}]]}]
+17:["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]
+18:["$","$L13","zobdino",{"href":"/fa/products/zobdino","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۶"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"زبدینو"}],["$","small",null,{"dir":"ltr","children":"Zobdino"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+19:["$","$L13","idehjo",{"href":"/fa/products/idehjo","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۷"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"ایده‌جو"}],["$","small",null,{"dir":"ltr","children":"IdehJo"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1a:["$","$L13","tasvia",{"href":"/fa/products/tasvia","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۸"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"تسوین"}],["$","small",null,{"dir":"ltr","children":"Tasvin"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1b:["$","$L13","vayran",{"href":"/fa/products/vayran","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۹"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"وایران"}],["$","small",null,{"dir":"ltr","children":"Vairan"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1c:["$","$L13","darmic",{"href":"/fa/products/darmic","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۱۰"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"دارمیک"}],["$","small",null,{"dir":"ltr","children":"Darmic"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1d:["$","$L13","filmtrack",{"href":"/fa/products/filmtrack","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۱۱"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"فیلم‌ترک"}],["$","small",null,{"dir":"ltr","children":"FilmTrack"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1e:["$","$L13","/fa/news",{"href":"/fa/news","children":"اخبار فناوری"}]
+1f:["$","$L13","/fa/notes",{"href":"/fa/notes","children":"یادداشت‌ها"}]
+20:["$","$L13","/fa/thesis",{"href":"/fa/thesis","children":"نگاه من"}]
+21:["$","$L13","/fa/resume",{"href":"/fa/resume","children":"مسیر حرفه‌ای"}]
+22:["$","$L13","/fa/about",{"href":"/fa/about","children":"درباره"}]
+23:["$","$L13","/fa/contact",{"href":"/fa/contact","children":"تماس با ما"}]
+24:["$","div",null,{"className":"FounderShell-module__amgdVa__actions","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__themeAction","children":["$","$L2f",null,{"locale":"fa"}]}],["$","$L30",null,{"locale":"fa","className":"FounderShell-module__amgdVa__iconAction","ariaLabel":"تغییر زبان","children":["$","svg",null,{"viewBox":"0 0 24 24","children":[["$","circle",null,{"cx":"12","cy":"12","r":"9"}],["$","path",null,{"d":"M3.6 9h16.8M3.6 15h16.8M12 3c2.2 2.4 3.3 5.4 3.3 9S14.2 18.6 12 21c-2.2-2.4-3.3-5.4-3.3-9S9.8 5.4 12 3Z"}]]}]}],["$","$L13",null,{"href":"/fa/contact","className":"FounderShell-module__amgdVa__iconAction","aria-label":"تماس با ما","children":["$","svg",null,{"viewBox":"0 0 24 24","children":["$","path",null,{"d":"M4 5h16v14H4zM4 7l8 6 8-6"}]}]}],["$","$L31",null,{"locale":"fa","className":"FounderShell-module__amgdVa__iconAction"}]]}]
+25:["$","details",null,{"className":"FounderShell-module__amgdVa__mobile","children":[["$","summary",null,{"aria-label":"منو","children":["$","span",null,{"className":"FounderShell-module__amgdVa__menuIcon","children":[["$","i",null,{}],["$","i",null,{}],["$","i",null,{}]]}]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobilePanel","children":[["$","nav",null,{"children":[["$","$L13",null,{"href":"/fa/products","children":"محصولات"}],[["$","$L13","/fa/news",{"href":"/fa/news","children":"اخبار فناوری"}],["$","$L13","/fa/notes",{"href":"/fa/notes","children":"یادداشت‌ها"}],["$","$L13","/fa/thesis",{"href":"/fa/thesis","children":"نگاه من"}],["$","$L13","/fa/resume",{"href":"/fa/resume","children":"مسیر حرفه‌ای"}],["$","$L13","/fa/about",{"href":"/fa/about","children":"درباره"}],["$","$L13","/fa/contact",{"href":"/fa/contact","children":"تماس با ما"}]],["$","$L31",null,{"locale":"fa","variant":"mobile"}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobileProducts","children":[["$","$L13","restyar",{"href":"/fa/products/restyar","children":[["$","strong",null,{"children":"رستیار"}],["$","small",null,{"dir":"ltr","children":"RestYar"}]]}],["$","$L13","primesys",{"href":"/fa/products/primesys","children":[["$","strong",null,{"children":"پرایم‌سیستم"}],["$","small",null,{"dir":"ltr","children":"PrimeSYS"}]]}],["$","$L13","linkresan",{"href":"/fa/products/linkresan","children":[["$","strong",null,{"children":"لینک‌رسان"}],["$","small",null,{"dir":"ltr","children":"LinkResan"}]]}],["$","$L13","farsio",{"href":"/fa/products/farsio","children":[["$","strong",null,{"children":"فارسیو"}],["$","small",null,{"dir":"ltr","children":"Farsio"}]]}],["$","$L13","fahmio",{"href":"/fa/products/fahmio","children":[["$","strong",null,{"children":"فهمیو"}],["$","small",null,{"dir":"ltr","children":"Fahmio"}]]}],["$","$L13","zobdino",{"href":"/fa/products/zobdino","children":[["$","strong",null,{"children":"زبدینو"}],["$","small",null,{"dir":"ltr","children":"Zobdino"}]]}],["$","$L13","idehjo",{"href":"/fa/products/idehjo","children":[["$","strong",null,{"children":"ایده‌جو"}],["$","small",null,{"dir":"ltr","children":"IdehJo"}]]}],["$","$L13","tasvia",{"href":"/fa/products/tasvia","children":[["$","strong",null,{"children":"تسوین"}],["$","small",null,{"dir":"ltr","children":"Tasvin"}]]}],["$","$L13","vayran",{"href":"/fa/products/vayran","children":[["$","strong",null,{"children":"وایران"}],["$","small",null,{"dir":"ltr","children":"Vairan"}]]}],["$","$L13","darmic",{"href":"/fa/products/darmic","children":[["$","strong",null,{"children":"دارمیک"}],["$","small",null,{"dir":"ltr","children":"Darmic"}]]}],["$","$L13","filmtrack",{"href":"/fa/products/filmtrack","children":[["$","strong",null,{"children":"فیلم‌ترک"}],["$","small",null,{"dir":"ltr","children":"FilmTrack"}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobileTheme","children":["$","$L2f",null,{"locale":"fa"}]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobileUtilities","children":["$","$L30",null,{"locale":"fa","ariaLabel":"تغییر زبان","children":"تغییر زبان"}]}]]}]]}]
+32:T2442,{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://amirmotefaker.ir/fa/#person","name":"امیر متفکر","alternateName":"Amir Motefaker","url":"https://amirmotefaker.ir/fa/about","mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/about#profile"},"image":{"@type":"ImageObject","url":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"},"description":"امیر متفکر، کارآفرین و سازنده مجموعه‌ای از محصولات مستقل فناوری در حوزه‌های هوش مصنوعی، فناوری مالی، آموزش، سلامت، گردشگری، رسانه و زیرساخت دیجیتال است.","jobTitle":"کارآفرین و سازنده محصولات فناوری","sameAs":["https://github.com/AmirMotefaker","https://linkedin.com/in/amirmotefaker","https://x.com/AmirMotefaker","https://www.kaggle.com/amirmotefaker","https://www.instagram.com/amirmotefaker.ir","https://t.me/AmirMotefaker","https://wa.me/989127893644","https://ble.ir/amir_motefaker","https://rubika.ir/@AmirMotefaker","https://splus.ir/AmirMotefaker"],"knowsAbout":["کارآفرینی فناوری","هوش مصنوعی","طراحی و توسعه محصول دیجیتال","فناوری مالی","فناوری آموزشی","فناوری سلامت","فناوری گردشگری","رسانه دیجیتال","زیرساخت نرم‌افزار","تجربه کاربری"],"owns":[{"@id":"https://amirmotefaker.ir/fa/products/restyar#product"},{"@id":"https://amirmotefaker.ir/fa/products/primesys#product"},{"@id":"https://amirmotefaker.ir/fa/products/linkresan#product"},{"@id":"https://amirmotefaker.ir/fa/products/farsio#product"},{"@id":"https://amirmotefaker.ir/fa/products/fahmio#product"},{"@id":"https://amirmotefaker.ir/fa/products/zobdino#product"},{"@id":"https://amirmotefaker.ir/fa/products/idehjo#product"},{"@id":"https://amirmotefaker.ir/fa/products/tasvia#product"},{"@id":"https://amirmotefaker.ir/fa/products/vayran#product"},{"@id":"https://amirmotefaker.ir/fa/products/darmic#product"},{"@id":"https://amirmotefaker.ir/fa/products/filmtrack#product"}],"subjectOf":[{"@id":"https://amirmotefaker.ir/fa/products/restyar#product"},{"@id":"https://amirmotefaker.ir/fa/products/primesys#product"},{"@id":"https://amirmotefaker.ir/fa/products/linkresan#product"},{"@id":"https://amirmotefaker.ir/fa/products/farsio#product"},{"@id":"https://amirmotefaker.ir/fa/products/fahmio#product"},{"@id":"https://amirmotefaker.ir/fa/products/zobdino#product"},{"@id":"https://amirmotefaker.ir/fa/products/idehjo#product"},{"@id":"https://amirmotefaker.ir/fa/products/tasvia#product"},{"@id":"https://amirmotefaker.ir/fa/products/vayran#product"},{"@id":"https://amirmotefaker.ir/fa/products/darmic#product"},{"@id":"https://amirmotefaker.ir/fa/products/filmtrack#product"}]},{"@type":"WebSite","@id":"https://amirmotefaker.ir/fa/#website","name":"وب‌سایت رسمی امیر متفکر","alternateName":"Amir Motefaker","url":"https://amirmotefaker.ir/fa","inLanguage":"fa-IR","publisher":{"@id":"https://amirmotefaker.ir/fa/#person"},"about":{"@id":"https://amirmotefaker.ir/fa/#person"},"hasPart":[{"@type":"CollectionPage","name":"پرتفوی محصولات","url":"https://amirmotefaker.ir/fa/products"},{"@type":"ProfilePage","name":"درباره امیر متفکر","url":"https://amirmotefaker.ir/fa/about"},{"@type":"CollectionPage","name":"اخبار فناوری","url":"https://amirmotefaker.ir/fa/news"},{"@type":"CollectionPage","name":"یادداشت‌ها","url":"https://amirmotefaker.ir/fa/notes"}]},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/restyar#product","name":"رستیار","url":"https://amirmotefaker.ir/fa/products/restyar","description":"رستیار نرم‌افزار هوشمند مدیریت کافه و رستوران است که فروش، موجودی، مشتری، شعب و عملیات روزانه را در یک تجربه یکپارچه مدیریت می‌کند.","applicationCategory":"Cloud SaaS","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/primesys#product","name":"پرایم‌سیستم","url":"https://amirmotefaker.ir/fa/products/primesys","description":"پرایم‌سیستم مجموعه‌ای از راهکارهای فناوری برای نرم‌افزار، هوش مصنوعی و بینایی ماشین، سخت‌افزار و زیرساخت‌های شناسایی و عملیات کسب‌وکار است.","applicationCategory":"Technology Company / Solutions","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/linkresan#product","name":"لینک‌رسان","url":"https://amirmotefaker.ir/fa/products/linkresan","description":"لینک‌رسان پلتفرم مدیریت لینک است؛ از کوتاه‌سازی و تحلیل کلیک تا لینک‌در‌بیو، QR، دامنه اختصاصی، تیم و API.","applicationCategory":"Link Management","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/farsio#product","name":"فارسیو","url":"https://amirmotefaker.ir/fa/products/farsio","description":"فارسیو مجموعه ابزارهای هوش مصنوعی فارسی‌محور برای نوشتن، فهم، اصلاح، ترجمه، خلاصه‌سازی و مصرف محتوای فارسی است.","applicationCategory":"Persian AI Platform","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/fahmio#product","name":"فهمیو","url":"https://amirmotefaker.ir/fa/products/fahmio","description":"فهمیو پلتفرم یادگیری تطبیقی با معلم هوشمند است که آموزش، تمرین و مسیر یادگیری را با نیاز هر دانش‌آموز هماهنگ می‌کند.","applicationCategory":"Adaptive Learning System","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/zobdino#product","name":"زبدینو","url":"https://amirmotefaker.ir/fa/products/zobdino","description":"زبدینو پلتفرم هوش کتاب برای تبدیل کتاب و فایل‌های خواندنی به خلاصه فارسی، تجربه شنیداری و مسیر سریع‌تر فهم محتواست.","applicationCategory":"AI Book Intelligence","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/idehjo#product","name":"ایده‌جو","url":"https://amirmotefaker.ir/fa/products/idehjo","description":"ایده‌جو پلتفرم کشف ایده‌های به‌روز استارتاپی دنیاست؛ برای پیدا کردن الگوهای محصول، بازار و فرصت‌های قابل بررسی.","applicationCategory":"Innovation Intelligence","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/tasvia#product","name":"تسوین","url":"https://amirmotefaker.ir/fa/products/tasvia","description":"تسوین پلتفرم دستیار مالی برای شفاف‌ترکردن جریان‌های مالی، تسویه و عملیات مالی کسب‌وکارهاست.","applicationCategory":"Business Settlement Platform","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/vayran#product","name":"وایران","url":"https://amirmotefaker.ir/fa/products/vayran","description":"وایران همراه هوشمند سفر برای کشف مقصد، برنامه‌ریزی سفر و دسترسی بهتر به تجربه‌های واقعی ایران است.","applicationCategory":"AI Tourism Platform","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/darmic#product","name":"دارمیک","url":"https://amirmotefaker.ir/fa/products/darmic","description":"دارمیک هوش سلامت شخصی برای ارائه اطلاعات سلامت ساختاریافته، پاسخ‌های تحلیلی و کمک به درک بهتر موضوعات پزشکی است.","applicationCategory":"Personal Health Intelligence","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/filmtrack#product","name":"فیلم‌ترک","url":"https://amirmotefaker.ir/fa/products/filmtrack","description":"فیلم‌ترک دستیار هوشمند فیلم و سریال برای کشف، دنبال‌کردن و ساخت تجربه شخصی‌تر از تماشای محتواست.","applicationCategory":"Movie & TV Platform","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"}]}26:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$32"}}]
+27:["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]
+33:T69f,M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z28:["$","footer",null,{"className":"FounderShell-module__amgdVa__footer","children":[["$","div",null,{"className":"wrap FounderShell-module__amgdVa__footerTop","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__footerIdentity","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__footerBrandTop","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__footerAvatar","children":["$","$L14",null,{"src":"/assets/profile/amir-motefaker.png","alt":"امیر متفکر","width":52,"height":52}]}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerBrandCopy","children":[["$","strong",null,{"children":"امیر متفکر"}],["$","small",null,{"children":"کارآفرین، علاقه‌مند به فناوری"}]]}]]}],["$","p",null,{"children":"ساخت و توسعه محصولات دیجیتال با تمرکز بر مسئله واقعی، تجربه کاربر و استفاده عملی از فناوری."}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerSocials","aria-label":"همراه من در شبکه‌ها","children":[["$","a","linkedin",{"href":"https://www.linkedin.com/in/amirmotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"لینکدین","aria-label":"لینکدین","children":["$","svg",null,{"role":"img","aria-label":"LinkedIn","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"}]}]}],["$","a","instagram",{"href":"https://www.instagram.com/amirmotefaker.ir","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"اینستاگرام","aria-label":"اینستاگرام","children":["$","svg",null,{"role":"img","aria-label":"Instagram","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"$33"}]}]}],"$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b"]}],"$L3c"]}],"$L3d","$L3e","$L3f"]}],"$L40"]}]
+2b:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","grok",{"children":["$","bdi",null,{"children":["#","Grok"]}]}],["$","span","grok-imagine",{"children":["$","bdi",null,{"children":["#","Grok Imagine"]}]}],["$","span","nsfw",{"children":["$","bdi",null,{"children":["#","NSFW"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+2c:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L13","legacy-12352",{"href":"/fa/news/چین-قوانین-پیشنهادی-برای-تنظیم-هوش-مصن","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-28T08:00:09.000Z","children":"۷ دی ۱۴۰۴"}],["$","h3",null,{"children":"چین قوانین پیشنهادی برای تنظیم هوش مصنوعی با تعامل انسانی صادر کرد"}],["$","p",null,{"children":"مقررات AI را جهانی‌تر می‌کند، ممکن است ۲۰٪ استانداردهای بین‌المللی را تحت تأثیر قرار دهد."}]]}],["$","$L13","legacy-12267",{"href":"/fa/news/پیشبینیهای-هوش-مصنوعی-برای-۲۰۲۶-agentic-ai","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-25T10:54:30.000Z","children":"۴ دی ۱۴۰۴"}],["$","h3",null,{"children":"پیش‌بینی‌های هوش مصنوعی برای ۲۰۲۶: agentic AI غالب می‌شود"}],["$","p",null,{"children":"کسب‌وکارها را تحول می‌بخشد، ممکن است ۳۰٪ بودجه‌های تحقیقاتی را به agentic اختصاص دهد."}]]}],["$","$L13","legacy-12128",{"href":"/fa/news/مردم-اخبار-خود-را-از-ai-میگیرند-و-این-دید","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-20T09:42:57.000Z","children":"۲۹ آذر ۱۴۰۴"}],["$","h3",null,{"children":"مردم اخبار خود را از AI می‌گیرند و این دیدگاه‌هایشان را تغییر می‌دهد"}],["$","p",null,{"children":"رسانه را AI-محور می‌کند، ممکن است ۲۵٪ اعتماد به اخبار سنتی را کم کند و بحث‌های اخلاقی را افزایش دهد."}]]}]]}]]}]
+2d:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L13",null,{"href":"/fa/news/anthropics-claude-به-عنوان-قهرمان-مسابقات-هک-شناخته","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"Anthropic’s Claude به عنوان قهرمان مسابقات هک شناخته شد"}]]}],["$","$L13",null,{"href":"/fa/news/character-ai-اولین-فید-اجتماعی-بومی-هوش-مصنوعی-جه","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"Character.AI اولین فید اجتماعی بومی هوش مصنوعی جهان را راه‌اندازی می‌کند"}]]}]]}]
+2e:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L13",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+34:["$","a","telegram",{"href":"https://t.me/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"تلگرام","aria-label":"تلگرام","children":["$","svg",null,{"role":"img","aria-label":"Telegram","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"}]}]}]
+41:T450,M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z35:["$","a","whatsapp",{"href":"https://wa.me/989127893644","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"واتس‌اپ","aria-label":"واتس‌اپ","children":["$","svg",null,{"role":"img","aria-label":"WhatsApp","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"$41"}]}]}]
+36:["$","a","github",{"href":"https://github.com/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"گیت‌هاب","aria-label":"گیت‌هاب","children":["$","svg",null,{"role":"img","aria-label":"GitHub","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"}]}]}]
+42:T511,M18.825 23.846c-.132.09-.264.09-.396.09-.198 0-.396-.03-.663-.03-.24 0-.462.015-.705.015-.132 0-.24-.075-.396-.255-2.286-3.313-4.981-7.489-6.574-10.244l-.001 7.124c0 .327.007.653.02.982.007.226.029.454.056.687.013.11-.036.177-.134.177l-.031.003s-.867.052-2.013.052c-1.036 0-1.733-.055-1.733-.055l-.03-.003c-.083 0-.137-.068-.129-.17.028-.234.044-.469.057-.705.013-.325.02-.654.02-.98l.001-.622c.001-3.164.003-5.81-.003-9.146 0-.414-.009-.828-.022-1.241a11.14 11.14 0 0 0-.064-.866c-.012-.087.037-.164.127-.164h.031s.959-.056 2.112-.056c1.014 0 1.634.056 1.634.056l.031.003c.083 0 .136.075.129.17a13.717 13.717 0 0 0-.062.817 30.08 30.08 0 0 0-.02 1.163v4.933h.004l6.443-6.524a5.55 5.55 0 0 0 .454-.508.7.7 0 0 1 .561-.279c.216 0 .435.014.651.014.135 0 .334-.023.671-.023.312 0 .615.008.922.008.08 0 .351-.014.528-.014.085 0 .144.052.144.124 0 .068-.029.142-.086.213a17.99 17.99 0 0 1-.768.896c-.44.48-1.031 1.034-1.67 1.681l-4.625 4.661-.011.017 5.654 7.635a.928.928 0 0 1 .164.325.215.215 0 0 1-.072.178zM7.272 3.417l-.887-.866c-.247-.241-.532-.513-.744-.754l-.03-.037c-.194-.227-.16-.39-.059-.529.265-.366.911-.776 1.791-.882a.727.727 0 0 1 .084-.005c.14 0 .27.056.372.167.161.172.47.788.616 1.084a.426.426 0 0 1 .042.177c0 .123-.064.235-.173.293a.597.597 0 0 1-.292.075.447.447 0 0 1-.256-.074z37:["$","a","kaggle",{"href":"https://www.kaggle.com/amirmotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"کگل","aria-label":"کگل","children":["$","svg",null,{"role":"img","aria-label":"Kaggle","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"$42"}]}]}]
+38:["$","a","x",{"href":"https://x.com/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"ایکس","aria-label":"ایکس","children":["$","svg",null,{"role":"img","aria-label":"X","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"}]}]}]
+39:["$","a","bale",{"href":"https://ble.ir/amir_motefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"بله","aria-label":"بله","children":["$","svg",null,{"role":"img","aria-label":"Bale","viewBox":"0 0 24 24","width":17,"height":17,"className":"$undefined","style":"$undefined","children":[["$","rect",null,{"x":"0","y":"0","width":"24","height":"24","rx":"7","fill":"#5FBE80"}],["$","text",null,{"x":"12","y":"16.6","textAnchor":"middle","fontSize":"12.5","fontWeight":"700","fill":"#ffffff","fontFamily":"inherit","children":"ب"}]]}]}]
+3a:["$","a","rubika",{"href":"https://rubika.ir/@AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"روبیکا","aria-label":"روبیکا","children":["$","svg",null,{"role":"img","aria-label":"Rubika","viewBox":"0 0 24 24","width":17,"height":17,"className":"$undefined","style":"$undefined","children":[["$","rect",null,{"x":"0","y":"0","width":"24","height":"24","rx":"7","fill":"#5B54E8"}],["$","text",null,{"x":"12","y":"16.6","textAnchor":"middle","fontSize":"12.5","fontWeight":"700","fill":"#ffffff","fontFamily":"inherit","children":"ر"}]]}]}]
+3b:["$","a","soroush",{"href":"https://splus.ir/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"سروش پلاس","aria-label":"سروش پلاس","children":["$","svg",null,{"role":"img","aria-label":"Soroush Plus","viewBox":"0 0 24 24","width":17,"height":17,"className":"$undefined","style":"$undefined","children":[["$","rect",null,{"x":"0","y":"0","width":"24","height":"24","rx":"7","fill":"#F0823A"}],["$","text",null,{"x":"12","y":"16.6","textAnchor":"middle","fontSize":"12.5","fontWeight":"700","fill":"#ffffff","fontFamily":"inherit","children":"س"}]]}]}]
+3c:["$","div",null,{"className":"FounderShell-module__amgdVa__footerPortfolioBadge","children":[["$","strong",null,{"children":"۱۱"}],["$","span",null,{"children":"محصول مستقل"}]]}]
+3d:["$","nav",null,{"className":"FounderShell-module__amgdVa__footerNavBlock","aria-label":"دسترسی سریع","children":[["$","h3",null,{"children":"دسترسی سریع"}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerNavLinks","children":[[["$","$L13","/fa/news",{"href":"/fa/news","children":["اخبار فناوری",["$","span",null,{"children":"↗"}]]}],["$","$L13","/fa/notes",{"href":"/fa/notes","children":["یادداشت‌ها",["$","span",null,{"children":"↗"}]]}],["$","$L13","/fa/thesis",{"href":"/fa/thesis","children":["نگاه من",["$","span",null,{"children":"↗"}]]}],["$","$L13","/fa/resume",{"href":"/fa/resume","children":["مسیر حرفه‌ای",["$","span",null,{"children":"↗"}]]}],["$","$L13","/fa/about",{"href":"/fa/about","children":["درباره",["$","span",null,{"children":"↗"}]]}],["$","$L13","/fa/contact",{"href":"/fa/contact","children":["تماس با ما",["$","span",null,{"children":"↗"}]]}]],["$","$L13",null,{"href":"/fa","children":["خانه",["$","span",null,{"children":"↗"}]]}]]}]]}]
+3e:["$","div",null,{"className":"FounderShell-module__amgdVa__footerProductsBlock","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__footerProductsHead","children":[["$","h3",null,{"children":"پرتفوی محصولات"}],["$","$L13",null,{"href":"/fa/products","children":["مشاهده همه محصولات",["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerProductGrid","children":[["$","$L13","restyar",{"href":"/fa/products/restyar","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"رستیار"}],["$","small",null,{"dir":"ltr","children":"RestYar"}]]}],["$","$L13","primesys",{"href":"/fa/products/primesys","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"پرایم‌سیستم"}],["$","small",null,{"dir":"ltr","children":"PrimeSYS"}]]}],["$","$L13","linkresan",{"href":"/fa/products/linkresan","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"لینک‌رسان"}],["$","small",null,{"dir":"ltr","children":"LinkResan"}]]}],["$","$L13","farsio",{"href":"/fa/products/farsio","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"فارسیو"}],["$","small",null,{"dir":"ltr","children":"Farsio"}]]}],["$","$L13","fahmio",{"href":"/fa/products/fahmio","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"فهمیو"}],["$","small",null,{"dir":"ltr","children":"Fahmio"}]]}],["$","$L13","zobdino",{"href":"/fa/products/zobdino","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"زبدینو"}],["$","small",null,{"dir":"ltr","children":"Zobdino"}]]}]]}]]}]
+3f:["$","div",null,{"className":"FounderShell-module__amgdVa__footerContact","children":[["$","h3",null,{"children":"ارتباط"}],["$","a",null,{"href":"mailto:info@amirmotefaker.ir","dir":"ltr","children":"info@amirmotefaker.ir"}],["$","a",null,{"href":"tel:+989127893644","dir":"ltr","children":"۰۹۱۲۷۸۹۳۶۴۴"}],["$","span",null,{"children":"قزوین، ایران"}],["$","$L13",null,{"href":"/fa/contact","className":"FounderShell-module__amgdVa__footerContactCta","children":["تماس با ما",["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]]}],["$","$L13",null,{"href":"/fa/status","className":"FounderShell-module__amgdVa__footerStatusLink","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__statusDot","aria-hidden":"true"}],"وضعیت سایت"]}]]}]
+40:["$","div",null,{"className":"wrap FounderShell-module__amgdVa__footerBottom","children":[["$","span",null,{"children":["© ","۱۴۰۵"," ","امیر متفکر، کارآفرین و علاقه‌مند به فناوری",". ","تمام حقوق محفوظ است."]}],["$","nav",null,{"className":"FounderShell-module__amgdVa__footerLegal","aria-label":"صفحات حقوقی","children":[["$","$L13",null,{"href":"/fa/privacy","children":"حریم خصوصی"}],["$","$L13",null,{"href":"/fa/terms","children":"شرایط استفاده"}],["$","$L13",null,{"href":"/fa/cookies","children":"خط‌مشی کوکی‌ها"}],["$","$L13",null,{"href":"/fa/press","children":"برای رسانه‌ها"}],["$","a",null,{"href":"/sitemap.xml","children":"نقشه سایت"}],["$","a",null,{"href":"/feed.xml","children":"خوراک RSS"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__footerDomain","children":"AmirMotefaker.ir"}]]}]
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+e:null
+12:[["$","title","0",{"children":"Grok Imagine، تولیدکننده تصویر و ویدیوی هوش مصنوعی جدید xAI، به شما امکان می‌دهد محتوای NSFW بسازید | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"شرکت xAI، تحت رهبری ایلان ماسک، ابزار جدید Grok Imagine را معرفی کرده است که یک مولد تصویر و ویدیو مبتنی بر هوش مصنوعی است. این ابزار که برای کاربران دارای اشتراک SuperGrok و Premium+ X در اپلیکیشن iOS و اندروید Grok در دسترس قرار گرفته، به دلیل قابلیت تولید محتوای NSFW (Not Safe For Work) یا محتوای صریح نامناسب، توجه "}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/grok-imagine%D8%8C-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1-%D9%88-%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/grok-imagine%D8%8C-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1-%D9%88-%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/grok-imagine%D8%8C-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1-%D9%88-%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/grok-imagine%D8%8C-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1-%D9%88-%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88/"}],["$","meta","16",{"property":"og:title","content":"Grok Imagine، تولیدکننده تصویر و ویدیوی هوش مصنوعی جدید xAI، به شما امکان می‌دهد محتوای NSFW بسازید"}],["$","meta","17",{"property":"og:description","content":"شرکت xAI، تحت رهبری ایلان ماسک، ابزار جدید Grok Imagine را معرفی کرده است که یک مولد تصویر و ویدیو مبتنی بر هوش مصنوعی است. این ابزار که برای کاربران دارای اشتراک SuperGrok و Premium+ X در اپلیکیشن iOS و اندروید Grok در دسترس قرار گرفته، به دلیل قابلیت تولید محتوای NSFW (Not Safe For Work) یا محتوای صریح نامناسب، توجه "}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/grok-imagine%D8%8C-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1-%D9%88-%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],"$L43","$L44","$L45","$L46","$L47","$L48","$L49","$L4a","$L4b","$L4c","$L4d","$L4e","$L4f","$L50","$L51","$L52","$L53","$L54"]
+55:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+43:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+44:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+45:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+46:["$","meta","24",{"property":"og:image:alt","content":"Grok Imagine، تولیدکننده تصویر و ویدیوی هوش مصنوعی جدید xAI، به شما امکان می‌دهد محتوای NSFW بسازید"}]
+47:["$","meta","25",{"property":"og:type","content":"article"}]
+48:["$","meta","26",{"property":"article:published_time","content":"2025-08-05T19:07:36.000Z"}]
+49:["$","meta","27",{"property":"article:modified_time","content":"2025-08-05T19:13:53.000Z"}]
+4a:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+4b:["$","meta","29",{"name":"twitter:title","content":"Grok Imagine، تولیدکننده تصویر و ویدیوی هوش مصنوعی جدید xAI، به شما امکان می‌دهد محتوای NSFW بسازید"}]
+4c:["$","meta","30",{"name":"twitter:description","content":"شرکت xAI، تحت رهبری ایلان ماسک، ابزار جدید Grok Imagine را معرفی کرده است که یک مولد تصویر و ویدیو مبتنی بر هوش مصنوعی است. این ابزار که برای کاربران دارای اشتراک SuperGrok و Premium+ X در اپلیکیشن iOS و اندروید Grok در دسترس قرار گرفته، به دلیل قابلیت تولید محتوای NSFW (Not Safe For Work) یا محتوای صریح نامناسب، توجه "}]
+4d:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+4e:["$","meta","32",{"name":"twitter:image:alt","content":"Grok Imagine، تولیدکننده تصویر و ویدیوی هوش مصنوعی جدید xAI، به شما امکان می‌دهد محتوای NSFW بسازید"}]
+4f:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+50:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+51:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+52:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+53:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+54:["$","$L55","38",{}]

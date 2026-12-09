@@ -1,0 +1,200 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T743,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/مدلهای-هوش-مصنوعی-در-سختترین-مسابق#article","headline":"مدل‌های هوش مصنوعی در سخت‌ترین مسابقه کدنویسی از انسان‌ها پیشی گرفتند","description":"این رویداد که در باکو، آذربایجان برگزار شد، برای اولین بار AI را به عنوان رقیبی جدی در برابر نخبگان انسانی قرار داد و مرزهای استدلال انتزاعی و حل مسئله خلاقانه را جابه‌جا کرد.","inLanguage":"fa-IR","datePublished":"2025-09-21T08:53:59.000Z","dateModified":"2025-09-21T08:55:57.000Z","articleSection":"برنامه نویسی","keywords":"AI, ChatGPT, DeepMind, Gemini, Google, ICPC 2025, IMO 2025, LLM, OpenAI, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/مدلهای-هوش-مصنوعی-در-سختترین-مسابق"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/مدلهای-هوش-مصنوعی-در-سختترین-مسابق#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"برنامه نویسی","item":"https://amirmotefaker.ir/fa/news/مدلهای-هوش-مصنوعی-در-سختترین-مسابق"}]}]}4:T3694,<p>خبر عملکرد برتر مدل‌های هوش مصنوعی<a href="https://venturebeat.com/ai/google-and-openais-coding-wins-at-university-competition-show-enterprise-ai" target="_blank"> OpenAI (GPT-5)</a> و Google DeepMind (Gemini 2.5 Deep Think) در مسابقه جهانی <a href="https://www.technology.org/2025/09/18/googles-ai-outperforms-135-of-139-human-teams-at-worlds-toughest-coding-contest/" target="_blank">ICPC 2025</a>، یکی از معتبرترین رقابت‌های برنامه‌نویسی دانشگاهی، نشان‌دهنده پیشرفت چشمگیر فناوری‌های پایه هوش مصنوعی (LLMs) در حل مسائل پیچیده الگوریتمی است. این رویداد که در باکو، آذربایجان برگزار شد، برای اولین بار AI را به عنوان رقیبی جدی در برابر نخبگان انسانی قرار داد و مرزهای استدلال انتزاعی و حل مسئله خلاقانه را جابه‌جا کرد. در ادامه، بر اساس محتوای مقالات از VentureBeat، Technology.org و TechRepublic، این خبر را با جزئیات تحلیل می‌کنم. تمرکز بر جنبه‌های فنی، مقایسه با انسان‌ها، پیامدهای اقتصادی و فناوری، و مسیر به سمت AGI است.</p>
+<hr>
+<h3>۱. <strong>خلاصه خبر</strong></h3>
+
+<ul>
+<li><strong>رویداد</strong>: مسابقه <a href="https://www.techrepublic.com/article/openai-deepmind-icpc-2025-results/" target="_blank">ICPC World Finals 2025</a> با حضور ۱۳۹ تیم دانشگاهی از بیش از ۱۰۰ کشور، شامل ۱۲ مسئله الگوریتمی پیچیده (از نظریه گراف تا بهینه‌سازی) که باید در ۵ ساعت حل شوند. تیم‌های انسانی سه‌نفره با یک ایستگاه کاری مشترک رقابت می‌کنند و امتیازدهی بر اساس تعداد مسائل حل‌شده و زمان آن‌هاست.</li>
+
+<li><strong>عملکرد AI</strong>:</li>
+
+<li><strong>OpenAI&#8217;s GPT-5</strong>: امتیاز کامل ۱۲/۱۲، با حل ۱۱ مسئله در اولین تلاش و مسئله سخت‌ترین (دوازدهم) در نهمین ارسال. این عملکرد معادل رتبه اول و مدال طلا است و بدون آموزش خاص برای ICPC انجام شد.</li>
+
+<li><strong>Google&#8217;s Gemini 2.5 Deep Think</strong>: حل ۱۰/۱۲ مسئله در ۶۷۷ دقیقه (معادل رتبه دوم و مدال طلا)، با حل ۸ مسئله در ۴۵ دقیقه اول و دو مسئله دیگر در سه ساعت. این مدل نسخه پیشرفته‌ای از Gemini 2.5 استاندارد بود و با ۱۰ دقیقه تأخیر نسبت به انسان‌ها شروع کرد.</li>
+
+<li><strong>نکته برجسته</strong>: هیچ تیمی انسانی ۱۲/۱۲ نگرفت (بهترین ۱۱/۱۲) و Gemini مسئله‌ای (Problem C: بهینه‌سازی توزیع مایع/فلابر در مخازن) را حل کرد که هیچ انسانی نتوانست.</li>
+</ul>
+
+<p>این عملکردها در مسیر رسمی AI ICPC، با قاضی محلی یکسان و فرمت PDF مسائل مشابه انسان‌ها، ارزیابی شد.</p>
+<hr>
+<h3>۲. <strong>جزئیات فنی و حل مسائل</strong></h3>
+
+<p>ICPC نه تنها دانش عمومی، بلکه استدلال عمیق و خلاقیت را می‌طلبد – چیزی که LLMs پیش‌تر در بنچمارک‌های ساده‌تر مانند FrontierMath ضعیف عمل می‌کردند، اما اکنون برتری نشان می‌دهند.</p>
+
+<h4><strong>الف. عملکرد OpenAI (GPT-5)</strong></h4>
+
+<ul>
+<li><strong>رویکرد</strong>: مدل بدون &#8220;هارنس تست‌تایم سفارشی&#8221; (یعنی بدون ابزارهای خاص مسابقه) عمل کرد. ۱۱ مسئله در اولین ارسال درست بود و برای مسئله آخر، مدل آزمایشی استدلال OpenAI پس از ۹ تلاش موفق شد.</li>
+
+<li><strong>نقل قول OpenAI</strong> (از پست X): «ما در مسیر AI ICPC شرکت کردیم، با محدودیت ۵ ساعته، ارسال به قاضی محلی ICPC، و دریافت مسائل در PDF یکسان. بهترین تیم انسانی ۱۱/۱۲ گرفت، اما سیستم ما ۱۲/۱۲ با موفقیت‌های اولیه.»</li>
+
+<li><strong>تحلیل</strong>: این نشان‌دهنده پیشرفت در &#8220;استدلال زنجیره‌ای&#8221; (chain-of-thought) است، جایی که مدل‌ها گام‌به‌گام فکر می‌کنند بدون نیاز به آموزش خاص.</li>
+</ul>
+
+<h4><strong>ب. عملکرد Google (Gemini 2.5 Deep Think)</strong></h4>
+
+<ul>
+<li><strong>زمان‌بندی</strong>: ۸ مسئله در ۴۵ دقیقه، ۱۰ مسئله در ۶۷۷ دقیقه. Google از &#8220;توکن‌های فکری مداوم&#8221; برای تولید استدلال در طول مسابقه استفاده کرد.</li>
+
+<li><strong>حل مسئله برجسته (Problem C)</strong>: مسئله‌ای با پیکربندی‌های بی‌نهایت برای مخازن فلابر (ذخیره و تخلیه). Gemini:</li>
+</ul>
+
+<ol>
+<li>به هر مخزن &#8220;مقدار اولویت&#8221; اختصاص داد.</li>
+
+<li>از الگوریتم برنامه‌ریزی پویا (dynamic programming) برای یافتن بهترین پیکربندی استفاده کرد.</li>
+
+<li>با قضیه minimax، مسئله را به یافتن اولویت‌هایی که جریان را محدودترین می‌کند، تبدیل کرد.</li>
+
+<li>با جستجوی سه‌تایی تو در تو (nested ternary search) در فضای محاسباتی محدب، مقادیر بهینه را در ۳۰ دقیقه یافت.</li>
+</ol>
+
+<ul>
+<li><strong>نقل قول Google</strong> (از بلاگ DeepMind): «Gemini با بینش هوشمندانه، مسئله را حل کرد – هیچ تیمی انسانی نتوانست.»</li>
+
+<li><strong>شفافیت</strong>: راه‌حل‌های Gemini در GitHub (github.com/google-deepmind/gemini_icpc2025) برای بررسی آکادمیک منتشر شده.</li>
+
+<li><strong>تحلیل</strong>: این رویکرد ترکیبی (ترکیب الگوریتم‌های کلاسیک با جستجوی بهینه) نشان‌دهنده &#8220;استدلال انتزاعی عمیق&#8221; است که Gemini را از مدل‌های قبلی متمایز می‌کند.</li>
+</ul>
+
+<h4><strong>جدول مقایسه عملکرد</strong></h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>مدل AI</th>
+<th>امتیاز</th>
+<th>زمان کل</th>
+<th>مسائل حل‌شده در زمان کوتاه</th>
+<th>مسائل منحصربه‌فرد حل‌شده</th>
+<th>رتبه فرضی انسانی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>GPT-5 (OpenAI)</strong></td>
+<td>۱۲/۱۲</td>
+<td>۵ ساعت</td>
+<td>۱۱ در اولین تلاش</td>
+<td>&#8211; (همه مسائل)</td>
+<td>اول (طلا)</td>
+</tr>
+<tr>
+<td><strong>Gemini 2.5 (Google)</strong></td>
+<td>۱۰/۱۲</td>
+<td>۶۷۷ دقیقه</td>
+<td>۸ در ۴۵ دقیقه</td>
+<td>Problem C (هیچ انسانی نه)</td>
+<td>دوم (طلا)</td>
+</tr>
+<tr>
+<td><strong>بهترین انسانی</strong></td>
+<td>۱۱/۱۲</td>
+<td>۵ ساعت</td>
+<td>&#8211;</td>
+<td>&#8211;</td>
+<td>طلا (۴ تیم)</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>۳. <strong>مقایسه با تیم‌های انسانی</strong></h3>
+
+<ul>
+<li><strong>تیم‌های برنده انسانی</strong>: مدال طلا برای دانشگاه‌های St. Petersburg State، University of Tokyo، Beijing Jiaotong و Tsinghua. هاروارد و MIT در سطح نقره. هیچ‌کدام ۱۲/۱۲ نگرفتند.</li>
+
+<li><strong>برتری AI</strong>: AIها بدون همکاری تیمی (برخلاف انسان‌ها) و با محدودیت‌های سخت‌افزاری یکسان، عمل کردند. Gemini با ۱۰ دقیقه تأخیر شروع کرد اما ۱۳۵/۱۳۹ تیم را شکست داد. OpenAI رتبه اول را گرفت.</li>
+
+<li><strong>نقل قول Bill Poucher (مدیر ICPC)</strong>: «ICPC همیشه استانداردهای بالایی برای حل مسئله داشته. ورود Gemini و دستیابی به سطح طلا، لحظه کلیدی برای تعریف ابزارهای AI و استانداردهای آکادمیک نسل بعدی است.» او پیش‌بینی &#8220;رنسانس دیجیتال&#8221; کرد.</li>
+
+<li><strong>تحلیل</strong>: این برتری نه تنها سرعت (AIها سریع‌تر فکر می‌کنند) بلکه خلاقیت (حل مسائل حل‌نشده) را نشان می‌دهد، اما AIها منابع محاسباتی عظیمی (انرژی بالا، بدون افشای دقیق توسط Google) مصرف می‌کنند.</li>
+</ul>
+<hr>
+<h3>۴. <strong>ابعاد فناوری و پیشرفت‌های مرتبط</strong></h3>
+
+<ul>
+<li><strong>ارتباط با IMO 2025</strong>: هر دو شرکت پیش‌تر در المپیاد ریاضی بین‌المللی موفق بودند. Gemini اولین AI با مدال طلا رسمی (۵/۶ مسئله)، و OpenAI با ۳۵/۴۲ امتیاز (تأییدشده توسط مدال‌آوران سابق). این نشان‌دهنده پیشرفت از ریاضیات ساده به الگوریتم‌های پیچیده است.</li>
+
+<li><strong>تست‌های داخلی Google</strong>: Gemini در ICPC ۲۰۲۳ و ۲۰۲۴ هم طلا می‌گرفت، که ثبات مدل را تأیید می‌کند.</li>
+
+<li><strong>تحلیل</strong>: LLMs اکنون &#8220;استدلال چندمرحله‌ای&#8221; را مدیریت می‌کنند، که از بنچمارک‌های عمومی فراتر رفته و به مسائل واقعی (مانند بهینه‌سازی شبکه) می‌پردازد.</li>
+</ul>
+<hr>
+<h3>۵. <strong>ابعاد اقتصادی و کاربردهای سازمانی</strong></h3>
+
+<ul>
+<li><strong>کاربردها</strong>: این قابلیت‌ها برای صنایع مانند مهندسی نیمه‌رساناها و بیوتکنولوژی مفید است – جایی که مسائل بهینه‌سازی پیچیده وجود دارد. ترکیب AI با تیم‌های دانشگاهی می‌تواند همه ۱۲ مسئله ICPC را حل کند. برای سازمان‌ها، AI می‌تواند گردش‌کارهای پیچیده (مانند تحلیل داده‌های بزرگ) را خودکار کند، هرچند هزینه‌های انرژی (۵ ساعت استنتاج) چالش‌برانگیز است.</li>
+
+<li><strong>چالش‌ها</strong>: مدل‌ها هنوز سودآور نیستند، اما حل مسائل حل‌نشده می‌تواند توجیه اقتصادی ایجاد کند.</li>
+
+<li><strong>تحلیل</strong>: این پیروزی‌ها AI را از ابزارهای ساده به شریک‌های حل مسئله در 기업‌ها تبدیل می‌کند، و تقاضا برای زیرساخت‌های ابری (مانند قراردادهای دیتاسنتر در UK) را افزایش می‌دهد.</li>
+</ul>
+<hr>
+<h3>۶. <strong>مسیر به AGI و پیامدهای بلندمدت</strong></h3>
+
+<ul>
+<li><strong>گام به AGI</strong>: این عملکردها &#8220;حرکت آهسته به سمت هوش عمومی مصنوعی&#8221; را نشان می‌دهند، با بستن شکاف استدلال انسانی در رقابت‌های برنامه‌نویسی. Mostafa Rohaninejad (دانشمند OpenAI): «این نقطه اوج است؛ مرز بعدی کشف دانش جدید است.»</li>
+
+<li><strong>پیامدها</strong>:</li>
+
+<li><strong>علمی/مهندسی</strong>: ورود AI به حوزه‌های انسانی، مانند کشف الگوریتم‌های جدید.</li>
+
+<li><strong>اجتماعی</strong>: سؤال‌برانگیز کردن آینده رقابت‌ها – اگر دانشجویان نخبه شکست بخورند، آموزش و مشاغل کدنویسی چگونه تغییر می‌کنند؟</li>
+
+<li><strong>کوتاه‌مدت</strong>: توجه کاربران AI در رسانه‌های اجتماعی و بررسی آکادمیک (مانند GitHub).</li>
+
+<li><strong>بلندمدت</strong>: شتاب نوآوری، اما نگرانی از هزینه‌های زیست‌محیطی و نابرابری دسترسی.</li>
+
+<li><strong>تحلیل</strong>: این رویداد نه تنها پیروزی فنی، بلکه نمادی از گذار AI از &#8220;دانش عمومی&#8221; به &#8220;خلاقیت&#8221; است، که می‌تواند به AGI نزدیک‌تر شود.</li>
+</ul>
+<hr>
+<h3>۷. <strong>نتیجه‌گیری</strong></h3>
+
+<p>عملکرد GPT-5 و Gemini در ICPC 2025 نقطه عطفی است: AI نه تنها انسان‌ها را شکست داد، بلکه مسائل حل‌نشده را حل کرد و استانداردهای جدیدی برای استدلال تعریف نمود. این پیشرفت‌ها، با وجود هزینه‌های بالا، پتانسیل تحول صنایع و آموزش را دارند، اما نیاز به سیاست‌گذاری برای تعادل با نیروی انسانی را برجسته می‌کنند. اگر چین (با تیم‌های برنده مانند Tsinghua) در این حوزه عقب بماند، رقابت جهانی AI تشدید می‌شود. برای جزئیات بیشتر، مقالات اصلی را بررسی کنید – این خبر فراتر از مسابقه، آینده AI را ترسیم می‌کند.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"برنامه نویسی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-21T08:53:59.000Z","children":"۳۰ شهریور ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۶"," ","دقیقه مطالعه"]}],[["$","span","برنامه-نویسی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"برنامه نویسی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"مدل‌های هوش مصنوعی در سخت‌ترین مسابقه کدنویسی از انسان‌ها پیشی گرفتند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این رویداد که در باکو، آذربایجان برگزار شد، برای اولین بار AI را به عنوان رقیبی جدی در برابر نخبگان انسانی قرار داد و مرزهای استدلال انتزاعی و حل مسئله خلاقانه را جابه‌جا کرد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","deepmind",{"children":["$","bdi",null,{"children":["#","DeepMind"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","icpc-2025",{"children":["$","bdi",null,{"children":["#","ICPC 2025"]}]}],["$","span","imo-2025",{"children":["$","bdi",null,{"children":["#","IMO 2025"]}]}],["$","span","llm",{"children":["$","bdi",null,{"children":["#","LLM"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-11826",{"href":"/fa/news/متا-مدل-ai-جدیدی-برای-رقابت-با-chatgpt-و-gemini-برنامه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-11T08:11:49.000Z","children":"۲۰ آذر ۱۴۰۴"}],["$","h3",null,{"children":"متا مدل AI جدیدی برای رقابت با ChatGPT و Gemini برنامه‌ریزی می‌کند"}],["$","p",null,{"children":"مدل‌های باز AI را رقابتی‌تر می‌کند، ممکن است ۲۲٪ توسعه‌دهندگان را از OpenAI دور کند و رقابت با Google را داغ‌تر سازد."}]]}],["$","$L3","legacy-10960",{"href":"/fa/news/عرضه-رسمی-gemini-3-توسط-گوگل","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-22T09:14:04.000Z","children":"۱ آذر ۱۴۰۴"}],["$","h3",null,{"children":"عرضه رسمی Gemini 3 توسط گوگل"}],["$","p",null,{"children":"این یک جهش بزرگ برای گوگل است، چون به جای نگه‌داشتن مدل LLM در اپلیکیشن‌های محدود، آن را به هسته‌ی تجربه‌ی جستجو وارد کرده است. یعنی هوش مصنوعی نقش “هم‌فکر” (thought partner) را در جستجو و کارهای روزمره کاربران بازی می‌کند."}]]}],["$","$L3","legacy-10412",{"href":"/fa/news/رقابت-زیرساختی-ai؛-دادهسِنتَرها-و-ا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-05T08:16:36.000Z","children":"۱۴ آبان ۱۴۰۴"}],["$","h3",null,{"children":"«رقابت زیرساختی AI»؛ داده‌سِنتَرها و انرژی در خط مقدم"}],["$","p",null,{"children":"گزارش می‌گوید که رقابت جهانی برای تسلط در هوش مصنوعی اکنون کمتر در حوزه کد یا مدل است و بیشتر در اختیار کسانی است که زیرساخت فیزیکی شامل داده‌سِنتَرها، تراشه‌ها و انرژی را کنترل می‌کنند. مصرف برق مراکز داده در Амерکا حدود ۴.۴٪ از کل مصرف برق در ۲۰۲۳ بوده و پیش‌بینی می‌شود تا ۲۰۲۸ به ۱۲٪ برسد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/با-ویژگیهای-جدید-هوش-مصنوعی-کروم،-به","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"با ویژگی‌های جدید هوش مصنوعی کروم، به پشت مرورگر بروید"}]]}],["$","$L3",null,{"href":"/fa/news/چین-خرید-تراشههای-هوش-مصنوعی-انویدیا","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"چین خرید تراشه‌های هوش مصنوعی انویدیا توسط شرکت‌های فناوری را ممنوع کرد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"مدل‌های هوش مصنوعی در سخت‌ترین مسابقه کدنویسی از انسان‌ها پیشی گرفتند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این رویداد که در باکو، آذربایجان برگزار شد، برای اولین بار AI را به عنوان رقیبی جدی در برابر نخبگان انسانی قرار داد و مرزهای استدلال انتزاعی و حل مسئله خلاقانه را جابه‌جا کرد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AF%D8%B1-%D8%B3%D8%AE%D8%AA%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D8%B3%D8%A7%D8%A8%D9%82/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AF%D8%B1-%D8%B3%D8%AE%D8%AA%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D8%B3%D8%A7%D8%A8%D9%82/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AF%D8%B1-%D8%B3%D8%AE%D8%AA%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D8%B3%D8%A7%D8%A8%D9%82/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AF%D8%B1-%D8%B3%D8%AE%D8%AA%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D8%B3%D8%A7%D8%A8%D9%82/"}],["$","meta","16",{"property":"og:title","content":"مدل‌های هوش مصنوعی در سخت‌ترین مسابقه کدنویسی از انسان‌ها پیشی گرفتند"}],["$","meta","17",{"property":"og:description","content":"این رویداد که در باکو، آذربایجان برگزار شد، برای اولین بار AI را به عنوان رقیبی جدی در برابر نخبگان انسانی قرار داد و مرزهای استدلال انتزاعی و حل مسئله خلاقانه را جابه‌جا کرد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AF%D8%B1-%D8%B3%D8%AE%D8%AA%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D8%B3%D8%A7%D8%A8%D9%82/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"مدل‌های هوش مصنوعی در سخت‌ترین مسابقه کدنویسی از انسان‌ها پیشی گرفتند"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-09-21T08:53:59.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-09-21T08:55:57.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"مدل‌های هوش مصنوعی در سخت‌ترین مسابقه کدنویسی از انسان‌ها پیشی گرفتند"}]
+20:["$","meta","30",{"name":"twitter:description","content":"این رویداد که در باکو، آذربایجان برگزار شد، برای اولین بار AI را به عنوان رقیبی جدی در برابر نخبگان انسانی قرار داد و مرزهای استدلال انتزاعی و حل مسئله خلاقانه را جابه‌جا کرد."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"مدل‌های هوش مصنوعی در سخت‌ترین مسابقه کدنویسی از انسان‌ها پیشی گرفتند"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

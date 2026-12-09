@@ -1,0 +1,260 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T795,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/openai-در-مسیر-تولید-چیپ-اختصاصی-برای-۲۰۲۶#article","headline":"OpenAI در مسیر تولید چیپ اختصاصی برای ۲۰۲۶","description":"گزارش تازه‌ای از Financial Times حکایت از آن دارد که OpenAI قصد دارد اولین چیپ AI اختصاصی خود را با همکاری Broadcom در سال ۲۰۲۶ عرضه کند. این چیپ صرفاً برای استفاده داخلی طراحی شده است تا از وابستگی به تراشه‌های NVIDIA کاسته شده و تأمین زیرساخت محاسباتی AI پایدارتر شود.","inLanguage":"en-US","datePublished":"2025-09-05T18:49:48.000Z","dateModified":"2025-09-05T18:51:31.000Z","articleSection":"هوش مصنوعی","keywords":"AI, amazon, Broadcom, ChatGPT, Google, GPU, Nvidia, OpenAI, TSMC, هوش مصنوعی","wordCount":1400,"timeRequired":"PT7M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/openai-در-مسیر-تولید-چیپ-اختصاصی-برای-۲۰۲۶"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/openai-در-مسیر-تولید-چیپ-اختصاصی-برای-۲۰۲۶#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/openai-در-مسیر-تولید-چیپ-اختصاصی-برای-۲۰۲۶"}]}]}4:T3ef6,<p>گزارش تازه‌ای از Financial Times حکایت از آن دارد که <a href="https://www.reuters.com/business/openai-launch-its-first-ai-chip-2026-with-broadcom-ft-reports-2025-09-05/" target="_blank"><strong>OpenAI قصد دارد اولین چیپ AI اختصاصی خود را با همکاری Broadcom در سال ۲۰۲۶ عرضه کند</strong>.</a> این چیپ صرفاً برای استفاده داخلی طراحی شده است تا از وابستگی به تراشه‌های NVIDIA کاسته شده و تأمین زیرساخت محاسباتی AI پایدارتر شود.</p>
+
+<ul>
+<li><strong>تحلیل</strong>: این گام در راستای حرکت شرکت‌هایی مانند گوگل و آمازون برای کنترل زنجیره تأمین و کاهش هزینه‌هاست. این اقدام می‌تواند نقطه عطفی در خودکفایی فناورانه شرکت‌های AI باشد.</li>
+</ul>
+
+<p>بر اساس گزارش <strong>Financial Times</strong> در تاریخ ۴ سپتامبر ۲۰۲۵، شرکت <strong>OpenAI</strong>، توسعه‌دهنده <strong>ChatGPT</strong>، در حال همکاری با <strong>Broadcom</strong>، غول نیمه‌هادی آمریکایی، برای طراحی و تولید اولین چیپ هوش مصنوعی (AI) اختصاصی خود است که قرار است در سال ۲۰۲۶ به مرحله تولید انبوه برسد. این چیپ که برای استفاده داخلی طراحی شده، با هدف کاهش وابستگی OpenAI به تراشه‌های <strong>NVIDIA</strong> و تأمین زیرساخت محاسباتی پایدارتر برای سیستم‌های AI این شرکت توسعه می‌یابد. این اقدام بخشی از استراتژی گسترده‌تر OpenAI برای مدیریت هزینه‌ها و تأمین زنجیره تأمین در مواجهه با افزایش تقاضا برای توان محاسباتی AI است.</p>
+
+<p>از دیدگاه تحلیلی، این حرکت OpenAI در راستای تلاش‌های شرکت‌های بزرگ فناوری مانند <strong>گوگل</strong>، <strong>آمازون</strong>، و <strong>متا</strong> برای توسعه چیپ‌های اختصاصی AI قرار دارد، که به دنبال کاهش وابستگی به NVIDIA (که بیش از ۸۰ درصد بازار GPUهای AI را در اختیار دارد) و بهینه‌سازی هزینه‌ها و عملکرد هستند. این تحول می‌تواند نقطه عطفی در خودکفایی فناورانه شرکت‌های AI باشد و رقابت در بازار چیپ‌های AI را تشدید کند. در ادامه، جزئیات فنی، انگیزه‌ها، مزایا، چالش‌ها، تأثیرات اقتصادی و اجتماعی، و چشم‌انداز آینده این پروژه بررسی می‌شود.</p>
+<hr>
+<h3>جزئیات فنی و یافته‌های کلیدی</h3>
+
+<ul>
+<li><strong>مشخصات پروژه چیپ</strong>:
+<ul>
+<li><strong>همکاری با Broadcom</strong>: OpenAI با Broadcom برای طراحی چیپ AI همکاری می‌کند، که از ظرفیت تولید <strong>Taiwan Semiconductor Manufacturing Company (TSMC)</strong> برای ساخت چیپ استفاده خواهد شد.</li>
+
+<li><strong>زمان‌بندی</strong>: طراحی چیپ در حال نهایی شدن است و تولید انبوه برای سال ۲۰۲۶ برنامه‌ریزی شده، اگرچه ممکن است تغییر کند.</li>
+
+<li><strong>کاربرد داخلی</strong>: چیپ برای استفاده داخلی در سیستم‌های AI OpenAI طراحی شده و به مشتریان خارجی عرضه نخواهد شد.</li>
+
+<li><strong>تیم طراحی</strong>: تیمی حدود ۲۰ نفره، شامل مهندسان سابق گوگل که روی <strong>Tensor Processing Units (TPUs)</strong> کار کرده‌اند، مانند Thomas Norrie و Richard Ho، این پروژه را هدایت می‌کنند.</li>
+</ul>
+</li>
+
+<li><strong>زمینه فنی</strong>:
+<ul>
+<li><strong>وابستگی فعلی به NVIDIA</strong>: OpenAI در حال حاضر به شدت به GPUهای NVIDIA وابسته است، که هزینه‌های بالایی دارد و با کمبود عرضه مواجه است.</li>
+
+<li><strong>تنوع‌بخشی به تأمین</strong>: OpenAI علاوه بر چیپ اختصاصی، از چیپ‌های <strong>AMD</strong> (مانند MI300X) در کنار NVIDIA استفاده می‌کند تا تقاضای زیرساختی خود را برآورده کند.</li>
+
+<li><strong>سفارشی‌سازی</strong>: چیپ جدید برای بهینه‌سازی بارهای کاری AI OpenAI طراحی شده، که می‌تواند عملکرد و کارایی را در مقایسه با GPUهای عمومی بهبود دهد.</li>
+</ul>
+</li>
+
+<li><strong>اعلام Broadcom</strong>:
+<ul>
+<li><strong>سفارش بزرگ</strong>: مدیرعامل Broadcom، <strong>Hock Tan</strong>، اعلام کرد که این شرکت بیش از ۱۰ میلیارد دلار سفارش زیرساخت AI از یک مشتری جدید دریافت کرده، که گزارش‌ها این مشتری را OpenAI معرفی می‌کنند.</li>
+
+<li><strong>افزایش درآمد</strong>: Broadcom پیش‌بینی می‌کند درآمد AI آن در سال مالی ۲۰۲۶ به‌طور قابل‌توجهی افزایش یابد، که این پروژه نقش کلیدی در آن دارد.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>انگیزه‌ها و اهداف</h3>
+
+<ul>
+<li><strong>کاهش وابستگی به NVIDIA</strong>:
+<ul>
+<li>NVIDIA بیش از ۸۰ درصد بازار GPUهای AI را در اختیار دارد، اما کمبود عرضه و هزینه‌های بالا (هر GPU می‌تواند تا ۴۰,۰۰۰ دلار هزینه داشته باشد) شرکت‌ها را به سمت توسعه چیپ‌های داخلی سوق داده است.</li>
+
+<li>OpenAI با این چیپ به دنبال کاهش هزینه‌های زیرساختی و افزایش کنترل بر زنجیره تأمین است.</li>
+</ul>
+</li>
+
+<li><strong>بهینه‌سازی عملکرد</strong>:
+<ul>
+<li>چیپ‌های اختصاصی می‌توانند برای بارهای کاری خاص AI (مانند آموزش و استنتاج مدل‌های زبانی بزرگ) بهینه شوند، که عملکرد و کارایی انرژی را بهبود می‌دهد.</li>
+
+<li>این رویکرد مشابه تلاش‌های گوگل (TPU)، آمازون (Trainium/Graviton)، و متا برای چیپ‌های سفارشی است.</li>
+</ul>
+</li>
+
+<li><strong>استقلال استراتژیک</strong>:
+<ul>
+<li>OpenAI با تولید چیپ داخلی، وابستگی به تأمین‌کنندگان خارجی را کاهش می‌دهد، که در شرایط تنش‌های ژئوپلیتیکی (مانند محدودیت‌های صادراتی TSMC به چین) حیاتی است.</li>
+
+<li>این حرکت OpenAI را به‌عنوان یک بازیگر قدرتمند در اکوسیستم AI قرار می‌دهد، که نه تنها نرم‌افزار، بلکه سخت‌افزار را نیز کنترل می‌کند.</li>
+</ul>
+</li>
+
+<li><strong>مدیریت هزینه‌ها</strong>:
+<ul>
+<li>آموزش و اجرای مدل‌های AI مانند ChatGPT نیازمند توان محاسباتی عظیم است، که هزینه‌های آن سرسام‌آور است. چیپ‌های داخلی می‌توانند هزینه‌های عملیاتی را کاهش دهند.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>مزایای کلیدی</h3>
+
+<ul>
+<li><strong>برای OpenAI</strong>:
+<ul>
+<li><strong>کاهش هزینه‌ها</strong>: چیپ‌های اختصاصی هزینه‌های وابستگی به GPUهای NVIDIA را کاهش می‌دهند، که می‌تواند سودآوری را افزایش دهد.</li>
+
+<li><strong>بهینه‌سازی عملکرد</strong>: چیپ‌های سفارشی برای مدل‌های AI OpenAI (مانند GPT) بهینه می‌شوند، که می‌تواند سرعت آموزش و استنتاج را بهبود دهد.</li>
+
+<li><strong>استقلال</strong>: کنترل بر زنجیره تأمین، OpenAI را از نوسانات بازار و محدودیت‌های عرضه محافظت می‌کند.</li>
+</ul>
+</li>
+
+<li><strong>برای صنعت AI</strong>:
+<ul>
+<li><strong>رقابت‌پذیری</strong>: این حرکت رقابت در بازار چیپ‌های AI را افزایش می‌دهد، که می‌تواند قیمت‌ها را کاهش دهد و نوآوری را تسریع کند.</li>
+
+<li><strong>استانداردسازی چیپ‌های سفارشی</strong>: موفقیت OpenAI می‌تواند دیگر شرکت‌های AI را به توسعه چیپ‌های داخلی تشویق کند.</li>
+</ul>
+</li>
+
+<li><strong>برای Broadcom</strong>:
+<ul>
+<li><strong>رشد درآمد</strong>: سفارش ۱۰ میلیارد دلاری از OpenAI و افزایش تقاضا برای چیپ‌های AI، موقعیت Broadcom را در بازار تقویت می‌کند.</li>
+
+<li><strong>رشد سهام</strong>: سهام Broadcom پس از اعلام این همکاری تا ۱۵ درصد افزایش یافت.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>چالش‌ها و ریسک‌ها</h3>
+
+<ul>
+<li><strong>چالش‌های فنی</strong>:
+<ul>
+<li><strong>پیچیدگی طراحی</strong>: طراحی چیپ AI پیچیده و زمان‌بر است، و ممکن است با تأخیر مواجه شود.</li>
+
+<li><strong>رقابت با NVIDIA</strong>: چیپ‌های NVIDIA به دلیل اکوسیستم نرم‌افزاری قوی (مانند CUDA) همچنان برتری دارند، و OpenAI باید نرم‌افزارهای سازگار توسعه دهد.</li>
+
+<li><strong>تولید در TSMC</strong>: وابستگی به TSMC ممکن است با محدودیت‌های ژئوپلیتیکی (مانند تحریم‌های چین) یا ظرفیت تولید محدود مواجه شود.</li>
+</ul>
+</li>
+
+<li><strong>ریسک‌های اقتصادی</strong>:
+<ul>
+<li><strong>هزینه‌های اولیه بالا</strong>: توسعه چیپ AI نیازمند سرمایه‌گذاری عظیم (میلیاردها دلار) است، که می‌تواند فشار مالی بر OpenAI وارد کند.</li>
+
+<li><strong>بازار رقابتی</strong>: شرکت‌هایی مانند گوگل، آمازون، و متا نیز چیپ‌های AI خود را توسعه می‌دهند، که رقابت را تشدید می‌کند.</li>
+</ul>
+</li>
+
+<li><strong>ریسک‌های ژئوپلیتیکی</strong>:
+<ul>
+<li><strong>محدودیت‌های صادراتی</strong>: تنش‌های بین ایالات متحده و چین ممکن است دسترسی به TSMC را محدود کند، که ریسک تولید را افزایش می‌دهد.</li>
+
+<li><strong>امنیت ملی</strong>: همکاری با Broadcom و TSMC باید با قوانین صادراتی ایالات متحده هم‌راستا باشد، که پیچیدگی‌های قانونی را افزایش می‌دهد.</li>
+</ul>
+</li>
+
+<li><strong>اجتماعی</strong>:
+<ul>
+<li><strong>انحصار فناوری</strong>: تمرکز چیپ‌های AI در دست شرکت‌های بزرگ ممکن است دسترسی شرکت‌های کوچک‌تر را محدود کند.</li>
+
+<li><strong>بحث‌های عمومی</strong>: پست‌های X نشان‌دهنده هیجان درباره کاهش وابستگی به NVIDIA است، اما برخی کاربران نگران انحصار OpenAI در فناوری AI هستند.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>تأثیرات اقتصادی و اجتماعی</h3>
+
+<ul>
+<li><strong>اقتصادی</strong>:
+<ul>
+<li><strong>رشد بازار چیپ‌های AI</strong>: بازار چیپ‌های AI تا سال ۲۰۳۰ با CAGR ۳۸٪ به ۲۰۰ میلیارد دلار می‌رسد، و این پروژه می‌تواند سهم Broadcom و OpenAI را افزایش دهد.</li>
+
+<li><strong>کاهش هزینه‌های AI</strong>: چیپ‌های داخلی می‌توانند هزینه‌های آموزش و اجرای مدل‌های AI را کاهش دهند، که به نوآوری در برنامه‌های AI کمک می‌کند.</li>
+
+<li><strong>رشد سهام</strong>: اعلام این پروژه سهام Broadcom را ۱۵ درصد افزایش داد، که نشان‌دهنده اعتماد بازار است.</li>
+</ul>
+</li>
+
+<li><strong>اجتماعی</strong>:
+<ul>
+<li><strong>دسترسی‌پذیری AI</strong>: کاهش هزینه‌ها می‌تواند برنامه‌های AI را برای کاربران عادی مقرون‌به‌صرفه‌تر کند.</li>
+
+<li><strong>بحث‌های عمومی</strong>: پست‌های X نشان‌دهنده حمایت از خودکفایی OpenAI است، اما برخی کاربران درباره تأثیرات انحصاری و ژئوپلیتیکی ابراز نگرانی کرده‌اند.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>چشم‌انداز آینده و پیشنهادها</h3>
+
+<p>تا سال ۲۰۳۰، انتظار می‌رود شرکت‌های بزرگ AI به‌طور فزاینده‌ای به چیپ‌های اختصاصی روی آورند، که می‌تواند سلطه NVIDIA را به چالش بکشد. موفقیت OpenAI در این پروژه می‌تواند الگویی برای دیگر شرکت‌های AI باشد.</p>
+
+<ul>
+<li><strong>برای OpenAI</strong>:
+<ul>
+<li>سرمایه‌گذاری در اکوسیستم نرم‌افزاری برای پشتیبانی از چیپ‌های جدید (مشابه CUDA).</li>
+
+<li>همکاری با TSMC برای اطمینان از ظرفیت تولید پایدار.</li>
+
+<li>شفافیت درباره تأثیرات زیست‌محیطی تولید چیپ.</li>
+</ul>
+</li>
+
+<li><strong>برای صنعت</strong>:
+<ul>
+<li>ترویج استانداردهای باز برای چیپ‌های AI جهت کاهش انحصار NVIDIA.</li>
+
+<li>همکاری بین شرکت‌ها برای توسعه اکوسیستم‌های AI پایدار.</li>
+</ul>
+</li>
+
+<li><strong>برای سیاست‌گذاران</strong>:
+<ul>
+<li>وضع مقررات برای مدیریت تأثیرات ژئوپلیتیکی تولید چیپ.</li>
+
+<li>حمایت از تحقیق و توسعه در چیپ‌های AI برای شرکت‌های کوچک‌تر.</li>
+</ul>
+</li>
+
+<li><strong>برای جامعه</strong>:
+<ul>
+<li>افزایش سواد فناوری برای درک تأثیرات چیپ‌های AI.</li>
+
+<li>نظارت بر تأثیرات زیست‌محیطی تولید نیمه‌هادی‌ها.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>نتیجه‌گیری</h3>
+
+<p>حرکت OpenAI برای تولید چیپ AI اختصاصی با همکاری Broadcom در سال ۲۰۲۶ یک گام استراتژیک برای کاهش وابستگی به NVIDIA، بهینه‌سازی عملکرد، و مدیریت هزینه‌ها است. این پروژه، که بخشی از روند گسترده‌تر شرکت‌های فناوری برای خودکفایی است، می‌تواند رقابت در بازار چیپ‌های AI را تشدید کند و نوآوری را تسریع بخشد. با این حال، چالش‌هایی مانند هزینه‌های اولیه بالا، پیچیدگی‌های فنی، و ریسک‌های ژئوپلیتیکی نیازمند مدیریت دقیق هستند. موفقیت این پروژه می‌تواند OpenAI را به‌عنوان یک بازیگر کلیدی در سخت‌افزار AI تثبیت کند و استاندارد جدیدی برای صنعت AI تعیین کند.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-05T18:49:48.000Z","children":"September 5, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["7"," ","min read"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"OpenAI در مسیر تولید چیپ اختصاصی برای ۲۰۲۶"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"گزارش تازه‌ای از Financial Times حکایت از آن دارد که OpenAI قصد دارد اولین چیپ AI اختصاصی خود را با همکاری Broadcom در سال ۲۰۲۶ عرضه کند. این چیپ صرفاً برای استفاده داخلی طراحی شده است تا از وابستگی به تراشه‌های NVIDIA کاسته شده و تأمین زیرساخت محاسباتی AI پایدارتر شود."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","amazon",{"children":["$","bdi",null,{"children":["#","amazon"]}]}],["$","span","broadcom",{"children":["$","bdi",null,{"children":["#","Broadcom"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-7460",{"href":"/en/news/طبق-گزارشها،-شرکت-openai-نرخ-هدررفت-نقدین","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-07T13:00:53.000Z","children":"September 7, 2025"}],["$","h3",null,{"children":"طبق گزارش‌ها، شرکت OpenAI نرخ هدررفت نقدینگی خود را ۸۰ میلیارد دلار اشتباه محاسبه کرده است."}],["$","p",null,{"children":"این افزایش به دلیل سرمایه‌گذاری عظیم در زیرساخت‌های محاسباتی برای تقویت هوش مصنوعی (AI) پشت ChatGPT است. OpenAI، که یکی از بزرگ‌ترین اجاره‌کنندگان سرورهای ابری جهان است، در سال ۲۰۲۵ بیش از ۸ میلیارد دلار هزینه خواهد کرد (۱.۵ میلیارد دلار بیشتر از پیش‌بینی قبلی) و این رقم تا سال ۲۰۲۸ به ۴۵ میلیارد دلار می‌رسد."}]]}],["$","$L3","legacy-10484",{"href":"/en/news/jensen-huang-دوباره-تأکید-کرد-کسبوکار-هوش-مصنو","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-07T19:05:16.000Z","children":"November 7, 2025"}],["$","h3",null,{"children":"Jensen Huang دوباره تأکید کرد: کسب‌وکار هوش مصنوعی با حباب اینترنت متفاوت است"}],["$","p",null,{"children":"این دیدگاه از سمت یک بازیگر اصلی بازار (NVIDIA) بسیار اهمیت دارد. یعنی: نه صرفاً هیجان فناورانه بلکه تقاضای محاسباتی واقعی در حال تحقق است."}]]}],["$","$L3","legacy-10412",{"href":"/en/news/رقابت-زیرساختی-ai؛-دادهسِنتَرها-و-ا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-05T08:16:36.000Z","children":"November 5, 2025"}],["$","h3",null,{"children":"«رقابت زیرساختی AI»؛ داده‌سِنتَرها و انرژی در خط مقدم"}],["$","p",null,{"children":"گزارش می‌گوید که رقابت جهانی برای تسلط در هوش مصنوعی اکنون کمتر در حوزه کد یا مدل است و بیشتر در اختیار کسانی است که زیرساخت فیزیکی شامل داده‌سِنتَرها، تراشه‌ها و انرژی را کنترل می‌کنند. مصرف برق مراکز داده در Амерکا حدود ۴.۴٪ از کل مصرف برق در ۲۰۲۳ بوده و پیش‌بینی می‌شود تا ۲۰۲۸ به ۱۲٪ برسد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/melania-trump-با-تاکید-بر-اهمیت-هوشمندسازی-نظام-آم","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Melania Trump با تاکید بر اهمیت هوشمندسازی نظام آموزشی، AI را یک «لحظه شگفت‌انگیز» خواند."}]]}],["$","$L3",null,{"href":"/en/news/نگرانی-geoffrey-hinton-درباره-نابرابری-جهانی","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"نگرانی Geoffrey Hinton درباره نابرابری جهانی"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"OpenAI در مسیر تولید چیپ اختصاصی برای ۲۰۲۶ | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"گزارش تازه‌ای از Financial Times حکایت از آن دارد که OpenAI قصد دارد اولین چیپ AI اختصاصی خود را با همکاری Broadcom در سال ۲۰۲۶ عرضه کند. این چیپ صرفاً برای استفاده داخلی طراحی شده است تا از وابستگی به تراشه‌های NVIDIA کاسته شده و تأمین زیرساخت محاسباتی AI پایدارتر شود."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/openai-%D8%AF%D8%B1-%D9%85%D8%B3%DB%8C%D8%B1-%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%DA%86%DB%8C%D9%BE-%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DB%B2%DB%B0%DB%B2%DB%B6/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/openai-%D8%AF%D8%B1-%D9%85%D8%B3%DB%8C%D8%B1-%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%DA%86%DB%8C%D9%BE-%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DB%B2%DB%B0%DB%B2%DB%B6/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/openai-%D8%AF%D8%B1-%D9%85%D8%B3%DB%8C%D8%B1-%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%DA%86%DB%8C%D9%BE-%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DB%B2%DB%B0%DB%B2%DB%B6/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/openai-%D8%AF%D8%B1-%D9%85%D8%B3%DB%8C%D8%B1-%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%DA%86%DB%8C%D9%BE-%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DB%B2%DB%B0%DB%B2%DB%B6/"}],["$","meta","16",{"property":"og:title","content":"OpenAI در مسیر تولید چیپ اختصاصی برای ۲۰۲۶"}],["$","meta","17",{"property":"og:description","content":"گزارش تازه‌ای از Financial Times حکایت از آن دارد که OpenAI قصد دارد اولین چیپ AI اختصاصی خود را با همکاری Broadcom در سال ۲۰۲۶ عرضه کند. این چیپ صرفاً برای استفاده داخلی طراحی شده است تا از وابستگی به تراشه‌های NVIDIA کاسته شده و تأمین زیرساخت محاسباتی AI پایدارتر شود."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/openai-%D8%AF%D8%B1-%D9%85%D8%B3%DB%8C%D8%B1-%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%DA%86%DB%8C%D9%BE-%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DB%B2%DB%B0%DB%B2%DB%B6/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}]
+f:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+15:true
+2f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1c:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1d:["$","meta","24",{"property":"og:image:alt","content":"OpenAI در مسیر تولید چیپ اختصاصی برای ۲۰۲۶"}]
+1e:["$","meta","25",{"property":"og:type","content":"article"}]
+1f:["$","meta","26",{"property":"article:published_time","content":"2025-09-05T18:49:48.000Z"}]
+20:["$","meta","27",{"property":"article:modified_time","content":"2025-09-05T18:51:31.000Z"}]
+21:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","29",{"name":"twitter:title","content":"OpenAI در مسیر تولید چیپ اختصاصی برای ۲۰۲۶"}]
+23:["$","meta","30",{"name":"twitter:description","content":"گزارش تازه‌ای از Financial Times حکایت از آن دارد که OpenAI قصد دارد اولین چیپ AI اختصاصی خود را با همکاری Broadcom در سال ۲۰۲۶ عرضه کند. این چیپ صرفاً برای استفاده داخلی طراحی شده است تا از وابستگی به تراشه‌های NVIDIA کاسته شده و تأمین زیرساخت محاسباتی AI پایدارتر شود."}]
+24:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+25:["$","meta","32",{"name":"twitter:image:alt","content":"OpenAI در مسیر تولید چیپ اختصاصی برای ۲۰۲۶"}]
+26:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+27:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+28:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+29:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2a:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2b:["$","$L2f","38",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

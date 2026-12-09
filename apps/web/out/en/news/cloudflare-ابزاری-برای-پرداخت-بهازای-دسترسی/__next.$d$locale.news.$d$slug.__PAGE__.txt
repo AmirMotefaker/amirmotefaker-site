@@ -1,0 +1,170 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6c4,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/cloudflare-ابزاری-برای-پرداخت-بهازای-دسترسی#article","headline":"Cloudflare ابزاری برای «پرداخت به‌ازای دسترسی ربات‌های AI» ارائه کرد","description":"Cloudflare ابزار جدیدی معرفی کرد که به ناشران وب اجازه می‌دهد تا برای دسترسی سرویس‌های AI به محتوای‌شان دریافت هزینه کنند.","inLanguage":"en-US","datePublished":"2025-07-02T15:59:43.000Z","dateModified":"2025-07-03T13:18:04.000Z","articleSection":"تکنولوژی","keywords":"AI, Cloudflare, Generative AI, LLMs, تکنولوژی, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/cloudflare-ابزاری-برای-پرداخت-بهازای-دسترسی"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/cloudflare-ابزاری-برای-پرداخت-بهازای-دسترسی#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"تکنولوژی","item":"https://amirmotefaker.ir/en/news/cloudflare-ابزاری-برای-پرداخت-بهازای-دسترسی"}]}]}4:T33d1,<h5><strong>Cloudflare ابزاری برای کسب درآمد از دسترسی ربات‌های خزشگر هوش مصنوعی به وب‌سایت‌ها را راه‌اندازی کرد</strong></h5>
+<p>Cloudflare ابزار جدیدی معرفی کرد که به ناشران وب اجازه می‌دهد تا برای دسترسی سرویس‌های AI به محتوای‌شان دریافت هزینه کنند.</p>
+
+<h5><strong>تحلیل:</strong></h5>
+
+<ul>
+<li>این حرکت پاسخی مستقیم به کاهش درآمد ناشی از کاهش بازدید در جست‌‌وجوی سنتی است.</li>
+
+<li>مدلی نوین برای کسب‌وکار اینترنتی ایجاد می‌شود؛ کاربران AI موظف‌اند برای استفاده از محتوا هزینه پرداخت کنند، نه صرفاً کاربران مرورگر!</li>
+</ul>
+
+<p>Cloudflare، شرکت پیشرو در ارائه خدمات امنیت و عملکرد وب، در تاریخ ۱ ژوئیه ۲۰۲۵، از ابزاری جدید رونمایی کرد که به صاحبان وب‌سایت‌ها امکان می‌دهد تا از دسترسی ربات‌های خزشگر (Crawlers) هوش مصنوعی به محتوای خود، کسب درآمد کنند. این اقدام در بحبوحه نگرانی‌های فزاینده درباره استفاده بدون مجوز از داده‌های وب برای آموزش مدل‌های هوش مصنوعی و نیاز به ایجاد یک مدل اقتصادی جدید برای محتواسازان صورت می‌گیرد.</p>
+
+<h5>زمینه و چرایی راه‌اندازی ابزار جدید:</h5>
+
+<p>با ظهور و گسترش سریع مدل‌های هوش مصنوعی مولد (Generative AI)، از جمله مدل‌های زبانی بزرگ (LLMs)، نیاز این مدل‌ها به حجم عظیمی از داده‌های متنی، تصویری و ویدئویی برای آموزش، به یک چالش و فرصت تبدیل شده است. بسیاری از شرکت‌های هوش مصنوعی برای جمع‌آوری این داده‌ها، از ربات‌های خزشگر استفاده می‌کنند که محتوای وب‌سایت‌ها را جمع‌آوری و برای آموزش مدل‌های خود پردازش می‌کنند. این فرآیند اغلب بدون پرداخت هزینه یا کسب رضایت صریح از صاحبان محتوا صورت می‌گیرد.</p>
+
+<h5>در نتیجه، ناشران و محتواسازان آنلاین با دو نگرانی اصلی مواجه هستند:</h5>
+
+<ol>
+<li><strong>استفاده بدون مجوز:</strong> محتوای آن‌ها بدون کسب اجازه و پرداخت حق‌الزحمه برای آموزش هوش مصنوعی مورد استفاده قرار می‌گیرد.</li>
+
+<li><strong>مصرف منابع:</strong> فعالیت خزشگرهای هوش مصنوعی می‌تواند پهنای باند و منابع سرور وب‌سایت‌ها را مصرف کند، بدون آنکه ارزش مستقیمی برای صاحب وب‌سایت ایجاد کند.</li>
+</ol>
+
+<p>Cloudflare با راه‌اندازی این ابزار جدید، قصد دارد راه حلی برای این مشکلات ارائه دهد و به صاحبان وب‌سایت‌ها قدرت کنترل و کسب درآمد از داده‌های خود را بازگرداند.</p>
+
+<h5>نحوه عملکرد ابزار جدید Cloudflare:</h5>
+
+<p>جزئیات فنی دقیق این ابزار هنوز به طور کامل مشخص نیست، اما بر اساس گزارش‌ها، این سیستم به وب‌سایت‌ها اجازه می‌دهد تا:</p>
+
+<ul>
+<li><strong>تشخیص ربات‌های هوش مصنوعی:</strong> با استفاده از فناوری Cloudflare، بتوانند ربات‌های خزشگر هوش مصنوعی را از سایر ترافیک وب متمایز کنند.</li>
+
+<li><strong>کنترل دسترسی:</strong> میزان دسترسی این ربات‌ها به محتوای خود را کنترل کنند.</li>
+
+<li><strong>تعیین قیمت:</strong> برای دسترسی ربات‌های هوش مصنوعی به داده‌ها و محتوای خود، قیمت تعیین کنند. این می‌تواند شامل مدل‌های مختلفی مانند پرداخت به ازای هر خزش (per-crawl), پرداخت به ازای حجم داده (per-data volume) یا حتی مدل‌های اشتراکی باشد.</li>
+
+<li><strong>جلوگیری از استفاده غیرمجاز:</strong> وب‌سایت‌هایی که تمایلی به فروش دسترسی به داده‌های خود ندارند، می‌توانند به طور مؤثر از خزش غیرمجاز توسط ربات‌های هوش مصنوعی جلوگیری کنند.</li>
+</ul>
+
+<h5>تحلیل و پیامدها:</h5>
+
+<p>راه‌اندازی این ابزار توسط Cloudflare دارای چندین پیامد مهم است:</p>
+
+<ol>
+<li><strong>اقتصاد محتوای جدید:</strong> این ابزار می‌تواند به شکل‌گیری یک اقتصاد جدید برای محتواسازان کمک کند، که در آن داده‌ها به عنوان یک دارایی ارزشمند برای آموزش هوش مصنوعی شناخته شده و صاحبان آن‌ها می‌توانند از آن درآمد کسب کنند. این امر به ویژه برای ناشران خبر، وبلاگ‌نویسان و تولیدکنندگان محتوای تخصصی که سرمایه‌گذاری زیادی در تولید محتوا می‌کنند، حائز اهمیت است.</li>
+
+<li><strong>افزایش شفافیت:</strong> این ابزار شفافیت بیشتری را در مورد اینکه کدام ربات‌های هوش مصنوعی به چه داده‌هایی دسترسی دارند، فراهم می‌کند. این امر به صاحبان وب‌سایت‌ها امکان می‌دهد تا تصمیمات آگاهانه‌تری در مورد نحوه استفاده از محتوای خود بگیرند.</li>
+
+<li><strong>چالش برای شرکت‌های هوش مصنوعی:</strong> شرکت‌های هوش مصنوعی که تاکنون به طور رایگان به حجم عظیمی از داده‌های وب دسترسی داشته‌اند، ممکن است با افزایش هزینه‌های جمع‌آوری داده مواجه شوند. این می‌تواند مدل‌های کسب‌وکار آن‌ها را تحت تأثیر قرار داده و آن‌ها را وادار به ایجاد شراکت‌های جدید با ناشران محتوا کند.</li>
+
+<li><strong>نقش Cloudflare در اکوسیستم هوش مصنوعی:</strong> Cloudflare با ارائه این ابزار، موقعیت خود را به عنوان یک بازیگر کلیدی در اکوسیستم هوش مصنوعی تقویت می‌کند. این شرکت با قرار گرفتن در نقطه اتصال میان وب‌سایت‌ها و مصرف‌کنندگان (اعم از انسان‌ها و ربات‌ها)، می‌تواند نقش مهمی در تسهیل جریان داده و ایجاد مدل‌های درآمدی جدید ایفا کند.</li>
+
+<li><strong>محدودیت‌ها و چالش‌ها:</strong> با این حال، موفقیت این ابزار به پذیرش گسترده آن توسط صاحبان وب‌سایت‌ها و همکاری شرکت‌های هوش مصنوعی بستگی دارد. همچنین ممکن است چالش‌هایی در زمینه استانداردسازی قیمت‌گذاری، مقابله با ربات‌های مخرب که هویت خود را پنهان می‌کنند، و تضمین اجرای عادلانه قوانین دسترسی به وجود آید.</li>
+</ol>
+
+<p>در مجموع، اقدام Cloudflare گامی مهم در جهت ایجاد یک اینترنت عادلانه‌تر برای تولیدکنندگان محتوا در عصر هوش مصنوعی است و می‌تواند به بازتعریف روابط میان صاحبان وب‌سایت‌ها و توسعه‌دهندگان هوش مصنوعی کمک کند.</p>
+
+<h4>تحلیل کاربرد ابزار جدید Cloudflare برای ناشران ایرانی</h4>
+<h3>❖ معرفی ابزار:</h3>
+<p>Cloudflare ابزاری معرفی کرده است که <strong>به ناشران وب‌سایت اجازه می‌دهد از ربات‌های هوش مصنوعی که محتوا را اسکرپ می‌کنند، درخواست پرداخت کنند</strong>.</p>
+<hr>
+<h3>❖ سازوکار ابزار:</h3>
+<ol>
+<li>
+<p>ناشران محتوای وب می‌توانند از Cloudflare بخواهند هر رباتی که برای آموزش مدل‌های AI، محتوا را جمع‌آوری می‌کند، <strong>ابتدا شناسایی شود و سپس مجوز بگیرد.</strong></p>
+</li>
+<li>
+<p>این مجوز ممکن است رایگان یا پولی باشد.</p>
+</li>
+<li>
+<p>AI Crawlerهایی مثل ChatGPT، Gemini و Claude مشمول این بررسی هستند.</p>
+</li>
+<li>
+<p>این سیستم مبتنی بر دامنه و سیاست‌های API تنظیم می‌شود.</p>
+<h3>❖ کاربرد برای ناشران ایرانی:</h3>
+
+<table>
+<thead>
+<tr>
+<th>محور</th>
+<th>توضیح</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>۱. فرصت درآمدزایی برای رسانه‌های مستقل و وب‌سایت‌های فارسی</strong></td>
+<td>بسیاری از سایت‌های ایرانی در زمینه ترجمه، فناوری، تحلیل داده، خبری و حتی وبلاگ‌نویسی، به‌طور غیرمستقیم محتوایشان توسط LLMها (مدل‌های زبانی بزرگ) جمع‌آوری می‌شود. اکنون می‌توانند با تعریف API Access، <strong>برای ربات‌ها فاکتور صادر کنند</strong>.</td>
+</tr>
+<tr>
+<td><strong>۲. مقابله با سرقت محتوا (Content Scraping)</strong></td>
+<td>ناشران در ایران از مدت‌ها پیش از سرقت محتوا توسط سایت‌های دیگر و همچنین ابزارهای هوش مصنوعی شکایت داشتند. این ابزار امکان <strong>مسدود کردن دسترسی یا محدود کردن نرخ خواندن صفحات توسط AI Crawlerها</strong> را فراهم می‌کند.</td>
+</tr>
+<tr>
+<td><strong>۳. لزوم تنظیم دقیق در CDN یا سرورهای داخلی</strong></td>
+<td>برای سایت‌های روی سرورهای ایرانی (مانند شتاب‌دهنده‌ها یا هاست‌های داخلی) استفاده مستقیم از ابزار Cloudflare دشوار است؛ باید از <strong>پلن‌های ویژه Enterprise</strong> استفاده کنند یا از API درکنار CDNهای بین‌المللی بهره‌ ببرند.</td>
+</tr>
+<tr>
+<td><strong>۴. مشکلات تحریم</strong></td>
+<td>Cloudflare سابقه‌ی اعمال محدودیت برای کاربران ایرانی داشته؛ لذا برای استفاده کامل باید یا از واسطه استفاده شود یا هویت دامنه و سرور خارجی باشد.</td>
+</tr>
+<tr>
+<td><strong>۵. امکان درآمد ارزی</strong></td>
+<td>در صورت تأیید و اتصال صحیح، این ابزار می‌تواند به ناشران ایرانی (با دامنه بین‌المللی) اجازه دهد <strong>از شرکت‌های بین‌المللی AI که در حال اسکرپ محتوا هستند، پول دریافت کنند</strong>؛ درآمد از طریق پرداخت Stripe یا API Billing انجام می‌شود.</td>
+</tr>
+</tbody>
+</table>
+
+</li>
+</ol>
+<hr>
+<p><strong>لینک‌ها و رفرنس‌ها:</strong></p>
+
+<ul>
+<li><a href="https://www.reuters.com/business/media-telecom/cloudflare-launches-tool-help-website-owners-monetize-ai-bot-crawler-access-2025-07-01/" target="_blank">Reuters: Cloudflare launches tool to help website owners monetize AI bot crawler access</a></li>
+
+<li><a href="https://www.zdnet.com/article/cloudflares-new-free-tool-stops-bots-from-scraping-your-website-content-to-train-ai/" target="_blank">ZDNET: Cloudflare now helps websites charge AI bots to access their content</a></li>
+
+<li><a href="https://economictimes.indiatimes.com/tech/artificial-intelligence/cloudflare-launches-tool-to-help-website-owners-monetise-ai-bot-crawler-access/articleshow/122180909.cms?from=mdr" target="_blank">The Economic Times: Cloudflare launches tool to help website owners monetize AI bot crawler access</a></li>
+
+<li><a href="https://finance.yahoo.com/news/cloudflare-launches-tool-help-website-100519041.html" target="_blank">Business Standard: Cloudflare launches tool to help website owners monetize AI bot crawler access</a></li>
+
+<li><a href="https://blog.cloudflare.com/introducing-pay-per-crawl/" target="_blank">Cloudflare Blog: Monetizing AI Access</a></li>
+</ul>
+<hr>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تکنولوژی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-02T15:59:43.000Z","children":"July 2, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["6"," ","min read"]}],[["$","span","تکنولوژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تکنولوژی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Cloudflare ابزاری برای «پرداخت به‌ازای دسترسی ربات‌های AI» ارائه کرد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"Cloudflare ابزار جدیدی معرفی کرد که به ناشران وب اجازه می‌دهد تا برای دسترسی سرویس‌های AI به محتوای‌شان دریافت هزینه کنند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+28:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+29:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","cloudflare",{"children":["$","bdi",null,{"children":["#","Cloudflare"]}]}],["$","span","generative-ai",{"children":["$","bdi",null,{"children":["#","Generative AI"]}]}],["$","span","llms",{"children":["$","bdi",null,{"children":["#","LLMs"]}]}],["$","span","تکنولوژی",{"children":["$","bdi",null,{"children":["#","تکنولوژی"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-966",{"href":"/en/news/انحصارطلبی-google؛-شکایت-اتحادیه-ناشران-مس","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-07-04T17:26:10.000Z","children":"July 4, 2025"}],["$","h3",null,{"children":"انحصارطلبی Google؛ شکایت اتحادیه ناشران مستقل علیه «AI Overviews»"}],["$","p",null,{"children":"گروهی از ناشران مستقل اتحادیه اروپا با ارائه شکایت ضدگوگل به کمیسیون، مدعی عدم امکان انصراف از نمایش محتوایشان در بخش AI Overviews هستند."}]]}],["$","$L3","legacy-12146",{"href":"/en/news/هوش-مصنوعی-و-علم-ai-slop-و-چالشهای-علمی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-21T09:05:06.000Z","children":"December 21, 2025"}],["$","h3",null,{"children":"هوش مصنوعی و علم: “AI slop” و چالش‌های علمی"}],["$","p",null,{"children":"کیفیت تحقیقات را چالش می‌کند، ممکن است بحث‌های اخلاقی AI را ۳۰٪ افزایش دهد."}]]}],["$","$L3","legacy-12098",{"href":"/en/news/از-خودروهای-اولیه-تا-هوش-مصنوعی-ژنراتی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-19T19:01:09.000Z","children":"December 19, 2025"}],["$","h3",null,{"children":"از خودروهای اولیه تا هوش مصنوعی ژنراتیو، فناوری‌های جدید تقاضا برای مواد تخصصی ایجاد می‌کنند"}],["$","p",null,{"children":"زنجیره تأمین را تحول می‌دهد، ممکن است ۳۰٪ قیمت مواد را افزایش دهد و صنایع معدنی را رشد دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/تاخیر-احتمالی-اجرای-ai-act-اتحادیه-اروپا","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"تاخیر احتمالی اجرای AI Act اتحادیه اروپا"}]]}],["$","$L3",null,{"href":"/en/news/surge-ai-برای-تأمین-مالی-۱-میلیارد-دلار-آماد","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"Surge AI برای تأمین مالی ۱ میلیارد دلاری آماده می‌شود"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Cloudflare ابزاری برای «پرداخت به‌ازای دسترسی ربات‌های AI» ارائه کرد | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"Cloudflare ابزار جدیدی معرفی کرد که به ناشران وب اجازه می‌دهد تا برای دسترسی سرویس‌های AI به محتوای‌شان دریافت هزینه کنند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/cloudflare-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA-%D8%A8%D9%87%D8%A7%D8%B2%D8%A7%DB%8C-%D8%AF%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/cloudflare-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA-%D8%A8%D9%87%D8%A7%D8%B2%D8%A7%DB%8C-%D8%AF%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/cloudflare-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA-%D8%A8%D9%87%D8%A7%D8%B2%D8%A7%DB%8C-%D8%AF%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/cloudflare-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA-%D8%A8%D9%87%D8%A7%D8%B2%D8%A7%DB%8C-%D8%AF%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"Cloudflare ابزاری برای «پرداخت به‌ازای دسترسی ربات‌های AI» ارائه کرد"}],["$","meta","17",{"property":"og:description","content":"Cloudflare ابزار جدیدی معرفی کرد که به ناشران وب اجازه می‌دهد تا برای دسترسی سرویس‌های AI به محتوای‌شان دریافت هزینه کنند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/cloudflare-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA-%D8%A8%D9%87%D8%A7%D8%B2%D8%A7%DB%8C-%D8%AF%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"Cloudflare ابزاری برای «پرداخت به‌ازای دسترسی ربات‌های AI» ارائه کرد"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-07-02T15:59:43.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}]}],"$L27"]}]
+f:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+15:true
+2a:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","27",{"property":"article:modified_time","content":"2025-07-03T13:18:04.000Z"}]
+1c:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1d:["$","meta","29",{"name":"twitter:title","content":"Cloudflare ابزاری برای «پرداخت به‌ازای دسترسی ربات‌های AI» ارائه کرد"}]
+1e:["$","meta","30",{"name":"twitter:description","content":"Cloudflare ابزار جدیدی معرفی کرد که به ناشران وب اجازه می‌دهد تا برای دسترسی سرویس‌های AI به محتوای‌شان دریافت هزینه کنند."}]
+1f:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+20:["$","meta","32",{"name":"twitter:image:alt","content":"Cloudflare ابزاری برای «پرداخت به‌ازای دسترسی ربات‌های AI» ارائه کرد"}]
+21:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+22:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+23:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+24:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+25:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+26:["$","$L2a","38",{}]
+27:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

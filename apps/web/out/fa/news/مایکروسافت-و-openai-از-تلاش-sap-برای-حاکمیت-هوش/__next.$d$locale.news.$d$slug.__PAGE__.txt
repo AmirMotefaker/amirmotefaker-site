@@ -1,0 +1,161 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T803,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/مایکروسافت-و-openai-از-تلاش-sap-برای-حاکمیت-هوش#article","headline":"مایکروسافت و OpenAI از تلاش SAP برای حاکمیت هوش مصنوعی اتحادیه اروپا حمایت می‌کنند","description":"&#8220;OpenAI for Germany&#8221; یک پلتفرم sovereign AI هست که توسط SAP’s Delos Cloud (روی Microsoft Azure) پشتیبانی می‌شه و در ۲۰۲۶ لانچ می‌شه. هدف: آوردن ChatGPT و مدل‌های OpenAI به میلیون‌ها کارمند بخش عمومی آلمان، بدون خروج داده‌ها از مرزها، برای بهبود خدمات (مثل مدیریت رکوردها و تحلیل داده‌های اداری).","inLanguage":"fa-IR","datePublished":"2025-09-29T09:59:13.000Z","dateModified":"2025-09-30T18:50:05.000Z","articleSection":"هوش مصنوعی","keywords":"AI, Germany, Microsoft, OpenAI, SAP, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/مایکروسافت-و-openai-از-تلاش-sap-برای-حاکمیت-هوش"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/مایکروسافت-و-openai-از-تلاش-sap-برای-حاکمیت-هوش#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/مایکروسافت-و-openai-از-تلاش-sap-برای-حاکمیت-هوش"}]}]}4:T2747,<p>خبر partnership SAP، OpenAI و Microsoft در مورد راه‌اندازی <a href="https://openai.com/global-affairs/openai-for-germany/" target="_blank">&#8220;OpenAI for Germany&#8221;</a>، یک قدم بزرگ برای sovereign AI در بخش عمومی آلمان هست. این همکاری، AI رو با تمرکز روی data sovereignty، امنیت و compliance با قوانین EU (مثل GDPR) به دولت‌ها می‌بره، و بخشی از استراتژی بزرگ‌تر برای اروپا. عنوانتون کمی گسترده‌تره (اتحادیه اروپا)، اما خبر عمدتاً روی آلمان تمرکز داره، با پتانسیل گسترش به اروپا. من بر اساس محتوای رسمی OpenAI، مقالات مرتبط (مثل Bloomberg و DCD) و جستجوهای به‌روز (تا ۲۹ سپتامبر ۲۰۲۵) این خبر رو با جزئیات تحلیل می‌کنم. تحلیل رو به بخش‌های مختلف تقسیم کردم. اگر جزئیات بیشتری بخواید، بگید!</p>
+
+<h4>۱. معرفی و هدف اصلی</h4>
+
+<p>&#8220;OpenAI for Germany&#8221; یک پلتفرم sovereign AI هست که توسط SAP’s Delos Cloud (روی Microsoft Azure) پشتیبانی می‌شه و در ۲۰۲۶ لانچ می‌شه. هدف: آوردن ChatGPT و مدل‌های OpenAI به میلیون‌ها کارمند بخش عمومی آلمان، بدون خروج داده‌ها از مرزها، برای بهبود خدمات (مثل مدیریت رکوردها و تحلیل داده‌های اداری).</p>
+
+<ul>
+<li><strong>هدف</strong>: ترکیب expertise SAP در enterprise apps با AI OpenAI، برای &#8220;AI ساخته‌شده در آلمان، برای آلمان&#8221; – مطابق با ارزش‌های اعتماد و ایمنی. Christian Klein (CEO SAP) می‌گه این &#8220;گام عظیم&#8221; برای Business AI هست؛ Sam Altman (CEO OpenAI) به پتانسیل کشف‌های علمی و کسب‌وکارها اشاره می‌کنه؛ Satya Nadella (CEO Microsoft) روی sovereignty و resilience تأکید داره.</li>
+
+<li><strong>زمینه</strong>: حمایت از High-Tech Agenda آلمان (AI تا ۱۰% GDP تا ۲۰۳۰) و &#8220;Made for Germany&#8221; (۶۳۱ میلیارد یورو سرمایه‌گذاری). SAP اخیراً ۲۰ میلیارد یورو برای digital sovereignty سرمایه‌گذاری کرده.</li>
+
+<li><strong>تفاوت با قبل</strong>: برخلاف OpenAI عمومی، این sovereign (داده‌ها در آلمان می‌مونن) و public-sector-focused هست.</li>
+</ul>
+
+<p>از منبع OpenAI: این &#8220;راهی برای به اشتراک گذاشتن فواید AI در سراسر کشور&#8221; هست.</p>
+
+<h4>۲. ویژگی‌های کلیدی</h4>
+
+<p>همکاری روی infrastructure و اپلیکیشن‌های سفارشی تمرکز داره. بیاید جزئیات رو در جدول خلاصه کنیم:</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ویژگی</th>
+<th>توضیح</th>
+<th>مثال از منابع</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sovereignty و امنیت</strong></td>
+<td>داده‌ها در Delos Cloud (آلمان) ذخیره می‌شن؛ compliance با GDPR و قوانین EU؛ بدون خروج داده.</td>
+<td>Azure به عنوان backbone، با استانداردهای privacy و resilience.</td>
+</tr>
+<tr>
+<td><strong>Infrastructure</strong></td>
+<td>گسترش به ۴۰۰۰ GPU برای AI workloads؛ scalable از طریق co-location و partners.</td>
+<td>SAP سرمایه‌گذاری اضافی بر اساس demand؛ هدف: گسترش به صنایع/بازارهای اروپا.</td>
+</tr>
+<tr>
+<td><strong>کاربردها</strong></td>
+<td>ادغام AI agents در workflows؛ اتوماسیون رکوردها، تحلیل داده اداری؛ اپ‌های سفارشی برای دولت/تحقیقات.</td>
+<td>کمک به کارمندان برای &#8220;زمان بیشتر روی مردم، نه کاغذبازی&#8221;.</td>
+</tr>
+<tr>
+<td><strong>زمان‌بندی</strong></td>
+<td>لانچ ۲۰۲۶؛ تمرکز اولیه روی public sector.</td>
+<td>بخشی از ۶۳۱ میلیارد یورو &#8220;Made for Germany&#8221;.</td>
+</tr>
+<tr>
+<td><strong>همکاری‌ها</strong></td>
+<td>SAP (enterprise)، OpenAI (AI tech)، Microsoft (Azure).</td>
+<td>Nadella: &#8220;AI با بالاترین استانداردها&#8221;.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>این ویژگی‌ها OpenAI رو &#8220;local&#8221; می‌کنن.</p>
+
+<h4>۳. مثال‌های عملی و استفاده real-world</h4>
+
+<ul>
+<li><strong>از OpenAI/SAP</strong>: مثالی از ادغام ChatGPT در workflows دولتی برای تحلیل داده‌های اداری یا مدیریت رکوردها – مثلاً، یک کارمند شهرداری می‌تونه AI agent رو برای خلاصه اسناد استفاده کنه، بدون ریسک داده.</li>
+
+<li><strong>از Bloomberg</strong>: SAP Delos Cloud رو برای ذخیره داده‌های حساس (مثل اطلاعات شهروندی) استفاده می‌کنه، و OpenAI مدل‌ها رو customize می‌کنه برای نیازهای محلی.</li>
+
+<li><strong>real-world</strong>: در آلمان، میلیون‌ها کاربر ChatGPT دارن؛ این partnership اون رو به بخش عمومی می‌بره، مثل کمک به تحقیقات (کشف‌های علمی) یا خدمات شهروندی.</li>
+</ul>
+
+<h4>۴. محدودیت‌ها و چالش‌ها</h4>
+
+<ul>
+<li><strong>زمان‌بندی</strong>: لانچ ۲۰۲۶، پس rollout تدریجی؛ نیاز به سرمایه‌گذاری بیشتر برای scale (۴۰۰۰ GPU اولیه ممکنه کافی نباشه).</li>
+
+<li><strong>تمرکز محدود</strong>: اولیه روی public sector آلمان؛ گسترش به اروپا/EU بستگی به demand داره، و ممکنه با قوانین AI Act EU (۲۰۲۴) چالش داشته باشه.</li>
+
+<li><strong>چالش‌های فنی/قانونی</strong>: sovereignty کامل نیاز به GPU محلی داره؛ SAP می‌گه &#8220;subject to demand&#8221;، و ریسک dependency روی Azure.</li>
+
+<li><strong>عمومی</strong>: Bloomberg اشاره می‌کنه که این پاسخی به نگرانی‌های EU از US tech dominance هست، اما critics ممکنه بگن هنوز &#8220;US-controlled&#8221; (OpenAI/Microsoft).</li>
+</ul>
+
+<h4>۵. استراتژی شرکت‌ها و زمینه بزرگ‌تر</h4>
+
+<ul>
+<li><strong>تغییر پارادایم</strong>: SAP به عنوان &#8220;Business AI company&#8221;، sovereignty رو اولویت می‌ده (۲۰ میلیارد یورو سرمایه)؛ OpenAI با local partners (مثل این) به EU نفوذ می‌کنه؛ Microsoft Azure رو برای EU sovereign cloud (با AWS هم) استفاده می‌کنه.</li>
+
+<li><strong>رقابت</strong>: بخشی از push EU برای digital sovereignty (مثل AWS European Sovereign Cloud در Brandenburg تا پایان ۲۰۲۵)؛ رقابت با Google Cloud یا local EU initiatives.</li>
+
+<li><strong>سیاسی/اقتصادی</strong>: حمایت از AI Act EU و High-Tech Agenda؛ MLQ.ai این رو &#8220;cornerstone برای public sector apps&#8221; می‌دونه.</li>
+</ul>
+
+<h4>۶. واکنش‌های عمومی (تا ۲۹ سپتامبر ۲۰۲۵)</h4>
+
+<p>واکنش‌ها عمدتاً مثبت هستن، با تمرکز روی sovereignty و نوآوری، اما برخی نگرانی از dependency روی US giants. از جستجوهای وب و X:</p>
+
+<ul>
+<li><strong>مثبت</strong>: LinkedIn Satya Nadella (۲۵ سپتامبر) partnership رو &#8220;AI capabilities بیشتر برای public sector&#8221; ستایش کرده . در X، @Mylovanov (۲۸ سپتامبر، ۵ لایک) به عنوان بخشی از &#8220;push to embed AI in local infrastructure&#8221; اشاره کرده [post:13]. @btibor91 (۲۸ سپتامبر، ۱۰۲ لایک) recap خبری داده و partnership رو برجسته کرده [post:19]. @krishramani111 (۲۷ سپتامبر، ۱ لایک) &#8220;powerhouse alliance&#8221; نامیده [post:24].</li>
+
+<li><strong>منفی/انتقادی</strong>: @holgermu (۲۸ سپتامبر، ۲ لایک) به &#8220;EU digital sovereignty push&#8221; اشاره کرده، اما Constellation Research می‌گه SAP داره &#8220;fleshes out&#8221; می‌کنه، با نگرانی از scale. در X، @FrHalper (۲۹ سپتامبر) به &#8220;offre d&#8217;IA souveraine&#8221; اشاره کرده، اما بدون انتقاد [post:10].</li>
+
+<li><strong>عمومی</strong>: بیش از ۱۰ مقاله (مثل DCD: &#8220;SAP to expand GPU fleet&#8221; ؛ Techfinitive: &#8220;data sovereign AI&#8221; ) و ۱۵ پست X در ۵ روز، بیشتر خبری (مثل @IdeaUsher [post:11]، @AI_Aravind [post:23]). هیچ backlash بزرگی نیست، اما بحث sovereignty زیاده.</li>
+</ul>
+
+<h4>۷. تأثیرات آینده و نظر من</h4>
+
+<p>این partnership می‌تونه AI رو در EU mainstream کنه، با کمک به ۱۰% GDP آلمان تا ۲۰۳۰ و گسترش به صنایع (مثل healthcare). تصور کنید: ۲۰۲۶ با AI agents در ادارات آلمانی، که خدمات رو سریع‌تر می‌کنه. اما موفقیت به scale GPU و compliance بستگی داره – اگر نشه، EU ممکنه local alternatives بسازه. در کل، قدم مثبتیه برای &#8220;trustworthy AI&#8221;، و برای ایران/خاورمیانه، الگویی برای sovereign cloudها می‌شه.<br><br></p>
+<p><a href="https://primesys.ir/" target="_blank"><strong>پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</strong></a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-29T09:59:13.000Z","children":"۷ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"مایکروسافت و OpenAI از تلاش SAP برای حاکمیت هوش مصنوعی اتحادیه اروپا حمایت می‌کنند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"&#8220;OpenAI for Germany&#8221; یک پلتفرم sovereign AI هست که توسط SAP’s Delos Cloud (روی Microsoft Azure) پشتیبانی می‌شه و در ۲۰۲۶ لانچ می‌شه. هدف: آوردن ChatGPT و مدل‌های OpenAI به میلیون‌ها کارمند بخش عمومی آلمان، بدون خروج داده‌ها از مرزها، برای بهبود خدمات (مثل مدیریت رکوردها و تحلیل داده‌های اداری)."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+30:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+31:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","germany",{"children":["$","bdi",null,{"children":["#","Germany"]}]}],["$","span","microsoft",{"children":["$","bdi",null,{"children":["#","Microsoft"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","sap",{"children":["$","bdi",null,{"children":["#","SAP"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-2787",{"href":"/fa/news/سرمایهگذاری-کلان-oracle-در-ai-و-زیرساخت-ابری","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-07-15T17:22:57.000Z","children":"۲۴ تیر ۱۴۰۴"}],["$","h3",null,{"children":"سرمایه‌گذاری کلان Oracle در AI و زیرساخت ابری در آلمان و هلند"}],["$","p",null,{"children":"Oracle اعلام کرد طی ۵ سال آینده مبلغ ۳ میلیارد دلار برای توسعه زیرساخت‌های ابری و AI در آلمان (۲ میلیارد دلار) و هلند (۱ میلیارد دلار) سرمایه‌گذاری خواهد کرد."}]]}],["$","$L3","legacy-12231",{"href":"/fa/news/گوگل-سال-را-با-عقبماندگی-در-رقابت-هوش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-24T08:00:11.000Z","children":"۳ دی ۱۴۰۴"}],["$","h3",null,{"children":"گوگل سال را با عقب‌ماندگی در رقابت هوش مصنوعی شروع کرد اما در پایان ۲۰۲۵ پیشتاز شد"}],["$","p",null,{"children":"رقابت AI را داغ‌تر می‌کند، ممکن است ۲۵٪ سهم بازار cloud AI را به گوگل منتقل کند."}]]}],["$","$L3","legacy-12116",{"href":"/fa/news/وزارت-انرژی-آمریکا-قراردادهای-همکاری-ai","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-20T09:06:38.000Z","children":"۲۹ آذر ۱۴۰۴"}],["$","h3",null,{"children":"وزارت انرژی آمریکا قراردادهای همکاری AI با شرکت‌های بزرگ فناوری امضا کرد"}],["$","p",null,{"children":"تحقیق AI را دولتی‌تر می‌کند، ممکن است ۲۰٪ بودجه انرژی را به AI اختصاص دهد و نوآوری سبز را افزایش دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/gemini-robotics-1-5-عوامل-هوش-مصنوعی-را-وارد-دنیای-فیزی","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"Gemini Robotics 1.5 عوامل هوش مصنوعی را وارد دنیای فیزیکی می‌کند"}]]}],["$","$L3",null,{"href":"/fa/news/sam-altman-فکر-میکند-هوش-مصنوعی-تا-سال-۲۰۳۰-از","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"Sam Altman فکر می‌کند هوش مصنوعی تا سال ۲۰۳۰ از هوش انسانی پیشی خواهد گرفت."}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"مایکروسافت و OpenAI از تلاش SAP برای حاکمیت هوش مصنوعی اتحادیه اروپا حمایت می‌کنند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"&#8220;OpenAI for Germany&#8221; یک پلتفرم sovereign AI هست که توسط SAP’s Delos Cloud (روی Microsoft Azure) پشتیبانی می‌شه و در ۲۰۲۶ لانچ می‌شه. هدف: آوردن ChatGPT و مدل‌های OpenAI به میلیون‌ها کارمند بخش عمومی آلمان، بدون خروج داده‌ها از مرزها، برای بهبود خدمات (مثل مدیریت رکوردها و تحلیل داده‌های اداری)."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D9%88-openai-%D8%A7%D8%B2-%D8%AA%D9%84%D8%A7%D8%B4-sap-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D8%A7%DA%A9%D9%85%DB%8C%D8%AA-%D9%87%D9%88%D8%B4/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D9%88-openai-%D8%A7%D8%B2-%D8%AA%D9%84%D8%A7%D8%B4-sap-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D8%A7%DA%A9%D9%85%DB%8C%D8%AA-%D9%87%D9%88%D8%B4/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D9%88-openai-%D8%A7%D8%B2-%D8%AA%D9%84%D8%A7%D8%B4-sap-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D8%A7%DA%A9%D9%85%DB%8C%D8%AA-%D9%87%D9%88%D8%B4/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D9%88-openai-%D8%A7%D8%B2-%D8%AA%D9%84%D8%A7%D8%B4-sap-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D8%A7%DA%A9%D9%85%DB%8C%D8%AA-%D9%87%D9%88%D8%B4/"}],["$","meta","16",{"property":"og:title","content":"مایکروسافت و OpenAI از تلاش SAP برای حاکمیت هوش مصنوعی اتحادیه اروپا حمایت می‌کنند"}],["$","meta","17",{"property":"og:description","content":"&#8220;OpenAI for Germany&#8221; یک پلتفرم sovereign AI هست که توسط SAP’s Delos Cloud (روی Microsoft Azure) پشتیبانی می‌شه و در ۲۰۲۶ لانچ می‌شه. هدف: آوردن ChatGPT و مدل‌های OpenAI به میلیون‌ها کارمند بخش عمومی آلمان، بدون خروج داده‌ها از مرزها، برای بهبود خدمات (مثل مدیریت رکوردها و تحلیل داده‌های اداری)."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D9%88-openai-%D8%A7%D8%B2-%D8%AA%D9%84%D8%A7%D8%B4-sap-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D8%A7%DA%A9%D9%85%DB%8C%D8%AA-%D9%87%D9%88%D8%B4/"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}]}],"$L2f"]}]
+f:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+15:true
+32:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}]
+1c:["$","meta","20",{"property":"og:locale","content":"fa_IR"}]
+1d:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1e:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1f:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+20:["$","meta","24",{"property":"og:image:alt","content":"مایکروسافت و OpenAI از تلاش SAP برای حاکمیت هوش مصنوعی اتحادیه اروپا حمایت می‌کنند"}]
+21:["$","meta","25",{"property":"og:type","content":"article"}]
+22:["$","meta","26",{"property":"article:published_time","content":"2025-09-29T09:59:13.000Z"}]
+23:["$","meta","27",{"property":"article:modified_time","content":"2025-09-30T18:50:05.000Z"}]
+24:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+25:["$","meta","29",{"name":"twitter:title","content":"مایکروسافت و OpenAI از تلاش SAP برای حاکمیت هوش مصنوعی اتحادیه اروپا حمایت می‌کنند"}]
+26:["$","meta","30",{"name":"twitter:description","content":"&#8220;OpenAI for Germany&#8221; یک پلتفرم sovereign AI هست که توسط SAP’s Delos Cloud (روی Microsoft Azure) پشتیبانی می‌شه و در ۲۰۲۶ لانچ می‌شه. هدف: آوردن ChatGPT و مدل‌های OpenAI به میلیون‌ها کارمند بخش عمومی آلمان، بدون خروج داده‌ها از مرزها، برای بهبود خدمات (مثل مدیریت رکوردها و تحلیل داده‌های اداری)."}]
+27:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+28:["$","meta","32",{"name":"twitter:image:alt","content":"مایکروسافت و OpenAI از تلاش SAP برای حاکمیت هوش مصنوعی اتحادیه اروپا حمایت می‌کنند"}]
+29:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+2a:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2b:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2c:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2d:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2e:["$","$L32","38",{}]
+2f:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

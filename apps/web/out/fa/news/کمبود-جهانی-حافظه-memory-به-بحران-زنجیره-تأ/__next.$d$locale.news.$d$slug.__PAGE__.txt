@@ -1,0 +1,343 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6aa,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/کمبود-جهانی-حافظه-memory-به-بحران-زنجیره-تأ#article","headline":"کمبود جهانی حافظه (Memory) به بحران زنجیره تأمین تبدیل شده است","description":"این بحران تأمین نشان می‌دهد که سخت‌افزار، نه فقط مدل و نرم‌افزار، اکنون گلوگاه اصلی در موج فعلی AI است.","inLanguage":"fa-IR","datePublished":"2025-12-03T08:18:22.000Z","dateModified":"2025-12-03T08:19:17.000Z","articleSection":"تراشه","keywords":"AI, HBM, Memory, Samsung, Sk Hynix, پرایم سیستم, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/کمبود-جهانی-حافظه-memory-به-بحران-زنجیره-تأ"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/کمبود-جهانی-حافظه-memory-به-بحران-زنجیره-تأ#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تراشه","item":"https://amirmotefaker.ir/fa/news/کمبود-جهانی-حافظه-memory-به-بحران-زنجیره-تأ"}]}]}4:T3cbd,<p>طبق گزارش امروز Reuters، <a href="https://www.reuters.com/world/china/ai-frenzy-is-driving-new-global-supply-chain-crisis-2025-12-03/" target="_blank">موج رشد سریع ساخت مراکز داده و تقاضای سنگین برای هوش مصنوعی باعث بروز کمبود جدی در چیپ‌های حافظه</a> — از DRAM ساده تا حافظه‌های پرسرعت HBM — شده است.</p>
+
+<ul>
+<li>قیمت‌ها در بخش‌هایی بیش از دو برابر شده و تولیدکنندگان بزرگ حافظه (از جمله Samsung Electronics و SK Hynix) توان پاسخگویی به تقاضا را ندارند.</li>
+
+<li>شرکت‌های فناوری و مراکز داده برای تضمین تأمین حافظه مجبورند زودتر سفارش دهند؛ برخی تولیدکنندگان گوشی و رایانه خبر داده‌اند که ممکن است قیمت محصولاتشان تا ۲۰–۳۰٪ بالا برود!</li>
+</ul>
+
+<p><strong>چرا مهم است؟</strong></p>
+
+<ul>
+<li>این بحران تأمین نشان می‌دهد که سخت‌افزار — نه فقط مدل و نرم‌افزار — اکنون گلوگاه اصلی در موج فعلی AI است.</li>
+
+<li>مراکز داده، شرکت‌های AI و تولیدکنندگان سخت‌افزار باید «زنجیره تأمین» را به‌عنوان یکی از استراتژی‌های حیاتی در نظر بگیرند.</li>
+
+<li>برای کشورها و شرکت‌هایی با منابع محدود یا وابسته به واردات: خطر کمبود یا افزایش شدید قیمت وجود دارد — پس تنوع تأمین‌کننده و مدل ذخیره/محاسبه ممکن است ضروری شود.</li>
+</ul>
+
+<p><strong>چالش‌ها / ریسک‌ها:</strong></p>
+
+<ul>
+<li>کمبود HBM می‌تواند توسعه سرورها و مراکز داده AI را کند کند.</li>
+
+<li>فشار قیمتی روی تولیدکنندگان مصرفی (گوشی، لپ‌تاپ) ممکن است باعث کاهش تقاضا یا نارضایتی مصرف‌کننده شود.</li>
+
+<li>احتمال بازار سیاه، دپوی انبار و تأخیر در پروژه‌های زیرساخت وجود دارد.</li>
+</ul>
+
+<p><strong>پیام برای بازیگران منطقه‌ای / شرکت‌ها:</strong><br>اگر قصد دارید بر زیرساخت AI سرمایه‌گذاری کنید، برنامه تأمین سخت‌افزار و ذخیره را زودتر بچینید؛ روی گزینه «تنوع تأمین» تمرکز کنید — نه فقط مدل — و سناریوهای بدبینانه (تأخیر، هزینه بالا) را در محاسبات مالی لحاظ کنید.</p>
+
+<h2>«کمبود جهانی حافظه به بحران زنجیره تأمین تبدیل شده است»</h2>
+
+<p>این خبر فقط یک موضوع سخت‌افزاری نیست؛ بلکه <strong>یک شوک سیستمی</strong> به کل اکوسیستم هوش مصنوعی، مراکز داده، سخت‌افزار مصرفی و حتی ژئوپلیتیک فناوری محسوب می‌شود. در ادامه تحلیل چندبُعدی ارائه می‌شود:</p>
+<hr>
+1) <strong>ریشه بحران: چرا حافظه تبدیل به گلوگاه شد؟</strong>
+
+<h3>🔹 رشد انفجاری مدل‌های AI</h3>
+
+<ul>
+<li>مدل‌های جدید (GPT-5، Qwen، Gemini، Llama نسل 5 و …) به میلیاردها پارامتر و حافظه حجیم برای inference احتیاج دارند.</li>
+
+<li>GPU ها برای اجرا نیازمند HBM (High-Bandwidth Memory) هستند؛ HBM مهم‌ترین قطعه برای سرعت‌دهی به AI است و تولید آن بسیار دشوار است.</li>
+</ul>
+
+<h3>🔹 انفجار ساخت مراکز داده</h3>
+
+<p>در سال ۲۰۲۵:</p>
+
+<ul>
+<li>۴ برابر رشد مراکز داده AI نسبت به ۲۰۲۳</li>
+
+<li>Microsoft، Amazon، Google هر کدام ده‌ها میلیارد دلار برای GPU و حافظه سرمایه‌گذاری کرده‌اند</li>
+
+<li>چین پروژه‌های عظیم GPU و حافظه را به صورت ملی دنبال می‌کند</li>
+</ul>
+
+<p>این حجمِ تقاضا <strong>بیشتر از ظرفیت تولید جهانی</strong> است.</p>
+
+<h3>🔹 پیچیدگی تولید HBM</h3>
+
+<ul>
+<li>تولید HBM به دقت نانومتری، تجهیزات فوق‌پیشرفته لیتوگرافی و برش لایه‌های بسیار ظریف نیاز دارد.</li>
+
+<li>تنها <strong>دو شرکت</strong> جهانی آن را در سطح صنعتی می‌سازند:
+<ul>
+<li>SK Hynix</li>
+
+<li>Samsung<br>Micron نیز وارد شده، اما ظرفیتش محدود است.</li>
+</ul>
+</li>
+</ul>
+
+<p>بنابراین هر شوک کوچک → بحران جهانی.</p>
+<hr>
+2) <strong>ابعاد بحران: چه چیزهایی تحت تأثیر قرار می‌گیرند؟</strong>
+
+<h2>🔹 1) مراکز داده و GPUهای AI</h2>
+
+<p>پلتفرم‌های ابری بدون HBM عملاً فلج می‌شوند.<br>GPUهای نسل جدید (H100، H200، B200، MI300X، L40s) همگی <strong>بدون HBM بی‌استفاده‌اند</strong>.</p>
+
+<p>بنابراین:</p>
+
+<ul>
+<li>تأخیر در نصب GPU</li>
+
+<li>هزینه اجاره سرویس‌های AI بالاتر</li>
+
+<li>کاهش ظرفیت inference</li>
+
+<li>افزایش قیمت API های AI</li>
+</ul>
+
+<h2>🔹 2) بازار گوشی موبایل و لپ‌تاپ</h2>
+
+<p>این بازار قربانی دوم است:</p>
+
+<ul>
+<li>تولیدکنندگان مجبور به رقابت با مراکز داده شده‌اند</li>
+
+<li>قیمت RAM گوشی‌ها و لپ‌تاپ‌ها ممکن است ۲۰–۳۰٪ گران شود</li>
+
+<li>شایعاتی مبنی بر کاهش تولید مدل‌های پرچمدار به گوش می‌رسد</li>
+</ul>
+
+<h2>🔹 3) خودروهای هوشمند، IoT و تجهیزات صنعتی</h2>
+
+<p>خودروسازان (Tesla، BYD، BMW) هشدار داده‌اند:</p>
+
+<ul>
+<li>کمبود حافظه ممکن است عرضه خودروهای خودران را کند کند</li>
+
+<li>هزینه کامپیوترهای خودرو افزایش می‌یابد</li>
+</ul>
+<hr>
+3) <strong>تحلیل ژئوپلیتیکی: جنگ حافظه</strong>
+
+<p>کمبود حافظه فقط اقتصادی نیست؛ موضوعی ژئوپلیتیک هم هست.</p>
+
+<h3>🔹 کره جنوبی = محور حیاتی جهان</h3>
+
+<ul>
+<li>SK Hynix و Samsung در HBM انحصار دارند.</li>
+
+<li>هر تنش سیاسی در شبه‌جزیره کره → شوک جهانی.</li>
+</ul>
+
+<h3>🔹 چین</h3>
+
+<ul>
+<li>تلاش شدید برای خودکفایی</li>
+
+<li>سرمایه‌گذاری میلیاردی در YMTC و CXMT</li>
+
+<li>اما ۳–۵ سال فاصله تکنولوژیک از HBM دارد</li>
+</ul>
+
+<h3>🔹 آمریکا</h3>
+
+<ul>
+<li>با قانون CHIPS تلاش می‌کند ظرفیت داخلی بسازد</li>
+
+<li>اما ساخت کارخانه تولید HBM ۴ تا ۶ سال زمان می‌برد</li>
+</ul>
+
+<h3>🔹 اروپا</h3>
+
+<ul>
+<li>عملاً مصرف‌کننده صرف است و دخالتی در زنجیره ندارد</li>
+</ul>
+
+<p><strong>نتیجه:</strong><br>حافظه تبدیل به «نفت جدید» برای عصر هوش مصنوعی شده است.</p>
+<hr>
+4) <strong>تحلیل اقتصادی: AI گران‌تر می‌شود</strong>
+
+<h3>📌 اثرات روی کسب‌وکارها</h3>
+
+<ul>
+<li>سرویس‌های اشتراکی AI گران‌تر می‌شوند</li>
+
+<li>هزینه اجرای مدل‌ها بالاتر می‌رود</li>
+
+<li>توسعه استارتاپ‌های کوچک کند می‌شود</li>
+
+<li>کمپانی‌ها مجبور به استفاده از مدل‌های کوچک‌تر (Small LLMs) خواهند شد</li>
+</ul>
+
+<h3>📌 اثرات روی مصرف‌کننده نهایی</h3>
+
+<ul>
+<li>گوشی‌ها، لپ‌تاپ‌ها، کنسول‌های بازی و حتی SSDها گران می‌شوند</li>
+
+<li>برخی مدل‌های گوشی با تأخیر وارد بازار خواهند شد</li>
+</ul>
+
+<h3>📌 اثرات روی شرکت‌های سازنده</h3>
+
+<ul>
+<li>سود SK Hynix و Samsung رشد انفجاری خواهد داشت</li>
+
+<li>تولیدکنندگان گوشی و لپ‌تاپ با کاهش حاشیه سود مواجه می‌شوند</li>
+</ul>
+<hr>
+5) <strong>نقاط قوت (Opportunity)</strong>
+
+<ol>
+<li>بازار عظیمی برای سرمایه‌گذاری در تولید حافظه</li>
+
+<li>فرصت برای شرکت‌های چینی برای پر کردن خلأ جهانی</li>
+
+<li>شتاب در توسعه فناوری‌هایی مانند:
+<ul>
+<li>حافظه MRAM</li>
+
+<li>حافظه 3D-NAND پیشرفته</li>
+
+<li>حافظه‌های اپتیکال</li>
+</ul>
+</li>
+
+<li>فرصت برای طراحی مدل‌های سبک‌تر و کارآمدتر (Efficient AI)</li>
+</ol>
+<hr>
+6) <strong>نقاط ضعف و ریسک‌ها</strong>
+
+<ol>
+<li>تک‌منبع بودن تولید HBM</li>
+
+<li>زمان طولانی توسعه کارخانه‌های حافظه</li>
+
+<li>وابستگی شدید AI به یک زنجیره تأمین شکننده</li>
+
+<li>احتمال تقلب و بازار سیاه در فروش حافظه با قیمت بالا</li>
+
+<li>افزایش اختلاف قدرت بین شرکت‌های بزرگ و استارتاپ‌ها</li>
+</ol>
+<hr>
+7) <strong>چالش‌های اصلی</strong>
+
+<ul>
+<li>نبود ظرفیت تولید کافی</li>
+
+<li>رقابت مستقیم مراکز داده و تولیدکنندگان تجهیزات مصرفی</li>
+
+<li>اثر موجی روی قیمت GPUها</li>
+
+<li>تنش‌های تجاری آمریکا–چین</li>
+
+<li>نیاز به سرمایه‌گذاری‌های چندده‌میلیارددلاری</li>
+</ul>
+<hr>
+8) <strong>پیامدهای میان‌مدت (۲–۵ سال آینده)</strong>
+
+<h3>🔹 1) ظهور نسل جدید حافظه‌ها</h3>
+
+<p>HBM4 و HBM4E در سال‌های ۲۰۲۶ و ۲۰۲۷ وارد بازار می‌شوند.<br>شرکت‌هایی که اکنون سرمایه‌گذاری کنند، بازار آینده را خواهند برد.</p>
+
+<h3>🔹 2) تغییر معماری مدل‌های AI</h3>
+
+<p>مدل‌ها باید:</p>
+
+<ul>
+<li>کم‌مصرف‌تر</li>
+
+<li>فشرده‌تر</li>
+
+<li>با latency کمتر<br>طراحی شوند.</li>
+</ul>
+
+<h3>🔹 3) قدرت گرفتن سیاست‌های صنعتی</h3>
+
+<p>کشورها احتمالاً به سمت «استقلال حافظه» حرکت می‌کنند.</p>
+<hr>
+9) <strong>جمع‌بندی نهایی: چرا این خبر یک «هشدار استراتژیک» است؟</strong>
+
+<p><strong>این بحران نشان می‌دهد که انقلاب هوش مصنوعی در گلوگاه سخت‌افزاری گیر کرده است.</strong><br>نه مدل‌ها، نه الگوریتم‌ها — بلکه <strong>حافظه</strong> تعیین‌کننده سرعت آینده AI است.</p>
+
+<p>اگر شرکت‌ها یا کشورها:</p>
+
+<ul>
+<li>استراتژی تأمین سخت‌افزار نداشته باشند</li>
+
+<li>تنوع تأمین‌کننده را جدی نگیرند</li>
+
+<li>سناریوهای کمبود و گرانی را پیش‌بینی نکنند</li>
+</ul>
+
+<p>در موج بعدی AI عقب می‌مانند.</p>
+<hr>
+🎯 توصیه استراتژیک برای شرکت‌های منطقه‌ای (از جمله ایران)
+
+<ul>
+<li><strong>پیش‌سفارش سخت‌افزار</strong> از تأمین‌کنندگان مختلف</li>
+
+<li>حرکت به سمت <strong>مدل‌های فشرده و اختصاصی</strong></li>
+
+<li>سرمایه‌گذاری روی <strong>GPUهای کم‌مصرف و memory-efficient</strong></li>
+
+<li>تحلیل ریسک تأمین و سناریوسازی برای ۱۲–۲۴ ماه آینده</li>
+
+<li>استفاده از <strong>Hybrid Cloud + On-Premise</strong> برای کاهش فشار حافظه</li>
+</ul>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تراشه"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-12-03T08:18:22.000Z","children":"۱۲ آذر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۶"," ","دقیقه مطالعه"]}],[["$","span","تراشه",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تراشه"}],["$","span","زنجیره-تامین",{"className":"NewsExperience-module__WTt2zq__catChip","children":"زنجیره تامین"}],["$","span","سخت-افزار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سخت افزار"}]]]}],["$","h1",null,{"children":"کمبود جهانی حافظه (Memory) به بحران زنجیره تأمین تبدیل شده است"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این بحران تأمین نشان می‌دهد که سخت‌افزار، نه فقط مدل و نرم‌افزار، اکنون گلوگاه اصلی در موج فعلی AI است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+28:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+29:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","hbm",{"children":["$","bdi",null,{"children":["#","HBM"]}]}],["$","span","memory",{"children":["$","bdi",null,{"children":["#","Memory"]}]}],["$","span","samsung",{"children":["$","bdi",null,{"children":["#","Samsung"]}]}],["$","span","sk-hynix",{"children":["$","bdi",null,{"children":["#","Sk Hynix"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-9508",{"href":"/fa/news/سامسونگ-به-بالاترین-سود-فصل-در-سه-سال-اخ","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-13T09:14:28.000Z","children":"۲۱ مهر ۱۴۰۴"}],["$","h3",null,{"children":"سامسونگ به بالاترین سود فصل در سه سال اخیر می‌رسد با پشتیبانی تقاضای AI"}],["$","p",null,{"children":"سامسونگ الکترونیکس پیش‌بینی کرده است که در سه‌ماهه سوم ۲۰۲۵ به بیشترین سود فصلی در سه سال اخیر برسد، که ناشی از افزایش قیمت حافظه (RAM/DRAM) به دلیل تقاضای دیتاسنترها و کاربردهای AI است."}]]}],["$","$L3","legacy-12502",{"href":"/fa/news/کمبود-چیپ-حافظه-به-دلیل-تقاضای-ai-قیمت-سخ","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-01T08:13:05.000Z","children":"۱۱ دی ۱۴۰۴"}],["$","h3",null,{"children":"کمبود چیپ حافظه به دلیل تقاضای AI قیمت سخت‌افزار را بالا برد"}],["$","p",null,{"children":"دستگاه‌های مصرفی گران‌تر می‌شود، ممکن است ۲۰٪ فروش را کم کند."}]]}],["$","$L3","legacy-12429",{"href":"/fa/news/مصرف-چیپ-توسط-هوش-مصنوعی-قیمت-دستگاه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-30T08:00:26.000Z","children":"۹ دی ۱۴۰۴"}],["$","h3",null,{"children":"مصرف چیپ توسط هوش مصنوعی قیمت دستگاه‌ها را افزایش می‌دهد"}],["$","p",null,{"children":"بازار مصرفی را گران‌تر می‌کند، ممکن است ۲۰٪ فروش را کم کند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/سرمایهگذاری-جدید-روی-چیپ-کممصرف-م","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"سرمایه‌گذاری جدید روی «چیپ کم‌مصرف مدیریت برد» برای سرورهای AI"}]]}],["$","$L3",null,{"href":"/fa/news/fda-قابلیتهای-ai-agentic-را-برای-همه-کارکنان-گست","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"FDA قابلیت‌های AI agentic را برای همه کارکنان گسترش داد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"کمبود جهانی حافظه (Memory) به بحران زنجیره تأمین تبدیل شده است | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این بحران تأمین نشان می‌دهد که سخت‌افزار، نه فقط مدل و نرم‌افزار، اکنون گلوگاه اصلی در موج فعلی AI است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%DA%A9%D9%85%D8%A8%D9%88%D8%AF-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%AD%D8%A7%D9%81%D8%B8%D9%87-memory-%D8%A8%D9%87-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87-%D8%AA%D8%A3/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%DA%A9%D9%85%D8%A8%D9%88%D8%AF-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%AD%D8%A7%D9%81%D8%B8%D9%87-memory-%D8%A8%D9%87-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87-%D8%AA%D8%A3/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%DA%A9%D9%85%D8%A8%D9%88%D8%AF-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%AD%D8%A7%D9%81%D8%B8%D9%87-memory-%D8%A8%D9%87-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87-%D8%AA%D8%A3/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%DA%A9%D9%85%D8%A8%D9%88%D8%AF-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%AD%D8%A7%D9%81%D8%B8%D9%87-memory-%D8%A8%D9%87-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87-%D8%AA%D8%A3/"}],["$","meta","16",{"property":"og:title","content":"کمبود جهانی حافظه (Memory) به بحران زنجیره تأمین تبدیل شده است"}],["$","meta","17",{"property":"og:description","content":"این بحران تأمین نشان می‌دهد که سخت‌افزار، نه فقط مدل و نرم‌افزار، اکنون گلوگاه اصلی در موج فعلی AI است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%DA%A9%D9%85%D8%A8%D9%88%D8%AF-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%AD%D8%A7%D9%81%D8%B8%D9%87-memory-%D8%A8%D9%87-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87-%D8%AA%D8%A3/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"کمبود جهانی حافظه (Memory) به بحران زنجیره تأمین تبدیل شده است"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-12-03T08:18:22.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}]}],"$L27"]}]
+f:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+15:true
+2a:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","27",{"property":"article:modified_time","content":"2025-12-03T08:19:17.000Z"}]
+1c:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1d:["$","meta","29",{"name":"twitter:title","content":"کمبود جهانی حافظه (Memory) به بحران زنجیره تأمین تبدیل شده است"}]
+1e:["$","meta","30",{"name":"twitter:description","content":"این بحران تأمین نشان می‌دهد که سخت‌افزار، نه فقط مدل و نرم‌افزار، اکنون گلوگاه اصلی در موج فعلی AI است."}]
+1f:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+20:["$","meta","32",{"name":"twitter:image:alt","content":"کمبود جهانی حافظه (Memory) به بحران زنجیره تأمین تبدیل شده است"}]
+21:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+22:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+23:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+24:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+25:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+26:["$","$L2a","38",{}]
+27:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

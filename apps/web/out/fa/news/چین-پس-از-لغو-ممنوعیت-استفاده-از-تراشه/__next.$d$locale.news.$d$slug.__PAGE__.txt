@@ -1,0 +1,201 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T770,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/چین-پس-از-لغو-ممنوعیت-استفاده-از-تراشه#article","headline":"چین پس از لغو ممنوعیت استفاده از تراشه‌های انویدیا توسط آمریکا، به شرکت‌های خود هشدار داد که از این تراشه‌ها استفاده نکنند.","description":"اگرچه دولت چین استفاده از تراشه‌های H20 را به طور کامل ممنوع نکرد، اما به ویژه در مورد استفاده از این تراشه‌ها برای کارهای دولتی و مرتبط با امنیت ملی هشدار داد.","inLanguage":"fa-IR","datePublished":"2025-08-13T14:18:12.000Z","dateModified":"2025-08-13T14:20:08.000Z","articleSection":"هوش مصنوعی","keywords":"AI, AMD, China, H20, Nvidia, USA, هوش مصنوعی","wordCount":1400,"timeRequired":"PT7M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/چین-پس-از-لغو-ممنوعیت-استفاده-از-تراشه"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/چین-پس-از-لغو-ممنوعیت-استفاده-از-تراشه#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/چین-پس-از-لغو-ممنوعیت-استفاده-از-تراشه"}]}]}4:T3f3c,<p>خبر منتشرشده در تاریخ ۱۲ آگوست ۲۰۲۵ توسط منابع معتبر مانند <a href="https://www.cnbc.com/2025/08/12/china-warns-companies-against-using-nvidia-and-amd-chips-report-says.html" target="_blank"><strong>CNBC</strong></a>، <a href="https://www.reuters.com/world/china/china-cautions-tech-firms-over-nvidia-h20-ai-chip-purchases-sources-say-2025-08-12/" target="_blank"><strong>Reuters</strong></a>، <strong>Bloomberg</strong> و <strong>The Register</strong> نشان می‌دهد که مقامات چینی به شرکت‌های داخلی، به‌ویژه آن‌هایی که در پروژه‌های دولتی یا مرتبط با امنیت ملی فعالیت می‌کنند، هشدار داده‌اند تا از استفاده از تراشه‌های هوش مصنوعی (AI) شرکت‌های آمریکایی <a href="https://time.com/7309264/nvidia-trump-china-chips-deal-h20-blackwell-national-security-concerns/" target="_blank"><strong>Nvidia</strong> </a>(مانند مدل H20) و <a href="https://www.cnn.com/2025/08/11/china/us-china-trade-nvidia-chips-intl-hnk" target="_blank"><strong>AMD</strong> </a>(مانند MI308) خودداری کنند. این هشدار در پاسخ به تصمیم اخیر دولت دونالد ترامپ برای اجازه صادرات محدود این تراشه‌ها به چین، در ازای پرداخت ۱۵ درصد از درآمد فروش به دولت آمریکا، صادر شده است. در ادامه، این خبر به‌صورت جامع و تحلیلی بررسی می‌شود، شامل جزئیات، زمینه‌ها، تأثیرات و پیامدهای آن برای شرکت‌ها، بازارها و روابط فناوری آمریکا و چین.</p>
+<hr>
+<h3><strong>جزئیات کلیدی خبر</strong></h3>
+
+<ol>
+<li><strong>محتوای هشدار</strong>:</li>
+</ol>
+
+<ul>
+<li><strong>هدف هشدار</strong>: مقامات چینی از شرکت‌های فناوری داخلی خواسته‌اند که از خرید و استفاده از تراشه‌های H20 شرکت Nvidia و تراشه‌های مشابه AMD (مانند MI308) به‌ویژه در کاربردهای دولتی و امنیت ملی خودداری کنند. این دستورالعمل‌ها طی چند هفته اخیر از طریق نامه‌ها و اطلاعیه‌های رسمی به شرکت‌های دولتی و خصوصی ارسال شده است.</li>
+
+<li><strong>ادعاهای امنیتی</strong>: رسانه‌های دولتی چین، مانند <strong>Yuyuan Tantian</strong> (وابسته به CCTV)، ادعا کرده‌اند که تراشه‌های H20 ممکن است شامل &#8220;در پشتی&#8221; (backdoor) یا فناوری‌های ردیابی موقعیت باشند که امنیت داده‌ها را به خطر می‌اندازد. همچنین، این تراشه‌ها به دلیل مصرف انرژی بالا به‌عنوان &#8220;غیر دوستدار محیط زیست&#8221; معرفی شده‌اند.</li>
+
+<li><strong>ترویج جایگزین‌های داخلی</strong>: چین شرکت‌ها را تشویق می‌کند تا به جای تراشه‌های آمریکایی، از تراشه‌های داخلی مانند سری <strong>Ascend</strong> شرکت Huawei یا محصولات شرکت‌هایی مانند Cambricon و SMIC استفاده کنند. این بخشی از استراتژی بلندمدت چین برای کاهش وابستگی به فناوری غربی است.</li>
+</ul>
+
+<ol>
+<li><strong>زمینه سیاسی و تجاری</strong>:</li>
+</ol>
+
+<ul>
+<li><strong>تصمیم دولت特朗普</strong>: در ژوئیه ۲۰۲۵، دولت آمریکا (تحت رهبری دونالد ترامپ) ممنوعیت صادرات تراشه‌های H20 Nvidia و MI308 AMD به چین را لغو کرد. این تصمیم مشروط به پرداخت ۱۵ درصد از درآمد فروش این تراشه‌ها به دولت آمریکا بود، که به‌عنوان &#8220;سهم کشور&#8221; یا &#8220;معکوس تعرفه&#8221; توصیف شده است.</li>
+
+<li><strong>اظهارات ترامپ</strong>:特朗普 این تراشه‌ها را &#8220;منسوخ&#8221; خوانده و حتی پیشنهاد کرده که نسخه‌ای ضعیف‌تر از تراشه پیشرفته Blackwell Nvidia (با ۳۰ تا ۵۰ درصد کاهش عملکرد) ممکن است برای صادرات به چین مجاز شود.</li>
+
+<li><strong>پاسخ Nvidia</strong>: Nvidia ادعاهای امنیتی چین را رد کرده و اعلام کرده که تراشه H20 برای کاربردهای نظامی یا زیرساخت‌های دولتی طراحی نشده است. این شرکت تأکید دارد که چین برای عملیات دولتی خود به تراشه‌های داخلی وابسته است، همان‌طور که آمریکا از تراشه‌های چینی استفاده نمی‌کند.</li>
+</ul>
+
+<ol>
+<li><strong>واکنش‌های بازار</strong>:</li>
+</ol>
+
+<ul>
+<li><strong>سهام Nvidia و AMD</strong>: پس از انتشار خبر، سهام Nvidia و AMD نوساناتی را تجربه کرد، اما در نهایت در روز دوشنبه (۱۱ آگوست ۲۰۲۵) افزایش جزئی داشت. این نشان‌دهنده عدم اطمینان سرمایه‌گذاران درباره تأثیر بلندمدت این هشدار است.</li>
+
+<li><strong>شرکت‌های چینی</strong>: سهام شرکت‌های تراشه‌سازی چینی مانند <strong>Cambricon Technologies</strong> و <strong>SMIC</strong> پس از این خبر تا ۲۰ درصد افزایش یافت، که نشان‌دهنده انتظار بازار برای افزایش تقاضای تراشه‌های داخلی است.</li>
+</ul>
+<hr>
+<h3><strong>زمینه‌های خبر</strong></h3>
+
+<ol>
+<li><strong>تنش‌های فناوری آمریکا و چین</strong>:</li>
+</ol>
+
+<ul>
+<li><strong>تحریم‌های قبلی</strong>: از سال ۲۰۲۴، دولت بایدن صادرات تراشه‌های پیشرفته AI به چین را به دلیل نگرانی‌های امنیت ملی ممنوع کرد. این تحریم‌ها باعث شد Nvidia تراشه H20 را به‌عنوان نسخه‌ای ضعیف‌تر برای بازار چین طراحی کند.</li>
+
+<li><strong>استراتژی چین</strong>: چین از سال ۲۰۱۹ برنامه‌ای برای حذف فناوری خارجی از بخش‌های دولتی (مانند کامپیوترها و نرم‌افزارهای خارجی) را دنبال می‌کند. این برنامه با جدول زمانی &#8220;3-5-2&#8221; (۳۰ درصد در ۲۰۲۰، ۵۰ درصد در ۲۰۲۱، ۲۰ درصد در ۲۰۲۲) اجرا شد و حالا به تراشه‌های AI گسترش یافته است.</li>
+
+<li><strong>رقابت جهانی</strong>: ظهور مدل‌های AI چینی مانند <strong>DeepSeek</strong> و تراشه‌های Huawei نشان‌دهنده تلاش چین برای خودکفایی در فناوری است. این مدل‌ها و تراشه‌ها در حال رقابت با محصولات آمریکایی هستند و نگرانی‌هایی را در بازارهای مالی ایجاد کرده‌اند.</li>
+</ul>
+
+<ol>
+<li><strong>اهمیت بازار چین</strong>:</li>
+</ol>
+
+<ul>
+<li>چین یکی از بزرگ‌ترین بازارهای تراشه‌های AI در جهان است، با ارزش پیش‌بینی‌شده ۵۰ میلیارد دلار در دو تا سه سال آینده.</li>
+
+<li>Nvidia و AMD تا ۲۰-۳۰ درصد از درآمد خود را از این بازار کسب می‌کنند. Jensen Huang، مدیرعامل Nvidia، هشدار داده که ممنوعیت کامل فروش به چین می‌تواند &#8220;زیان عظیمی&#8221; برای این شرکت ایجاد کند.</li>
+</ul>
+
+<ol>
+<li><strong>نگرانی‌های امنیتی</strong>:</li>
+</ol>
+
+<ul>
+<li><strong>ادعای backdoor</strong>: رسانه‌های چینی ادعا کرده‌اند که تراشه‌های H20 ممکن است شامل ویژگی‌های ردیابی یا خاموش‌سازی از راه دور باشند، هرچند Nvidia این اتهامات را رد کرده است.</li>
+
+<li><strong>نگرانی‌های آمریکا</strong>: در مقابل، قانون‌گذاران آمریکایی پیشنهاد داده‌اند که تراشه‌های پیشرفته AI باید فناوری ردیابی موقعیت داشته باشند تا از قاچاق به چین جلوگیری شود. این موضوع تناقضی را ایجاد کرده، زیرا چین از همین ویژگی به‌عنوان دلیل ناامنی استفاده می‌کند.</li>
+</ul>
+<hr>
+<h3><strong>تحلیل تأثیرات</strong></h3>
+
+<ol>
+<li><strong>تأثیر بر Nvidia و AMD</strong>:</li>
+</ol>
+
+<ul>
+<li><strong>کاهش فروش</strong>: هشدار چین می‌تواند تقاضای تراشه‌های H20 و MI308 در بخش‌های دولتی و حساس را کاهش دهد. این بخش‌ها بخش قابل‌توجهی از بازار چین را تشکیل می‌دهند، و از دست دادن آن‌ها می‌تواند درآمد Nvidia و AMD را تحت تأثیر قرار دهد.</li>
+
+<li><strong>رقابت با Huawei</strong>: تراشه‌های Ascend Huawei، اگرچه هنوز پنج نسل از فناوری‌های Nvidia عقب‌تر هستند، در حال بهبود هستند. اگر چین محدودیت‌ها را گسترش دهد، Nvidia و AMD ممکن است سهم بازار خود را به رقبای داخلی از دست بدهند.</li>
+
+<li><strong>نوسانات سهام</strong>: افزایش جزئی سهام این شرکت‌ها در روز انتشار خبر نشان‌دهنده خوش‌بینی محتاطانه بازار است، اما تحلیل‌گران معتقدند که در بلندمدت، این محدودیت‌ها می‌تواند به کاهش درآمد منجر شود.</li>
+</ul>
+
+<ol>
+<li><strong>تأثیر بر شرکت‌های چینی</strong>:</li>
+</ol>
+
+<ul>
+<li><strong>رشد تقاضای داخلی</strong>: افزایش ۲۰ درصدی سهام Cambricon و SMIC نشان‌دهنده انتظار بازار برای افزایش تقاضای تراشه‌های داخلی است. Huawei، با وجود چالش‌های تولید انبوه، از این سیاست سود می‌برد.</li>
+
+<li><strong>چالش‌های فنی</strong>: صنعت نیمه‌هادی چین هنوز با خودکفایی ۱۶ درصدی (تا سال ۲۰۲۰) و وابستگی به ۳۵۰ میلیارد دلار واردات سالانه مواجه است. این محدودیت‌ها ممکن است در کوتاه‌مدت به مشکلات عرضه منجر شود، زیرا تراشه‌های داخلی نمی‌توانند به‌طور کامل جایگزین Nvidia شوند.</li>
+</ul>
+
+<ol>
+<li><strong>تأثیر بر روابط آمریکا و چین</strong>:</li>
+</ol>
+
+<ul>
+<li><strong>جنگ سرد فناوری</strong>: این هشدار بخشی از &#8220;جنگ سرد فناوری&#8221; است که در آن هر دو کشور تلاش می‌کنند برتری خود را در AI حفظ کنند. توافق ۱۵ درصدی ترامپ یک رویکرد تجارت‌گرایانه است، اما چین با این هشدار نشان داده که به دنبال کاهش وابستگی به آمریکا است.</li>
+
+<li><strong>پیامدهای سیاسی</strong>: منتقدان در آمریکا، مانند کارشناسان امنیت ملی، معتقدند که اجازه صادرات حتی تراشه‌های ضعیف‌تر می‌تواند به پیشرفت نظامی چین کمک کند. در مقابل، چین ادعا می‌کند که این تراشه‌ها ناامن هستند و بخشی از مذاکرات برای کاهش تحریم‌ها (مانند تراشه‌های HBM) است.</li>
+</ul>
+
+<ol>
+<li><strong>تأثیر بر بازار جهانی</strong>:</li>
+</ol>
+
+<ul>
+<li><strong>دو قطبی شدن بازار</strong>: این تنش‌ها می‌تواند بازار AI را به دو بخش آمریکایی و چینی تقسیم کند، که زنجیره تأمین جهانی را مختل می‌کند.</li>
+
+<li><strong>سرمایه‌گذاری در AI</strong>: پیش‌بینی Goldman Sachs مبنی بر سرمایه‌گذاری ۲۰۰ میلیارد دلاری در AI تا پایان ۲۰۲۵ ممکن است تحت تأثیر این محدودیت‌ها قرار گیرد، زیرا هزینه‌های توسعه و تولید افزایش می‌یابد.</li>
+
+<li><strong>نوسانات مالی</strong>: گزارش Goldman Sachs نشان می‌دهد که صندوق‌های پوشش ریسک اخیراً از سهام فناوری AI عقب‌نشینی کرده‌اند، و این خبر می‌تواند این روند را تشدید کند.</li>
+</ul>
+<hr>
+<h3><strong>پیامدهای بلندمدت</strong></h3>
+
+<ol>
+<li><strong>برای Nvidia و AMD</strong>:</li>
+</ol>
+
+<ul>
+<li>این شرکت‌ها باید بازارهای جایگزین (مانند هند، اروپا یا خاورمیانه) را توسعه دهند تا زیان‌های احتمالی در چین را جبران کنند.</li>
+
+<li>Nvidia ممکن است روی تراشه‌های جدید با ویژگی‌های امنیتی بهبودیافته تمرکز کند تا اعتماد بازار را حفظ کند.</li>
+</ul>
+
+<ol>
+<li><strong>برای چین</strong>:</li>
+</ol>
+
+<ul>
+<li>این سیاست می‌تواند خودکفایی فناوری چین را تسریع کند، اما در کوتاه‌مدت، محدودیت‌های عرضه ممکن است توسعه AI را کند کند.</li>
+
+<li>موفقیت Huawei و سایر شرکت‌های داخلی به توانایی آن‌ها در افزایش ظرفیت تولید بستگی دارد.</li>
+</ul>
+
+<ol>
+<li><strong>برای روابط جهانی</strong>:</li>
+</ol>
+
+<ul>
+<li>این تنش‌ها می‌تواند به تحریم‌های متقابل بیشتری منجر شود، مانند محدودیت‌های جدید آمریکا بر تراشه‌های پیشرفته‌تر یا پاسخ چین با ممنوعیت‌های گسترده‌تر.</li>
+
+<li>بازارهای جهانی ممکن است شاهد افزایش قیمت‌ها و کاهش دسترسی به فناوری‌های پیشرفته شوند.</li>
+</ul>
+<hr>
+<h3><strong>جمع‌بندی</strong></h3>
+
+<p>هشدار چین به شرکت‌ها درباره استفاده از تراشه‌های Nvidia و AMD بخشی از استراتژی این کشور برای کاهش وابستگی به فناوری غربی و پاسخ به سیاست‌های تجاری جدید آمریکا است. این اقدام، که با ادعاهای امنیتی مانند وجود &#8220;در پشتی&#8221; همراه شده، می‌تواند فروش Nvidia و AMD را در بازار کلیدی چین کاهش دهد و به رشد شرکت‌های داخلی مانند Huawei کمک کند. با این حال، محدودیت‌های فنی چین و وابستگی به واردات ممکن است این انتقال را در کوتاه‌مدت دشوار کند. این خبر نشان‌دهنده ادامه &#8220;جنگ سرد فناوری&#8221; است که می‌تواند بازارهای جهانی، زنجیره‌های تأمین و نوآوری AI را تحت تأثیر قرار دهد. برای اطلاعات بیشتر، می‌توانید به گزارش‌های اخیر <strong>Bloomberg</strong>، <strong>Reuters</strong> یا پست‌های مرتبط در <strong>X</strong> مراجعه کنید.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-13T14:18:12.000Z","children":"۲۲ مرداد ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۷"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"چین پس از لغو ممنوعیت استفاده از تراشه‌های انویدیا توسط آمریکا، به شرکت‌های خود هشدار داد که از این تراشه‌ها استفاده نکنند."}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"اگرچه دولت چین استفاده از تراشه‌های H20 را به طور کامل ممنوع نکرد، اما به ویژه در مورد استفاده از این تراشه‌ها برای کارهای دولتی و مرتبط با امنیت ملی هشدار داد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2c:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2d:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","amd",{"children":["$","bdi",null,{"children":["#","AMD"]}]}],["$","span","china",{"children":["$","bdi",null,{"children":["#","China"]}]}],["$","span","h20",{"children":["$","bdi",null,{"children":["#","H20"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","usa",{"children":["$","bdi",null,{"children":["#","USA"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-6812",{"href":"/fa/news/نگرانی-درباره-صادرات-چیپ-ai-به-چین-مذاک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-08-29T15:15:10.000Z","children":"۷ شهریور ۱۴۰۴"}],["$","h3",null,{"children":"نگرانی درباره صادرات چیپ‌ AI به چین: مذاکرات Nvidia با کاخ سفید آغاز شده"}],["$","p",null,{"children":"خبری امیدوارکننده در رقابت فناوری است، اما فشارهای امنیتی و تردیدهای سیاسی همچنان بالاست. اگر این فروش به‌طور محدود ممکن شود، Nvidia می‌تواند به بخش بزرگی از بازار چین دست یابد؛ اما زمان‌بندی و میزان دسترسی هنوز نامشخص است."}]]}],["$","$L3","legacy-6571",{"href":"/fa/news/نقش-چیپهای-انویدیا-در-جنگ-تجاری-ایال","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-08-24T12:31:30.000Z","children":"۲ شهریور ۱۴۰۴"}],["$","h3",null,{"children":"نقش چیپ‌های انویدیا در جنگ تجاری ایالات متحده و چین"}],["$","p",null,{"children":"این اعلام، فصلی جدید در مناقشه طولانی‌مدت میان ایالات متحده و چین بر سر فناوری‌های پیشرفته، به‌ویژه چیپ‌های هوش مصنوعی (AI)، گشوده است. این گزارش، که توسط آسوشیتدپرس منتشر شده، نشان‌دهنده نقش محوری انویدیا در جنگ تجاری ایالات متحده و چین و تأثیر کنترل‌های صادراتی بر این صنعت است."}]]}],["$","$L3","legacy-2810",{"href":"/fa/news/لغو-محدودیت-صادرات-چیپهای-h20-nvidia-به-چین","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-07-15T17:41:52.000Z","children":"۲۴ تیر ۱۴۰۴"}],["$","h3",null,{"children":"لغو محدودیت صادرات چیپ‌های H20 Nvidia به چین"}],["$","p",null,{"children":"این تحولات می‌تواند ارزش بازار Nvidia را بیش از ۲۰۰ میلیارد دلار افزایش دهد و باعث دومین پله صعودی بزرگ سهام این شرکت شود."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/perplexity-ai-پیشنهاد-خرید-۳۴-۵-میلیارد-دلاری-برای","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"Perplexity AI پیشنهاد خرید ۳۴.۵ میلیارد دلاری برای گوگل کروم ارائه داد"}]]}],["$","$L3",null,{"href":"/fa/news/میلیاردها-دلار-به-صندوقهای-پوشش-ریسک","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"میلیاردها دلار به صندوق‌های پوشش ریسک جدید متمرکز بر شرط‌بندی‌های مرتبط با هوش مصنوعی سرازیر می‌شود"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"چین پس از لغو ممنوعیت استفاده از تراشه‌های انویدیا توسط آمریکا، به شرکت‌های خود هشدار داد که از این تراشه‌ها استفاده نکنند. | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"اگرچه دولت چین استفاده از تراشه‌های H20 را به طور کامل ممنوع نکرد، اما به ویژه در مورد استفاده از این تراشه‌ها برای کارهای دولتی و مرتبط با امنیت ملی هشدار داد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%DA%86%DB%8C%D9%86-%D9%BE%D8%B3-%D8%A7%D8%B2-%D9%84%D8%BA%D9%88-%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%DA%86%DB%8C%D9%86-%D9%BE%D8%B3-%D8%A7%D8%B2-%D9%84%D8%BA%D9%88-%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%DA%86%DB%8C%D9%86-%D9%BE%D8%B3-%D8%A7%D8%B2-%D9%84%D8%BA%D9%88-%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%DA%86%DB%8C%D9%86-%D9%BE%D8%B3-%D8%A7%D8%B2-%D9%84%D8%BA%D9%88-%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87/"}],["$","meta","16",{"property":"og:title","content":"چین پس از لغو ممنوعیت استفاده از تراشه‌های انویدیا توسط آمریکا، به شرکت‌های خود هشدار داد که از این تراشه‌ها استفاده نکنند."}],["$","meta","17",{"property":"og:description","content":"اگرچه دولت چین استفاده از تراشه‌های H20 را به طور کامل ممنوع نکرد، اما به ویژه در مورد استفاده از این تراشه‌ها برای کارهای دولتی و مرتبط با امنیت ملی هشدار داد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%DA%86%DB%8C%D9%86-%D9%BE%D8%B3-%D8%A7%D8%B2-%D9%84%D8%BA%D9%88-%D9%85%D9%85%D9%86%D9%88%D8%B9%DB%8C%D8%AA-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}]}],"$L2b"]}]
+f:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+15:true
+2e:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1c:["$","meta","24",{"property":"og:image:alt","content":"چین پس از لغو ممنوعیت استفاده از تراشه‌های انویدیا توسط آمریکا، به شرکت‌های خود هشدار داد که از این تراشه‌ها استفاده نکنند."}]
+1d:["$","meta","25",{"property":"og:type","content":"article"}]
+1e:["$","meta","26",{"property":"article:published_time","content":"2025-08-13T14:18:12.000Z"}]
+1f:["$","meta","27",{"property":"article:modified_time","content":"2025-08-13T14:20:08.000Z"}]
+20:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+21:["$","meta","29",{"name":"twitter:title","content":"چین پس از لغو ممنوعیت استفاده از تراشه‌های انویدیا توسط آمریکا، به شرکت‌های خود هشدار داد که از این تراشه‌ها استفاده نکنند."}]
+22:["$","meta","30",{"name":"twitter:description","content":"اگرچه دولت چین استفاده از تراشه‌های H20 را به طور کامل ممنوع نکرد، اما به ویژه در مورد استفاده از این تراشه‌ها برای کارهای دولتی و مرتبط با امنیت ملی هشدار داد."}]
+23:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+24:["$","meta","32",{"name":"twitter:image:alt","content":"چین پس از لغو ممنوعیت استفاده از تراشه‌های انویدیا توسط آمریکا، به شرکت‌های خود هشدار داد که از این تراشه‌ها استفاده نکنند."}]
+25:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+26:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+27:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+28:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+29:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2a:["$","$L2e","38",{}]
+2b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

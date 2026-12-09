@@ -1,0 +1,293 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T733,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/meta-platforms-در-حال-مذاکره-برای-استفاده-از-چیپه#article","headline":"Meta Platforms در حال مذاکره برای استفاده از چیپ‌های AI شرکت Google","description":"این خبر می‌تواند نقطه عطفی در بازار سخت‌افزار AI باشد. اگر پروژه به ثمر برسد، قدرتِ بازار چیپ AI ممکن است از تمرکز روی چند تأمین‌کننده (مثلاً NVIDIA) خارج شود.","inLanguage":"fa-IR","datePublished":"2025-11-28T14:57:56.000Z","dateModified":"2025-11-28T14:59:11.000Z","articleSection":"تراشه","keywords":"AI, AWS, Azure, Google, Google Cloud, GPU, LLaMA, Meta, Nvidia, TPU, پرایم سیستم, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/meta-platforms-در-حال-مذاکره-برای-استفاده-از-چیپه"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/meta-platforms-در-حال-مذاکره-برای-استفاده-از-چیپه#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تراشه","item":"https://amirmotefaker.ir/fa/news/meta-platforms-در-حال-مذاکره-برای-استفاده-از-چیپه"}]}]}4:T3441,<p>بر اساس گزارش منتشرشده، متا با گوگل در حال مذاکره است تا از <a href="https://www.reuters.com/business/meta-talks-spend-billions-googles-chips-information-reports-2025-11-25" target="_blank">چیپ‌های TPU گوگل</a> برای مراکز داده خود استفاده کند؛ انتقالی جدی از تکیه بر چیپ‌های رایج مثل آن‌که شرکت NVIDIA ارائه می‌دهد. اگر توافق نهایی شود، استفاده آغاز می‌شود از ۲۰۲۷ و امکان اجاره TPU از طریق Google Cloud نیز سال آینده وجود دارد.</p>
+
+<p><strong>تحلیل:</strong> این خبر می‌تواند نقطه عطفی در بازار سخت‌افزار AI باشد. اگر پروژه به ثمر برسد، قدرتِ بازار چیپ AI ممکن است از تمرکز روی چند تأمین‌کننده (مثلاً NVIDIA) خارج شود. شرکت‌ها و توسعه‌دهندگان AI باید گزینه‌های جایگزین را جدی بگیرند. برای توسعه‌دهندگان منطقه‌ای و کشورهایی با منابع محدود، این می‌تواند به معنای کاهش هزینه و افزایش انعطاف‌پذیری باشد. ولی یک چالش بزرگ است: اکوسیستم نرم‌افزاری و سازگاری مدل‌ها با TPU هنوز در حال شکل‌گیری است.</p>
+
+<h2>📌 <strong>جزئیات خبر</strong></h2>
+
+<ul>
+<li>بر اساس گزارش‌های Reuters و Khaleej Times، شرکت Meta Platforms در حال مذاکره با Google است تا از <strong>چیپ‌های AI سری TPU</strong> برای مراکز داده آینده خود استفاده کند.</li>
+
+<li>این حرکت می‌تواند بخشی از زیرساخت Meta را از تکیه صرف بر <strong>NVIDIA GPU</strong>ها خارج کند.</li>
+
+<li>اگر توافق نهایی شود:
+<ul>
+<li><strong>شروع استفاده عملیاتی: سال ۲۰۲۷</strong></li>
+
+<li><strong>امکان اجاره TPU از Google Cloud از سال آینده (۲۰۲۶)</strong></li>
+</ul>
+</li>
+
+<li>این اقدام نشان می‌دهد زنجیره سخت‌افزار AI در حال تغییر جهت است.</li>
+</ul>
+<hr>
+🧠 <strong>۱. جزئیات فنی و یافته‌های کلیدی</strong>
+
+<h3>✔ تفاوت TPU و GPU</h3>
+
+<ul>
+<li><strong>TPU (Tensor Processing Unit)</strong> مختص عملیات ماتریسی و یادگیری عمیق طراحی شده و در اجرای مدل‌های بزرگ (LLM، Vision Transformer، Diffusion Model) عملکرد عالی دارد.</li>
+
+<li>GPUهای NVIDIA انعطاف‌پذیرتر هستند اما برای AI سفارشی‌سازی‌شده هزینه و مصرف انرژی بیشتری دارند.</li>
+</ul>
+
+<h3>✔ دلیل جذابیت TPU برای Meta</h3>
+
+<ul>
+<li><strong>مصرف برق کمتر نسبت به GPU</strong></li>
+
+<li><strong>هزینه کل مالکیت پایین‌تر (TCO)</strong></li>
+
+<li><strong>بازدهی بالاتر روی مدل‌های مبتنی بر TensorFlow / XLA</strong></li>
+
+<li>امکان استفاده از <strong>مدار مجتمع + کل محیط گوگل برای AI</strong> (Cloud + Compiler + Software Stack)</li>
+</ul>
+
+<h3>✔ یافته کلیدی بازار</h3>
+
+<p>اگر Meta وارد TPU شود، سایر شرکت‌ها هم ممکن است مسیر مشابه را بروند — یعنی خروج از انحصار NVIDIA.</p>
+<hr>
+🎯 <strong>۲. انگیزه‌ها و اهداف Meta و Google</strong>
+
+<h3>✔ انگیزه Meta:</h3>
+
+<ol>
+<li><strong>کاهش وابستگی به NVIDIA</strong></li>
+
+<li><strong>کاهش هزینه ساخت دیتاسنترهای AI</strong></li>
+
+<li><strong>دسترسی به قدرت محاسباتی پایدارتر و ارزان‌تر برای مدل‌هایی مثل Llama</strong></li>
+
+<li><strong>تنوع‌بخشی به سبد سخت‌افزار (Hardware Portfolio Diversification)</strong></li>
+</ol>
+
+<h3>✔ انگیزه Google:</h3>
+
+<ol>
+<li><strong>تبدیل TPU به استاندارد صنعتی (Industry Standard)</strong></li>
+
+<li>رقابت مستقیم با NVIDIA در بازار دیتاسنتر</li>
+
+<li><strong>باز کردن درآمد جدید با اجاره TPU به شرکت‌های بزرگ</strong></li>
+
+<li>افزایش سهم بازار Google Cloud در رقابت با AWS و Azure</li>
+</ol>
+<hr>
+🏆 <strong>۳. مزایای کلیدی برای بازار و شرکت‌ها</strong>
+
+<h3>🔹 <strong>برای Meta</strong></h3>
+
+<ul>
+<li>کاهش هزینه یکپارچه‌سازی زیرساخت در بلندمدت</li>
+
+<li>امکان آموزش مدل‌های بزرگ Llama با هزینه کمتر</li>
+
+<li>انعطاف در انتخاب تأمین‌کننده چیپ (رقابت = قیمت پایین‌تر)</li>
+</ul>
+
+<h3>🔹 <strong>برای Google</strong></h3>
+
+<ul>
+<li>افزایش نفوذ TPU در صنعت</li>
+
+<li>رشد درآمد از Google Cloud</li>
+
+<li>تقویت اکوسیستم XLA / JAX / TensorFlow</li>
+</ul>
+
+<h3>🔹 <strong>برای بازار جهانی</strong></h3>
+
+<ul>
+<li>شکسته‌شدن انحصار ۸ ساله NVIDIA</li>
+
+<li>افزایش نوآوری در چیپ‌های سفارشی AI</li>
+
+<li>کاهش قیمت در بلندمدت به علت رقابت سخت</li>
+</ul>
+<hr>
+⚠️ <strong>۴. چالش‌ها و ریسک‌ها</strong>
+
+<h3>۱. <strong>چالش اکوسیستم نرم‌افزاری</strong></h3>
+
+<ul>
+<li>CUDA (NVIDIA) بالغ و قوی است.</li>
+
+<li>TPU هنوز محدودیت‌های زیر را دارد:
+<ul>
+<li>پشتیبانی کمتر برای PyTorch</li>
+
+<li>مهاجرت مدل به XLA پیچیده است</li>
+
+<li>ابزارهای توسعه کمتر بلوغ دارند</li>
+</ul>
+</li>
+</ul>
+
+<h3>۲. <strong>ریسک قفل شدن در اکوسیستم Google</strong></h3>
+
+<ul>
+<li>اگر Meta بخش بزرگی از زیرساخت را روی TPU قرار دهد،<br>وابستگی به گوگل ایجاد می‌شود — این همان ریسکی است که از NVIDIA فرار می‌کند ولی در برابر Google ظاهر می‌شود.</li>
+</ul>
+
+<h3>۳. <strong>احتمال مخالفت رگولاتوری</strong></h3>
+
+<ul>
+<li>همکاری دو غول Big Tech ممکن است با حساسیت ضدانحصار مواجه شود.</li>
+</ul>
+
+<h3>۴. <strong>تاخیر زمانی</strong></h3>
+
+<ul>
+<li>شروع استفاده ۲۰۲۷ است — سه سال فاصله زیاد است؛ ممکن است شرایط بازار تغییر کند.</li>
+</ul>
+<hr>
+🌍 <strong>۵. تأثیرات اقتصادی، صنعتی و ژئوپولیتیکی</strong>
+
+<h3>✔ <strong>تأثیر بر NVIDIA</strong></h3>
+
+<ul>
+<li>افت قدرت چانه‌زنی در قیمت</li>
+
+<li>ترس از ریزش سفارش‌های Hyperscalerها</li>
+
+<li>احتمال افت سهام کوتاه‌مدت</li>
+</ul>
+
+<h3>✔ <strong>تأثیر بر بازار آمریکا</strong></h3>
+
+<ul>
+<li>رقابت داخلی بین Big Tech در چیپ‌سازی افزایش می‌یابد</li>
+
+<li>بازار GPU–TPU–ASIC داغ‌تر از همیشه خواهد شد</li>
+</ul>
+
+<h3>✔ <strong>تأثیر بر کشورهای دیگر</strong></h3>
+
+<ul>
+<li>شرکت‌ها در اروپا / آسیای شرقی / خاورمیانه<br>ممکن است به جای NVIDIA، TPU را به‌عنوان گزینه جدید بررسی کنند.</li>
+</ul>
+
+<h3>✔ <strong>برای کشورهای تحریم‌شده یا کم‌منبع</strong></h3>
+
+<ul>
+<li>بلندمدت → قیمت و دسترسی به چیپ AI بهتر می‌شود</li>
+
+<li>کوتاه‌مدت → سازگاری نرم‌افزار چالش اصلی است</li>
+</ul>
+<hr>
+🔮 <strong>۶. چشم‌انداز آینده و پیشنهادها</strong>
+
+<h3>✔ پیش‌بینی آینده بازار (۲۰۲۵–۲۰۳۰)</h3>
+
+<ul>
+<li><strong>بازی چیپ AI سه‌قطبی می‌شود:</strong>
+<ol>
+<li>NVIDIA (GPU)</li>
+
+<li>Google (TPU)</li>
+
+<li>Meta + AMD + دیگران (ASIC / Custom AI Chip)</li>
+</ol>
+</li>
+
+<li>دیتاسنترهای AI آینده احتمالاً از <strong>هیبریدی از چند چیپ متفاوت</strong> استفاده خواهند کرد.</li>
+</ul>
+
+<h3>✔ پیشنهاد برای شرکت‌ها و توسعه‌دهندگان</h3>
+
+<ol>
+<li><strong>مدل‌ها و Frameworkها را به XLA-compatible طراحی کنید.</strong></li>
+
+<li><strong>برای جلوگیری از قفل شدن، مدل‌ها را قابلیت اجرا روی GPU و TPU نگه دارید.</strong></li>
+
+<li><strong>اگر کسب‌وکار کوچک هستید، روی TPU Cloud تست انجام دهید</strong> (سال آینده).</li>
+</ol>
+
+<h3>✔ پیشنهاد برای کشورهایی با محدودیت منابع</h3>
+
+<ul>
+<li>از TPU Cloud برای inference و آموزش Lightweight Modelها استفاده شود</li>
+
+<li>تمرکز روی <strong>Distributed / Sparse Models</strong> برای کاهش وابستگی به GPU سنگین</li>
+</ul>
+<hr>
+🧩 <strong>نتیجه‌گیری</strong>
+
+<p>این خبر یکی از <strong>مهم‌ترین تغییرات استراتژیک در صنعت سخت‌افزار AI</strong> طی دهه اخیر است. اگر همکاری Meta–Google نهایی شود:</p>
+
+<ul>
+<li>NVIDIA دیگر پادشاه مطلق بازار نخواهد بود</li>
+
+<li>TPUها از یک محصول داخلی گوگل به یک <strong>استاندارد صنعتی جهانی</strong> تبدیل می‌شوند</li>
+
+<li>هزینه انجام AI کاهش می‌یابد</li>
+
+<li>رقابت در سطح زیرساخت شدیدتر می‌شود</li>
+
+<li>توسعه نرم‌افزاری چندپلتفرمی اهمیت بیشتری پیدا می‌کند</li>
+</ul>
+
+<p>این یک «نقطه عطف» (Inflection Point) در آینده زیرساخت AI محسوب می‌شود.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر<br></strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تراشه"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-28T14:57:56.000Z","children":"۷ آذر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۶"," ","دقیقه مطالعه"]}],[["$","span","تراشه",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تراشه"}],["$","span","تکنولوژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تکنولوژی"}],["$","span","سخت-افزار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سخت افزار"}]]]}],["$","h1",null,{"children":"Meta Platforms در حال مذاکره برای استفاده از چیپ‌های AI شرکت Google"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این خبر می‌تواند نقطه عطفی در بازار سخت‌افزار AI باشد. اگر پروژه به ثمر برسد، قدرتِ بازار چیپ AI ممکن است از تمرکز روی چند تأمین‌کننده (مثلاً NVIDIA) خارج شود."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","aws",{"children":["$","bdi",null,{"children":["#","AWS"]}]}],["$","span","azure",{"children":["$","bdi",null,{"children":["#","Azure"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","google-cloud",{"children":["$","bdi",null,{"children":["#","Google Cloud"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","llama",{"children":["$","bdi",null,{"children":["#","LLaMA"]}]}],["$","span","meta",{"children":["$","bdi",null,{"children":["#","Meta"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-11493",{"href":"/fa/news/آمازون-trainium3-را-رونمایی-کرد،-چیپ-ai-با-۵۰٪-سرع","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-05T11:53:10.000Z","children":"۱۴ آذر ۱۴۰۴"}],["$","h3",null,{"children":"آمازون Trainium3 را رونمایی کرد، چیپ AI با ۵۰٪ سرعت بیشتر از Blackwell"}],["$","p",null,{"children":"وابستگی به Nvidia را کاهش می‌دهد، ممکن است هزینه‌های آموزش هوش مصنوعی را ۳۰٪ کم کند و AWS را به رهبر ابر AI تبدیل کند."}]]}],["$","$L3","legacy-11245",{"href":"/fa/news/افزایش-رقابت-زیرساخت-چیپ-ai،-فشار-بر-رهب","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-28T15:26:51.000Z","children":"۷ آذر ۱۴۰۴"}],["$","h3",null,{"children":"افزایش رقابت زیرساخت چیپ AI، فشار بر رهبری قدیمی بازار"}],["$","p",null,{"children":"این تغییر ساختار در بازار چیپ و زیرساخت AI می‌تواند رقابت را شدیدتر کند و باعث شود شرکت‌ها انتخاب‌های بیشتری داشته باشند."}]]}],["$","$L3","legacy-11126",{"href":"/fa/news/meta-platforms-احتمالاً-از-چیپهای-ai-google-استفاده-می","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-26T08:21:28.000Z","children":"۵ آذر ۱۴۰۴"}],["$","h3",null,{"children":"Meta Platforms احتمالاً از چیپ‌های AI Google استفاده می‌کند، شوک به بازار چیپ"}],["$","p",null,{"children":"بازار سریع واکنش داد: سهام NVIDIA کاهش حدود ۳٪ تجربه کرد، در حالی که سهام Google (آلفابت) افزایش یافت."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/افزایش-رقابت-زیرساخت-چیپ-ai،-فشار-بر-رهب","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"افزایش رقابت زیرساخت چیپ AI، فشار بر رهبری قدیمی بازار"}]]}],["$","$L3",null,{"href":"/fa/news/اعلام-سرمایهگذاری-۵۰-میلیارد-دلاری-amazon","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"اعلام سرمایه‌گذاری ۵۰ میلیارد دلاری Amazon در AI و سوپرکامپیوتر برای دولت آمریکا"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Meta Platforms در حال مذاکره برای استفاده از چیپ‌های AI شرکت Google | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این خبر می‌تواند نقطه عطفی در بازار سخت‌افزار AI باشد. اگر پروژه به ثمر برسد، قدرتِ بازار چیپ AI ممکن است از تمرکز روی چند تأمین‌کننده (مثلاً NVIDIA) خارج شود."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/meta-platforms-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%DA%86%DB%8C%D9%BE%D9%87/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/meta-platforms-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%DA%86%DB%8C%D9%BE%D9%87/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/meta-platforms-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%DA%86%DB%8C%D9%BE%D9%87/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/meta-platforms-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%DA%86%DB%8C%D9%BE%D9%87/"}],["$","meta","16",{"property":"og:title","content":"Meta Platforms در حال مذاکره برای استفاده از چیپ‌های AI شرکت Google"}],["$","meta","17",{"property":"og:description","content":"این خبر می‌تواند نقطه عطفی در بازار سخت‌افزار AI باشد. اگر پروژه به ثمر برسد، قدرتِ بازار چیپ AI ممکن است از تمرکز روی چند تأمین‌کننده (مثلاً NVIDIA) خارج شود."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/meta-platforms-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%DA%86%DB%8C%D9%BE%D9%87/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"Meta Platforms در حال مذاکره برای استفاده از چیپ‌های AI شرکت Google"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-11-28T14:57:56.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-11-28T14:59:11.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"Meta Platforms در حال مذاکره برای استفاده از چیپ‌های AI شرکت Google"}]
+20:["$","meta","30",{"name":"twitter:description","content":"این خبر می‌تواند نقطه عطفی در بازار سخت‌افزار AI باشد. اگر پروژه به ثمر برسد، قدرتِ بازار چیپ AI ممکن است از تمرکز روی چند تأمین‌کننده (مثلاً NVIDIA) خارج شود."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"Meta Platforms در حال مذاکره برای استفاده از چیپ‌های AI شرکت Google"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

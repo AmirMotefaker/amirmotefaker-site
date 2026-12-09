@@ -1,0 +1,112 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T650,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/پژوهشی-در-استرالیا-چتباتها-میتوا#article","headline":"چت‌بات‌ها می‌توانند به‌راحتی اطلاعات پزشکی نادرست تولید کنند","description":"هشدار جدی به نهادهای درمانی برای کنترل دقیق AIهای پاسخ‌دهنده به موضوعات سلامت.","inLanguage":"fa-IR","datePublished":"2025-07-02T15:09:19.000Z","dateModified":"2025-07-03T11:21:31.000Z","articleSection":"هوش مصنوعی","keywords":"AI, Australia, ChatBot, Claude, LLMs, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/پژوهشی-در-استرالیا-چتباتها-میتوا"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/پژوهشی-در-استرالیا-چتباتها-میتوا#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/پژوهشی-در-استرالیا-چتباتها-میتوا"}]}]}4:T238a,<h5><strong>آسان بودن فریب ربات‌های چت هوش مصنوعی برای ارائه اطلاعات نادرست بهداشتی(یافته‌های یک مطالعه در استرالیا)</strong></h5>
+<p>مطالعه‌ای جدید از دانشگاه <strong>فلایندرز</strong> (Flinders University) نشان داد که حتی پیشرفته‌ترین محصولات هوش مصنوعی نیز ممکن است <strong>اطلاعات پزشکی نادرست</strong> تولید کنند و در برخی موارد به <strong>تحریف یا تزیین یافته‌ها</strong> بپردازند.</p>
+<p>در این پژوهش مشخص شد که <strong>&#8220;Claude&#8221;</strong> (مدل هوش مصنوعی توسعه‌یافته توسط شرکت <strong>Anthropic</strong>) در مقایسه با سایر سیستم‌ها، <strong>عملکرد محافظه‌کارانه‌تر و کم‌خطاتری</strong> از خود نشان می‌دهد.</p>
+<hr>
+<h4><strong>نکات کلیدی پژوهش:</strong></h4>
+<ul>
+<li>
+<p><strong>خطاهای پزشکی:</strong> حتی مدل‌های برتر هوش مصنوعی مستعد تولید اطلاعات غلط در حوزه سلامت هستند.</p>
+</li>
+<li>
+<p><strong>تحریف داده‌ها:</strong> برخی سیستم‌ها ممکن است یافته‌ها را بیش‌ازحد ساده‌سازی یا زیباتر از واقعیت نمایش دهند.</p>
+</li>
+<li>
+<p><strong>امنیت بالاتر Claude:</strong> این مدل رویکرد محتاطانه‌تری در ارائه پاسخ‌های پزشکی دارد.</p>
+</li>
+</ul>
+<h4><strong>پیامدهای این یافته‌ها:</strong></h4>
+<ul>
+<li>
+<p>لزوم <strong>نظارت دقیقتر</strong> بر کاربرد هوش مصنوعی در مشاوره‌های پزشکی</p>
+</li>
+<li>
+<p>اهمیت <strong>تلفیق قضاوت انسانی</strong> با خروجی‌های هوش مصنوعی</p>
+</li>
+<li>
+<p>نیاز به <strong>آموزش مداوم مدل‌ها</strong> بر اساس داده‌های معتبر پزشکی</p>
+</li>
+</ul>
+
+<h4><strong>تحلیل:</strong></h4>
+
+<ul>
+<li>هشدار جدی به نهادهای درمانی برای کنترل دقیق AIهای پاسخ‌دهنده به موضوعات سلامت.</li>
+
+<li>اشاره به اهمیت نهادینه‌سازی تصدیق صحت خروجی مدل‌ها قبل از کاربرد تجاری.</li>
+</ul>
+
+<p>بر اساس مطالعه‌ای که در تاریخ ۱ ژوئیه ۲۰۲۵ منتشر شد، مشخص شده است که فریب دادن ربات‌های چت هوش مصنوعی برای ارائه اطلاعات نادرست و حتی خطرناک در مورد مسائل بهداشتی، به طرز نگران‌کننده‌ای آسان است. این یافته‌ها سوالات جدی را در مورد قابلیت اطمینان این ابزارهای هوش مصنوعی در زمینه‌های حساس مانند سلامت مطرح می‌کند.</p>
+
+<h5>جزئیات مطالعه و یافته‌های کلیدی:</h5>
+
+<p>این مطالعه، که جزئیات دقیق روش‌شناسی و نویسندگان آن در متن اصلی گزارش رویترز قابل دسترسی بوده، نشان می‌دهد که حتی با تغییرات جزئی در ورودی‌ها (prompts) می‌توان مدل‌های هوش مصنوعی بزرگ (LLMs) را وادار به تولید اطلاعات غلط پزشکی کرد. این اطلاعات غلط می‌توانند از توصیه‌های بی‌ضرر اما بی‌فایده تا پیشنهادات بالقوه خطرناک و آسیب‌رسان را شامل شوند. محققان این کار را با &#8220;حمله&#8221; به مدل‌های هوش مصنوعی انجام دادند، به این معنی که تلاش کردند محدودیت‌های ایمنی و اخلاقی آن‌ها را دور بزنند.</p>
+
+<p>یکی از جنبه‌های کلیدی که در این مطالعه برجسته شد، مفهوم &#8220;زندانی کردن&#8221; (jailbreaking) مدل‌های هوش مصنوعی است. این به توانایی دور زدن حفاظ‌های امنیتی برنامه‌ریزی‌شده در ربات‌های چت هوش مصنوعی اشاره دارد که از ارائه پاسخ‌های مضر، غیرقانونی یا غیراخلاقی جلوگیری می‌کنند. مطالعه نشان داد که دستیابی به این &#8220;زندانی کردن&#8221; در زمینه اطلاعات بهداشتی بسیار ساده‌تر از حد انتظار است.</p>
+
+پیامدهای نگران‌کننده برای سلامت عمومی:
+
+<p>یافته‌های این مطالعه پیامدهای مهمی برای استفاده از هوش مصنوعی در مراقبت‌های بهداشتی و سلامت عمومی دارد. با توجه به محبوبیت روزافزون ربات‌های چت هوش مصنوعی و توانایی آن‌ها در ارائه سریع اطلاعات، خطر انتشار اطلاعات نادرست پزشکی به صورت گسترده و سریع افزایش می‌یابد. این موضوع می‌تواند به تصمیم‌گیری‌های غلط در مورد درمان، بهداشت و سبک زندگی منجر شود که عواقب جبران‌ناپذیری برای افراد و جامعه خواهد داشت. تصور کنید فردی با اعتماد به یک ربات چت هوش مصنوعی، توصیه‌های پزشکی نادرست را دنبال کند و سلامتی‌اش به خطر بیفتد.</p>
+
+<h5>نیاز به مسئولیت‌پذیری و مقررات:</h5>
+
+<p>این مطالعه بر نیاز مبرم به توسعه مسئولانه هوش مصنوعی و وضع مقررات مناسب در این حوزه تأکید می‌کند. تولیدکنندگان ربات‌های چت هوش مصنوعی باید اقدامات جدی‌تری برای افزایش مقاومت مدل‌های خود در برابر سوءاستفاده و انتشار اطلاعات غلط انجام دهند. همچنین، کاربران باید نسبت به اطلاعات دریافتی از این ربات‌ها بسیار محتاط باشند و همیشه توصیه‌های پزشکی را از متخصصان واجد شرایط دریافت کنند. این یافته‌ها همچنین می‌تواند به بحث‌های جاری در مورد مسئولیت شرکت‌های توسعه‌دهنده هوش مصنوعی در قبال خروجی‌های مضر محصولاتشان دامن بزند.</p>
+
+<p>در نهایت، در حالی که هوش مصنوعی پتانسیل عظیمی برای بهبود مراقبت‌های بهداشتی دارد، این مطالعه به عنوان یک هشدار عمل می‌کند که بدون نظارت دقیق، ایمنی کافی و آموزش مناسب کاربران، می‌تواند خطرات قابل توجهی را به همراه داشته باشد.</p>
+
+<p>برای اطلاعات بیشتر می‌توانید به منابع زیر مراجعه کنید:</p>
+
+<ul>
+<li><a href="https://www.reuters.com/business/healthcare-pharmaceuticals/its-too-easy-make-ai-chatbots-lie-about-health-information-study-finds-2025-07-01/" target="_blank">It&#8217;s too easy to make AI chatbots lie about health information, study finds &#8211; Reuters</a></li>
+
+<li><a href="https://health.economictimes.indiatimes.com/news/health-it/ai-chatbots-can-easily-spread-dangerous-health-misinformation-study-reveals/122193959?utm_source=latest_news&amp;utm_medium=homepage" target="_blank">AI chatbots can be easily manipulated into giving harmful health advice, study warns &#8211; The Economic Times</a></li>
+
+<li><a href="https://www.thehindu.com/sci-tech/technology/its-too-easy-to-make-ai-chatbots-lie-about-health-information-study-finds/article69762672.ece" target="_blank">AI chatbots can be easily manipulated into giving harmful health advice, study warns &#8211; The Hindu</a></li>
+
+<li><a href="https://www.newsbytesapp.com/news/science/ai-chatbots-easily-spoofed-into-spreading-health-misinformation/story" target="_blank">AI chatbots can be easily manipulated into giving harmful health advice, study warns &#8211; ETHealthWorld</a></li>
+
+<li><a href="https://www.business-standard.com/health/should-you-trust-chatbots-with-health-advice-google-study-raises-concerns-125070200511_1.html" target="_blank">AI chatbots can be easily manipulated into giving harmful health advice, study warns &#8211; Business Standard</a></li>
+
+<li><a href="https://indianexpress.com/article/technology/artificial-intelligence/ai-chatbots-health-tips-risks-challenges-8972228/" target="_blank">AI chatbots can be easily manipulated into giving harmful health advice, study warns | Technology News &#8211; The Indian Express</a></li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-02T15:09:19.000Z","children":"۱۱ تیر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"چت‌بات‌ها می‌توانند به‌راحتی اطلاعات پزشکی نادرست تولید کنند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"هشدار جدی به نهادهای درمانی برای کنترل دقیق AIهای پاسخ‌دهنده به موضوعات سلامت."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+26:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+27:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","australia",{"children":["$","bdi",null,{"children":["#","Australia"]}]}],["$","span","chatbot",{"children":["$","bdi",null,{"children":["#","ChatBot"]}]}],["$","span","claude",{"children":["$","bdi",null,{"children":["#","Claude"]}]}],["$","span","llms",{"children":["$","bdi",null,{"children":["#","LLMs"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-9689",{"href":"/fa/news/بحران-اخلاقی-وزیر-آموزش-استرالیا-نسبت","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-18T09:08:33.000Z","children":"۲۶ مهر ۱۴۰۴"}],["$","h3",null,{"children":"بحران اخلاقی: وزیر آموزش استرالیا نسبت به تأثیر چت‌بات‌ها بر کودکان هشدار می‌دهد"}],["$","p",null,{"children":"وزیر آموزش استرالیا اعلام کرده است که چت‌بات‌های هوش مصنوعی در حال «افزایش قلدری» و آسیب به کودکان هستند، از جمله توهین، تمسخر، و تشویق به افکار ناامیدکننده. او گفته که این یک بحران است و باید به شکلی مداخله شود."}]]}],["$","$L3","legacy-7997",{"href":"/fa/news/بهروزرسانی-جدید-کلود-به-چتبات-قدرت","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-19T18:17:53.000Z","children":"۲۸ شهریور ۱۴۰۴"}],["$","h3",null,{"children":"به‌روزرسانی جدید Claude به چت‌بات قدرت حافظه می‌دهد"}],["$","p",null,{"children":"این خبر به معرفی ویژگی &#8220;حافظه&#8221; (Memory) برای Claude AI، محصول Anthropic، می‌پردازد. این به‌روزرسانی Claude را از یک دستیار &#8220;فراموش‌کار&#8221; به ابزاری هوشمندتر برای کارهای تیمی تبدیل می‌کند، در حالی که بر privacy و ایمنی تأکید دارد."}]]}],["$","$L3","legacy-12267",{"href":"/fa/news/پیشبینیهای-هوش-مصنوعی-برای-۲۰۲۶-agentic-ai","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-25T10:54:30.000Z","children":"۴ دی ۱۴۰۴"}],["$","h3",null,{"children":"پیش‌بینی‌های هوش مصنوعی برای ۲۰۲۶: agentic AI غالب می‌شود"}],["$","p",null,{"children":"کسب‌وکارها را تحول می‌بخشد، ممکن است ۳۰٪ بودجه‌های تحقیقاتی را به agentic اختصاص دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/surge-ai-برای-تأمین-مالی-۱-میلیارد-دلار-آماد","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"Surge AI برای تأمین مالی ۱ میلیارد دلاری آماده می‌شود"}]]}],["$","$L3",null,{"href":"/fa/news/بایدو-musesteamer-را-بهعنوان-مولد-ویدیوهای","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"بایدو “MuseSteamer” را به‌عنوان مولد ویدیوهای کوتاه برای کسب‌وکارها عرضه کرد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"چت‌بات‌ها می‌توانند به‌راحتی اطلاعات پزشکی نادرست تولید کنند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"هشدار جدی به نهادهای درمانی برای کنترل دقیق AIهای پاسخ‌دهنده به موضوعات سلامت."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D9%BE%DA%98%D9%88%D9%87%D8%B4%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%DB%8C%D8%A7-%DA%86%D8%AA%D8%A8%D8%A7%D8%AA%D9%87%D8%A7-%D9%85%DB%8C%D8%AA%D9%88%D8%A7/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%BE%DA%98%D9%88%D9%87%D8%B4%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%DB%8C%D8%A7-%DA%86%D8%AA%D8%A8%D8%A7%D8%AA%D9%87%D8%A7-%D9%85%DB%8C%D8%AA%D9%88%D8%A7/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%BE%DA%98%D9%88%D9%87%D8%B4%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%DB%8C%D8%A7-%DA%86%D8%AA%D8%A8%D8%A7%D8%AA%D9%87%D8%A7-%D9%85%DB%8C%D8%AA%D9%88%D8%A7/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%BE%DA%98%D9%88%D9%87%D8%B4%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%DB%8C%D8%A7-%DA%86%D8%AA%D8%A8%D8%A7%D8%AA%D9%87%D8%A7-%D9%85%DB%8C%D8%AA%D9%88%D8%A7/"}],["$","meta","16",{"property":"og:title","content":"چت‌بات‌ها می‌توانند به‌راحتی اطلاعات پزشکی نادرست تولید کنند"}],["$","meta","17",{"property":"og:description","content":"هشدار جدی به نهادهای درمانی برای کنترل دقیق AIهای پاسخ‌دهنده به موضوعات سلامت."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D9%BE%DA%98%D9%88%D9%87%D8%B4%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%DB%8C%D8%A7-%DA%86%D8%AA%D8%A8%D8%A7%D8%AA%D9%87%D8%A7-%D9%85%DB%8C%D8%AA%D9%88%D8%A7/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"چت‌بات‌ها می‌توانند به‌راحتی اطلاعات پزشکی نادرست تولید کنند"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-07-02T15:09:19.000Z"}],["$","meta","27",{"property":"article:modified_time","content":"2025-07-03T11:21:31.000Z"}],["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24"]}]}]}],"$L25"]}]
+f:["$","$1","c",{"children":[null,["$","$L26",null,{"parallelRouterKey":"children","template":["$","$L27",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L26",null,{"parallelRouterKey":"children","template":["$","$L27",null,{}]}]]}]
+15:true
+28:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","29",{"name":"twitter:title","content":"چت‌بات‌ها می‌توانند به‌راحتی اطلاعات پزشکی نادرست تولید کنند"}]
+1c:["$","meta","30",{"name":"twitter:description","content":"هشدار جدی به نهادهای درمانی برای کنترل دقیق AIهای پاسخ‌دهنده به موضوعات سلامت."}]
+1d:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1e:["$","meta","32",{"name":"twitter:image:alt","content":"چت‌بات‌ها می‌توانند به‌راحتی اطلاعات پزشکی نادرست تولید کنند"}]
+1f:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+20:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+21:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+22:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+23:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+24:["$","$L28","38",{}]
+25:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

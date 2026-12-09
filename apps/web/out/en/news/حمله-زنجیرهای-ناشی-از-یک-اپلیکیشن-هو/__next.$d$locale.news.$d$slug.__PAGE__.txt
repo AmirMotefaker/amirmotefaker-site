@@ -1,0 +1,103 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T72f,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/حمله-زنجیرهای-ناشی-از-یک-اپلیکیشن-هو#article","headline":"حمله زنجیره‌ای ناشی از یک اپلیکیشن هوش مصنوعی: افشای اطلاعات صدها شرکت","description":"یک شرکت ارائه‌دهنده چت‌بات مبتنی بر هوش مصنوعی (Salesloft-Drift) دچار نفوذ امنیتی شد و این نفوذ منجر به افشای اطلاعات بیش از ۷۰۰ شرکت – برخی از آنها شرکت‌های امنیت سایبری خودشان، گردید.","inLanguage":"en-US","datePublished":"2025-09-25T09:00:43.000Z","dateModified":"2025-09-25T09:02:04.000Z","articleSection":"امنیت و هک","keywords":"AI, AI Integration, SaaS, Salesloft-Drift, Supply Chain, هوش مصنوعی","wordCount":400,"timeRequired":"PT2M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/حمله-زنجیرهای-ناشی-از-یک-اپلیکیشن-هو"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/حمله-زنجیرهای-ناشی-از-یک-اپلیکیشن-هو#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"امنیت و هک","item":"https://amirmotefaker.ir/en/news/حمله-زنجیرهای-ناشی-از-یک-اپلیکیشن-هو"}]}]}4:T1569,<p>یک شرکت ارائه‌دهنده <a href="https://www.trendmicro.com/en_us/research/25/i/ai-app-breach.html" target="_blank">چت‌بات مبتنی بر هوش مصنوعی (Salesloft-Drift)</a> دچار نفوذ امنیتی شد و این نفوذ منجر به افشای اطلاعات بیش از ۷۰۰ شرکت، برخی از آنها شرکت‌های امنیت سایبری خودشان، گردید. <br>این حمله نشان می‌دهد که یک نقطه ضعف (یک اپلیکیشن AI کوچک‌تر) می‌تواند به صورت زنجیره‌ای تأثیرات گسترده بر کل اکوسیستم داشته باشد.</p>
+
+<p><strong>تحلیل</strong></p>
+
+<ul>
+<li>این خبر گوشزدی است برای شرکت‌ها که استفاده از ابزارهای هوش مصنوعی به معنی افزایش سطح حمله است — هر عاملی که به سیستم‌ها متصل شود، ممکن است به دروازه‌ای برای نفوذ تبدیل شود.</li>
+
+<li>نیاز به کنترل‌های امنیتی پیشرفته‌تر، احراز هویت قوی‌تر، ایزولاسیون اجزای AI و نظارت بر تعامل اجزای مختلف حیاتی‌تر از همیشه است.</li>
+
+<li>این همچنین از نظر اعتماد عمومی به هوش مصنوعی اهمیت دارد — وقتی شرکت‌ها شاهد چنین حوادثی باشند، مردد می‌شوند در اعتماد به راهکارهای AI.</li>
+</ul>
+
+<p>این خبر یکی از <strong>مهم‌ترین زنگ‌های خطر امنیتی</strong> در حوزه هوش مصنوعی است، چون چند نکته اساسی را درباره ریسک‌های <strong>supply chain</strong> و <strong>AI integration</strong> نشان می‌دهد:</p>
+<hr>
+<h3>۱. ماهیت حمله</h3>
+
+<ul>
+<li>اپلیکیشن هوش مصنوعی (Salesloft-Drift) که به‌عنوان چت‌بات در شرکت‌های مختلف استفاده می‌شد، دچار نفوذ امنیتی شد.</li>
+
+<li>نتیجه: اطلاعات <strong>بیش از ۷۰۰ شرکت</strong> – از جمله حتی شرکت‌های فعال در حوزه امنیت سایبری – افشا شد.</li>
+
+<li>این یک <strong>supply chain attack</strong> است: یک نقطه ضعف در یک نرم‌افزار ثالث، کل زنجیره کاربرانی که به آن وابسته‌اند را آسیب‌پذیر می‌کند.</li>
+</ul>
+<hr>
+<h3>۲. پیامدهای فنی و عملیاتی</h3>
+
+<ul>
+<li><strong>سطح حمله (attack surface) گسترش یافته</strong>: هر اپلیکیشن AI جدیدی که به سیستم‌ها و داده‌های سازمان وصل می‌شود، یک ورودی بالقوه برای مهاجمان است.</li>
+
+<li><strong>اعتماد به SaaS و APIهای AI</strong> زیر سؤال می‌رود: سازمان‌ها اغلب تصور می‌کنند که ابزارهای هوش مصنوعی آماده، امن هستند؛ این حمله خلاف آن را ثابت می‌کند.</li>
+
+<li>ریسک <strong>افشای داده‌های محرمانه مشتریان</strong>، مکالمات داخلی، یا حتی داده‌های امنیتی (در شرکت‌های سایبری قربانی) وجود دارد.</li>
+</ul>
+<hr>
+<h3>۳. ابعاد تجاری و اجتماعی</h3>
+
+<ul>
+<li><strong>اعتماد عمومی به AI</strong> ضربه می‌خورد: شرکت‌ها ممکن است برای مدتی استفاده از راهکارهای AI را محدود یا با احتیاط بیشتر دنبال کنند.</li>
+
+<li>این حمله می‌تواند به <strong>کند شدن فرایند پذیرش هوش مصنوعی</strong> در صنایع حساس (مالی، بهداشت، امنیت سایبری) منجر شود.</li>
+
+<li>برای رقبا و فروشندگان دیگر، فرصت ایجاد می‌شود: ابزارهای AI که روی <strong>امنیت، انطباق و شفافیت</strong> تمرکز کنند، احتمالاً در بازار جذاب‌تر می‌شوند.</li>
+</ul>
+<hr>
+<h3>۴. الزامات امنیتی جدید</h3>
+
+<ul>
+<li><strong>Zero Trust برای AI</strong>: به هر اپلیکیشن AI به چشم یک نقطه بالقوه ناامن نگاه شود مگر اینکه خلافش اثبات شود.</li>
+
+<li><strong>ایزولاسیون (segmentation)</strong>: داده‌های حساس نباید مستقیماً به ابزارهای AI متصل شوند.</li>
+
+<li><strong>نظارت (monitoring) لحظه‌ای</strong>: لاگ‌ها و رفتار اپلیکیشن‌های AI باید زیر نظر مداوم باشند.</li>
+
+<li><strong>Vendor risk management</strong>: شرکت‌ها باید پیش از استفاده از ابزار AI، وضعیت امنیتی فروشنده را بررسی و ارزیابی کنند.</li>
+</ul>
+<hr>
+<p><strong>جمع‌بندی</strong>:<br>این حادثه نشان می‌دهد که ورود هوش مصنوعی به سازمان‌ها تنها مزیت رقابتی نیست؛ یک <strong>بردار حمله جدید</strong> هم هست. اگر شرکت‌ها امنیت را جدی نگیرند، حتی یک اپلیکیشن کوچک AI می‌تواند به ابزاری برای <strong>حمله زنجیره‌ای گسترده</strong> تبدیل شود.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"امنیت و هک"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-25T09:00:43.000Z","children":"September 25, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["2"," ","min read"]}],[["$","span","امنیت-و-هک",{"className":"NewsExperience-module__WTt2zq__catChip","children":"امنیت و هک"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"حمله زنجیره‌ای ناشی از یک اپلیکیشن هوش مصنوعی: افشای اطلاعات صدها شرکت"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"یک شرکت ارائه‌دهنده چت‌بات مبتنی بر هوش مصنوعی (Salesloft-Drift) دچار نفوذ امنیتی شد و این نفوذ منجر به افشای اطلاعات بیش از ۷۰۰ شرکت – برخی از آنها شرکت‌های امنیت سایبری خودشان، گردید."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-integration",{"children":["$","bdi",null,{"children":["#","AI Integration"]}]}],["$","span","saas",{"children":["$","bdi",null,{"children":["#","SaaS"]}]}],["$","span","salesloft-drift",{"children":["$","bdi",null,{"children":["#","Salesloft-Drift"]}]}],["$","span","supply-chain",{"children":["$","bdi",null,{"children":["#","Supply Chain"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-11574",{"href":"/en/news/هوش-مصنوعی-در-۲۰۲۶-رشد-و-تقاضای-امنیتی-ج","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-07T08:31:37.000Z","children":"December 7, 2025"}],["$","h3",null,{"children":"هوش مصنوعی در ۲۰۲۶ رشد و تقاضای امنیتی جدید ایجاد می‌کند"}],["$","p",null,{"children":"شرکت‌های امنیتی را تقویت می‌کند، ممکن است بازار cybersecurity AI را ۴۰٪ رشد دهد و مقررات را سخت‌تر سازد."}]]}],["$","$L3","legacy-9697",{"href":"/en/news/پروژه-امنیتی-atlantis-یک-سیستم-ترکیبی-برای-کش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-18T09:12:43.000Z","children":"October 18, 2025"}],["$","h3",null,{"children":"پروژه امنیتی ATLANTIS: یک سیستم ترکیبی برای کشف و تعمیر خودکار آسیب‌پذیری‌های نرم‌افزاری"}],["$","p",null,{"children":"مقاله جدید در arXiv معرفی می‌کند که گروهی از دانشگاه‌ها و مؤسسات تحقیقاتی پروژه‌ای به نام ATLANTIS را توسعه داده‌اند، سیستمی که با ترکیب مدل زبانی بزرگ (LLM) و تحلیل برنامه (symbolic execution, fuzzing) می‌تواند آسیب‌پذیری‌های نرم‌افزاری را شناسایی و تعمیر کند."}]]}],["$","$L3","legacy-8178",{"href":"/en/news/زنگ-خطر-توسط-deepseek-در-مورد-خروجیهای-سوگیر","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-22T10:16:29.000Z","children":"September 22, 2025"}],["$","h3",null,{"children":"زنگ خطر توسط DeepSeek در مورد خروجی‌های سوگیری‌شده هوش مصنوعی و ریسک سازمانی به صدا درآمد"}],["$","p",null,{"children":"خبر بایاس DeepSeek AI زنگ خطری برای سازمان‌ها و سیاست‌گذاران است که AI را از ابزار نوآوری به میدان ژئوپلیتیک تبدیل کرده است. نفوذ سانسور دولتی چین در خروجی‌های DeepSeek، اعتماد به مدل‌های چینی را تضعیف می‌کند و ریسک‌های امنیتی، عملیاتی و شهرتی را برای سازمان‌ها ایجاد می‌کند. این مشکل سیستمیک، فراتر از DeepSeek، نشان‌ده"}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/هوش-مصنوعی-وارد-فاز-تجاری-میشود-پایا","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"هوش مصنوعی وارد فاز تجاری می‌شود: پایان دوره آزمایشی"}]]}],["$","$L3",null,{"href":"/en/news/مایکروسافت-مدلهای-هوش-مصنوعی-شرکت-anthropic","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"مایکروسافت مدل‌های هوش مصنوعی شرکت Anthropic را به Copilot خود می‌افزاید"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"حمله زنجیره‌ای ناشی از یک اپلیکیشن هوش مصنوعی: افشای اطلاعات صدها شرکت | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"یک شرکت ارائه‌دهنده چت‌بات مبتنی بر هوش مصنوعی (Salesloft-Drift) دچار نفوذ امنیتی شد و این نفوذ منجر به افشای اطلاعات بیش از ۷۰۰ شرکت – برخی از آنها شرکت‌های امنیت سایبری خودشان، گردید."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%AD%D9%85%D9%84%D9%87-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87%D8%A7%DB%8C-%D9%86%D8%A7%D8%B4%DB%8C-%D8%A7%D8%B2-%DB%8C%DA%A9-%D8%A7%D9%BE%D9%84%DB%8C%DA%A9%DB%8C%D8%B4%D9%86-%D9%87%D9%88/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AD%D9%85%D9%84%D9%87-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87%D8%A7%DB%8C-%D9%86%D8%A7%D8%B4%DB%8C-%D8%A7%D8%B2-%DB%8C%DA%A9-%D8%A7%D9%BE%D9%84%DB%8C%DA%A9%DB%8C%D8%B4%D9%86-%D9%87%D9%88/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AD%D9%85%D9%84%D9%87-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87%D8%A7%DB%8C-%D9%86%D8%A7%D8%B4%DB%8C-%D8%A7%D8%B2-%DB%8C%DA%A9-%D8%A7%D9%BE%D9%84%DB%8C%DA%A9%DB%8C%D8%B4%D9%86-%D9%87%D9%88/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AD%D9%85%D9%84%D9%87-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87%D8%A7%DB%8C-%D9%86%D8%A7%D8%B4%DB%8C-%D8%A7%D8%B2-%DB%8C%DA%A9-%D8%A7%D9%BE%D9%84%DB%8C%DA%A9%DB%8C%D8%B4%D9%86-%D9%87%D9%88/"}],["$","meta","16",{"property":"og:title","content":"حمله زنجیره‌ای ناشی از یک اپلیکیشن هوش مصنوعی: افشای اطلاعات صدها شرکت"}],["$","meta","17",{"property":"og:description","content":"یک شرکت ارائه‌دهنده چت‌بات مبتنی بر هوش مصنوعی (Salesloft-Drift) دچار نفوذ امنیتی شد و این نفوذ منجر به افشای اطلاعات بیش از ۷۰۰ شرکت – برخی از آنها شرکت‌های امنیت سایبری خودشان، گردید."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%AD%D9%85%D9%84%D9%87-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87%D8%A7%DB%8C-%D9%86%D8%A7%D8%B4%DB%8C-%D8%A7%D8%B2-%DB%8C%DA%A9-%D8%A7%D9%BE%D9%84%DB%8C%DA%A9%DB%8C%D8%B4%D9%86-%D9%87%D9%88/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"حمله زنجیره‌ای ناشی از یک اپلیکیشن هوش مصنوعی: افشای اطلاعات صدها شرکت"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-09-25T09:00:43.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-09-25T09:02:04.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"حمله زنجیره‌ای ناشی از یک اپلیکیشن هوش مصنوعی: افشای اطلاعات صدها شرکت"}]
+20:["$","meta","30",{"name":"twitter:description","content":"یک شرکت ارائه‌دهنده چت‌بات مبتنی بر هوش مصنوعی (Salesloft-Drift) دچار نفوذ امنیتی شد و این نفوذ منجر به افشای اطلاعات بیش از ۷۰۰ شرکت – برخی از آنها شرکت‌های امنیت سایبری خودشان، گردید."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"حمله زنجیره‌ای ناشی از یک اپلیکیشن هوش مصنوعی: افشای اطلاعات صدها شرکت"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

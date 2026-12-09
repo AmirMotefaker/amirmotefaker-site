@@ -1,0 +1,174 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7b2,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/پیشبینی-افزایش-چشمگیر-مدلهای-frontier-ai-با#article","headline":"پیش‌بینی افزایش چشمگیر مدل‌های frontier AI با آستانه محاسبه بالا","description":"این پیش‌بینی نشان می‌دهد که رقابت بر سر قدرت محاسباتی بالا (Compute) در AI به سطح مقررات خواهد رسید، یعنی برخی مدل‌ها ممکن است به دلیل مصرف شدید محاسباتی تحت کنترل مقررات قرار گیرند.","inLanguage":"en-US","datePublished":"2025-11-01T08:56:05.000Z","dateModified":"2025-11-01T08:57:03.000Z","articleSection":"محاسبات کوانتومی","keywords":"AI, Anthropic, ASIC, Audit, DeepMind, EU AI Act, Frontier AI, Gemini, Google, Google DeepMind, GPU, High-Compute Risk Category, Meta, OpenAI, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/پیشبینی-افزایش-چشمگیر-مدلهای-frontier-ai-با"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/پیشبینی-افزایش-چشمگیر-مدلهای-frontier-ai-با#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"محاسبات کوانتومی","item":"https://amirmotefaker.ir/en/news/پیشبینی-افزایش-چشمگیر-مدلهای-frontier-ai-با"}]}]}4:T2f49,<p>مقاله‌ای علمی منتشر شده درباره روند تعداد مدل‌های <a href="https://arxiv.org/abs/2504.16138" target="_blank">frontier AI</a> (مدل‌هایی که از آستانه محاسبات بسیار بالایی عبور می‌کنند) پیش‌بینی می‌کند که تا پایان سال ۲۰۲۸ تعداد مدل‌هایی که آستانه محاسبات مورد نظر مقررات اروپایی و آمریکایی را رد می‌کنند، به شکل اگزافلاپسی افزایش یابد.<br>مقاله پیش‌بینی می‌کند که تعداد مدل‌هایی که از آستانه 102510^{25}1025 FLOP یا 102610^{26}1026 FLOP عبور می‌کنند، به‌صورت نمایی افزایش خواهند یافت.</p>
+
+<p><strong>تحلیل:</strong></p>
+
+<ul>
+<li>این پیش‌بینی نشان می‌دهد که رقابت بر سر قدرت محاسباتی بالا (Compute) در AI به سطح مقررات خواهد رسید — یعنی برخی مدل‌ها ممکن است به دلیل مصرف شدید محاسباتی تحت کنترل مقررات قرار گیرند.</li>
+
+<li>شرکت‌هایی که زیرساخت محاسباتی قوی دارند، برنده خواهند بود؛ ولی هزینه انرژی، خنک‌سازی، و بهینه‌سازی معماری مدل اهمیت بیشتری می‌یابد.</li>
+
+<li>مقرراتی مانند <strong>قانون AI اروپا</strong> یا چارچوب‌های آمریکایی ممکن است برای مدل‌هایی که به آستانه‌های محاسباتی بسیار بالا نزدیک می‌شوند، الزامات ویژه‌ای قائل شوند.</li>
+
+<li>برای بازارهای نوظهور و کشورهایی مثل ایران، چالش این خواهد بود که بتوانند نه فقط مدل سازی بلکه مصرف انرژی و منابع را مدیریت کنند تا در رقابت جهانی باقی بمانند.</li>
+</ul>
+
+<p>این خبر یکی از <strong>کلیدی‌ترین هشدارها در مسیر آینده هوش مصنوعی در مقیاس بسیار بزرگ (Frontier AI)</strong> است؛ جایی که دیگر مسئله فقط هوشمندی مدل نیست، بلکه <strong>قدرت محاسباتی (Compute Power)</strong> به‌تنهایی می‌تواند تعیین‌کننده قدرت اقتصادی و سیاسی کشورها شود.</p>
+<hr>
+<h3>خلاصه فنی خبر</h3>
+
+<p>مقاله‌ای در <strong>arXiv</strong> با بررسی روند رشد مدل‌های frontier AI — یعنی مدل‌هایی که از آستانه‌های محاسباتی فوق‌العاده بالا عبور می‌کنند — پیش‌بینی می‌کند که تا سال ۲۰۲۸:</p>
+
+<ul>
+<li>تعداد مدل‌هایی که مصرف محاسباتی آن‌ها از حدود <strong>10²⁵ تا 10²⁶ FLOPs</strong> (عملیات شناور در ثانیه) فراتر می‌رود، به‌صورت <strong>نمایی (Exponential)</strong> افزایش می‌یابد؛</li>
+
+<li>این سطح از محاسبه تقریباً معادل هزاران برابر ظرفیت مدل‌هایی مثل <strong>GPT-4 یا Gemini 1.5</strong> است؛</li>
+
+<li>و به همین دلیل، <strong>رگولاتورها در اروپا و آمریکا</strong> احتمالاً مدل‌هایی با مصرف بالای Compute را وارد <strong>دسته نظارتی خاص (High-Compute Risk Category)</strong> خواهند کرد.</li>
+</ul>
+<hr>
+<h3>تحلیل فنی و سیاستی</h3>
+
+<h4>1. <strong>Compute به‌عنوان معیار ریسک مقرراتی</strong></h4>
+
+<p>در مقررات جدید اتحادیه اروپا (EU AI Act) و چارچوب‌های مشابه در آمریکا، یکی از روش‌های تشخیص «مدل‌های پرریسک» نه‌فقط حوزه کاربرد (مثلاً سلامت یا دفاع)، بلکه <strong>میزان قدرت محاسباتی مورد استفاده</strong> است.<br>این یعنی اگر مدلی برای آموزش نیازمند مصرف محاسباتی فراتر از حد مشخصی (مثلاً 10²⁵ FLOP) باشد، باید:</p>
+
+<ul>
+<li>الزامات امنیتی و گزارش‌دهی خاصی را رعایت کند،</li>
+
+<li>فرآیند ممیزی (Audit) داشته باشد،</li>
+
+<li>و حتی ممکن است مشمول محدودیت در صادرات یا انتشار شود.</li>
+</ul>
+<hr>
+<h4>2. <strong>اقتصاد قدرت محاسباتی</strong></h4>
+
+<p>افزایش نمایی در حجم Compute به‌طور مستقیم منجر به رشد انفجاری در <strong>هزینه انرژی، خنک‌سازی دیتاسنترها و تولید GPU/ASICهای تخصصی</strong> می‌شود.<br>برآوردها نشان می‌دهد که آموزش یک مدل در سطح 10²⁶ FLOP ممکن است نیازمند مصرف انرژی معادل <strong>برق یک شهر کوچک در یک هفته</strong> باشد.<br>بنابراین، برندگان این بازی کشورها و شرکت‌هایی خواهند بود که:</p>
+
+<ul>
+<li>به منابع انرژی ارزان و پایدار دسترسی دارند (مثل نروژ، کانادا، ایسلند)</li>
+
+<li>و می‌توانند بهینه‌سازی معماری مدل‌ها (Model Efficiency) را به نقطه اشباع برسانند.</li>
+</ul>
+<hr>
+<h4>3. <strong>چالش‌های اخلاقی و زیست‌محیطی</strong></h4>
+
+<p>افزایش مدل‌های Frontier نه‌تنها مسئله‌ای فنی، بلکه <strong>زیست‌محیطی و ژئوپولیتیکی</strong> است.<br>هرچه Compute بیشتر شود:</p>
+
+<ul>
+<li><strong>ردپای کربن (Carbon Footprint)</strong> آموزش مدل‌ها افزایش می‌یابد،</li>
+
+<li>و <strong>تمرکز قدرت فناوری</strong> در دست تعداد معدودی شرکت بزرگ (OpenAI، Google DeepMind، Anthropic، Meta) شدیدتر می‌شود.</li>
+</ul>
+
+<p>در نتیجه، تنظیم‌گران در حال بررسی این هستند که آیا باید برای Compute، همانند انتشار کربن، <strong>سقف مصرف (Compute Cap)</strong> تعیین شود یا خیر.</p>
+<hr>
+<h4>4. <strong>تأثیر بر کشورهای در حال توسعه و ایران</strong></h4>
+
+<p>برای کشورهایی مانند ایران، ترکیه یا هند، چالش اصلی دوگانه است:</p>
+
+<ol>
+<li><strong>زیرساخت:</strong> محدودیت در دسترسی به GPUهای قدرتمند (به دلیل تحریم یا هزینه)</li>
+
+<li><strong>بهینه‌سازی:</strong> نیاز به توسعه مدل‌های سبک‌تر و کارآمدتر (Efficient AI) که بتوانند در چارچوب‌های محاسباتی کوچک اما با دقت بالا کار کنند.</li>
+</ol>
+
+<p>در واقع، مسیر منطقی برای کشورهایی با محدودیت منابع، <strong>تمرکز بر مدل‌های بهینه (Compute-Efficient Models)</strong>، <strong>هوش مصنوعی ترکیبی (Hybrid AI)</strong> و <strong>استفاده از داده‌های بومی با معماری‌های کم‌هزینه‌تر</strong> است.</p>
+<hr>
+<h3>جمع‌بندی تحلیلی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>محور</th>
+<th>پیام کلیدی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>فنی</strong></td>
+<td>قدرت محاسباتی در حال تبدیل به عامل تعیین‌کننده در توسعه مدل‌های AI است.</td>
+</tr>
+<tr>
+<td><strong>مقرراتی</strong></td>
+<td>مدل‌های بالای آستانه 10²⁵ FLOP به‌زودی مشمول کنترل قانونی در اروپا و آمریکا خواهند شد.</td>
+</tr>
+<tr>
+<td><strong>اقتصادی</strong></td>
+<td>رقابت بر سر Compute موجب تمرکز قدرت در دست چند شرکت معدود خواهد شد.</td>
+</tr>
+<tr>
+<td><strong>اخلاقی و زیست‌محیطی</strong></td>
+<td>رشد نمایی Compute چالش‌های پایداری و عدالت فناوری را تشدید می‌کند.</td>
+</tr>
+<tr>
+<td><strong>راهبردی برای ایران</strong></td>
+<td>تمرکز بر هوش مصنوعی بهینه و کارآمد (Efficient AI) حیاتی است؛ نه صرفاً رقابت در ابعاد بزرگ.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<p><strong>نتیجه نهایی:</strong><br>در آینده نزدیک، «قدرت محاسباتی» همان جایگاهی را پیدا می‌کند که «قدرت نظامی» در قرن بیستم داشت.<br>کشورهایی که به انرژی، زیرساخت و مقررات هوشمندانه دسترسی دارند، تعیین‌کننده مسیر توسعه هوش مصنوعی جهانی خواهند بود.<br>برای ایران و سایر بازارهای نوظهور، مسیر درست نه رقابت در مقیاس، بلکه <strong>نوآوری در بهره‌وری محاسباتی و استفاده بهینه از داده‌های بومی</strong> است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"محاسبات کوانتومی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-01T08:56:05.000Z","children":"November 1, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","محاسبات-کوانتومی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"محاسبات کوانتومی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"پیش‌بینی افزایش چشمگیر مدل‌های frontier AI با آستانه محاسبه بالا"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این پیش‌بینی نشان می‌دهد که رقابت بر سر قدرت محاسباتی بالا (Compute) در AI به سطح مقررات خواهد رسید، یعنی برخی مدل‌ها ممکن است به دلیل مصرف شدید محاسباتی تحت کنترل مقررات قرار گیرند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","asic",{"children":["$","bdi",null,{"children":["#","ASIC"]}]}],["$","span","audit",{"children":["$","bdi",null,{"children":["#","Audit"]}]}],["$","span","deepmind",{"children":["$","bdi",null,{"children":["#","DeepMind"]}]}],["$","span","eu-ai-act",{"children":["$","bdi",null,{"children":["#","EU AI Act"]}]}],["$","span","frontier-ai",{"children":["$","bdi",null,{"children":["#","Frontier AI"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-11292",{"href":"/en/news/ظرفیت-و-توان-محاسباتی-مدلهای-هوش-مصن","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-29T21:21:35.000Z","children":"November 30, 2025"}],["$","h3",null,{"children":"ظرفیت و توان محاسباتی مدل‌های هوش مصنوعی هر ۷ ماه دو برابر می‌شود"}],["$","p",null,{"children":"این یعنی ما در وسط یک شتاب انفجاری در AI هستیم، از تولید محتوا و ابزارهای عمومی تا کاربردهای تخصصی و زیرساختی."}]]}],["$","$L3","legacy-10901",{"href":"/en/news/اتحادیه-اروپا-ai-act-2025-را-با-kill-switch-برای-مدلهای-front","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-20T07:54:53.000Z","children":"November 20, 2025"}],["$","h3",null,{"children":"اتحادیه اروپا AI Act 2025 را با Kill Switch برای مدل‌های frontier اجرایی کرد"}],["$","p",null,{"children":"OpenAI و Google اعلام کردند مدل‌های frontier را در اروپا محدود یا مسدود می‌کنند، شکاف دیجیتال بزرگ‌تر می‌شود."}]]}],["$","$L3","legacy-9374",{"href":"/en/news/حقوق-نشر-و-دعاوی-کپیرایت-علیه-ai-در-وضعی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-09T09:28:48.000Z","children":"October 9, 2025"}],["$","h3",null,{"children":"حقوق نشر و دعاوی کپی‌رایت علیه AI در وضعیت رکود، هیچ حکم جدیدی تا ۲۰۲۶"}],["$","p",null,{"children":"در گزارشی درباره وضعیت انواع دعاوی حقوقی ضد AI، گفته شده است که در سال ۲۰۲۵ هیچ رأی جدیدی درباره استفاده عادلانه (fair use) در آموزش AI صادر نخواهد شد و پرونده‌های مختلف بین شرکت‌ها در مرحله بررسی و تجدیدنظر باقی مانده‌اند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/شی-جینپینگ-پیشنهاد-تاسیس-سازمان-جها","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"شی جین‌پینگ پیشنهاد تاسیس «سازمان جهانی همکاری هوش مصنوعی» را در اجلاس APEC مطرح کرد"}]]}],["$","$L3",null,{"href":"/en/news/تحول-در-شناسایی-استعدادهای-داخلی-با-هو","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"تحول در شناسایی استعدادهای داخلی با هوش مصنوعی در محیط کار"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"پیش‌بینی افزایش چشمگیر مدل‌های frontier AI با آستانه محاسبه بالا | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"این پیش‌بینی نشان می‌دهد که رقابت بر سر قدرت محاسباتی بالا (Compute) در AI به سطح مقررات خواهد رسید، یعنی برخی مدل‌ها ممکن است به دلیل مصرف شدید محاسباتی تحت کنترل مقررات قرار گیرند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D9%BE%DB%8C%D8%B4%D8%A8%DB%8C%D9%86%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DA%86%D8%B4%D9%85%DA%AF%DB%8C%D8%B1-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-frontier-ai-%D8%A8%D8%A7/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%BE%DB%8C%D8%B4%D8%A8%DB%8C%D9%86%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DA%86%D8%B4%D9%85%DA%AF%DB%8C%D8%B1-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-frontier-ai-%D8%A8%D8%A7/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%BE%DB%8C%D8%B4%D8%A8%DB%8C%D9%86%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DA%86%D8%B4%D9%85%DA%AF%DB%8C%D8%B1-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-frontier-ai-%D8%A8%D8%A7/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%BE%DB%8C%D8%B4%D8%A8%DB%8C%D9%86%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DA%86%D8%B4%D9%85%DA%AF%DB%8C%D8%B1-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-frontier-ai-%D8%A8%D8%A7/"}],["$","meta","16",{"property":"og:title","content":"پیش‌بینی افزایش چشمگیر مدل‌های frontier AI با آستانه محاسبه بالا"}],["$","meta","17",{"property":"og:description","content":"این پیش‌بینی نشان می‌دهد که رقابت بر سر قدرت محاسباتی بالا (Compute) در AI به سطح مقررات خواهد رسید، یعنی برخی مدل‌ها ممکن است به دلیل مصرف شدید محاسباتی تحت کنترل مقررات قرار گیرند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D9%BE%DB%8C%D8%B4%D8%A8%DB%8C%D9%86%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DA%86%D8%B4%D9%85%DA%AF%DB%8C%D8%B1-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-frontier-ai-%D8%A8%D8%A7/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"پیش‌بینی افزایش چشمگیر مدل‌های frontier AI با آستانه محاسبه بالا"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-11-01T08:56:05.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-11-01T08:57:03.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"پیش‌بینی افزایش چشمگیر مدل‌های frontier AI با آستانه محاسبه بالا"}]
+20:["$","meta","30",{"name":"twitter:description","content":"این پیش‌بینی نشان می‌دهد که رقابت بر سر قدرت محاسباتی بالا (Compute) در AI به سطح مقررات خواهد رسید، یعنی برخی مدل‌ها ممکن است به دلیل مصرف شدید محاسباتی تحت کنترل مقررات قرار گیرند."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"پیش‌بینی افزایش چشمگیر مدل‌های frontier AI با آستانه محاسبه بالا"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

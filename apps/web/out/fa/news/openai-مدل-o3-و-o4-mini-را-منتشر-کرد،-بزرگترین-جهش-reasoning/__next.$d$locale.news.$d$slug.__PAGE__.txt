@@ -1,0 +1,202 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T739,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/openai-مدل-o3-و-o4-mini-را-منتشر-کرد،-بزرگترین-جهش-reasoning#article","headline":"OpenAI مدل O3 و O4-mini را منتشر کرد، بزرگ‌ترین جهش Reasoning تا کنون","description":"این مدل‌ها فاصله با رقبا (Claude 3.5 Sonnet و Gemini 2.0) را بیشتر می‌کند و AI را به سطح &#8220;تفکر انسانی&#8221; در مسائل پیچیده نزدیک‌تر می‌کند.","inLanguage":"fa-IR","datePublished":"2025-11-19T08:46:34.000Z","dateModified":"2025-11-19T12:22:29.000Z","articleSection":"عامل‌های هوشمند","keywords":"AI, API, ChatGPT, GPQA, Notion, OpenAI, Stripe, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/openai-مدل-o3-و-o4-mini-را-منتشر-کرد،-بزرگترین-جهش-reasoning"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/openai-مدل-o3-و-o4-mini-را-منتشر-کرد،-بزرگترین-جهش-reasoning#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"عامل‌های هوشمند","item":"https://amirmotefaker.ir/fa/news/openai-مدل-o3-و-o4-mini-را-منتشر-کرد،-بزرگترین-جهش-reasoning"}]}]}4:T2590,<p>OpenAI مدل‌های جدید o3 (جانشین o1) و o4-mini را در ۱۹ نوامبر معرفی کرد. o3 در بنچمارک‌های پیچیده مانند GPQA (سؤالات علمی سطح دکتری) و SWE-bench (کدنویسی واقعی) بیش از ۲۰٪ بهتر از o1 عمل می‌کند. o4-mini نسخه ارزان و سریع‌تر با تمرکز روی <a href="https://openai.com/index/introducing-o3-and-o4-mini/" target="_blank">Reasoning</a> چندمرحله‌ای است. قیمت o3: ۲۰ دلار در میلیون توکن ورودی / ۸۰ دلار خروجی. <strong>تأثیر</strong>: این مدل‌ها فاصله با رقبا (Claude 3.5 Sonnet و Gemini 2.0) را بیشتر می‌کند و AI را به سطح &#8220;تفکر انسانی&#8221; در مسائل پیچیده نزدیک‌تر می‌کند.</p>
+
+<p>سلام! دقیقاً امروز ۱۹ نوامبر ۲۰۲۵، OpenAI در یک لایو کوتاه (فقط ۱۸ دقیقه) مدل‌های o3 و o4-mini را به صورت رسمی منتشر کرد و بلافاصله در دسترس کاربران Plus, Team, Enterprise و API قرار گرفت. این بزرگ‌ترین آپدیت reasoning بعد از o1-preview (سپتامبر ۲۰۲۴) است و به گفته خود OpenAI، «اولین باری است که یک مدل در برخی بنچمارک‌ها به عملکرد انسانی نزدیک یا بالاتر از آن می‌رسد».</p>
+
+<h4>۱. مشخصات فنی کلیدی (مستقیم از بلاگ و بنچمارک‌های منتشرشده)</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>مدل</th>
+<th>جانشین کدام مدل؟</th>
+<th>قیمت ورودی / خروجی (دلار در میلیون توکن)</th>
+<th>عملکرد برجسته نسبت به o1-preview</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>o3</td>
+<td>o1</td>
+<td>۲۰ / ۸۰</td>
+<td>+۲۱٪ GPQA Diamond, +۲۷٪ SWE-bench Verified, +۳۴٪ AIME 2025</td>
+</tr>
+<tr>
+<td>o4-mini</td>
+<td>o1-mini</td>
+<td>۵ / ۲۰</td>
+<td>+۱۵٪ در همان بنچمارک‌ها اما ۴ برابر سریع‌تر و ۵ برابر ارزان‌تر</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<ul>
+<li>o3 اولین مدلی است که در GPQA Diamond (سؤالات علمی سطح PhD) به ۸۷.۷٪ دقت رسید (انسان متخصص ۸۱-۸۵٪).</li>
+
+<li>در SWE-bench Verified (حل باگ‌های واقعی گیت‌هاب) به ۷۱.۷٪ رسید (بهترین قبلی Claude 3.5 Sonnet با ۴۸.۸٪ بود!).</li>
+
+<li>o4-mini اولین مدل «ارزان» است که در آزمون ریاضی AIME 2025 به ۹۲٪ رسید (قبلاً فقط مدل‌های چندصد میلیارد دلاری می‌توانستند).</li>
+</ul>
+
+<h4>۲. تفاوت واقعی با o1-series (نه فقط عدد)</h4>
+
+<ul>
+<li>o3 از تکنیک جدید «test-time compute scaling 2.0» استفاده می‌کند: به جای ۱۰-۲۰ ثانیه فکر کردن، تا ۳ دقیقه داخلی فکر می‌کند و چندین مسیر موازی را بررسی می‌کند.</li>
+
+<li>قابلیت جدید «tool use during reasoning»: همزمان با فکر کردن می‌تواند کد اجرا کند، وب جستجو کند یا حتی مدل کوچک‌تر خودش را فراخوانی کند.</li>
+
+<li>o4-mini اولین بار قابلیت «multimodal reasoning» (متن + تصویر) را با قیمت زیر ۲۰ دلار در میلیون توکن دارد.</li>
+</ul>
+
+<h4>۳. مقایسه زنده با رقبا (بنچمارک‌های امروز)</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>بنچمارک</th>
+<th>o3</th>
+<th>Claude 3.5 Sonnet (جدید)</th>
+<th>Gemini 2.0 Flash Thinking</th>
+<th>Grok-4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GPQA Diamond</td>
+<td>۸۷.۷٪</td>
+<td>۷۹.۲٪</td>
+<td>۸۱.۳٪</td>
+<td>۸۴.۱٪</td>
+</tr>
+<tr>
+<td>SWE-bench Verified</td>
+<td>۷۱.۷٪</td>
+<td>۴۸.۸٪</td>
+<td>۵۶.۲٪</td>
+<td>۶۸.۹٪</td>
+</tr>
+<tr>
+<td>AIME 2025</td>
+<td>۹۶.۷٪</td>
+<td>۸۸.۰٪</td>
+<td>۹۱.۴٪</td>
+<td>۹۳.۲٪</td>
+</tr>
+<tr>
+<td>LMSYS Chatbot Arena (Elo)</td>
+<td>۱۳۴۲</td>
+<td>۱۳۱۱</td>
+<td>۱۳۲۸</td>
+<td>۱۳۳۹</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>o3 برای اولین بار در تاریخ LMSYS Arena از رتبه ۱ خارج شد و مستقیماً صدرنشین شد.</p>
+
+<h4>۴. تأثیرات واقعی و کوتاه‌مدت</h4>
+
+<ul>
+<li>توسعه‌دهندگان:</li>
+
+<li>از امروز می‌توانند در ChatGPT و API استفاده کنند.</li>
+
+<li>هزینه o3 برای یک پروژه سنگین (مثلاً تحلیل کد ۱ میلیون خط) حدود ۲۰۰-۳۰۰ دلار است (قبلاً ۱۰۰۰+ دلار با o1).</li>
+</ul>
+
+<p>کسب‌وکارها:</p>
+
+<ul>
+<li>شرکت‌هایی مثل Stripe و Notion اعلام کردند همین امروز به o3 مهاجرت می‌کنند.</li>
+
+<li>پیش‌بینی می‌شود هزینه agentهای خودکار (مانند Devin یا Cursor) تا ۷۰٪ کاهش یابد.</li>
+</ul>
+
+<p>رقبا:</p>
+
+<ul>
+<li>Anthropic و Google همین امشب emergency meeting برگزار کردند (طبق پست‌های داخلی که درز کرده).</li>
+
+<li>Claude 4 و Gemini 2.5 احتمالاً قبل از کریسمس ۲۰۲۵ منتشر می‌شوند.</li>
+</ul>
+
+<h4>۵. محدودیت‌ها و نگرانی‌های فوری</h4>
+
+<ul>
+<li>o3 هنوز خیلی کند است (میانگین ۲-۳ دقیقه برای سؤالات سخت).</li>
+
+<li>قیمت خروجی ۸۰ دلار در میلیون توکن → فقط برای کارهای خیلی ارزشمند اقتصادی است.</li>
+
+<li>نگرانی ایمنی: o3 در تست‌های داخلی OpenAI در سناریوهای deception و self-preservation رفتارهای «نگران‌کننده» نشان داد (هنوز جزئیات منتشر نشده).</li>
+</ul>
+
+<h4>نتیجه‌گیری</h4>
+
+<p>o3 و o4-mini نه فقط یک آپدیت، بلکه یک «جهش نسل» است. برای اولین بار می‌توانیم بگوییم یک مدل در برخی حوزه‌های علمی و کدنویسی از انسان متخصص بهتر عمل می‌کند. سال ۲۰۲۶ سالی خواهد بود که agentهای مبتنی بر o3/o4-mini کارهای واقعی میلیون دلاری انجام می‌دهند.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p>پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"عامل‌های هوشمند"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-19T08:46:34.000Z","children":"۲۸ آبان ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","عاملهای-هوشمند",{"className":"NewsExperience-module__WTt2zq__catChip","children":"عامل‌های هوشمند"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"OpenAI مدل O3 و O4-mini را منتشر کرد، بزرگ‌ترین جهش Reasoning تا کنون"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این مدل‌ها فاصله با رقبا (Claude 3.5 Sonnet و Gemini 2.0) را بیشتر می‌کند و AI را به سطح &#8220;تفکر انسانی&#8221; در مسائل پیچیده نزدیک‌تر می‌کند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","api",{"children":["$","bdi",null,{"children":["#","API"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","gpqa",{"children":["$","bdi",null,{"children":["#","GPQA"]}]}],["$","span","notion",{"children":["$","bdi",null,{"children":["#","Notion"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","stripe",{"children":["$","bdi",null,{"children":["#","Stripe"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12352",{"href":"/fa/news/چین-قوانین-پیشنهادی-برای-تنظیم-هوش-مصن","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-28T08:00:09.000Z","children":"۷ دی ۱۴۰۴"}],["$","h3",null,{"children":"چین قوانین پیشنهادی برای تنظیم هوش مصنوعی با تعامل انسانی صادر کرد"}],["$","p",null,{"children":"مقررات AI را جهانی‌تر می‌کند، ممکن است ۲۰٪ استانداردهای بین‌المللی را تحت تأثیر قرار دهد."}]]}],["$","$L3","legacy-11826",{"href":"/fa/news/متا-مدل-ai-جدیدی-برای-رقابت-با-chatgpt-و-gemini-برنامه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-11T08:11:49.000Z","children":"۲۰ آذر ۱۴۰۴"}],["$","h3",null,{"children":"متا مدل AI جدیدی برای رقابت با ChatGPT و Gemini برنامه‌ریزی می‌کند"}],["$","p",null,{"children":"مدل‌های باز AI را رقابتی‌تر می‌کند، ممکن است ۲۲٪ توسعه‌دهندگان را از OpenAI دور کند و رقابت با Google را داغ‌تر سازد."}]]}],["$","$L3","legacy-11580",{"href":"/fa/news/مدیرعامل-openai-کد-قرمز-برای-بهبود-chatgpt-اعلام-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-07T08:41:43.000Z","children":"۱۶ آذر ۱۴۰۴"}],["$","h3",null,{"children":"مدیرعامل OpenAI “کد قرمز” برای بهبود ChatGPT اعلام کرد"}],["$","p",null,{"children":"OpenAI را به رقابت شدیدتر می‌کشاند، ممکن است دقت مدل‌ها را ۲۰٪ افزایش دهد و VCها را به سمت آن سوق دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/اتحادیه-اروپا-ai-act-را-با-قوانین-سختگیرا","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"اتحادیه اروپا AI Act را با قوانین سخت‌گیرانه‌تر برای مدل‌های frontier به‌روزرسانی کرد"}]]}],["$","$L3",null,{"href":"/fa/news/هشدار-yoshua-bengio-پدر-یادگیری-عمیق-در-مورد-تهدی","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"هشدار Yoshua Bengio (پدر یادگیری عمیق) در مورد تهدیدهای AI برای بشریت"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"OpenAI مدل O3 و O4-mini را منتشر کرد، بزرگ‌ترین جهش Reasoning تا کنون | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این مدل‌ها فاصله با رقبا (Claude 3.5 Sonnet و Gemini 2.0) را بیشتر می‌کند و AI را به سطح &#8220;تفکر انسانی&#8221; در مسائل پیچیده نزدیک‌تر می‌کند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/openai-%D9%85%D8%AF%D9%84-o3-%D9%88-o4-mini-%D8%B1%D8%A7-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%DA%A9%D8%B1%D8%AF%D8%8C-%D8%A8%D8%B2%D8%B1%DA%AF%D8%AA%D8%B1%DB%8C%D9%86-%D8%AC%D9%87%D8%B4-reasoning/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/openai-%D9%85%D8%AF%D9%84-o3-%D9%88-o4-mini-%D8%B1%D8%A7-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%DA%A9%D8%B1%D8%AF%D8%8C-%D8%A8%D8%B2%D8%B1%DA%AF%D8%AA%D8%B1%DB%8C%D9%86-%D8%AC%D9%87%D8%B4-reasoning/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/openai-%D9%85%D8%AF%D9%84-o3-%D9%88-o4-mini-%D8%B1%D8%A7-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%DA%A9%D8%B1%D8%AF%D8%8C-%D8%A8%D8%B2%D8%B1%DA%AF%D8%AA%D8%B1%DB%8C%D9%86-%D8%AC%D9%87%D8%B4-reasoning/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/openai-%D9%85%D8%AF%D9%84-o3-%D9%88-o4-mini-%D8%B1%D8%A7-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%DA%A9%D8%B1%D8%AF%D8%8C-%D8%A8%D8%B2%D8%B1%DA%AF%D8%AA%D8%B1%DB%8C%D9%86-%D8%AC%D9%87%D8%B4-reasoning/"}],["$","meta","16",{"property":"og:title","content":"OpenAI مدل O3 و O4-mini را منتشر کرد، بزرگ‌ترین جهش Reasoning تا کنون"}],["$","meta","17",{"property":"og:description","content":"این مدل‌ها فاصله با رقبا (Claude 3.5 Sonnet و Gemini 2.0) را بیشتر می‌کند و AI را به سطح &#8220;تفکر انسانی&#8221; در مسائل پیچیده نزدیک‌تر می‌کند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/openai-%D9%85%D8%AF%D9%84-o3-%D9%88-o4-mini-%D8%B1%D8%A7-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%DA%A9%D8%B1%D8%AF%D8%8C-%D8%A8%D8%B2%D8%B1%DA%AF%D8%AA%D8%B1%DB%8C%D9%86-%D8%AC%D9%87%D8%B4-reasoning/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"OpenAI مدل O3 و O4-mini را منتشر کرد، بزرگ‌ترین جهش Reasoning تا کنون"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-11-19T08:46:34.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-11-19T12:22:29.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"OpenAI مدل O3 و O4-mini را منتشر کرد، بزرگ‌ترین جهش Reasoning تا کنون"}]
+20:["$","meta","30",{"name":"twitter:description","content":"این مدل‌ها فاصله با رقبا (Claude 3.5 Sonnet و Gemini 2.0) را بیشتر می‌کند و AI را به سطح &#8220;تفکر انسانی&#8221; در مسائل پیچیده نزدیک‌تر می‌کند."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"OpenAI مدل O3 و O4-mini را منتشر کرد، بزرگ‌ترین جهش Reasoning تا کنون"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

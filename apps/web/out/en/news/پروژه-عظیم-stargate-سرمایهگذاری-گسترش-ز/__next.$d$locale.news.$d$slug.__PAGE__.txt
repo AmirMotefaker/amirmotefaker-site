@@ -1,0 +1,117 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7c2,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/پروژه-عظیم-stargate-سرمایهگذاری-گسترش-ز#article","headline":"پروژه عظیم «Stargate» — سرمایه‌گذاری/گسترش زیرساختی بزرگ با نقش OpenAI، Oracle، SoftBank و شرکای سخت‌افزاری","description":"مقیاس سرمایه‌گذاری و تجمع ظرفیت محاسباتی می‌تواند دسترسی به مدل‌های بزرگ را متمرکز کند، هزینه آموزش/خدمت‌دهی را دگرگون کند و قدرت چانه‌زنی بازیگران اکوسیستم (شرکت‌های ابری، فروشندگان چیپ، ارائه‌دهندگان خدمات دیتاسنتر) را تغییر دهد.","inLanguage":"en-US","datePublished":"2025-09-26T13:20:38.000Z","dateModified":"2025-09-30T19:16:42.000Z","articleSection":"مراکز داده","keywords":"AI, Data Center, OpenAI, Oracle, SoftBank, Stargate, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/پروژه-عظیم-stargate-سرمایهگذاری-گسترش-ز"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/پروژه-عظیم-stargate-سرمایهگذاری-گسترش-ز#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"مراکز داده","item":"https://amirmotefaker.ir/en/news/پروژه-عظیم-stargate-سرمایهگذاری-گسترش-ز"}]}]}4:T25b7,<p>گزارش‌ها و اعلامیه‌ها از برنامه‌های گسترده برای ساخت چند <a href="https://openai.com/index/five-new-stargate-sites/" target="_blank">دیتاسنتر بزرگ AI</a> (چند سایت در آمریکا و مجموعه‌ای از قراردادهای زیرساختی و تامین چیپ) خبر می‌دهند؛ ارقام سرمایه‌گذاری بسیار بالا (صده‌ها میلیارد یا نیم‌تریلیون در بازه‌های مختلف گزارش‌شده) و مشارکت بازیگران بزرگ اعلام شده است. <br>چرا مهم است: مقیاس <a href="https://www.reuters.com/business/media-telecom/openai-oracle-softbank-plan-five-new-ai-data-centers-500-billion-stargate-2025-09-23/" target="_blank">سرمایه‌گذاری و تجمع ظرفیت محاسباتی</a> می‌تواند دسترسی به مدل‌های بزرگ را متمرکز کند، هزینه آموزش/خدمت‌دهی را دگرگون کند و قدرت چانه‌زنی بازیگران اکوسیستم (شرکت‌های ابری، فروشندگان چیپ، ارائه‌دهندگان خدمات دیتاسنتر) را تغییر دهد.<br>تأثیر فوری/میانی: شرکت‌های کوچک‌تر ممکن است تحت فشار هزینه و رقابت قرار گیرند؛ فرصت برای فراهم‌کنندگان دیتاسنتر، برق و خنک‌سازی؛ ریسک‌های زنجیره‌تأمین (چیپ، انرژی) افزایش می‌یابد.<br>توصیه عملی: بازیگران صنعتی باید سناریوهای هزینه/دسترسی محاسباتی را به‌روز کنند، و برای قراردادهای بلندمدت با عرضه‌کنندگان زیرساخت مذاکره یا به دنبال همکاری‌های هم‌پوشان باشند.</p>
+
+<h3>۱) بستر و جزئیات پروژه</h3>
+
+<p>پروژه <strong>«Stargate»</strong> عنوان یکی از بزرگ‌ترین برنامه‌های تاریخ برای توسعه زیرساخت محاسباتی هوش مصنوعی است. بازیگران اصلی شامل <strong>OpenAI، Oracle، SoftBank</strong> و شرکای سخت‌افزاری (مانند تولیدکنندگان GPU/ASIC و شرکت‌های ساخت دیتاسنتر) هستند.</p>
+
+<ul>
+<li>چندین <strong>ابر‌دیتاسنتر در آمریکا</strong> به‌عنوان فاز اول پروژه تعریف شده‌اند.</li>
+
+<li>سرمایه‌گذاری‌ها در گزارش‌ها از <strong>صدها میلیارد دلار تا نزدیک نیم‌تریلیون دلار</strong> تخمین زده شده است.</li>
+
+<li>تمرکز اصلی بر <strong>ظرفیت پردازشی برای مدل‌های Foundation</strong> (مدل‌های بزرگ چندمنظوره زبانی، تصویری و چندوجهی) و <strong>زیرساخت برای ارائه در مقیاس جهانی</strong> است.</li>
+
+<li>علاوه بر ساخت دیتاسنتر، قراردادهای <strong>تأمین چیپ‌های نسل جدید (GPU، ASIC، TPU-like)</strong> و <strong>تکنولوژی خنک‌سازی پیشرفته</strong> بسته شده است.</li>
+</ul>
+<hr>
+<h3>۲) چرا مهم است؟</h3>
+
+<ol>
+<li><strong>تمرکز ظرفیت محاسباتی</strong>: چنین پروژه‌ای دسترسی به قدرت پردازشی کلان را در دست چند بازیگر محدود قرار می‌دهد؛ این موضوع می‌تواند آینده‌ی رقابت AI را انحصاری‌تر کند.</li>
+
+<li><strong>تغییر قواعد هزینه</strong>: هزینه آموزش مدل‌های بزرگ و ارائه سرویس‌های عمومی (مانند ChatGPT یا Copilotهای تخصصی) دگرگون خواهد شد. ممکن است ورود شرکت‌های کوچک‌تر به این حوزه دشوارتر شود.</li>
+
+<li><strong>قدرت چانه‌زنی</strong>: شرکت‌های فعال در دیتاسنتر، تأمین انرژی، خنک‌سازی و چیپ‌های پیشرفته به یکباره به بازیگران استراتژیک تبدیل می‌شوند.</li>
+
+<li><strong>اثر ژئوپلیتیک</strong>: وقتی چنین پروژه‌هایی در خاک آمریکا ساخته می‌شود، دسترسی کشورهای دیگر به ظرفیت محاسباتی ممکن است وابسته به سیاست‌های آمریکا شود. این موضوع احتمالاً به <strong>واگرایی تکنولوژیک</strong> (ایجاد پروژه‌های موازی در اروپا، چین، هند، خاورمیانه) منجر خواهد شد.</li>
+</ol>
+<hr>
+<h3>۳) تأثیرات کوتاه‌مدت و میان‌مدت</h3>
+
+<ul>
+<li><strong>بازار چیپ و انرژی</strong>: فشار سنگین روی زنجیره تأمین چیپ‌های پیشرفته (NVIDIA، AMD، TSMC) و همچنین نیاز گسترده به انرژی الکتریکی و سیستم‌های خنک‌سازی.</li>
+
+<li><strong>رقابت قیمتی در سرویس‌ها</strong>: احتمالاً سرویس‌های مصرف‌کننده AI در کوتاه‌مدت ارزان‌تر می‌شوند (به دلیل مقیاس بالا) اما برای شرکت‌های کوچک، هزینه توسعه و نگهداری مدل‌ها بالا خواهد رفت.</li>
+
+<li><strong>فرصت برای ارائه‌دهندگان زیرساخت</strong>: شرکت‌های دیتاسنتر محلی، اپراتورهای انرژی‌های تجدیدپذیر، و تأمین‌کنندگان راهکارهای خنک‌سازی فرصت همکاری یا سرمایه‌گذاری دارند.</li>
+
+<li><strong>ریسک تمرکز بیش از حد</strong>: اگر ظرفیت محاسباتی بیش از حد در اختیار چند کنسرسیوم قرار گیرد، اکوسیستم نوآوری ممکن است به‌جای گستردگی، به سمت انحصار برود.</li>
+</ul>
+<hr>
+<h3>۴) پیامدهای بلندمدت</h3>
+
+<ul>
+<li><strong>انحصار قدرت AI</strong>: شرکت‌های درگیر می‌توانند به «ابرقدرت‌های فناوری» تبدیل شوند، مشابه موقعیتی که گوگل یا آمازون در دوران اینترنت به دست آوردند.</li>
+
+<li><strong>استانداردهای جدید در مقیاس دیتاسنتر</strong>: فناوری‌های خنک‌سازی مایع، طراحی چیپ‌های اختصاصی و مدل‌های انرژی پایدار به استانداردهای رایج تبدیل خواهند شد.</li>
+
+<li><strong>وابستگی کشورها</strong>: کشورهایی که نتوانند پروژه‌های موازی ایجاد کنند، مجبور به خرید سرویس از این غول‌ها خواهند بود؛ این وابستگی مشابه وابستگی به نفت یا اینترنت در گذشته است.</li>
+
+<li><strong>تغییر در مدل‌های کسب‌وکار AI</strong>: به‌جای فروش مدل‌ها، احتمالاً مدل‌های آینده به‌صورت <strong>زیرساخت-محور (AI-as-a-Infrastructure)</strong> عرضه می‌شوند.</li>
+</ul>
+<hr>
+<h3>۵) توصیه‌های عملی برای سازمان‌ها</h3>
+
+<ol>
+<li><strong>بازنگری در هزینه‌های محاسباتی</strong>: سازمان‌ها باید مدل‌های مالی خود را به‌روز کنند و سناریوهایی برای افزایش هزینه یا محدودیت دسترسی به GPU/TPU در نظر بگیرند.</li>
+
+<li><strong>قراردادهای بلندمدت</strong>: هر شرکتی که به ظرفیت کلان نیاز دارد (مثلاً در بانکداری، داروسازی، امنیت سایبری) بهتر است زودتر قراردادهای بلندمدت با تأمین‌کنندگان ببندد.</li>
+
+<li><strong>چندابری (Multi-cloud) و هم‌پوشانی</strong>: اتکا به یک ارائه‌دهنده پرریسک است؛ باید استراتژی چندمنبعی طراحی شود.</li>
+
+<li><strong>سرمایه‌گذاری در انرژی پایدار</strong>: دیتاسنترهای آینده بدون انرژی تجدیدپذیر پایدار نمی‌مانند. همکاری با پروژه‌های انرژی سبز به یک مزیت رقابتی تبدیل خواهد شد.</li>
+
+<li><strong>نوآوری در لایه‌های بالاتر</strong>: برای استارتاپ‌ها بهتر است تمرکز روی اپلیکیشن‌ها، داده‌های اختصاصی و راه‌حل‌های بومی باشد تا رقابت مستقیم بر سر زیرساخت.</li>
+</ol>
+<hr>
+<p>✅ جمع‌بندی:<br>«Stargate» فقط یک پروژه دیتاسنتری نیست، بلکه <strong>تلاشی برای تسلط بر آینده اکوسیستم هوش مصنوعی</strong> است. همان‌طور که اینترنت بدون زیرساخت جهانی معنا نداشت، AI هم بدون چنین ظرفیت‌هایی به بلوغ نمی‌رسد. اما سؤال اصلی این است: آیا این تمرکز قدرت، به پیشرفت جهانی کمک می‌کند یا یک «ابر انحصار» جدید می‌سازد؟<br><br></p>
+<p><a href="https://primesys.ir/" target="_blank"><strong>پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</strong></a></p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"مراکز داده"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-26T13:20:38.000Z","children":"September 26, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["4"," ","min read"]}],[["$","span","مراکز-داده",{"className":"NewsExperience-module__WTt2zq__catChip","children":"مراکز داده"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"پروژه عظیم «Stargate» — سرمایه‌گذاری/گسترش زیرساختی بزرگ با نقش OpenAI، Oracle، SoftBank و شرکای سخت‌افزاری"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"مقیاس سرمایه‌گذاری و تجمع ظرفیت محاسباتی می‌تواند دسترسی به مدل‌های بزرگ را متمرکز کند، هزینه آموزش/خدمت‌دهی را دگرگون کند و قدرت چانه‌زنی بازیگران اکوسیستم (شرکت‌های ابری، فروشندگان چیپ، ارائه‌دهندگان خدمات دیتاسنتر) را تغییر دهد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","data-center",{"children":["$","bdi",null,{"children":["#","Data Center"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","oracle",{"children":["$","bdi",null,{"children":["#","Oracle"]}]}],["$","span","softbank",{"children":["$","bdi",null,{"children":["#","SoftBank"]}]}],["$","span","stargate",{"children":["$","bdi",null,{"children":["#","Stargate"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"Linked portfolio products"}],["$","div",null,{"children":[["$","$L3","fahmio",{"href":"/en/products/fahmio","children":["Fahmio"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-8357",{"href":"/en/news/openai-با-همکاری-اوراکل-و-سافتبانک،-مراکز","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-25T08:37:35.000Z","children":"September 25, 2025"}],["$","h3",null,{"children":"OpenAI با همکاری اوراکل و سافت‌بانک، مراکز داده ایالات متحده را گسترش می‌دهد"}],["$","p",null,{"children":"این مراکز قرار است ظرفیت محاسباتی پروژه Stargate را به تقریباً ۷ گیگاوات برساند و این در حالی است که تعهد اولیه پروژه، دستیابی به ۱۰ گیگاوات و سرمایه‌گذاری ۵۰۰ میلیارد دلاری تا پایان سال ۲۰۲۵ بوده است."}]]}],["$","$L3","legacy-8300",{"href":"/en/news/پروژه-عظیم-استارگیت-و-گسترش-زیرساخت","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-24T14:00:42.000Z","children":"September 24, 2025"}],["$","h3",null,{"children":"پروژه عظیم «استارگیت» و گسترش زیرساخت‌های مراکز داده AI"}],["$","p",null,{"children":"OpenAI، Oracle و SoftBank طرح مشترکی را به نام Stargate راه‌اندازی کرده‌اند تا پنج مرکز داده جدید ویژه هوش مصنوعی بسازند."}]]}],["$","$L3","legacy-12315",{"href":"/en/news/توسعه-مراکز-داده-جدید-در-دسامبر-۲۰۲۵","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-26T08:48:09.000Z","children":"December 26, 2025"}],["$","h3",null,{"children":"توسعه مراکز داده جدید در دسامبر ۲۰۲۵"}],["$","p",null,{"children":"زیرساخت فناوری را تقویت می‌کند، ممکن است ۲۰٪ ظرفیت cloud را افزایش دهد."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/تصویب-توافق-حقوقی-بزرگ-بین-یک-شرکت-ai-و-نو","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"تصویب توافق حقوقی بزرگ بین یک شرکت AI و نویسندگان"}]]}],["$","$L3",null,{"href":"/en/news/سازمان-ملل-گفتگوی-جهانی-درباره-حکمرا","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"سازمان ملل «گفتگوی جهانی درباره حکمرانی هوش مصنوعی» را راه‌اندازی کرد"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"پروژه عظیم «Stargate» — سرمایه‌گذاری/گسترش زیرساختی بزرگ با نقش OpenAI، Oracle، SoftBank و شرکای سخت‌افزاری | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"مقیاس سرمایه‌گذاری و تجمع ظرفیت محاسباتی می‌تواند دسترسی به مدل‌های بزرگ را متمرکز کند، هزینه آموزش/خدمت‌دهی را دگرگون کند و قدرت چانه‌زنی بازیگران اکوسیستم (شرکت‌های ابری، فروشندگان چیپ، ارائه‌دهندگان خدمات دیتاسنتر) را تغییر دهد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D8%B9%D8%B8%DB%8C%D9%85-stargate-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DA%AF%D8%B3%D8%AA%D8%B1%D8%B4-%D8%B2/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D8%B9%D8%B8%DB%8C%D9%85-stargate-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DA%AF%D8%B3%D8%AA%D8%B1%D8%B4-%D8%B2/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D8%B9%D8%B8%DB%8C%D9%85-stargate-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DA%AF%D8%B3%D8%AA%D8%B1%D8%B4-%D8%B2/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D8%B9%D8%B8%DB%8C%D9%85-stargate-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DA%AF%D8%B3%D8%AA%D8%B1%D8%B4-%D8%B2/"}],["$","meta","16",{"property":"og:title","content":"پروژه عظیم «Stargate» — سرمایه‌گذاری/گسترش زیرساختی بزرگ با نقش OpenAI، Oracle، SoftBank و شرکای سخت‌افزاری"}],["$","meta","17",{"property":"og:description","content":"مقیاس سرمایه‌گذاری و تجمع ظرفیت محاسباتی می‌تواند دسترسی به مدل‌های بزرگ را متمرکز کند، هزینه آموزش/خدمت‌دهی را دگرگون کند و قدرت چانه‌زنی بازیگران اکوسیستم (شرکت‌های ابری، فروشندگان چیپ، ارائه‌دهندگان خدمات دیتاسنتر) را تغییر دهد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D8%B9%D8%B8%DB%8C%D9%85-stargate-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DA%AF%D8%B3%D8%AA%D8%B1%D8%B4-%D8%B2/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}]
+10:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+16:true
+2f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1d:["$","meta","24",{"property":"og:image:alt","content":"پروژه عظیم «Stargate» — سرمایه‌گذاری/گسترش زیرساختی بزرگ با نقش OpenAI، Oracle، SoftBank و شرکای سخت‌افزاری"}]
+1e:["$","meta","25",{"property":"og:type","content":"article"}]
+1f:["$","meta","26",{"property":"article:published_time","content":"2025-09-26T13:20:38.000Z"}]
+20:["$","meta","27",{"property":"article:modified_time","content":"2025-09-30T19:16:42.000Z"}]
+21:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","29",{"name":"twitter:title","content":"پروژه عظیم «Stargate» — سرمایه‌گذاری/گسترش زیرساختی بزرگ با نقش OpenAI، Oracle، SoftBank و شرکای سخت‌افزاری"}]
+23:["$","meta","30",{"name":"twitter:description","content":"مقیاس سرمایه‌گذاری و تجمع ظرفیت محاسباتی می‌تواند دسترسی به مدل‌های بزرگ را متمرکز کند، هزینه آموزش/خدمت‌دهی را دگرگون کند و قدرت چانه‌زنی بازیگران اکوسیستم (شرکت‌های ابری، فروشندگان چیپ، ارائه‌دهندگان خدمات دیتاسنتر) را تغییر دهد."}]
+24:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+25:["$","meta","32",{"name":"twitter:image:alt","content":"پروژه عظیم «Stargate» — سرمایه‌گذاری/گسترش زیرساختی بزرگ با نقش OpenAI، Oracle، SoftBank و شرکای سخت‌افزاری"}]
+26:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+27:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+28:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+29:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2a:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2b:["$","$L2f","38",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

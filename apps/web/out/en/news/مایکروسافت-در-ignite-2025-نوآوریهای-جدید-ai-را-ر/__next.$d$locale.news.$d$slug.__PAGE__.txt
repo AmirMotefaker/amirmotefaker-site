@@ -1,0 +1,185 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T747,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/مایکروسافت-در-ignite-2025-نوآوریهای-جدید-ai-را-ر#article","headline":"مایکروسافت در Ignite 2025 نوآوری‌های جدید AI را رونمایی می‌کند","description":"این به‌روزرسانی‌ها بهره‌وری کسب‌وکارها را افزایش می‌دهد و رقابت با Google Gemini و OpenAI را تشدید می‌کند، با کاربردهای واقعی در cybersecurity و cloud.","inLanguage":"en-US","datePublished":"2025-11-18T08:58:20.000Z","dateModified":"2025-11-19T12:34:46.000Z","articleSection":"عامل‌های هوشمند","keywords":"AI, AI Agent, Azure, Gemini, Google, Microsoft, Microsoft Copilot, Microsoft Ignite, OpenAI, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/مایکروسافت-در-ignite-2025-نوآوریهای-جدید-ai-را-ر"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/مایکروسافت-در-ignite-2025-نوآوریهای-جدید-ai-را-ر#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"عامل‌های هوشمند","item":"https://amirmotefaker.ir/en/news/مایکروسافت-در-ignite-2025-نوآوریهای-جدید-ai-را-ر"}]}]}4:T2c9d,<p>مایکروسافت در رویداد Ignite 2025 (۱۸ نوامبر) پیشرفت‌های AI مانند Copilot Mode در Edge، ادغام بهتر Azure AI و ابزارهای جدید برای developers را معرفی کرد. تمرکز روی AI agents و multimodal capabilities برای enterprise. <strong>تأثیر</strong>: این به‌روزرسانی‌ها بهره‌وری کسب‌وکارها را افزایش می‌دهد و رقابت با Google Gemini و OpenAI را تشدید می‌کند، با کاربردهای واقعی در cybersecurity و cloud.</p>
+
+<p>سلام! رویداد <a href="https://partner.microsoft.com/en-ph/blog/article/microsoft-ignite-2025-know-before-you-go" target="_blank">Microsoft Ignite 2025</a> که دقیقاً امروز ۱۸ نوامبر ۲۰۲۵ (و ادامه تا ۲۱ نوامبر) به صورت مجازی و حضوری در شیکاگو برگزار شد، یکی از بزرگ‌ترین اعلامیه‌های سال مایکروسافت در حوزه AI و cloud بود. ساتیا نادلا و تیم Azure AI بیش از ۱۰۰ نوآوری جدید را معرفی کردند که عمدتاً روی سه محور اصلی متمرکز بودند:</p>
+
+<ol>
+<li>AI Agents (عامل‌های هوشمند خودمختار)</li>
+
+<li>Multimodal &amp; Reasoning پیشرفته</li>
+
+<li>Copilot Everywhere + Enterprise-grade security</li>
+</ol>
+
+<p>این اعلامیه‌ها مستقیماً Azure AI، Microsoft 365 Copilot، GitHub Copilot و Edge را هدف قرار داده‌اند و مایکروسافت را در مسابقه AI enterprise جلوتر از Google Gemini Enterprise و OpenAI o1-pro می‌برند. تحلیل بر اساس keynote ساتیا نادلا، بلاگ رسمی Microsoft، گزارش‌های TechCrunch، The Verge و پست‌های زنده Ignite است.</p>
+
+<h4>۱. زمینه و اهمیت Ignite 2025</h4>
+
+<ul>
+<li>Ignite همیشه رویداد &#8220;enterprise-first&#8221; مایکروسافت بوده، اما امسال بیش از ۷۰٪ محتوا به AI اختصاص داشت.</li>
+
+<li>مایکروسافت در ۲۰۲۵ بیش از ۸۵ میلیارد دلار CapEx برای AI هزینه کرده و حالا می‌خواهد نشان دهد که این سرمایه‌گذاری‌ها به محصول واقعی تبدیل شده‌اند.</li>
+
+<li>رقبا: Google Cloud Next در اکتبر Gemini 2.0 Flash Thinking را معرفی کرد؛ OpenAI هفته گذشته o1-pro را برای enterprise منتشر کرد → Ignite پاسخ مستقیم مایکروسافت بود.</li>
+</ul>
+
+<h4>۲. مهم‌ترین نوآوری‌های رونمایی‌شده (۱۸ نوامبر)</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>دسته‌بندی</th>
+<th>محصول جدید / ویژگی کلیدی</th>
+<th>جزئیات فنی و کاربرد واقعی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI Agents</td>
+<td>Microsoft 365 Copilot Agents (در Public Preview)</td>
+<td>کاربران می‌توانند بدون کدنویسی Agent بسازند (مثلاً &#8220;Agent فروش که ایمیل‌ها را تحلیل کند و CRM را آپدیت کند&#8221;). تا ۱۰ Agent به صورت همزمان فعال.</td>
+</tr>
+<tr>
+<td> </td>
+<td>Azure AI Agent Service (GA در دسامبر ۲۰۲۵)</td>
+<td>پلتفرم کامل برای ساخت Agentهای custom با ابزارهای خارجی (SharePoint, SAP, ServiceNow). پشتیبانی از multi-agent orchestration.</td>
+</tr>
+<tr>
+<td>Multimodal &amp; Reasoning</td>
+<td>Azure AI Foundry – مدل‌های جدید reasoning (Phi-4 Reasoning, o3-mini-high)</td>
+<td>دقت reasoning در بنچمارک‌های پیچیده تا ۳۰٪ بالاتر از o1-preview؛ هزینه ۷۵٪ کمتر.</td>
+</tr>
+<tr>
+<td> </td>
+<td>Copilot Vision در Edge (Rolling out حالا)</td>
+<td>مرورگر Edge حالا می‌تواند صفحه وب را &#8220;ببیند&#8221; و تحلیل کند (مثلاً &#8220;این جدول قیمت‌ها را مقایسه کن&#8221;). دومین نسل Copilot Vision پس از Copilot Daily.</td>
+</tr>
+<tr>
+<td>Developer Tools</td>
+<td>GitHub Copilot X 2025 – Agent Mode + Autopilot</td>
+<td>Copilot حالا می‌تواند کل PR را بنویسد، تست کند و merge کند (با تأیید انسانی). دقت کد ۴۰٪ بالاتر.</td>
+</tr>
+<tr>
+<td> </td>
+<td>Azure AI Studio – &#8220;Bring Your Own Model&#8221; + Fine-tuning بدون کد</td>
+<td>هر مدل (Llama 3.1, Mistral, Gemma) را می‌توان مستقیم در Azure fine-tune کرد؛ هزینه ۵۰٪ کمتر از رقبا.</td>
+</tr>
+<tr>
+<td>Security &amp; Governance</td>
+<td>Microsoft Purview AI Oversight + Copilot Compliance</td>
+<td>اولین ابزار enterprise که تمام Agentها و promptها را audit می‌کند؛ جلوگیری از data leakage.</td>
+</tr>
+<tr>
+<td>Infrastructure</td>
+<td>Azure Maia 2 + Cobalt 2 chips (در پیش‌نمایش) + ND H200 v5 instances</td>
+<td>چیپ‌های اختصاصی مایکروسافت با ۲ برابر عملکرد و ۳۰٪ مصرف انرژی کمتر نسبت به نسل قبلی.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h4>۳. مثال‌های عملی از keynote</h4>
+
+<ul>
+<li>دمو زنده: یک Agent در Microsoft Teams که تمام ایمیل‌ها، چت‌ها و فایل‌های پروژه را خواند و گزارش هفتگی کامل با نمودار ساخت – بدون یک خط کد.</li>
+
+<li>دمو Edge Copilot Vision: کاربر صفحه آمازون را باز کرد و گفت &#8220;ارزان‌ترین لپ‌تاپ با RTX 4070 و ۳۲ گیگ رم را پیدا کن&#8221; → Copilot جدول مقایسه ساخت و لینک خرید داد.</li>
+
+<li>Fortune 500 مشتری: شرکت Volvo اعلام کرد با Azure AI Agent Service زمان پردازش سفارشات قطعات را از ۳ روز به ۳ ساعت رسانده.</li>
+</ul>
+
+<h4>۴. تأثیرات و رقابت</h4>
+
+<ul>
+<li>بهره‌وری enterprise: مایکروسافت ادعا می‌کند سازمان‌هایی که Microsoft 365 Copilot + Agents را استفاده کنند، ۴۰-۶۰٪ زمان کمتری برای کارهای تکراری صرف می‌کنند.</li>
+
+<li>رقابت مستقیم:
+<ul>
+<li>Google: Gemini for Workspace هنوز Agent واقعی ندارد (فقط Actions محدود).</li>
+
+<li>OpenAI: o1-pro قوی در reasoning است، اما فاقد اکوسیستم enterprise مایکروسافت (Teams, SharePoint, Power Platform).</li>
+
+<li>Anthropic: Claude Enterprise هنوز در مرحله اولیه Agentهاست.</li>
+</ul>
+</li>
+
+<li>بازار سهام: سهام MSFT پس از keynote حدود ۱.۵٪ بالا رفت (در زمان نوشتن این تحلیل).</li>
+</ul>
+
+<h4>۵. محدودیت‌ها و چالش‌ها</h4>
+
+<ul>
+<li>قیمت‌گذاری: Agentهای پیشرفته هنوز گران هستند (هر Agent فعال ≈ ۲۰-۳۰ دلار در ماه به ازای هر کاربر).</li>
+
+<li>حریم خصوصی: برخی مشتریان بزرگ (بانک‌ها) هنوز نگران ذخیره‌سازی داده در ابر هستند، هرچند Purview بسیار قوی است.</li>
+
+<li>رقابت چیپ: Maia 2 و Cobalt 2 هنوز با Nvidia Blackwell فاصله دارند (عملکرد ≈ ۷۰٪ Blackwell).</li>
+</ul>
+
+<h4>نتیجه‌گیری</h4>
+
+<p>Ignite 2025 نشان داد که مایکروسافت دیگر فقط &#8220;شریک OpenAI&#8221; نیست؛ حالا خودش یک پلتفرم کامل AI Agent برای enterprise دارد که از Google و OpenAI در کاربردهای واقعی سازمانی جلوتر است. ترکیب Copilot Vision در Edge + Agentهای بدون کد + Azure AI Foundry، مایکروسافت را به &#8220;سیستم عامل هوش مصنوعی سازمانی&#8221; تبدیل کرده. اگر سازمانی هستید که از Microsoft 365 استفاده می‌کنید، ۲۰۲۶ سالی خواهد بود که مجبورید Agentها را جدی بگیرید – وگرنه رقبایتان جدی می‌گیرند!</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p>پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"عامل‌های هوشمند"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-18T08:58:20.000Z","children":"November 18, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","عاملهای-هوشمند",{"className":"NewsExperience-module__WTt2zq__catChip","children":"عامل‌های هوشمند"}],["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}],["$","span","کسبوکار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"کسب‌و‌کار"}]]]}],["$","h1",null,{"children":"مایکروسافت در Ignite 2025 نوآوری‌های جدید AI را رونمایی می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این به‌روزرسانی‌ها بهره‌وری کسب‌وکارها را افزایش می‌دهد و رقابت با Google Gemini و OpenAI را تشدید می‌کند، با کاربردهای واقعی در cybersecurity و cloud."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-agent",{"children":["$","bdi",null,{"children":["#","AI Agent"]}]}],["$","span","azure",{"children":["$","bdi",null,{"children":["#","Azure"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","microsoft",{"children":["$","bdi",null,{"children":["#","Microsoft"]}]}],["$","span","microsoft-copilot",{"children":["$","bdi",null,{"children":["#","Microsoft Copilot"]}]}],["$","span","microsoft-ignite",{"children":["$","bdi",null,{"children":["#","Microsoft Ignite"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10764",{"href":"/en/news/سرمایهگذاریهای-ai-غولهای-فناوری-ر","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-17T07:33:13.000Z","children":"November 17, 2025"}],["$","h3",null,{"children":"سرمایه‌گذاری‌های AI غول‌های فناوری را ضعیف‌تر می‌کند"}],["$","p",null,{"children":"سرمایه‌گذاران را وادار به بازنگری در ارزش‌گذاری شرکت‌های tech می‌کند و ممکن است به تمرکز بیشتر بر AI سودآور (مانند ابزارهای کاربردی) منجر شود، در حالی که استارت‌آپ‌های کوچک‌تر فرصت رشد پیدا می‌کنند."}]]}],["$","$L3","legacy-12014",{"href":"/en/news/meta-مدل-llama-4-1-را-با-قابلیتهای-agentic-پیشرفته-منتش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-17T10:37:03.000Z","children":"December 17, 2025"}],["$","h3",null,{"children":"Meta مدل Llama 4.1 را با قابلیت‌های agentic پیشرفته منتشر کرد، دقت ۹۸٪ در وظایف زنجیره‌ای"}],["$","p",null,{"children":"مدل‌های باز را پیشرفته‌تر می‌کند، ممکن است ۲۵٪ توسعه‌دهندگان را به Llama سوق دهد و رقابت با Claude را داغ‌تر سازد."}]]}],["$","$L3","legacy-10970",{"href":"/en/news/عرضه-grok-4-1-توسط-xai","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-22T10:00:02.000Z","children":"November 22, 2025"}],["$","h3",null,{"children":"عرضه Grok 4.1 توسط xAI"}],["$","p",null,{"children":"Grok 4.1‌ «هوش احساسی» بالاتری دارد: در ارزیابی «EQ-Bench3» نمره خوبی گرفته و نشان‌دهنده بهبود در مکالمات عاطفی است."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/هزینههای-inference-ai-بیش-از-۲۸۰-برابر-کاهش-یاف","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"هزینه‌های inference AI بیش از ۲۸۰ برابر کاهش یافته"}]]}],["$","$L3",null,{"href":"/en/news/پیشرفتهای-کوانتومی-و-ai-با-همکاری-optqc-برا","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"پیشرفت‌های کوانتومی و AI با همکاری OptQC برای کامپیوترهای کوانتومی نوری"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"مایکروسافت در Ignite 2025 نوآوری‌های جدید AI را رونمایی می‌کند | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"این به‌روزرسانی‌ها بهره‌وری کسب‌وکارها را افزایش می‌دهد و رقابت با Google Gemini و OpenAI را تشدید می‌کند، با کاربردهای واقعی در cybersecurity و cloud."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D8%AF%D8%B1-ignite-2025-%D9%86%D9%88%D8%A2%D9%88%D8%B1%DB%8C%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-ai-%D8%B1%D8%A7-%D8%B1/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D8%AF%D8%B1-ignite-2025-%D9%86%D9%88%D8%A2%D9%88%D8%B1%DB%8C%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-ai-%D8%B1%D8%A7-%D8%B1/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D8%AF%D8%B1-ignite-2025-%D9%86%D9%88%D8%A2%D9%88%D8%B1%DB%8C%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-ai-%D8%B1%D8%A7-%D8%B1/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D8%AF%D8%B1-ignite-2025-%D9%86%D9%88%D8%A2%D9%88%D8%B1%DB%8C%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-ai-%D8%B1%D8%A7-%D8%B1/"}],["$","meta","16",{"property":"og:title","content":"مایکروسافت در Ignite 2025 نوآوری‌های جدید AI را رونمایی می‌کند"}],["$","meta","17",{"property":"og:description","content":"این به‌روزرسانی‌ها بهره‌وری کسب‌وکارها را افزایش می‌دهد و رقابت با Google Gemini و OpenAI را تشدید می‌کند، با کاربردهای واقعی در cybersecurity و cloud."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D8%AF%D8%B1-ignite-2025-%D9%86%D9%88%D8%A2%D9%88%D8%B1%DB%8C%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-ai-%D8%B1%D8%A7-%D8%B1/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"مایکروسافت در Ignite 2025 نوآوری‌های جدید AI را رونمایی می‌کند"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-11-18T08:58:20.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-11-19T12:34:46.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"مایکروسافت در Ignite 2025 نوآوری‌های جدید AI را رونمایی می‌کند"}]
+20:["$","meta","30",{"name":"twitter:description","content":"این به‌روزرسانی‌ها بهره‌وری کسب‌وکارها را افزایش می‌دهد و رقابت با Google Gemini و OpenAI را تشدید می‌کند، با کاربردهای واقعی در cybersecurity و cloud."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"مایکروسافت در Ignite 2025 نوآوری‌های جدید AI را رونمایی می‌کند"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

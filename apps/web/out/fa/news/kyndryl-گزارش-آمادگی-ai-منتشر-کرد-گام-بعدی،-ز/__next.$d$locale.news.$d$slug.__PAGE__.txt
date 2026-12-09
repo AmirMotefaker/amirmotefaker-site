@@ -1,0 +1,133 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T85a,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/kyndryl-گزارش-آمادگی-ai-منتشر-کرد-گام-بعدی،-ز#article","headline":"Kyndryl «گزارش آمادگی AI» منتشر کرد: گام بعدی، زیرساخت و مهارت","description":"گزارش جدید Kyndryl بر اساس پاسخ‌های ۳٬۷۰۰ مدیر ارشد در ۲۱ کشور نشان می‌دهد که شرکت‌ها در حال شاهد بازگشت سرمایه ناشی از سرمایه‌گذاری‌های هوش مصنوعی هستند، اما با این حال با چالش‌های بنیادینی مثل نیاز به مدرن‌سازی زیرساخت، مقیاس‌سازی نوآوری و مهارت‌های نیروی انسانی مواجه‌اند.","inLanguage":"fa-IR","datePublished":"2025-10-20T08:45:51.000Z","dateModified":"2025-10-20T08:50:22.000Z","articleSection":"آموزش","keywords":"AI, Cloud Infrastructure, Data Center, Data Engineering, Experimental Phase, GPU, Infrastructure Phase, Kyndryl, MLOps, Operational Phase, ROI, Skill, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/kyndryl-گزارش-آمادگی-ai-منتشر-کرد-گام-بعدی،-ز"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/kyndryl-گزارش-آمادگی-ai-منتشر-کرد-گام-بعدی،-ز#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"آموزش","item":"https://amirmotefaker.ir/fa/news/kyndryl-گزارش-آمادگی-ai-منتشر-کرد-گام-بعدی،-ز"}]}]}4:T25e1,<p>گزارش جدید <a href="https://www.prnewswire.com/news-releases/kyndryl-readiness-report-ai-delivers-early-returns-pushing-enterprises-to-a-tipping-point-302588446.html" target="_blank">Kyndryl</a> بر اساس پاسخ‌های ۳٬۷۰۰ مدیر ارشد در ۲۱ کشور نشان می‌دهد که شرکت‌ها در حال شاهد بازگشت سرمایه ناشی از سرمایه‌گذاری‌های هوش مصنوعی هستند، اما با این حال با چالش‌های بنیادینی مثل نیاز به مدرن‌سازی زیرساخت، مقیاس‌سازی نوآوری و مهارت‌های نیروی انسانی مواجه‌اند.<br><strong>تحلیل:</strong> این یعنی گذار از دست‌کاری اولیه AI به مرحله‌ای که زیرساخت واقعی (دیتاسنترها، شبکه، سخت‌افزار، مهارت‌ها) اهمیت دارد. شرکت‌هایی که فقط مدل‌های AI به کار گرفته‌اند، ممکن است در مقیاس‌بندی یا بازده دچار عقب‌افتادگی شوند.</p>
+
+<p>تحلیل دقیق‌تر و عمیق‌تر این خبر چنین است:</p>
+
+<p>گزارش Kyndryl در واقع یکی از معدود شاخص‌های بین‌المللی است که نشان می‌دهد <strong>هوش مصنوعی از فاز آزمایشی و نمایشی، وارد فاز عملیاتی و زیرساختی</strong> شده است. وقتی ۳٬۷۰۰ مدیر ارشد از ۲۱ کشور در مورد چالش‌ها صحبت می‌کنند، داده به‌خوبی نشان می‌دهد که:</p>
+
+<ol>
+<li><strong>بازگشت سرمایه (ROI)</strong> از پروژه‌های هوش مصنوعی در حال تحقق است — یعنی دیگر بحث “آیا باید سرمایه‌گذاری کنیم؟” نیست، بلکه “چطور بهره‌وری را بالا ببریم؟” مطرح است.</li>
+
+<li><strong>نقطه ضعف اصلی شرکت‌ها، مهارت و زیرساخت است.</strong> مدل‌های AI آماده‌اند، اما بدون شبکه پایدار، سیستم‌های ذخیره‌سازی مدرن، GPUهای بهینه و تیم‌های متخصص داده، نمی‌توانند به مقیاس برسند.</li>
+
+<li><strong>مرحله جدید رقابت در AI، از مدل به زیرساخت منتقل می‌شود.</strong> شرکت‌هایی که زیرساخت و مهارت‌های انسانی‌شان را هم‌زمان توسعه دهند، می‌توانند از هزینه‌های سنگین و تأخیر در بهره‌وری جلوگیری کنند.</li>
+
+<li>Kyndryl با انتشار این گزارش عملاً در حال <strong>موضع‌گیری تجاری هوشمندانه</strong> است: این شرکت خود ارائه‌دهنده خدمات زیرساخت و مشاوره است و با این داده‌ها، بازار جدیدی از «خدمات تحول زیرساخت برای AI» را مشروعیت می‌بخشد.</li>
+</ol>
+
+<p>🔹 <strong>جمع‌بندی:</strong><br>دوره‌ی “ساخت مدل‌های AI” در حال پایان است؛ آینده از آنِ سازمان‌هایی است که بتوانند <strong>زیرساخت، داده و نیروی انسانی ماهر</strong> را هم‌زمان مدرن‌سازی کنند.<br>به بیان دیگر، <strong>رقابت آینده در AI نه در مدل‌ها، بلکه در قابلیت اجراست.</strong></p>
+
+<h3>۱. فاز آزمایشی (Experimental Phase)</h3>
+
+<p>در این مرحله — که از حدود ۲۰۱۹ تا ۲۰۲۴ جریان داشت — بیشتر شرکت‌ها:</p>
+
+<ul>
+<li>در حال <strong>تست مدل‌های AI</strong> بودند (مثلاً ChatGPT، Copilot، Midjourney و مدل‌های داخلی)؛</li>
+
+<li>پروژه‌هایشان بیشتر <strong>محدود و غیرحیاتی</strong> بود (مثل تولید محتوا، تحلیل داده‌های کوچک، پاسخ به مشتری و اتوماسیون ساده)؛</li>
+
+<li>تمرکز روی <strong>نمایش قابلیت‌ها و اثبات مفهوم (PoC)</strong> بود، نه مقیاس.</li>
+</ul>
+
+<p>📌 هدف این دوره: فهمیدن اینکه «آیا AI واقعاً برای ما کاربرد دارد؟»</p>
+<hr>
+<h3>۲. فاز عملیاتی (Operational Phase)</h3>
+
+<p>در سال ۲۰۲۵، AI از مرحله &#8220;تجربه کردن&#8221; به مرحله &#8220;کار کردن واقعی&#8221; رسیده است.<br>شرکت‌ها حالا در حال:</p>
+
+<ul>
+<li><strong>ادغام AI با فرآیندهای اصلی کسب‌وکار</strong> (مثل بانکداری، لجستیک، بیمه، آموزش یا تولید صنعتی) هستند؛</li>
+
+<li><strong>ایجاد تیم‌های داخلی AI Ops (هوش مصنوعی عملیاتی)</strong> برای پایش، بهینه‌سازی و ایمن‌سازی مدل‌ها؛</li>
+
+<li>استفاده از <strong>عامل‌های خودکار (Agentic AI)</strong> برای تصمیم‌گیری و اجرا.</li>
+</ul>
+
+<p>📌 در این فاز، AI دیگر ابزار کمکی نیست — بلکه بخشی از <strong>هسته‌ی تصمیم‌سازی و اجرا</strong> شده است.</p>
+<hr>
+<h3>۳. فاز زیرساختی (Infrastructure Phase)</h3>
+
+<p>اما مرحله‌ای که در سال ۲۰۲۵ در حال آغاز است، حتی عمیق‌تر است:</p>
+
+<ul>
+<li>شرکت‌ها متوجه شده‌اند که <strong>بدون زیرساخت مناسب، AI در مقیاس عمل نمی‌کند.</strong></li>
+
+<li>نیاز به <strong>مرکز داده‌های بهینه، GPUهای پرقدرت، شبکه‌های با تأخیر پایین، سیستم‌های ذخیره‌سازی سریع و امنیت داده قوی</strong> حیاتی شده است.</li>
+
+<li>همچنین، <strong>نیروی انسانی متخصص در MLOps، Data Engineering و Cloud Infrastructure</strong> کمبود شدیدی دارد.</li>
+</ul>
+
+<p>📌 در این فاز، تمرکز از «مدل‌های هوش مصنوعی» به سمت <strong>زیرساخت و مهارت‌های انسانی</strong> جابه‌جا می‌شود.</p>
+<hr>
+<h3>جمع‌بندی:</h3>
+
+<blockquote>
+<p>در فاز جدید، برنده‌ها نه کسانی‌اند که بهترین مدل‌ها را دارند، بلکه آن‌هایی‌اند که می‌توانند این مدل‌ها را <strong>پایدار، امن و در مقیاس صنعتی</strong> اجرا کنند.</p>
+</blockquote>
+
+<p>به زبان ساده:<br>دوران “نمایش AI” تمام شده؛ دوران “ساختن سیستم‌های واقعی مبتنی بر AI” تازه شروع شده است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"آموزش"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-20T08:45:51.000Z","children":"۲۸ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","آموزش",{"className":"NewsExperience-module__WTt2zq__catChip","children":"آموزش"}],["$","span","سخت-افزار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سخت افزار"}],["$","span","مراکز-داده",{"className":"NewsExperience-module__WTt2zq__catChip","children":"مراکز داده"}]]]}],["$","h1",null,{"children":"Kyndryl «گزارش آمادگی AI» منتشر کرد: گام بعدی، زیرساخت و مهارت"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"گزارش جدید Kyndryl بر اساس پاسخ‌های ۳٬۷۰۰ مدیر ارشد در ۲۱ کشور نشان می‌دهد که شرکت‌ها در حال شاهد بازگشت سرمایه ناشی از سرمایه‌گذاری‌های هوش مصنوعی هستند، اما با این حال با چالش‌های بنیادینی مثل نیاز به مدرن‌سازی زیرساخت، مقیاس‌سازی نوآوری و مهارت‌های نیروی انسانی مواجه‌اند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2e:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2f:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","cloud-infrastructure",{"children":["$","bdi",null,{"children":["#","Cloud Infrastructure"]}]}],["$","span","data-center",{"children":["$","bdi",null,{"children":["#","Data Center"]}]}],["$","span","data-engineering",{"children":["$","bdi",null,{"children":["#","Data Engineering"]}]}],["$","span","experimental-phase",{"children":["$","bdi",null,{"children":["#","Experimental Phase"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","infrastructure-phase",{"children":["$","bdi",null,{"children":["#","Infrastructure Phase"]}]}],["$","span","kyndryl",{"children":["$","bdi",null,{"children":["#","Kyndryl"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L3","fahmio",{"href":"/fa/products/fahmio","children":["فهمیو"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10830",{"href":"/fa/news/هزینههای-inference-ai-بیش-از-۲۸۰-برابر-کاهش-یاف","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-18T09:20:16.000Z","children":"۲۷ آبان ۱۴۰۴"}],["$","h3",null,{"children":"هزینه‌های inference AI بیش از ۲۸۰ برابر کاهش یافته"}],["$","p",null,{"children":"این روند AI را دموکراتیک‌تر می‌کند اما چالش‌های زیست‌محیطی ایجاد می‌کند و رقابت جهانی را برجسته می‌سازد."}]]}],["$","$L3","legacy-10709",{"href":"/fa/news/گویانا-میزبان-مرکز-داده-ai-تا-ظرفیت-۱۰۰-م","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-15T08:59:00.000Z","children":"۲۴ آبان ۱۴۰۴"}],["$","h3",null,{"children":"گویانا میزبان مرکز داده AI تا ظرفیت ۱۰۰ مگاوات شد"}],["$","p",null,{"children":"این پروژه شامل استفاده از ابررایانه‌های CS-3 Cerebras، آموزش و ارتقای نیروی انسانی محلی، و توسعه زیست‌بوم فناوری در آن کشور است."}]]}],["$","$L3","legacy-9625",{"href":"/fa/news/meta-بهصورت-استراتژیک-با-arm-همکاری-میکند","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-16T09:02:15.000Z","children":"۲۴ مهر ۱۴۰۴"}],["$","h3",null,{"children":"Meta به‌صورت استراتژیک با Arm همکاری می‌کند تا سیستم توصیه‌گر AI خود را مبتنی بر معماری Arm بسازد"}],["$","p",null,{"children":"Meta اعلام کرده است که در پروژه‌ای جدید از پلتفرم‌های مبتنی بر معماری Arm در مراکز داده خود استفاده خواهد کرد تا سیستم‌های توصیه‌گر (AI ranking / personalization) در پلتفرم‌هایی مثل فیس‌بوک و اینستاگرام را با بهره‌وری بهتر به اجرا درآورد."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/تیم-کوک-اعلام-کرد-apple-intelligence-ورود-سریعتری","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"تیم کوک اعلام کرد «Apple Intelligence» ورود سریع‌تری به بازار چین دارد"}]]}],["$","$L3",null,{"href":"/fa/news/فناوری-برق-و-خنکسازی-مراکز-داده-به-عن-2","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"فناوری برق و خنک‌سازی مراکز داده به عنوان گلوگاه AI معرفی می‌شود"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Kyndryl «گزارش آمادگی AI» منتشر کرد: گام بعدی، زیرساخت و مهارت | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"گزارش جدید Kyndryl بر اساس پاسخ‌های ۳٬۷۰۰ مدیر ارشد در ۲۱ کشور نشان می‌دهد که شرکت‌ها در حال شاهد بازگشت سرمایه ناشی از سرمایه‌گذاری‌های هوش مصنوعی هستند، اما با این حال با چالش‌های بنیادینی مثل نیاز به مدرن‌سازی زیرساخت، مقیاس‌سازی نوآوری و مهارت‌های نیروی انسانی مواجه‌اند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/kyndryl-%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%A2%D9%85%D8%A7%D8%AF%DA%AF%DB%8C-ai-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%DA%A9%D8%B1%D8%AF-%DA%AF%D8%A7%D9%85-%D8%A8%D8%B9%D8%AF%DB%8C%D8%8C-%D8%B2/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/kyndryl-%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%A2%D9%85%D8%A7%D8%AF%DA%AF%DB%8C-ai-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%DA%A9%D8%B1%D8%AF-%DA%AF%D8%A7%D9%85-%D8%A8%D8%B9%D8%AF%DB%8C%D8%8C-%D8%B2/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/kyndryl-%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%A2%D9%85%D8%A7%D8%AF%DA%AF%DB%8C-ai-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%DA%A9%D8%B1%D8%AF-%DA%AF%D8%A7%D9%85-%D8%A8%D8%B9%D8%AF%DB%8C%D8%8C-%D8%B2/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/kyndryl-%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%A2%D9%85%D8%A7%D8%AF%DA%AF%DB%8C-ai-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%DA%A9%D8%B1%D8%AF-%DA%AF%D8%A7%D9%85-%D8%A8%D8%B9%D8%AF%DB%8C%D8%8C-%D8%B2/"}],["$","meta","16",{"property":"og:title","content":"Kyndryl «گزارش آمادگی AI» منتشر کرد: گام بعدی، زیرساخت و مهارت"}],["$","meta","17",{"property":"og:description","content":"گزارش جدید Kyndryl بر اساس پاسخ‌های ۳٬۷۰۰ مدیر ارشد در ۲۱ کشور نشان می‌دهد که شرکت‌ها در حال شاهد بازگشت سرمایه ناشی از سرمایه‌گذاری‌های هوش مصنوعی هستند، اما با این حال با چالش‌های بنیادینی مثل نیاز به مدرن‌سازی زیرساخت، مقیاس‌سازی نوآوری و مهارت‌های نیروی انسانی مواجه‌اند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/kyndryl-%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%A2%D9%85%D8%A7%D8%AF%DA%AF%DB%8C-ai-%D9%85%D9%86%D8%AA%D8%B4%D8%B1-%DA%A9%D8%B1%D8%AF-%DA%AF%D8%A7%D9%85-%D8%A8%D8%B9%D8%AF%DB%8C%D8%8C-%D8%B2/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}]}],"$L2d"]}]
+10:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+16:true
+30:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1d:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1e:["$","meta","24",{"property":"og:image:alt","content":"Kyndryl «گزارش آمادگی AI» منتشر کرد: گام بعدی، زیرساخت و مهارت"}]
+1f:["$","meta","25",{"property":"og:type","content":"article"}]
+20:["$","meta","26",{"property":"article:published_time","content":"2025-10-20T08:45:51.000Z"}]
+21:["$","meta","27",{"property":"article:modified_time","content":"2025-10-20T08:50:22.000Z"}]
+22:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+23:["$","meta","29",{"name":"twitter:title","content":"Kyndryl «گزارش آمادگی AI» منتشر کرد: گام بعدی، زیرساخت و مهارت"}]
+24:["$","meta","30",{"name":"twitter:description","content":"گزارش جدید Kyndryl بر اساس پاسخ‌های ۳٬۷۰۰ مدیر ارشد در ۲۱ کشور نشان می‌دهد که شرکت‌ها در حال شاهد بازگشت سرمایه ناشی از سرمایه‌گذاری‌های هوش مصنوعی هستند، اما با این حال با چالش‌های بنیادینی مثل نیاز به مدرن‌سازی زیرساخت، مقیاس‌سازی نوآوری و مهارت‌های نیروی انسانی مواجه‌اند."}]
+25:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+26:["$","meta","32",{"name":"twitter:image:alt","content":"Kyndryl «گزارش آمادگی AI» منتشر کرد: گام بعدی، زیرساخت و مهارت"}]
+27:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+28:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+29:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2a:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2b:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2c:["$","$L30","38",{}]
+2d:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

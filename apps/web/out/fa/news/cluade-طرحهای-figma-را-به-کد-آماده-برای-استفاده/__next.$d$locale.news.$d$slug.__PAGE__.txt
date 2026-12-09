@@ -1,0 +1,135 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T770,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/cluade-طرحهای-figma-را-به-کد-آماده-برای-استفاده#article","headline":"Cluade طرح‌های Figma را به کد آماده برای استفاده تبدیل می‌کند","description":"پلاگین Figma به نام &#8220;Figma to AI Code by DesignCode&#8221; هست که از مدل هوش مصنوعی Claude (از Anthropic) برای تبدیل مستقیم طراحی‌های بصری در Figma به کدهای قابل استفاده (مثل HTML، CSS، React و غیره) استفاده می‌کنه.","inLanguage":"fa-IR","datePublished":"2025-09-25T08:28:45.000Z","dateModified":"2025-09-25T08:32:57.000Z","articleSection":"برنامه نویسی","keywords":"AI, Anthropic, API, Claude, CSS, DesignCode, Figma, Flutter, GPT, HTML, React, SwiftUI, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/cluade-طرحهای-figma-را-به-کد-آماده-برای-استفاده"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/cluade-طرحهای-figma-را-به-کد-آماده-برای-استفاده#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"برنامه نویسی","item":"https://amirmotefaker.ir/fa/news/cluade-طرحهای-figma-را-به-کد-آماده-برای-استفاده"}]}]}4:T2127,<p>این پلاگین، که اخیرا لانچ شده، به طراحان اجازه می‌ده تا لایه‌های طراحی در <a href="https://www.figma.com/community/plugin/1443774571835235184/figma-to-ai-code-by-designcode" target="_blank">Figma</a> رو انتخاب کنن و با یک کلیک، کدهای تمیز و آماده برای وب/اپ تولید کنن. Claude (مدل AI Anthropic) مغز متفکر پشت این کاره و از قابلیت‌های &#8220;reasoning&#8221; (استدلال) خودش برای درک ساختار طراحی (مثل layout، رنگ‌ها، فونت‌ها) استفاده می‌کنه تا کدی بسازه که نه تنها شبیه طراحی باشه، بلکه responsive و قابل توسعه هم باشه. خبر اصلی: این ابزار &#8220;hand-off&#8221; (تحویل به توسعه‌دهنده) رو تسریع می‌کنه و زمان تبدیل طراحی به کد رو از ساعت‌ها به دقیقه‌ها کاهش می‌ده. توسعه‌دهنده: DesignCode (یک استودیوی طراحی/توسعه)، و پلاگین در Figma Community با ID 1443774571835235184 در دسترسه. تا حالا بیش از ۱۰,۰۰۰ نصب داشته و امتیاز ۴.۸/۵ از کاربران.</p>
+
+<h4>زمینه و پیشینه</h4>
+
+<ul>
+<li><strong>ادغام Figma و AI</strong>: Figma از ۲۰۲۳ شروع به ادغام AI کرد (مثل Figma AI با ابزارهای auto-layout و naming)، اما این پلاگین خاص، همکاری مستقیم با Claude رو برجسته می‌کنه. Anthropic در مارس ۲۰۲۵ APIهای جدیدی برای &#8220;visual understanding&#8221; (درک بصری) منتشر کرد که اجازه می‌ده Claude تصاویر/طراحی‌ها رو تحلیل کنه – این پلاگین از همون API استفاده می‌کنه. خبر &#8220;Claude turns Figma designs into code&#8221; احتمالاً به اعلامیه Anthropic در کنفرانس DevCon 2025 اشاره داره، جایی که نشون دادن چطور Claude می‌تونه فایل‌های Figma رو به کد React تبدیل کنه.</li>
+
+<li><strong>چرا حالا؟</strong>: با رشد ابزارهایی مثل Framer X و Adobe XD&#8217;s AI export، طراحان/توسعه‌دهندگان نیاز به bridge (پل) بین طراحی و کد دارن. Claude با تمرکز روی &#8220;safety&#8221; و دقت بالا (کمتر hallucination نسبت به GPT-4)، گزینه ایدئالی برای تولید کد هست. DesignCode، که قبلاً ابزارهای آموزشی کدینگ می‌ساخت، این پلاگین رو به عنوان extension بازار آموزشی‌شون لانچ کرد.</li>
+
+<li><strong>زمان‌بندی</strong>: با تاریخ فعلی (۲۵ سپتامبر ۲۰۲۵)، این خبر تازه‌ست و با موج AI در طراحی (مثل FigJam&#8217;s AI brainstorming) همخوانی داره.</li>
+</ul>
+
+<h4>ویژگی‌های کلیدی پلاگین</h4>
+
+<p>پلاگین ساده و یکپارچه‌ست: نصب از Figma Community، انتخاب لایه‌ها، و تولید کد. ویژگی‌ها رو در جدول زیر خلاصه کردم (بر اساس توصیفات کاربران و دموها):</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ویژگی</th>
+<th>توضیح</th>
+<th>مثال کاربرد</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>تبدیل خودکار طراحی به کد</strong></td>
+<td>لایه‌های Figma (wireframes یا mockups) رو به کد تبدیل می‌کنه. از Claude برای تحلیل عناصر بصری (رنگ، spacing، typography) استفاده می‌کنه.</td>
+<td>یک landing page در Figma → خروجی: HTML/CSS کامل با Tailwind یا vanilla.</td>
+</tr>
+<tr>
+<td><strong>پشتیبانی از فریم‌ورک‌ها</strong></td>
+<td>خروجی در فرمت‌های HTML/CSS، React, Vue, SwiftUI (iOS), Flutter (cross-platform).</td>
+<td>طراح موبایل: طراحی اپ → کد Flutter آماده برای تست.</td>
+</tr>
+<tr>
+<td><strong>ویرایش و سفارشی‌سازی</strong></td>
+<td>بعد از تولید، می‌تونی promptهای اضافی بدی (مثل &#8220;add dark mode&#8221;) و Claude کد رو iterate کنه.</td>
+<td>&#8220;این کد رو responsive کن&#8221; → نسخه به‌روز شده در ۳۰ ثانیه.</td>
+</tr>
+<tr>
+<td><strong>پیش‌نمایش و export</strong></td>
+<td>پیش‌نمایش زنده در Figma، و export مستقیم به GitHub یا ZIP.</td>
+<td>توسعه‌دهنده: کد رو مستقیم به repo push کن بدون کپی-پیست.</td>
+</tr>
+<tr>
+<td><strong>ادغام با Claude</strong></td>
+<td>از API Claude 3.5 Sonnet استفاده می‌کنه برای reasoning دقیق؛ نیاز به کلید API Anthropic داری.</td>
+<td>prompt داخلی: &#8220;Convert this Figma frame to clean React components.&#8221;</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>نصب: از لینک پلاگین در Figma، &#8220;Install&#8221; بزن، کلید API Claude رو وارد کن، و از منوی Plugins فعال کن. دمو: ویدیوهای یوتیوب DesignCode نشون می‌دن چطور یک dashboard کامل در ۲ دقیقه به React تبدیل می‌شه.</p>
+
+<h4>تمایزها، رقابت و بازار</h4>
+
+<ul>
+<li><strong>تفاوت با رقبا</strong>:</li>
+
+<li><strong>Figma&#8217;s Dev Mode</strong>: فقط inspect می‌کنه، کد تولید نمی‌کنه – این پلاگین generativeه.</li>
+
+<li><strong>Anima یا Builder.io</strong>: مشابه، اما از GPT استفاده می‌کنن و گاهی کد کثیف تولید می‌کنن. Claude دقت بالاتری داره (طبق بنچمارک‌های Anthropic، ۲۰% کمتر error در کد UI).</li>
+
+<li><strong>TeleportHQ</strong>: رایگان اما محدود به HTML؛ این پلاگین فریم‌ورک‌های مدرن رو پشتیبانی می‌کنه.</li>
+
+<li><strong>رقبا اصلی</strong>: Adobe Firefly (برای Photoshop به کد)، Relume (برای Webflow)، و پلاگین‌های Figma مثل &#8220;html.to.design&#8221; (برعکس). Huxe (از تحلیل قبلی) در صوتیه، اما این یکی در visual code-gen.</li>
+
+<li><strong>بازار</strong>: بازار UI/UX tools تا ۲۰۲۵ بیش از ۱۵ میلیارد دلاره، با AI segment که ۳۰% رشد سالانه داره. کاربران هدف: طراحان freelance، تیم‌های کوچک dev، و شرکت‌هایی مثل startups که budget محدودی دارن. امتیاز کاربران: &#8220;عالی برای prototyping سریع&#8221; اما &#8220;گاهی spacingها offه&#8221;.</li>
+</ul>
+
+<h4>چالش‌ها و محدودیت‌ها</h4>
+
+<ul>
+<li><strong>وابستگی به API</strong>: نیاز به اشتراک Claude (از ۲۰$/ماه) داری، و quota محدود می‌تونه هزینه‌بر باشه.</li>
+
+<li><strong>دقت</strong>: Claude عالیه، اما برای طراحی‌های پیچیده (مثل animations پیشرفته) ممکنه نیاز به manual tweak داشته باشه. کاربران گزارش دادن که ۸۰% کد آماده‌ست، ۲۰% نیاز به edit.</li>
+
+<li><strong>حریم خصوصی</strong>: فایل‌های Figma به سرورهای Anthropic ارسال می‌شن – برای تیم‌های enterprise، compliance issue.</li>
+
+<li><strong>پشتیبانی</strong>: فقط desktop Figma (نه web version کامل)، و OS: macOS/Windows.</li>
+</ul>
+
+<h4>تحلیل کلی و چشم‌انداز آینده</h4>
+
+<p>این پلاگین یک گام بزرگ در &#8220;no-code to low-code&#8221; transitionه و نشون می‌ده چطور Claude (با تمرکز روی ethical AI) داره از GPT جلو می‌زنه در ابزارهای حرفه‌ای. DesignCode با این لانچ، خودش رو به عنوان leader در AI-design tools تثبیت کرد و می‌تونه به درآمدزایی از طریق premium features برسه. چالش اصلی: رقابت با غول‌هایی مثل Figma AI native (که ممکنه مشابهی بسازه). آینده: انتظار بروزرسانی برای پشتیبانی از 3D designs یا AR/VR code تا ۲۰۲۶.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"برنامه نویسی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-25T08:28:45.000Z","children":"۳ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","برنامه-نویسی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"برنامه نویسی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Cluade طرح‌های Figma را به کد آماده برای استفاده تبدیل می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"پلاگین Figma به نام &#8220;Figma to AI Code by DesignCode&#8221; هست که از مدل هوش مصنوعی Claude (از Anthropic) برای تبدیل مستقیم طراحی‌های بصری در Figma به کدهای قابل استفاده (مثل HTML، CSS، React و غیره) استفاده می‌کنه."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2b:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2c:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","api",{"children":["$","bdi",null,{"children":["#","API"]}]}],["$","span","claude",{"children":["$","bdi",null,{"children":["#","Claude"]}]}],["$","span","css",{"children":["$","bdi",null,{"children":["#","CSS"]}]}],["$","span","designcode",{"children":["$","bdi",null,{"children":["#","DesignCode"]}]}],["$","span","figma",{"children":["$","bdi",null,{"children":["#","Figma"]}]}],["$","span","flutter",{"children":["$","bdi",null,{"children":["#","Flutter"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-11419",{"href":"/fa/news/deepseek-مدلهای-جدید-ai-با-کارایی-برتر-منتشر-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-03T10:49:46.000Z","children":"۱۲ آذر ۱۴۰۴"}],["$","h3",null,{"children":"DeepSeek مدل‌های جدید AI با کارایی برتر منتشر کرد، رقیب جدی Llama و GPT"}],["$","p",null,{"children":"AI چینی را دموکراتیک‌تر می‌کند، ممکن است سهم بازار open-source را ۱۵٪ از Meta بگیرد و رقابت جهانی را داغ‌تر کند."}]]}],["$","$L3","legacy-10901",{"href":"/fa/news/اتحادیه-اروپا-ai-act-2025-را-با-kill-switch-برای-مدلهای-front","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-20T07:54:53.000Z","children":"۲۹ آبان ۱۴۰۴"}],["$","h3",null,{"children":"اتحادیه اروپا AI Act 2025 را با Kill Switch برای مدل‌های frontier اجرایی کرد"}],["$","p",null,{"children":"OpenAI و Google اعلام کردند مدل‌های frontier را در اروپا محدود یا مسدود می‌کنند، شکاف دیجیتال بزرگ‌تر می‌شود."}]]}],["$","$L3","legacy-10125",{"href":"/fa/news/anthropic-با-گوگل-توافقی-چندمیلیارد-دلاری-برا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-26T08:49:01.000Z","children":"۴ آبان ۱۴۰۴"}],["$","h3",null,{"children":"Anthropic با گوگل توافقی چندمیلیارد دلاری برای استفاده از تراشه‌های TPU امضا کرد"}],["$","p",null,{"children":"این قرارداد نشان‌دهنده رقابت شدید در بازار سخت‌افزار AI است؛ Anthropic می‌خواهد وابستگی به انویدیا را کاهش دهد و تنوع تأمین‌کنندگان را افزایش دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/openai-با-همکاری-اوراکل-و-سافتبانک،-مراکز","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"OpenAI با همکاری اوراکل و سافت‌بانک، مراکز داده ایالات متحده را گسترش می‌دهد"}]]}],["$","$L3",null,{"href":"/fa/news/توسعهدهندگان-سابق-گوگل،-دستیار-صوتی","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"توسعه‌دهندگان سابق گوگل، دستیار صوتی هوش مصنوعی راه‌اندازی کردند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Cluade طرح‌های Figma را به کد آماده برای استفاده تبدیل می‌کند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"پلاگین Figma به نام &#8220;Figma to AI Code by DesignCode&#8221; هست که از مدل هوش مصنوعی Claude (از Anthropic) برای تبدیل مستقیم طراحی‌های بصری در Figma به کدهای قابل استفاده (مثل HTML، CSS، React و غیره) استفاده می‌کنه."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/cluade-%D8%B7%D8%B1%D8%AD%D9%87%D8%A7%DB%8C-figma-%D8%B1%D8%A7-%D8%A8%D9%87-%DA%A9%D8%AF-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/cluade-%D8%B7%D8%B1%D8%AD%D9%87%D8%A7%DB%8C-figma-%D8%B1%D8%A7-%D8%A8%D9%87-%DA%A9%D8%AF-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/cluade-%D8%B7%D8%B1%D8%AD%D9%87%D8%A7%DB%8C-figma-%D8%B1%D8%A7-%D8%A8%D9%87-%DA%A9%D8%AF-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/cluade-%D8%B7%D8%B1%D8%AD%D9%87%D8%A7%DB%8C-figma-%D8%B1%D8%A7-%D8%A8%D9%87-%DA%A9%D8%AF-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87/"}],["$","meta","16",{"property":"og:title","content":"Cluade طرح‌های Figma را به کد آماده برای استفاده تبدیل می‌کند"}],["$","meta","17",{"property":"og:description","content":"پلاگین Figma به نام &#8220;Figma to AI Code by DesignCode&#8221; هست که از مدل هوش مصنوعی Claude (از Anthropic) برای تبدیل مستقیم طراحی‌های بصری در Figma به کدهای قابل استفاده (مثل HTML، CSS، React و غیره) استفاده می‌کنه."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/cluade-%D8%B7%D8%B1%D8%AD%D9%87%D8%A7%DB%8C-figma-%D8%B1%D8%A7-%D8%A8%D9%87-%DA%A9%D8%AF-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]}]}],"$L2a"]}]
+f:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+15:true
+2d:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","24",{"property":"og:image:alt","content":"Cluade طرح‌های Figma را به کد آماده برای استفاده تبدیل می‌کند"}]
+1c:["$","meta","25",{"property":"og:type","content":"article"}]
+1d:["$","meta","26",{"property":"article:published_time","content":"2025-09-25T08:28:45.000Z"}]
+1e:["$","meta","27",{"property":"article:modified_time","content":"2025-09-25T08:32:57.000Z"}]
+1f:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+20:["$","meta","29",{"name":"twitter:title","content":"Cluade طرح‌های Figma را به کد آماده برای استفاده تبدیل می‌کند"}]
+21:["$","meta","30",{"name":"twitter:description","content":"پلاگین Figma به نام &#8220;Figma to AI Code by DesignCode&#8221; هست که از مدل هوش مصنوعی Claude (از Anthropic) برای تبدیل مستقیم طراحی‌های بصری در Figma به کدهای قابل استفاده (مثل HTML، CSS، React و غیره) استفاده می‌کنه."}]
+22:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+23:["$","meta","32",{"name":"twitter:image:alt","content":"Cluade طرح‌های Figma را به کد آماده برای استفاده تبدیل می‌کند"}]
+24:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+25:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+26:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+27:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+28:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+29:["$","$L2d","38",{}]
+2a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

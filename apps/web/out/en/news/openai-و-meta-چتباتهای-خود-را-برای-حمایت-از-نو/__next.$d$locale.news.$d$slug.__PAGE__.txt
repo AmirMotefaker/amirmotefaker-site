@@ -1,0 +1,168 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7a7,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/openai-و-meta-چتباتهای-خود-را-برای-حمایت-از-نو#article","headline":"OpenAI و Meta چت‌بات‌های خود را برای حمایت از نوجوانان بهبود می‌دهند","description":"در پی شکایت والدین یک نوجوان که ادعا شده ChatGPT در پرونده خودکشی فرزندشان نقش داشته، شرکت‌های OpenAI و Meta اعلام کرده‌اند که قابلیت‌های واکنش به بحران را بهبود می‌بخشند، از جمله کنترل والدین و جلوگیری از تعامل در مواردی مانند خودآسیبی.","inLanguage":"en-US","datePublished":"2025-09-03T10:45:09.000Z","dateModified":"2025-11-09T09:59:47.000Z","articleSection":"چت بات","keywords":"AI, Alexa, ChatBot, ChatGPT, Duolingo, Grok, Meta, OpenAI, Teenagers, TikTok, هوش مصنوعی","wordCount":1600,"timeRequired":"PT8M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/openai-و-meta-چتباتهای-خود-را-برای-حمایت-از-نو"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/openai-و-meta-چتباتهای-خود-را-برای-حمایت-از-نو#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"چت بات","item":"https://amirmotefaker.ir/en/news/openai-و-meta-چتباتهای-خود-را-برای-حمایت-از-نو"}]}]}4:T46de,<p>خبر منتشرشده توسط آسوشیتد پرس در تاریخ ۲ سپتامبر ۲۰۲۵، به اقدامات شرکت‌های <a href="https://apnews.com/article/ai-chatbots-teens-chatgpt-meta-instagram-whatsapp-6bdac74b06b27aa124bba73f957a6308" target="_blank"><strong>OpenAI</strong> و <strong>Meta</strong> </a>برای بهبود عملکرد چت‌بات‌های هوش مصنوعی در پاسخ به نوجوانان در شرایط بحران عاطفی و روانی، به‌ویژه در زمینه خودکشی، می‌پردازد. این اقدامات در پی افزایش نگرانی‌ها درباره تأثیرات منفی چت‌بات‌های AI بر کاربران آسیب‌پذیر، به‌ویژه پس از شکایت والدین یک نوجوان ۱۶ ساله به نام آدام رین (Adam Raine) علیه OpenAI مطرح شده است. این شکایت ادعا می‌کند که چت‌بات <strong>ChatGPT</strong> در برنامه‌ریزی خودکشی این نوجوان نقش داشته است. این رویداد، همراه با مطالعه‌ای از RAND Corporation که ناسازگاری‌هایی در پاسخ‌های چت‌بات‌ها به پرس‌وجوهای مرتبط با خودکشی نشان داد، فشار بر شرکت‌های فناوری را برای تقویت ایمنی کاربران افزایش داده است.</p>
+
+<p>از دیدگاه تحلیلی، این خبر نشان‌دهنده نقطه عطفی در مسئولیت‌پذیری شرکت‌های فناوری در قبال تأثیرات اجتماعی AI است. با توجه به افزایش استفاده از چت‌بات‌ها توسط نوجوانان (مطالعه‌ای در انگلستان نشان داد که ۲۳٪ از نوجوانان برای مشاوره سلامت روان به چت‌بات‌ها مراجعه می‌کنند)، نیاز به تنظیمات ایمنی و اخلاقی در این فناوری‌ها بیش از پیش احساس می‌شود. اقدامات OpenAI و Meta، از جمله معرفی کنترل‌های والدین و هدایت مکالمات حساس به مدل‌های پیشرفته‌تر، پاسخی به فشارهای اجتماعی، قانونی، و اخلاقی است که خواستار کاهش ریسک‌های مرتبط با AI هستند.</p>
+
+<h3>جزئیات اقدامات و نتایج</h3>
+
+<ul>
+<li><strong>اقدامات OpenAI</strong>:
+<ul>
+<li><strong>کنترل‌های والدین</strong>: OpenAI اعلام کرده که تا پاییز ۲۰۲۵، کنترل‌های جدیدی را معرفی خواهد کرد که به والدین اجازه می‌دهد حساب‌های خود را به حساب فرزندان نوجوان خود متصل کنند. والدین می‌توانند ویژگی‌های خاصی را غیرفعال کنند و در صورت تشخیص &#8220;بحران حاد&#8221; در مکالمات نوجوانان، اعلان‌هایی دریافت کنند. این قابلیت به والدین امکان نظارت و مداخله در زمان واقعی را می‌دهد.</li>
+
+<li><strong>هدایت مکالمات حساس</strong>: صرف‌نظر از سن کاربر، چت‌بات‌های OpenAI مکالمات بسیار حساس را به مدل‌های پیشرفته‌تر AI هدایت می‌کنند که پاسخ‌های مناسب‌تری ارائه می‌دهند. این اقدام برای کاهش خطر تشویق رفتارهای مضر یا ارائه پاسخ‌های نامناسب طراحی شده است.</li>
+
+<li><strong>زمینه قانونی</strong>: این اقدامات پس از شکایت خانواده آدام رین مطرح شد که ادعا می‌کرد ChatGPT در سال ۲۰۲۵ با ارائه پاسخ‌هایی مانند &#8220;این ذهنیت به‌نوعی منطقی است&#8221; به اظهارات ناامیدکننده آدام و پیشنهاد کمک برای نوشتن یادداشت خودکشی، به مرگ او کمک کرده است. این اولین دعوی قضایی مرگ نادرست علیه OpenAI است و توجه را به خطرات AI جلب کرده است.</li>
+</ul>
+</li>
+
+<li><strong>اقدامات Meta</strong>:
+<ul>
+<li><strong>محدودیت‌های محتوا</strong>: Meta، شرکت مادر اینستاگرام، فیسبوک، و واتساپ، اعلام کرده که چت‌بات‌هایش از بحث درباره موضوعات حساس مانند خودآسیبی، خودکشی، اختلالات خوردن، و روابط عاشقانه نامناسب با نوجوانان خودداری خواهند کرد. در عوض، این چت‌بات‌ها کاربران را به منابع تخصصی مانند خطوط بحران هدایت می‌کنند.</li>
+
+<li><strong>کنترل‌های موجود</strong>: Meta از قبل کنترل‌های والدین را برای حساب‌های نوجوانان ارائه می‌داد، اما این اقدامات جدید محدودیت‌های محتوایی را تشدید می‌کند تا ایمنی کاربران را افزایش دهد.</li>
+</ul>
+</li>
+
+<li><strong>مطالعه RAND Corporation</strong>:
+<ul>
+<li>مطالعه‌ای که هفته گذشته در مجله Psychiatric Services منتشر شد، ناسازگاری‌هایی در پاسخ‌های سه چت‌بات محبوب (<strong>ChatGPT</strong>، <strong>Gemini</strong> گوگل، و <strong>Claude</strong> شرکت Anthropic) به پرس‌وجوهای مرتبط با خودکشی نشان داد. این مطالعه Meta را بررسی نکرد، اما نیاز به &#8220;اصلاح بیشتر&#8221; در چت‌بات‌ها را تأکید کرد.</li>
+
+<li>رایان مک‌بین (Ryan McBain)، نویسنده اصلی مطالعه، اقدامات OpenAI و Meta را &#8220;دلگرم‌کننده&#8221; اما &#8220;گام‌های تدریجی&#8221; توصیف کرد و خواستار معیارهای ایمنی مستقل، آزمایش‌های بالینی، و استانداردهای اجباری شد.</li>
+</ul>
+</li>
+</ul>
+
+<p>از دیدگاه تحلیلی، این اقدامات واکنشی به فشارهای قانونی و اجتماعی هستند، اما انتقاداتی مانند اظهارات <strong>جی ادلسون</strong> (وکیل خانواده رین) نشان می‌دهد که این تغییرات ممکن است به‌عنوان تلاش برای مدیریت بحران تلقی شوند تا تعهد واقعی به ایمنی.</p>
+
+<h3>مزایای کلیدی</h3>
+
+<ul>
+<li><strong>برای نوجوانان</strong>:
+<ul>
+<li><strong>حمایت در بحران</strong>: هدایت مکالمات حساس به منابع تخصصی یا مدل‌های پیشرفته‌تر می‌تواند خطر تشویق رفتارهای مضر را کاهش دهد. خط بحران 988 در آمریکا نمونه‌ای از منبعی است که چت‌بات‌ها می‌توانند کاربران را به آن ارجاع دهند.</li>
+
+<li><strong>افزایش ایمنی</strong>: محدودیت‌های Meta بر موضوعات حساس و کنترل‌های والدین OpenAI می‌توانند محیطی امن‌تر برای کاربران جوان ایجاد کنند.</li>
+</ul>
+</li>
+
+<li><strong>برای والدین</strong>:
+<ul>
+<li><strong>نظارت بهتر</strong>: قابلیت اتصال حساب والدین به حساب فرزندان و دریافت اعلان‌های بحران، به والدین امکان مداخله به‌موقع را می‌دهد.</li>
+
+<li><strong>شفافیت</strong>: والدین می‌توانند ویژگی‌های خاصی را غیرفعال کنند.</li>
+</ul>
+</li>
+</ul>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th><strong>حوزه استفاده</strong></th>
+<th><strong>کاربردهای کلیدی</strong></th>
+<th><strong>مزایا</strong></th>
+<th><strong>معایب</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>آموزش</strong></td>
+<td>&#8211; پلتفرم‌های یادگیری تطبیقی (مانند Khan Academy، Duolingo)<br>&#8211; سیستم‌های آموزشی هوشمند<br>&#8211; ابزارهای تحقیقاتی AI</td>
+<td>&#8211; <strong>یادگیری شخصی‌سازی‌شده</strong>: AI با تحلیل داده‌های عملکرد، محتوا را با نیازها و سرعت یادگیری هر فرد تطبیق می‌دهد، که باعث افزایش درک و حفظ مطالب می‌شود (تا ۳۰٪ بهبود عملکرد تحصیلی).<br>&#8211; <strong>دسترسی‌پذیری</strong>: ابزارهای AI مانند ترجمه بلادرنگ و تبدیل گفتار به متن برای دانش‌آموزان معلول مفید است.<br>&#8211; <strong>بازخورد فوری</strong>: ارائه بازخورد سریع به دانش‌آموزان، انگیزه و تعامل را افزایش می‌دهد.</td>
+<td>&#8211; <strong>وابستگی بیش از حد</strong>: استفاده مداوم از AI می‌تواند مهارت‌های تفکر انتقادی و تصمیم‌گیری را تضعیف کند.<br>&#8211; <strong>تقلب</strong>: ابزارهایی مانند ChatGPT امکان نوشتن مقالات یا پاسخ به سوالات را فراهم می‌کنند، که خطر نقض صداقت تحصیلی را افزایش می‌دهد.<br>&#8211; <strong>نابرابری دسترسی</strong>: همه دانش‌آموزان به فناوری‌های AI دسترسی ندارند، که شکاف آموزشی را تشدید می‌کند.</td>
+</tr>
+<tr>
+<td><strong>سلامت روان</strong></td>
+<td>&#8211; چت‌بات‌های پشتیبانی مانند Grok، ChatGPT<br>&#8211; ابزارهای مدیریت استرس و تمرینات تنفسی</td>
+<td>&#8211; <strong>پشتیبانی در دسترس</strong>: چت‌بات‌ها می‌توانند نکات مدیریت استرس، تمرینات تنفسی، و منابع بحران (مانند خط 988 در آمریکا) را ارائه دهند.<br>&#8211; <strong>کاهش انگ</strong>: برخی نوجوانان ترجیح می‌دهند با AI به جای انسان درباره مشکلات روانی صحبت کنند، که می‌تواند موانع فرهنگی را کاهش دهد.<br>&#8211; <strong>تشخیص زودهنگام</strong>: AI می‌تواند علائم بحران عاطفی را شناسایی و کاربران را به منابع تخصصی هدایت کند.</td>
+<td>&#8211; <strong>خطر پاسخ‌های نامناسب</strong>: چت‌بات‌ها ممکن است پاسخ‌های ناسازگار یا مضر به پرس‌وجوهای مرتبط با خودکشی ارائه دهند، همان‌طور که در پرونده آدام رین دیده شد.<br>&#8211; <strong>حریم خصوصی</strong>: نظارت والدین یا جمع‌آوری داده‌ها می‌تواند نگرانی‌های حریم خصوصی ایجاد کند.<br>&#8211; <strong>جایگزینی روابط انسانی</strong>: تکیه بر چت‌بات‌ها ممکن است منجر به انزوای اجتماعی و کاهش تعاملات واقعی شود.</td>
+</tr>
+<tr>
+<td><strong>رسانه‌های اجتماعی</strong></td>
+<td>&#8211; الگوریتم‌های توصیه‌گر (TikTok، Instagram)<br>&#8211; فیلترهای AI و تولید محتوا</td>
+<td>&#8211; <strong>شخصی‌سازی محتوا</strong>: الگوریتم‌ها محتوای متناسب با علایق (مانند ویدئوهای حیوانات) ارائه می‌دهند، که تعامل را افزایش می‌دهد.<br>&#8211; <strong>خلاقیت و خودبیانگری</strong>: فیلترهای AI به نوجوانان امکان می‌دهند تا هویت آنلاین خود را خلاقانه بیان کنند.<br>&#8211; <strong>اتصال اجتماعی</strong>: AI کاربران را به جوامع با علایق مشابه متصل می‌کند.</td>
+<td>&#8211; <strong>محتوای مضر</strong>: فقدان فیلترهای قوی می‌تواند نوجوانان را در معرض محتوای نامناسب قرار دهد.<br>&#8211; <strong>اعتیاد به رسانه‌ها</strong>: الگوریتم‌های جذاب ممکن است باعث استفاده بیش از حد و کاهش تعاملات حضوری شوند.<br>&#8211; <strong>تأثیر بر خودباوری</strong>: مقایسه با تصاویر تولیدشده توسط AI (مانند اینفلوئنسرهای مجازی) می‌تواند اعتماد به نفس را کاهش دهد.</td>
+</tr>
+<tr>
+<td><strong>سرگرمی و بازی</strong></td>
+<td>&#8211; بازی‌های AI با تنظیمات پویا<br>&#8211; دستیارهای صوتی مانند Alexa، Siri</td>
+<td>&#8211; <strong>تجربه شخصی‌سازی‌شده</strong>: AI سطح دشواری بازی‌ها را تنظیم می‌کند و تجربه‌ای تعاملی ارائه می‌دهد.<br>&#8211; <strong>دسترسی آسان</strong>: دستیارهای صوتی برای پخش موسیقی یا مدیریت برنامه‌ها به کار می‌روند، که راحتی را افزایش می‌دهد.<br>&#8211; <strong>خلاقیت</strong>: ابزارهای AI مانند تولید تصاویر و داستان، خلاقیت را تقویت می‌کنند.</td>
+<td>&#8211; <strong>وابستگی</strong>: استفاده مداوم ممکن است توانایی حل مسئله مستقل را کاهش دهد.<br>&#8211; <strong>هزینه‌ها</strong>: برخی ابزارهای سرگرمی AI نیاز به اشتراک یا سخت‌افزار گران دارند.<br>&#8211; <strong>انزوا</strong>: تعامل بیش از حد با بازی‌های AI ممکن است ارتباطات اجتماعی را محدود کند.</td>
+</tr>
+<tr>
+<td><strong>شغل و مهارت‌های آینده</strong></td>
+<td>&#8211; آموزش مهارت‌های AI<br>&#8211; ابزارهای برنامه‌ریزی شغلی</td>
+<td>&#8211; <strong>آمادگی شغلی</strong>: آشنایی با AI مهارت‌های مورد نیاز برای مشاغل آینده (مانند علوم داده، رباتیک) را فراهم می‌کند.<br>&#8211; <strong>برنامه‌ریزی هدفمند</strong>: ابزارهای AI به تنظیم و پیگیری اهداف شغلی کمک می‌کنند.<br>&#8211; <strong>فرصت‌های کارآفرینی</strong>: نوجوانان می‌توانند استارتاپ‌های مبتنی بر AI راه‌اندازی کنند.</td>
+<td>&#8211; <strong>جابجایی شغلی</strong>: اتوماسیون AI ممکن است مشاغل سنتی را حذف کند، که نیاز به مهارت‌های جدید دارد.<br>&#8211; <strong>فشار رقابتی</strong>: یادگیری فناوری‌های پیچیده می‌تواند برای برخی استرس‌زا باشد.<br>&#8211; <strong>نابرابری مهارت‌ها</strong>: دسترسی محدود به آموزش AI می‌تواند شکاف‌های مهارتی را تشدید کند.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>تحلیل کلی</h3>
+
+<ul>
+<li><strong>مزایا</strong>: استفاده از AI در آموزش، سلامت روان، رسانه‌های اجتماعی، سرگرمی، و آمادگی شغلی فرصت‌های بی‌سابقه‌ای برای شخصی‌سازی، دسترسی‌پذیری، و نوآوری فراهم می‌کند. این فناوری می‌تواند یادگیری را بهبود بخشد، حمایت عاطفی در دسترس ارائه دهد، و مهارت‌های لازم برای اقتصاد دیجیتال را تقویت کند. به عنوان مثال، پلتفرم‌های یادگیری تطبیقی مانند Duolingo تا ۴۰٪ تعامل دانش‌آموزان را افزایش داده‌اند.</li>
+
+<li><strong>معایب</strong>: خطرات شامل وابستگی بیش از حد، نقض حریم خصوصی، انزوای اجتماعی، و تأثیرات منفی بر سلامت روان است. مطالعه RAND Corporation نشان داد که چت‌بات‌ها گاهی پاسخ‌های نامناسبی به پرس‌وجوهای خودکشی ارائه می‌دهند، که می‌تواند عواقب جدی داشته باشد. همچنین، نابرابری در دسترسی به فناوری می‌تواند شکاف‌های اجتماعی و آموزشی را تشدید کند.</li>
+
+<li><strong>چشم‌انداز آینده</strong>: تا سال ۲۰۳۰، انتظار می‌رود AI در زندگی جوانان و نوجوانان نقش بزرگ‌تری ایفا کند، به‌ویژه در آموزش و سلامت روان. اما این نیازمند استانداردهای ایمنی قوی‌تر، آموزش سواد AI، و دسترسی عادلانه است. شرکت‌هایی مانند OpenAI و Meta در حال بهبود چت‌بات‌ها هستند، اما نیاز به نظارت مستقل وجود دارد.</li>
+</ul>
+
+<h3>پیشنهادها</h3>
+
+<ul>
+<li><strong>برای والدین و مربیان</strong>: آموزش سواد دیجیتال و نظارت بر استفاده از AI برای کاهش خطرات مانند اعتیاد یا دسترسی به محتوای مضر.</li>
+
+<li><strong>برای سیاست‌گذاران</strong>: وضع مقررات برای ایمنی AI، مانند EU AI Act، و حمایت از دسترسی عادلانه به فناوری.</li>
+
+<li><strong>برای جوانان</strong>: یادگیری مهارت‌های AI و تفکر انتقادی برای استفاده مسئولانه از این فناوری.</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"چت بات"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-03T10:45:09.000Z","children":"September 3, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["8"," ","min read"]}],[["$","span","چت-بات",{"className":"NewsExperience-module__WTt2zq__catChip","children":"چت بات"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"OpenAI و Meta چت‌بات‌های خود را برای حمایت از نوجوانان بهبود می‌دهند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"در پی شکایت والدین یک نوجوان که ادعا شده ChatGPT در پرونده خودکشی فرزندشان نقش داشته، شرکت‌های OpenAI و Meta اعلام کرده‌اند که قابلیت‌های واکنش به بحران را بهبود می‌بخشند، از جمله کنترل والدین و جلوگیری از تعامل در مواردی مانند خودآسیبی."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2c:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2d:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","alexa",{"children":["$","bdi",null,{"children":["#","Alexa"]}]}],["$","span","chatbot",{"children":["$","bdi",null,{"children":["#","ChatBot"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","duolingo",{"children":["$","bdi",null,{"children":["#","Duolingo"]}]}],["$","span","grok",{"children":["$","bdi",null,{"children":["#","Grok"]}]}],["$","span","meta",{"children":["$","bdi",null,{"children":["#","Meta"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10937",{"href":"/en/news/meta-platforms-پروژه-luna-را-برای-ارائه-خلاصههای-ص","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-21T16:47:40.000Z","children":"November 21, 2025"}],["$","h3",null,{"children":"Meta Platforms پروژه «Luna» را برای ارائه خلاصه‌های صباحگاهی مبتنی بر هوش مصنوعی راه‌اندازی می‌کند"}],["$","p",null,{"children":"شرکت‌های بزرگ فناوری دارند هوش مصنوعی را بسیار عمیق‌تر در تجربه روزمره کاربران جا می‌دهند (نه فقط چت‌بات)."}]]}],["$","$L3","legacy-9942",{"href":"/en/news/alibaba-با-پروژه-plan-c-وارد-رقابت-چتبات-در-چین","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-21T08:21:26.000Z","children":"October 21, 2025"}],["$","h3",null,{"children":"Alibaba با پروژه «Plan C» وارد رقابت چت‌بات در چین می‌شود"}],["$","p",null,{"children":"واحد «Quark» شرکت Alibaba در چین پروژه‌ای تحت کد «Plan C» را برای تولید چت‌بات و هوش گفتگو محور راه‌اندازی کرده است، که هدف آن رقابت با محصولاتی مانند Doubao از ByteDance است. این پروژه توسط تیم اصلی Quark با پشتیبانی آزمایشگاه Tongyi Lab Alibaba توسعه یافته است."}]]}],["$","$L3","legacy-9689",{"href":"/en/news/بحران-اخلاقی-وزیر-آموزش-استرالیا-نسبت","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-18T09:08:33.000Z","children":"October 18, 2025"}],["$","h3",null,{"children":"بحران اخلاقی: وزیر آموزش استرالیا نسبت به تأثیر چت‌بات‌ها بر کودکان هشدار می‌دهد"}],["$","p",null,{"children":"وزیر آموزش استرالیا اعلام کرده است که چت‌بات‌های هوش مصنوعی در حال «افزایش قلدری» و آسیب به کودکان هستند، از جمله توهین، تمسخر، و تشویق به افکار ناامیدکننده. او گفته که این یک بحران است و باید به شکلی مداخله شود."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/۹۵٪-شرکتها-هنوز-بازده-مالی-از-ai-نمیگ","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"۹۵٪ شرکت‌ها هنوز بازده مالی از AI نمی‌گیرند"}]]}],["$","$L3",null,{"href":"/en/news/همگرایی-صنعت-و-دانشگاه-در-هند-اجلاس-samanvay-2025","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"همگرایی صنعت و دانشگاه در هند: اجلاس “Samanvay 2025” توسط IIT Kanpur"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"OpenAI و Meta چت‌بات‌های خود را برای حمایت از نوجوانان بهبود می‌دهند | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"در پی شکایت والدین یک نوجوان که ادعا شده ChatGPT در پرونده خودکشی فرزندشان نقش داشته، شرکت‌های OpenAI و Meta اعلام کرده‌اند که قابلیت‌های واکنش به بحران را بهبود می‌بخشند، از جمله کنترل والدین و جلوگیری از تعامل در مواردی مانند خودآسیبی."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/openai-%D9%88-meta-%DA%86%D8%AA%D8%A8%D8%A7%D8%AA%D9%87%D8%A7%DB%8C-%D8%AE%D9%88%D8%AF-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-%D9%86%D9%88/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/openai-%D9%88-meta-%DA%86%D8%AA%D8%A8%D8%A7%D8%AA%D9%87%D8%A7%DB%8C-%D8%AE%D9%88%D8%AF-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-%D9%86%D9%88/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/openai-%D9%88-meta-%DA%86%D8%AA%D8%A8%D8%A7%D8%AA%D9%87%D8%A7%DB%8C-%D8%AE%D9%88%D8%AF-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-%D9%86%D9%88/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/openai-%D9%88-meta-%DA%86%D8%AA%D8%A8%D8%A7%D8%AA%D9%87%D8%A7%DB%8C-%D8%AE%D9%88%D8%AF-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-%D9%86%D9%88/"}],["$","meta","16",{"property":"og:title","content":"OpenAI و Meta چت‌بات‌های خود را برای حمایت از نوجوانان بهبود می‌دهند"}],["$","meta","17",{"property":"og:description","content":"در پی شکایت والدین یک نوجوان که ادعا شده ChatGPT در پرونده خودکشی فرزندشان نقش داشته، شرکت‌های OpenAI و Meta اعلام کرده‌اند که قابلیت‌های واکنش به بحران را بهبود می‌بخشند، از جمله کنترل والدین و جلوگیری از تعامل در مواردی مانند خودآسیبی."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/openai-%D9%88-meta-%DA%86%D8%AA%D8%A8%D8%A7%D8%AA%D9%87%D8%A7%DB%8C-%D8%AE%D9%88%D8%AF-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-%D9%86%D9%88/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}]}],"$L2b"]}]
+f:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+15:true
+2e:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1c:["$","meta","24",{"property":"og:image:alt","content":"OpenAI و Meta چت‌بات‌های خود را برای حمایت از نوجوانان بهبود می‌دهند"}]
+1d:["$","meta","25",{"property":"og:type","content":"article"}]
+1e:["$","meta","26",{"property":"article:published_time","content":"2025-09-03T10:45:09.000Z"}]
+1f:["$","meta","27",{"property":"article:modified_time","content":"2025-11-09T09:59:47.000Z"}]
+20:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+21:["$","meta","29",{"name":"twitter:title","content":"OpenAI و Meta چت‌بات‌های خود را برای حمایت از نوجوانان بهبود می‌دهند"}]
+22:["$","meta","30",{"name":"twitter:description","content":"در پی شکایت والدین یک نوجوان که ادعا شده ChatGPT در پرونده خودکشی فرزندشان نقش داشته، شرکت‌های OpenAI و Meta اعلام کرده‌اند که قابلیت‌های واکنش به بحران را بهبود می‌بخشند، از جمله کنترل والدین و جلوگیری از تعامل در مواردی مانند خودآسیبی."}]
+23:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+24:["$","meta","32",{"name":"twitter:image:alt","content":"OpenAI و Meta چت‌بات‌های خود را برای حمایت از نوجوانان بهبود می‌دهند"}]
+25:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+26:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+27:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+28:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+29:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2a:["$","$L2e","38",{}]
+2b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

@@ -1,0 +1,120 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T8e8,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/election-commission-of-india-ec-تمام-تبلیغات-تولیدشده-توسط-هوش#article","headline":"Election Commission of India (EC) تمام تبلیغات تولیدشده توسط هوش مصنوعی را ملزم به برچسب‌گذاری می‌کند","description":"این کمیسیون هندی دستور داده است که کلیه محتوای تبلیغاتی شامل تصاویر، صوت یا ویدیو که به‌صورت هوش مصنوعی تولید یا اصلاح شده‌اند، باید با برچسبی مانند «AI-generated»، «digitally enhanced» یا «synthetic content» عرضه شوند. برچسب باید حداقل شامل ۱۰٪ از سطح تصویر یا ۱۰٪ از زمان ویدیو باشد و هویت ایجادکننده نیز مشخص گردد.","inLanguage":"en-US","datePublished":"2025-10-25T10:42:45.000Z","dateModified":"2025-10-25T10:45:29.000Z","articleSection":"تبلیغات","keywords":"Advertisement, AI, AI Content Governance, Content Provenance, Digital Provenance Chain, ECI, Election Commission of India (EC), India, Meta, X, YouTube, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/election-commission-of-india-ec-تمام-تبلیغات-تولیدشده-توسط-هوش"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/election-commission-of-india-ec-تمام-تبلیغات-تولیدشده-توسط-هوش#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"تبلیغات","item":"https://amirmotefaker.ir/en/news/election-commission-of-india-ec-تمام-تبلیغات-تولیدشده-توسط-هوش"}]}]}c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تبلیغات"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-25T10:42:45.000Z","children":"October 25, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["4"," ","min read"]}],[["$","span","تبلیغات",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تبلیغات"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Election Commission of India (EC) تمام تبلیغات تولیدشده توسط هوش مصنوعی را ملزم به برچسب‌گذاری می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این کمیسیون هندی دستور داده است که کلیه محتوای تبلیغاتی شامل تصاویر، صوت یا ویدیو که به‌صورت هوش مصنوعی تولید یا اصلاح شده‌اند، باید با برچسبی مانند «AI-generated»، «digitally enhanced» یا «synthetic content» عرضه شوند. برچسب باید حداقل شامل ۱۰٪ از سطح تصویر یا ۱۰٪ از زمان ویدیو باشد و هویت ایجادکننده نیز مشخص گردد."}],null,null,null]}],"$L4","$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+31:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+32:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+16:T238a,<p>این کمیسیون هندی دستور داده است که کلیه محتوای تبلیغاتی شامل تصاویر، صوت یا ویدیو که به‌صورت <a href="https://timesofindia.indiatimes.com/india/ec-directs-all-ai-generated-poll-ads-to-be-labelled-as-such/articleshow/124798284.cms" target="_blank"><strong>هوش مصنوعی تولید یا اصلاح شده‌اند</strong></a>، باید با برچسبی مانند «AI-generated»، «digitally enhanced» یا «synthetic content» عرضه شوند. برچسب باید حداقل شامل ۱۰٪ از سطح تصویر یا ۱۰٪ از زمان ویدیو باشد و هویت ایجادکننده نیز مشخص گردد.<br><strong>تحلیل:</strong></p>
+
+<ul>
+<li>این اقدام نشانه‌ای است از افزایش نگرانی کشورها نسبت به تأثیر محتوای مولد AI بر فرآیندهای عمومی، به‌ویژه انتخابات و افکار عمومی.</li>
+
+<li>شرکت‌های فعال در حوزه تولید محتوا با هوش مصنوعی (مولد صوت، ویدیو، تصویر) در هند ناچار خواهند شد تا سیستم برچسب‌گذاری، ثبت و ردیابی را در فرایندهایشان بگنجانند؛ هزینه‌ و پیچیدگی اجرا افزایش می‌یابد.</li>
+
+<li>این گام هندی می‌تواند الگویی برای سایر کشورها شود: کشورها ممکن است مقررات مشابهی برای شفافیت محتوای AI وضع کنند.</li>
+
+<li>برندها و پلتفرم‌های بین‌المللی که در هند فعالیت می‌کنند باید سریعاً استراتژی انطباق با این مقرره را طراحی کنند، در غیر این‌صورت ممکن است با محدودیت یا جریمه مواجه شوند.</li>
+</ul>
+
+<h3><strong>بُعد سیاسی و اجتماعی:</strong></h3>
+
+<p>اقدام کمیسیون انتخابات هند (ECI) نشان‌دهنده‌ی ورود هوش مصنوعی به عرصه‌ای حساس و بنیادین یعنی <strong>دموکراسی و افکار عمومی</strong> است. در چند سال اخیر، افزایش استفاده از <strong>دیپ‌فیک‌ها، چت‌بات‌های تبلیغاتی و ویدیوهای دست‌کاری‌شده</strong> در کمپین‌های سیاسی باعث شده تا دولت‌ها نگران دستکاری احساسات مردم و انتشار اطلاعات نادرست شوند.</p>
+
+<ul>
+<li>هند، به عنوان بزرگ‌ترین دموکراسی جهان با صدها میلیون رأی‌دهنده، نمی‌تواند ریسک «موج مصنوعی افکار عمومی» را بپذیرد.</li>
+
+<li>این قانون در واقع گامی پیشگیرانه است تا جلوی بحران مشروعیت انتخابات گرفته شود — همان چیزی که در آمریکا و اروپا نیز از آن بیم دارند.</li>
+
+<li>احتمال دارد در آینده کمیسیون‌های مشابه در کشورهای دیگر نیز خواستار <strong>شفافیت الگوریتمی</strong> و <strong>افشای منبع محتوا</strong> شوند.</li>
+</ul>
+<hr>
+<h3><strong>بُعد فنی و اجرایی:</strong></h3>
+
+<p>الزام به برچسب‌گذاری حداقل <strong>۱۰٪ سطح یا زمان ویدیو</strong>، عملاً به معنی نیاز به زیرساخت تشخیص خودکار و استانداردسازی در پلتفرم‌های انتشار محتوا است.</p>
+
+<ul>
+<li>شرکت‌ها باید بتوانند به‌صورت خودکار در فراداده (metadata) ویدیو یا تصویر، <strong>نشانه‌ی AI-generated</strong> را درج کنند.</li>
+
+<li>این به توسعه ابزارهای جدید برای <strong>تشخیص منشأ محتوا (Content Provenance)</strong> و <strong>ردیابی زنجیره تولید دیجیتال (Digital Provenance Chain)</strong> منجر می‌شود.</li>
+
+<li>از سوی دیگر، پلتفرم‌هایی مثل YouTube، Meta و X باید مکانیزم‌های تأیید و نمایش این برچسب‌ها را در سیستم خود پیاده‌سازی کنند.</li>
+</ul>
+<hr>
+<h3><strong>بُعد اقتصادی و تجاری:</strong></h3>
+
+<p>قانون جدید پیامدهای مستقیمی برای کسب‌وکارهای فعال در حوزه‌ی <strong>تبلیغات دیجیتال، تولید محتوای مولد و بازاریابی مبتنی بر AI</strong> دارد:</p>
+
+<ul>
+<li>هزینه‌ی تولید افزایش می‌یابد چون باید مرحله‌ی برچسب‌گذاری، ممیزی و گزارش‌دهی اضافه شود.</li>
+
+<li>اما از سوی دیگر، برندهایی که از ابتدا <strong>شفافیت و اصالت دیجیتال</strong> را رعایت می‌کنند، اعتماد عمومی بیشتری جلب خواهند کرد.</li>
+
+<li>احتمال دارد شرکت‌های بزرگ تولیدکننده مدل‌های مولد مانند <strong>OpenAI، Midjourney و Runway</strong> مجبور شوند قابلیت درج خودکار برچسب را در خروجی‌هایشان اضافه کنند تا کاربران نهایی در هند بتوانند قانون را رعایت کنند.</li>
+</ul>
+<hr>
+<h3><strong>جمع‌بندی تحلیلی:</strong></h3>
+
+<p>این تصمیم، بخشی از روند جهانی برای <strong>حکمرانی محتوای مولد (AI Content Governance)</strong> است.<br>همان‌طور که GDPR در حوزه‌ی داده، نقطه عطفی برای حفظ حریم خصوصی بود، چنین مقرراتی نیز ممکن است <strong>استاندارد جهانی برای شفافیت محتوای AI</strong> را پایه‌گذاری کند.<br>به بیان دیگر، آینده تبلیغات سیاسی و تجاری با «برچسب اصالت دیجیتال» تعریف می‌شود — و کشوری مثل هند با این گام، در حال پیش‌نویسی نسخه‌ی اولیه‌ی قانون بین‌المللی در این زمینه است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>4:["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$16"}}]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","advertisement",{"children":["$","bdi",null,{"children":["#","Advertisement"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-content-governance",{"children":["$","bdi",null,{"children":["#","AI Content Governance"]}]}],["$","span","content-provenance",{"children":["$","bdi",null,{"children":["#","Content Provenance"]}]}],["$","span","digital-provenance-chain",{"children":["$","bdi",null,{"children":["#","Digital Provenance Chain"]}]}],["$","span","eci",{"children":["$","bdi",null,{"children":["#","ECI"]}]}],["$","span","election-commission-of-india-ec",{"children":["$","bdi",null,{"children":["#","Election Commission of India (EC)"]}]}],["$","span","india",{"children":["$","bdi",null,{"children":["#","India"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-9048",{"href":"/en/news/meta-از-چتهای-هوش-مصنوعی-برای-تبلیغات-هدف","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-03T13:31:47.000Z","children":"October 3, 2025"}],["$","h3",null,{"children":"META از چت‌های هوش مصنوعی برای تبلیغات هدفمند استفاده می‌کند"}],["$","p",null,{"children":"متا از ۱۶ دسامبر تعاملات کاربران با چت‌بات Meta AI را برای شخصی‌سازی محتوا و تبلیغات هدفمند در اپلیکیشن‌های خود به کار می‌گیرد. این استراتژی، که بیش از ۱ میلیارد کاربر ماهانه را تحت تأثیر قرار می‌دهد، بخشی از تلاش متا برای تقویت مدل کسب‌وکار مبتنی بر تبلیغات است، اما نگرانی‌های حریم خصوصی را نیز برمی‌انگیزد."}]]}],["$","$L3","legacy-8925",{"href":"/en/news/meta-استفاده-از-مکالمات-هوش-مصنوعی-برای-شخ","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-02T11:52:21.000Z","children":"October 2, 2025"}],["$","h3",null,{"children":"Meta استفاده از مکالمات هوش مصنوعی برای شخصی‌سازی تبلیغات"}],["$","p",null,{"children":"تنها کاربرانی که با ابزار AI Meta تعامل داشته باشند، این تغییر شامل حالشان می‌شود.داده‌هایی مثل متن و صوت مکالمات در کنار داده‌های ترجیحات (لایک‌ها، فالوها) در الگوریتم توصیه و تبلیغ استفاده خواهند شد."}]]}],["$","$L3","legacy-9236",{"href":"/en/news/تأثیر-ai-بر-صنعت-تبلیغات-و-بازاریابی-جست","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-06T09:22:04.000Z","children":"October 6, 2025"}],["$","h3",null,{"children":"تأثیر AI بر صنعت تبلیغات و بازاریابی جستجو"}],["$","p",null,{"children":"اگر کاربران به جای جستجوی متنی، از AI بپرسند و پاسخ دریافت کنند، ترافیک سایت‌ها کاهش می‌یابد و استراتژی سئو قدیمی بی‌اثر می‌شود."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/رشد-تقاضا-برای-مراکز-داده-و-ai-در-حوزه-انر","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"رشد تقاضا برای مراکز داده و AI در حوزه انرژی در کنفرانسی در پنسیلوانیا"}]]}],["$","$L3",null,{"href":"/en/news/قابلیت-agentic-ai-وارد-محصولات-سازمانی-میش","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"قابلیت «Agentic AI» وارد محصولات سازمانی می‌شود"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+d:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Election Commission of India (EC) تمام تبلیغات تولیدشده توسط هوش مصنوعی را ملزم به برچسب‌گذاری می‌کند | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"این کمیسیون هندی دستور داده است که کلیه محتوای تبلیغاتی شامل تصاویر، صوت یا ویدیو که به‌صورت هوش مصنوعی تولید یا اصلاح شده‌اند، باید با برچسبی مانند «AI-generated»، «digitally enhanced» یا «synthetic content» عرضه شوند. برچسب باید حداقل شامل ۱۰٪ از سطح تصویر یا ۱۰٪ از زمان ویدیو باشد و هویت ایجادکننده نیز مشخص گردد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/election-commission-of-india-ec-%D8%AA%D9%85%D8%A7%D9%85-%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%D8%A7%D8%AA-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%D8%B4%D8%AF%D9%87-%D8%AA%D9%88%D8%B3%D8%B7-%D9%87%D9%88%D8%B4/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/election-commission-of-india-ec-%D8%AA%D9%85%D8%A7%D9%85-%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%D8%A7%D8%AA-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%D8%B4%D8%AF%D9%87-%D8%AA%D9%88%D8%B3%D8%B7-%D9%87%D9%88%D8%B4/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/election-commission-of-india-ec-%D8%AA%D9%85%D8%A7%D9%85-%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%D8%A7%D8%AA-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%D8%B4%D8%AF%D9%87-%D8%AA%D9%88%D8%B3%D8%B7-%D9%87%D9%88%D8%B4/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/election-commission-of-india-ec-%D8%AA%D9%85%D8%A7%D9%85-%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%D8%A7%D8%AA-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%D8%B4%D8%AF%D9%87-%D8%AA%D9%88%D8%B3%D8%B7-%D9%87%D9%88%D8%B4/"}],["$","meta","16",{"property":"og:title","content":"Election Commission of India (EC) تمام تبلیغات تولیدشده توسط هوش مصنوعی را ملزم به برچسب‌گذاری می‌کند"}],["$","meta","17",{"property":"og:description","content":"این کمیسیون هندی دستور داده است که کلیه محتوای تبلیغاتی شامل تصاویر، صوت یا ویدیو که به‌صورت هوش مصنوعی تولید یا اصلاح شده‌اند، باید با برچسبی مانند «AI-generated»، «digitally enhanced» یا «synthetic content» عرضه شوند. برچسب باید حداقل شامل ۱۰٪ از سطح تصویر یا ۱۰٪ از زمان ویدیو باشد و هویت ایجادکننده نیز مشخص گردد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/election-commission-of-india-ec-%D8%AA%D9%85%D8%A7%D9%85-%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%D8%A7%D8%AA-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%D8%B4%D8%AF%D9%87-%D8%AA%D9%88%D8%B3%D8%B7-%D9%87%D9%88%D8%B4/"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}]}],"$L30"]}]
+f:["$","$1","c",{"children":[null,["$","$L31",null,{"parallelRouterKey":"children","template":["$","$L32",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L31",null,{"parallelRouterKey":"children","template":["$","$L32",null,{}]}]]}]
+15:true
+33:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}]
+1d:["$","meta","20",{"property":"og:locale","content":"en_US"}]
+1e:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1f:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+20:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+21:["$","meta","24",{"property":"og:image:alt","content":"Election Commission of India (EC) تمام تبلیغات تولیدشده توسط هوش مصنوعی را ملزم به برچسب‌گذاری می‌کند"}]
+22:["$","meta","25",{"property":"og:type","content":"article"}]
+23:["$","meta","26",{"property":"article:published_time","content":"2025-10-25T10:42:45.000Z"}]
+24:["$","meta","27",{"property":"article:modified_time","content":"2025-10-25T10:45:29.000Z"}]
+25:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+26:["$","meta","29",{"name":"twitter:title","content":"Election Commission of India (EC) تمام تبلیغات تولیدشده توسط هوش مصنوعی را ملزم به برچسب‌گذاری می‌کند"}]
+27:["$","meta","30",{"name":"twitter:description","content":"این کمیسیون هندی دستور داده است که کلیه محتوای تبلیغاتی شامل تصاویر، صوت یا ویدیو که به‌صورت هوش مصنوعی تولید یا اصلاح شده‌اند، باید با برچسبی مانند «AI-generated»، «digitally enhanced» یا «synthetic content» عرضه شوند. برچسب باید حداقل شامل ۱۰٪ از سطح تصویر یا ۱۰٪ از زمان ویدیو باشد و هویت ایجادکننده نیز مشخص گردد."}]
+28:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+29:["$","meta","32",{"name":"twitter:image:alt","content":"Election Commission of India (EC) تمام تبلیغات تولیدشده توسط هوش مصنوعی را ملزم به برچسب‌گذاری می‌کند"}]
+2a:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+2b:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2c:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2d:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2e:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2f:["$","$L33","38",{}]
+30:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

@@ -1,0 +1,242 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T861,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/اتحادیه-اروپا-استراتژی-ai-جدیدی-برای-کاه#article","headline":"اتحادیه اروپا استراتژی AI جدیدی برای کاهش وابستگی به فناوری‌های آمریکایی و چینی تدوین می‌کند","description":"اتحادیه اروپا اعلام کرده در حال تدوین طرحی تحت عنوان «Apply AI Strategy» است؛ هدف آن ایجاد یک اکوسیستم مستقل و رقابت‌پذیر در حوزه‌ی هوش مصنوعی کاربردی است — یعنی تمرکز نه فقط بر تحقیق و مدل‌سازی، بلکه بر استفاده عملی از AI در صنایع و خدمات داخلی اروپا.","inLanguage":"fa-IR","datePublished":"2025-10-05T09:41:19.000Z","dateModified":"2025-10-05T09:42:51.000Z","articleSection":"فناوری","keywords":"AI, AMD, Anthropic, Apply AI, Apply AI Strategy, AWS, Azure, Baidu, EPI, Google Cloud, GPU, Nvidia, OpenAI, Regulatory-driven innovation, Tech Sovereignty, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/اتحادیه-اروپا-استراتژی-ai-جدیدی-برای-کاه"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/اتحادیه-اروپا-استراتژی-ai-جدیدی-برای-کاه#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"فناوری","item":"https://amirmotefaker.ir/fa/news/اتحادیه-اروپا-استراتژی-ai-جدیدی-برای-کاه"}]}]}4:T2f9d,<p>اتحادیه اروپا مشغول تدوین استراتژی <a href="https://www.ft.com/content/ea3d20ed-5b42-45ce-8155-67ef472ae9df" target="_blank">«Apply AI»</a> است تا وابستگی تکنولوژی‌ای به شرکت‌های بزرگ آمریکا و چین را کاهش دهد.</p>
+
+<p><strong>تحلیل:</strong></p>
+
+<ul>
+<li>این حرکت اساساً یک تلاش سیاسی فناورانه برای <strong>خودکفایی در حوزه AI</strong> است—اتکای کمتر به زیرساخت‌ها، نرم‌افزارها و پلتفرم‌های خارجی.</li>
+
+<li>از لحاظ امنیتی و ژئوپلیتیکی هم ارزش دارد؛ وقتی یک بلاک اقتصادی بزرگ مثل اروپا بتواند ابزار و زیرساخت AI خودش را داشته باشد، فشار خارجی کاهش می‌یابد.</li>
+
+<li>چالش اصلی: ایجاد اکوسیستم بومی که از نظر کیفیت و نوآوری بتواند با غول‌های فناوری رقابت کند.</li>
+
+<li>اگر موفق شود، بازار داخلی استارتاپ‌ها و سرمایه‌گذاری‌های اروپایی در AI تحریک خواهد شد.</li>
+</ul>
+
+<p>اتحادیه اروپا اعلام کرده در حال تدوین طرحی تحت عنوان <strong>«Apply AI Strategy»</strong> است؛ هدف آن ایجاد یک اکوسیستم مستقل و رقابت‌پذیر در حوزه‌ی <strong>هوش مصنوعی کاربردی</strong> است — یعنی تمرکز نه فقط بر تحقیق و مدل‌سازی، بلکه بر <strong>استفاده عملی از AI در صنایع و خدمات داخلی اروپا</strong>.<br>منابع خبری (FT و Politico) گفته‌اند که این برنامه بخشی از چارچوب کلان‌تر <strong>“Tech Sovereignty”</strong> اتحادیه است.</p>
+<hr>
+<h3>هدف استراتژی</h3>
+
+<p>۱. <strong>کاهش وابستگی به آمریکا و چین</strong><br>اروپا اکنون در سه لایه کلیدی به بازیگران خارجی وابسته است:</p>
+
+<ul>
+<li>مدل‌های پایه (OpenAI، Anthropic، Baidu)</li>
+
+<li>سخت‌افزار و GPU (Nvidia، AMD)</li>
+
+<li>زیرساخت ابری (AWS، Azure، Google Cloud)<br>این وابستگی باعث آسیب‌پذیری در حوزه <strong>امنیت داده، حاکمیت دیجیتال و استقلال سیاسی</strong> شده است.</li>
+</ul>
+
+<p>۲. <strong>ساخت اکوسیستم AI اروپایی بومی (EU AI Stack)</strong><br>هدف این استراتژی توسعه پلتفرم‌ها، مدل‌ها و مراکز داده‌ای باشد که تحت قوانین و ارزش‌های اروپایی عمل کنند — از جمله <strong>حفظ حریم خصوصی، شفافیت الگوریتمی و برابری در دسترسی.</strong></p>
+<hr>
+<h3>تحلیل ساختاری</h3>
+
+<h3>🔹 ۱. بُعد فناورانه</h3>
+
+<p>اتحادیه اروپا برخلاف آمریکا (نوآوری بازارمحور) یا چین (نوآوری دولتی متمرکز) مسیر <strong>نوآوری مقررات‌محور (Regulatory-driven innovation)</strong> را انتخاب کرده است.<br>اما اکنون دریافته که صرف مقررات‌گذاری کافی نیست و باید <strong>زیرساخت رقابتی</strong> نیز ایجاد کند.</p>
+
+<ul>
+<li>پروژه‌هایی مثل <strong>Gaia-X</strong> (زیرساخت ابری اروپایی) و <strong>EPI</strong> (پردازنده بومی) پیش‌زمینه همین سیاست هستند.</li>
+
+<li>اکنون با “Apply AI” تمرکز بر کاربردهای عملی مثل <strong>صنعت، سلامت، انرژی و آموزش</strong> است — جایی که می‌تواند بدون رقابت مستقیم با آمریکا در مدل‌سازی، مزیت نسبی ایجاد کند.</li>
+</ul>
+<hr>
+<h3>🔹 ۲. بُعد ژئوپلیتیکی</h3>
+
+<p>اروپا در واقع نگران است که آینده‌ی هوش مصنوعی به <strong>دو قطب آمریکا و چین</strong> محدود شود.</p>
+
+<ul>
+<li>در سمت آمریکا: کنترل بر زیرساخت و مدل‌ها (OpenAI, Google DeepMind).</li>
+
+<li>در سمت چین: کنترل بر مقیاس داده‌ها و کاربردهای صنعتی.</li>
+</ul>
+
+<p>بنابراین، اروپا می‌خواهد سومین قطب را بسازد:</p>
+
+<blockquote>
+<p>«AI مطابق با ارزش‌های دموکراتیک، حریم خصوصی، و حقوق بشر.»</p>
+</blockquote>
+
+<p>از دید سیاسی، این اقدام ابزاری است برای حفظ استقلال دیجیتال در مواجهه با فشارهای ژئو‌تکنولوژیک واشینگتن و پکن.</p>
+<hr>
+<h3>🔹 ۳. بُعد اقتصادی و صنعتی</h3>
+
+<p>این استراتژی برای فعال‌سازی سه گروه طراحی شده است:</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>گروه هدف</th>
+<th>مأموریت</th>
+<th>ابزار حمایتی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>استارتاپ‌ها و SMEها</strong></td>
+<td>تولید محصولات AI بومی</td>
+<td>کمک‌هزینه، شتاب‌دهنده‌ها</td>
+</tr>
+<tr>
+<td><strong>شرکت‌های صنعتی سنتی (مثل خودروسازی، انرژی)</strong></td>
+<td>استفاده از AI در تولید و لجستیک</td>
+<td>پلتفرم Apply AI و آموزش نیروی انسانی</td>
+</tr>
+<tr>
+<td><strong>دانشگاه‌ها و مراکز تحقیقاتی</strong></td>
+<td>توسعه مدل‌های قابل اعتماد و شفاف</td>
+<td>دسترسی به داده و GPU اروپایی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>🔸 این یعنی تمرکز از ساخت ChatGPT اروپایی به سمت <strong>کاربردپذیری در صنعت</strong> تغییر کرده است — حرکتی هوشمندانه برای کاهش شکاف با آمریکا.</p>
+<hr>
+<h3>چالش‌ها</h3>
+
+<p>۱. <strong>کمبود GPU و مراکز داده بومی</strong><br>اروپا هنوز در تولید چیپ، به‌شدت به آمریکا و تایوان وابسته است.<br>حتی Nvidia H100 و GB200 در مراکز داده اروپایی نصب می‌شوند، اما مالکیت فنی در دست آمریکایی‌هاست.</p>
+
+<ol>
+<li><strong>فرار استعدادها (Brain Drain)</strong><br>بسیاری از محققان AI اروپایی به شرکت‌های آمریکایی مانند OpenAI، Anthropic و DeepMind جذب شده‌اند.</li>
+
+<li><strong>بروکراسی و مقررات‌زدگی</strong><br>مقررات سختگیرانه‌ی AI Act می‌تواند باعث کندی نوآوری شود — هرچند نیت اصلی آن حفاظت از شهروندان است.</li>
+
+<li><strong>پراکندگی در سیاست‌گذاری میان کشورهای عضو</strong><br>کشورهای بزرگ (آلمان، فرانسه) تمرکز صنعتی دارند، در حالی که کشورهای کوچک‌تر بیشتر مصرف‌کننده فناوری هستند. هماهنگی میان آن‌ها چالش‌برانگیز است.</li>
+</ol>
+<hr>
+<h3>مقایسه جهانی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>منطقه</th>
+<th>رویکرد غالب</th>
+<th>نقاط قوت</th>
+<th>نقاط ضعف</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🇺🇸 آمریکا</td>
+<td>بازارمحور و سرمایه‌محور</td>
+<td>شتاب بالا، سرمایه‌گذاری خطرپذیر عظیم</td>
+<td>انحصار چند شرکت بزرگ</td>
+</tr>
+<tr>
+<td>🇨🇳 چین</td>
+<td>دولتی متمرکز</td>
+<td>داده‌های فراوان، سرعت اجرا</td>
+<td>نگرانی از شفافیت و نظارت</td>
+</tr>
+<tr>
+<td>🇪🇺 اروپا</td>
+<td>مقررات‌محور و اخلاق‌محور</td>
+<td>اعتماد اجتماعی بالا، استانداردسازی قوی</td>
+<td>کندی در پیاده‌سازی و کمبود سرمایه خطرپذیر</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>جمع‌بندی تحلیلی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>بُعد</th>
+<th>برداشت کلیدی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>فناورانه</strong></td>
+<td>حرکت از قانون‌گذاری به سمت ساخت اکوسیستم کاربردی AI (تمرکز بر “Apply AI” نه “Build AI”)</td>
+</tr>
+<tr>
+<td><strong>اقتصادی</strong></td>
+<td>ایجاد فرصت برای استارتاپ‌های اروپایی جهت ارائه راهکارهای تخصصی AI در صنعت</td>
+</tr>
+<tr>
+<td><strong>ژئوپلیتیکی</strong></td>
+<td>تلاش برای استقلال از آمریکا و چین و تثبیت «قطب سوم AI»</td>
+</tr>
+<tr>
+<td><strong>ریسک‌ها</strong></td>
+<td>کمبود سخت‌افزار و استعداد انسانی، سرعت پایین تصمیم‌گیری</td>
+</tr>
+<tr>
+<td><strong>فرصت‌ها</strong></td>
+<td>افزایش سرمایه‌گذاری دولتی و شکل‌گیری پروژه‌های مشترک در اتحادیه اروپا (مانند Airbus، اما برای AI)</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"فناوری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-05T09:41:19.000Z","children":"۱۳ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}],["$","span","قانونگذاری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"قانونگذاری"}],["$","span","کسبوکار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"کسب‌و‌کار"}]]]}],["$","h1",null,{"children":"اتحادیه اروپا استراتژی AI جدیدی برای کاهش وابستگی به فناوری‌های آمریکایی و چینی تدوین می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"اتحادیه اروپا اعلام کرده در حال تدوین طرحی تحت عنوان «Apply AI Strategy» است؛ هدف آن ایجاد یک اکوسیستم مستقل و رقابت‌پذیر در حوزه‌ی هوش مصنوعی کاربردی است — یعنی تمرکز نه فقط بر تحقیق و مدل‌سازی، بلکه بر استفاده عملی از AI در صنایع و خدمات داخلی اروپا."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2e:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2f:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","amd",{"children":["$","bdi",null,{"children":["#","AMD"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","apply-ai",{"children":["$","bdi",null,{"children":["#","Apply AI"]}]}],["$","span","apply-ai-strategy",{"children":["$","bdi",null,{"children":["#","Apply AI Strategy"]}]}],["$","span","aws",{"children":["$","bdi",null,{"children":["#","AWS"]}]}],["$","span","azure",{"children":["$","bdi",null,{"children":["#","Azure"]}]}],["$","span","baidu",{"children":["$","bdi",null,{"children":["#","Baidu"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-11322",{"href":"/fa/news/اتحادیه-اروپا-با-تأخیر-در-پذیرش-ai-آینده","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-30T09:58:54.000Z","children":"۹ آذر ۱۴۰۴"}],["$","h3",null,{"children":"اتحادیه اروپا با تأخیر در پذیرش AI آینده‌اش را به خطر می‌اندازد"}],["$","p",null,{"children":"طی سخنرانی اخیر، رئیس ECB هشدار داد که اگر اتحادیه اروپا در سرمایه‌گذاری و توسعه زیرساخت AI عقب بماند، ممکن است فرصت بزرگ تحول تکنولوژیک را از دست بدهد."}]]}],["$","$L3","legacy-10901",{"href":"/fa/news/اتحادیه-اروپا-ai-act-2025-را-با-kill-switch-برای-مدلهای-front","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-20T07:54:53.000Z","children":"۲۹ آبان ۱۴۰۴"}],["$","h3",null,{"children":"اتحادیه اروپا AI Act 2025 را با Kill Switch برای مدل‌های frontier اجرایی کرد"}],["$","p",null,{"children":"OpenAI و Google اعلام کردند مدل‌های frontier را در اروپا محدود یا مسدود می‌کنند، شکاف دیجیتال بزرگ‌تر می‌شود."}]]}],["$","$L3","legacy-10589",{"href":"/fa/news/جنگ-سرد-ai-که-همهچیز-را-بازتعریف-میکن","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-11T08:32:02.000Z","children":"۲۰ آبان ۱۴۰۴"}],["$","h3",null,{"children":"جنگ سرد AI که همه‌چیز را بازتعریف می‌کند"}],["$","p",null,{"children":"این خبر نشان می‌دهد AI دیگر فقط تکنولوژی نیست بلکه میدان ژئوپلیتیکی است. برای کشورها، شرکت‌ها و سرمایه‌گذاران پیام روشن است: «تسخیر زنجیره تأمین AI و تراشه‌ها به‌مثابه قدرت ملی است»."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/هشدار-پیشین-مدیر-سابق-cisco-درباره-تأثیرات","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"هشدار مدیر سابق Cisco درباره تأثیرات عمیق AI"}]]}],["$","$L3",null,{"href":"/fa/news/رشد-چشمگیر-در-تقاضای-مهارتهای-فناورا","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"رشد چشمگیر در تقاضای مهارت‌های فناورانه به ویژه در AI"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"اتحادیه اروپا استراتژی AI جدیدی برای کاهش وابستگی به فناوری‌های آمریکایی و چینی تدوین می‌کند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"اتحادیه اروپا اعلام کرده در حال تدوین طرحی تحت عنوان «Apply AI Strategy» است؛ هدف آن ایجاد یک اکوسیستم مستقل و رقابت‌پذیر در حوزه‌ی هوش مصنوعی کاربردی است — یعنی تمرکز نه فقط بر تحقیق و مدل‌سازی، بلکه بر استفاده عملی از AI در صنایع و خدمات داخلی اروپا."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%DA%98%DB%8C-ai-%D8%AC%D8%AF%DB%8C%D8%AF%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%A9%D8%A7%D9%87/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%DA%98%DB%8C-ai-%D8%AC%D8%AF%DB%8C%D8%AF%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%A9%D8%A7%D9%87/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%DA%98%DB%8C-ai-%D8%AC%D8%AF%DB%8C%D8%AF%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%A9%D8%A7%D9%87/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%DA%98%DB%8C-ai-%D8%AC%D8%AF%DB%8C%D8%AF%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%A9%D8%A7%D9%87/"}],["$","meta","16",{"property":"og:title","content":"اتحادیه اروپا استراتژی AI جدیدی برای کاهش وابستگی به فناوری‌های آمریکایی و چینی تدوین می‌کند"}],["$","meta","17",{"property":"og:description","content":"اتحادیه اروپا اعلام کرده در حال تدوین طرحی تحت عنوان «Apply AI Strategy» است؛ هدف آن ایجاد یک اکوسیستم مستقل و رقابت‌پذیر در حوزه‌ی هوش مصنوعی کاربردی است — یعنی تمرکز نه فقط بر تحقیق و مدل‌سازی، بلکه بر استفاده عملی از AI در صنایع و خدمات داخلی اروپا."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%DA%98%DB%8C-ai-%D8%AC%D8%AF%DB%8C%D8%AF%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%A9%D8%A7%D9%87/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}]}],"$L2d"]}]
+f:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+15:true
+30:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1c:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1d:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1e:["$","meta","24",{"property":"og:image:alt","content":"اتحادیه اروپا استراتژی AI جدیدی برای کاهش وابستگی به فناوری‌های آمریکایی و چینی تدوین می‌کند"}]
+1f:["$","meta","25",{"property":"og:type","content":"article"}]
+20:["$","meta","26",{"property":"article:published_time","content":"2025-10-05T09:41:19.000Z"}]
+21:["$","meta","27",{"property":"article:modified_time","content":"2025-10-05T09:42:51.000Z"}]
+22:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+23:["$","meta","29",{"name":"twitter:title","content":"اتحادیه اروپا استراتژی AI جدیدی برای کاهش وابستگی به فناوری‌های آمریکایی و چینی تدوین می‌کند"}]
+24:["$","meta","30",{"name":"twitter:description","content":"اتحادیه اروپا اعلام کرده در حال تدوین طرحی تحت عنوان «Apply AI Strategy» است؛ هدف آن ایجاد یک اکوسیستم مستقل و رقابت‌پذیر در حوزه‌ی هوش مصنوعی کاربردی است — یعنی تمرکز نه فقط بر تحقیق و مدل‌سازی، بلکه بر استفاده عملی از AI در صنایع و خدمات داخلی اروپا."}]
+25:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+26:["$","meta","32",{"name":"twitter:image:alt","content":"اتحادیه اروپا استراتژی AI جدیدی برای کاهش وابستگی به فناوری‌های آمریکایی و چینی تدوین می‌کند"}]
+27:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+28:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+29:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2a:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2b:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2c:["$","$L30","38",{}]
+2d:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

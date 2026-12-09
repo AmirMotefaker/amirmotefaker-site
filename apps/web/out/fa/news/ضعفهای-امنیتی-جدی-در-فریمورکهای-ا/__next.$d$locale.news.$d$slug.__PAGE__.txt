@@ -1,0 +1,328 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T702,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/ضعفهای-امنیتی-جدی-در-فریمورکهای-ا#article","headline":"ضعف‌های امنیتی جدی در فریم‌ورک‌های استنتاج AI کشف شد","description":"پژوهشگران شرکت Oligo Security نقایص امنیتی «اجرای کد از راه دور» (RCE) را در فریم‌ورک‌های استنتاج AI مانند Meta’s Llama Stack، Nvidia’s TensorRT-LLM، vLLM و SGLang کشف کرده‌اند.","inLanguage":"fa-IR","datePublished":"2025-11-14T17:41:42.000Z","dateModified":"2025-11-14T17:44:30.000Z","articleSection":"اپلیکیشن","keywords":"AI, Cybersecurity, Meta, Meta Llama Stack, Nvidia, Oligo Security, Python, SGLang, vLLM, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/ضعفهای-امنیتی-جدی-در-فریمورکهای-ا"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/ضعفهای-امنیتی-جدی-در-فریمورکهای-ا#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"اپلیکیشن","item":"https://amirmotefaker.ir/fa/news/ضعفهای-امنیتی-جدی-در-فریمورکهای-ا"}]}]}4:T30f7,<p>پژوهشگران شرکت Oligo Security نقایص امنیتی <a href="https://www.csoonline.com/article/4090061/copy-paste-vulnerability-hit-ai-inference-frameworks-at-meta-nvidia-and-microsoft.html" target="_blank">«اجرای کد از راه دور» (RCE)</a> را در فریم‌ورک‌های استنتاج AI مانند Meta’s Llama Stack، Nvidia’s TensorRT-LLM، vLLM و SGLang کشف کرده‌اند.</p>
+
+<p>عامل اصلی: استفاده ناایمن از کتابخانه Python’s pickle همراه با کدهای کپی‌-پیست‌شده بین پروژه‌های متعدد.</p>
+
+<p>این آسیب‌پذیری در بسیاری از اکوسیستم‌های AI تکرار شده و به‌عنوان یک خطر سیستمیک برای سازمان‌ها شناخته شده است.<br><strong>تحلیل:</strong><br>این خبر نشان‌دهنده یکی از بزرگ‌ترین چالش‌های فنی در موج فعلی AI است: <strong>امنیت عامل‌های هوش مصنوعی</strong>. وقتی سازمان‌ها مدل‌ها یا عامل‌ها را وارد سیستم‌های حیاتی می‌کنند، معماری امنیتی باید از ابتدا طراحی شود. در ایران و منطقه، شرکت‌هایی که بخشی از فرآیندهای حساس را به AI واگذار می‌کنند، باید حتماً ممیزی امنیتی، تست نفوذ و کنترل‌های شدت‌بخشی (hardening) را در نظر بگیرند.</p>
+
+<h3><strong>جزئیات کلیدی</strong></h3>
+
+<ul>
+<li>پژوهشگران Oligo Security متوجه شدند که چند فریم‌ورک اصلی AI، از جمله:
+<ul>
+<li><strong>Meta Llama Stack</strong></li>
+<li><strong>Nvidia TensorRT-LLM</strong></li>
+<li><strong>vLLM</strong></li>
+<li><strong>SGLang</strong></li>
+</ul>
+همگی دارای <strong>آسیب‌پذیری اجرای کد از راه دور (RCE)</strong> هستند.</li>
+
+<li>علت:<br>استفاده از <strong>Python pickle</strong> در بخش‌هایی از کد که توسط توسعه‌دهندگان مختلف <em>کپی-پیست</em> شده و بدون اعتبارسنجی امنیتی استفاده شده است.</li>
+
+<li>این موضوع به‌عنوان یک <strong>ریسک سیستمیک</strong> شناخته شده:<br>یعنی مشکل فقط یک پروژه نیست، بلکه الگوی نادرست در سراسر اکوسیستم AI دیده می‌شود.</li>
+</ul>
+<hr>
+<h3><strong>این آسیب‌پذیری دقیقاً چیست و چرا خطرناک است؟</strong></h3>
+
+<h3><strong>۱) RCE یعنی امکان اجرای هر کدی روی سرور AI</strong></h3>
+
+<p>اگر هکر بتواند ورودی یا مدل دستکاری‌شده به این فریم‌ورک‌ها بدهد، می‌تواند:</p>
+
+<ul>
+<li>کنترل کامل سرور را در دست بگیرد</li>
+
+<li>داده‌های حساس را سرقت کند</li>
+
+<li>مدل را آلوده کند</li>
+
+<li>پاسخ‌ها را دستکاری کند</li>
+</ul>
+
+<p>این دقیقاً <strong>بدترین نوع آسیب‌پذیری</strong> در زیرساخت‌های AI است.</p>
+<hr>
+<h3><strong>۲) استفاده از pickle یک اشتباه تاریخی در بسیاری از پروژه‌های Python</strong></h3>
+
+<p>Pickle برای سریال‌سازی طراحی شده،<br>اما <em>هر وقت فایل pickle را لود کنید، می‌تواند هر کدی را اجرا کند.</em></p>
+
+<p>استفاده از آن برای:</p>
+
+<ul>
+<li>بارگذاری مدل</li>
+
+<li>بارگذاری داده</li>
+
+<li>اشتراک‌گذاری artifact</li>
+
+<li>یا حافظه cache سیستم</li>
+</ul>
+
+<p>در پروژه‌های AI = <strong>دعوت‌نامه به حمله RCE</strong>.</p>
+<hr>
+<h3><strong>۳) کپی‌-پیست بودن کدها یعنی «ریسک تکرارشونده»</strong></h3>
+
+<p>بزرگ‌ترین خطر این خبر:</p>
+
+<blockquote>
+<p>مشکل, در چند محصول مختلف و از چند شرکت مختلف تکرار شده.<br>یعنی AI امروز روی پایه‌ای ساخته شده که <em>امنیت محور</em> نبوده.</p>
+</blockquote>
+<hr>
+<h3><strong>چرا این خبر از نظر جهانی مهم است؟</strong></h3>
+
+<h3><strong>۱) AI اکنون در سیستم‌های حیاتی استفاده می‌شود</strong></h3>
+
+<p>وقتی AI وارد موارد زیر شده:</p>
+
+<ul>
+<li>مالیات</li>
+
+<li>بانکداری</li>
+
+<li>دولت</li>
+
+<li>پزشکی</li>
+
+<li>IoT و شبکه</li>
+
+<li>زیرساخت انرژی</li>
+</ul>
+
+<p>یک ضعف RCE می‌تواند:</p>
+
+<ul>
+<li>عملیات را مختل کند</li>
+
+<li>داده‌های حساس را افشا کند</li>
+
+<li>حتی خسارت‌های زنجیره‌ای ایجاد کند</li>
+</ul>
+<hr>
+<h3><strong>۲) نخستین هشدار جدی درباره &#8220;AI Supply Chain Attack&#8221;</strong></h3>
+
+<p>AI یک زنجیره تأمین جدید دارد:</p>
+
+<ul>
+<li>مدل‌ها</li>
+
+<li>tokenizer ها</li>
+
+<li>فریم‌ورک استنتاج</li>
+
+<li>دیتاست‌ها</li>
+
+<li>وزن‌ها</li>
+
+<li>Agentها</li>
+
+<li>ابزارهای متصل</li>
+</ul>
+
+<p>ضعف در هر بخش → حمله به کل سیستم</p>
+
+<p>این مشابه حمله معروف SolarWinds است، ولی برای AI.</p>
+<hr>
+<h3><strong>۳) نشان می‌دهد AI با سرعت زیاد ساخته شده اما امنیت عقب مانده</strong></h3>
+
+<p>موج رشد سریع AI باعث شد توسعه‌دهندگان:</p>
+
+<ul>
+<li>از کدهای آماده استفاده کنند</li>
+
+<li>روی performance تمرکز کنند</li>
+
+<li>زمان برای امنیت نگذارند</li>
+</ul>
+
+<p>اکنون نتیجه این عجله آشکار شده است.</p>
+<hr>
+<h3><strong>تحلیل اثرات استراتژیک</strong></h3>
+
+<h3><strong>۱) به‌زودی استانداردهای امنیتی AI اجباری می‌شوند</strong></h3>
+
+<p>همان‌طور که:</p>
+
+<ul>
+<li>DevSecOps</li>
+
+<li>Zero-Trust</li>
+
+<li>Secure-by-Design</li>
+</ul>
+
+<p>برای توسعه نرم‌افزار ضروری شد،<br>در AI نیز شاهد خواهیم بود:</p>
+
+<ul>
+<li>استاندارد «Secure AI Inference»</li>
+
+<li>استاندارد «Safe Model Loading»</li>
+
+<li>الزام «عدم استفاده از pickle»</li>
+</ul>
+
+<p>کشورها مجبور به تدوین مقررات می‌شوند.</p>
+<hr>
+<h3><strong>۲) شرکت‌های بزرگ مجبور به بازنویسی بخش‌های کلیدی فریم‌ورک‌ها خواهند شد</strong></h3>
+
+<p>این هشدار احتمالاً باعث می‌شود:</p>
+
+<ul>
+<li>Meta</li>
+
+<li>Nvidia</li>
+
+<li>Microsoft</li>
+
+<li>Hugging Face</li>
+</ul>
+
+<p>بخش‌های مهم مانند:</p>
+
+<ul>
+<li>serialization</li>
+
+<li>model loading pipelines</li>
+
+<li>runtime containers</li>
+</ul>
+
+<p>را امنیت‌محور بازنویسی کنند.</p>
+<hr>
+<h3><strong>۳) مهاجمان به سمت حمله به AI می‌روند</strong></h3>
+
+<p>تا امروز بیشتر حملات سایبری کلاسیک بودند.</p>
+
+<p>از ۲۰۲۵ به بعد:</p>
+
+<ul>
+<li>حمله به <em>وزن‌ها</em></li>
+
+<li>حمله به <em>Model Server</em></li>
+
+<li>حمله به <em>Agent Tooling</em></li>
+
+<li>حمله از طریق <em>prompt injection پیشرفته</em></li>
+</ul>
+
+<p>به جریان اصلی تبدیل می‌شود.</p>
+<hr>
+<h3><strong>پیام این خبر برای ایران و منطقه چیست؟ (بسیار مهم)</strong></h3>
+
+<p>این قسمت با توجه به حوزه کاری شما در Smart Assistant، Enterprise Solutions و AI بسیار کاربردی است.</p>
+
+<h3><strong>۱) هر شرکت ایرانی که از مدل یا Agent AI استفاده می‌کند باید “AI Security Audit” داشته باشد</strong></h3>
+
+<p>حتی اگر:</p>
+
+<ul>
+<li>مدل ایرانی باشد</li>
+
+<li>مدل چینی باشد</li>
+
+<li>مدل متن‌باز باشد</li>
+
+<li>مدل در سرور داخلی اجرا شود</li>
+</ul>
+
+<p>باز هم خطر وجود دارد.</p>
+
+<h3><strong>۲) استفاده از pickle باید «ممنوع» شود</strong></h3>
+
+<p>در محصولاتی مثل:</p>
+
+<ul>
+<li>چت‌بات سازمانی</li>
+
+<li>موتورهای تشخیص چهره</li>
+
+<li>سیستم‌های پردازش تصویر</li>
+
+<li>OCR</li>
+
+<li>سیستم‌های هوش تجاری</li>
+
+<li>Smart Assistant</li>
+</ul>
+
+<p>هرجا pickle وجود دارد → باید حذف یا ایزوله شود.</p>
+
+<h3><strong>۳) Datamoon، Karjooplus یا هر سازمانی که AI در محصولاتش دارد باید ۳ کار فوری انجام دهد:</strong></h3>
+
+<h4>✔ ممیزی امنیتی کدهای AI</h4>
+
+<p>(به‌خصوص pipeline بارگذاری مدل)</p>
+
+<h4>✔ اجرای Container Isolation</h4>
+
+<p>برای inference serverها</p>
+
+<h4>✔ ایجاد “AI Hardening Guidelines”</h4>
+
+<p>برای deployment و محیط عملیاتی</p>
+<hr>
+<h3><strong>جمع‌بندی نهایی</strong></h3>
+
+<p>ضعف امنیتی کشف‌شده در فریم‌ورک‌های AI یک هشدار بسیار جدی است:</p>
+
+<blockquote>
+<p><strong>AI بدون امنیت = تهدید سیستمیک برای سازمان‌ها و کشورها</strong></p>
+</blockquote>
+
+<p>این خبر نشان می‌دهد زیرساخت مدل‌های AI هنوز بالغ نیست، و امنیت باید به بخشی از طراحی مدل تبدیل شود.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"اپلیکیشن"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-14T17:41:42.000Z","children":"۲۳ آبان ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","اپلیکیشن",{"className":"NewsExperience-module__WTt2zq__catChip","children":"اپلیکیشن"}],["$","span","امنیت-و-هک",{"className":"NewsExperience-module__WTt2zq__catChip","children":"امنیت و هک"}],["$","span","برنامه-نویسی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"برنامه نویسی"}]]]}],["$","h1",null,{"children":"ضعف‌های امنیتی جدی در فریم‌ورک‌های استنتاج AI کشف شد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"پژوهشگران شرکت Oligo Security نقایص امنیتی «اجرای کد از راه دور» (RCE) را در فریم‌ورک‌های استنتاج AI مانند Meta’s Llama Stack، Nvidia’s TensorRT-LLM، vLLM و SGLang کشف کرده‌اند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+28:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+29:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","cybersecurity",{"children":["$","bdi",null,{"children":["#","Cybersecurity"]}]}],["$","span","meta",{"children":["$","bdi",null,{"children":["#","Meta"]}]}],["$","span","meta-llama-stack",{"children":["$","bdi",null,{"children":["#","Meta Llama Stack"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","oligo-security",{"children":["$","bdi",null,{"children":["#","Oligo Security"]}]}],["$","span","python",{"children":["$","bdi",null,{"children":["#","Python"]}]}],["$","span","sglang",{"children":["$","bdi",null,{"children":["#","SGLang"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10975",{"href":"/fa/news/تمرکز-گوگل-بر-توسعه-محیطهای-عاملی-google-ant","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-22T10:09:38.000Z","children":"۱ آذر ۱۴۰۴"}],["$","h3",null,{"children":"تمرکز گوگل بر توسعه محیط‌های عاملی: «Google Antigravity»"}],["$","p",null,{"children":"در این محیط، می‌توان از Gemini 3 Pro به عنوان مغز عامل‌های هوش مصنوعی استفاده کرد و هم‌زمان به کنترل ابزار و منابع خارجی مثل وب‌سرچ، اجرا‌ی کد و غیره پرداخت."}]]}],["$","$L3","legacy-10431",{"href":"/fa/news/مشارکت-snap-inc-با-perplexity-ai-به-ارزش-۴۰۰-میلیون-دلار","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-06T08:22:21.000Z","children":"۱۵ آبان ۱۴۰۴"}],["$","h3",null,{"children":"مشارکت Snap Inc با Perplexity AI به ارزش ۴۰۰ میلیون دلار"}],["$","p",null,{"children":"این قابلیت به کاربران امکان می‌دهد درون اپ Snapchat سؤال بپرسند و پاسخ بلادرنگ دریافت کنند. فعال‌سازی این ویژگی اوایل سال ۲۰۲۶ برنامه‌ریزی شده است."}]]}],["$","$L3","legacy-9697",{"href":"/fa/news/پروژه-امنیتی-atlantis-یک-سیستم-ترکیبی-برای-کش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-18T09:12:43.000Z","children":"۲۶ مهر ۱۴۰۴"}],["$","h3",null,{"children":"پروژه امنیتی ATLANTIS: یک سیستم ترکیبی برای کشف و تعمیر خودکار آسیب‌پذیری‌های نرم‌افزاری"}],["$","p",null,{"children":"مقاله جدید در arXiv معرفی می‌کند که گروهی از دانشگاه‌ها و مؤسسات تحقیقاتی پروژه‌ای به نام ATLANTIS را توسعه داده‌اند، سیستمی که با ترکیب مدل زبانی بزرگ (LLM) و تحلیل برنامه (symbolic execution, fuzzing) می‌تواند آسیب‌پذیری‌های نرم‌افزاری را شناسایی و تعمیر کند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/گویانا-میزبان-مرکز-داده-ai-تا-ظرفیت-۱۰۰-م","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"گویانا میزبان مرکز داده AI تا ظرفیت ۱۰۰ مگاوات شد"}]]}],["$","$L3",null,{"href":"/fa/news/salesforce-استارتاپ-doti-را-برای-جستوجوی-سازمانی","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"Salesforce استارتاپ Doti را برای جست‌وجوی سازمانی مبتنی بر AI خریداری می‌کند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ضعف‌های امنیتی جدی در فریم‌ورک‌های استنتاج AI کشف شد | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"پژوهشگران شرکت Oligo Security نقایص امنیتی «اجرای کد از راه دور» (RCE) را در فریم‌ورک‌های استنتاج AI مانند Meta’s Llama Stack، Nvidia’s TensorRT-LLM، vLLM و SGLang کشف کرده‌اند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%B6%D8%B9%D9%81%D9%87%D8%A7%DB%8C-%D8%A7%D9%85%D9%86%DB%8C%D8%AA%DB%8C-%D8%AC%D8%AF%DB%8C-%D8%AF%D8%B1-%D9%81%D8%B1%DB%8C%D9%85%D9%88%D8%B1%DA%A9%D9%87%D8%A7%DB%8C-%D8%A7/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%B6%D8%B9%D9%81%D9%87%D8%A7%DB%8C-%D8%A7%D9%85%D9%86%DB%8C%D8%AA%DB%8C-%D8%AC%D8%AF%DB%8C-%D8%AF%D8%B1-%D9%81%D8%B1%DB%8C%D9%85%D9%88%D8%B1%DA%A9%D9%87%D8%A7%DB%8C-%D8%A7/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%B6%D8%B9%D9%81%D9%87%D8%A7%DB%8C-%D8%A7%D9%85%D9%86%DB%8C%D8%AA%DB%8C-%D8%AC%D8%AF%DB%8C-%D8%AF%D8%B1-%D9%81%D8%B1%DB%8C%D9%85%D9%88%D8%B1%DA%A9%D9%87%D8%A7%DB%8C-%D8%A7/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%B6%D8%B9%D9%81%D9%87%D8%A7%DB%8C-%D8%A7%D9%85%D9%86%DB%8C%D8%AA%DB%8C-%D8%AC%D8%AF%DB%8C-%D8%AF%D8%B1-%D9%81%D8%B1%DB%8C%D9%85%D9%88%D8%B1%DA%A9%D9%87%D8%A7%DB%8C-%D8%A7/"}],["$","meta","16",{"property":"og:title","content":"ضعف‌های امنیتی جدی در فریم‌ورک‌های استنتاج AI کشف شد"}],["$","meta","17",{"property":"og:description","content":"پژوهشگران شرکت Oligo Security نقایص امنیتی «اجرای کد از راه دور» (RCE) را در فریم‌ورک‌های استنتاج AI مانند Meta’s Llama Stack، Nvidia’s TensorRT-LLM، vLLM و SGLang کشف کرده‌اند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%B6%D8%B9%D9%81%D9%87%D8%A7%DB%8C-%D8%A7%D9%85%D9%86%DB%8C%D8%AA%DB%8C-%D8%AC%D8%AF%DB%8C-%D8%AF%D8%B1-%D9%81%D8%B1%DB%8C%D9%85%D9%88%D8%B1%DA%A9%D9%87%D8%A7%DB%8C-%D8%A7/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"ضعف‌های امنیتی جدی در فریم‌ورک‌های استنتاج AI کشف شد"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-11-14T17:41:42.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}]}],"$L27"]}]
+f:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+15:true
+2a:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","27",{"property":"article:modified_time","content":"2025-11-14T17:44:30.000Z"}]
+1c:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1d:["$","meta","29",{"name":"twitter:title","content":"ضعف‌های امنیتی جدی در فریم‌ورک‌های استنتاج AI کشف شد"}]
+1e:["$","meta","30",{"name":"twitter:description","content":"پژوهشگران شرکت Oligo Security نقایص امنیتی «اجرای کد از راه دور» (RCE) را در فریم‌ورک‌های استنتاج AI مانند Meta’s Llama Stack، Nvidia’s TensorRT-LLM، vLLM و SGLang کشف کرده‌اند."}]
+1f:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+20:["$","meta","32",{"name":"twitter:image:alt","content":"ضعف‌های امنیتی جدی در فریم‌ورک‌های استنتاج AI کشف شد"}]
+21:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+22:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+23:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+24:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+25:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+26:["$","$L2a","38",{}]
+27:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

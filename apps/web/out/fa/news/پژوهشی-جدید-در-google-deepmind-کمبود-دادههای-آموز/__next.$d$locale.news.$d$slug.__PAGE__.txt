@@ -1,0 +1,109 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7ef,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/پژوهشی-جدید-در-google-deepmind-کمبود-دادههای-آموز#article","headline":"پژوهشی جدید در Google DeepMind: کمبود داده‌های آموزش AI قابل استفاده","description":"گروهی از محققان در DeepMind روش جدیدی به نام Generative Data Refinement (GDR) معرفی کرده‌اند برای رفع کمبود داده‌ی آموزشی با کیفیت. در داده‌هایی که شامل محتوای سمی، اشتباه، داده‌های شخصی هستند، GDR تلاش می‌کند قسمت‌های مشکل‌دار را بازنویسی کند یا حذف کند، در عین حفظ داده مفید.","inLanguage":"fa-IR","datePublished":"2025-09-16T10:14:29.000Z","dateModified":"2025-09-16T10:15:38.000Z","articleSection":"آموزش","keywords":"AI, Anthropic, DeepMind, GDR, Generative Data Refinement, Google, Meta, OpenAI, هوش مصنوعی","wordCount":600,"timeRequired":"PT3M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/پژوهشی-جدید-در-google-deepmind-کمبود-دادههای-آموز"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/پژوهشی-جدید-در-google-deepmind-کمبود-دادههای-آموز#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"آموزش","item":"https://amirmotefaker.ir/fa/news/پژوهشی-جدید-در-google-deepmind-کمبود-دادههای-آموز"}]}]}4:T1c9a,<p>گروهی از محققان در DeepMind روش جدیدی به نام <a href="https://www.businessinsider.com/google-deepmind-ai-training-data-shortage-researchers-harmful-2025-9" target="_blank"><strong>Generative Data Refinement (GDR)</strong></a> معرفی کرده‌اند برای رفع کمبود داده‌ی آموزشی با کیفیت. در داده‌هایی که شامل محتوای سمی، اشتباه، داده‌های شخصی هستند، GDR تلاش می‌کند قسمت‌های مشکل‌دار را بازنویسی کند یا حذف کند، در عین حفظ داده مفید. این روش عملکرد بهتری نسبت به روش‌های فعلی دارد و امکان استفاده مجدد از بخش زیادی از داده‌های دورریز را فراهم می‌کند.</p>
+
+<p>این نوآوری مهم است چون یکی از عوامل محدودکننده مدل‌های بزرگ AI، <strong>دیتای تمیز و با کیفیت</strong> است. با استفاده از روشی مثل GDR، نه‌تنها هزینه و زمان تهیه داده کاهش پیدا می‌کند، بلکه امکان توسعه مدل‌هایی با تنوع بیشتر داده‌ها و احتمالاً دقت بالاتر فراهم می‌آید. اما خطرات همچنان باقی‌اند—ممکن است در فرایند بازنویسی داده، خطاهایی وارد شوند یا داده‌هایی که باید حذف شوند باقی بمانند، یا بالعکس. همچنین این روش‌ها نیاز به ارزیابی اخلاقی دقیق دارند.</p>
+
+<p>🔹 <strong>جزئیات نوآوری</strong><br>محققان <strong>Google DeepMind</strong> یک روش تازه برای مدیریت یکی از بزرگ‌ترین چالش‌های آموزش مدل‌های AI معرفی کرده‌اند: <strong>کمبود داده‌های تمیز و با کیفیت</strong>.</p>
+
+<ul>
+<li><strong>مشکل فعلی:</strong> داده‌های آموزشی شامل مقدار زیادی محتوای سمی، اطلاعات شخصی، یا داده‌های نادرست هستند که باید حذف شوند → این باعث <strong>دورریز حجیم</strong> داده می‌شود.</li>
+
+<li><strong>راهکار GDR:</strong> به‌جای حذف کامل، داده‌های مشکل‌دار را <strong>بازنویسی یا اصلاح</strong> می‌کند و فقط بخش‌های غیرقابل‌استفاده را کنار می‌گذارد.</li>
+
+<li><strong>مزیت کلیدی:</strong> بازیابی داده‌هایی که قبلاً دور ریخته می‌شدند، در حالی که کیفیت کلی مجموعه داده بهبود می‌یابد.</li>
+</ul>
+<hr>
+<p>🔹 <strong>چرا این مهم است؟</strong></p>
+
+<ol>
+<li><strong>بزرگ‌ترین محدودیت AI → داده تمیز</strong><br>حتی غول‌های فناوری با چالش دسترسی به داده‌های بدون خطا و سوگیری مواجه‌اند. GDR می‌تواند افق تازه‌ای باز کند، چون منبع داده تقریباً محدود است.</li>
+
+<li><strong>کاهش هزینه و زمان</strong><br>جمع‌آوری و برچسب‌گذاری داده‌های جدید بسیار پرهزینه است. اگر بتوان داده‌های قدیمی را تصفیه و بازاستفاده کرد → <strong>صرفه‌جویی عظیم</strong> در هزینه‌ها.</li>
+
+<li><strong>بهبود دقت و تنوع مدل‌ها</strong><br>داده‌های بازنویسی‌شده می‌توانند طیف وسیع‌تری از موضوعات و زبان‌ها را پوشش دهند → مدل‌های <strong>قوی‌تر و بومی‌تر</strong> ساخته می‌شوند.</li>
+</ol>
+<hr>
+<p>🔹 <strong>فرصت‌ها و مزایا</strong></p>
+
+<ul>
+<li><strong>مقیاس‌پذیری:</strong> می‌توان به‌جای حذف ۵۰٪ داده، آن را بازنویسی و به چرخه برگرداند.</li>
+
+<li><strong>نوآوری در AI Ethics:</strong> اگر درست استفاده شود، GDR می‌تواند به کاهش محتواهای مضر کمک کند.</li>
+
+<li><strong>رقابت‌پذیری:</strong> شرکت‌هایی که این فناوری را به‌کار گیرند، <strong>برتری در هزینه و سرعت آموزش مدل</strong> خواهند داشت.</li>
+</ul>
+<hr>
+<p>🔹 <strong>ریسک‌ها و چالش‌ها</strong></p>
+
+<ul>
+<li><strong>خطای بازنویسی:</strong> امکان دارد داده‌ها به‌صورت نادرست اصلاح شوند و مدل را دچار خطای پنهان کنند.</li>
+
+<li><strong>باقی‌ماندن داده‌های سمی یا حذف بیش‌ازحد:</strong> تعادل میان پاک‌سازی و حفظ داده مفید بسیار حساس است.</li>
+
+<li><strong>ابعاد اخلاقی:</strong> آیا بازنویسی داده‌ها به تحریف واقعیت منجر می‌شود؟ آیا ردی از داده شخصی باقی می‌ماند؟</li>
+
+<li><strong>اعتماد جامعه علمی:</strong> بازنویسی داده ممکن است شفافیت تحقیقات AI را زیر سؤال ببرد (آیا داده‌ها واقعاً واقعی‌اند یا مصنوعی‌سازی شده‌اند؟).</li>
+</ul>
+<hr>
+<p>🔹 <strong>پیامدهای کلان برای صنعت AI</strong></p>
+
+<ul>
+<li><strong>برای شرکت‌های بزرگ (مثل OpenAI، Anthropic، Meta):</strong> این روش می‌تواند منابع داده‌ای تازه‌ای ایجاد کند بدون اتکا به وب‌خزش‌های بی‌پایان.</li>
+
+<li><strong>برای استارتاپ‌ها:</strong> امکان دسترسی به داده‌های باکیفیت با هزینه کمتر → تسهیل رقابت با بازیگران بزرگ.</li>
+
+<li><strong>برای دولت‌ها و نهادهای نظارتی:</strong> نیاز فوری به استانداردها برای ارزیابی اینکه داده بازنویسی‌شده «ایمن» و «شفاف» است یا خیر.</li>
+</ul>
+<hr>
+<p>🔹 <strong>جمع‌بندی تحلیلی</strong><br>روش <strong>Generative Data Refinement</strong> یک نقطه عطف بالقوه است. اگر درست پیاده‌سازی شود، می‌تواند <strong>بزرگ‌ترین مانع رشد مدل‌های هوش مصنوعی – کمبود داده با کیفیت – را تا حد زیادی رفع کند</strong>. اما این راهکار مانند شمشیری دولبه است: در حالی که به صرفه‌جویی و ارتقای کیفیت کمک می‌کند، خطر ایجاد داده‌های مصنوعی و گمراه‌کننده یا حتی از بین‌رفتن ردیابی داده‌های واقعی وجود دارد.</p>
+
+<p>این فناوری نه‌تنها بعد فنی بلکه <strong>بعد اخلاقی و حقوقی</strong> جدی دارد، و احتمالاً بحث‌های گسترده‌ای در سطح سیاست‌گذاری و استانداردسازی ایجاد خواهد کرد.</p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"آموزش"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-16T10:14:29.000Z","children":"۲۵ شهریور ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۳"," ","دقیقه مطالعه"]}],[["$","span","آموزش",{"className":"NewsExperience-module__WTt2zq__catChip","children":"آموزش"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"پژوهشی جدید در Google DeepMind: کمبود داده‌های آموزش AI قابل استفاده"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"گروهی از محققان در DeepMind روش جدیدی به نام Generative Data Refinement (GDR) معرفی کرده‌اند برای رفع کمبود داده‌ی آموزشی با کیفیت. در داده‌هایی که شامل محتوای سمی، اشتباه، داده‌های شخصی هستند، GDR تلاش می‌کند قسمت‌های مشکل‌دار را بازنویسی کند یا حذف کند، در عین حفظ داده مفید."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2e:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2f:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","deepmind",{"children":["$","bdi",null,{"children":["#","DeepMind"]}]}],["$","span","gdr",{"children":["$","bdi",null,{"children":["#","GDR"]}]}],["$","span","generative-data-refinement",{"children":["$","bdi",null,{"children":["#","Generative Data Refinement"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","meta",{"children":["$","bdi",null,{"children":["#","Meta"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L3","fahmio",{"href":"/fa/products/fahmio","children":["فهمیو"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12110",{"href":"/fa/news/گوگل-۲۰٪-مهندسان-نرمافزار-ai-خود-را-از-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-20T08:08:20.000Z","children":"۲۹ آذر ۱۴۰۴"}],["$","h3",null,{"children":"گوگل ۲۰٪ مهندسان نرم‌افزار AI خود را از کارمندان سابق استخدام کرد"}],["$","p",null,{"children":"رقابت برای استعدادهای AI را شدیدتر می‌کند، ممکن است ۲۵٪ شرکت‌های فناوری را به استخدام مجدد وامی‌دارد."}]]}],["$","$L3","legacy-10286",{"href":"/fa/news/پیشبینی-افزایش-چشمگیر-مدلهای-frontier-ai-با","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-01T08:56:05.000Z","children":"۱۰ آبان ۱۴۰۴"}],["$","h3",null,{"children":"پیش‌بینی افزایش چشمگیر مدل‌های frontier AI با آستانه محاسبه بالا"}],["$","p",null,{"children":"این پیش‌بینی نشان می‌دهد که رقابت بر سر قدرت محاسباتی بالا (Compute) در AI به سطح مقررات خواهد رسید، یعنی برخی مدل‌ها ممکن است به دلیل مصرف شدید محاسباتی تحت کنترل مقررات قرار گیرند."}]]}],["$","$L3","legacy-9374",{"href":"/fa/news/حقوق-نشر-و-دعاوی-کپیرایت-علیه-ai-در-وضعی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-09T09:28:48.000Z","children":"۱۷ مهر ۱۴۰۴"}],["$","h3",null,{"children":"حقوق نشر و دعاوی کپی‌رایت علیه AI در وضعیت رکود، هیچ حکم جدیدی تا ۲۰۲۶"}],["$","p",null,{"children":"در گزارشی درباره وضعیت انواع دعاوی حقوقی ضد AI، گفته شده است که در سال ۲۰۲۵ هیچ رأی جدیدی درباره استفاده عادلانه (fair use) در آموزش AI صادر نخواهد شد و پرونده‌های مختلف بین شرکت‌ها در مرحله بررسی و تجدیدنظر باقی مانده‌اند."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/مسئول-امور-مالی-xai-به-استخدام-openai-درآمد","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"مسئول امور مالی xAI به استخدام OpenAI درآمد."}]]}],["$","$L3",null,{"href":"/fa/news/usa-today-وارد-عصر-ai-مولد-شد-با-راهاندازی-چتب","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"USA Today وارد عصر AI مولد شد با راه‌اندازی چت‌بات «DeeperDive»"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"پژوهشی جدید در Google DeepMind: کمبود داده‌های آموزش AI قابل استفاده | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"گروهی از محققان در DeepMind روش جدیدی به نام Generative Data Refinement (GDR) معرفی کرده‌اند برای رفع کمبود داده‌ی آموزشی با کیفیت. در داده‌هایی که شامل محتوای سمی، اشتباه، داده‌های شخصی هستند، GDR تلاش می‌کند قسمت‌های مشکل‌دار را بازنویسی کند یا حذف کند، در عین حفظ داده مفید."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D9%BE%DA%98%D9%88%D9%87%D8%B4%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1-google-deepmind-%DA%A9%D9%85%D8%A8%D9%88%D8%AF-%D8%AF%D8%A7%D8%AF%D9%87%D9%87%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%BE%DA%98%D9%88%D9%87%D8%B4%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1-google-deepmind-%DA%A9%D9%85%D8%A8%D9%88%D8%AF-%D8%AF%D8%A7%D8%AF%D9%87%D9%87%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%BE%DA%98%D9%88%D9%87%D8%B4%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1-google-deepmind-%DA%A9%D9%85%D8%A8%D9%88%D8%AF-%D8%AF%D8%A7%D8%AF%D9%87%D9%87%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%BE%DA%98%D9%88%D9%87%D8%B4%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1-google-deepmind-%DA%A9%D9%85%D8%A8%D9%88%D8%AF-%D8%AF%D8%A7%D8%AF%D9%87%D9%87%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2/"}],["$","meta","16",{"property":"og:title","content":"پژوهشی جدید در Google DeepMind: کمبود داده‌های آموزش AI قابل استفاده"}],["$","meta","17",{"property":"og:description","content":"گروهی از محققان در DeepMind روش جدیدی به نام Generative Data Refinement (GDR) معرفی کرده‌اند برای رفع کمبود داده‌ی آموزشی با کیفیت. در داده‌هایی که شامل محتوای سمی، اشتباه، داده‌های شخصی هستند، GDR تلاش می‌کند قسمت‌های مشکل‌دار را بازنویسی کند یا حذف کند، در عین حفظ داده مفید."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D9%BE%DA%98%D9%88%D9%87%D8%B4%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1-google-deepmind-%DA%A9%D9%85%D8%A8%D9%88%D8%AF-%D8%AF%D8%A7%D8%AF%D9%87%D9%87%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}]}],"$L2d"]}]
+10:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+16:true
+30:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1d:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1e:["$","meta","24",{"property":"og:image:alt","content":"پژوهشی جدید در Google DeepMind: کمبود داده‌های آموزش AI قابل استفاده"}]
+1f:["$","meta","25",{"property":"og:type","content":"article"}]
+20:["$","meta","26",{"property":"article:published_time","content":"2025-09-16T10:14:29.000Z"}]
+21:["$","meta","27",{"property":"article:modified_time","content":"2025-09-16T10:15:38.000Z"}]
+22:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+23:["$","meta","29",{"name":"twitter:title","content":"پژوهشی جدید در Google DeepMind: کمبود داده‌های آموزش AI قابل استفاده"}]
+24:["$","meta","30",{"name":"twitter:description","content":"گروهی از محققان در DeepMind روش جدیدی به نام Generative Data Refinement (GDR) معرفی کرده‌اند برای رفع کمبود داده‌ی آموزشی با کیفیت. در داده‌هایی که شامل محتوای سمی، اشتباه، داده‌های شخصی هستند، GDR تلاش می‌کند قسمت‌های مشکل‌دار را بازنویسی کند یا حذف کند، در عین حفظ داده مفید."}]
+25:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+26:["$","meta","32",{"name":"twitter:image:alt","content":"پژوهشی جدید در Google DeepMind: کمبود داده‌های آموزش AI قابل استفاده"}]
+27:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+28:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+29:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2a:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2b:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2c:["$","$L30","38",{}]
+2d:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

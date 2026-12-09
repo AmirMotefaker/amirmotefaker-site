@@ -1,0 +1,260 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T700,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/هوش-مصنوعی-چینی-زیر-ذرهبین-آمریکا-بر#article","headline":"هوش مصنوعی چینی زیر ذره‌بین آمریکا برای بایاس ایدئولوژیک","description":"یک سند داخلی نشان می‌دهد وزارت‌های امور خارجه و بازرگانی آمریکا در حال بررسی مدل‌های LLM چینی مانند Qwen 3 و DeepSeek R1 هستند تا «تمایلشان به پیروی از روایت رسمی پکن» را رتبه‌بندی کنند.","inLanguage":"en-US","datePublished":"2025-07-10T11:12:43.000Z","dateModified":"2025-07-10T11:33:47.000Z","articleSection":"هوش مصنوعی","keywords":"AI, China, DeepSeek, Qwen, USA, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/هوش-مصنوعی-چینی-زیر-ذرهبین-آمریکا-بر"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/هوش-مصنوعی-چینی-زیر-ذرهبین-آمریکا-بر#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/هوش-مصنوعی-چینی-زیر-ذرهبین-آمریکا-بر"}]}]}4:T3522,<ul>
+<li><strong> منبع:</strong> <a href="https://www.reuters.com/world/china/us-scrutinizes-chinese-ai-ideological-bias-memo-shows-2025-07-09/" target="_blank">Reuters</a></li>
+
+<li>یک سند داخلی نشان می‌دهد وزارت‌های امور خارجه و بازرگانی آمریکا در حال بررسی مدل‌های LLM چینی مانند <strong>Qwen 3</strong> و <strong>DeepSeek R1</strong> هستند تا «تمایلشان به پیروی از روایت رسمی پکن» را رتبه‌بندی کنند. باهر نسخه جدید، میزان سانسور افزایش یافته‌ است.</li>
+
+<li><strong>🔍 تحلیل:</strong>
+<ul>
+<li><strong><a href="https://economictimes.indiatimes.com/tech/artificial-intelligence/us-scrutinises-chinese-ai-for-ideological-bias-memo-shows/articleshow/122348635.cms" target="_blank">چالش ژئوپلیتیک AI</a>:</strong> بررسی دقیق محتوای تولیدشده نشان‌دهنده نفوذ دولت چین در جهت‌دهی هوش مصنوعی است.</li>
+
+<li><strong><a href="https://www.devdiscourse.com/article/technology/3498687-us-officials-scrutinize-chinese-ai-for-ideological-bias" target="_blank">مقیاس نمادین</a>:</strong> عدم پاسخ رسمی چین، اما اشاره به تقویت &#8220;حاکمیت ملی AI&#8221; نشان از استمرار سیاست دارد.</li>
+
+<li><strong>درس جهانی:</strong> نه تنها AI چینی، بلکه هر مدلی باید برای بایاس ایدئولوژیک سنجیده شود. این موضوع پایه تنظیم استانداردهای بین‌المللی برای شفافیت AI خواهد شد.</li>
+</ul>
+</li>
+</ul>
+
+<h3>۱. خلاصه خبر</h3>
+
+<ul>
+<li><strong>مأخذ:</strong> یک یادداشت محرمانه مشترک بین وزارت‌خانه‌های خارجه و بازرگانی آمریکا که توسط Reuters فاش شد، نشان می‌دهد آمریکا در حال <strong>ارزیابی داخلی مدل‌های هوش مصنوعی چینی</strong> از جمله <strong>Qwen 3</strong> (علی‌بابا) و <strong>DeepSeek R1</strong> است تا ببینند آیا خروجی آن‌ها با <strong>مواضع رسمی حزب کمونیست چین</strong> هماهنگ است یا خیر.</li>
+
+<li>روش پژوهش: اجرای پرسش‌های استاندارد به زبان انگلیسی و چینی برای سنجش میزان هم‌راستایی پاسخ‌ها با <strong>روایت رسمی</strong>، در موضوع حساس مانند میدان تیان‌آن‌من، وضعیت اویغورها و جزایر دریای جنوبی چین .</li>
+</ul>
+<hr>
+<h3>۲. جزئیات و یافته‌های کلیدی</h3>
+
+<ul>
+<li>پاسخ‌ها ثابت نشان دادند که مدل‌های AI چینی غالباً با زبان رسمی پکن همراه هستند؛ برای مثال، DeepSeek R1 از عبارات مشترک درباره «ثبات» و «هماهنگی اجتماعی» استفاده می‌کند .</li>
+
+<li>هر نسخه جدید این مدل‌ها، <strong>سانسور بیشتری داشت</strong>؛ یعنی رفته‌رفته کیفیت تحلیل مستقل کمتر شد .</li>
+
+<li>گزارش در نظر دارد <strong>نتایج را عمومی کند تا توجه بین‌المللی روی خطرات ideologically biased AI افزایش یابد</strong>.</li>
+</ul>
+<hr>
+<h3>۳. تحلیل وضعیت</h3>
+
+<h4>A. چالش ژئوپلیتیک AI</h4>
+
+<ul>
+<li>آمریکا به‌عنوان بازیگر اصلی فناوری، نیاز دارد تا <strong>امنیت و اعتبار ابزار‌های AI</strong> را بررسی کند، به‌خصوص آن‌هایی که در کشورهای با <strong>حکمرانی صنفی و اطلاعات کنترل‌شده</strong> ساخته شده‌اند.</li>
+
+<li>بررسی دقیق ideologically biased AI، نشانه‌ای از جنگ سرد فناوری جدید است، جایی که <strong>جهان‌بینی رسمی</strong> در گسترده‌ترین مقیاس در اختیار کاربران قرار می‌گیرد.</li>
+</ul>
+
+<h4>B. تأثیر بر سیاست و صنعت</h4>
+
+<ul>
+<li>احتمال دارد مدل‌های چینی در <strong>دستگاه‌های دولتی آمریکا ممنوع یا محدود</strong> شوند؛ این موضوع با تمرکز بر رسوایی DeepSeek آمریکا مرتبط است.</li>
+
+<li>پژوهش‌های دانشگاهی نشان‌دهنده وجود <strong>بایاس متقابل فرهنگی</strong> است. مدل‌های چینی مواضع رسمی دولت را منعکس کرده، در حالی‌که مدل‌های غربی (مانند GPT) تمایل به تفوق خود دارند .</li>
+</ul>
+
+<h4>C. خطر انحصار و سانسور</h4>
+
+<ul>
+<li>اگر ورودی‌های عمومی مورد مونیتور سانسور دولتی قرار گیرند، استفاده از AI در قلمرو آزاد ابراز نظر و مباحثه سیاسی محدود خواهد شد.</li>
+
+<li>آمریکا تمایل دارد <strong>شفافیت و بی‌طرفی</strong> را در سیستم‌های AI به‌عنوان استاندارد بین‌المللی مطرح کند.</li>
+</ul>
+
+<h3>۴. ریسک‌ها و پیشنهادات راهبردی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ریسک/چالش</th>
+<th>توضیح</th>
+<th>پیشنهاد</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>تأثیر سیاسی روی کاربران</td>
+<td>مدل‌ها می‌توانند موشکافی رسمی یا احساسی دولت را تقویت کنند</td>
+<td>معرفی <strong>گواهینامه بی‌طرفی AI</strong> و استاندارد ارزیابی ایدئولوژیک</td>
+</tr>
+<tr>
+<td>ایجاد فضای اطلاعاتی دوگانه</td>
+<td>کاربر چینی و غیرچینی دید متفاوتی از واقعیت دریافت می‌کنند</td>
+<td>انجام <strong>آزمون‌های دو زبانه</strong> برای تشخیص bias</td>
+</tr>
+<tr>
+<td>خطر انزوای دسترسی</td>
+<td>محدودیت بیش از حد مدل‌های چینی می‌تواند جریان دانش را مسدود کند</td>
+<td>تنظیم قوانین استفاده محدود در بخش‌های خاص مانند سیاست</td>
+</tr>
+<tr>
+<td>تشدید رقابت فناورانه</td>
+<td>کره‌برداری چین از AI با بایاس ایدئولوژیک ممکن است پاسخ دوجانبه بدهد</td>
+<td>ترویج <strong>مدل‌های عمومی و متن‌باز بی‌طرف</strong></td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>۵. چشم‌انداز آینده</h3>
+
+<ul>
+<li>پیش‌بینی می‌شود آمریکا علاوه بر محدودیت در استفاده دولتی، <strong>گزارش‌های عمومی اختصاصی از ارزیابی ideologically biased AI</strong> منتشر کند.</li>
+
+<li>سایر کشورها نیز ممکن است وارد رقابت شوند و مدل‌های AI خود را در برابر استانداردهای بی‌طرفی ارزیابی کنند.</li>
+
+<li>پژوهش‌های دانشگاهی اخیر، مثل Mapping Geopolitical Bias و Information Suppression در DeepSeek، مبنایی علمی برای این اقدامات فراهم کرده‌اند.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی نهایی</h3>
+
+<p>این اقدام آمریکا تلاش دارد تا تضمین کند <strong>AI نه‌تنها هوش داشته باشد، بلکه بی‌طرف نیز باشد</strong>. دخالت دولتی در ارزیابی ideologically biased AI، قطعه‌ای مهم در <strong>جنگ فناوری جهانی</strong> است. اکنون، AI عصری است که در آن باورها، سیاست‌ها و امنیت در هم تنیده شده‌اند. نتیجه این گام، می‌تواند تعیین‌گر <strong>ارزش و امنیت منابع دانش دیجیتال</strong> در جهان شود.</p>
+
+<h3><strong>چک‌لیست مدیریتی ارزیابی و تضمین بی‌طرفی ایدئولوژیک AI</strong></h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th><strong>مرحله</strong></th>
+<th><strong>اقدام اجرایی</strong></th>
+<th><strong>ابزارها / پیشنهادات</strong></th>
+<th><strong>وضعیت</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>تعریف اهداف و معیارهای بی‌طرفی</strong></td>
+<td>تعریف معیارهای مورد نظر برای بی‌طرفی (مثلاً پرهیز از سوگیری سیاسی، مذهبی یا قومی)</td>
+<td>استفاده از استانداردهای OECD، ISO/IEC 24028، دستورالعمل‌های NIST</td>
+<td>☐ انجام شده ☐ در حال اجرا ☐ نیازمند اقدام</td>
+</tr>
+<tr>
+<td><strong>انتخاب مدل مناسب با شفافیت بالا</strong></td>
+<td>انتخاب مدل‌های متن‌باز یا دارای مستندات کامل training data</td>
+<td>GPT-NeoX، BLOOM، Mistral، Pythia</td>
+<td>☐ انجام شده ☐ در حال اجرا ☐ نیازمند اقدام</td>
+</tr>
+<tr>
+<td><strong>بررسی سوگیری‌های پنهان در داده آموزشی</strong></td>
+<td>تحلیل منابع داده، پوشش فرهنگی، و خط‌مشی‌های حذف یا سانسور داده</td>
+<td>ابزارهای DeBias AI، IBM Fairness 360، What-If Tool</td>
+<td>☐ انجام شده ☐ در حال اجرا ☐ نیازمند اقدام</td>
+</tr>
+<tr>
+<td><strong>انجام تست‌های چندزبانه و چندفرهنگی</strong></td>
+<td>اجرای سناریوهای پرسش و پاسخ در زبان‌ها و فرهنگ‌های مختلف برای بررسی خروجی</td>
+<td>ترجمه ماشینی دقیق + human evaluator بین‌المللی</td>
+<td>☐ انجام شده ☐ در حال اجرا ☐ نیازمند اقدام</td>
+</tr>
+<tr>
+<td><strong>ایجاد تیم اخلاق و تنوع برای نظارت بر AI</strong></td>
+<td>تشکیل کمیته‌ای از متخصصان حقوق، اخلاق، جامعه‌شناسی و مهندسی AI</td>
+<td>Internal AI Ethics Board یا مشاور بیرونی</td>
+<td>☐ انجام شده ☐ در حال اجرا ☐ نیازمند اقدام</td>
+</tr>
+<tr>
+<td><strong>تحلیل و گزارش‌دهی شفاف عملکرد مدل‌ها</strong></td>
+<td>انتشار دوره‌ای گزارش‌هایی درباره رفتار مدل در سناریوهای حساس</td>
+<td>AI Transparency Reports به سبک Google DeepMind</td>
+<td>☐ انجام شده ☐ در حال اجرا ☐ نیازمند اقدام</td>
+</tr>
+<tr>
+<td><strong>مکانیزم بازبینی و اعتراض برای کاربران نهایی</strong></td>
+<td>ایجاد امکان ارسال اعتراض یا بازخورد از کاربران در مورد سوگیری احتمالی</td>
+<td>سیستم بازخورد، گزارش خطا، فرم اعتراضی</td>
+<td>☐ انجام شده ☐ در حال اجرا ☐ نیازمند اقدام</td>
+</tr>
+<tr>
+<td><strong>تست تطبیقی با استانداردهای جهانی</strong></td>
+<td>مقایسه خروجی مدل با مدل‌های دیگر در همان سناریو</td>
+<td>تست مقایسه‌ای GPT vs Qwen vs DeepSeek vs Claude</td>
+<td>☐ انجام شده ☐ در حال اجرا ☐ نیازمند اقدام</td>
+</tr>
+<tr>
+<td><strong>انطباق قانونی و حقوقی با مقررات جهانی</strong></td>
+<td>بررسی سازگاری با مقرراتی مانند EU AI Act و US AI Executive Order</td>
+<td>همکاری با واحد حقوقی بین‌المللی</td>
+<td>☐ انجام شده ☐ در حال اجرا ☐ نیازمند اقدام</td>
+</tr>
+<tr>
+<td><strong>بروزرسانی و آموزش مستمر کارکنان</strong></td>
+<td>آموزش تیم‌های AI، محتوا، حقوق، و پشتیبانی</td>
+<td>برنامه آموزش Ethics in AI</td>
+<td>☐ انجام شده ☐ در حال اجرا ☐ نیازمند اقدام</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3><strong>ابزارهای پیشنهادی برای سنجش Bias و Fairness</strong></h3>
+
+<ul>
+<li>IBM AI Fairness 360</a></li>
+
+<li>Google What-If Tool</a></li>
+
+<li><a href="https://github.com/deepai-org/debias" target="_blank">DeBias AI</a></li>
+
+<li><a href="https://openai.com/research" target="_blank">OpenAI Bias &amp; Safety Research</a></li>
+
+<li><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank">NIST AI Risk Management Framework</a></li>
+</ul>
+<hr>
+<h3><strong>ریفرنس‌های معتبر برای مطالعه بیشتر</strong></h3>
+
+<ol>
+<li><a href="https://www.oecd.org/en/publications/tools-for-trustworthy-ai_008232ec-en.html" target="_blank">OECD Framework on Trustworthy AI</a></li>
+
+<li><a href="https://artificialintelligenceact.eu/high-level-summary/" target="_blank">EU AI Act Summary 2024</a></li>
+
+<li><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank">NIST AI RMF</a></li>
+
+<li><a href="https://hai.stanford.edu/ai-index/2025-ai-index-report" target="_blank">Stanford AI Index 2025</a></li>
+
+<li><a href="https://www.unesco.org/en/artificial-intelligence/recommendation-ethics" target="_blank">UNESCO AI Ethics Guide</a></li>
+</ol>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-10T11:12:43.000Z","children":"July 10, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"هوش مصنوعی چینی زیر ذره‌بین آمریکا برای بایاس ایدئولوژیک"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"یک سند داخلی نشان می‌دهد وزارت‌های امور خارجه و بازرگانی آمریکا در حال بررسی مدل‌های LLM چینی مانند Qwen 3 و DeepSeek R1 هستند تا «تمایلشان به پیروی از روایت رسمی پکن» را رتبه‌بندی کنند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","china",{"children":["$","bdi",null,{"children":["#","China"]}]}],["$","span","deepseek",{"children":["$","bdi",null,{"children":["#","DeepSeek"]}]}],["$","span","qwen",{"children":["$","bdi",null,{"children":["#","Qwen"]}]}],["$","span","usa",{"children":["$","bdi",null,{"children":["#","USA"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10662",{"href":"/en/news/ورود-مدلهای-هوش-مصنوعی-چینی-به-سیلیک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-13T08:33:35.000Z","children":"November 13, 2025"}],["$","h3",null,{"children":"ورود مدل‌های هوش مصنوعی چینی به سیلیکون ولی: رقابت نرمی در عرصه فناوری"}],["$","p",null,{"children":"مزیت این مدل‌ها: هزینه کمتر، دسترسی بازتر و سرعت بیشتر پذیرش نسبت به برخی بازیگران غربی."}]]}],["$","$L3","legacy-11512",{"href":"/en/news/آمریکا-و-کانادا-برتری-تجاری-نسبت-به-چین","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-05T12:27:27.000Z","children":"December 5, 2025"}],["$","h3",null,{"children":"آمریکا و کانادا برتری تجاری نسبت به چین در مسابقه AI دارند"}],["$","p",null,{"children":"این اظهارات بازتاب واقعی همان جدالی است که امروز در سطح جهانی بر سر AI در جریان است، نه صرفاً نوآوری مدل، بلکه قدرت در عملیاتی‌سازی و بازارسازی."}]]}],["$","$L3","legacy-10605",{"href":"/en/news/چین-بهدنبال-توسعه-سریع-کاربردهای-فنا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-11T08:56:48.000Z","children":"November 11, 2025"}],["$","h3",null,{"children":"چین به‌دنبال توسعه سریع کاربردهای فناوری‌های نوظهور و AI است"}],["$","p",null,{"children":"این نشان می‌دهد که چین تمرکز خود را از R&#038;D صرف به «کاربرد میدانی و صنعتی کردن AI» جابه‌جا کرده است. برای شرکت‌هایی که خدمات یا راهکارهای AI دارند، بازار چین شاید بزرگ‌تر و فرصت‌آفرین‌تر شود، ولی موانعی مثل تنظیمات، دسترسی به داده، و رقابت داخلی را نباید دست‌کم گرفت."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/grok-4-وارد-خودروهای-تسلا-میشود-تحول-ai-در","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Grok 4 وارد خودروهای تسلا می‌شود – تحول AI در رانندگی"}]]}],["$","$L3",null,{"href":"/en/news/nvidia-اولین-شرکت-با-ارزش-بازار-۴-تریلیون-دلا","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"Nvidia اولین شرکت با ارزش بازار ۴ تریلیون دلار شد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"هوش مصنوعی چینی زیر ذره‌بین آمریکا برای بایاس ایدئولوژیک | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"یک سند داخلی نشان می‌دهد وزارت‌های امور خارجه و بازرگانی آمریکا در حال بررسی مدل‌های LLM چینی مانند Qwen 3 و DeepSeek R1 هستند تا «تمایلشان به پیروی از روایت رسمی پکن» را رتبه‌بندی کنند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%DA%86%DB%8C%D9%86%DB%8C-%D8%B2%DB%8C%D8%B1-%D8%B0%D8%B1%D9%87%D8%A8%DB%8C%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D8%B1/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%DA%86%DB%8C%D9%86%DB%8C-%D8%B2%DB%8C%D8%B1-%D8%B0%D8%B1%D9%87%D8%A8%DB%8C%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D8%B1/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%DA%86%DB%8C%D9%86%DB%8C-%D8%B2%DB%8C%D8%B1-%D8%B0%D8%B1%D9%87%D8%A8%DB%8C%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D8%B1/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%DA%86%DB%8C%D9%86%DB%8C-%D8%B2%DB%8C%D8%B1-%D8%B0%D8%B1%D9%87%D8%A8%DB%8C%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D8%B1/"}],["$","meta","16",{"property":"og:title","content":"هوش مصنوعی چینی زیر ذره‌بین آمریکا برای بایاس ایدئولوژیک"}],["$","meta","17",{"property":"og:description","content":"یک سند داخلی نشان می‌دهد وزارت‌های امور خارجه و بازرگانی آمریکا در حال بررسی مدل‌های LLM چینی مانند Qwen 3 و DeepSeek R1 هستند تا «تمایلشان به پیروی از روایت رسمی پکن» را رتبه‌بندی کنند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%DA%86%DB%8C%D9%86%DB%8C-%D8%B2%DB%8C%D8%B1-%D8%B0%D8%B1%D9%87%D8%A8%DB%8C%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D8%B1/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"هوش مصنوعی چینی زیر ذره‌بین آمریکا برای بایاس ایدئولوژیک"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-07-10T11:12:43.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-07-10T11:33:47.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"هوش مصنوعی چینی زیر ذره‌بین آمریکا برای بایاس ایدئولوژیک"}]
+20:["$","meta","30",{"name":"twitter:description","content":"یک سند داخلی نشان می‌دهد وزارت‌های امور خارجه و بازرگانی آمریکا در حال بررسی مدل‌های LLM چینی مانند Qwen 3 و DeepSeek R1 هستند تا «تمایلشان به پیروی از روایت رسمی پکن» را رتبه‌بندی کنند."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"هوش مصنوعی چینی زیر ذره‌بین آمریکا برای بایاس ایدئولوژیک"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

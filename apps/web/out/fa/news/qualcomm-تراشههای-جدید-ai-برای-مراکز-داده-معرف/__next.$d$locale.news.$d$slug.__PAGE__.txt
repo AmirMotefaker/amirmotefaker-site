@@ -1,0 +1,151 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T743,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/qualcomm-تراشههای-جدید-ai-برای-مراکز-داده-معرف#article","headline":"Qualcomm تراشه‌های جدید AI برای مراکز داده معرفی کرد","description":"این تراشه‌ها برای کاربردهای مراکز داده طراحی شده‌اند و Qualcomm قصد دارد وارد رقابت جدی با بازیگرانی مانند NVIDIA شود.","inLanguage":"fa-IR","datePublished":"2025-10-28T08:42:02.000Z","dateModified":"2025-10-28T08:43:13.000Z","articleSection":"تراشه","keywords":"AI, AI Infrastructure Boom, AI200, AI250, AMD, Cloud AI 100 Ultra, Gaudi 3, GB200, Google, H100, Intel, IoT, Meta, MI300, Microsoft, Nvidia, Qualcomm, Snapdragon, Snapdragon X Elite, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/qualcomm-تراشههای-جدید-ai-برای-مراکز-داده-معرف"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/qualcomm-تراشههای-جدید-ai-برای-مراکز-داده-معرف#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تراشه","item":"https://amirmotefaker.ir/fa/news/qualcomm-تراشههای-جدید-ai-برای-مراکز-داده-معرف"}]}]}4:T2d3d,<p><a href="https://news.metal.com/newscontent/103591148/Qualcomm-Releases-New-Chip-to-Enter-the-Data-Center-Market-and-Challenge-Nvidia" target="_blank">Qualcomm</a> دو تراشه جدید AI به نام‌های «AI200» و «AI250» را برای استقرار در مراکز داده معرفی کرده است، با عرضه برنامه‌ریزی‌شده برای ۲۰۲۶ و ۲۰۲۷. <br><strong>جزئیات بیشتر:</strong></p>
+
+<ul>
+<li>این تراشه‌ها برای کاربردهای مراکز داده طراحی شده‌اند و Qualcomm قصد دارد وارد رقابت جدی با بازیگرانی مانند NVIDIA شود.</li>
+
+<li>خبر تأثیر قابل‌توجهی بر ارزش سهام شرکت داشت؛ قیمت سهام این شرکت در آن روز رشد تقریباً ۲۰٪ داشت.<br><strong>تحلیل:</strong></li>
+
+<li>تراشه‌های AI بخش زیرساختی بسیار مهمی برای مقیاس‌پذیری مدل‌های بزرگ هستند؛ Qualcomm با ورود به این بازار می‌تواند نیروی رقابت را افزایش دهد و وابستگی بازار را به انویدیا کاهش دهد.</li>
+
+<li>برای مراکز داده و ارائه‌دهندگان خدمات AI، تنوع تأمین‌کننده تراشه‌ها یعنی انعطاف بیشتر، مذاکره بهتر و احتمالاً کاهش هزینه.</li>
+
+<li>چالش: ورود به بازار تراشه‌های مراکز داده دشوار است—رقابت بسیار شدید، نیاز به اکوسیستم، نرم‌افزار همراه، تأمین و تولید انبوه. زمان و هزینه بالاست.</li>
+
+<li>نتیجه برای صنعت: اگر Qualcomm بتواند موفق شود، ممکن است شاهد کاهش قیمت تراشه‌ها و افزایش دسترسی مراکز داده به سخت‌افزار AI باشیم.</li>
+</ul>
+
+<h3><strong>تحلیل جامع خبر معرفی تراشه‌های AI200 و AI250 از Qualcomm</strong></h3>
+
+<h4>۱. <strong>زمینه‌ی رقابت</strong></h4>
+
+<p>بازار تراشه‌های مخصوص هوش مصنوعی در مراکز داده در حال حاضر تحت سلطه‌ی <strong>NVIDIA (با سری H100 و GB200)</strong> و تا حدی <strong>AMD (MI300)</strong> و <strong>Intel (Gaudi 3)</strong> است.<br>Qualcomm که پیش‌تر تمرکز اصلی‌اش بر تراشه‌های موبایل و دستگاه‌های IoT بود، با معرفی تراشه‌های <strong>AI200 و AI250</strong> رسماً وارد میدان سنگین و استراتژیک مراکز داده می‌شود.</p>
+
+<p>این حرکت در راستای تغییر کلان صنعت است:<br>تا چند سال پیش، قدرت در «نرم‌افزار و مدل» بود؛ اکنون در «زیرساخت سخت‌افزاری و بهره‌وری انرژی» است.</p>
+<hr>
+<h4>۲. <strong>مشخصات و جایگاه احتمالی تراشه‌ها</strong></h4>
+
+<p>جزئیات کامل فنی هنوز منتشر نشده، اما با توجه به روند محصولات Qualcomm در حوزه <strong>Snapdragon X Elite</strong> و <strong>Cloud AI 100 Ultra</strong>، انتظار می‌رود AI200 و AI250:</p>
+
+<ul>
+<li>از <strong>معماری اختصاصی NPU (Neural Processing Unit)</strong> با تمرکز بر <strong>کارایی انرژی بالا</strong> بهره ببرند؛</li>
+
+<li>برای <strong>Inference-scale workloads</strong> (استنتاج در مدل‌های بزرگ، نه آموزش اولیه) طراحی شده باشند؛</li>
+
+<li>از <strong>فرایند تولید 3 نانومتری TSMC</strong> استفاده کنند؛</li>
+
+<li>و با <strong>پشتیبانی از مدل‌های LLM با حجم متوسط تا بزرگ (۲۰ تا ۷۰ میلیارد پارامتر)</strong> وارد بازار شوند.</li>
+</ul>
+
+<p>به‌عبارتی، Qualcomm احتمالاً به‌جای رقابت مستقیم با NVIDIA در آموزش مدل‌های عظیم (training)، قصد دارد بازار <strong>استنتاج در مقیاس ابری و edge-cloud</strong> را هدف بگیرد.</p>
+<hr>
+<h4>۳. <strong>چرا سهام Qualcomm رشد کرد؟</strong></h4>
+
+<p>رشد ۲۰٪ سهام در روز اعلام خبر نشان‌دهنده‌ی واکنش مثبت بازار به سه عامل کلیدی است:</p>
+
+<ol>
+<li><strong>ورود به بازاری با رشد انفجاری:</strong> بر اساس پیش‌بینی‌ها، بازار تراشه‌های AI تا ۲۰۳۰ از مرز ۴۰۰ میلیارد دلار عبور خواهد کرد.</li>
+
+<li><strong>کاهش وابستگی به بازار موبایل:</strong> Qualcomm سال‌ها به چرخه‌ی بازار تلفن همراه وابسته بود؛ این ورود تنوع درآمدی ایجاد می‌کند.</li>
+
+<li><strong>استراتژی هم‌راستا با موج &#8220;AI Infrastructure Boom&#8221;:</strong> سرمایه‌گذاری‌های سنگین شرکت‌هایی مثل Microsoft, Google, Meta در زیرساخت باعث افزایش تقاضا برای سخت‌افزار AI شده است.</li>
+</ol>
+<hr>
+<h4>۴. <strong>رقابت صنعتی و پیامدهای اکوسیستمی</strong></h4>
+
+<p>ورود Qualcomm باعث چند تحول در صنعت می‌شود:</p>
+
+<ul>
+<li><strong>فشار قیمتی بر NVIDIA و AMD:</strong> بازار با گزینه‌های جدید روبه‌رو می‌شود و انحصار کاهش می‌یابد.</li>
+
+<li><strong>رقابت در بهره‌وری انرژی:</strong> تراشه‌های Qualcomm معمولاً مصرف انرژی پایین‌تری نسبت به رقبا دارند؛ این برای مراکز داده AI با محدودیت توان (Power Budget) حیاتی است.</li>
+
+<li><strong>فرصت همکاری با غول‌های ابری:</strong> شرکت‌هایی مانند Amazon, Oracle و Google Cloud ممکن است برای کاهش وابستگی به NVIDIA، بخشی از زیرساخت خود را روی پلتفرم Qualcomm تست کنند.</li>
+</ul>
+<hr>
+<h4>۵. <strong>چالش‌های اصلی Qualcomm</strong></h4>
+
+<ul>
+<li><strong>اکوسیستم نرم‌افزاری ضعیف‌تر:</strong> در حالی که NVIDIA اکوسیستم CUDA و cuDNN را سال‌ها توسعه داده، Qualcomm تازه در حال ساخت ابزار توسعه و شتاب‌دهنده‌های نرم‌افزاری خود است.</li>
+
+<li><strong>تولید در مقیاس بالا:</strong> تأمین حجم انبوه تراشه‌های پیشرفته نیاز به زنجیره تأمین بسیار پیچیده دارد.</li>
+
+<li><strong>اعتماد بازار سازمانی:</strong> مراکز داده بزرگ معمولاً به راهکارهای اثبات‌شده تمایل دارند؛ ورود به این بازار نیازمند پروژه‌های پایلوت گسترده است.</li>
+</ul>
+<hr>
+<h4>۶. <strong>پیامد برای صنعت مراکز داده</strong></h4>
+
+<p>اگر Qualcomm بتواند تراشه‌هایی با <strong>نسبت عملکرد به مصرف انرژی بالا (Performance per Watt)</strong> ارائه کند، شاهد موج جدیدی از <strong>مراکز داده سبز (Green Data Centers)</strong> خواهیم بود.<br>همچنین، رقابت در بازار تراشه‌ها می‌تواند منجر به:</p>
+
+<ul>
+<li>کاهش هزینه سرورهای AI؛</li>
+
+<li>دسترسی گسترده‌تر شرکت‌های متوسط به پردازش AI؛</li>
+
+<li>رشد سریع‌تر زیرساخت‌های AI در اقتصادهای نوظهور (مانند هند، خاورمیانه و آسیای جنوب شرقی) شود.</li>
+</ul>
+<hr>
+<h3><strong>جمع‌بندی تحلیلی</strong></h3>
+
+<p>Qualcomm با AI200 و AI250 به‌دنبال بازتعریف نقش خود از «تراشه‌ساز موبایل» به «تأمین‌کننده زیرساخت هوش مصنوعی» است.<br>اگر در دو سال آینده بتواند اکوسیستم نرم‌افزاری و شرکای ابری خود را توسعه دهد،<br>احتمال دارد در کنار NVIDIA و AMD به سومین قطب قدرت محاسبات هوش مصنوعی جهان تبدیل شود.</p>
+
+<p>📊 <strong>در یک جمله:</strong><br>این معرفی فقط رونمایی دو تراشه نیست؛ آغاز فاز جدید رقابت جهانی در «قدرت محاسبات AI» است — جایی که Qualcomm می‌خواهد نقش تازه‌ای ایفا کند.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تراشه"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-28T08:42:02.000Z","children":"۶ آبان ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","تراشه",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تراشه"}],["$","span","سخت-افزار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سخت افزار"}],["$","span","مراکز-داده",{"className":"NewsExperience-module__WTt2zq__catChip","children":"مراکز داده"}]]]}],["$","h1",null,{"children":"Qualcomm تراشه‌های جدید AI برای مراکز داده معرفی کرد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این تراشه‌ها برای کاربردهای مراکز داده طراحی شده‌اند و Qualcomm قصد دارد وارد رقابت جدی با بازیگرانی مانند NVIDIA شود."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+28:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+29:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-infrastructure-boom",{"children":["$","bdi",null,{"children":["#","AI Infrastructure Boom"]}]}],["$","span","ai200",{"children":["$","bdi",null,{"children":["#","AI200"]}]}],["$","span","ai250",{"children":["$","bdi",null,{"children":["#","AI250"]}]}],["$","span","amd",{"children":["$","bdi",null,{"children":["#","AMD"]}]}],["$","span","cloud-ai-100-ultra",{"children":["$","bdi",null,{"children":["#","Cloud AI 100 Ultra"]}]}],["$","span","gaudi-3",{"children":["$","bdi",null,{"children":["#","Gaudi 3"]}]}],["$","span","gb200",{"children":["$","bdi",null,{"children":["#","GB200"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12742",{"href":"/fa/news/intel-lunar-lake-2-برای-ai-pcها-رونمایی-شد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-08T08:29:57.000Z","children":"۱۸ دی ۱۴۰۴"}],["$","h3",null,{"children":"Intel Lunar Lake 2 برای AI PCها رونمایی شد"}],["$","p",null,{"children":"AI PCها را ارزان‌تر می‌کند، ممکن است ۲۵٪ فروش لپ‌تاپ AI افزایش یابد."}]]}],["$","$L3","legacy-10233",{"href":"/fa/news/nvidia-اعلام-ساخت-۷-ابررایانه-ai-برای-وزارت-ان","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-29T08:52:04.000Z","children":"۷ آبان ۱۴۰۴"}],["$","h3",null,{"children":"Nvidia اعلام ساخت ۷ ابررایانه AI برای وزارت انرژی آمریکا"}],["$","p",null,{"children":"ابررایانه‌های جدید احتمالاً برای پژوهش‌های علمی (انرژی، فیزیک، ژنومیک) استفاده خواهند شد و تمرکز دولت بر خودکفایی فناوری را نشان می‌دهد."}]]}],["$","$L3","legacy-10161",{"href":"/fa/news/sk-hynix-چشمانداز-خود-را-برای-حافظه-nand-بهینه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-27T08:24:46.000Z","children":"۵ آبان ۱۴۰۴"}],["$","h3",null,{"children":"SK hynix چشم‌انداز خود را برای حافظه NAND بهینه‌شده برای AI رونمایی کرد"}],["$","p",null,{"children":"شرکت کره‌ای SK hynix در جریان رویداد OCP Global Summit، از راهبرد جدیدی پرده برداشت با عنوان «AI-NAND»، خط محصولات حافظه NAND سفارشی‌شده برای نیازهای فشرده و خاص AI را معرفی کرد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/menu-order-ai-برنامه-جدید-هوش-مصنوعی-برای-تغذیه","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"MENU – ORDER AI برنامه جدید هوش مصنوعی برای تغذیه سالم در رستوران‌ها عرضه می‌کند"}]]}],["$","$L3",null,{"href":"/fa/news/dxc-technology-از-blueprint-یکپارچه-ai-برای-سازمانها-رون","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"DXC Technology از «Blueprint» یکپارچه AI برای سازمان‌ها رونمایی می‌کند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Qualcomm تراشه‌های جدید AI برای مراکز داده معرفی کرد | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این تراشه‌ها برای کاربردهای مراکز داده طراحی شده‌اند و Qualcomm قصد دارد وارد رقابت جدی با بازیگرانی مانند NVIDIA شود."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/qualcomm-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-ai-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%A7%D8%AF%D9%87-%D9%85%D8%B9%D8%B1%D9%81/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/qualcomm-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-ai-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%A7%D8%AF%D9%87-%D9%85%D8%B9%D8%B1%D9%81/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/qualcomm-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-ai-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%A7%D8%AF%D9%87-%D9%85%D8%B9%D8%B1%D9%81/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/qualcomm-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-ai-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%A7%D8%AF%D9%87-%D9%85%D8%B9%D8%B1%D9%81/"}],["$","meta","16",{"property":"og:title","content":"Qualcomm تراشه‌های جدید AI برای مراکز داده معرفی کرد"}],["$","meta","17",{"property":"og:description","content":"این تراشه‌ها برای کاربردهای مراکز داده طراحی شده‌اند و Qualcomm قصد دارد وارد رقابت جدی با بازیگرانی مانند NVIDIA شود."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/qualcomm-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-ai-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%A7%D8%AF%D9%87-%D9%85%D8%B9%D8%B1%D9%81/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"Qualcomm تراشه‌های جدید AI برای مراکز داده معرفی کرد"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-10-28T08:42:02.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}]}],"$L27"]}]
+f:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+15:true
+2a:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","27",{"property":"article:modified_time","content":"2025-10-28T08:43:13.000Z"}]
+1c:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1d:["$","meta","29",{"name":"twitter:title","content":"Qualcomm تراشه‌های جدید AI برای مراکز داده معرفی کرد"}]
+1e:["$","meta","30",{"name":"twitter:description","content":"این تراشه‌ها برای کاربردهای مراکز داده طراحی شده‌اند و Qualcomm قصد دارد وارد رقابت جدی با بازیگرانی مانند NVIDIA شود."}]
+1f:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+20:["$","meta","32",{"name":"twitter:image:alt","content":"Qualcomm تراشه‌های جدید AI برای مراکز داده معرفی کرد"}]
+21:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+22:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+23:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+24:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+25:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+26:["$","$L2a","38",{}]
+27:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

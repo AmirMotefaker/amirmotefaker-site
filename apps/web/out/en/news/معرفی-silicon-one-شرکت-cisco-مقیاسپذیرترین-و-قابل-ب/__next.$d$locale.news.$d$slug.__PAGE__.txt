@@ -1,0 +1,153 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T71c,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/معرفی-silicon-one-شرکت-cisco-مقیاسپذیرترین-و-قابل-ب#article","headline":"معرفی Silicon One شرکت Cisco مقیاس‌پذیرترین و قابل برنامه‌ریزی‌ترین معماری شبکه یکپارچه در صنعت","description":"شرکت Cisco Systems چیپ جدیدی به نام P200 رونمایی کرده است که برای اتصال مراکز داده بزرگ هوش مصنوعی در فواصل طولانی طراحی شده است.","inLanguage":"en-US","datePublished":"2025-10-09T12:39:51.000Z","dateModified":"2025-10-09T12:41:22.000Z","articleSection":"تراشه","keywords":"Alibaba, Chip, Cisco, Hardware, Microsoft, P200, Silicon One, Switch, پرایم سیستم","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/معرفی-silicon-one-شرکت-cisco-مقیاسپذیرترین-و-قابل-ب"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/معرفی-silicon-one-شرکت-cisco-مقیاسپذیرترین-و-قابل-ب#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"تراشه","item":"https://amirmotefaker.ir/en/news/معرفی-silicon-one-شرکت-cisco-مقیاسپذیرترین-و-قابل-ب"}]}]}4:T34f5,<ul>
+<li>شرکت <a href="https://blogs.cisco.com/sp/cisco-silicon-one-p200-powers-the-first-51-2t-scale-across-routing-systems" target="_blank"><strong>Cisco Systems</strong></a> چیپ جدیدی به نام <strong>P200</strong> رونمایی کرده است که برای اتصال مراکز داده بزرگ هوش مصنوعی در فواصل طولانی طراحی شده است.</li>
+
+<li>مشتریان کلیدی اعلام شده شامل مایکروسافت و علی‌بابا هستند.</li>
+
+<li>این چیپ قرار است جزئی از یک روتر جدید Cisco باشد که مخصوص اتصال مراکز داده جهت آموزش (training) هوش مصنوعی طراحی شده است.</li>
+
+<li>یک نکته فنی جالب: این چیپ جایگزین <strong>۹۲ چیپ سنتی</strong> می‌شود و مصرف انرژی را <strong>تا ۶۵٪ کاهش می‌دهد</strong>.</li>
+
+<li>یکی از چالش‌هایی که چیپ دارد پاسخ می‌دهد، مسأله <strong>همگام‌سازی داده‌ها (data synchronization)</strong> بین مراکز داده‌ای است که ممکن است تا <strong>۱۰۰۰ مایل</strong> از هم فاصله داشته باشند.</li>
+</ul>
+<hr>
+<h2>تحلیل: چرا این خبر مهم است و پیامدهای آن چیست</h2>
+
+<ol>
+<li><strong>کاهش پیچیدگی شبکه‌های ارتباطی مراکز داده AI</strong><br>وقتی چندین مرکز داده در فواصل جغرافیایی بزرگ داشته باشیم، یکی از بزرگ‌ترین چالش‌ها به هم‌رسانی داده‌ها، تاخیر (latency)، و خطاهای همگام‌سازی است. P200 با کاهش تعداد قطعات ارتباطی (چیپ‌ها) و بهبود کارایی، می‌تواند این پیچیدگی را کمتر کند.</li>
+
+<li><strong>بهینه‌سازی مصرف انرژی یکی از نقاط کلیدی رقابت زیرساختی است</strong><br>کاهش مصرف برق به میزان ۶۵٪ عدد بزرگی است. مراکز داده، به‌ویژه برای هوش مصنوعی، مصرف برق زیادی دارند — هم برای پردازش، هم برای خنک‌سازی. هر فناوری که بتواند مصرف را کاهش دهد، نه تنها هزینه‌ها را کم می‌کند، بلکه به پایداری زیست‌محیطی کمک می‌کند — موضوعی که برای شرکت‌های عظیم و مقررات نیز اهمیت زیادی دارد.</li>
+
+<li><strong>رقابت برای زیرساخت شبکه بین نقاط دور</strong><br>شرکت‌هایی مثل Microsoft و Alibaba که مراکز داده‌شان در مکان‌هایی احداث می‌شوند که منابع برق ارزان یا انرژی تجدیدپذیر در دسترس است (مثلاً مناطق دورافتاده)، نیاز دارند داده‌ها را بین این مراکز با سرعت و بدون از دست رفتن اطلاعات منتقل کنند. چیپ‌هایی مثل P200 این امکان را بهتر فراهم می‌کنند.</li>
+
+<li><strong>پیامد برای تأمین‌کنندگان سخت‌افزار و شبکه</strong><br>شرکت‌هایی که در زمینه سوئیچ‌ها، روتورها، و امکانات شبکه فعالیت می‌کنند، باید روی بهینه‌سازی انتقال داده‌ها تمرکز بیشتری کنند. همچنین تولید چیپ‌هایی با مصرف انرژی پایین‌تر و توان بالاتر، مزیت رقابتی بزرگی خواهد بود.</li>
+
+<li><strong>ریسک‌ها و چالش‌ها</strong>
+<ul>
+<li>هزینه‌ی طراحی و تولید چنین چیپ‌هایی بسیار زیاد است. اگر کارایی واقعی کمتر از ادعا باشد، امکان دارد بازار با انتظارات بالایی که دارد ناامید شود.</li>
+
+<li>تحویل به موقع و نگهداری کیفیت در محیط‌هایی که شرایط کاری سخت‌تری دارند (مثلاً گرما، ولتاژ ناپایدار) مهم خواهد بود.</li>
+
+<li>سازگاری سخت‌افزاری و نرم‌افزاری با شبکه عمومی اینترنت یا زیرساخت‌های محلی ممکن است چالش ایجاد کند — مخصوصاً در کشورهایی که زیرساخت شبکه بهینه نیست.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2>نتیجه‌گیری</h2>
+
+<ul>
+<li>چیپ P200 نشان‌دهنده تمرکز روزافزون بر <strong>شبکه‌های مرکزیِ زیرساخت AI</strong> است نه صرفاً روی مدل‌ها یا نرم‌افزار.</li>
+
+<li>اگر این فناوری بتواند وعده‌هایش را تحقق ببخشد، به کاهش هزینه‌ها، افزایش کارایی و بهبود پایداری انرژی کمک بزرگی خواهد کرد.</li>
+
+<li>برای شرکت‌ها و استارتاپ‌هایی که به زیرساخت شبکه و دیتاسنتر وابسته‌اند، زمان خوبی است تا استراتژی‌هایی برای بهره‌برداری از چنین پیشرفت‌هایی آماده کنند — مثلاً برای ارتقای شبکه، آزمون انتقال داده در فواصل زیاد، یا همکاری با کمپانی‌هایی که زیرساخت شبکه قوی دارند.</li>
+</ul>
+
+<h2>ویژگی‌های برجسته P200 و سیستم P200 / روتر 8223</h2>
+
+<p>بر اساس اسناد رسمی Cisco:</p>
+
+<ul>
+<li><strong>ظرفیت کاملاً تمام‌دوطرفه ۵۱٫۲ Tbps</strong> در حالت full-duplex برای روتر ثابت برای بارهای کاری AI توزیع‌شده.</li>
+
+<li><strong>پورت‌های ۶۴ عدد ۸۰۰G</strong> که امکان اتصال بسیار پهنای باند بالا دارد.</li>
+
+<li><strong>پشتیبانی از optics همگن ۸۰۰G coherente optics</strong> برای اتصال بین مراکز داده تا فاصله تقریباً <strong>۱۰۰۰ کیلومتر</strong> (DCI)</li>
+
+<li><strong>ظرفیت پردازش بیش از ۲۰ میلیارد بسته در ثانیه</strong> (packets per second)</li>
+
+<li><strong>توانایی مقیاس‌دهی بالا (&#8220;scale-across&#8221;)</strong> برای اتصال مراکز داده متعدد، نه فقط مقیاس‌دهی درون یک دیتاسنتر یا “scale-up/scale-out”.</li>
+
+<li><strong>بافر عمیق (deep buffering)</strong> برای مدیریت ناگهانی بار شدید داده‌ها، ترافیک bursts و تضمین هماهنگی داده‌ها بین مراکز داده فاصله‌دار بدون تلفات داده</li>
+
+<li><strong>کاهش مصرف انرژی قابل توجه</strong>: مصرف در روترها نسبت به معادل‌های قبلی تا <strong>۶۵٪ کمتر</strong> شده است چون چیپ جایگزین تعداد زیادی چیپ کوچکتر شده است.</li>
+</ul>
+<hr>
+<h2>برتری‌ها نسبت به مدل‌های قبلی</h2>
+
+<p>با مقایسه با روترها و چیپ‌های قدیمی‌تر، موارد زیر برجسته‌اند:</p>
+
+<ol>
+<li><strong>یکپارچگی زیادتر</strong><br>قبلاً برای ایجاد اتصالات بین مراکز دادهٔ مجزا ممکن بود نیاز باشد چندین چیپ/ماژول متفاوت استفاده شود. P200 کارایی این‌ها را با یک واحد چیپ یکپارچه تا حد زیاد جایگزین کرده است — کاهش پیچیدگی سخت‌افزاری، کاهش مصرف انرژی و کاهش هزینه نصب و نگهداری.</li>
+
+<li><strong>کارایی انرژی بهتر</strong><br>بهره‌وری توان در چنین زیرساخت‌هایی حیاتی است. کاهش ۶۵٪ مصرف نسبت به روترهای قبلی برای شرکت‌هایی با دیتاسنترهای عظیم به معنی صرفه‌جویی عظیم در هزینه برق و خنک‌سازی است.</li>
+
+<li><strong>پهنای باند و مقیاس بیشتر تا فواصل دور</strong><br>امکان استفاده از optics تا ۱۰۰۰ کیلومتر باعث می‌شود مراکز داده در مکان‌های دارای برق ارزان‌تر یا انرژی تجدیدپذیر بتوانند در فاصله‌های زیاد قرار گیرند بدون آنکه هماهنگی داده‌ها دچار مشکل شود. پیش از این فاصله، latency و تلفات داده افزایش می‌یافت.</li>
+
+<li><strong>مدیریت لحظه‌ای بار داده‌ای (burst traffic) با بافر عمیق</strong><br>مدل‌های AI مخصوصاً در زمان آموزش و تبادل داده‌ها بین مراکز داده (مثل gradient exchange, parameter synchronization) دچار ترافیک های ناگهانی می‌شوند. بافر عمیق P200 کمک می‌کند این لحظات بحرانی را کنترل کند بدون آنکه عملکرد کلی شبکه افت کند.</li>
+
+<li><strong>پشتیبانی از قابلیت‌های جدید و انعطاف‌پذیری نرم‌افزاری</strong><br>P200 قابل برنامه‌ریزی است، استانداردهای جدید شبکه و پروتکل‌ها را بهتر پشتیبانی می‌کند (مثل برنامه‌نویسی P4). این امکان دارد با بروز نیازهای جدید AI بتوان بدون تغییر سخت‌افزار، به‌روزرسانی انجام داد.</li>
+</ol>
+<hr>
+<h2>محدودیت‌ها و نقاط ضعف نسبی</h2>
+
+<ul>
+<li>هزینه‌ی راه‌اندازی و استقرار ممکن است برای شرکت‌های کوچک بالا باشد.</li>
+
+<li>زیرساخت‌های وابسته به شبکۀ فیبر و optics برای لینک‌های بلند ممکن است در برخی مناطق ناقص باشد.</li>
+
+<li>بافرهای عمیق اگر مدیریت congestion و تعادل بار ضعیف باشد می‌توانند منجر به jitter یا تأخیر غیرمنتظره شوند.</li>
+</ul>
+<hr>
+<p>خلاصه این که چیپ P200 به‌طور خاص مشکلات عمدهٔ شبکه‌های AI در مقیاس بزرگ را هدف گرفته و نسبت به مدل‌های قبلی در <strong>پهنای باند، مصرف انرژی، مقیاس‌پذیری بین مراکز داده و انعطاف‌پذیری سخت‌افزاری</strong> برتری آشکار دارد.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تراشه"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-09T12:39:51.000Z","children":"October 9, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["6"," ","min read"]}],[["$","span","تراشه",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تراشه"}],["$","span","تکنولوژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تکنولوژی"}],["$","span","سخت-افزار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سخت افزار"}]]]}],["$","h1",null,{"children":"معرفی Silicon One شرکت Cisco مقیاس‌پذیرترین و قابل برنامه‌ریزی‌ترین معماری شبکه یکپارچه در صنعت"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"شرکت Cisco Systems چیپ جدیدی به نام P200 رونمایی کرده است که برای اتصال مراکز داده بزرگ هوش مصنوعی در فواصل طولانی طراحی شده است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","alibaba",{"children":["$","bdi",null,{"children":["#","Alibaba"]}]}],["$","span","chip",{"children":["$","bdi",null,{"children":["#","Chip"]}]}],["$","span","cisco",{"children":["$","bdi",null,{"children":["#","Cisco"]}]}],["$","span","hardware",{"children":["$","bdi",null,{"children":["#","Hardware"]}]}],["$","span","microsoft",{"children":["$","bdi",null,{"children":["#","Microsoft"]}]}],["$","span","p200",{"children":["$","bdi",null,{"children":["#","P200"]}]}],["$","span","silicon-one",{"children":["$","bdi",null,{"children":["#","Silicon One"]}]}],["$","span","switch",{"children":["$","bdi",null,{"children":["#","Switch"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-9518",{"href":"/en/news/کنترل-شدیدتر-چین-بر-واردات-چیپهای-ai-ان","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-13T09:26:50.000Z","children":"October 13, 2025"}],["$","h3",null,{"children":"کنترل شدیدتر چین بر واردات چیپ‌های AI انویدیا"}],["$","p",null,{"children":"دولت چین در بنادر مهم نظارت وارداتی کارت‌های AI انویدیا را افزایش داده است. به‌ویژه GPUهایی مانند H20 و RTX Pro 6000D هدف قرار گرفته‌اند."}]]}],["$","$L3","legacy-9532",{"href":"/en/news/openai-با-broadcom-وارد-همکاری-ساخت-چیپ-سفارشی-میش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-14T08:35:06.000Z","children":"October 14, 2025"}],["$","h3",null,{"children":"OpenAI با Broadcom وارد همکاری ساخت چیپ سفارشی می‌شود"}],["$","p",null,{"children":"OpenAI اعلام کرده است که با Broadcom همکاری خواهد کرد تا اولین چیپ هوش مصنوعی اختصاصی خود را طراحی کنند، با هدف استقرار در زیرساخت محاسباتی عظیم در بازه زمانی ۲۰۲۶ تا ۲۰۲۹."}]]}],["$","$L3","legacy-12705",{"href":"/en/news/ces-۲۰۲۶-زنده-اخبار-بزرگترین-نمایشگاه-tech","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-07T08:29:53.000Z","children":"January 7, 2026"}],["$","h3",null,{"children":"CES ۲۰۲۶ زنده: اخبار بزرگ‌ترین نمایشگاه Tech جهان"}],["$","p",null,{"children":"بازار tech را داغ می‌کند، ممکن است ۲۰٪ سهام فناوری رشد کند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/عرضه-پلتفرم-gemini-enterprise-توسط-گوگل-برای-مشتریان","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"عرضه پلتفرم Gemini Enterprise توسط گوگل برای مشتریان سازمانی"}]]}],["$","$L3",null,{"href":"/en/news/حقوق-نشر-و-دعاوی-کپیرایت-علیه-ai-در-وضعی","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"حقوق نشر و دعاوی کپی‌رایت علیه AI در وضعیت رکود، هیچ حکم جدیدی تا ۲۰۲۶"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"معرفی Silicon One شرکت Cisco مقیاس‌پذیرترین و قابل برنامه‌ریزی‌ترین معماری شبکه یکپارچه در صنعت | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"شرکت Cisco Systems چیپ جدیدی به نام P200 رونمایی کرده است که برای اتصال مراکز داده بزرگ هوش مصنوعی در فواصل طولانی طراحی شده است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-silicon-one-%D8%B4%D8%B1%DA%A9%D8%AA-cisco-%D9%85%D9%82%DB%8C%D8%A7%D8%B3%D9%BE%D8%B0%DB%8C%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D9%88-%D9%82%D8%A7%D8%A8%D9%84-%D8%A8/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-silicon-one-%D8%B4%D8%B1%DA%A9%D8%AA-cisco-%D9%85%D9%82%DB%8C%D8%A7%D8%B3%D9%BE%D8%B0%DB%8C%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D9%88-%D9%82%D8%A7%D8%A8%D9%84-%D8%A8/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-silicon-one-%D8%B4%D8%B1%DA%A9%D8%AA-cisco-%D9%85%D9%82%DB%8C%D8%A7%D8%B3%D9%BE%D8%B0%DB%8C%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D9%88-%D9%82%D8%A7%D8%A8%D9%84-%D8%A8/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-silicon-one-%D8%B4%D8%B1%DA%A9%D8%AA-cisco-%D9%85%D9%82%DB%8C%D8%A7%D8%B3%D9%BE%D8%B0%DB%8C%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D9%88-%D9%82%D8%A7%D8%A8%D9%84-%D8%A8/"}],["$","meta","16",{"property":"og:title","content":"معرفی Silicon One شرکت Cisco مقیاس‌پذیرترین و قابل برنامه‌ریزی‌ترین معماری شبکه یکپارچه در صنعت"}],["$","meta","17",{"property":"og:description","content":"شرکت Cisco Systems چیپ جدیدی به نام P200 رونمایی کرده است که برای اتصال مراکز داده بزرگ هوش مصنوعی در فواصل طولانی طراحی شده است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-silicon-one-%D8%B4%D8%B1%DA%A9%D8%AA-cisco-%D9%85%D9%82%DB%8C%D8%A7%D8%B3%D9%BE%D8%B0%DB%8C%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D9%88-%D9%82%D8%A7%D8%A8%D9%84-%D8%A8/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"معرفی Silicon One شرکت Cisco مقیاس‌پذیرترین و قابل برنامه‌ریزی‌ترین معماری شبکه یکپارچه در صنعت"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-10-09T12:39:51.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-10-09T12:41:22.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"معرفی Silicon One شرکت Cisco مقیاس‌پذیرترین و قابل برنامه‌ریزی‌ترین معماری شبکه یکپارچه در صنعت"}]
+20:["$","meta","30",{"name":"twitter:description","content":"شرکت Cisco Systems چیپ جدیدی به نام P200 رونمایی کرده است که برای اتصال مراکز داده بزرگ هوش مصنوعی در فواصل طولانی طراحی شده است."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"معرفی Silicon One شرکت Cisco مقیاس‌پذیرترین و قابل برنامه‌ریزی‌ترین معماری شبکه یکپارچه در صنعت"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

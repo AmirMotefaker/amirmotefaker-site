@@ -1,0 +1,205 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T667,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/آخر-هفته-با-هوش-مصنوعی#article","headline":"آخر هفته با هوش مصنوعی","description":"هوش مصنوعی فعال (Agentic AI) توسط Big Tech، بلندپروازی مالی متا برای هوش‌مصنوعی، پیشرفت‌های اروپایی و مسئولیت‌پذیری علمی AI، سرمایه‌گذاری عظیم SpaceX در xAI","inLanguage":"fa-IR","datePublished":"2025-07-20T17:52:55.000Z","dateModified":"2025-07-20T17:58:32.000Z","articleSection":"هوش مصنوعی","keywords":"Agentic AI, AGI, AI, Anthropic, AWS, ChatGPT, DeepMind, Meta, Mistral AI, OpenAI, SpaceX, xAI, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/آخر-هفته-با-هوش-مصنوعی"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/آخر-هفته-با-هوش-مصنوعی#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/آخر-هفته-با-هوش-مصنوعی"}]}]}4:T36e8,<p>هوش مصنوعی فعال (Agentic AI) توسط Big Tech</p>
+
+<ul>
+<li><strong>OpenAI</strong> حالت جدیدی به ChatGPT افزوده که به کاربران امکان می‌دهد تا «عامل‌های هوشمند» (Agents) را فعال کنند. این عامل‌ها قادرند با مرورگر داخلی و افزونه‌ها—با اجازه کاربر—کارهای چند‌مرحله‌ای مثل رزرو غذا یا خریدهای آنلاین را انجام دهند و اولین کاربران این قابلیت، کاربران پرداختی هستند.</li>
+
+<li><strong>AWS</strong> در اجلاس نیویورک ابزار توسعه عامل‌های AI به نام &#8220;AgentCore&#8221; را معرفی کرد. این ابزار شامل هفت سرویس برای ساخت و استقرار ایمن عامل‌های سازمانی و بازاریابی عامل آماده است. AWS همچنین ۱۰۰ میلیون دلار به استارتاپ‌های فعال حوزه Agentic AI اختصاص داده‌ است.</li>
+
+<li>تحلیل کلی: ورود عامل‌های هوشمند به حوزه AI، تحول بنیادی در چگونگی ساخت و استفاده نرم‌افزارها ایجاد کرده و نوید رشد چشمگیر بهره‌وری را می‌دهد؛ اگرچه چالش‌هایی در زمینه ایمنی و قابلیت اعتماد در دنیای واقعی باقی است.</li>
+</ul>
+<hr>
+<h3>بلندپروازی مالی متا برای هوش‌مصنوعی</h3>
+
+<ul>
+<li><strong>Meta Platforms</strong> سرمایه‌گذاری کلان در حوزه هوش مصنوعی آغاز کرده و واحد تحقیقاتی جدیدی به نام &#8220;Superintelligence Labs&#8221; راه‌اندازی کرده است؛ حدود «صدها میلیارد دلار» در زیرساخت ابری و تحقیق و توسعه AI برنامه‌ریزی شده است.</li>
+
+<li>متا در یک هفته اخیر با جذب استعدادهای برجسته از اپل، OpenAI، Scale AI، DeepMind و Anthropic، قصد دارد عقب‌ماندگی Llama 4 را جبران کند. همچنین پروژه یک ابرکامپیوتر چند گیگاواتی (Prometheus) در اوهایو در دستور کار است.</li>
+
+<li>تحلیل کلی: مسابقه تسلیحاتی AI متا با هزینه‌های کلان منابع را برای رسیدن به AGI و بستن شکاف با رقبای بزرگ ادامه می‌دهد.</li>
+</ul>
+<hr>
+<h3>پیشرفت‌های اروپایی و مسئولیت‌پذیری علمی AI</h3>
+
+<ul>
+<li><strong>Mistral AI</strong> از پاریس قابلیت مکالمه صوتی و عامل پژوهشی پیشرفته‌تری را در Le Chat معرفی کرد؛ این عامل می‌تواند پاسخ‌ها را با ارجاع منبع ارائه دهد.</li>
+
+<li><strong>گروهی از پژوهشگران</strong> از OpenAI، DeepMind، Anthropic و دانشگاه‌ها مقاله‌ای منتشر کردند که خواهان شفافیت بیشتر در «زنجیره تفکر» (chain-of-thought) مدل‌ها شدند تا هنگام استنتاج، قابلیت ردیابی و کنترل بیشتری فراهم شود.</li>
+
+<li><strong>اتحادیه اروپا</strong> دستورالعمل‌های اجرایی AI Act را صادر کرد که توسعه‌دهندگان مدل‌های عمومی باید ارزیابی ریسک انجام دهند، آزمون‌های ضدادغام انجام دهند، گزارش‌دهی داشته باشند و شفافیت نسبت به داده‌های آموزش اولیه داشته باشند.</li>
+</ul>
+<hr>
+<h3>سرمایه‌گذاری عظیم SpaceX در xAI</h3>
+
+<ul>
+<li><strong>SpaceX</strong> مبلغ ۲ میلیارد دلار در xAI سرمایه‌گذاری کرده و تقریباً ۴۰٪ از دور جدید تامین مالی ۵ میلیارد دلاری آن را پوشش داده است؛ ارزش‌گذاری xAI در این مرحله حدود ۸۰ میلیارد دلار برآورد شده است.</li>
+
+<li>این سرمایه برای توسعه خوشه ابر‌کامپیوتر Colossus با نزدیک به ۲۰۰,۰۰۰ GPU و هدف دست‌یابی به ۱ میلیون GPU به‌کار گرفته می‌شود. این سیستم، نقش حیاتی در برنامه‌های SpaceX مانند پرتاب موشک، Starlink و توسعه Grok برای تسلا دارد.</li>
+
+<li>تحلیل کلی: این عملیات نشان‌دهنده ادغام عمیق AI در حمل‌ونقل فضایی، اینترنت ماهواره‌ای و خودروها، ولی نگرانی‌هایی درباره مصرف زیاد انرژی و حیطه حاکمیتی پدید می‌آورد.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی کلی</h3>
+
+<p>این گزارش آخر هفته نشانگر <strong>تحول بنیادی در اکوسیستم AI</strong> است:</p>
+
+<ol>
+<li><strong>عامل‌های هوشمند (Agents)</strong> در مقیاس آزمایشگاهی و سازمانی راه‌اندازی شدند؛</li>
+
+<li><strong>متابودجه‌های عظیم AI</strong> از سوی غول‌هایی مانند Meta در راه‌اندازی AGI؛</li>
+
+<li><strong>رقابت جهانی و چارچوب‌های قانونی</strong> با پیشرفت استارتاپ‌های اروپایی و تنظیمات اتحادیه اروپا؛</li>
+
+<li><strong>ادغام تکنولوژی فضایی و AI</strong> با سرمایه‌گذاری استراتژیک SpaceX در توسعه هوش مصنوعی سازمانی.</li>
+</ol>
+
+<p>تکنولوژی وارد فاز جدیدی شده: هوش مصنوعی با استقلال بیشتر، مسئولیت بیشتر و ادغام در عرصه سیاست، اقتصاد و انرژی جهانی.</p>
+
+<h3><strong>عامل‌های هوشمند (Agentic AI) – OpenAI</strong></h3>
+
+<ul>
+<li><strong>OpenAI</strong> در تاریخ 17 ژوئیه ۲۰۲۵ قابلیت «عامل‌ها» (Agents) را به ChatGPT معرفی کرد. این عامل‌ها می‌توانند به‌صورت خودکار کارهایی مثل رزرو غذا، خرید آنلاین، ساخت اسلاید، و اجرای کد انجام دهند.</li>
+</ul>
+
+<h3>تحلیل</h3>
+
+<ul>
+<li><strong>انقلاب در تعامل</strong>: هرچند قبلاً Agentهایی مانند Operator توسط OpenAI معرفی شده بودند، اما این مرحله جهشی است که عامل‌ها قادرند در محیط مرورگر و ابزار داخلی خود، عملیات پیچیده را شروع تا پایان انجام دهند.</li>
+
+<li><strong>ریسک‌های امنیتی</strong>: عامل‌ها سطح جدیدی از قدرت اجرا پیدا می‌کنند که خطر نفوذ و حملات را افزایش می‌دهد؛ OpenAI اقدامات امنیتی را نیز به‌صورت اعلام کرده است.</li>
+
+<li><strong>افزایش بهره‌وری</strong>: با عامل‌های خودگردان، قابلیت انجام خودکار امور روزمره و سازمانی پیشرفت چشمگیری دارد؛ این عاملی تعیین‌کننده در هوشمندسازی زندگی و کار حرفه‌ای است.</li>
+</ul>
+<hr>
+<h3><strong>چارچوب AgentCore – AWS</strong></h3>
+
+<ul>
+<li>در AWS Summit نیویورک، گروه AWS با معرفی <strong>Amazon Bedrock AgentCore</strong>، مجموعه‌ای از هفت مؤلفه شامل Gateway، Browser Tool و Memory را رونمایی کرد. این مجموعه، راهکار امن تولید و استقرار عامل‌های سازمانی را فراهم می‌کند.</li>
+</ul>
+
+<h3>تحلیل</h3>
+
+<ul>
+<li><strong>زیرساخت سازمانی مقیاس‌پذیر</strong>: با معرفی AgentCore و Agent Marketplace، AWS مسیر استفاده امن و کاربردی عامل‌ها را برای مجوعه بزرگی از کسب‌وکارها هموار کرده است.</li>
+
+<li><strong>صرفه‌جویی اقتصادی</strong>: ارائه S3 Vectors برای ذخیره و جست‌وجوی بردارها تا ۹۰٪ هزینه‌ها را کاهش داده و برای سازمان‌هایی با دیتای حجیم، بسیار مفید است.</li>
+
+<li><strong>معاملات اکوسیستمی</strong>: همکاری با Anthropic و قرارگیری Agentها در AWS Marketplace، مسیر تجاری‌سازی عامل‌ها را سرعت می‌بخشد.</li>
+</ul>
+<hr>
+<h3><strong>میلیاردها دلار سرمایه‌گذاری متا در AI</strong></h3>
+
+<ul>
+<li><strong>Meta</strong> قصد دارد صدها میلیارد دلار در زیرساخت‌های AI هزینه کند. پروژه‌هایی مانند ابرکامپیوتر Prometheus و Hyperion با توان چند گیگاوات، با پشتیبانی Superintelligence Labs تشکیل شده‌اند.</li>
+
+<li>این اقدام پس از شکست نسبی Llama 4 و حرکت بخشی از مهندسان به OpenAI و Apple طراحی شده است.</li>
+</ul>
+
+<h3>تحلیل</h3>
+
+<ul>
+<li><strong>مسابقه برای رهبری AGI</strong>: پروژه‌های مگا‌کلاستر و سرمایه‌گذاری بلندمدت، با هدف عقب ماندن نماندن در لبه رقابت مدل‌های عمومی انجام شده‌اند.</li>
+
+<li><strong>جنگ استعدادها</strong>: با جذب مهندسان از Apple و Scale AI، بخش Superintelligence Labs تحت هدایت Alexandr Wang و Nat Friedman حمایت می‌شود.</li>
+
+<li><strong>بازگشت تبلیغات</strong>: توانایی AI در تحلیل و تولید تبلیغات هدفمند می‌تواند درآمد 165 میلیارد دلاری متا را افزایش دهد اما زمان‌بر و پرهزینه است.</li>
+</ul>
+<hr>
+<h3><strong>پیشرفت اروپایی – Mistral AI</strong></h3>
+
+<ul>
+<li>در 17 جولای ۲۰۲۵، <strong>Mistral AI</strong> نسخه جدیدی از Le Chat را معرفی کرد. این نسخه شامل:
+<ul>
+<li>حالت <strong>Deep Research</strong> برای گزارش‌های ساختاریافته با منابع؛</li>
+
+<li><strong>Voice Mode</strong> با مدل «Voxtral»؛</li>
+
+<li>پشتیبانی چندزبانه و ویرایش عکس پیشرفته.</li>
+</ul>
+</li>
+
+<li>Reuters هم این خبر را در بستر اخبار بین‌المللی منعکس کرد.</li>
+</ul>
+
+<h3>تحلیل</h3>
+
+<ul>
+<li><strong>رقابت جبهه اروپایی</strong>: Mistral به‌خوبی می‌تواند جایگزینی برای ChatGPT یا Gemini در بازار اروپا باشد و چالش جدی در مقررات AI ایمن ایجاد می‌کند.</li>
+
+<li><strong>ابزار پژوهشی قدرتمند</strong>: Deep Research کمک می‌کند تحقیقات دقیق می‌شوند و کاربرد گسترده‌ای در بخش‌های دانشگاهی و شرکتی دارد.</li>
+
+<li><strong>حریم خصوصی اول</strong>: این فناوری به‌دلیل محل توسعه در اتحادیه اروپا، مناسب چارچوب‌های سخت‌گیرانه GDPR و AI Act خواهد بود.</li>
+</ul>
+<hr>
+<h3><strong>سرمایه‌گذاری ۲ میلیارد دلاری SpaceX در xAI</strong></h3>
+
+<ul>
+<li><strong>SpaceX</strong> مبلغ ۲ میلیارد دلار در <strong>xAI</strong> (استارتاپ ایلان ماسک) شریک شده؛ این سرمایه بخشی از یک دور ۵ میلیارد دلاری است و ارزش xAI را به بیش از ۱۱۳ میلیارد دلار می‌رساند.</li>
+
+<li>این سرمایه صرف توسعه ابر‌کامپیوتر <strong>Colossus</strong> با بیش از ۲۰۰,۰۰۰ GPU خواهد شد؛ هدف آن ارتقای Grok برای خدمات Starlink و احتمالاً Tesla است.</li>
+</ul>
+
+<h3>تحلیل</h3>
+
+<ul>
+<li><strong>همگام‌سازی فناوری</strong>: پیوند xAI با SpaceX و تشکرهای زیرساختی گسترده، افزایش پتانسیل توسعه AI در حوزه‌هایی مثل فضا و حمل‌ونقل را نوید می‌دهد.</li>
+
+<li><strong>ادغام میانبُُعدی</strong>: قصد استفاده از Grok در Starlink و Tesla نشان‌دهنده حرکت به سمت شبکه منسجم AI–IoT–فضا است.</li>
+
+<li><strong>هشدارهای زیست‌محیطی</strong>: مصرف گسترده انرژی GPUها، مدل‌های کلان محاسباتی، نیاز به مدیریت آب و مصرف برق دارد.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<p>این پنج محور نشان‌دهنده تحولات عمیق در عرصه هوش مصنوعی هستند:</p>
+
+<ol>
+<li><strong>خودکارسازی سطح بالا</strong>: عامل‌ها به سطح جدیدی رسیده‌اند و عملکرد خودمخاطبی دارند.</li>
+
+<li><strong>زیرساخت سازمانی</strong>: AWS با AgentCore اکوسیستمی فراهم کرده که پیوستگی به تولید هوشمند سازمانی را تضمین می‌کند.</li>
+
+<li><strong>مسابقه برای AGI</strong>: Meta با سرمایه عظیم خود وارد مسیر ساخت ابر‌کامپیوتر و رقابت در رده Superintelligence شده است.</li>
+
+<li><strong>رقابت اروپا</strong>: Mistral، نماینده‌ای از اروپا، با رعایت مقررات و تمرکز بر تحقیق، حرفی برای گفتن دارد.</li>
+
+<li><strong>ادغام فناوری‌ها</strong>: xAI و SpaceX الگوی یکپارچه‌سازی هوش مصنوعی در عرصه‌های فضایی، شبکه‌ای و خودرویی را دنبال می‌کنند.</li>
+</ol>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-20T17:52:55.000Z","children":"۲۹ تیر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۶"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"آخر هفته با هوش مصنوعی"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"هوش مصنوعی فعال (Agentic AI) توسط Big Tech، بلندپروازی مالی متا برای هوش‌مصنوعی، پیشرفت‌های اروپایی و مسئولیت‌پذیری علمی AI، سرمایه‌گذاری عظیم SpaceX در xAI"}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+24:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+25:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agentic-ai",{"children":["$","bdi",null,{"children":["#","Agentic AI"]}]}],["$","span","agi",{"children":["$","bdi",null,{"children":["#","AGI"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","aws",{"children":["$","bdi",null,{"children":["#","AWS"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","deepmind",{"children":["$","bdi",null,{"children":["#","DeepMind"]}]}],["$","span","meta",{"children":["$","bdi",null,{"children":["#","Meta"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-1146",{"href":"/fa/news/هوش-مصنوعی-مولدgenerative-ai-چیست-و-چگونه-به-ما-کم","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-07-06T11:22:13.000Z","children":"۱۵ تیر ۱۴۰۴"}],["$","h3",null,{"children":"هوش مصنوعی مولد (Generative AI) چیست و چگونه به ما کمک میکند؟"}],["$","p",null,{"children":"هوش مصنوعی مولد (Generative AI) نوعی از هوش مصنوعی است که قادر به تولید محتوای جدید مانند متن، تصویر، صدا، ویدئو یا حتی داده‌های مصنوعی است."}]]}],["$","$L3","legacy-10125",{"href":"/fa/news/anthropic-با-گوگل-توافقی-چندمیلیارد-دلاری-برا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-26T08:49:01.000Z","children":"۴ آبان ۱۴۰۴"}],["$","h3",null,{"children":"Anthropic با گوگل توافقی چندمیلیارد دلاری برای استفاده از تراشه‌های TPU امضا کرد"}],["$","p",null,{"children":"این قرارداد نشان‌دهنده رقابت شدید در بازار سخت‌افزار AI است؛ Anthropic می‌خواهد وابستگی به انویدیا را کاهش دهد و تنوع تأمین‌کنندگان را افزایش دهد."}]]}],["$","$L3","legacy-9374",{"href":"/fa/news/حقوق-نشر-و-دعاوی-کپیرایت-علیه-ai-در-وضعی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-09T09:28:48.000Z","children":"۱۷ مهر ۱۴۰۴"}],["$","h3",null,{"children":"حقوق نشر و دعاوی کپی‌رایت علیه AI در وضعیت رکود، هیچ حکم جدیدی تا ۲۰۲۶"}],["$","p",null,{"children":"در گزارشی درباره وضعیت انواع دعاوی حقوقی ضد AI، گفته شده است که در سال ۲۰۲۵ هیچ رأی جدیدی درباره استفاده عادلانه (fair use) در آموزش AI صادر نخواهد شد و پرونده‌های مختلف بین شرکت‌ها در مرحله بررسی و تجدیدنظر باقی مانده‌اند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/معرفی-ماپرا-در-صنعت-غذا-و-نوشیدنی-fb","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"معرفی ماپرا در صنعت غذا و نوشیدنی (F&B)"}]]}],["$","$L3",null,{"href":"/fa/news/معرفی-۱۰-شرکت-برتر-هوش-مصنوعی-بر-اساس-سه","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"۱۰ شرکت برتر هوش مصنوعی بر اساس سهم بازار و جایگاه مالی (۲۰۲۵)"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"آخر هفته با هوش مصنوعی | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"هوش مصنوعی فعال (Agentic AI) توسط Big Tech، بلندپروازی مالی متا برای هوش‌مصنوعی، پیشرفت‌های اروپایی و مسئولیت‌پذیری علمی AI، سرمایه‌گذاری عظیم SpaceX در xAI"}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%A2%D8%AE%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%A8%D8%A7-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A2%D8%AE%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%A8%D8%A7-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A2%D8%AE%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%A8%D8%A7-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A2%D8%AE%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%A8%D8%A7-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"آخر هفته با هوش مصنوعی"}],["$","meta","17",{"property":"og:description","content":"هوش مصنوعی فعال (Agentic AI) توسط Big Tech، بلندپروازی مالی متا برای هوش‌مصنوعی، پیشرفت‌های اروپایی و مسئولیت‌پذیری علمی AI، سرمایه‌گذاری عظیم SpaceX در xAI"}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%A2%D8%AE%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%A8%D8%A7-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"آخر هفته با هوش مصنوعی"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-07-20T17:52:55.000Z"}],["$","meta","27",{"property":"article:modified_time","content":"2025-07-20T17:58:32.000Z"}],["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","29",{"name":"twitter:title","content":"آخر هفته با هوش مصنوعی"}],["$","meta","30",{"name":"twitter:description","content":"هوش مصنوعی فعال (Agentic AI) توسط Big Tech، بلندپروازی مالی متا برای هوش‌مصنوعی، پیشرفت‌های اروپایی و مسئولیت‌پذیری علمی AI، سرمایه‌گذاری عظیم SpaceX در xAI"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22"]}]}]}],"$L23"]}]
+f:["$","$1","c",{"children":[null,["$","$L24",null,{"parallelRouterKey":"children","template":["$","$L25",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L24",null,{"parallelRouterKey":"children","template":["$","$L25",null,{}]}]]}]
+15:true
+26:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1c:["$","meta","32",{"name":"twitter:image:alt","content":"آخر هفته با هوش مصنوعی"}]
+1d:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+1e:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+1f:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+20:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+21:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+22:["$","$L26","38",{}]
+23:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

@@ -1,0 +1,136 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T73d,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/توافقهای-صنعتی-و-محصولی-همکاریها-و#article","headline":"توافق‌های صنعتی و محصولی: همکاری‌ها و محصولات جدید","description":"رویکرد «سوفِرین» و قراردادی-محور (sovereign/cloud partnerships) نشان می‌دهد بازار به سمت راهکارهای بومی/قابلیت‌های حاکمیتی حرکت می‌کند؛ از سوی دیگر محصولات مصرفی جدید نشان‌دهنده‌ی تلاش شرکت‌ها برای تثبیت جریان درآمدی متنوع.","inLanguage":"en-US","datePublished":"2025-09-26T13:34:01.000Z","dateModified":"2025-09-30T19:08:47.000Z","articleSection":"سرمایه‌گذاری","keywords":"AI, AI Act, API, OpenAI, Pulse, SAP, هوش مصنوعی","wordCount":600,"timeRequired":"PT3M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/توافقهای-صنعتی-و-محصولی-همکاریها-و"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/توافقهای-صنعتی-و-محصولی-همکاریها-و#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"سرمایه‌گذاری","item":"https://amirmotefaker.ir/en/news/توافقهای-صنعتی-و-محصولی-همکاریها-و"}]}]}4:T1ead,<p>در کنار اخبار زیرساختی، شرکت‌ها و کشورها خبر از شراکت‌های محصولی و برنامه‌های ملی داده‌اند: از همکاری <a href="https://mlq.ai/news/sap-and-openai-launch-openai-for-germany-partnership-to-bring-sovereign-ai-to-public-sector/" target="_blank">SAP–OpenAI</a> برای راه‌اندازی راه‌حل‌های «سوفِرین» در آلمان تا عرضه محصولاتی مثل «Pulse» از سوی OpenAI برای کاربران حرفه‌ای. این دو دسته خبر (حکمرانیِ دولتی و محصولات مصرفی/تجاری) هم‌زمان دارند میدان را شکل می‌دهند. <br>چرا مهم است: رویکرد «سوفِرین» و قراردادی-محور (sovereign/cloud partnerships) نشان می‌دهد بازار به سمت راهکارهای بومی/قابلیت‌های حاکمیتی حرکت می‌کند؛ از سوی دیگر محصولات مصرفی جدید نشان‌دهنده‌ی تلاش شرکت‌ها برای تثبیت جریان درآمدی متنوع.<br>تأثیر فوری/میانی: تقاضا برای راهکارهای انطباق‌پذیر (compliant) و نسخه‌های «سازمانی/دولتی» افزایش می‌یابد؛ شرکت‌ها باید بین سرعت نوآوری و انطباق قانونی تعادل برقرار کنند.<br>توصیه عملی: اگر در یک بازار حساس به حاکمیت (مالی، دولتی، سلامت) فعالیت می‌کنی، دنبال گزینه‌های «سوفِرین» باش و برای ادغام سریع API/محصولات جدید تیم‌های فنی و حقوقی را آماده کن.</p>
+
+<h3>جزئیات خبر</h3>
+
+<ul>
+<li><strong>SAP و OpenAI</strong> در آلمان همکاری‌ای با محوریت <strong>راهکارهای سوفِرین (sovereign solutions)</strong> آغاز کرده‌اند؛ یعنی راهکارهایی که تحت قوانین بومی و حاکمیتی کشور میزبان پیاده‌سازی می‌شوند. این مهم است چون اروپا به‌شدت روی حاکمیت داده و <strong>AI Act</strong> متمرکز است.</li>
+
+<li>از طرف دیگر، OpenAI محصول جدیدی مثل <strong>Pulse</strong> را معرفی کرده که برای کاربران حرفه‌ای (احتمالاً در حوزه تحلیل داده یا تعامل real-time) طراحی شده است.</li>
+
+<li>به‌طور موازی، در سطح ملی/قومی شاهد <strong>طرح‌های ملی برای AI</strong> هستیم که کشورها با هدف استقلال دیجیتال و جلوگیری از وابستگی کامل به شرکت‌های آمریکایی یا آسیایی دنبال می‌کنند.</li>
+</ul>
+<hr>
+<h3>چرا مهم است؟</h3>
+
+<ol>
+<li><strong>دوگانه استراتژیک: حکمرانی vs مصرف‌کننده</strong>
+<ul>
+<li>در سطح حاکمیتی: فشار برای راهکارهای انطباق‌پذیر و بومی (sovereign cloud، sovereign AI).</li>
+
+<li>در سطح بازار مصرفی: شرکت‌ها نیاز دارند جریان‌های درآمدی متنوع (subscription، محصولات جانبی) ایجاد کنند.</li>
+</ul>
+</li>
+
+<li><strong>بازار چندلایه AI</strong>
+<ul>
+<li>یک لایه‌ی <strong>ملی/دولتی</strong> که بر امنیت، کنترل و قوانین تمرکز دارد.</li>
+
+<li>یک لایه‌ی <strong>محصولات مصرفی/تجاری</strong> که بر تجربه کاربر و کاربرد سریع تمرکز می‌کند.</li>
+</ul>
+</li>
+
+<li><strong>رقابت منطقه‌ای</strong>
+<ul>
+<li>اتحادیه اروپا (مثل آلمان) می‌خواهد نقش خود را از مصرف‌کننده صرف به <strong>تدوین‌کننده استاندارد و مالک زیرساخت بومی</strong> ارتقا دهد.</li>
+
+<li>این مسیر احتمالاً در آسیا (مثلاً ژاپن، کره، امارات) هم دنبال خواهد شد.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h3>تأثیر فوری و میان‌مدت</h3>
+
+<ul>
+<li><strong>افزایش تقاضا برای راهکارهای compliant و بومی</strong>: بانک‌ها، بیمارستان‌ها و نهادهای دولتی نمی‌توانند صرفاً از مدل‌های عمومی استفاده کنند؛ نیازمند نسخه‌های محلی با ضمانت حاکمیت داده هستند.</li>
+
+<li><strong>چالش شرکت‌ها</strong>: باید بین <strong>سرعت نوآوری</strong> و <strong>انطباق قانونی</strong> تعادل برقرار کنند. حرکت سریع بدون رعایت قواعد ریسک حقوقی دارد، حرکت کند باعث از دست‌رفتن سهم بازار می‌شود.</li>
+
+<li><strong>توسعه محصولات مصرفی</strong>: ابزارهایی مثل Pulse مسیر شرکت‌های AI را برای ورود به بخش‌های گسترده‌تر (تحلیل داده، بهره‌وری شخصی، SaaS) باز می‌کند.</li>
+
+<li><strong>فرصت‌های بومی‌سازی</strong>: شرکت‌های محلی می‌توانند روی نسخه‌های خاص‌منطقه‌ای سرمایه‌گذاری کنند (مثلاً AI بومی برای زبان، حقوق و فرهنگ محلی).</li>
+</ul>
+<hr>
+<h3>توصیه عملی برای بازیگران صنعتی</h3>
+
+<ol>
+<li><strong>برای بازارهای حساس به حاکمیت (مالی، دولتی، سلامت):</strong>
+<ul>
+<li>حتماً به‌دنبال راهکارهای سوفِرین یا نسخه‌های قابل استقرار on-premise باشید.</li>
+
+<li>تیم‌های حقوقی را از همان ابتدا در چرخه ادغام محصول دخیل کنید.</li>
+</ul>
+</li>
+
+<li><strong>برای بازارهای مصرفی/تجاری:</strong>
+<ul>
+<li>محصولات جدید مثل Pulse را سریع تست کنید تا ببینید چگونه در workflow شما می‌نشینند.</li>
+
+<li>تیم فنی را آماده ادغام سریع APIها و نسخه‌های جدید کنید (time-to-adoption عامل کلیدی رقابت خواهد بود).</li>
+</ul>
+</li>
+
+<li><strong>برای کشورها و سازمان‌های منطقه‌ای:</strong>
+<ul>
+<li>سرمایه‌گذاری روی پلتفرم‌های ملی/بومی، علاوه بر امنیت داده، می‌تواند مزیت رقابتی و صادراتی ایجاد کند.</li>
+
+<li>همکاری‌های بین‌المللی (مثل SAP–OpenAI) باید الگوسازی شود تا انتقال دانش و فناوری هم رخ دهد، نه فقط مصرف.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<p><strong>جمع‌بندی</strong><br>این خبر نشان می‌دهد که <strong>بازار AI در دو جبهه در حال شکل‌گیری است</strong>:</p>
+
+<ul>
+<li>جبهه‌ی <strong>حاکمیتی/قانونی</strong> (sovereign AI) که آینده حکمرانی دیجیتال را تعیین می‌کند.</li>
+
+<li>جبهه‌ی <strong>محصولات مصرفی و تجاری</strong> (Pulse و مشابه) که جریان درآمدی پایدار برای شرکت‌های AI می‌سازد.</li>
+</ul>
+
+<p>هر کسب‌وکاری باید جایگاه خودش را در این دوگانه مشخص کند و از حالا روی <strong>استراتژی انطباق + سرعت نوآوری</strong> سرمایه‌گذاری کند.<br><br></p>
+<p><a href="https://primesys.ir/" target="_blank"><strong>پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</strong></a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"سرمایه‌گذاری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-26T13:34:01.000Z","children":"September 26, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["3"," ","min read"]}],[["$","span","سرمایهگذاری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سرمایه‌گذاری"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"توافق‌های صنعتی و محصولی: همکاری‌ها و محصولات جدید"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"رویکرد «سوفِرین» و قراردادی-محور (sovereign/cloud partnerships) نشان می‌دهد بازار به سمت راهکارهای بومی/قابلیت‌های حاکمیتی حرکت می‌کند؛ از سوی دیگر محصولات مصرفی جدید نشان‌دهنده‌ی تلاش شرکت‌ها برای تثبیت جریان درآمدی متنوع."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-act",{"children":["$","bdi",null,{"children":["#","AI Act"]}]}],["$","span","api",{"children":["$","bdi",null,{"children":["#","API"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","pulse",{"children":["$","bdi",null,{"children":["#","Pulse"]}]}],["$","span","sap",{"children":["$","bdi",null,{"children":["#","SAP"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-12808",{"href":"/en/news/شرکتهای-فناوری-چینی-به-رهبری-zhipu-ai-در-بور","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-11T08:00:01.000Z","children":"January 11, 2026"}],["$","h3",null,{"children":"شرکت‌های فناوری چینی به رهبری Zhipu AI در بورس هنگ‌کنگ رشد کردند"}],["$","p",null,{"children":"بازار AI آسیا را تقویت می‌کند، ممکن است ۲۵٪ سرمایه‌گذاری در AI چینی افزایش یابد."}]]}],["$","$L3","legacy-12358",{"href":"/en/news/شرکتهای-هوش-مصنوعی-میلیاردها-وام-می","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-28T08:20:58.000Z","children":"December 28, 2025"}],["$","h3",null,{"children":"شرکت‌های هوش مصنوعی میلیاردها وام می‌گیرند، سرمایه‌گذاران بدهی محتاط می‌شوند"}],["$","p",null,{"children":"سرمایه‌گذاری AI را محتاط‌تر می‌کند، ممکن است ۲۵٪ funding را به پروژه‌های پایدار سوق دهد."}]]}],["$","$L3","legacy-12231",{"href":"/en/news/گوگل-سال-را-با-عقبماندگی-در-رقابت-هوش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-24T08:00:11.000Z","children":"December 24, 2025"}],["$","h3",null,{"children":"گوگل سال را با عقب‌ماندگی در رقابت هوش مصنوعی شروع کرد اما در پایان ۲۰۲۵ پیشتاز شد"}],["$","p",null,{"children":"رقابت AI را داغ‌تر می‌کند، ممکن است ۲۵٪ سهم بازار cloud AI را به گوگل منتقل کند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/مایکروسافت-claude-را-به-365-copilot-اضافه-میکند","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"مایکروسافت Claude را به 365 Copilot اضافه می‌کند."}]]}],["$","$L3",null,{"href":"/en/news/قراردادهای-بزرگ-خدمات-محاسباتی-و-گستر","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"قراردادهای بزرگ خدمات محاسباتی و گسترش شراکت‌ها"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"توافق‌های صنعتی و محصولی: همکاری‌ها و محصولات جدید | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"رویکرد «سوفِرین» و قراردادی-محور (sovereign/cloud partnerships) نشان می‌دهد بازار به سمت راهکارهای بومی/قابلیت‌های حاکمیتی حرکت می‌کند؛ از سوی دیگر محصولات مصرفی جدید نشان‌دهنده‌ی تلاش شرکت‌ها برای تثبیت جریان درآمدی متنوع."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%AA%D9%88%D8%A7%D9%81%D9%82%D9%87%D8%A7%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA%DB%8C-%D9%88-%D9%85%D8%AD%D8%B5%D9%88%D9%84%DB%8C-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C%D9%87%D8%A7-%D9%88/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D9%88%D8%A7%D9%81%D9%82%D9%87%D8%A7%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA%DB%8C-%D9%88-%D9%85%D8%AD%D8%B5%D9%88%D9%84%DB%8C-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C%D9%87%D8%A7-%D9%88/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AA%D9%88%D8%A7%D9%81%D9%82%D9%87%D8%A7%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA%DB%8C-%D9%88-%D9%85%D8%AD%D8%B5%D9%88%D9%84%DB%8C-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C%D9%87%D8%A7-%D9%88/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AA%D9%88%D8%A7%D9%81%D9%82%D9%87%D8%A7%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA%DB%8C-%D9%88-%D9%85%D8%AD%D8%B5%D9%88%D9%84%DB%8C-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C%D9%87%D8%A7-%D9%88/"}],["$","meta","16",{"property":"og:title","content":"توافق‌های صنعتی و محصولی: همکاری‌ها و محصولات جدید"}],["$","meta","17",{"property":"og:description","content":"رویکرد «سوفِرین» و قراردادی-محور (sovereign/cloud partnerships) نشان می‌دهد بازار به سمت راهکارهای بومی/قابلیت‌های حاکمیتی حرکت می‌کند؛ از سوی دیگر محصولات مصرفی جدید نشان‌دهنده‌ی تلاش شرکت‌ها برای تثبیت جریان درآمدی متنوع."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%AA%D9%88%D8%A7%D9%81%D9%82%D9%87%D8%A7%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA%DB%8C-%D9%88-%D9%85%D8%AD%D8%B5%D9%88%D9%84%DB%8C-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C%D9%87%D8%A7-%D9%88/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"توافق‌های صنعتی و محصولی: همکاری‌ها و محصولات جدید"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-09-26T13:34:01.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-09-30T19:08:47.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"توافق‌های صنعتی و محصولی: همکاری‌ها و محصولات جدید"}]
+20:["$","meta","30",{"name":"twitter:description","content":"رویکرد «سوفِرین» و قراردادی-محور (sovereign/cloud partnerships) نشان می‌دهد بازار به سمت راهکارهای بومی/قابلیت‌های حاکمیتی حرکت می‌کند؛ از سوی دیگر محصولات مصرفی جدید نشان‌دهنده‌ی تلاش شرکت‌ها برای تثبیت جریان درآمدی متنوع."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"توافق‌های صنعتی و محصولی: همکاری‌ها و محصولات جدید"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

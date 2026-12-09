@@ -1,0 +1,119 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T757,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/توافق-nsf-و-nvidia-برای-مدلهای-کاملاً-باز#article","headline":"توافق NSF و NVIDIA برای مدل‌های کاملاً باز","description":"بنیاد ملی علوم آمریکا (NSF) با همکاری NVIDIA طرحی را شرح دادند که هدف آن فراهم آوردن نسل بعدی مدل‌های هوش مصنوعی به‌صورت «کاملاً باز» است. این همکاری می‌تواند زمینه‌ساز توسعه آزادتر، شفاف‌تر و قابل‌اعتمادتر در ساختار مدل‌ها و تحقیقات هوش مصنوعی شود.","inLanguage":"fa-IR","datePublished":"2025-08-18T08:17:38.000Z","dateModified":"2025-08-18T08:20:19.000Z","articleSection":"هوش مصنوعی","keywords":"AI, NSF, Nvidia, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/توافق-nsf-و-nvidia-برای-مدلهای-کاملاً-باز"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/توافق-nsf-و-nvidia-برای-مدلهای-کاملاً-باز#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/توافق-nsf-و-nvidia-برای-مدلهای-کاملاً-باز"}]}]}4:T227b,<p>بنیاد ملی علوم آمریکا (NSF) با همکاری <a href="https://securityboulevard.com/2025/08/nsf-and-nvidia-partner-to-enable-fully-open-ai-models/?utm_campaign=nsf-and-nvidia-partner-to-enable-fully-open-ai-models&amp;utm_medium=rss&amp;" target="_blank">NVIDIA</a> طرحی را شرح دادند که هدف آن فراهم آوردن نسل بعدی مدل‌های هوش مصنوعی به‌صورت «کاملاً باز» است. این همکاری می‌تواند زمینه‌ساز توسعه آزادتر، شفاف‌تر و قابل‌اعتمادتر در ساختار مدل‌ها و تحقیقات هوش مصنوعی شود.</p>
+
+<p><strong>چرا مهم است؟</strong> این حرکت می‌تواند ضریب نوآوری در جامعه علمی را افزایش داده و انحصار فعلی برخی بازیگران بزرگ را کاهش دهد.</p>
+
+<h3>توافق NSF و NVIDIA برای «مدل‌های کاملاً باز»؛ چه می‌سازد و چرا مهم است؟</h3>
+
+<p>بنیاد ملی علوم آمریکا (NSF) و انویدیا در ۱۴ اوت ۲۰۲۵ اعلام کردند برای توسعهٔ یک اکوسیستم <strong>کاملاً باز</strong> از مدل‌های هوش مصنوعی ویژهٔ جامعهٔ علمی آمریکا با هدایت مؤسسهٔ Allen Institute for AI (Ai2) مشارکت می‌کنند. ساختار تأمین مالی: <strong>۷۵ میلیون دلار از NSF</strong> و <strong>۷۷ میلیون دلار از انویدیا</strong>؛ جمعاً <strong>۱۵۲ میلیون دلار</strong> تحت پروژهٔ «زیرساخت هوش مصنوعی چندوجهی باز برای شتاب‌دادن به علم» (OMAI).</p>
+<hr>
+<h3>«کاملاً باز» دقیقاً یعنی چه؟</h3>
+
+<p>بخش بزرگی از مدل‌های موسوم به «باز» تنها وزن‌ها را منتشر می‌کنند (open-weight) اما <strong>دادهٔ آموزشی، کُد، مستندات و دستورالعمل بازتولید</strong> را نه. در این ابتکار، Ai2 متعهد است <strong>همهٔ اجزا</strong> را در دسترس پژوهشگران قرار دهد: وزن‌ها، کُد، داده/ابزار بازرسی داده، و مستندات آموزشی—با هدف <strong>قابلیت ردیابی و بازتولید علمی</strong> در حوزه‌هایی مثل مواد پیشرفته، زیست‌پزشکی و انرژی.</p>
+<hr>
+<h3>چه چیزی ساخته می‌شود؟</h3>
+
+<ul>
+<li><strong>مدل‌های بزرگ چندوجهی (متن+تصویر و…):</strong> آموزش روی ادبیات و داده‌های علمی برای جست‌وجو، استنتاج، تولید کُد و مصورسازی دانش.</li>
+
+<li><strong>زیرساخت و ابزار دادهٔ باز:</strong> ابزار «بازرسی/پاکسازی» داده و بسته‌های مستند برای پژوهشگران اوایلِ مسیر.</li>
+
+<li><strong>اکوسیستم دانشگاهیِ هم‌پیمان:</strong> تیم‌هایی از دانشگاه واشینگتن، هاوایی در هیلو، نیوهمپشایر و نیومکزیکو نیز ذیل پروژه مشارکت می‌کنند.</li>
+</ul>
+<hr>
+<h3>سخت‌افزار و سکو</h3>
+
+<p>انویدیا برای آموزش و استنتاج، <strong>سامانه‌های HGX B300 مبتنی بر Blackwell Ultra</strong> و پلتفرم <strong>NVIDIA AI Enterprise</strong> را فراهم می‌کند—برای مقیاس‌پذیریِ آموزش مدل‌های بزرگ و بهره‌وری بالاتر.</p>
+<hr>
+<h3>چرا اکنون؟</h3>
+
+<p>NSF به صراحت می‌گوید هزینهٔ ساخت/بررسی مدل‌های قدرتمند از توان بسیاری از آزمایشگاه‌های دانشگاهی فراتر رفته و این شکاف، پژوهش علمی را محدود کرده است. این سرمایه‌گذاری با برنامهٔ «AI Action Plan» کاخ سفید هم‌راستاست تا <strong>مدل‌های بازِ پیشرو</strong> را برای پژوهش و آموزش در آمریکا بسازد.</p>
+<hr>
+<h3>پیامدهای کلیدی (تحلیل)</h3>
+
+<h3>۱) شتاب در بازتولید و ممیزی علمی</h3>
+
+<p>باز بودنِ داده و کُد، <strong>ردیابی منبع خطاها</strong>، <strong>مطالعهٔ سوگیری‌ها</strong> و <strong>ارزیابی‌های روشمند</strong> را ممکن می‌کند؛ در علوم حساس (زیست‌پزشکی/اقلیمی) این شفافیت حیاتی است. نتیجهٔ محتمل: کاهش فاصلهٔ «دموی آزمایشگاهی» تا <strong>ابزار روزمرهٔ پژوهش</strong>.</p>
+
+<h3>۲) امنیت و ایمنی: فرصت و مسئولیت</h3>
+
+<p>شفافیت کامل، پژوهش ایمنی (safety) را تقویت می‌کند اما <strong>ریسک سوءاستفاده</strong> را هم بالا می‌برد. بنابراین نهادی مثل Ai2 بر <strong>راهنماهای انتشار، مستندسازی و ابزارهای ممیزی داده</strong> تأکید می‌کند تا توازن «دسترسی/سوءاستفاده» بهتر مدیریت شود.</p>
+
+<h3>۳) رقابت ژئو-علمی و «استاندارد مرجعِ باز»</h3>
+
+<p>اگر خروجی‌های OMAI به‌اندازهٔ کافی قوی و تکرارپذیر باشند، می‌توانند به <strong>استاندارد مرجع</strong> برای ارزیابی و آموزش در دانشگاه‌ها تبدیل شوند—فشاری غیرمستقیم بر عرضه‌کنندگان مدل‌های صرفاً open-weight تا اجزای بیشتری را باز کنند. از سوی دیگر، این پروژه یک <strong>پیام صنعتی/سیاستی</strong> نیز دارد: هم‌سویی دولت و صنعت حول «بازبودن» برای حفظ مزیت رقابتی.</p>
+
+<h3>۴) پل میان آزمایشگاه و کاربرد</h3>
+
+<p>مسیر اعلامیِ کاربردها شامل <strong>اکتشاف مواد، بهبود پیش‌بینی عملکرد پروتئین، و ابزارهای برنامه‌نویسی برای علم</strong> است. ترکیب مدل‌های چندوجهی با دادهٔ دامنه‌ای می‌تواند چرخهٔ فرضیه‌سازی→آزمایش→تحلیل را کوتاه‌تر کند.</p>
+<hr>
+<h3>سؤالاتِ باز (آنچه باید رصد کنیم)</h3>
+
+<ul>
+<li><strong>پروتکل انتشار داده:</strong> کدام مجموعه‌داده‌ها واقعاً «باز» می‌شوند و با چه سطح پاک‌سازی/حذف موارد حساس؟</li>
+
+<li><strong>مجوزها (Licensing):</strong> مجوزِ وزن‌ها/داده/کُد چیست و چه محدودیت‌هایی برای استفادهٔ تجاری/نظامی دارد؟ (Ai2 سابقهٔ انتشار خانوادهٔ OLMo/Molmo با رویکرد باز دارد؛ باید دید OMAI چه مجوزی برگزینند.)</li>
+
+<li><strong>شاخص‌های موفقیت:</strong> آیا معیارهای «بازده پژوهشی» (مثلاً کشف مادهٔ نو یا بازتولید نتایج) به‌طور عمومی گزارش می‌شود یا صرفاً بنچمارک‌های سنتی؟</li>
+</ul>
+<hr>
+<h3>جمع‌بندی عملی برای تیم‌های تحقیقاتی</h3>
+
+<p>اگر در دانشگاه/لابراتوار هستید، این ابتکار احتمالاً به‌معنای <strong>دسترسی آسان‌تر به مدل‌ها و دستورکارهای بازتولید</strong>، <strong>مستندات بهتر</strong> و <strong>هزینهٔ کمتر برای شروع</strong> است. اگر در صنعتید، خروجی‌های OMAI می‌تواند <strong>پایهٔ ارزان و قابل‌ممیزی</strong> برای پروژه‌های علوم داده و R&amp;D‌تان باشد—با این هشدار که <strong>حاکمیت داده/مجوزها</strong> را از همان ابتدا روشن کنید.</p>
+<hr>
+<h3>منابع منتخب</h3>
+
+<ul>
+<li>خبر رسمی NSF با جزئیات تأمین مالی، اهداف OMAI و ذی‌نفعان دانشگاهی.</li>
+
+<li>وبلاگ رسمی انویدیا با اطلاعات سخت‌افزار (HGX B300/Blackwell Ultra) و شرح تعهدات.</li>
+
+<li>اطلاعیهٔ Ai2 با شکستن ارقام (۷۵+۷۷=۱۵۲ میلیون) و پیوند با خانوادهٔ OLMo/Molmo.</li>
+
+<li>پوشش خبری سیاست/زمینهٔ حاکمیتی و عدد کل سرمایه‌گذاری ~۱۵۰–۱۵۲ میلیون دلار.</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-18T08:17:38.000Z","children":"۲۷ مرداد ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"توافق NSF و NVIDIA برای مدل‌های کاملاً باز"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"بنیاد ملی علوم آمریکا (NSF) با همکاری NVIDIA طرحی را شرح دادند که هدف آن فراهم آوردن نسل بعدی مدل‌های هوش مصنوعی به‌صورت «کاملاً باز» است. این همکاری می‌تواند زمینه‌ساز توسعه آزادتر، شفاف‌تر و قابل‌اعتمادتر در ساختار مدل‌ها و تحقیقات هوش مصنوعی شود."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","nsf",{"children":["$","bdi",null,{"children":["#","NSF"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12784",{"href":"/fa/news/لنوو-ai-cloud-gigafactory-با-انویدیا-اعلام-کرد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-10T08:09:29.000Z","children":"۲۰ دی ۱۴۰۴"}],["$","h3",null,{"children":"لنوو AI Cloud Gigafactory با انویدیا اعلام کرد"}],["$","p",null,{"children":"cloud AI را دموکراتیک می‌کند، ممکن است ۳۰٪ دسترسی enterprise افزایش یابد."}]]}],["$","$L3","legacy-12778",{"href":"/fa/news/انویدیا-پلتفرم-rubin-را-برای-ai-نسل-بعدی-معرف","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-10T08:00:10.000Z","children":"۲۰ دی ۱۴۰۴"}],["$","h3",null,{"children":"انویدیا پلتفرم Rubin را برای AI نسل بعدی معرفی کرد"}],["$","p",null,{"children":"AI enterprise را تحول می‌بخشد، ممکن است ۳۰٪ سرعت training افزایش یابد."}]]}],["$","$L3","legacy-12760",{"href":"/fa/news/انویدیا-rtx-50-series-را-با-ai-boost-رونمایی-کرد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-09T08:18:24.000Z","children":"۱۹ دی ۱۴۰۴"}],["$","h3",null,{"children":"انویدیا RTX 50 series را با AI Boost رونمایی کرد"}],["$","p",null,{"children":"گیمینگ را تحول می‌بخشد، ممکن است ۳۰٪ عملکرد کارت گرافیک افزایش یابد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/فرصت-اقتصادی-بزرگ-سرمایهگذاری-گسترد","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"فرصت اقتصادی بزرگ: سرمایه‌گذاری گسترده در بازارهای نوظهور"}]]}],["$","$L3",null,{"href":"/fa/news/نسخه-جدید-gpt-5-ارتقاء-تیتروار،-بازنگری-در","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"نسخه جدید GPT-5: ارتقاء تیتروار، بازنگری در انتظارهای «ابرهوش»"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"توافق NSF و NVIDIA برای مدل‌های کاملاً باز | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"بنیاد ملی علوم آمریکا (NSF) با همکاری NVIDIA طرحی را شرح دادند که هدف آن فراهم آوردن نسل بعدی مدل‌های هوش مصنوعی به‌صورت «کاملاً باز» است. این همکاری می‌تواند زمینه‌ساز توسعه آزادتر، شفاف‌تر و قابل‌اعتمادتر در ساختار مدل‌ها و تحقیقات هوش مصنوعی شود."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D9%88%D8%A7%D9%81%D9%82-nsf-%D9%88-nvidia-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%DA%A9%D8%A7%D9%85%D9%84%D8%A7%D9%8B-%D8%A8%D8%A7%D8%B2/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D9%88%D8%A7%D9%81%D9%82-nsf-%D9%88-nvidia-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%DA%A9%D8%A7%D9%85%D9%84%D8%A7%D9%8B-%D8%A8%D8%A7%D8%B2/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AA%D9%88%D8%A7%D9%81%D9%82-nsf-%D9%88-nvidia-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%DA%A9%D8%A7%D9%85%D9%84%D8%A7%D9%8B-%D8%A8%D8%A7%D8%B2/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AA%D9%88%D8%A7%D9%81%D9%82-nsf-%D9%88-nvidia-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%DA%A9%D8%A7%D9%85%D9%84%D8%A7%D9%8B-%D8%A8%D8%A7%D8%B2/"}],["$","meta","16",{"property":"og:title","content":"توافق NSF و NVIDIA برای مدل‌های کاملاً باز"}],["$","meta","17",{"property":"og:description","content":"بنیاد ملی علوم آمریکا (NSF) با همکاری NVIDIA طرحی را شرح دادند که هدف آن فراهم آوردن نسل بعدی مدل‌های هوش مصنوعی به‌صورت «کاملاً باز» است. این همکاری می‌تواند زمینه‌ساز توسعه آزادتر، شفاف‌تر و قابل‌اعتمادتر در ساختار مدل‌ها و تحقیقات هوش مصنوعی شود."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%AA%D9%88%D8%A7%D9%81%D9%82-nsf-%D9%88-nvidia-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%DA%A9%D8%A7%D9%85%D9%84%D8%A7%D9%8B-%D8%A8%D8%A7%D8%B2/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"توافق NSF و NVIDIA برای مدل‌های کاملاً باز"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-08-18T08:17:38.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-08-18T08:20:19.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"توافق NSF و NVIDIA برای مدل‌های کاملاً باز"}]
+20:["$","meta","30",{"name":"twitter:description","content":"بنیاد ملی علوم آمریکا (NSF) با همکاری NVIDIA طرحی را شرح دادند که هدف آن فراهم آوردن نسل بعدی مدل‌های هوش مصنوعی به‌صورت «کاملاً باز» است. این همکاری می‌تواند زمینه‌ساز توسعه آزادتر، شفاف‌تر و قابل‌اعتمادتر در ساختار مدل‌ها و تحقیقات هوش مصنوعی شود."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"توافق NSF و NVIDIA برای مدل‌های کاملاً باز"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

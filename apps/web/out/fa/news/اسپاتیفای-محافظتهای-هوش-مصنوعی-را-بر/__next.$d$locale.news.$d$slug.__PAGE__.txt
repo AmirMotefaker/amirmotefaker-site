@@ -1,0 +1,247 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T827,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/اسپاتیفای-محافظتهای-هوش-مصنوعی-را-بر#article","headline":"اسپاتیفای محافظت‌های هوش مصنوعی را برای هنرمندان، ترانه‌سرایان و تهیه‌کنندگان تقویت می‌کند","description":"سه اقدام جدید رو برای مقابله با &#8220;بدترین جنبه‌های AI generative&#8221; اعلام کرد: قوانین سختگیرانه‌تر impersonation، فیلتر جدید spam و افشای استاندارد AI در credits موسیقی. این‌ها پاسخی به افزایش محتوای &#8220;slop&#8221; (محتوای بی‌کیفیت AI-تولیدشده) و deepfakes صوتی هستن که royalty pool (۱۰ میلیارد دلاری در ۲۰۲۴","inLanguage":"fa-IR","datePublished":"2025-09-29T09:25:23.000Z","dateModified":"2025-09-30T18:57:02.000Z","articleSection":"تولید محتوا","keywords":"AI, Amazon Music, Apple Music, Spotify, Tidal, YouTube Music, هوش مصنوعی","wordCount":1800,"timeRequired":"PT9M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/اسپاتیفای-محافظتهای-هوش-مصنوعی-را-بر"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/اسپاتیفای-محافظتهای-هوش-مصنوعی-را-بر#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تولید محتوا","item":"https://amirmotefaker.ir/fa/news/اسپاتیفای-محافظتهای-هوش-مصنوعی-را-بر"}]}]}4:T49b1,<h4>۱. معرفی و هدف اصلی</h4>
+
+<p><a href="https://newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/" target="_blank">Spotify</a> سه اقدام جدید رو برای مقابله با &#8220;بدترین جنبه‌های AI generative&#8221; اعلام کرد: <a href="https://www.theverge.com/news/785136/spotify-ai-slop-impersonation-disclosure" target="_blank"><strong>قوانین سختگیرانه‌تر impersonation</strong>، <strong>فیلتر جدید spam</strong> و <strong>افشای استاندارد AI در credits موسیقی</strong></a>. این‌ها پاسخی به افزایش محتوای &#8220;slop&#8221; (محتوای بی‌کیفیت AI-تولیدشده) و deepfakes صوتی هستن که royalty pool (۱۰ میلیارد دلاری در ۲۰۲۴) رو تهدید می‌کنن.</p>
+
+<ul>
+<li><strong>هدف</strong>: حفاظت از هویت هنرمندان، جلوگیری از dilution royaltyها و افزایش شفافیت برای شنوندگان، بدون سرکوب AI مسئولانه. Charlie Hellman (سرپرست محصول موسیقی Spotify) می‌گه: &#8220;می‌خوایم هنرمندان رو از spam و deception محافظت کنیم، اما اجازه بدیم از AI استفاده کنن اگر بخوان.&#8221; The Verge این رو &#8220;قدم‌های بالاخره&#8221; برای حل مشکل AI slop می‌دونه.</li>
+
+<li><strong>زمینه</strong>: Spotify در ۱۲ ماه گذشته ۷۵ میلیون track spammy حذف کرده، و این اقدامات بخشی از سرمایه‌گذاری ۱۰ ساله در مبارزه با spam هستن.</li>
+
+<li><strong>تفاوت با قبل</strong>: قبلاً سیاست‌های کلی علیه deception وجود داشت، اما حالا خاص AI (مثل voice clones) شده.</li>
+</ul>
+
+<p>از منبع Spotify: آینده موسیقی &#8220;با کنترل هنرمندان&#8221; نوشته می‌شه، نه content farms.</p>
+
+<h4>۲. ویژگی‌های کلیدی</h4>
+
+<p>سه اقدام اصلی رو در جدول خلاصه کردم:</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>اقدام</th>
+<th>توضیح</th>
+<th>زمان‌بندی و جزئیات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>قوانین impersonation</strong></td>
+<td>ممنوعیت voice clones و deepfakes بدون مجوز؛ سرمایه‌گذاری در جلوگیری از mismatch پروفایل‌ها (تحویل fraudulent به پروفایل هنرمند).</td>
+<td>فوری؛ تست با distributors برای پیش‌گیری، و گزارش pre-release.</td>
+</tr>
+<tr>
+<td><strong>فیلتر spam موسیقی</strong></td>
+<td>سیستم شناسایی uploaders و tracks با تاکتیک‌های مثل mass uploads، duplicates، tracks کوتاه مصنوعی (&gt;۳۰ ثانیه برای royalty).</td>
+<td>rollout محافظه‌کارانه از پاییز ۲۰۲۵؛ tagging و عدم recommendation.</td>
+</tr>
+<tr>
+<td><strong>افشای AI در credits</strong></td>
+<td>استاندارد جدید DDEX برای نشان دادن نقش AI (vocals، instruments، mixing)؛ نمایش در اپ Spotify.</td>
+<td>توسعه با ۱۵ شریک (مثل DistroKid، Believe)؛ بدون timeline دقیق، اما نیاز به بروزرسانی فرآیند labels.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>این‌ها AI رو &#8220;طیف&#8221; می‌بینن (نه باینری &#8220;AI یا نه&#8221;) و تمرکز روی transparency بدون down-ranking tracks.</p>
+
+<h4>۳. مثال‌های عملی و استفاده real-world</h4>
+
+<ul>
+<li><strong>از Spotify</strong>: مثالی از voice clone بدون مجوز (مثل deepfake صدای یک هنرمند محبوب) که حالا سریع‌تر حذف می‌شه. یا tracks کوتاه AI برای &#8220;rack up streams&#8221; که فیلتر می‌شن.</li>
+
+<li><strong>از The Verge</strong>: Sam Duboff (سرپرست بازاریابی و سیاست) مثال می‌زنه از AI در mixing/mastering، که disclosures نشون می‌ده بدون مجازات. همچنین، رد شایعات playlisting AI برای صرفه‌جویی royalty: &#8220;۱۰۰% موسیقی third-party licensed هست و royalty پرداخت می‌شه.&#8221;</li>
+
+<li><strong>real-world</strong>: در ۱۲ ماه، ۷۵ میلیون track (بیشتر AI-generated spam) حذف شده. یک distributor مثل DistroKid می‌تونه حالا mismatch رو پیش از release گزارش کنه.</li>
+</ul>
+
+<p>این اقدامات به هنرمندان اجازه می‌دن AI رو &#8220;در کنترل خودشون&#8221; استفاده کنن، مثل licensing voice برای پروژه‌ها.</p>
+
+<h4>۴. محدودیت‌ها و چالش‌ها</h4>
+
+<ul>
+<li><strong>rollout تدریجی</strong>: فیلتر spam &#8220;محافظه‌کارانه&#8221; rollout می‌شه تا uploaders اشتباه penalize نشن، و disclosures نیاز به همکاری گسترده صنعت داره (۱۵ شریک اولیه، اما labels باید فرآیند رو بروز کنن).</li>
+
+<li><strong>عدم timeline دقیق</strong>: The Verge اشاره می‌کنه که استاندارد DDEX هنوز منتشر نشده، و ممکنه ماه‌ها طول بکشه.</li>
+
+<li><strong>چالش‌های فنی/اخلاقی</strong>: AI slop هنوز ممکنه از فیلترها رد بشه، و Spotify &#8220;موسیقی ایجاد نمی‌کنه&#8221; اما نمی‌تونه همه third-party uploads رو کنترل کنه. Duboff شایعات conspiracy رو رد می‌کنه، اما playlisting AI هنوز شفاف نیست.</li>
+
+<li><strong>حریم خصوصی</strong>: disclosures ممکنه هنرمندان رو وادار به آشکارسازی کنه، هرچند Spotify می‌گه &#8220;اختیاری و nuanced&#8221;.</li>
+</ul>
+
+<h4>۵. استراتژی Spotify و زمینه بزرگ‌تر</h4>
+
+<ul>
+<li><strong>تغییر پارادایم</strong>: Spotify AI رو &#8220;ابزار&#8221; می‌بینه (مثل Auto-Tune)، نه تهدید. این اقدامات بخشی از &#8220;trustworthy ecosystem&#8221; هستن، با تمرکز روی royalty protection (از ۱ میلیارد در ۲۰۱۴ به ۱۰ میلیارد در ۲۰۲۴). Music Business Worldwide این رو &#8220;قدم‌های مهم&#8221; برای مقابله با bad actors می‌دونه.</li>
+
+<li><strong>رقابت و همکاری</strong>: با DDEX و distributors (Amuse، CD Baby، EMPIRE) کار می‌کنه تا استاندارد جهانی بشه. The Verge می‌گه این پاسخی به ابزارهایی مثل Suno/Udio هست که slop تولید می‌کنن.</li>
+
+<li><strong>سرمایه‌گذاری</strong>: بیش از ۱۰ سال مبارزه با spam، و حالا تمرکز روی AI-specific signals.</li>
+</ul>
+
+<h4>۶. واکنش‌های عمومی (تا ۲۹ سپتامبر ۲۰۲۵)</h4>
+
+<p>واکنش‌ها عمدتاً مثبت هستن، با تمرکز روی حفاظت هنرمندان، اما برخی انتقادها به کندی یا ناکافی بودن وجود داره. از جستجوهای وب و X:</p>
+
+<ul>
+<li><strong>مثبت</strong>: Variety و Music Week این رو &#8220;safeguards قوی&#8221; می‌دونن، با ستایش از حذف ۷۵ میلیون track. در X، پست @the_mdfazal (۲۷ سپتامبر) می‌گه &#8220;AI creativity = good, AI exploitation = blocked&#8221; و ۶ لایک گرفته. @kbgmedia (۲۶ سپتامبر) با ۳۶ لایک، protections رو برای Kpop boygroups برجسته کرده. RouteNote و Symphonic Blog از transparency حمایت کردن.</li>
+
+<li><strong>منفی/انتقادی</strong>: @AodanTV (۲۶ سپتامبر، ۱ لایک) به عنوان کاربر paying، از عدم شناسایی AI artists در اپ انتقاد می‌کنه: &#8220;نمی‌خوام Google کنم تا بدونم AI هست یا نه.&#8221; @ChrisinNac (۲۶ سپتامبر) نگران تأثیر slop روی نسل جوانه. Music Ally و Consequence به &#8220;crackdown&#8221; اشاره می‌کنن، اما می‌گن هنوز playlisting AI شفاف نیست.</li>
+
+<li><strong>عمومی</strong>: بیش از ۱۰ مقاله خبری (مثل PYMNTS: &#8220;war on AI slop&#8221;) و ۱۰ پست X در ۴ روز، بیشتر حمایتی. Instagram SpotifyforArtists (۲۵ سپتامبر) ۷۲۱۸ لایک گرفته. هیچ بحث بزرگی در مورد boycott یا backlash نیست.</li>
+</ul>
+
+<h4>۷. تأثیرات آینده و نظر من</h4>
+
+<p>این اقدامات می‌تونن Spotify رو به پلتفرمی &#8220;trustworthy&#8221; تبدیل کنن، با افزایش اعتماد شنوندگان و حفاظت royalty pool. تصور کنید: credits AI استاندارد در همه سرویس‌ها، که deepfakes رو کم می‌کنه و AI مسئولانه رو تشویق. اما موفقیت به rollout سریع و همکاری بستگی داره – اگر نشه، slop همچنان مشکل‌ساز می‌مونه. در کل، قدم مثبتیه که AI رو &#8220;کنترل‌شده&#8221; نگه می‌داره، نه سرکوب. با تکامل tech، Spotify وعده &#8220;به‌روزرسانی‌های مکرر&#8221; داده.</p>
+
+<h3>مقایسه اقدامات Spotify در برابر AI با پلتفرم‌های دیگر (مثل Apple Music)</h3>
+
+<p>سلام! بر اساس اطلاعات به‌روز (تا ۲۹ سپتامبر ۲۰۲۵)، اقدامات Spotify (حفاظت از impersonation، فیلتر spam و disclosures AI) رو با پلتفرم‌های اصلی مثل Apple Music، Amazon Music، YouTube Music و Tidal مقایسه می‌کنم. Spotify پیشروتره در transparency و spam filtering، اما دیگران هم دارن واکنش نشون می‌دن – هرچند کمتر ساخت‌یافته. مقایسه رو در جدول خلاصه کردم، بعد جزئیات رو توضیح می‌دم. منابع از جستجوهای وب هستن.</p>
+
+<h4>جدول مقایسه کلیدی</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>پلتفرم</th>
+<th>سیاست impersonation (deepfakes/voice clones)</th>
+<th>فیلتر spam/AI slop</th>
+<th>Disclosures AI در credits/metadata</th>
+<th>rollout 2025 و نکات کلیدی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Spotify</strong></td>
+<td>سختگیرانه: ممنوع بدون مجوز؛ سرمایه‌گذاری در mismatch prevention.</td>
+<td>بله: فیلتر جدید برای mass uploads/duplicates؛ ۷۵M track حذف‌شده.</td>
+<td>بله: استاندارد DDEX برای نقش AI (vocals/mixing)؛ نمایش در اپ.</td>
+<td>پیشرو؛ تمرکز روی royalty protection بدون down-ranking.</td>
+</tr>
+<tr>
+<td><strong>Apple Music</strong></td>
+<td>متوسط: guidelines کلی metadata/artwork؛ شکایت‌های کاربران از AI albums که صفحات artist رو می‌گیره.</td>
+<td>ضعیف: هیچ فیلتر اختصاصی؛ saturation AI محتوا نگرانی اصلی.</td>
+<td>خیر: هیچ استاندارد خاص؛ فقط guidelines کیفیت کلی.</td>
+<td>بروزرسانی ۲۰۲۵ روی personalization AI، اما بدون protections خاص؛ اعتراض هنرمندان به AI-generated bands.</td>
+</tr>
+<tr>
+<td><strong>Amazon Music</strong></td>
+<td>ضعیف: تمرکز روی scams کلی (نه موسیقی)؛ community guidelines علیه spam.</td>
+<td>متوسط: هیچ فیلتر AI-specific؛ اما اقدامات علیه fraudulent uploads.</td>
+<td>خیر: هیچ disclosure؛ فقط rules کلی content.</td>
+<td>۲۰۲۵: تمرکز روی AI Alexa، اما برای موسیقی، protections محدود؛ scam warnings بیشتر برای کاربران.</td>
+</tr>
+<tr>
+<td><strong>YouTube Music</strong></td>
+<td>متوسط: سیاست ۲۰۲۵ علیه unauthorized AI content؛ monetization فقط برای original.</td>
+<td>بله: rules علیه AI garbage؛ moderation برای spam tracks.</td>
+<td>بله: labels برای AI-generated؛ protections در policies ۲۰۲۵.</td>
+<td>بروزرسانی ژوئیه ۲۰۲۵: AI hosts تست می‌شه، اما creators باید AI رو disclose کنن؛ شکایت از AI trash در playlists.</td>
+</tr>
+<tr>
+<td><strong>Tidal</strong></td>
+<td>متوسط: guidelines علیه illegal content/inflating plays؛ AI artwork non-copyrightable.</td>
+<td>متوسط: Content Integrity علیه misuse؛ اما no formal AI policy.</td>
+<td>خیر: هیچ استاندارد؛ تمرکز روی artist payouts (بالاتر از Spotify).</td>
+<td>۲۰۲۵: artist-first stance، اما Reddit شکایت از AI bots؛ updates terms بدون توضیح.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p><strong>توضیحات بیشتر</strong>:</p>
+
+<ul>
+<li><strong>Apple Music vs. Spotify</strong>: Apple بیشتر روی کیفیت صوتی (Spatial Audio) و personalization AI تمرکز داره، اما protections ضعیفه – مثلاً کاربران در Apple Community از AI albums که صفحات real artists رو &#8220;می‌گیره&#8221; شکایت کردن. Spotify disclosures رو پیش می‌بره، در حالی که Apple guidelines کلی metadata داره بدون AI-specific.</li>
+
+<li><strong>Amazon Music</strong>: کمتر موسیقی‌محور؛ اقداماتش بیشتر ضد-scam (مثل impersonation در Prime)، نه AI slop در tracks. Spotify فیلتر spam رو جلوتر برده.</li>
+
+<li><strong>YouTube Music</strong>: نزدیک‌ترین به Spotify؛ سیاست ۲۰۲۵ monetization رو به original content محدود می‌کنه و AI رو label می‌کنه. اما شکایت‌ها از &#8220;AI garbage&#8221; در playlists زیاده، و AI hosts (که tunes رو interrupt می‌کنن) جدیده.</li>
+
+<li><strong>Tidal</strong>: artist-friendly (payouts بالاتر: ۰.۰۱۳$/stream vs. Spotify ۰.۰۰۴$)، اما بدون policy رسمی synthetic music؛ Reddit کاربران از AI bots که streams رو می‌دزدن عصبانی‌ان. Spotify در transparency جلوتره.</li>
+
+<li><strong>نتیجه کلی</strong>: Spotify &#8220;جامع‌تر&#8221; عمل می‌کنه، به خصوص در disclosures با DDEX (۱۵ شریک). دیگران (مثل YouTube) دارن catch up می‌کنن، اما Apple/Amazon عقب‌ترن. این می‌تونه Spotify رو به عنوان &#8220;trustworthy&#8221; برجسته کنه، اما رقابت روی royalty و AI features ادامه داره.</li>
+</ul>
+
+<h3>پیش‌بینی تأثیر اقدامات Spotify روی هنرمندان ایرانی</h3>
+
+<p>هنرمندان ایرانی (مثل Sevdaliza یا Googoosh) در Spotify فعالن، اما چالش‌هایی مثل تحریم‌ها (دسترسی محدود بدون VPN) و بازار کوچک (کمتر از ۱% streams جهانی) دارن. اقدامات Spotify می‌تونه مثبت باشه، اما تأثیرش متوسط پیش‌بینی می‌شه. بر اساس جستجوها (تا ۲۹ سپتامبر ۲۰۲۵):</p>
+
+<ul>
+<li><strong>فرصت‌ها (مثبت)</strong>:</li>
+
+<li><strong>حفاظت royalty</strong>: فیلتر spam می‌تونه AI slop (که royalty pool رو dilute می‌کنه) رو کم کنه، و disclosures شفافیت می‌ده – مفید برای هنرمندان ایرانی که streams کمتری دارن (مثلاً Sevdaliza با AI voice cloning در Myvox، که Spotify حالا مجوز می‌خواد). پیش‌بینی: افزایش ۱۰-۲۰% royalty برای independents ایرانی در ۲۰۲۶، اگر DDEX جهانی بشه.</li>
+
+<li><strong>AI خلاقانه</strong>: Spotify AI رو &#8220;ابزار&#8221; می‌بینه (مثل Auto-Tune)، پس هنرمندان ایرانی می‌تونن از AI برای mixing/vocals استفاده کنن بدون ترس down-ranking. مثلاً، در ۲۰۲۵، AI democratize creation رو برای بازارهای نوظهور مثل ایران پیش‌بینی کردن.</li>
+
+<li><strong>رشد بازار</strong>: Spotify در ایران غیررسمی در دسترسه، اما boycotts (مثل Massive Attack علیه Spotify به خاطر AI warfare در ۲۰۲۵) نشون می‌ده artists می‌تونن از protections برای advocacy استفاده کنن.</li>
+
+<li><strong>چالش‌ها (منفی)</strong>:</li>
+
+<li><strong>تحریم‌ها و دسترسی</strong>: پرداخت royalties به ایران سخته (تحریم‌های US)، و AI deepfakes ممکنه هویت هنرمندان ایرانی رو تهدید کنه (مثل clone صدای سنتی). پیش‌بینی: ۳۰% هنرمندان ایرانی همچنان از VPN استفاده کنن، و disclosures ممکنه bias علیه non-English content ایجاد کنه.</li>
+
+<li><strong>saturation AI</strong>: بدون protections، AI-generated &#8220;Iranian-style&#8221; tracks (مثل pop AI با lyrics فارسی) می‌تونست streams رو بدزده؛ حالا فیلتر کمک می‌کنه، اما اگر rollout کند باشه، تأثیر کمه. Forbes پیش‌بینی saturation ۲۰۲۵ رو برای independents مثل ایرانی‌ها &#8220;end of artistry&#8221; می‌دونه.</li>
+
+<li><strong>واکنش محلی</strong>: هیچ پست X اخیر (۲۰۲۵) در مورد &#8220;Iranian artists AI Spotify&#8221; نیست – قدیمی‌ترین به Sevdaliza در ۲۰۲۳ برمی‌گرده. اما Instagram posts کلی نشون می‌دن artists نگران &#8220;slop&#8221; هستن، و در ایران، AI بیشتر فرصت (برای export موسیقی) تا تهدید دیده می‌شه.</li>
+
+<li><strong>پیش‌بینی کلی (۲۰۲۵-۲۰۲۶)</strong>: تأثیر مثبت متوسط (۶۰% مفید)؛ protections Spotify royalty رو حفظ می‌کنه و AI رو برای creation باز می‌کنه، اما تحریم‌ها و عدم تمرکز محلی (هیچ mention ایران در announcements) چالش‌سازن. هنرمندان ایرانی مثل Sevdaliza می‌تونن از licensing voice سود ببرن، اما independents کوچک ممکنه از saturation رنج ببرن. اگر Spotify به بازارهای MENA گسترش بده، تأثیر بزرگ‌تر می‌شه.<br><br>
+<p><a href="https://primesys.ir/" target="_blank"><strong>پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</strong></a></p>
+</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تولید محتوا"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-29T09:25:23.000Z","children":"۷ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۹"," ","دقیقه مطالعه"]}],[["$","span","تولید-محتوا",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تولید محتوا"}],["$","span","صوت",{"className":"NewsExperience-module__WTt2zq__catChip","children":"صوت"}],["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}]]]}],["$","h1",null,{"children":"اسپاتیفای محافظت‌های هوش مصنوعی را برای هنرمندان، ترانه‌سرایان و تهیه‌کنندگان تقویت می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"سه اقدام جدید رو برای مقابله با &#8220;بدترین جنبه‌های AI generative&#8221; اعلام کرد: قوانین سختگیرانه‌تر impersonation، فیلتر جدید spam و افشای استاندارد AI در credits موسیقی. این‌ها پاسخی به افزایش محتوای &#8220;slop&#8221; (محتوای بی‌کیفیت AI-تولیدشده) و deepfakes صوتی هستن که royalty pool (۱۰ میلیارد دلاری در ۲۰۲۴"}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+30:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+31:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","amazon-music",{"children":["$","bdi",null,{"children":["#","Amazon Music"]}]}],["$","span","apple-music",{"children":["$","bdi",null,{"children":["#","Apple Music"]}]}],["$","span","spotify",{"children":["$","bdi",null,{"children":["#","Spotify"]}]}],["$","span","tidal",{"children":["$","bdi",null,{"children":["#","Tidal"]}]}],["$","span","youtube-music",{"children":["$","bdi",null,{"children":["#","YouTube Music"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-11005",{"href":"/fa/news/adobe-در-کنفرانس-adobe-max-2025،-ابزارهای-هوش-مصنوعی-جد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-23T09:33:42.000Z","children":"۲ آذر ۱۴۰۴"}],["$","h3",null,{"children":"Adobe در کنفرانس Adobe MAX 2025، ابزارهای هوش مصنوعی جدید معرفی کرد"}],["$","p",null,{"children":"ابزارهای جدید: Firefly Custom Models، ادیت‌های هوشمند در Photoshop، Express و ادغام با محیط تولید ویدیو."}]]}],["$","$L3","legacy-10965",{"href":"/fa/news/معرفی-nano-banana-pro-برای-تولید-ویرایش-تصاویر-حرف","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-22T09:46:22.000Z","children":"۱ آذر ۱۴۰۴"}],["$","h3",null,{"children":"معرفی Nano Banana Pro برای تولید/ویرایش تصاویر حرفه‌ای"}],["$","p",null,{"children":"این مدل امکان تولید تصاویر با جزئیات بیشتر، کنترل عکس مثل زاویه دوربین، نورپردازی، نسبت تصویر و غیره را می‌دهد."}]]}],["$","$L3","legacy-8335",{"href":"/fa/news/توسعهدهندگان-سابق-گوگل،-دستیار-صوتی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-25T08:19:07.000Z","children":"۳ مهر ۱۴۰۴"}],["$","h3",null,{"children":"توسعه‌دهندگان سابق گوگل، دستیار صوتی هوش مصنوعی راه‌اندازی کردند"}],["$","p",null,{"children":"راه‌اندازی اپلیکیشن Huxe توسط سه توسعه‌دهنده سابق گوگل که قبلاً روی پروژه NotebookLM کار می‌کردند. این خبر بخشی از روند رو به رشد استفاده از هوش مصنوعی در حوزه صوتی و شخصی‌سازی محتوا است."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/openai-اندازهگیری-عملکرد-مدلهای-ما-در-وظ","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"OpenAI: اندازه‌گیری عملکرد مدل‌های ما در وظایف دنیای واقعی"}]]}],["$","$L3",null,{"href":"/fa/news/meta-فید-ویدیویی-هوش-مصنوعی-را-معرفی-میکن","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"META فید ویدیویی هوش مصنوعی را معرفی می‌کند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"اسپاتیفای محافظت‌های هوش مصنوعی را برای هنرمندان، ترانه‌سرایان و تهیه‌کنندگان تقویت می‌کند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"سه اقدام جدید رو برای مقابله با &#8220;بدترین جنبه‌های AI generative&#8221; اعلام کرد: قوانین سختگیرانه‌تر impersonation، فیلتر جدید spam و افشای استاندارد AI در credits موسیقی. این‌ها پاسخی به افزایش محتوای &#8220;slop&#8221; (محتوای بی‌کیفیت AI-تولیدشده) و deepfakes صوتی هستن که royalty pool (۱۰ میلیارد دلاری در ۲۰۲۴"}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%B3%D9%BE%D8%A7%D8%AA%DB%8C%D9%81%D8%A7%DB%8C-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%AA%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B1%D8%A7-%D8%A8%D8%B1/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%B3%D9%BE%D8%A7%D8%AA%DB%8C%D9%81%D8%A7%DB%8C-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%AA%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B1%D8%A7-%D8%A8%D8%B1/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%B3%D9%BE%D8%A7%D8%AA%DB%8C%D9%81%D8%A7%DB%8C-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%AA%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B1%D8%A7-%D8%A8%D8%B1/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%B3%D9%BE%D8%A7%D8%AA%DB%8C%D9%81%D8%A7%DB%8C-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%AA%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B1%D8%A7-%D8%A8%D8%B1/"}],["$","meta","16",{"property":"og:title","content":"اسپاتیفای محافظت‌های هوش مصنوعی را برای هنرمندان، ترانه‌سرایان و تهیه‌کنندگان تقویت می‌کند"}],["$","meta","17",{"property":"og:description","content":"سه اقدام جدید رو برای مقابله با &#8220;بدترین جنبه‌های AI generative&#8221; اعلام کرد: قوانین سختگیرانه‌تر impersonation، فیلتر جدید spam و افشای استاندارد AI در credits موسیقی. این‌ها پاسخی به افزایش محتوای &#8220;slop&#8221; (محتوای بی‌کیفیت AI-تولیدشده) و deepfakes صوتی هستن که royalty pool (۱۰ میلیارد دلاری در ۲۰۲۴"}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%B3%D9%BE%D8%A7%D8%AA%DB%8C%D9%81%D8%A7%DB%8C-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%AA%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B1%D8%A7-%D8%A8%D8%B1/"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}]}],"$L2f"]}]
+f:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+15:true
+32:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}]
+1c:["$","meta","20",{"property":"og:locale","content":"fa_IR"}]
+1d:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1e:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1f:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+20:["$","meta","24",{"property":"og:image:alt","content":"اسپاتیفای محافظت‌های هوش مصنوعی را برای هنرمندان، ترانه‌سرایان و تهیه‌کنندگان تقویت می‌کند"}]
+21:["$","meta","25",{"property":"og:type","content":"article"}]
+22:["$","meta","26",{"property":"article:published_time","content":"2025-09-29T09:25:23.000Z"}]
+23:["$","meta","27",{"property":"article:modified_time","content":"2025-09-30T18:57:02.000Z"}]
+24:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+25:["$","meta","29",{"name":"twitter:title","content":"اسپاتیفای محافظت‌های هوش مصنوعی را برای هنرمندان، ترانه‌سرایان و تهیه‌کنندگان تقویت می‌کند"}]
+26:["$","meta","30",{"name":"twitter:description","content":"سه اقدام جدید رو برای مقابله با &#8220;بدترین جنبه‌های AI generative&#8221; اعلام کرد: قوانین سختگیرانه‌تر impersonation، فیلتر جدید spam و افشای استاندارد AI در credits موسیقی. این‌ها پاسخی به افزایش محتوای &#8220;slop&#8221; (محتوای بی‌کیفیت AI-تولیدشده) و deepfakes صوتی هستن که royalty pool (۱۰ میلیارد دلاری در ۲۰۲۴"}]
+27:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+28:["$","meta","32",{"name":"twitter:image:alt","content":"اسپاتیفای محافظت‌های هوش مصنوعی را برای هنرمندان، ترانه‌سرایان و تهیه‌کنندگان تقویت می‌کند"}]
+29:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+2a:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2b:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2c:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2d:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2e:["$","$L32","38",{}]
+2f:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

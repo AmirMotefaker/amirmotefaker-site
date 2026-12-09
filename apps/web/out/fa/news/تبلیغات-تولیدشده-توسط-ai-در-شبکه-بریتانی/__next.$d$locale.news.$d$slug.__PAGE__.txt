@@ -1,0 +1,419 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6c2,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/تبلیغات-تولیدشده-توسط-ai-در-شبکه-بریتانی#article","headline":"تبلیغات تولیدشده توسط AI در شبکه بریتانیایی Channel 4","description":"شبکه بریتانیایی Channel 4 اعلام کرده قصد دارد تا پایان سال، آگهی‌های مولد AI در سرویس‌های پخش را در پلتفرم streaming خود اجرا کند.","inLanguage":"fa-IR","datePublished":"2025-07-06T12:06:51.000Z","dateModified":"2025-07-06T12:31:32.000Z","articleSection":"تبلیغات","keywords":"Advertisement, AI, Channel 4, Generative AI, تبلیغات, هوش مصنوعی","wordCount":1400,"timeRequired":"PT7M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/تبلیغات-تولیدشده-توسط-ai-در-شبکه-بریتانی"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/تبلیغات-تولیدشده-توسط-ai-در-شبکه-بریتانی#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تبلیغات","item":"https://amirmotefaker.ir/fa/news/تبلیغات-تولیدشده-توسط-ai-در-شبکه-بریتانی"}]}]}4:T4397,<p>شبکه بریتانیایی <a href="https://www.thetimes.com/business-money/technology/article/channel-4-to-offer-ai-generated-ads-on-its-streaming-service-d86c2t2l8?region=global" target="_blank"><strong>Channel 4</strong></a> اعلام کرده قصد دارد تا پایان سال، <strong>تبلیغات تولیدشده توسط AI</strong> را در پلتفرم streaming خود اجرا کند.</p>
+<p>هدف: ساده‌سازی فرآیند تولید تبلیغات برای کسب‌وکارهای کوچک و متوسط و کاهش هزینه‌ها. همکاری با پلتفرم‌هایی مانند Streamr.ai و Telana همراه شده تا تبلیغات ترکیبی AI و دخالت انسانی با تایید کیفیت و مقررات UK ارائه شود.</p>
+
+<h3>🧩 تحلیل:</h3>
+
+<ul>
+<li><strong>دموکراتیزه شدن تبلیغات و خلاقیت</strong>: برندهای کوچک اکنون امکان دستیابی به تبلیغات حرفه‌ای را دارند.</li>
+
+<li><strong>رقابت مستقیم با پلتفرم‌های غول فناوری</strong>: Channel 4 به دنبال ورود جدی به بازار ۴۰ میلیارد پوندی تبلیغات UK است.</li>
+
+<li><strong>ایمنی و کیفیت تضمین‌شده</strong>: همکاری با Clearcast باعث رعایت استانداردها و جلوگیری از نقض قوانین تبلیغاتی می‌شود.</li>
+</ul>
+
+<h3>جزئیات اصلی خبر:</h3>
+
+<ul>
+<li><strong>Channel 4</strong>، شبکه عمومی تلویزیون در بریتانیا، اعلام کرد از پاییز ۲۰۲۵، به برندها و کسب‌وکارها اجازه می‌دهد تا <strong>تبلیغات تولیدشده با هوش مصنوعی</strong> را در پلتفرم پخش خود (Streaming Service) نمایش دهند.</li>
+
+<li>این تبلیغات می‌توانند شامل متن، صدا، تصویر، و ویدئوهایی باشند که <strong>توسط مدل‌های Generative AI</strong> ساخته شده‌اند.</li>
+
+<li>برای تضمین کیفیت و اخلاق تبلیغاتی، این آگهی‌ها <strong>باید توسط Clearcast</strong> (سازمان تنظیم محتوای تبلیغات در بریتانیا) تأیید شوند.</li>
+
+<li>هدف اصلی این حرکت، <strong>کاهش هزینه‌های تولید آگهی</strong> برای کسب‌وکارهای کوچک و متوسط (SMEs) و <strong>افزایش سرعت خلق کمپین‌های تبلیغاتی</strong> است.</li>
+</ul>
+<hr>
+<h3>فناوری به‌کاررفته:</h3>
+
+<ul>
+<li>پلتفرم‌هایی مانند <strong>Streamr.ai</strong>، <strong>RunwayML</strong> و <strong>Telana</strong> در حال همکاری با Channel 4 هستند.</li>
+
+<li>از مدل‌هایی مانند <strong>Sora (تولید ویدئو توسط OpenAI)</strong>، <strong>DALL·E 3</strong> و <strong>Synthesia</strong> برای تولید تصویر و ویدئو استفاده می‌شود.</li>
+
+<li>برخی برندها از <strong>text-to-video</strong> و <strong>voice cloning AI</strong> برای ساخت تبلیغاتی در مدت کمتر از ۴۸ ساعت استفاده کرده‌اند.</li>
+</ul>
+
+<h3>مزایای کلیدی این تحول</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>مزیت</th>
+<th>توضیح</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>💰 <strong>کاهش هزینه تولید تبلیغات</strong></td>
+<td>ساخت یک ویدئوی تبلیغاتی معمولی ۱۰ تا ۵۰ هزار پوند هزینه دارد؛ در حالی که نسخه AI ممکن است زیر ۳ هزار پوند تمام شود.</td>
+</tr>
+<tr>
+<td>⚡ <strong>افزایش سرعت کمپین‌ها</strong></td>
+<td>تولید کمپین‌های ویدئویی در عرض ۲۴ تا ۷۲ ساعت ممکن شده است.</td>
+</tr>
+<tr>
+<td>🎨 <strong>دموکراتیزه شدن خلاقیت</strong></td>
+<td>برندهای کوچک نیز می‌توانند تبلیغات ویدئویی با کیفیت تولید کنند.</td>
+</tr>
+<tr>
+<td>🧠 <strong>شخصی‌سازی پیشرفته</strong></td>
+<td>با کمک AI، تبلیغات متناسب با مخاطب هدف (جغرافیا، علاقه‌مندی، رفتار) قابل تولید هستند.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>چالش‌ها و انتقادات</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>چالش</th>
+<th>توضیح</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>⚖️ <strong>مسائل قانونی و اخلاقی</strong></td>
+<td>نگرانی درباره deepfake، جعل صدا، و سوگیری محتوایی توسط مدل‌ها وجود دارد.</td>
+</tr>
+<tr>
+<td>🤔 <strong>اعتماد مخاطب</strong></td>
+<td>آگهی‌هایی که توسط AI تولید شده‌اند ممکن است برای برخی کاربران &#8220;غیرواقعی&#8221; یا بی‌احساس تلقی شوند.</td>
+</tr>
+<tr>
+<td>🛡 <strong>نظارت محتوایی سخت‌تر</strong></td>
+<td>تشخیص تبلیغات آسیب‌زننده، گمراه‌کننده یا غیراخلاقی سخت‌تر خواهد شد.</td>
+</tr>
+<tr>
+<td>👥 <strong>تأثیر بر اشتغال انسان‌ها</strong></td>
+<td>کاهش نیاز به تدوین‌گر، فیلم‌بردار، صداگذار و بازیگر انسانی در تبلیغات.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>تحلیل بازار و آینده‌نگری</h3>
+
+<ul>
+<li>طبق پیش‌بینی Forrester و Gartner، <strong>تا پایان ۲۰۲۶ حدود ۳۵٪ تبلیغات دیجیتال در اروپا با کمک AI تولید خواهد شد.</strong></li>
+
+<li>پلتفرم‌های دیگر مانند Netflix و Amazon Prime Video نیز در حال بررسی فناوری مشابه برای تبلیغات شخصی‌سازی‌شده هستند.</li>
+
+<li>رقبا مانند <strong>Sky و ITV</strong> نیز تحت فشار هستند تا خدمات مشابه ارائه دهند یا دچار افت بازار شوند.</li>
+</ul>
+<hr>
+<h3>نتیجه‌گیری استراتژیک</h3>
+
+<ul>
+<li>ورود Channel 4 به این عرصه، نشان‌دهنده <strong>شروع موج جدی AI در صنعت تبلیغات تصویری</strong> است.</li>
+
+<li>برندهایی که زودتر وارد این حوزه شوند، از <strong>مزیت سرعت، هزینه، خلاقیت و داده‌محور بودن</strong> بهره‌مند خواهند شد.</li>
+
+<li>در عین حال، <strong>پایش قانونی، اخلاقی و اعتماد مخاطب</strong> باید همواره به‌روز، شفاف و حرفه‌ای باشد.</li>
+</ul>
+
+<h3>چک‌لیست «چگونه با Generative AI تبلیغات بسازیم؟»</h3>
+<p><strong>ویژه کسب‌وکارهای ایرانی</strong><br><em>برای ساخت ویدئو تبلیغاتی، بنر، و آگهی صوتی با استفاده از هوش مصنوعی مولد</em></p>
+<h3>۱. <strong>تعیین هدف کمپین تبلیغاتی</strong></h3>
+
+<ul>
+<li>مشخص‌کردن هدف: آگاهی برند / فروش مستقیم / معرفی محصول جدید</li>
+
+<li>تعیین مخاطب هدف: سن، جنسیت، منطقه جغرافیایی، علاقه‌مندی‌ها</li>
+
+<li>انتخاب پلتفرم انتشار: اینستاگرام، یوتیوب، تلویزیون اینترنتی (مثل تلوبیون)، پلتفرم داخلی یا خارجی</li>
+</ul>
+<hr>
+<h3>۲. <strong>تهیه سناریو یا پیام اصلی تبلیغ</strong></h3>
+
+<ul>
+<li>تعیین پیام کلیدی: پیشنهاد، ویژگی محصول، حس‌برانگیزی</li>
+
+<li>تعیین سبک محتوا: داستان‌سرایی، آموزشی، سرگرمی، مقایسه‌ای</li>
+
+<li>استفاده از ChatGPT، Claude یا Gemini برای تولید متن اولیه تبلیغ</li>
+</ul>
+<hr>
+<h3>۳. <strong>انتخاب ابزار تولید با Generative AI</strong></h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>هدف</th>
+<th>ابزار پیشنهادی</th>
+<th>چک‌لیست</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>تصویر ثابت</td>
+<td>DALL·E 3 / Midjourney / Leonardo</td>
+<td>[ ] تولید گرافیک یا بنر تبلیغاتی</td>
+</tr>
+<tr>
+<td>ویدئو</td>
+<td>RunwayML / Sora / Pika / Heygen</td>
+<td>[ ] ساخت تیزر ویدئویی با صدا و تصویر واقعی یا انیمیشنی</td>
+</tr>
+<tr>
+<td>صداگذاری</td>
+<td>ElevenLabs / Resemble AI</td>
+<td>[ ] تولید گویندگی تبلیغاتی با صدای انسانی یا برندشده</td>
+</tr>
+<tr>
+<td>صداسازی موسیقی</td>
+<td>Soundraw / Aiva</td>
+<td>[ ] ایجاد موسیقی پس‌زمینه اختصاصی و بدون کپی‌رایت</td>
+</tr>
+<tr>
+<td>طراحی کل تبلیغ</td>
+<td>AdCreative.ai / Creative Fabrica</td>
+<td>[ ] تولید آگهی نهایی برای انواع فرمت‌ها (بنر + کپشن + CTA)</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>۴. <strong>بررسی کیفیت، اخلاق و تطابق قانونی</strong></h3>
+
+<ul>
+<li>بررسی نکردن محتوای خلاف حریم خصوصی (مثلاً deepfake افراد واقعی)</li>
+
+<li>استفاده از ابزارهایی مثل Deeptrace یا Hive برای اطمینان از قانونی بودن محتوای تولیدشده</li>
+
+<li>تطابق با قوانین تبلیغات در کشور مورد نظر (مثلاً Clearcast در UK یا شورای رقابت در ایران)</li>
+</ul>
+<hr>
+<h3>۵. <strong>تست و بازبینی چند مرحله‌ای</strong></h3>
+
+<ul>
+<li>تست تبلیغ روی گروه محدود از مخاطبان هدف</li>
+
+<li>اصلاح بر اساس بازخوردها: متن، صدا، رنگ، CTA</li>
+
+<li>اعمال نسخه‌های شخصی‌سازی‌شده (مثلاً برای استان‌ها یا زبان‌ها مختلف)</li>
+</ul>
+<hr>
+<h3>۶. <strong>انتشار و آنالیز تبلیغ</strong></h3>
+
+<ul>
+<li>انتشار در پلتفرم‌های هدف (IG, YouTube, سایت‌ها، اپلیکیشن‌ها)</li>
+
+<li>استفاده از ابزار آنالیتیکس (Google Ads, Meta Ads, Plerdy, Hotjar) برای رصد بازخورد</li>
+
+<li>بازبینی نرخ کلیک (CTR)، تعامل، نرخ تبدیل (Conversion) و بهینه‌سازی مجدد</li>
+</ul>
+<hr>
+<h3>نکته‌های تکمیلی:</h3>
+
+<ul>
+<li>همیشه نسخه اصلی طراحی را ذخیره کن تا در آینده قابل ویرایش باشد</li>
+
+<li>اگر تبلیغ چندزبانه است، از AI Translatorها مثل DeepL استفاده کن</li>
+
+<li>لوگو، رنگ برند، شعار تبلیغاتی و فونت‌ها ثابت باشند تا هویت برند حفظ شود</li>
+</ul>
+
+<h3>جدول زمان‌بندی و چک‌لیست عملیاتی ساخت تبلیغ با Generative AI</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>روز</th>
+<th>مرحله</th>
+<th>شرح فعالیت</th>
+<th>ابزار پیشنهادی</th>
+<th>خروجی مورد انتظار</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>🎯 تعیین هدف و مخاطب</td>
+<td>&#8211; مشخص‌کردن هدف کمپین (آگاهی، فروش، ثبت‌نام)- تعریف پرسونای مخاطب هدف (سن، جنسیت، منطقه، رفتار خرید)</td>
+<td>&#8211; Google Docs- داده‌های CRM</td>
+<td>سند کمپین + پرسونای دقیق مشتری</td>
+</tr>
+<tr>
+<td>2</td>
+<td>🧠 تولید سناریو تبلیغ</td>
+<td>&#8211; تعیین پیام کلیدی و لحن تبلیغ (آموزشی، احساسی، طنز)- نوشتن متن با کمک AI</td>
+<td>&#8211; ChatGPT- Claude 3- Grammarly</td>
+<td>متن اولیه تبلیغ (50-100 کلمه)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>🎨 تولید محتوای گرافیکی / ویدیویی</td>
+<td>&#8211; تولید تصویر با AI- ساخت ویدیو با صدا، زیرنویس و موسیقی- طراحی بنر تبلیغاتی</td>
+<td>&#8211; DALL·E 3 / Midjourney- Runway / Heygen- ElevenLabs / Soundraw</td>
+<td>نسخه اولیه تصویر + ویدیو تبلیغاتی</td>
+</tr>
+<tr>
+<td>4</td>
+<td>🛡 بررسی قانونی و کیفی</td>
+<td>&#8211; بررسی محتوای تولیدی برای رعایت قوانین تبلیغات- پرهیز از چهره واقعی یا اطلاعات جعلی- تأیید نهایی توسط ناظر</td>
+<td>&#8211; Hive / Deeptrace- Clearcast Guidelines (UK)- مشاور حقوقی</td>
+<td>نسخه تأییدشده نهایی تبلیغ</td>
+</tr>
+<tr>
+<td>5</td>
+<td>🔁 تست و بازبینی (A/B Test)</td>
+<td>&#8211; تست تبلیغ در بین مخاطبان محدود- جمع‌آوری بازخورد از فرم‌ها- انتخاب نسخه مؤثرتر</td>
+<td>&#8211; Google Form / Typeform- گروه تست خصوصی</td>
+<td>نسخه نهایی بهینه‌شده برای انتشار</td>
+</tr>
+<tr>
+<td>6</td>
+<td>🚀 انتشار و کمپین تبلیغاتی</td>
+<td>&#8211; زمان‌بندی انتشار پست یا ویدئو در پلتفرم‌های هدف- ایجاد کمپین Google Ads یا Meta Ads</td>
+<td>&#8211; Instagram / YouTube- Meta Ads Manager- Google Ads</td>
+<td>کمپین فعال با محتوا و CTA</td>
+</tr>
+<tr>
+<td>7</td>
+<td>📊 آنالیز و بهینه‌سازی</td>
+<td>&#8211; تحلیل بازدهی کمپین (CTR، نرخ تعامل، نرخ تبدیل)- تهیه گزارش برای تیم- استخراج پیشنهادات بهبود</td>
+<td>&#8211; Google Analytics- Meta Insights- Hotjar</td>
+<td>گزارش کمپین + جدول KPI و پیشنهاد بهبود</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>نکات تکمیلی:</h3>
+
+<ul>
+<li>زمان هر مرحله بین <strong>۲ تا ۵ ساعت کاری</strong> تخمین زده می‌شود.</li>
+
+<li>در صورت داشتن منابع گرافیکی برند (لوگو، رنگ سازمانی، فونت)، آن‌ها در مرحله ۳ استفاده شود.</li>
+
+<li>تمام فایل‌ها و نسخه‌ها باید در Google Drive یا Notion طبقه‌بندی شوند برای مراجعات بعدی.</li>
+</ul>
+
+<h3>ریفرنس‌های ویدیویی آموزشی برای هر مرحله از ساخت تبلیغ با Generative AI</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>مرحله</th>
+<th>عنوان مرحله</th>
+<th>ویدئوی آموزشی پیشنهادی</th>
+<th>لینک</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>تعیین هدف و مخاطب</td>
+<td>🎥 <em>Marketing Strategy 101: How to Define Goals &amp; Audience</em> – HubSpot</td>
+<td><a href="https://blog.hubspot.com/marketing/marketing-strategy" target="_blank">HubSpot</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td>تولید سناریو تبلیغ</td>
+<td>🎥 <em>How to Write an AI-Generated Ad with ChatGPT</em> – Skillful Ads</td>
+<td><a href="https://www.youtube.com/watch?v=PNeW6V9RcAU" target="_blank">YouTube</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td>تولید تصویر تبلیغاتی با AI</td>
+<td>🎥 <em>How to Use Midjourney to Create Marketing Images</em> – Olivio Sarikas</td>
+<td><a href="https://www.youtube.com/watch?v=-JhbTxCQCAQ" target="_blank">YouTube</a></td>
+</tr>
+<tr>
+<td>4</td>
+<td>ساخت ویدیو تبلیغاتی با AI</td>
+<td>🎥 <em>Create AI Commercials with RunwayML Gen-2 in Minutes</em> – Matt Wolfe</td>
+<td><a href="https://www.youtube.com/watch?v=Z5DTBJ4loAM" target="_blank">YouTube</a></td>
+</tr>
+<tr>
+<td>5</td>
+<td>صداگذاری و گویندگی تبلیغ با AI</td>
+<td>🎥 <em>Voice Cloning &amp; AI Voiceover with ElevenLabs</em> – Future Tools</td>
+<td><a href="https://www.youtube.com/watch?v=LqTk3A33vTw" target="_blank">YouTube</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td>بررسی قانونی / اخلاقی</td>
+<td>🎥 <em>AI Ethics in Advertising &amp; Media</em> – World Economic Forum</td>
+<td><a href="https://www.youtube.com/watch?v=K2ZEry9mHjY" target="_blank">YouTube</a></td>
+</tr>
+<tr>
+<td>7</td>
+<td>تست و بازبینی تبلیغ</td>
+<td>🎥 <em>A/B Testing Ads in Digital Campaigns</em> – Google Ads Help</td>
+<td><a href="https://www.youtube.com/watch?v=bFkjUrOTB4I" target="_blank">YouTube</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td>اجرای کمپین در اینستاگرام / یوتیوب</td>
+<td>🎥 <em>Run Instagram Ads with Meta Ads Manager</em> – Meta Business</td>
+<td><a href="https://www.youtube.com/watch?v=7NNBifR3f6s" target="_blank">YouTube</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td>اجرای تبلیغ در Google Ads</td>
+<td>🎥 <em>Launch a Campaign in Google Ads – Step by Step</em></td>
+<td><a href="https://www.youtube.com/watch?v=i3-Dvy4Wjb4" target="_blank">YouTube</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td>آنالیز و بهینه‌سازی</td>
+<td>🎥 <em>Understand Campaign Performance with Google Analytics 4</em></td>
+<td><a href="https://www.youtube.com/watch?v=FAmkxJtwynQ" target="_blank">YouTube</a></td>
+</tr>
+</tbody>
+</table>
+</figure>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تبلیغات"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-06T12:06:51.000Z","children":"۱۵ تیر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۷"," ","دقیقه مطالعه"]}],[["$","span","تبلیغات",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تبلیغات"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"تبلیغات تولیدشده توسط AI در شبکه بریتانیایی Channel 4"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"شبکه بریتانیایی Channel 4 اعلام کرده قصد دارد تا پایان سال، آگهی‌های مولد AI در سرویس‌های پخش را در پلتفرم streaming خود اجرا کند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","advertisement",{"children":["$","bdi",null,{"children":["#","Advertisement"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","channel-4",{"children":["$","bdi",null,{"children":["#","Channel 4"]}]}],["$","span","generative-ai",{"children":["$","bdi",null,{"children":["#","Generative AI"]}]}],["$","span","تبلیغات",{"children":["$","bdi",null,{"children":["#","تبلیغات"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L3","filmtrack",{"href":"/fa/products/filmtrack","children":["فیلم‌ترک"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-1056",{"href":"/fa/news/تبلیغات-chatgpt-تهدیدی-مستقیم-برای-معدن-طلای","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-07-05T11:43:13.000Z","children":"۱۴ تیر ۱۴۰۴"}],["$","h3",null,{"children":"تبلیغات ChatGPT: تهدیدی مستقیم برای معدن طلای جستجوی گوگل"}],["$","p",null,{"children":"OpenAI در حال بررسی افزودن تبلیغات به ChatGPT است؛ حرکتی که می‌تواند بخش قابل‌توجهی از بودجه تبلیغاتی را از Google Search به سمت این پلتفرم جذب کند."}]]}],["$","$L3","legacy-10110",{"href":"/fa/news/election-commission-of-india-ec-تمام-تبلیغات-تولیدشده-توسط-هوش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-25T10:42:45.000Z","children":"۳ آبان ۱۴۰۴"}],["$","h3",null,{"children":"Election Commission of India (EC) تمام تبلیغات تولیدشده توسط هوش مصنوعی را ملزم به برچسب‌گذاری می‌کند"}],["$","p",null,{"children":"این کمیسیون هندی دستور داده است که کلیه محتوای تبلیغاتی شامل تصاویر، صوت یا ویدیو که به‌صورت هوش مصنوعی تولید یا اصلاح شده‌اند، باید با برچسبی مانند «AI-generated»، «digitally enhanced» یا «synthetic content» عرضه شوند. برچسب باید حداقل شامل ۱۰٪ از سطح تصویر یا ۱۰٪ از زمان ویدیو باشد و هویت ایجادکننده نیز مشخص گردد."}]]}],["$","$L3","legacy-9236",{"href":"/fa/news/تأثیر-ai-بر-صنعت-تبلیغات-و-بازاریابی-جست","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-06T09:22:04.000Z","children":"۱۴ مهر ۱۴۰۴"}],["$","h3",null,{"children":"تأثیر AI بر صنعت تبلیغات و بازاریابی جستجو"}],["$","p",null,{"children":"اگر کاربران به جای جستجوی متنی، از AI بپرسند و پاسخ دریافت کنند، ترافیک سایت‌ها کاهش می‌یابد و استراتژی سئو قدیمی بی‌اثر می‌شود."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/راهاندازی-ai-gigafactories-در-اروپا","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"راه‌اندازی AI Gigafactories در اروپا"}]]}],["$","$L3",null,{"href":"/fa/news/هوش-مصنوعی-مولدgenerative-ai-چیست-و-چگونه-به-ما-کم","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"هوش مصنوعی مولد (Generative AI) چیست و چگونه به ما کمک میکند؟"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"تبلیغات تولیدشده توسط AI در شبکه بریتانیایی Channel 4 | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"شبکه بریتانیایی Channel 4 اعلام کرده قصد دارد تا پایان سال، آگهی‌های مولد AI در سرویس‌های پخش را در پلتفرم streaming خود اجرا کند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%D8%A7%D8%AA-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%D8%B4%D8%AF%D9%87-%D8%AA%D9%88%D8%B3%D8%B7-ai-%D8%AF%D8%B1-%D8%B4%D8%A8%DA%A9%D9%87-%D8%A8%D8%B1%DB%8C%D8%AA%D8%A7%D9%86%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%D8%A7%D8%AA-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%D8%B4%D8%AF%D9%87-%D8%AA%D9%88%D8%B3%D8%B7-ai-%D8%AF%D8%B1-%D8%B4%D8%A8%DA%A9%D9%87-%D8%A8%D8%B1%DB%8C%D8%AA%D8%A7%D9%86%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%D8%A7%D8%AA-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%D8%B4%D8%AF%D9%87-%D8%AA%D9%88%D8%B3%D8%B7-ai-%D8%AF%D8%B1-%D8%B4%D8%A8%DA%A9%D9%87-%D8%A8%D8%B1%DB%8C%D8%AA%D8%A7%D9%86%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%D8%A7%D8%AA-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%D8%B4%D8%AF%D9%87-%D8%AA%D9%88%D8%B3%D8%B7-ai-%D8%AF%D8%B1-%D8%B4%D8%A8%DA%A9%D9%87-%D8%A8%D8%B1%DB%8C%D8%AA%D8%A7%D9%86%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"تبلیغات تولیدشده توسط AI در شبکه بریتانیایی Channel 4"}],["$","meta","17",{"property":"og:description","content":"شبکه بریتانیایی Channel 4 اعلام کرده قصد دارد تا پایان سال، آگهی‌های مولد AI در سرویس‌های پخش را در پلتفرم streaming خود اجرا کند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%D8%A7%D8%AA-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%D8%B4%D8%AF%D9%87-%D8%AA%D9%88%D8%B3%D8%B7-ai-%D8%AF%D8%B1-%D8%B4%D8%A8%DA%A9%D9%87-%D8%A8%D8%B1%DB%8C%D8%AA%D8%A7%D9%86%DB%8C/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"تبلیغات تولیدشده توسط AI در شبکه بریتانیایی Channel 4"}],["$","meta","25",{"property":"og:type","content":"article"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+10:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+16:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-07-06T12:06:51.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-07-06T12:31:32.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"تبلیغات تولیدشده توسط AI در شبکه بریتانیایی Channel 4"}]
+20:["$","meta","30",{"name":"twitter:description","content":"شبکه بریتانیایی Channel 4 اعلام کرده قصد دارد تا پایان سال، آگهی‌های مولد AI در سرویس‌های پخش را در پلتفرم streaming خود اجرا کند."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"تبلیغات تولیدشده توسط AI در شبکه بریتانیایی Channel 4"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

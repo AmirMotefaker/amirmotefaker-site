@@ -1,0 +1,178 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T8a7,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/تقویت-تجارت-هوش-مصنوعی-با-پروتکل-جدید-پ#article","headline":"تقویت تجارت هوش مصنوعی با پروتکل جدید پرداخت‌های عامل (AP2)","description":"این پروتکل با همکاری شرکت‌های پیشرو در زمینه پرداخت و فناوری توسعه یافته است تا بستری امن برای انجام تراکنش‌های مالی توسط هوش مصنوعی (AI Agents) فراهم کند. AP2 به عنوان یک چارچوب استاندارد عمل می‌کند تا کاربران، فروشندگان و ارائه‌دهندگان خدمات پرداخت بتوانند با اطمینان کامل و با استفاده از انواع روش‌های پرداخت، تراکنش‌","inLanguage":"fa-IR","datePublished":"2025-09-20T11:24:38.000Z","dateModified":"2025-09-20T11:28:37.000Z","articleSection":"صنعت پرداخت","keywords":"(Agent Payments Protocol (AP2, AI, AI Agent, AP2, BNPL, Digital Wallets, Embedded Finance, Google, HTTPS, Mastercard, Payment, POS, Real-Time Payments, Uber, Visa, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/تقویت-تجارت-هوش-مصنوعی-با-پروتکل-جدید-پ"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/تقویت-تجارت-هوش-مصنوعی-با-پروتکل-جدید-پ#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"صنعت پرداخت","item":"https://amirmotefaker.ir/fa/news/تقویت-تجارت-هوش-مصنوعی-با-پروتکل-جدید-پ"}]}]}c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"صنعت پرداخت"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-20T11:24:38.000Z","children":"۲۹ شهریور ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۶"," ","دقیقه مطالعه"]}],[["$","span","صنعت-پرداخت",{"className":"NewsExperience-module__WTt2zq__catChip","children":"صنعت پرداخت"}],["$","span","مالی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"مالی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"تقویت تجارت هوش مصنوعی با پروتکل جدید پرداخت‌های عامل (AP2)"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این پروتکل با همکاری شرکت‌های پیشرو در زمینه پرداخت و فناوری توسعه یافته است تا بستری امن برای انجام تراکنش‌های مالی توسط هوش مصنوعی (AI Agents) فراهم کند. AP2 به عنوان یک چارچوب استاندارد عمل می‌کند تا کاربران، فروشندگان و ارائه‌دهندگان خدمات پرداخت بتوانند با اطمینان کامل و با استفاده از انواع روش‌های پرداخت، تراکنش‌"}],null,null,null]}],"$L4","$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+31:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+32:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+16:T3230,<h3><strong>معرفی کلی پروتکل Agent Payments Protocol (AP2)</strong></h3>
+
+<p>گوگل از یک پروتکل باز و جدید به نام <a href="https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol" target="_blank"><strong>(Agent Payments Protocol (AP2</strong></a> رونمایی کرد. این پروتکل با همکاری شرکت‌های پیشرو در زمینه پرداخت و فناوری توسعه یافته است تا بستری امن برای انجام تراکنش‌های مالی توسط <a href="https://techcrunch.com/2025/09/16/google-launches-new-protocol-for-agent-driven-purchases/" target="_blank"><strong>هوش مصنوعی (AI Agents)</strong></a> فراهم کند. AP2 به عنوان یک چارچوب استاندارد عمل می‌کند تا کاربران، فروشندگان و ارائه‌دهندگان خدمات پرداخت بتوانند با اطمینان کامل و با استفاده از انواع روش‌های پرداخت، تراکنش‌های خود را از طریق ایجنت‌های هوش مصنوعی انجام دهند.</p>
+<hr>
+<h3><strong>چرا به پروتکل AP2 نیاز است؟</strong></h3>
+
+<p>ظهور ایجنت‌های هوش مصنوعی که می‌توانند به نمایندگی از کاربران تصمیم‌گیری و اقدام به خرید کنند، یک چالش اساسی در سیستم‌های پرداخت امروزی ایجاد کرده است. سیستم‌های فعلی بر این فرض استوار هستند که یک <strong>انسان</strong> به صورت مستقیم بر روی دکمه &#8220;خرید&#8221; کلیک می‌کند. اما وقتی یک ایجنت هوش مصنوعی به صورت مستقل این کار را انجام می‌دهد، سوالات مهمی مطرح می‌شود که AP2 برای پاسخ به آن‌ها طراحی شده است:</p>
+
+<ol>
+<li><strong>احراز هویت و مجوز (Authorization):</strong> آیا ایجنت هوش مصنوعی واقعاً از طرف کاربر مجاز به انجام این خرید است؟</li>
+
+<li><strong>اعتبارسنجی درخواست (Authenticity):</strong> آیا درخواست پرداخت ارسال شده توسط ایجنت، واقعی و دستکاری نشده است؟</li>
+
+<li><strong>مسئولیت‌پذیری (Accountability):</strong> در صورت بروز تراکنش اشتباه یا کلاهبرداری، چه کسی یا چه سیستمی مسئول است؟</li>
+</ol>
+
+<p>بدون یک استاندارد مشترک، اکوسیستم پرداخت با ریسک‌های امنیتی و پراکندگی مواجه خواهد شد.</p>
+<hr>
+<h3><strong>ویژگی‌ها و مزایای کلیدی AP2</strong></h3>
+
+<p>پروتکل AP2 با ارائه یک زبان مشترک و امن، مزایای مهمی را برای همه طرف‌های درگیر در یک تراکنش به ارمغان می‌آورد:</p>
+
+<ul>
+<li><strong>پروتکل باز و استاندارد:</strong> AP2 یک پروتکل باز است که از ایجاد یک اکوسیستم پراکنده جلوگیری کرده و به همه اجازه می‌دهد تا از یک چارچوب مشترک برای تراکنش‌های امن استفاده کنند.</li>
+
+<li><strong>پشتیبانی از انواع روش‌های پرداخت:</strong> این پروتکل محدود به یک نوع پرداخت خاص نیست و از روش‌های مختلفی مانند <strong>کارت‌های اعتباری و نقدی، استیبل‌کوین‌ها و انتقال‌های بانکی آنی</strong> پشتیبانی می‌کند.</li>
+
+<li><strong>ایجاد امنیت و اعتماد:</strong> با ایجاد یک فرآیند استاندارد برای احراز هویت و اعتبارسنجی، AP2 یک تجربه امن، پایدار و قابل توسعه برای کاربران و فروشندگان فراهم می‌کند. همچنین به موسسات مالی کمک می‌کند تا ریسک‌های مرتبط با تراکنش‌های هوش مصنوعی را به طور موثرتری مدیریت کنند.</li>
+</ul>
+
+<p>به طور خلاصه، AP2 یک گام مهم برای آماده‌سازی زیرساخت‌های تجارت الکترونیک برای آینده‌ای است که در آن هوش مصنوعی نقش فعالی در تصمیم‌گیری‌ها و خریدهای روزمره ما خواهد داشت.</p>
+
+<p>پروتکل AP2 یک <strong>لایه زیرساختی و استاندارد</strong> برای آینده صنعت پرداخت است، نه یک شرکت یا سرویس پرداخت جدید.</p>
+
+<p>جایگاه آن را می‌توان به صورت زیر تشریح کرد:</p>
+<hr>
+<h3><strong>یک توانمندساز، نه یک رقیب</strong></h3>
+
+<p>AP2 با شرکت‌هایی مانند Visa، PayPal یا بانک‌ها رقابت <strong>نمی‌کند</strong>. در واقع، این پروتکل به عنوان یک <strong>&#8220;مترجم امن&#8221;</strong> بین ایجنت‌های هوش مصنوعی و این سیستم‌های پرداخت عمل می‌کند. به عبارت دیگر، AP2 به این شرکت‌ها کمک می‌کند تا بتوانند تراکنش‌هایی را که توسط هوش مصنوعی آغاز شده، با اطمینان بپذیرند و پردازش کنند.</p>
+<hr>
+<h3><strong>یک لایه اعتماد (Trust Layer)</strong></h3>
+
+<p>مهم‌ترین جایگاه AP2، ایجاد <strong>اعتماد</strong> در اکوسیستم تجارت مبتنی بر هوش مصنوعی است. این پروتکل تضمین می‌کند که:</p>
+
+<ul>
+<li><strong>هویت ایجنت</strong> مشخص است.</li>
+
+<li><strong>مجوز آن</strong> برای انجام خرید از طرف کاربر تایید شده است.</li>
+
+<li><strong>درخواست پرداخت</strong> دستکاری نشده و امن است.</li>
+</ul>
+<hr>
+<h3><strong>پروتکلی برای آینده، مانند HTTP برای وب</strong></h3>
+
+<p>برای درک بهتر، AP2 را مانند پروتکل <strong>HTTP</strong> برای اینترنت در نظر بگیرید. HTTP خود محتوای وب‌سایت‌ها را ایجاد نمی‌کند، بلکه <strong>قوانین و استانداردی</strong> را برای نحوه درخواست و انتقال امن اطلاعات بین مرورگر شما و سرورها فراهم می‌کند.</p>
+
+<p>به طور مشابه، AP2 خود پول را جابجا نمی‌کند، بلکه <strong>قوانین و استانداردی</strong> را برای نحوه ارسال امن &#8220;درخواست پرداخت&#8221; از طرف یک ایجنت هوش مصنوعی به یک فروشنده یا درگاه پرداخت تعریف می‌کند. این پروتکل یک قطعه بنیادی برای نسل بعدی تجارت الکترونیک است.</p>
+
+<p>صنعت پرداخت، اکوسیستم گسترده‌ای از شرکت‌ها، فناوری‌ها و قوانینی است که امکان انتقال پول یا ارزش را بین افراد، کسب‌وکارها و دولت‌ها فراهم می‌کند. این صنعت زیربنای اقتصاد مدرن است و هر کاری از خرید یک قهوه تا پرداخت حقوق کارمندان را ممکن می‌سازد.</p>
+<hr>
+<h2>بازیگران اصلی در یک تراکنش ساده</h2>
+
+<p>برای درک این صنعت، بهتر است با بازیگران اصلی در یک تراکنش کارت اعتباری آشنا شویم که به آن <strong>&#8220;مدل چهار طرفه&#8221;</strong> می‌گویند:</p>
+
+<ol>
+<li><strong>مصرف‌کننده (دارنده کارت):</strong> شما که قصد خرید دارید.</li>
+
+<li><strong>کسب‌وکار (پذیرنده):</strong> فروشگاهی که از آن خرید می‌کنید.</li>
+
+<li><strong>بانک صادرکننده (Issuer):</strong> بانک شما که کارت را برایتان صادر کرده و اعتبار شما را تضمین می‌کند.</li>
+
+<li><strong>بانک پذیرنده (Acquirer):</strong> بانک فروشگاه که پول را از طرف آن دریافت می‌کند.</li>
+</ol>
+
+<p>اما دو بازیگر کلیدی دیگر نیز در پشت صحنه حضور دارند:</p>
+
+<ul>
+<li><strong>شبکه کارت (Card Network):</strong> این‌ها شاهراه‌های اطلاعاتی پرداخت هستند (مانند <strong>Visa</strong>، <strong>Mastercard</strong>). آن‌ها قوانین را تعیین کرده و پیام‌های تراکنش را بین بانک‌ها مسیریابی می‌کنند.</li>
+
+<li><strong>پردازشگر و درگاه پرداخت (Processor/Gateway):</strong> شرکت‌های فناوری که به عنوان پل ارتباطی امن بین فروشگاه، شبکه‌های کارت و بانک‌ها عمل می‌کنند. (مانند Stripe، Adyen یا شاپرک در ایران).</li>
+</ul>
+<hr>
+<h2>فرآیند یک تراکنش چگونه کار می‌کند؟</h2>
+
+<p>وقتی شما کارت خود را می‌کشید یا با موبایل پرداخت می‌کنید، یک فرآیند پیچیده در چند ثانیه رخ می‌دهد:</p>
+
+<h3>۱. مجوزدهی (Authorization)</h3>
+
+<p>این مرحله درخواست &#8220;آیا پول وجود دارد؟&#8221; است.</p>
+
+<ul>
+<li>اطلاعات کارت شما از دستگاه کارتخوان فروشگاه (POS) به <strong>درگاه پرداخت</strong> و سپس به <strong>شبکه کارت</strong> (مثلاً Visa) ارسال می‌شود.</li>
+
+<li>Visa درخواست را به <strong>بانک صادرکننده</strong> (بانک شما) می‌فرستد.</li>
+
+<li>بانک شما موجودی حساب و ریسک‌های امنیتی را بررسی کرده و پاسخ &#8220;تأیید&#8221; یا &#8220;رد&#8221; را از همان مسیر برمی‌گرداند.</li>
+
+<li>شما روی دستگاه کارتخوان پیام &#8220;تراکنش موفق&#8221; را می‌بینید.</li>
+</ul>
+
+<h3>۲. تسویه (Settlement)</h3>
+
+<p>این مرحله انتقال واقعی پول است.</p>
+
+<ul>
+<li>در پایان روز، فروشگاه تمام تراکنش‌های تأیید شده را به صورت یکجا برای <strong>بانک پذیرنده</strong> خود ارسال می‌کند.</li>
+
+<li>بانک پذیرنده این اطلاعات را از طریق <strong>شبکه کارت</strong> به بانک‌های صادرکننده مختلف می‌فرستد و درخواست پول می‌کند.</li>
+
+<li>بانک‌های صادرکننده پول را (پس از کسر کارمزد) به حساب بانک پذیرنده واریز می‌کنند و در نهایت این پول به حساب فروشگاه منتقل می‌شود. این فرآیند معمولاً ۱ تا ۳ روز کاری طول می‌کشد.</li>
+</ul>
+<hr>
+<h2>روندهای کلیدی که صنعت پرداخت را متحول می‌کنند 🚀</h2>
+
+<p>صنعت پرداخت به سرعت در حال تحول است. مهم‌ترین گرایش‌های فعلی عبارتند از:</p>
+
+<ul>
+<li><strong>کیف پول‌های دیجیتال (Digital Wallets):</strong> سرویس‌هایی مانند Apple Pay و Google Pay که با استفاده از فناوری <strong>توکنایزیشن</strong> (تبدیل اطلاعات کارت به یک کد یکبار مصرف)، پرداخت‌های امن و سریع با موبایل را ممکن می‌سازند.</li>
+
+<li><strong>پرداخت‌های آنی (Real-Time Payments):</strong> سیستم‌هایی که تسویه حساب را به جای چند روز، در چند ثانیه انجام می‌دهند و پول را فوراً بین حساب‌های بانکی جابجا می‌کنند.</li>
+
+<li><strong>الان بخر، بعداً پرداخت کن (BNPL):</strong> سرویس‌هایی مانند Klarna و Affirm که به مشتریان اجازه می‌دهند هزینه خرید خود را به صورت اقساطی پرداخت کنند.</li>
+
+<li><strong>فین‌تک و امور مالی تعبیه‌شده (Embedded Finance):</strong> ادغام خدمات مالی و پرداخت مستقیماً در اپلیکیشن‌های غیرمالی. برای مثال، پرداخت کرایه تاکسی در اپلیکیشن Uber بدون نیاز به باز کردن اپلیکیشن بانکی.</li>
+</ul>4:["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$16"}}]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agent-payments-protocol-ap2",{"children":["$","bdi",null,{"children":["#","(Agent Payments Protocol (AP2"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-agent",{"children":["$","bdi",null,{"children":["#","AI Agent"]}]}],["$","span","ap2",{"children":["$","bdi",null,{"children":["#","AP2"]}]}],["$","span","bnpl",{"children":["$","bdi",null,{"children":["#","BNPL"]}]}],["$","span","digital-wallets",{"children":["$","bdi",null,{"children":["#","Digital Wallets"]}]}],["$","span","embedded-finance",{"children":["$","bdi",null,{"children":["#","Embedded Finance"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-11258",{"href":"/fa/news/افزایش-فروش-اوراق-بدهی-و-تأمین-مالی-برا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-28T15:57:25.000Z","children":"۷ آذر ۱۴۰۴"}],["$","h3",null,{"children":"افزایش فروش اوراق بدهی و تأمین مالی برای غول‌های AI"}],["$","p",null,{"children":"هرچند تامین این سرمایه عظیم نشانه اعتماد بازار است، اما این حجم بدهی، حساسیت بازار مالی را نسبت به وضعیت شرکت‌ها بالا می‌برد."}]]}],["$","$L3","legacy-7803",{"href":"/fa/news/مسئول-امور-مالی-xai-به-استخدام-openai-درآمد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-16T10:26:13.000Z","children":"۲۵ شهریور ۱۴۰۴"}],["$","h3",null,{"children":"مسئول امور مالی xAI به استخدام OpenAI درآمد."}],["$","p",null,{"children":"OpenAI اعلام کرده Mike Liberatore، که اخیراً CFO در xAI بود، به تیمش پیوسته و مسئول امور مالی کسب‌وکاری (business finance) شده است. او مستقیماً به CFO اصلی گزارش خواهد داد و با تیمی کار خواهد کرد که مسئول گسترش دسترسی به محاسبات برای OpenAI است."}]]}],["$","$L3","legacy-7156",{"href":"/fa/news/۹۵٪-شرکتها-هنوز-بازده-مالی-از-ai-نمیگ","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-03T10:58:20.000Z","children":"۱۲ شهریور ۱۴۰۴"}],["$","h3",null,{"children":"۹۵٪ شرکت‌ها هنوز بازده مالی از AI نمی‌گیرند"}],["$","p",null,{"children":"مطالعه‌ای از MIT نشان می‌دهد که در حال حاضر، ۹۵٪ شرکت‌هایی که در AI مولد سرمایه‌گذاری کرده‌اند، بازده مالی ملموسی ندارند. راهکارهایی مانند منع انحصار و استفاده از مدل‌های چندگانه به سقوط هزینه‌های محاسباتی کمک می‌کنند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/عینکهای-meta-ray-ban-به-تازگی-نمایشگری-دارند-ک","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"عینک‌های Meta Ray-Ban به تازگی نمایشگری دارند که می‌توانید آن را با دست خود کنترل کنید"}]]}],["$","$L3",null,{"href":"/fa/news/استارتآپ-orchids-ادعا-میکند-سازنده-اپ-جدی","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"استارت‌آپ Orchids ادعا می‌کند سازنده اپ جدیدش در بنچمارک‌ها برتر است"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+d:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"تقویت تجارت هوش مصنوعی با پروتکل جدید پرداخت‌های عامل (AP2) | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این پروتکل با همکاری شرکت‌های پیشرو در زمینه پرداخت و فناوری توسعه یافته است تا بستری امن برای انجام تراکنش‌های مالی توسط هوش مصنوعی (AI Agents) فراهم کند. AP2 به عنوان یک چارچوب استاندارد عمل می‌کند تا کاربران، فروشندگان و ارائه‌دهندگان خدمات پرداخت بتوانند با اطمینان کامل و با استفاده از انواع روش‌های پرداخت، تراکنش‌"}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%AA%D8%AC%D8%A7%D8%B1%D8%AA-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%A8%D8%A7-%D9%BE%D8%B1%D9%88%D8%AA%DA%A9%D9%84-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%BE/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%AA%D8%AC%D8%A7%D8%B1%D8%AA-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%A8%D8%A7-%D9%BE%D8%B1%D9%88%D8%AA%DA%A9%D9%84-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%BE/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%AA%D8%AC%D8%A7%D8%B1%D8%AA-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%A8%D8%A7-%D9%BE%D8%B1%D9%88%D8%AA%DA%A9%D9%84-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%BE/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%AA%D8%AC%D8%A7%D8%B1%D8%AA-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%A8%D8%A7-%D9%BE%D8%B1%D9%88%D8%AA%DA%A9%D9%84-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%BE/"}],["$","meta","16",{"property":"og:title","content":"تقویت تجارت هوش مصنوعی با پروتکل جدید پرداخت‌های عامل (AP2)"}],["$","meta","17",{"property":"og:description","content":"این پروتکل با همکاری شرکت‌های پیشرو در زمینه پرداخت و فناوری توسعه یافته است تا بستری امن برای انجام تراکنش‌های مالی توسط هوش مصنوعی (AI Agents) فراهم کند. AP2 به عنوان یک چارچوب استاندارد عمل می‌کند تا کاربران، فروشندگان و ارائه‌دهندگان خدمات پرداخت بتوانند با اطمینان کامل و با استفاده از انواع روش‌های پرداخت، تراکنش‌"}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%AA%D8%AC%D8%A7%D8%B1%D8%AA-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%A8%D8%A7-%D9%BE%D8%B1%D9%88%D8%AA%DA%A9%D9%84-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%BE/"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}]}],"$L30"]}]
+f:["$","$1","c",{"children":[null,["$","$L31",null,{"parallelRouterKey":"children","template":["$","$L32",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L31",null,{"parallelRouterKey":"children","template":["$","$L32",null,{}]}]]}]
+15:true
+33:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}]
+1d:["$","meta","20",{"property":"og:locale","content":"fa_IR"}]
+1e:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1f:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+20:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+21:["$","meta","24",{"property":"og:image:alt","content":"تقویت تجارت هوش مصنوعی با پروتکل جدید پرداخت‌های عامل (AP2)"}]
+22:["$","meta","25",{"property":"og:type","content":"article"}]
+23:["$","meta","26",{"property":"article:published_time","content":"2025-09-20T11:24:38.000Z"}]
+24:["$","meta","27",{"property":"article:modified_time","content":"2025-09-20T11:28:37.000Z"}]
+25:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+26:["$","meta","29",{"name":"twitter:title","content":"تقویت تجارت هوش مصنوعی با پروتکل جدید پرداخت‌های عامل (AP2)"}]
+27:["$","meta","30",{"name":"twitter:description","content":"این پروتکل با همکاری شرکت‌های پیشرو در زمینه پرداخت و فناوری توسعه یافته است تا بستری امن برای انجام تراکنش‌های مالی توسط هوش مصنوعی (AI Agents) فراهم کند. AP2 به عنوان یک چارچوب استاندارد عمل می‌کند تا کاربران، فروشندگان و ارائه‌دهندگان خدمات پرداخت بتوانند با اطمینان کامل و با استفاده از انواع روش‌های پرداخت، تراکنش‌"}]
+28:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+29:["$","meta","32",{"name":"twitter:image:alt","content":"تقویت تجارت هوش مصنوعی با پروتکل جدید پرداخت‌های عامل (AP2)"}]
+2a:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+2b:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2c:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2d:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2e:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2f:["$","$L33","38",{}]
+30:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

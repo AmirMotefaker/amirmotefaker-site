@@ -1,0 +1,795 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T802,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/voxtral-اولین-مدل-صوتی-هوش-مصنوعی-متنباز-شر#article","headline":"Voxtral اولین مدل صوتی هوش مصنوعی متن‌باز شرکت Mistral منتشر شد","description":"با افزایش قابلیت‌های سیستم‌های هوش مصنوعی، گفتار به سرعت در حال تبدیل شدن به روش پیش‌فرض ارتباط ما با ماشین‌ها است. استارتاپ هوش مصنوعی فرانسوی میسترال با اولین مدل باز خود وارد رقابت صوتی شده است و قصد دارد تسلط سیستم‌های شرکتی محصور را با گزینه‌های باز به چالش بکشد.","inLanguage":"en-US","datePublished":"2025-07-17T10:35:01.000Z","dateModified":"2025-07-17T10:47:32.000Z","articleSection":"هوش مصنوعی","keywords":"AI, ChatGPT, Democratizing AI Audio, Gemini, Hugging Face, LLM, Mistral, OpenAI, Voxtral, Whisper, هوش مصنوعی","wordCount":2600,"timeRequired":"PT13M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/voxtral-اولین-مدل-صوتی-هوش-مصنوعی-متنباز-شر"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/voxtral-اولین-مدل-صوتی-هوش-مصنوعی-متنباز-شر#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/voxtral-اولین-مدل-صوتی-هوش-مصنوعی-متنباز-شر"}]}]}4:T8590,<h3><strong>Voxtral</strong></h3>
+
+<p><strong>معرفی مدل‌های متن‌باز پیشرو در فهم گفتار</strong></p>
+
+<p><strong>زمان انتشار:</strong> ۱۵ ژوئیه ۲۰۲۵<br><strong>نویسنده:</strong> <a href="https://mistral.ai/news/voxtral?utm_source=superhuman&amp;utm_medium=newsletter&amp;utm_campaign=thinking-machines-lands-historic-seed-round&amp;_bhlid=00ff3728d30dc6bca9e295c96201de95cfb0f442" target="_blank">Mistral AI</a></p>
+
+<blockquote>
+<p><strong>صدای انسان: رابط کاربری اصلی:</strong><br>صدا پیش از نوشتن یا تایپ، نخستین واسط انسان و ماشین بوده — ابزاری برای اشتراک‌گذاری ایده‌ها، هماهنگی فعالیت‌ها و برقراری ارتباط. با پیشرفت سیستم‌های دیجیتال، صدا بار دیگر به طبیعی‌ترین شکل تعامل انسان و کامپیوتر باز می‌گردد.</p>
+</blockquote>
+
+<p>با این حال، سیستم‌های کنونی محدود، غیرقابل اعتماد، مالکیتی و شکننده هستند. برای پر کردن این فاصله، نیاز به مدل‌هایی با قابلیت‌های استثنایی در <a href="https://techcrunch.com/2025/07/15/mistral-releases-voxtral-its-first-open-source-ai-audio-model/" target="_blank"><strong>رونوشت‌نویسی دقیق، درک معنایی عمیق، پشتیبانی چندزبانه و انعطاف در به‌کارگیری</strong></a> است.</p>
+
+<p>از این رو، Mistral AI مدل‌های <strong>Voxtral</strong> را عرضه کرده است:</p>
+
+<ul>
+<li>دو نسخه: یکی با ۲۴ میلیارد پارامتر برای استفاده در محیط‌های تولیدی (Production-scale)، و نسخه دیگری با ۳ میلیارد پارامتر برای استقرار در محیط‌های لینکی و دستگاه‌های لبه (Edge).</li>
+
+<li>هر دو نسخه با <a href="https://tech.co/news/mistrals-new-ai-audio-model-voxtral-open-source" target="_blank"><strong>مجوز Apache 2.0</strong></a> منتشر شده‌اند.</li>
+
+<li>مدل‌ها از طریق <a href="https://www.ainvest.com/news/mistral-launches-voxtral-ai-audio-model-outperforming-whisper-50-2507/" target="_blank">API Mistral</a> نیز قابل دسترسی هستند و یک نقطه‌ی پایانی (endpoint) بهینه‌سازی شده مخصوص <a href="https://www.ainvest.com/news/mistral-launches-voxtral-ai-audio-model-outperforming-whisper-50-2507/" target="_blank"><strong>رونوشت‌نویسی</strong></a> نیز ارائه شده که از نظر هزینه بسیار مقرون به‌صرفه است.</li>
+</ul>
+<hr>
+<h3>قابلیت‌های برجسته Voxtral</h3>
+
+<ol>
+<li><strong>دقت بالاتر در کنار درک معنایی:</strong>
+<ul>
+<li>با بیش از دو برابر سرعت و دقت نسبت به Whisper، GPT-4o-mini و Gemini 2.5 Flash.</li>
+
+<li>در بسیاری از زبان‌ها از جمله انگلیسی، فرانسوی، اسپانیایی، پرتغالی، هندی، آلمانی و غیره به‌صورت چندزبانه عمل می‌کند.</li>
+</ul>
+</li>
+
+<li><strong>مدیریت محتوای صوتی طولانی:</strong>
+<ul>
+<li>توانایی پردازش تا ۳۰ دقیقه به‌صورت رونوشت‌نویسی، و تا ۴۰ دقیقه برای درک و خلاصه‌سازی محتوا .</li>
+</ul>
+</li>
+
+<li><strong>پشتیبانی از سوال و پاسخ و خلاصه‌سازی:</strong>
+<ul>
+<li>بدون نیاز به ترکیب چند مدل، شما مستقیماً می‌توانید درباره‌ی محتوای صوت سؤال کنید یا آن را خلاصه کنید .</li>
+</ul>
+</li>
+
+<li><strong>تشخیص زبان خودکار و چندزبانه:</strong>
+<ul>
+<li>تشخیص خودکار زبان گفتار و عملکرد سطح بالا در زبان‌های مختلف .</li>
+</ul>
+</li>
+
+<li><strong>قابلیت Function Calling:</strong>
+<ul>
+<li>امکان راه‌اندازی مستقیم توابع، تماس با API‌ها یا اجرای فرایندهای پس‌زمینه براساس اهداف گفتاری کاربر، بدون نیاز به مرحله‌ی واسطه‌گری.</li>
+</ul>
+</li>
+
+<li><strong>درک متن دقیق:</strong>
+<ul>
+<li>با استفاده از هسته زبان پایه Mistral Small 3.1، مدل می‌تواند جایگزین مناسبی برای مدل‌های متنی Mistral باشد، خصوصاً برای درک کامل محتوای گفتاری.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h3>موارد کاربرد</h3>
+
+<ul>
+<li><strong>استفاده از مدل‌های مینی در محل (edge)</strong>: مناسب برای دستگاه‌ها یا اپلیکیشن‌هایی که آفلاین یا قرنطینه‌شده هستند.</li>
+
+<li><strong>نسخه‌ی تولیدی (Small)</strong>: مناسب استفاده در فضای ابری و محیط‌های سازمانی.</li>
+
+<li><strong>ویژگی‌های شرکتی:</strong> شامل قابلیت‌هایی مانند تشخیص بلندگوی صوت، حالت‌های احساسی، diarization (تشخیص و جداسازی بلندگوها)، امنیت و قابلیت استقرار در محیط داخلی (on-premise) .</li>
+</ul>
+<hr>
+<h3>مقرون‌به‌صرفگی</h3>
+
+<ul>
+<li>Voxtral <strong>نیم‌بهای</strong> سرویس‌های صوتی API بسته مانند Whisper یا GPT-4o-mini عمل می‌کند.</li>
+
+<li>نسخه‌ی Mini برای رونوشت‌نویسی صوت تا نیمی از هزینه‌ی Whisper را دارد، در حالی که نسخه‌ی Small تقریباً هم‌رده با ElevenLabs Scribe و باز هم نصف قیمت آن است.</li>
+</ul>
+<hr>
+<h3>شروع سریع برای توسعه‌دهندگان</h3>
+
+<ul>
+<li><strong>دانلود از Hugging Face</strong>: هر دو مدل ۲۴B و ۳B قابل دریافت و اجرا هستند.</li>
+
+<li><strong>استفاده از API</strong>: با یک فراخوان ساده می‌توانید Voxtral را در اپلیکیشن خود ادغام کنید—قیمت از $0.001/دقیقه آغاز می‌شود.</li>
+
+<li><strong>استفاده از Le Chat</strong>: قابلیت جدید به حالت صوتی در پلتفرم Le Chat افزوده شده؛ امکان بارگذاری صوت، رونوشت، سوال و خلاصه‌سازی فراهم است.</li>
+</ul>
+<hr>
+<h3>قابلیت‌های پیشرفته سازمانی</h3>
+
+<ul>
+<li><strong>پیاده‌سازی خصوصی (on‑premise)</strong> در مقیاس سازمانی با پشتیبانی Mistral برای تنظیم چند GPU یا Node با تمرکز بر بهره‌وری و هزینه.</li>
+
+<li><strong>فاین‌تون تخصصی (Domain-specific fine-tuning)</strong> برای حوزه‌هایی مانند حقوقی، پزشکی، پشتیبانی مشتری و رزومه‌سازی داده‌ها.</li>
+
+<li><strong>مدیریت پیشرفته‌ی محتوا</strong>: شامل تشخیص سخنگو، احساسی، diarization پیشرفته یا پشتیبانی از پنجره‌های زمانی طولانی‌تر.</li>
+
+<li><strong>پشتیبانی یکپارچه</strong>: دسترسی به منابع مهندسی و مشاوره برای ادغام Voxtral در فرایندهای موجود سازمان.</li>
+</ul>
+<hr>
+<h3>آینده نزدیک</h3>
+
+<ul>
+<li>برگزاری وبینار مشترک با Inworld در ۶ آگوست برای نمایش قابلیت گفتار-به-گفتار (speech-to-speech).</li>
+
+<li>به‌زودی ویژگی‌هایی نظیر: جداسازی بلندگو، برچسب‌های زمانی دقیق (timestamps)، تشخیص احساسات و صداهای غیرکلامی به پلتفرم اضافه خواهد شد.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<p>Mistral AI با <strong>Voxtral</strong> گام بزرگی در مسیر دموکراتیزه‌سازی AI صوتی برداشته، با مدلی متن‌باز، قدرتمند، چندزبانه، و مقرون‌به‌صرفه که برای مقیاس‌پذیری و استفاده سازمانی نیز آماده است. این حرکت، مرزبانی جدیدی در فضای ASR ارائه داده و مسیر توسعه برنامه‌های صوتی خلاقانه و کاربردی را هموار می‌کند.</p>
+
+<h3>ویژگی‌های کلیدی</h3>
+
+<ul>
+<li><strong>متن‌باز با مجوز Apache 2.0</strong>: هر دو نسخه قابل دسترسی و توسعه آزاد هستند.</li>
+
+<li><strong>پردازش طولانی‌مدت</strong>: توانایی درک و تبدیل تا ۳۰ دقیقه صوت (transcription) یا ۴۰ دقیقه تحلیل و Q&amp;A .</li>
+
+<li><strong>چندزبانه بودن</strong>: پشتیبانی از انگلیسی، اسپانیایی، فرانسوی، پرتغالی، هندی، آلمانی، هلندی، ایتالیایی و غیره .</li>
+
+<li><strong>درک معنایی و عملکرد Q&amp;A</strong>: امکان خلاصه‌سازی، پاسخ به پرسش‌ها و راه‌اندازی تابع و فرآیند پس‌زمینه via speech-enabled API.</li>
+</ul>
+<hr>
+<h3>مزیت رقابتی</h3>
+
+<ul>
+<li><strong>قیمت‌گذاری مقرون‌به‌صرفه</strong>: نسخه API از <strong>$0.001 در دقیقه</strong> شروع می‌شود؛ کمتر از نیمی از هزینه مدل‌هایی همچون OpenAI Whisper یا GPT‑4o‑mini.</li>
+
+<li><strong>عملکرد برجسته</strong>: مؤلفه‌ی Small در تمام بنچمارک‌ها بر Whisper، GPT‑4o‑mini و Gemini 2.5 Flash برتری دارد، و Mini نیز در بخش transcription ارزان‌تر و دقیق‌تر از Whisper عمل می‌کند.</li>
+</ul>
+<hr>
+<h3>کاربردهای واقعی</h3>
+
+<ul>
+<li><strong>استقرار در محل</strong>: نسخه Mini مناسب پردازش آفلاین و edge computing است، در حالی‌که نسخه Small برای سرورهای ابری یا محیط‌های تولیدی مناسب است .</li>
+
+<li><strong>قابلیت‌های سازمانی افزوده</strong>: شامل امنیت، پشتیبانی از سناریوهای خاص، شناسایی گوینده، تشخیص احساسات و diarization صوتی برای مشتریان شرکتی .</li>
+</ul>
+<hr>
+<h3>تحلیل اجمالی</h3>
+
+<ul>
+<li><strong>تحقق وعدهٔ صدا به عنوان رابط اصلی</strong>: Mistral با Voxtral گامی جدی در جهت جایگزینی مدل‌های بسته صوتی با یک راهکار متن‌باز و هوشمند برداشته.</li>
+
+<li><strong>پیشروی در بازار ASR</strong>: با قیمت پایین‌تر و عملکرد رقابتی، احتمال جذب کسب‌و‌کارهای کوچک و متوسط زیاد است؛ فقدان انحصار رقبای بزرگ را نشانهٔ قابل توجهی است.</li>
+
+<li><strong>فضای توسعه جامعه‌محور</strong>: انتشار بر Hugging Face و حضور در پلتفرم Le Chat مستقیماً توانایی توسعه‌دهندگان را افزایش می‌دهد.</li>
+</ul>
+
+<h3>جمع‌بندی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>نکته</th>
+<th>نتیجه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>نوع محصول</strong></td>
+<td>مدل صوتی متن‌باز حرفه‌ای مبتنی بر LLM</td>
+</tr>
+<tr>
+<td><strong>بازار هدف</strong></td>
+<td>کسب‌وکارها، توسعه‌دهندگان، صنایع edge/enterprise</td>
+</tr>
+<tr>
+<td><strong>برتری اصلی</strong></td>
+<td>ارزان‌تر و با کیفیت‌تر نسبت به رقیبان بسته</td>
+</tr>
+<tr>
+<td><strong>خطرات</strong></td>
+<td>نیاز به پشتیبانی اجتماعی، رقابت سخت با اکوسیستم‌های بسته و سرمایه‌گذاری کمتر فعلی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>معنی دقیق &#8220;دموکراتیزه کردن AI صوتی&#8221;</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>محور</th>
+<th>توضیح</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>دسترسی آزاد</strong></td>
+<td>انتشار مدل‌های هوش مصنوعی صوتی به‌صورت متن‌باز (مثل Voxtral از Mistral)، تا افراد و شرکت‌ها بدون هزینه یا محدودیت خاص از آن استفاده کنند.</td>
+</tr>
+<tr>
+<td><strong>کاهش وابستگی به انحصار</strong></td>
+<td>شکستن سلطه شرکت‌هایی مانند OpenAI، Google، Amazon و Anthropic که اغلب مدل‌های صوتی را به‌صورت بسته و تجاری ارائه می‌دهند.</td>
+</tr>
+<tr>
+<td><strong>توانمندسازی توسعه‌دهندگان مستقل</strong></td>
+<td>امکان ساخت اپلیکیشن‌ها، ابزارها و سرویس‌های محلی و خلاقانه توسط برنامه‌نویسان و استارتاپ‌ها، حتی در کشورهای در حال توسعه.</td>
+</tr>
+<tr>
+<td><strong>افزایش شفافیت</strong></td>
+<td>با انتشار کد و معماری مدل‌ها، امکان ارزیابی، اصلاح و بهینه‌سازی مدل‌های صوتی توسط جامعه متن‌باز فراهم می‌شود.</td>
+</tr>
+<tr>
+<td><strong>افزایش رقابت و نوآوری</strong></td>
+<td>مدل‌های متن‌باز باعث رشد سریع‌تر اکوسیستم هوش مصنوعی صوتی می‌شوند؛ زیرا موانع ورود پایین می‌آید.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>نمونه‌هایی از کاربرد دموکراتیزه‌سازی AI صوتی</h3>
+
+<ul>
+<li>ساخت دستیارهای صوتی بومی (مثلاً به زبان فارسی، عربی، هندی)</li>
+
+<li>ایجاد اپلیکیشن‌های آموزشی برای نابینایان یا سالمندان</li>
+
+<li>توسعه ربات‌های گفت‌وگو در بازی‌ها یا دنیای متاورس</li>
+
+<li>پیاده‌سازی سیستم‌های تبدیل گفتار به متن برای کسب‌وکارهای محلی</li>
+</ul>
+<hr>
+<h3>در مقابل چه چیزی قرار دارد؟</h3>
+
+<ul>
+<li>مدل‌های انحصاری مانند Whisper از OpenAI که با مجوز محدود و کد بسته منتشر شده‌اند.</li>
+
+<li>APIهای پولی که دسترسی رایگان یا دائمی به فناوری صوتی ندارند.</li>
+
+<li>مدل‌هایی که فقط در فضای ابری خاصی قابل اجرا هستند و در دستگاه‌های محلی یا Edge اجرا نمی‌شوند.</li>
+</ul>
+<hr>
+<h3>نتیجه‌گیری:</h3>
+
+<p><strong>دموکراتیزه کردن AI صوتی</strong> به معنای <strong>ایجاد عدالت دیجیتال در دسترسی به فناوری‌های صوتی هوشمند</strong> است؛ حرکتی که می‌تواند باعث توسعه متوازن‌تر، خلاقیت بیشتر، و استفاده کاربردی‌تر از هوش مصنوعی در سراسر جهان شود.</p>
+
+<h3>نمونه‌هایی از پروژه‌های مبتنی بر دموکراسی صوتی (Democratized Audio AI)</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>نام پروژه</th>
+<th>توضیحات</th>
+<th>سازمان/سازنده</th>
+<th>حوزه کاربرد</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Mozilla DeepSpeech</strong></td>
+<td>پروژه‌ای متن‌باز برای تبدیل گفتار به متن با استفاده از شبکه‌های عصبی عمیق</td>
+<td>Mozilla</td>
+<td>آموزش، دستیارهای صوتی، نرم‌افزارهای دسترس‌پذیر</td>
+</tr>
+<tr>
+<td><strong>Coqui TTS</strong></td>
+<td>پروژه متن‌باز مبتنی بر Tacotron2 و WaveGlow برای تبدیل متن به گفتار (TTS)</td>
+<td>تیم سابق Mozilla TTS</td>
+<td>دستیارهای صوتی، تولید محتوای صوتی، ربات‌ها</td>
+</tr>
+<tr>
+<td><strong>Whisper by OpenAI</strong></td>
+<td>مدل متن‌باز تشخیص گفتار با دقت بسیار بالا و پشتیبانی از چندین زبان</td>
+<td>OpenAI</td>
+<td>زیرنویس خودکار، پادکست‌نویسی، رونوشت جلسات</td>
+</tr>
+<tr>
+<td><strong>ElevenLabs Open Access Voice Cloning</strong></td>
+<td>ابزار تولید صدای شبیه انسان با امکان تمرین روی صدای کاربر</td>
+<td>ElevenLabs (محدود متن‌باز)</td>
+<td>تولید صدا، دوبله، آموزش</td>
+</tr>
+<tr>
+<td><strong>Voxtral by Mistral</strong></td>
+<td>مدل صوتی جدید متن‌باز با قابلیت چندوظیفه‌ای مانند STT و TTS</td>
+<td>Mistral AI (2025)</td>
+<td>اپلیکیشن‌های چندزبانه صوتی، ربات‌ها، ترجمه آنی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>فواید دموکراتیزه کردن هوش مصنوعی صوتی</h3>
+
+<ol>
+<li><strong>کاهش هزینه توسعه</strong>: استارتاپ‌ها و کسب‌وکارهای کوچک بدون نیاز به تیم‌های پیشرفته یا بودجه کلان می‌توانند از AI صوتی استفاده کنند.</li>
+
+<li><strong>افزایش تنوع زبانی و فرهنگی</strong>: گروه‌ها و ملت‌هایی با زبان‌های کم‌کاربرد نیز می‌توانند مدل‌های بومی ایجاد کنند.</li>
+
+<li><strong>افزایش نوآوری</strong>: باز بودن مدل‌ها سبب خلق راهکارهای خلاقانه در آموزش، سلامت، سرگرمی و تعامل انسان‌ماشین می‌شود.</li>
+
+<li><strong>توسعه مسئولانه‌تر</strong>: دسترسی عمومی می‌تواند شفافیت و بررسی همتاها را افزایش دهد و از سوءاستفاده جلوگیری کند.</li>
+</ol>
+
+<h3>جدول تحلیل پروژه‌های AI صوتی برای بازار ایران و آموزش زبان فارسی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>نام پروژه / مدل</th>
+<th>کاربرد در آموزش زبان فارسی</th>
+<th>نقاط قوت فنی</th>
+<th>چالش‌ها و محدودیت‌ها</th>
+<th>میزان تطبیق با نیاز بازار ایران</th>
+<th>پتانسیل بومی‌سازی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Voxtral (Mistral)</strong></td>
+<td>مناسب برای تولید محتوای صوتی آموزشی</td>
+<td>متن باز، سبک، توانایی پردازش real-time</td>
+<td>نبود پشتیبانی مستقیم از زبان فارسی</td>
+<td>متوسط</td>
+<td>بالا (با fine-tuning)</td>
+</tr>
+<tr>
+<td><strong>Whisper (OpenAI)</strong></td>
+<td>عالی در تشخیص گفتار فارسی</td>
+<td>دقت بالا، پشتیبانی از چند زبان</td>
+<td>سنگین بودن مدل، نیاز به سخت‌افزار قوی</td>
+<td>بالا</td>
+<td>بسیار بالا</td>
+</tr>
+<tr>
+<td><strong>Coqui STT / TTS</strong></td>
+<td>قابل استفاده در آموزش مکالمه فارسی</td>
+<td>متن باز، ماژولار، توسعه‌پذیر</td>
+<td>مدل‌های آماده فارسی ضعیف</td>
+<td>متوسط</td>
+<td>بالا</td>
+</tr>
+<tr>
+<td><strong>Mozilla DeepSpeech</strong></td>
+<td>مفید برای یادگیری تلفظ فارسی</td>
+<td>جامعه متن باز فعال، ساده‌سازی آموزش</td>
+<td>پروژه متوقف شده، نیاز به دیتای بومی</td>
+<td>پایین</td>
+<td>متوسط (نیاز به احیا)</td>
+</tr>
+<tr>
+<td><strong>Google Speech-to-Text / TTS</strong></td>
+<td>خوب در سرویس‌دهی فارسی</td>
+<td>دقت بالا، API قدرتمند</td>
+<td>هزینه بالا، عدم دسترسی در ایران</td>
+<td>متوسط</td>
+<td>پایین</td>
+</tr>
+<tr>
+<td><strong>Meta MMS (Massively Multilingual Speech)</strong></td>
+<td>پوشش گسترده زبانی</td>
+<td>تحت پوشش ده‌ها زبان</td>
+<td>فارسی ضعیف پوشش داده شده</td>
+<td>کم</td>
+<td>متوسط (با تقویت داده)</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>جمع‌بندی:</h3>
+
+<ul>
+<li><strong>بهترین گزینه‌ها برای آموزش زبان فارسی</strong>:
+<ul>
+<li><strong>Whisper</strong> برای تشخیص گفتار</li>
+
+<li><strong>Voxtral</strong> برای تولید صدای تعاملی و سریع</li>
+
+<li><strong>Coqui</strong> برای ایجاد سامانه‌های سفارشی‌سازی‌شده با هزینه پایین‌تر</li>
+</ul>
+</li>
+
+<li><strong>پروژه‌های با بیشترین پتانسیل بومی‌سازی</strong>:
+<ul>
+<li><strong>Coqui</strong> و <strong>Voxtral</strong> به دلیل ماهیت متن‌باز و پشتیبانی از fine-tuning</li>
+</ul>
+</li>
+</ul>
+
+<h3>پیشنهاد کاربردی برای ایران</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>نوع نیاز</th>
+<th>پیشنهاد مناسب</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>تشخیص گفتار فارسی (Speech-to-Text)</strong></td>
+<td>Whisper + DeepSpeech با دیتاست فارسی (مثل Common Voice یا FARSIDAT)</td>
+</tr>
+<tr>
+<td><strong>تولید گفتار فارسی (Text-to-Speech)</strong></td>
+<td>Coqui TTS یا آموزش مجدد روی Voxtral</td>
+</tr>
+<tr>
+<td><strong>دستیار صوتی یا ربات فارسی‌گو</strong></td>
+<td>ترکیب Coqui TTS + DeepSpeech یا Voxtral</td>
+</tr>
+<tr>
+<td><strong>کتاب صوتی یا آموزش محتوای گفتاری</strong></td>
+<td>Coqui + ElevenLabs (برای پروژه‌های خاص)</td>
+</tr>
+<tr>
+<td><strong>پژوهش یا توسعه بومی AI صوتی فارسی</strong></td>
+<td>Voxtral + DeepSpeech + دیتاست سفارشی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>تحلیل کاربردی پروژه‌ها برای بازار ایران و آموزش زبان فارسی</h3>
+
+<ol>
+<li><strong>DeepSpeech</strong>:
+<ul>
+<li><strong>قابلیت‌ها</strong>: از آنجا که <strong>DeepSpeech</strong> متن‌باز است، این پروژه می‌تواند در ایران برای ساخت سیستم‌های گفتار به متن با استفاده از دیتاست‌های فارسی مانند <strong>Common Voice</strong> و <strong>FARSIDAT</strong> کاربرد داشته باشد. این مدل به‌طور خاص برای توسعه اپلیکیشن‌های آفلاین و دستگاه‌های محلی (بدون نیاز به اینترنت) مفید است.</li>
+
+<li><strong>محدودیت‌ها</strong>: دقت مدل در زبان فارسی بستگی به دیتاست و منابع آموزشی دارد، بنابراین ممکن است نیاز به زمان و منابع زیادی برای آموزش مدل داشته باشد.</li>
+</ul>
+</li>
+
+<li><strong>Coqui TTS</strong>:
+<ul>
+<li><strong>قابلیت‌ها</strong>: به دلیل توانایی این پروژه در تولید صدای طبیعی و همچنین <strong>قابلیت شخصی‌سازی و آموزش مجدد</strong>، برای پروژه‌هایی که نیاز به تولید محتوای صوتی به زبان فارسی دارند (مثل کتاب‌های صوتی یا گویاسازی برای وب‌سایت‌ها)، مناسب است.</li>
+
+<li><strong>محدودیت‌ها</strong>: نیاز به داده‌های صوتی فارسی از پیش ضبط‌شده برای آموزش صدای طبیعی دارد. این یعنی اگر منابع صوتی کافی نباشد، کیفیت تولید صدا پایین خواهد آمد.</li>
+</ul>
+</li>
+
+<li><strong>Whisper by OpenAI</strong>:
+<ul>
+<li><strong>قابلیت‌ها</strong>: Whisper می‌تواند به‌سرعت در پروژه‌های تبدیل گفتار به متن (STT) در ایران به‌ویژه در محیط‌های آموزشی، جلسات، و پادکست‌ها برای زبان فارسی کاربرد داشته باشد.</li>
+
+<li><strong>محدودیت‌ها</strong>: محدودیت‌هایی در دقت و سفارشی‌سازی وجود دارد، به‌ویژه اگر بخواهیم زبان فارسی را به دقت به‌صورت خاص پردازش کنیم.</li>
+</ul>
+</li>
+
+<li><strong>ElevenLabs</strong>:
+<ul>
+<li><strong>قابلیت‌ها</strong>: تولید صدای طبیعی برای پروژه‌های دوبله فیلم و تولید محتوای صوتی با صداهای فارسی. این پروژه می‌تواند به تولید محتوای آموزشی صوتی و صدای گوینده‌های فارسی کمک کند.</li>
+
+<li><strong>محدودیت‌ها</strong>: برای دسترسی به ویژگی‌ها، نیاز به اشتراک ماهانه است و قابلیت دسترسی به مدل برای استفاده آزاد ندارد.</li>
+</ul>
+</li>
+
+<li><strong>Voxtral by Mistral</strong>:
+<ul>
+<li><strong>قابلیت‌ها</strong>: با توانایی‌های متعدد در پردازش گفتار و متن، Voxtral می‌تواند در پروژه‌های پیچیده‌تر فارسی‌سازی و تولید گفتار یا تبدیل گفتار به متن برای کاربردهای مختلف مانند ربات‌های گفتگو و پشتیبانی مشتری به زبان فارسی استفاده شود.</li>
+
+<li><strong>محدودیت‌ها</strong>: به‌دلیل تازه بودن این پروژه، منابع آموزشی و پشتیبانی فارسی ممکن است محدود باشد، اما پتانسیل بالایی برای رشد و توسعه دارد.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h3><strong>پیشنهادات برای بازار ایران</strong></h3>
+
+<ul>
+<li><strong>آموزش زبان فارسی</strong>: استفاده از <strong>DeepSpeech</strong> یا <strong>Whisper</strong> برای ایجاد اپلیکیشن‌های آموزشی که نیاز به دقت بالا در تشخیص و تبدیل گفتار به متن دارند.</li>
+
+<li><strong>تولید محتوای صوتی</strong>: استفاده از <strong>Coqui TTS</strong> و <strong>ElevenLabs</strong> برای ساخت محتوای صوتی (کتاب‌های صوتی، گویاسازی، و دوبله).</li>
+
+<li><strong>دستیارهای صوتی فارسی</strong>: پروژه‌های مبتنی بر <strong>Voxtral</strong> می‌توانند راه‌حل‌های مناسبی برای ساخت دستیارهای صوتی و ربات‌های گفتگو به زبان فارسی ارائه دهند.</li>
+</ul>
+
+<h3>عنوان طرح:</h3>
+
+<p><strong>&#8220;هوش‌آوا&#8221;</strong> – پلتفرم تولید محتوای تعاملی فارسی مبتنی بر هوش مصنوعی صوتی</p>
+<hr>
+<h3>خلاصه اجرایی (Executive Summary):</h3>
+
+<p>هوش‌آوا یک پلتفرم SaaS است که با بهره‌گیری از مدل‌های متن‌باز مانند <strong>Voxtral</strong>، <strong>Whisper</strong> و <strong>Coqui TTS/STT</strong>، به تولیدکنندگان محتوا، معلمان، موسسات آموزشی و برندها امکان می‌دهد محتوای صوتی تعاملی با کیفیت، سریع و کم‌هزینه در زبان فارسی تولید کنند. این سرویس در قالب وب اپلیکیشن، API، و پلاگین برای پلتفرم‌هایی مانند WordPress و LMSها عرضه می‌شود.</p>
+
+<h3>اهداف کلیدی:</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>بازه زمانی</th>
+<th>هدف</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3 ماهه</td>
+<td>ساخت MVP با قابلیت تبدیل متن به گفتار فارسی و بالعکس</td>
+</tr>
+<tr>
+<td>6 ماهه</td>
+<td>راه‌اندازی پنل تولید محتوای تعاملی با خروجی صوتی و تصویری</td>
+</tr>
+<tr>
+<td>12 ماهه</td>
+<td>جذب 100 مشتری سازمانی و 5000 کاربر فردی فعال</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>مشکل / نیاز بازار:</h3>
+
+<ul>
+<li>نبود ابزار حرفه‌ای فارسی‌زبان برای <strong>تولید محتوای صوتی تعاملی</strong></li>
+
+<li>هزینه بالای دوبله و ضبط صدا</li>
+
+<li>عدم دسترسی به ابزارهای AI پیشرفته به دلیل تحریم‌ها</li>
+
+<li>نیاز به یادگیری تعاملی در آموزش آنلاین و محتوای دیجیتال</li>
+</ul>
+<hr>
+<h3>راه‌حل ما:</h3>
+
+<p>پلتفرم هوش‌آوا با تمرکز بر:</p>
+
+<ol>
+<li>تولید صدای انسان‌مانند فارسی (با انتخاب لحن، سرعت، سن، جنسیت)</li>
+
+<li>بازشناسی گفتار فارسی (STT) با دقت بالا</li>
+
+<li>تولید محتوای تعاملی (سوال و جواب، کوییز صوتی، تمرین گفتاری)</li>
+
+<li>آموزش مبتنی بر صدا برای یادگیری زبان، آموزش کارکنان، داستان‌گویی و &#8230;</li>
+</ol>
+
+<h3>بازار هدف:</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>بخش بازار</th>
+<th>مشخصات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>آموزش آنلاین</td>
+<td>مدارس، دانشگاه‌ها، استارتاپ‌های آموزش زبان مثل فرادرس، نوار، فیدیبو</td>
+</tr>
+<tr>
+<td>کسب‌وکارها</td>
+<td>برندهایی که محتوای صوتی تولید می‌کنند (مثلاً فروشگاه‌های آنلاین یا پادکست‌ها)</td>
+</tr>
+<tr>
+<td>افراد</td>
+<td>معلمان، یوتیوبرها، تولیدکنندگان محتوا در اینستاگرام و تلگرام</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>مدل درآمدی (Revenue Model):</h3>
+
+<ol>
+<li><strong>اشتراک ماهانه SaaS</strong> (Basic، Pro، Enterprise)</li>
+
+<li><strong>پرداخت به ازای استفاده API</strong> (در هر 1000 کاراکتر یا دقیقه صوتی)</li>
+
+<li><strong>سفارشی‌سازی و خدمات B2B</strong> برای مدارس، پادکسترها، سازمان‌ها</li>
+
+<li>فروش <strong>Voice Packهای اختصاصی (لهجه، شخصیت)</strong></li>
+</ol>
+
+<h3>منابع فنی و مدل‌های پایه:</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>تکنولوژی</th>
+<th>استفاده</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Voxtral</strong></td>
+<td>تولید صدای سریع با inference پایین</td>
+</tr>
+<tr>
+<td><strong>Whisper</strong></td>
+<td>تبدیل گفتار به متن فارسی (STT)</td>
+</tr>
+<tr>
+<td><strong>Coqui TTS</strong></td>
+<td>تولید گفتار سفارشی با امکان آموزش صداهای جدید</td>
+</tr>
+<tr>
+<td><strong>HuggingFace Transformers</strong></td>
+<td>مدیریت و fine-tune مدل‌ها</td>
+</tr>
+<tr>
+<td><strong>Python + FastAPI + Vue/React</strong></td>
+<td>توسعه پلتفرم</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>تحلیل رقبا (خلاصه):</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>رقیب</th>
+<th>وضعیت در ایران</th>
+<th>مزیت ما</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Google TTS</td>
+<td>تحریم، دسترسی محدود</td>
+<td>دسترسی کامل داخلی</td>
+</tr>
+<tr>
+<td>ElevenLabs</td>
+<td>بدون زبان فارسی</td>
+<td>تمرکز کامل بر زبان فارسی</td>
+</tr>
+<tr>
+<td>ReSpeecher / Murf</td>
+<td>قیمت بالا، بدون پشتیبانی فارسی</td>
+<td>قیمت مناسب، فارسی محور</td>
+</tr>
+<tr>
+<td>سرویس‌های ایرانی (مثل گوینده‌یار)</td>
+<td>کیفیت پایین</td>
+<td>کیفیت AI استاندارد جهانی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>ساختار تیم اولیه پیشنهادی:</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>نقش</th>
+<th>نفرات پیشنهادی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>مدیر محصول</td>
+<td>1</td>
+</tr>
+<tr>
+<td>توسعه‌دهنده AI</td>
+<td>1-2</td>
+</tr>
+<tr>
+<td>توسعه‌دهنده فرانت‌اند</td>
+<td>1</td>
+</tr>
+<tr>
+<td>پشتیبان فنی</td>
+<td>1</td>
+</tr>
+<tr>
+<td>بازاریاب دیجیتال</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>برآورد مالی اولیه (3 تا 6 ماه اول):</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ردیف هزینه</th>
+<th>مبلغ تقریبی (تومان)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>سرور و GPU</td>
+<td>80,000,000</td>
+</tr>
+<tr>
+<td>توسعه اولیه MVP</td>
+<td>150,000,000</td>
+</tr>
+<tr>
+<td>مارکتینگ و تبلیغات اولیه</td>
+<td>60,000,000</td>
+</tr>
+<tr>
+<td>حقوق تیم (3 ماه)</td>
+<td>300,000,000</td>
+</tr>
+<tr>
+<td>کل تخمینی</td>
+<td><strong>590,000,000 تومان</strong></td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>استراتژی Go-To-Market:</h3>
+
+<ol>
+<li>جذب کاربران اولیه از طریق همکاری با مدرس‌ها و پادکسترهای ایرانی</li>
+
+<li>ارائه نسخه رایگان با امکانات محدود برای تست</li>
+
+<li>برگزاری کمپین‌های مارکتینگ در آپارات، یوتیوب، اینستاگرام</li>
+
+<li>همکاری با پلتفرم‌های آموزشی ایرانی مثل فرادرس، کارنکن، نوار</li>
+</ol>
+<hr>
+<h3>شاخص‌های کلیدی موفقیت (KPIs):</h3>
+
+<ul>
+<li>تعداد محتوای تولیدشده توسط کاربران</li>
+
+<li>نرخ بازگشت مشتریان</li>
+
+<li>تعداد API call روزانه</li>
+
+<li>رشد کاربران سازمانی</li>
+</ul>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-17T10:35:01.000Z","children":"July 17, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["13"," ","min read"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Voxtral اولین مدل صوتی هوش مصنوعی متن‌باز شرکت Mistral منتشر شد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"با افزایش قابلیت‌های سیستم‌های هوش مصنوعی، گفتار به سرعت در حال تبدیل شدن به روش پیش‌فرض ارتباط ما با ماشین‌ها است. استارتاپ هوش مصنوعی فرانسوی میسترال با اولین مدل باز خود وارد رقابت صوتی شده است و قصد دارد تسلط سیستم‌های شرکتی محصور را با گزینه‌های باز به چالش بکشد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2e:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2f:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","democratizing-ai-audio",{"children":["$","bdi",null,{"children":["#","Democratizing AI Audio"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","hugging-face",{"children":["$","bdi",null,{"children":["#","Hugging Face"]}]}],["$","span","llm",{"children":["$","bdi",null,{"children":["#","LLM"]}]}],["$","span","mistral",{"children":["$","bdi",null,{"children":["#","Mistral"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"Linked portfolio products"}],["$","div",null,{"children":[["$","$L3","farsio",{"href":"/en/products/farsio","children":["Farsio"," ↗"]}],["$","$L3","idehjo",{"href":"/en/products/idehjo","children":["IdehJo"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-11826",{"href":"/en/news/متا-مدل-ai-جدیدی-برای-رقابت-با-chatgpt-و-gemini-برنامه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-11T08:11:49.000Z","children":"December 11, 2025"}],["$","h3",null,{"children":"متا مدل AI جدیدی برای رقابت با ChatGPT و Gemini برنامه‌ریزی می‌کند"}],["$","p",null,{"children":"مدل‌های باز AI را رقابتی‌تر می‌کند، ممکن است ۲۲٪ توسعه‌دهندگان را از OpenAI دور کند و رقابت با Google را داغ‌تر سازد."}]]}],["$","$L3","legacy-10960",{"href":"/en/news/عرضه-رسمی-gemini-3-توسط-گوگل","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-22T09:14:04.000Z","children":"November 22, 2025"}],["$","h3",null,{"children":"عرضه رسمی Gemini 3 توسط گوگل"}],["$","p",null,{"children":"این یک جهش بزرگ برای گوگل است، چون به جای نگه‌داشتن مدل LLM در اپلیکیشن‌های محدود، آن را به هسته‌ی تجربه‌ی جستجو وارد کرده است. یعنی هوش مصنوعی نقش “هم‌فکر” (thought partner) را در جستجو و کارهای روزمره کاربران بازی می‌کند."}]]}],["$","$L3","legacy-10412",{"href":"/en/news/رقابت-زیرساختی-ai؛-دادهسِنتَرها-و-ا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-05T08:16:36.000Z","children":"November 5, 2025"}],["$","h3",null,{"children":"«رقابت زیرساختی AI»؛ داده‌سِنتَرها و انرژی در خط مقدم"}],["$","p",null,{"children":"گزارش می‌گوید که رقابت جهانی برای تسلط در هوش مصنوعی اکنون کمتر در حوزه کد یا مدل است و بیشتر در اختیار کسانی است که زیرساخت فیزیکی شامل داده‌سِنتَرها، تراشه‌ها و انرژی را کنترل می‌کنند. مصرف برق مراکز داده در Амерکا حدود ۴.۴٪ از کل مصرف برق در ۲۰۲۳ بوده و پیش‌بینی می‌شود تا ۲۰۲۸ به ۱۲٪ برسد."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/گسترش-قابلیت-تماس-خودکار-هوش-مصنوعی-تو","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"گسترش قابلیت تماس خودکار هوش مصنوعی توسط گوگل"}]]}],["$","$L3",null,{"href":"/en/news/ارزشگذاری-۱۲-میلیارد-دلاری-استارتاپ","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"ارزش‌گذاری ۱۲ میلیارد دلاری استارتاپ هوش مصنوعی  Thinking Machines Lab میرا موراتی"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Voxtral اولین مدل صوتی هوش مصنوعی متن‌باز شرکت Mistral منتشر شد | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"با افزایش قابلیت‌های سیستم‌های هوش مصنوعی، گفتار به سرعت در حال تبدیل شدن به روش پیش‌فرض ارتباط ما با ماشین‌ها است. استارتاپ هوش مصنوعی فرانسوی میسترال با اولین مدل باز خود وارد رقابت صوتی شده است و قصد دارد تسلط سیستم‌های شرکتی محصور را با گزینه‌های باز به چالش بکشد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/voxtral-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D9%85%D8%AF%D9%84-%D8%B5%D9%88%D8%AA%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%85%D8%AA%D9%86%D8%A8%D8%A7%D8%B2-%D8%B4%D8%B1/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/voxtral-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D9%85%D8%AF%D9%84-%D8%B5%D9%88%D8%AA%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%85%D8%AA%D9%86%D8%A8%D8%A7%D8%B2-%D8%B4%D8%B1/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/voxtral-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D9%85%D8%AF%D9%84-%D8%B5%D9%88%D8%AA%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%85%D8%AA%D9%86%D8%A8%D8%A7%D8%B2-%D8%B4%D8%B1/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/voxtral-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D9%85%D8%AF%D9%84-%D8%B5%D9%88%D8%AA%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%85%D8%AA%D9%86%D8%A8%D8%A7%D8%B2-%D8%B4%D8%B1/"}],["$","meta","16",{"property":"og:title","content":"Voxtral اولین مدل صوتی هوش مصنوعی متن‌باز شرکت Mistral منتشر شد"}],["$","meta","17",{"property":"og:description","content":"با افزایش قابلیت‌های سیستم‌های هوش مصنوعی، گفتار به سرعت در حال تبدیل شدن به روش پیش‌فرض ارتباط ما با ماشین‌ها است. استارتاپ هوش مصنوعی فرانسوی میسترال با اولین مدل باز خود وارد رقابت صوتی شده است و قصد دارد تسلط سیستم‌های شرکتی محصور را با گزینه‌های باز به چالش بکشد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/voxtral-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D9%85%D8%AF%D9%84-%D8%B5%D9%88%D8%AA%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%85%D8%AA%D9%86%D8%A8%D8%A7%D8%B2-%D8%B4%D8%B1/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}]}],"$L2d"]}]
+10:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+16:true
+30:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1d:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1e:["$","meta","24",{"property":"og:image:alt","content":"Voxtral اولین مدل صوتی هوش مصنوعی متن‌باز شرکت Mistral منتشر شد"}]
+1f:["$","meta","25",{"property":"og:type","content":"article"}]
+20:["$","meta","26",{"property":"article:published_time","content":"2025-07-17T10:35:01.000Z"}]
+21:["$","meta","27",{"property":"article:modified_time","content":"2025-07-17T10:47:32.000Z"}]
+22:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+23:["$","meta","29",{"name":"twitter:title","content":"Voxtral اولین مدل صوتی هوش مصنوعی متن‌باز شرکت Mistral منتشر شد"}]
+24:["$","meta","30",{"name":"twitter:description","content":"با افزایش قابلیت‌های سیستم‌های هوش مصنوعی، گفتار به سرعت در حال تبدیل شدن به روش پیش‌فرض ارتباط ما با ماشین‌ها است. استارتاپ هوش مصنوعی فرانسوی میسترال با اولین مدل باز خود وارد رقابت صوتی شده است و قصد دارد تسلط سیستم‌های شرکتی محصور را با گزینه‌های باز به چالش بکشد."}]
+25:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+26:["$","meta","32",{"name":"twitter:image:alt","content":"Voxtral اولین مدل صوتی هوش مصنوعی متن‌باز شرکت Mistral منتشر شد"}]
+27:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+28:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+29:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2a:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2b:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2c:["$","$L30","38",{}]
+2d:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

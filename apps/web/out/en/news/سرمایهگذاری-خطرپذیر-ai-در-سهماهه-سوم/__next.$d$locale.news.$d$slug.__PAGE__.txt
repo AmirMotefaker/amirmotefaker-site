@@ -1,0 +1,143 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T754,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/سرمایهگذاری-خطرپذیر-ai-در-سهماهه-سوم#article","headline":"سرمایه‌گذاری خطرپذیر AI در سه‌ماهه سوم رکورد شکست","description":"طبق گزارش Reuters، سرمایه‌گذاری VC در شرکت‌های AI در سه‌ماهه سوم ۲۰۲۵ نسبت به سال قبل ۳۸٪ افزایش یافته و به حدود ۹۷ میلیارد دلار رسیده است. تقریباً ۴۶٪ از کل سرمایه‌گذاری خطرپذیر جهانی به AI اختصاص یافته است.","inLanguage":"en-US","datePublished":"2025-10-08T07:48:00.000Z","dateModified":"2025-10-08T07:55:29.000Z","articleSection":"سرمایه‌گذاری","keywords":"AI, ChatGPT, GPU, PitchBook, SaaS, VC, Venture Capital, پرایم سیستم, هوش مصنوعی","wordCount":600,"timeRequired":"PT3M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/سرمایهگذاری-خطرپذیر-ai-در-سهماهه-سوم"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/سرمایهگذاری-خطرپذیر-ai-در-سهماهه-سوم#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"سرمایه‌گذاری","item":"https://amirmotefaker.ir/en/news/سرمایهگذاری-خطرپذیر-ai-در-سهماهه-سوم"}]}]}4:T215d,<p>طبق گزارش Reuters، <a href="https://www.reuters.com/business/ai-venture-funding-continued-surge-third-quarter-data-shows-2025-10-06/" target="_blank">سرمایه‌گذاری VC</a> در شرکت‌های AI در سه‌ماهه سوم ۲۰۲۵ نسبت به سال قبل <strong>۳۸٪ افزایش یافته</strong> و به حدود <strong>۹۷ میلیارد دلار</strong> رسیده است. تقریباً <strong>۴۶٪ از کل سرمایه‌گذاری خطرپذیر جهانی</strong> به AI اختصاص یافته است. <br><strong>تحلیل:</strong></p>
+
+<ul>
+<li>این نشان می‌دهد که سرمایه‌گذاران بخش عمده‌ای از منابع خود را به AI اختصاص داده‌اند.</li>
+
+<li>فشاری بر استارتاپ‌های غیر-AI ایجاد می‌کند تا یا خود را AI-محور کنند یا از بازار عقب بمانند.</li>
+
+<li>بخشی از این سرمایه‌ها به زیرساخت‌ها، ذخیره‌سازی، پردازش و سخت‌افزار می‌رود — یعنی همان حوزه‌ای که قبلاً کمتر توجه شده بود.</li>
+</ul>
+
+<h3>۱. تغییر الگوی سرمایه‌گذاری جهانی</h3>
+
+<p>۹۷ میلیارد دلار یعنی تقریباً نیمی از کل سرمایه‌گذاری خطرپذیر دنیا در سه‌ماهه اخیر به AI اختصاص یافته؛ این نشون می‌ده <strong>AI از یک حوزه‌ی نوظهور به یک الزام در استراتژی‌های سرمایه‌گذاری تبدیل شده</strong>.<br>در واقع، صندوق‌های VC دیگه فقط دنبال “نوآوری” نیستن — بلکه دنبال “هوش مصنوعی در هر چیز” هستن:</p>
+
+<blockquote>
+<p>از فین‌تک و سلامت گرفته تا آموزش، لجستیک، و حتی کشاورزی.</p>
+</blockquote>
+
+<p>به بیان ساده‌تر، اگر یک استارتاپ نتونه نشون بده چطور AI توی مدلش نقش داره، احتمالاً به‌راحتی جذب سرمایه نخواهد شد.</p>
+<hr>
+<h3>۲. ورود جدی سرمایه‌ها به لایه‌های زیرساختی</h3>
+
+<p>نکته مهم این دوره اینه که برخلاف موج سال ۲۰۲۳ که بیشتر سرمایه‌ها به <strong>مدل‌ها و اپلیکیشن‌ها</strong> (مثل ChatGPT-cloneها) می‌رفت، حالا تمرکز سرمایه‌گذاران رفته سمت <strong>لایه زیرساختی AI</strong>:</p>
+
+<ul>
+<li>دیتاسنترها و سرورهای GPU</li>
+
+<li>بهینه‌سازی انرژی و خنک‌سازی مراکز داده</li>
+
+<li>نرم‌افزارهای orchestration و deployment مدل‌ها</li>
+
+<li>و حتی <strong>شرکت‌های تولید حافظه، شبکه، و ذخیره‌سازی</strong></li>
+</ul>
+
+<p>یعنی سرمایه‌گذاران فهمیدن رشد AI بدون زیرساخت پایدار و مقیاس‌پذیر ممکن نیست.</p>
+<hr>
+<h3>۳. اثر دومینو بر استارتاپ‌های غیر-AI</h3>
+
+<p>با این حجم از تزریق سرمایه، استارتاپ‌هایی که هنوز از AI استفاده نمی‌کنن، تحت فشار مستقیم قرار می‌گیرن. دو مسیر در پیش دارن:</p>
+
+<ol>
+<li><strong>Pivot به سمت AI</strong> (افزودن ماژول‌های تحلیلی یا اتوماسیون هوشمند)،</li>
+
+<li>یا <strong>از دست دادن جذابیت سرمایه‌گذاری</strong> در چند سال آینده.</li>
+</ol>
+
+<p>به همین دلیل، بسیاری از استارتاپ‌های SaaS، مارکت‌پلیس، و حتی تجارت الکترونیک شروع کردن به <strong>AI-ifying</strong> شدن – صرفاً برای بقا در اکوسیستم جذب سرمایه.</p>
+<hr>
+<h3>۴. تمرکز جغرافیایی سرمایه‌ها</h3>
+
+<p>بر اساس داده‌های Reuters و PitchBook، بیشترین سهم سرمایه‌گذاری:</p>
+
+<ul>
+<li>ایالات متحده (حدود ۶۰٪ از کل)،</li>
+
+<li>اتحادیه اروپا (۲۲٪ با رشد قابل توجه در فرانسه و آلمان)،</li>
+
+<li>آسیا (۱۸٪ با محوریت هند و سنگاپور).</li>
+</ul>
+
+<p>چین همچنان در لیست رسمی حضور پررنگی نداره به دلیل محدودیت‌های داده و تحریم‌های تراشه.</p>
+<hr>
+<h3>۵. پیش‌بینی آینده کوتاه‌مدت</h3>
+
+<p>اگر روند فعلی ادامه پیدا کنه:</p>
+
+<ul>
+<li>احتمالاً در سال ۲۰۲۶، سرمایه‌گذاری جهانی در AI از <strong>۴۰۰ میلیارد دلار عبور</strong> می‌کنه.</li>
+
+<li><strong>ادغام و تملک (M&amp;A)</strong> بین استارتاپ‌های کوچک‌تر AI شدت می‌گیره.</li>
+
+<li>و اکوسیستم AI از فاز «هیجان مدل‌سازی» به فاز «کاربرد و بهره‌وری اقتصادی» وارد می‌شه.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی:</h3>
+
+<p>افزایش ۳۸٪ سرمایه‌گذاری، نشانه‌ی هیجان نیست — نشانه‌ی بلوغ اکوسیستم هوش مصنوعی‌ست.<br>در این فاز، پول دیگر صرف “ساخت یک چت‌بات جدید” نمی‌شود، بلکه به سمت “ساخت زیرساختی که ده‌ها مدل بتوانند روی آن کار کنند” می‌رود.<br>به زبان ساده:</p>
+
+<blockquote>
+<p>اگر ۲۰۲۳ سال مدل‌ها بود، ۲۰۲۵ سال زیرساخت‌ها و بهره‌وری است.</p>
+</blockquote>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"سرمایه‌گذاری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-08T07:48:00.000Z","children":"October 8, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["3"," ","min read"]}],[["$","span","سرمایهگذاری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سرمایه‌گذاری"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"سرمایه‌گذاری خطرپذیر AI در سه‌ماهه سوم رکورد شکست"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"طبق گزارش Reuters، سرمایه‌گذاری VC در شرکت‌های AI در سه‌ماهه سوم ۲۰۲۵ نسبت به سال قبل ۳۸٪ افزایش یافته و به حدود ۹۷ میلیارد دلار رسیده است. تقریباً ۴۶٪ از کل سرمایه‌گذاری خطرپذیر جهانی به AI اختصاص یافته است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","pitchbook",{"children":["$","bdi",null,{"children":["#","PitchBook"]}]}],["$","span","saas",{"children":["$","bdi",null,{"children":["#","SaaS"]}]}],["$","span","vc",{"children":["$","bdi",null,{"children":["#","VC"]}]}],["$","span","venture-capital",{"children":["$","bdi",null,{"children":["#","Venture Capital"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-9244",{"href":"/en/news/سرمایهگذاری-خطرپذیر-ai-به-رکورد-جدیدی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-06T09:29:31.000Z","children":"October 6, 2025"}],["$","h3",null,{"children":"سرمایه‌گذاری خطرپذیر AI به رکورد جدیدی رسیده است"}],["$","p",null,{"children":"بخش اعظم سرمایه‌گذاری‌ها به شرکت‌های AI اختصاص دارد و استارتاپ‌های غیر AI با دشواری بیشتری در جذب منابع مواجه هستند."}]]}],["$","$L3","legacy-10555",{"href":"/en/news/ارزیابی-بیشازحد-ارزش-سهام-ai؛-خطر-حباب","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-09T09:44:26.000Z","children":"November 9, 2025"}],["$","h3",null,{"children":"ارزیابی بیش‌ازحد ارزش سهام AI؛ خطر حباب؟"}],["$","p",null,{"children":"این خبر تصویری از نگرانی سرمایه‌گذاران است که بعد از موج اول هیجان AI، اکنون به بازده واقعی و مدت‌دار پروژه‌ها نگاه می‌کنند."}]]}],["$","$L3","legacy-10207",{"href":"/en/news/ibm-گزارش-میدهد-دو-سوم-شرکتهای-بزرگ-در","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-28T09:01:06.000Z","children":"October 28, 2025"}],["$","h3",null,{"children":"IBM گزارش می‌دهد: دو-سوم شرکت‌های بزرگ در منطقه EMEA از AI سود قابل‌توجه گرفته‌اند"}],["$","p",null,{"children":"طبق گزارش جدید IBM که روی بیش از ۳٬۵۰۰ مدیر ارشد در کشورهای اروپا، خاورمیانه و آفریقا منتشر شده، حدود ۶۶٪ از شرکت‌ها بیان کرده‌اند که هوش مصنوعی به بهبود «بهره‌وری عملیاتی» آن‌ها کمک کرده است."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/روند-مشارکت-amd-و-openai-در-تأمین-تراشه-ai","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"روند مشارکت AMD و OpenAI در تأمین تراشه AI"}]]}],["$","$L3",null,{"href":"/en/news/بیاعتمادی-مشتریان-به-چتباتها-تهد","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"بی‌اعتمادی مشتریان به چت‌بات‌ها تهدید وفاداری برند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"سرمایه‌گذاری خطرپذیر AI در سه‌ماهه سوم رکورد شکست | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"طبق گزارش Reuters، سرمایه‌گذاری VC در شرکت‌های AI در سه‌ماهه سوم ۲۰۲۵ نسبت به سال قبل ۳۸٪ افزایش یافته و به حدود ۹۷ میلیارد دلار رسیده است. تقریباً ۴۶٪ از کل سرمایه‌گذاری خطرپذیر جهانی به AI اختصاص یافته است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AE%D8%B7%D8%B1%D9%BE%D8%B0%DB%8C%D8%B1-ai-%D8%AF%D8%B1-%D8%B3%D9%87%D9%85%D8%A7%D9%87%D9%87-%D8%B3%D9%88%D9%85/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AE%D8%B7%D8%B1%D9%BE%D8%B0%DB%8C%D8%B1-ai-%D8%AF%D8%B1-%D8%B3%D9%87%D9%85%D8%A7%D9%87%D9%87-%D8%B3%D9%88%D9%85/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AE%D8%B7%D8%B1%D9%BE%D8%B0%DB%8C%D8%B1-ai-%D8%AF%D8%B1-%D8%B3%D9%87%D9%85%D8%A7%D9%87%D9%87-%D8%B3%D9%88%D9%85/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AE%D8%B7%D8%B1%D9%BE%D8%B0%DB%8C%D8%B1-ai-%D8%AF%D8%B1-%D8%B3%D9%87%D9%85%D8%A7%D9%87%D9%87-%D8%B3%D9%88%D9%85/"}],["$","meta","16",{"property":"og:title","content":"سرمایه‌گذاری خطرپذیر AI در سه‌ماهه سوم رکورد شکست"}],["$","meta","17",{"property":"og:description","content":"طبق گزارش Reuters، سرمایه‌گذاری VC در شرکت‌های AI در سه‌ماهه سوم ۲۰۲۵ نسبت به سال قبل ۳۸٪ افزایش یافته و به حدود ۹۷ میلیارد دلار رسیده است. تقریباً ۴۶٪ از کل سرمایه‌گذاری خطرپذیر جهانی به AI اختصاص یافته است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AE%D8%B7%D8%B1%D9%BE%D8%B0%DB%8C%D8%B1-ai-%D8%AF%D8%B1-%D8%B3%D9%87%D9%85%D8%A7%D9%87%D9%87-%D8%B3%D9%88%D9%85/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"سرمایه‌گذاری خطرپذیر AI در سه‌ماهه سوم رکورد شکست"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-10-08T07:48:00.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-10-08T07:55:29.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"سرمایه‌گذاری خطرپذیر AI در سه‌ماهه سوم رکورد شکست"}]
+20:["$","meta","30",{"name":"twitter:description","content":"طبق گزارش Reuters، سرمایه‌گذاری VC در شرکت‌های AI در سه‌ماهه سوم ۲۰۲۵ نسبت به سال قبل ۳۸٪ افزایش یافته و به حدود ۹۷ میلیارد دلار رسیده است. تقریباً ۴۶٪ از کل سرمایه‌گذاری خطرپذیر جهانی به AI اختصاص یافته است."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"سرمایه‌گذاری خطرپذیر AI در سه‌ماهه سوم رکورد شکست"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

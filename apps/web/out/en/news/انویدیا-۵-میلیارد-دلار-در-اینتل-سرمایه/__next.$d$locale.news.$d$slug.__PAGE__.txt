@@ -1,0 +1,182 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T83d,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/انویدیا-۵-میلیارد-دلار-در-اینتل-سرمایه#article","headline":"انویدیا ۵ میلیارد دلار در اینتل سرمایه‌گذاری می‌کند و رقیب خود را به شریک خود تبدیل می‌کند","description":"سرمایه‌گذاری ۵ میلیارد دلاری NVIDIA در Intel، رقیب را به شریک استراتژیک تبدیل می‌کند و Intel را در مسیر احیا قرار می‌دهد، در حالی که NVIDIA نفوذ سیاسی و فنی کسب می‌کند. این خبر، با افزایش سهام Intel و حمایت ترامپ، بخشی از تلاش‌های آمریکا برای تسلط بر AI است، اما چالش‌هایی مانند تأیید نظارتی و رقابت با TSMC وجود دارد.","inLanguage":"en-US","datePublished":"2025-09-21T09:10:19.000Z","dateModified":"2025-09-21T09:11:49.000Z","articleSection":"سرمایه‌گذاری","keywords":"AI, AMD, GPU, Intel, Nvidia, TSMC, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/انویدیا-۵-میلیارد-دلار-در-اینتل-سرمایه"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/انویدیا-۵-میلیارد-دلار-در-اینتل-سرمایه#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"سرمایه‌گذاری","item":"https://amirmotefaker.ir/en/news/انویدیا-۵-میلیارد-دلار-در-اینتل-سرمایه"}]}]}4:T3099,<p>خبر سرمایه‌گذاری ۵ میلیارد دلاری <a href="https://www.reuters.com/world/asia-pacific/view-nvidias-5-billion-bet-intel-2025-09-18/" target="_blank">NVIDIA</a> در Intel، که در ۱۸ سپتامبر ۲۰۲۵ (سه‌شنبه) اعلام شد، یکی از<a href="https://www.wsj.com/tech/ai/nvidia-intel-5-billion-investment-ad940533" target="_blank"> بزرگ‌ترین اتحادهای استراتژیک در صنعت نیمه‌رساناها</a> در سال‌های اخیر است. این معامله نه تنها <a href="https://techcrunch.com/2025/09/18/nvidia-buys-5-billion-stake-in-intel-planning-ai-chip-collaboration/" target="_blank">Intel</a> را از بحران نجات می‌دهد، بلکه NVIDIA را به عنوان سهامدار عمده (حدود ۴%) در رقیب سابق خود قرار می‌دهد و همکاری عمیقی در توسعه محصولات AI برای دیتاسنترها و PCها را آغاز می‌کند. بر اساس محتوای مقالات TechCrunch، WSJ و Reuters، این خبر در بستر تلاش‌های دولت ترامپ برای احیای صنعت چیپ آمریکا و چالش‌های NVIDIA با محدودیت‌های صادراتی به چین قرار می‌گیرد. در ادامه، این خبر را با جزئیات و به‌صورت ساختاریافته تحلیل می‌کنم، با تمرکز بر جنبه‌های مالی، فنی، ژئوپلیتیکی و اقتصادی.</p>
+<hr>
+<h3>۱. <strong>خلاصه خبر</strong></h3>
+
+<ul>
+<li><strong>جزئیات معامله</strong>: NVIDIA حدود ۵ میلیارد دلار سهام Intel را به قیمت ۲۳.۲۸ دلار به ازای هر سهم (با تخفیف جزئی نسبت به قیمت قبلی) خریداری می‌کند، که NVIDIA را به یکی از بزرگ‌ترین سهامداران Intel (حدود ۴-۵%) تبدیل می‌کند. این سرمایه‌گذاری بخشی از شراکتی گسترده برای توسعه &#8220;چند نسل&#8221; محصولات دیتاسنتر و PC است.</li>
+
+<li><strong>همکاری فنی</strong>:</li>
+
+<li><strong>دیتاسنترها</strong>: Intel خط جدیدی از CPUهای x86 سفارشی برای پلتفرم‌های AI NVIDIA تولید می‌کند، برای مشتریان enterprise و hyperscale.</li>
+
+<li><strong>PCها</strong>: Intel SoCهای x86 (با نام موقت &#8220;x86 RTX SoCs&#8221;) می‌سازد که شامل chipletهای GPUهای RTX NVIDIA است، و این محصولات &#8220;طیف وسیعی از PCها&#8221; را قدرت می‌بخشد.</li>
+
+<li><strong>ادغام</strong>: استفاده از NVLink NVIDIA برای انتقال سریع‌تر داده و کد کنترل بین CPU و GPU (سریع‌تر از PCI Express)، که برای AI حیاتی است.</li>
+
+<li><strong>واکنش بازار</strong>: سهام Intel تا ۳۰% در معاملات اولیه افزایش یافت (تا ۲۵-۳۰% بسته به منبع)، که نشان‌دهنده خوش‌بینی سرمایه‌گذاران است.</li>
+
+<li><strong>نقل قول کلیدی</strong>: Lip-Bu Tan، مدیرعامل Intel: «پلتفرم‌های پیشرو Intel در دیتاسنتر و محاسبات کلاینت، همراه با فناوری فرآیند، تولید و بسته‌بندی پیشرفته، مکمل رهبری NVIDIA در AI و محاسبات شتاب‌دار است و نوآوری‌های جدیدی برای صنعت ایجاد می‌کند.»</li>
+
+<li><strong>زمینه</strong>: این معامله پس از یک رکوردشکن NVIDIA (بزرگ‌ترین شرکت نیمه‌رسانا و یکی از بزرگ‌ترین شرکت‌های جهان بر اساس ارزش بازار) و بحران Intel (از دست دادن سهم در AI، تعدیل نیرو، و تعویق پروژه‌های تولیدی) رخ می‌دهد.</li>
+</ul>
+<hr>
+<h3>۲. <strong>ابعاد فنی و نوآوری</strong></h3>
+
+<p>این همکاری فراتر از سرمایه‌گذاری مالی است و بر ادغام معماری‌های دو شرکت تمرکز دارد، که می‌تواند صنعت AI را تحول دهد.</p>
+
+<h4><strong>الف. مزایای فنی</strong></h4>
+
+<ul>
+<li><strong>NVLink و سرعت AI</strong>: NVLink انتقال داده را بین CPUهای Intel و GPUهای NVIDIA تسریع می‌کند، که برای workloads AI (مانند پردازش با چندین GPU) ضروری است. این ادغام می‌تواند latency را کاهش دهد و کارایی را افزایش دهد، و Intel را در رقابت با TSMC و AMD تقویت کند.</li>
+
+<li><strong>محصولات جدید</strong>:</li>
+
+<li>CPUهای x86 سفارشی برای AI NVIDIA: هدف، مشتریان hyperscale مانند cloud providerها.</li>
+
+<li>x86 RTX SoCs: ترکیب chipletهای RTX در SoCهای Intel، که به Intel برتری رقابتی بر CPUهای AMD می‌دهد و PCهای AI-محور (مانند لپ‌تاپ‌های گیمینگ یا ورک‌استیشن‌ها) را قدرت می‌بخشد.</li>
+
+<li><strong>تحلیل</strong>: این شراکت Intel را از &#8220;لنگ ماندن در AI&#8221; نجات می‌دهد و به NVIDIA کمک می‌کند زنجیره تأمین را متنوع کند (کاهش وابستگی به TSMC). با این حال، Intel هنوز در جذب مشتریان عمده برای foundry خود (در برابر TSMC) چالش دارد.</li>
+</ul>
+
+<h4><strong>ب. جدول مقایسه محصولات آینده</strong></h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>حوزه</th>
+<th>محصول NVIDIA-Intel</th>
+<th>مزایا کلیدی</th>
+<th>رقبا/چالش‌ها</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>دیتاسنتر</strong></td>
+<td>CPUهای x86 سفارشی برای AI NVIDIA</td>
+<td>NVLink برای سرعت بالا؛ هدف hyperscale</td>
+<td>TSMC (تولیدکننده فعلی NVIDIA)؛ هزینه‌های Intel</td>
+</tr>
+<tr>
+<td><strong>PC</strong></td>
+<td>x86 RTX SoCs (با chipletهای RTX)</td>
+<td>برتری بر AMD؛ قدرت RTX در PCهای مصرفی</td>
+<td>AMD (رقیب مستقیم CPU)؛ تأخیر در تولید</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>۳. <strong>ابعاد ژئوپلیتیکی و سیاسی</strong></h3>
+
+<p>این معامله فراتر از تجارت است و با سیاست‌های دولت ترامپ همخوانی دارد.</p>
+
+<h4><strong>الف. نقش دولت آمریکا</strong></h4>
+
+<ul>
+<li><strong>دخالت ترامپ</strong>: ترامپ در اوت ۲۰۲۵ اعلام کرد که Intel یک هفته پس از گفتگوی او با Tan، سهام دولتی را واگذار کرد. این بخشی از &#8220;طرح احیای&#8221; Trump برای صنعت چیپ آمریکاست، شامل سرمایه‌گذاری دولتی در Intel برای ساخت کارخانه عظیم در اوهایو (یکی از بزرگ‌ترین کارخانه‌های جهان).</li>
+
+<li><strong>اهداف</strong>: تشویق تولید داخلی چیپ‌ها، کاهش وابستگی به تایوان (TSMC)، و مقابله با چین. سرمایه‌گذاری NVIDIA می‌تواند محدودیت‌های صادراتی به چین را برای NVIDIA آسان‌تر کند.</li>
+</ul>
+
+<h4><strong>ب. نقل قول‌های تحلیلی (از Reuters)</strong></h4>
+
+<ul>
+<li><strong>Matt Britzman (Hargreaves Lansdown)</strong>: «این سرمایه‌گذاری بیشتر درباره نفوذ است تا پول. برای NVIDIA، سود سیاسی بزرگ است: همخوانی با سیاست آمریکا و کاهش محدودیت‌های چین. این اتحاد ژئوپلیتیکی است، نه فقط تراکنش مالی.»</li>
+
+<li><strong>Ipek Ozkardeskaya (Swissquote Bank)</strong>: «این حرکت احتمالاً حمایت سیاسی دارد؛ دولت آمریکا می‌خواهد شرکت‌ها در آمریکا تولید کنند، و سهام دولتی برای فشار بر ساخت کارخانه اوهایو است.»</li>
+
+<li><strong>Chris Beauchamp (IG Group)</strong>: «این تنوع‌بخشی NVIDIA در آمریکا و کسب امتیاز از دولت است، هرچند مشکل چین را حل نمی‌کند.»</li>
+
+<li><strong>Robert Pavlik (Dakota Wealth)</strong>: «ارتباط با NVIDIA اعتبار می‌دهد و دسترسی به IP آن، Intel را در AI تثبیت می‌کند.»</li>
+
+<li><strong>تحلیل</strong>: این معامله می‌تواند فشار ضد انحصار بر NVIDIA را کاهش دهد (نشان‌دهنده عدم انحصار) و زنجیره تأمین آمریکا را تقویت کند، اما نیاز به تأیید نظارتی دارد (ممکن است چالش‌های ضد تراست ایجاد کند).</li>
+</ul>
+<hr>
+<h3>۴. <strong>ابعاد اقتصادی و بازار</strong></h3>
+
+<ul>
+<li><strong>تأثیر بر سهام</strong>: افزایش ۲۳-۳۰% سهام Intel، که نشان‌دهنده اعتماد به احیای آن است. NVIDIA، با ارزش بازار عظیم، تأثیر مالی کمی می‌بیند (۵ میلیارد دلار ناچیز است)، اما سود استراتژیک دارد.</li>
+
+<li><strong>رقابت</strong>: Intel می‌تواند سهم از AMD بازپس گیرد؛ NVIDIA ریسک زنجیره تأمین (وابستگی به TSMC) را کاهش می‌دهد. با این حال، foundry Intel هنوز مشتریان عمده جذب نمی‌کند.</li>
+
+<li><strong>تحلیل</strong>: این اتحاد Intel را از &#8220;بحران AI&#8221; خارج می‌کند (تعدیل نیرو و تعویق پروژه‌ها) و NVIDIA را در برابر نوسانات بازار (مانند تقاضای AI) مقاوم‌تر می‌سازد. در بلندمدت، می‌تواند نوآوری‌های AI را تسریع کند، اما موفقیت به اجرای فنی (مانند تولید در Intel) بستگی دارد.</li>
+</ul>
+<hr>
+<h3>۵. <strong>پیامدهای کوتاه‌مدت و بلندمدت</strong></h3>
+
+<h4><strong>کوتاه‌مدت</strong></h4>
+
+<ul>
+<li><strong>برای Intel</strong>: نقدینگی فوری و اعتبار؛ افزایش سهام و جذب مشتریان hyperscale.</li>
+
+<li><strong>برای NVIDIA</strong>: نفوذ در Intel بدون ریسک بالا؛ آسان‌تر شدن صادرات به چین.</li>
+
+<li><strong>بازار</strong>: افزایش رقابت در AI؛ تأیید نظارتی (ممکن است تأخیر ایجاد کند).</li>
+</ul>
+
+<h4><strong>بلندمدت</strong></h4>
+
+<ul>
+<li><strong>نوآوری</strong>: نسل‌های جدید محصولات AI، تقویت تولید آمریکا (کارخانه اوهایو)، و کاهش وابستگی به آسیا.</li>
+
+<li><strong>ریسک‌ها</strong>: چالش‌های foundry Intel؛ تنش‌های ژئوپلیتیکی (چین)؛ رقابت با AMD و Arm.</li>
+
+<li><strong>تحلیل</strong>: این معامله نمادی از &#8220;اتحاد آمریکایی&#8221; در برابر TSMC و چین است و می‌تواند به &#8220;رنسانس چیپ آمریکا&#8221; کمک کند، اما موفقیت به رهبری Tan و اجرای فنی بستگی دارد.</li>
+</ul>
+<hr>
+<h3>۶. <strong>نتیجه‌گیری</strong></h3>
+
+<p>سرمایه‌گذاری ۵ میلیارد دلاری NVIDIA در Intel، رقیب را به شریک استراتژیک تبدیل می‌کند و Intel را در مسیر احیا قرار می‌دهد، در حالی که NVIDIA نفوذ سیاسی و فنی کسب می‌کند. این خبر، با افزایش سهام Intel و حمایت ترامپ، بخشی از تلاش‌های آمریکا برای تسلط بر AI است، اما چالش‌هایی مانند تأیید نظارتی و رقابت با TSMC وجود دارد. در نهایت، این اتحاد می‌تواند صنعت نیمه‌رسانا را بازسازی کند و نوآوری‌های AI را تسریع بخشد – فرصتی طلایی برای هر دو شرکت در بحبوحه بوم AI.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"سرمایه‌گذاری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-21T09:10:19.000Z","children":"September 21, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["6"," ","min read"]}],[["$","span","سرمایهگذاری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سرمایه‌گذاری"}],["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"انویدیا ۵ میلیارد دلار در اینتل سرمایه‌گذاری می‌کند و رقیب خود را به شریک خود تبدیل می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"سرمایه‌گذاری ۵ میلیارد دلاری NVIDIA در Intel، رقیب را به شریک استراتژیک تبدیل می‌کند و Intel را در مسیر احیا قرار می‌دهد، در حالی که NVIDIA نفوذ سیاسی و فنی کسب می‌کند. این خبر، با افزایش سهام Intel و حمایت ترامپ، بخشی از تلاش‌های آمریکا برای تسلط بر AI است، اما چالش‌هایی مانند تأیید نظارتی و رقابت با TSMC وجود دارد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+30:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+31:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","amd",{"children":["$","bdi",null,{"children":["#","AMD"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","intel",{"children":["$","bdi",null,{"children":["#","Intel"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","tsmc",{"children":["$","bdi",null,{"children":["#","TSMC"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-11017",{"href":"/en/news/intel-با-فناوری-emib-برای-بستهبندی-چیپه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-24T07:33:10.000Z","children":"November 24, 2025"}],["$","h3",null,{"children":"‎Intel با فناوری «EMIB» برای بسته‌بندی چیپ‌های AI در حال جذب مشتریان بزرگ"}],["$","p",null,{"children":"وقتی بسته-بندی و زیرساخت چیپ AI این‌قدر مورد توجه قرار می‌گیرد، یعنی مسیر سخت‌افزار برای هوش مصنوعی دارد به یکی از گلوگاه‌های رقابت تبدیل می‌شود."}]]}],["$","$L3","legacy-10331",{"href":"/en/news/narendra-modi-بزرگترین-صندوق-پژوهش-و-توسعه-هند-ب","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-03T09:46:19.000Z","children":"November 3, 2025"}],["$","h3",null,{"children":"Narendra Modi بزرگ‌ترین صندوق پژوهش و توسعه هند برای AI را راه‌اندازی می‌کند"}],["$","p",null,{"children":"این اقدام نشان می‌دهد هند قصد دارد از مصرف‌کننده به تولیدکننده فناوری منتقل شود؛ سرمایه‌گذاری در بخش خصوصی، ریسک نوآوری را بالا می‌برد اما پتانسیل رشد زیادی دارد."}]]}],["$","$L3","legacy-9268",{"href":"/en/news/جهش-بازار-سهام-بهواسطه-توافق-amd-openai","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-07T09:41:33.000Z","children":"October 7, 2025"}],["$","h3",null,{"children":"جهش بازار سهام به‌واسطه توافق AMD-OpenAI"}],["$","p",null,{"children":"شاخص‌های S&#038;P 500 و Nasdaq در روز ۶ اکتبر با رشدی همراه شدند، عمدتاً به دلیل انفجار اعتماد سرمایه‌گذاران نسبت به توافق بزرگ بین AMD و OpenAI برای تأمین تراشه‌های AI."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/معرفی-عوامل-هوش-مصنوعی-توسط-notion","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"معرفی عوامل هوش مصنوعی توسط Notion"}]]}],["$","$L3",null,{"href":"/en/news/با-ویژگیهای-جدید-هوش-مصنوعی-کروم،-به","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"با ویژگی‌های جدید هوش مصنوعی کروم، به پشت مرورگر بروید"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"انویدیا ۵ میلیارد دلار در اینتل سرمایه‌گذاری می‌کند و رقیب خود را به شریک خود تبدیل می‌کند | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"سرمایه‌گذاری ۵ میلیارد دلاری NVIDIA در Intel، رقیب را به شریک استراتژیک تبدیل می‌کند و Intel را در مسیر احیا قرار می‌دهد، در حالی که NVIDIA نفوذ سیاسی و فنی کسب می‌کند. این خبر، با افزایش سهام Intel و حمایت ترامپ، بخشی از تلاش‌های آمریکا برای تسلط بر AI است، اما چالش‌هایی مانند تأیید نظارتی و رقابت با TSMC وجود دارد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%A7%DB%8C%D9%86%D8%AA%D9%84-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%A7%DB%8C%D9%86%D8%AA%D9%84-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%A7%DB%8C%D9%86%D8%AA%D9%84-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%A7%DB%8C%D9%86%D8%AA%D9%84-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87/"}],["$","meta","16",{"property":"og:title","content":"انویدیا ۵ میلیارد دلار در اینتل سرمایه‌گذاری می‌کند و رقیب خود را به شریک خود تبدیل می‌کند"}],["$","meta","17",{"property":"og:description","content":"سرمایه‌گذاری ۵ میلیارد دلاری NVIDIA در Intel، رقیب را به شریک استراتژیک تبدیل می‌کند و Intel را در مسیر احیا قرار می‌دهد، در حالی که NVIDIA نفوذ سیاسی و فنی کسب می‌کند. این خبر، با افزایش سهام Intel و حمایت ترامپ، بخشی از تلاش‌های آمریکا برای تسلط بر AI است، اما چالش‌هایی مانند تأیید نظارتی و رقابت با TSMC وجود دارد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%A7%DB%8C%D9%86%D8%AA%D9%84-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87/"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}]}],"$L2f"]}]
+f:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+15:true
+32:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}]
+1c:["$","meta","20",{"property":"og:locale","content":"en_US"}]
+1d:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1e:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1f:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+20:["$","meta","24",{"property":"og:image:alt","content":"انویدیا ۵ میلیارد دلار در اینتل سرمایه‌گذاری می‌کند و رقیب خود را به شریک خود تبدیل می‌کند"}]
+21:["$","meta","25",{"property":"og:type","content":"article"}]
+22:["$","meta","26",{"property":"article:published_time","content":"2025-09-21T09:10:19.000Z"}]
+23:["$","meta","27",{"property":"article:modified_time","content":"2025-09-21T09:11:49.000Z"}]
+24:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+25:["$","meta","29",{"name":"twitter:title","content":"انویدیا ۵ میلیارد دلار در اینتل سرمایه‌گذاری می‌کند و رقیب خود را به شریک خود تبدیل می‌کند"}]
+26:["$","meta","30",{"name":"twitter:description","content":"سرمایه‌گذاری ۵ میلیارد دلاری NVIDIA در Intel، رقیب را به شریک استراتژیک تبدیل می‌کند و Intel را در مسیر احیا قرار می‌دهد، در حالی که NVIDIA نفوذ سیاسی و فنی کسب می‌کند. این خبر، با افزایش سهام Intel و حمایت ترامپ، بخشی از تلاش‌های آمریکا برای تسلط بر AI است، اما چالش‌هایی مانند تأیید نظارتی و رقابت با TSMC وجود دارد."}]
+27:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+28:["$","meta","32",{"name":"twitter:image:alt","content":"انویدیا ۵ میلیارد دلار در اینتل سرمایه‌گذاری می‌کند و رقیب خود را به شریک خود تبدیل می‌کند"}]
+29:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+2a:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2b:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2c:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2d:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2e:["$","$L32","38",{}]
+2f:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

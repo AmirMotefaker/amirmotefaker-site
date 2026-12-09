@@ -1,0 +1,104 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7df,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/andrej-karpathy-هوش-مصنوعی-عمومی-agi-هنوز-یک-دهه-با-ما-ف#article","headline":"Andrej Karpathy: هوش مصنوعی عمومی (AGI) هنوز یک دهه با ما فاصله دارد","description":"Andrej Karpathy، یکی از چهره‌های مطرح در حوزه هوش مصنوعی، در مصاحبه‌ای عنوان کرده است که رسیدن به هوش مصنوعی عمومی (AGI) هنوز حدود یک دهه زمان خواهد برد. او معتقد است اگرچه مسیر فنی برای AGI “قابل حل” است، اما چالش‌های متعددی باقی مانده است که زمان‌بر هستند.","inLanguage":"fa-IR","datePublished":"2025-10-20T09:32:16.000Z","dateModified":"2025-10-20T09:33:16.000Z","articleSection":"تکنولوژی","keywords":"AGI, AI, Continual Learning, پرایم سیستم, هوش مصنوعی","wordCount":600,"timeRequired":"PT3M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/andrej-karpathy-هوش-مصنوعی-عمومی-agi-هنوز-یک-دهه-با-ما-ف"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/andrej-karpathy-هوش-مصنوعی-عمومی-agi-هنوز-یک-دهه-با-ما-ف#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تکنولوژی","item":"https://amirmotefaker.ir/fa/news/andrej-karpathy-هوش-مصنوعی-عمومی-agi-هنوز-یک-دهه-با-ما-ف"}]}]}4:T1bc2,<p>Andrej Karpathy، یکی از چهره‌های مطرح در حوزه هوش مصنوعی، در مصاحبه‌ای عنوان کرده است که <a href="https://www.dwarkesh.com/p/andrej-karpathy" target="_blank">رسیدن به هوش مصنوعی عمومی (AGI) هنوز <strong>حدود یک دهه</strong> زمان خواهد برد.</a> او معتقد است اگرچه مسیر فنی برای AGI “قابل حل” است، اما چالش‌های متعددی باقی مانده است که زمان‌بر هستند.</p>
+<hr>
+<h4>۱. چرا «یک دهه»؟</h4>
+
+<p>Karpathy با اتکا به تجربهٔ حدود دو دههٔ خود در حوزه AI می‌گوید که اگرچه مشکلات “قابل رسیدن” هستند، اما “هنوز دشوارند”. او ضمن اشاره به چالش‌های مهمی مثل یادگیری مستمر، مولتی‌مدالیته (متن + تصویر + صوت + عمل) و نمایندگی شناختی، تأکید می‌کند که ساخت عاملی شبیه به کارمند یا همکار هوشمند (agent) که بتواند به صورت مستقل عمل کند، نیازمند زمان است.</p>
+
+<h4>۲. سه دستهٔ عمده چالش</h4>
+
+<ul>
+<li><strong>یادگیری مستمر (Continual Learning):</strong> مدل‌ها هنوز نمی‌توانند به خوبی همانند انسان‌ها یاد بگیرند، حافظهٔ بلند‌مدت داشته باشند و در محیط‌های متغیر عمل کنند.</li>
+
+<li><strong>مولتی‌مدالیته و تعامل با دنیای واقعی:</strong> Karpathy می‌گوید مدل‌های فعلی در درک و تعامل با محیط واقعی، ابزار و عملگرها همچنان ضعف دارند.</li>
+
+<li><strong>پیش‌بینی زمانی برای AGI:</strong> او با توجه به تجربهٔ گذشته می‌گوید انتظار دارد حدود “۱۵ سال” طول بکشد، ولی به صورت کلی “حدود یک دهه” را معقول می‌داند.</li>
+</ul>
+
+<h4>۳. پیامدهای عملی برای صنعت</h4>
+
+<ul>
+<li>شرکت‌ها نباید تصور کنند که با یک ماه یا یک سال، AGI روانهٔ بازار می‌شود؛ این یعنی <strong>سرمایه‌گذاری بلندمدت</strong> مهم است.</li>
+
+<li>تمرکز باید بر روی <strong>نظم، مقیاس‌پذیری، زیرساخت محاسباتی و داده‌ای</strong> باشد، نه فقط هیجان مدل‌ها.</li>
+
+<li>مدل‌های امروز — گویا توانمند، اما هنوز “کافی” نیستند — بنابراین کاربردهای فعلی AI باید <strong>واقعی، مقرون‌به‌صرفه و هدفمند</strong> باشند، نه مبتنی بر انتظارات غیرواقعی AGI.</li>
+</ul>
+
+<h4>۴. پیام برای سازمان‌ها و سیاست‌گذاران</h4>
+
+<ul>
+<li>سیاست‌گذاران باید بدانند که <strong>زمان‌بندی AGI طولانی‌تر از تصور عموم</strong> است و نباید به وعده‌های کوتاه‌مدت فریب بخورند.</li>
+
+<li>سازمان‌ها باید روی <strong>هوش مصنوعی کاربردی، ضمنی و تدریجی</strong> تمرکز کنند — به جای تعقیب AGI به‌عنوان هدف نهایی سریع.</li>
+
+<li>بازار سرمایه نیز باید این واقعیت را لحاظ کند و از <strong>حباب انتظارات</strong> دوری کند؛ Karpathy هشدار می‌دهد که برخی انتظارات درباره AI ممکن است “اغراق‌شده” باشند.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<p>Andrej Karpathy با دیدگاهی واقع‌بینانه می‌گوید: <strong>AGI در مسیر است، اما هنوز چند پله فاصله داریم.</strong><br>آنچه امروز به عنوان AI دیده می‌شود، هنوز در مقایسه با چیزی که بتوان آن را “همکار هوشمند واقعی” نامید، فاصله دارد. توجه به این فاصله، برای هر بازیگر صنعت — از استارتاپ تا سازمان بزرگ — امری حیاتی است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تکنولوژی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-20T09:32:16.000Z","children":"۲۸ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۳"," ","دقیقه مطالعه"]}],[["$","span","تکنولوژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تکنولوژی"}],["$","span","چت-بات",{"className":"NewsExperience-module__WTt2zq__catChip","children":"چت بات"}],["$","span","عاملهای-هوشمند",{"className":"NewsExperience-module__WTt2zq__catChip","children":"عامل‌های هوشمند"}]]]}],["$","h1",null,{"children":"Andrej Karpathy: هوش مصنوعی عمومی (AGI) هنوز یک دهه با ما فاصله دارد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"Andrej Karpathy، یکی از چهره‌های مطرح در حوزه هوش مصنوعی، در مصاحبه‌ای عنوان کرده است که رسیدن به هوش مصنوعی عمومی (AGI) هنوز حدود یک دهه زمان خواهد برد. او معتقد است اگرچه مسیر فنی برای AGI “قابل حل” است، اما چالش‌های متعددی باقی مانده است که زمان‌بر هستند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agi",{"children":["$","bdi",null,{"children":["#","AGI"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","continual-learning",{"children":["$","bdi",null,{"children":["#","Continual Learning"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-11936",{"href":"/fa/news/ibm-watsonx-با-مدلهای-کوانتومی-ادغام-شد،-سرعت","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-14T09:46:39.000Z","children":"۲۳ آذر ۱۴۰۴"}],["$","h3",null,{"children":"IBM Watsonx با مدل‌های کوانتومی ادغام شد، سرعت ۵۵٪ بیشتر در شبیه‌سازی"}],["$","p",null,{"children":"محاسبات کوانتومی را صنعتی می‌کند، ممکن است ۲۵٪ کشف‌های علمی را تسریع کند و رقابت با Microsoft Azure Quantum را داغ‌تر سازد."}]]}],["$","$L3","legacy-10980",{"href":"/fa/news/سرمایهگذاری-معنوی-و-چشمانداز-عمیق","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-22T10:16:42.000Z","children":"۱ آذر ۱۴۰۴"}],["$","h3",null,{"children":"سرمایه‌گذاری معنوی و چشم‌انداز عمیق‌تر گوگل: اشاره Hassabis به “بزرگ‌ترین عرضه AI در ۲۰۲۵”"}],["$","p",null,{"children":"این حرکت می‌تواند نشانه‌ی آن باشد که گوگل، نه فقط مدل‌های LLM سطح بالا را توسعه می‌دهد، بلکه در حال آماده‌سازی یک پلن گسترده برای سیستم‌های هوش مصنوعی پیشرفته‌تر در آینده است، احتمالا با هدف AGI ساده‌تر یا هوش تعاملی‌تر."}]]}],["$","$L3","legacy-10738",{"href":"/fa/news/رونمایی-گوگل-دیپمایند-از-sima-2-عامل-هوش-م","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-16T08:11:01.000Z","children":"۲۵ آبان ۱۴۰۴"}],["$","h3",null,{"children":"رونمایی گوگل دیپ‌مایند از SIMA 2: عامل هوش مصنوعی برای فکر کردن، برنامه‌ریزی و یادگیری در جهان‌های مجازی"}],["$","p",null,{"children":"SIMA 2 می‌تواند از دستورات زبانی برای برنامه‌ریزی استراتژیک استفاده کند و برای کاربردهای واقعی مانند رباتیک و شبیه‌سازی‌های صنعتی طراحی شده."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/alibaba-با-پروژه-plan-c-وارد-رقابت-چتبات-در-چین","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"Alibaba با پروژه «Plan C» وارد رقابت چت‌بات در چین می‌شود"}]]}],["$","$L3",null,{"href":"/fa/news/مدارس-آمریکا-در-حال-تدوین-سیاستهای-ه","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"مدارس آمریکا در حال تدوین سیاست‌های هوش مصنوعی «روی‌پرده» هستند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Andrej Karpathy: هوش مصنوعی عمومی (AGI) هنوز یک دهه با ما فاصله دارد | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"Andrej Karpathy، یکی از چهره‌های مطرح در حوزه هوش مصنوعی، در مصاحبه‌ای عنوان کرده است که رسیدن به هوش مصنوعی عمومی (AGI) هنوز حدود یک دهه زمان خواهد برد. او معتقد است اگرچه مسیر فنی برای AGI “قابل حل” است، اما چالش‌های متعددی باقی مانده است که زمان‌بر هستند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/andrej-karpathy-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B9%D9%85%D9%88%D9%85%DB%8C-agi-%D9%87%D9%86%D9%88%D8%B2-%DB%8C%DA%A9-%D8%AF%D9%87%D9%87-%D8%A8%D8%A7-%D9%85%D8%A7-%D9%81/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/andrej-karpathy-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B9%D9%85%D9%88%D9%85%DB%8C-agi-%D9%87%D9%86%D9%88%D8%B2-%DB%8C%DA%A9-%D8%AF%D9%87%D9%87-%D8%A8%D8%A7-%D9%85%D8%A7-%D9%81/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/andrej-karpathy-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B9%D9%85%D9%88%D9%85%DB%8C-agi-%D9%87%D9%86%D9%88%D8%B2-%DB%8C%DA%A9-%D8%AF%D9%87%D9%87-%D8%A8%D8%A7-%D9%85%D8%A7-%D9%81/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/andrej-karpathy-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B9%D9%85%D9%88%D9%85%DB%8C-agi-%D9%87%D9%86%D9%88%D8%B2-%DB%8C%DA%A9-%D8%AF%D9%87%D9%87-%D8%A8%D8%A7-%D9%85%D8%A7-%D9%81/"}],["$","meta","16",{"property":"og:title","content":"Andrej Karpathy: هوش مصنوعی عمومی (AGI) هنوز یک دهه با ما فاصله دارد"}],["$","meta","17",{"property":"og:description","content":"Andrej Karpathy، یکی از چهره‌های مطرح در حوزه هوش مصنوعی، در مصاحبه‌ای عنوان کرده است که رسیدن به هوش مصنوعی عمومی (AGI) هنوز حدود یک دهه زمان خواهد برد. او معتقد است اگرچه مسیر فنی برای AGI “قابل حل” است، اما چالش‌های متعددی باقی مانده است که زمان‌بر هستند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/andrej-karpathy-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B9%D9%85%D9%88%D9%85%DB%8C-agi-%D9%87%D9%86%D9%88%D8%B2-%DB%8C%DA%A9-%D8%AF%D9%87%D9%87-%D8%A8%D8%A7-%D9%85%D8%A7-%D9%81/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}]
+f:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+15:true
+2f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1c:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1d:["$","meta","24",{"property":"og:image:alt","content":"Andrej Karpathy: هوش مصنوعی عمومی (AGI) هنوز یک دهه با ما فاصله دارد"}]
+1e:["$","meta","25",{"property":"og:type","content":"article"}]
+1f:["$","meta","26",{"property":"article:published_time","content":"2025-10-20T09:32:16.000Z"}]
+20:["$","meta","27",{"property":"article:modified_time","content":"2025-10-20T09:33:16.000Z"}]
+21:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","29",{"name":"twitter:title","content":"Andrej Karpathy: هوش مصنوعی عمومی (AGI) هنوز یک دهه با ما فاصله دارد"}]
+23:["$","meta","30",{"name":"twitter:description","content":"Andrej Karpathy، یکی از چهره‌های مطرح در حوزه هوش مصنوعی، در مصاحبه‌ای عنوان کرده است که رسیدن به هوش مصنوعی عمومی (AGI) هنوز حدود یک دهه زمان خواهد برد. او معتقد است اگرچه مسیر فنی برای AGI “قابل حل” است، اما چالش‌های متعددی باقی مانده است که زمان‌بر هستند."}]
+24:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+25:["$","meta","32",{"name":"twitter:image:alt","content":"Andrej Karpathy: هوش مصنوعی عمومی (AGI) هنوز یک دهه با ما فاصله دارد"}]
+26:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+27:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+28:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+29:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2a:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2b:["$","$L2f","38",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

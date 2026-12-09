@@ -1,0 +1,214 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T795,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/تحلیل-جامع-معرفی-gemini-nano-banana-توسط-google#article","headline":"تحلیل جامع معرفی Gemini Nano Banana توسط Google","description":"Gemini Nano Banana یک مدل AI مولد تصویر از Google است که با سرعت بالا و هزینه پایین (۰.۰۳۹ دلار/تصویر) قابلیت‌هایی مانند ترکیب تصاویر، ویرایش مبتنی بر زبان طبیعی، و حفظ ثبات شخصیت را ارائه می‌دهد. این مدل با دانش جهانی Gemini ادغام شده و برای توسعه‌دهندگان از طریق Gemini API و Google AI Studio در دسترس است.","inLanguage":"fa-IR","datePublished":"2025-08-30T08:33:13.000Z","dateModified":"2025-08-30T08:36:02.000Z","articleSection":"هوش مصنوعی","keywords":"AI, Gemini, Google, Nano Banana, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/تحلیل-جامع-معرفی-gemini-nano-banana-توسط-google"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/تحلیل-جامع-معرفی-gemini-nano-banana-توسط-google#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/تحلیل-جامع-معرفی-gemini-nano-banana-توسط-google"}]}]}4:T2da3,<h3>زمینه و اهمیت معرفی</h3>
+
+<p>Google با معرفی Gemini 2.5 Flash Image در ۲۶ اوت ۲۰۲۵، گام مهمی در تکامل مدل‌های هوش مصنوعی (AI) مولد تصویر برداشت. این مدل، که با نام مستعار <a href="https://developers.googleblog.com/en/introducing-gemini-2-5-flash-image/" target="_blank">&#8220;nano-banana&#8221;</a> شناخته می‌شود، نسخه بهبودیافته Gemini 2.0 Flash است که در اوایل سال جاری عرضه شد. بازخورد کاربران از نسخه قبلی بر کیفیت پایین‌تر و نیاز به کنترل خلاقانه بیشتر تمرکز داشت، که Google با ادغام دانش جهانی Gemini، قابلیت‌های ویرایش پیشرفته و حفظ consistency شخصیت پاسخ داد. این معرفی بخشی از استراتژی Google برای رقابت با مدل‌هایی مانند DALL-E 3 OpenAI، Midjourney v6 و Stable Diffusion است، جایی که بازار جهانی AI تصویر تا ۲۰۳۰ به ارزش ۱۰۲ میلیارد دلار می‌رسد. Gemini 2.5 Flash Image بر سرعت، هزینه کم و ادغام multimodal تمرکز دارد، که آن را برای توسعه‌دهندگان و شرکت‌ها جذاب می‌کند.</p>
+
+<h3>جزئیات فنی مدل</h3>
+
+<ul>
+<li><strong>قابلیت‌ها</strong>: مدل از ترکیب تصاویر چندگانه (multi-image fusion)، حفظ consistency شخصیت برای داستان‌سرایی، ویرایش مبتنی بر prompt طبیعی (مانند حذف عناصر، تغییر pose یا افزودن رنگ)، و دانش جهانی Gemini برای تولید تصاویر واقع‌گرایانه بهره می‌برد. برای مثال، می‌تواند شخصیت را در محیط‌های مختلف حفظ کند یا تصاویر را بر اساس دانش واقعی جهان ویرایش کند.</li>
+
+<li><strong>ورودی/خروجی</strong>: پشتیبانی از تصاویر ورودی برای ویرایش، و تولید تصاویر با رزولوشن بالا (تا ۱۰۲۴x۱۰۲۴). هر تصویر خروجی ۱۲۹۰ توکن حساب می‌شود.</li>
+
+<li><strong>قیمت‌گذاری</strong>: ۳۰ دلار به ازای ۱ میلیون توکن خروجی، یعنی ۰.۰۳۹ دلار به ازای هر تصویر. ورودی‌ها و خروجی‌های دیگر بر اساس قیمت Gemini 2.5 Flash (۰.۳۵ دلار/میلیون توکن ورودی، ۰.۷ دلار/میلیون خروجی) محاسبه می‌شوند.</li>
+
+<li><strong>دسترسی</strong>: در دسترس از طریق Gemini API، Google AI Studio (با templateهای آماده برای اپ‌های ویرایش) و Vertex AI برای شرکت‌ها. شرکای مانند OpenRouter.ai (با ۳ میلیون توسعه‌دهنده) و fal.ai مدل را ادغام کرده‌اند. همه تصاویر با SynthID watermark دیجیتال برای شناسایی AI تولید می‌شوند.</li>
+</ul>
+
+<h3>مثال‌ها و کاربردها</h3>
+
+<p>Google دموهایی در AI Studio ارائه داد:</p>
+
+<ul>
+<li><strong>Consistency شخصیت</strong>: اپ template برای قرار دادن شخصیت در صحنه‌های مختلف، مفید برای برندینگ یا داستان‌سرایی.</li>
+
+<li><strong>ویرایش prompt-based</strong>: حذف عناصر، تغییر پس‌زمینه یا افزودن افکت‌ها با زبان طبیعی، مانند &#8220;blur background&#8221; یا &#8220;remove stain&#8221;.</li>
+
+<li><strong>دانش جهانی</strong>: اپ آموزشی که diagrams دست‌نویس را تحلیل و ویرایش می‌کند.</li>
+
+<li><strong>Fusion تصاویر</strong>: ترکیب محصولات در صحنه‌های جدید برای بازاریابی.<br>این قابلیت‌ها مدل را برای صنایع مانند real estate، e-commerce و آموزش مناسب می‌کند.</li>
+</ul>
+
+<h3>تحلیل فنی و مقایسه با رقبا</h3>
+
+<ul>
+<li><strong>عملکرد</strong>: مدل در بنچمارک‌های ۲۰۲۵ قوی عمل کرده، با سرعت بالا (کمتر از ۵ ثانیه برای تولید تصویر) و کیفیت نزدیک به مدل‌های premium. تحلیل Business Insider نشان داد Gemini 2.5 Flash Image در کیفیت و دقت prompt بهتر از رقبا عمل می‌کند، اما در موارد پیچیده نیاز به بهبود دارد. نسبت به Gemini 2.5 Pro، Flash Image سریع‌تر اما با کیفیت کمی پایین‌تر است، مناسب برای اپ‌های real-time.</li>
+
+<li><strong>مقایسه</strong>: در مقابل DALL-E 3 (۰.۰۴۰ دلار/تصویر)، Gemini ارزان‌تر و سریع‌تر است، اما DALL-E در artistic style برتر است. Midjourney v6 در خلاقیت قوی‌تر، اما Gemini در ویرایش multimodal (ترکیب متن/تصویر) پیشتاز است. Stable Diffusion open-source است، اما Gemini با دانش جهانی Gemini ادغام بهتری دارد. مدل cutoff دانش تا ژانویه ۲۰۲۵ دارد، مشابه GPT-4.1 mini.</li>
+
+<li><strong>محدودیت‌ها</strong>: بهبودهای آینده شامل text rendering طولانی، consistency بهتر و جزئیات factual. promptها باید دقیق باشند تا نتایج بهینه حاصل شود.</li>
+</ul>
+
+<h3>تحلیل اقتصادی و تأثیر بر صنعت</h3>
+
+<ul>
+<li><strong>قیمت و دسترسی</strong>: قیمت پایین (۰.۰۳۹ دلار/تصویر) مدل را برای توسعه‌دهندگان کوچک جذاب می‌کند، در حالی که DALL-E 3 گران‌تر است. ادغام با AI Studio (رایگان برای تست) توسعه اپ‌ها را آسان می‌کند، که می‌تواند بازار AI تصویر را دموکراتیک کند. Google پیش‌بینی می‌کند این مدل هزینه‌های زیرساختی را تا ۸۵٪ کاهش دهد.</li>
+
+<li><strong>تأثیر</strong>: برای شرکت‌ها، Vertex AI امنیت و مقیاس‌پذیری ارائه می‌دهد. در آموزش و بازاریابی، اپ‌های template می‌تواند بهره‌وری را تا ۵۰٪ افزایش دهد. اما رقابت شدید (با مدل‌هایی مانند Flash Lite) قیمت‌ها را پایین نگه می‌دارد.</li>
+
+<li><strong>بازخورد کاربران</strong>: بررسی‌ها در Reddit و Slashdot مدل را برای سرعت و قیمت ستایش می‌کنند، اما برخی benchmarkها نشان‌دهنده نیاز به بهبود reasoning هستند.</li>
+</ul>
+
+<h3>تحلیل اجتماعی و اخلاقی</h3>
+
+<ul>
+<li><strong>مزایا</strong>: مدل دسترسی به ابزارهای خلاقانه را افزایش می‌دهد، مانند ویرایش عکس برای کاربران غیرحرفه‌ای یا اپ‌های آموزشی. SynthID از سوءاستفاده جلوگیری می‌کند.</li>
+
+<li><strong>چالش‌ها</strong>: نگرانی‌های deepfake و حریم خصوصی با قابلیت‌های ویرایش پیشرفته افزایش یافته. Google باید استانداردهای اخلاقی را تقویت کند، مشابه رقبا.</li>
+
+<li><strong>احساسات عمومی</strong>: پست‌های X و بررسی‌ها هیجان برای nano-banana را نشان می‌دهند، اما برخی نگران سلطه Google در AI هستند.</li>
+</ul>
+
+<h3>جدول مقایسه با رقبا</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>مدل</th>
+<th>قیمت/تصویر</th>
+<th>سرعت</th>
+<th>کیفیت</th>
+<th>ویژگی کلیدی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gemini 2.5 Flash Image</td>
+<td>۰.۰۳۹ دلار</td>
+<td>بسیار سریع (&lt;۵ ثانیه)</td>
+<td>بالا، با دانش جهانی</td>
+<td>Fusion، consistency، ویرایش prompt</td>
+</tr>
+<tr>
+<td>DALL-E 3</td>
+<td>۰.۰۴۰ دلار</td>
+<td>متوسط</td>
+<td>بسیار بالا</td>
+<td>Artistic style قوی</td>
+</tr>
+<tr>
+<td>Midjourney v6</td>
+<td>۰.۰۵۰ دلار (اشتراک)</td>
+<td>سریع</td>
+<td>عالی در خلاقیت</td>
+<td>Community-driven</td>
+</tr>
+<tr>
+<td>Stable Diffusion</td>
+<td>رایگان (open-source)</td>
+<td>متغیر</td>
+<td>خوب</td>
+<td>سفارشی‌سازی بالا</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>چشم‌انداز آینده</h3>
+
+<p>Gemini 2.5 Flash Image تا پایان ۲۰۲۵ پایدار می‌شود و بهبودهایی مانند text rendering بهتر و consistency دقیق‌تر خواهد داشت. با ادغام در اپ‌های Google، می‌تواند سهم بازار AI تصویر را تا ۲۵٪ برای Google افزایش دهد. رقابت با مدل‌های جدید مانند Gemini 2.5 Pro Experimental نوآوری را تسریع می‌کند. توسعه‌دهندگان می‌توانند با promptهای دقیق (مانند &#8220;analyze image style&#8221;) نتایج بهینه بگیرند.</p>
+
+<h3>نتیجه‌گیری</h3>
+
+<p>Gemini 2.5 Flash Image نوآوری Google در AI تصویر است که سرعت، قیمت و قابلیت‌ها را ترکیب می‌کند و رقابت را تشدید می‌کند. با تمرکز بر ویرایش multimodal و دانش جهانی، مدل پتانسیل تحول صنایع را دارد، اما نیاز به بهبود اخلاقی و کیفیت دارد. برای تست، به <a href="https://aistudio.google.com/prompts/new_chat?model=gemini-2.5-flash-image-preview" target="_blank">Google AI Studio</a> مراجعه کنید.</p>
+ 
+ 
+ 
+ 
+ <table>
+<thead>
+<tr>
+<th>مدل</th>
+<th>قیمت/تصویر</th>
+<th>سرعت</th>
+<th>کیفیت</th>
+<th>ویژگی‌های کلیدی</th>
+<th>نقاط قوت</th>
+<th>نقاط ضعف</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gemini 2.5 Flash Image (nano-banana)</td>
+<td>۰.۰۳۹ دلار</td>
+<td>بسیار سریع (&lt;۵ ثانیه)</td>
+<td>بالا</td>
+<td>ترکیب تصاویر، ویرایش مبتنی بر زبان طبیعی، حفظ ثبات شخصیت، دانش جهانی Gemini</td>
+<td>هزینه پایین، ادغام multimodal، دسترسی آسان از طریق Google AI Studio</td>
+<td>نیاز به بهبود در جزئیات پیچیده و text rendering</td>
+</tr>
+<tr>
+<td>DALL-E 3</td>
+<td>۰.۰۴۰ دلار</td>
+<td>متوسط (~۸ ثانیه)</td>
+<td>بسیار بالا</td>
+<td>تولید تصاویر هنری با دقت بالا</td>
+<td>سبک‌های خلاقانه قوی، کیفیت بصری عالی</td>
+<td>گران‌تر، سرعت کمتر</td>
+</tr>
+<tr>
+<td>Midjourney v6</td>
+<td>۰.۰۵۰ دلار (اشتراک)</td>
+<td>سریع (~۶ ثانیه)</td>
+<td>عالی</td>
+<td>تولید تصاویر خلاقانه با تمرکز بر هنر</td>
+<td>خروجی‌های بصری جذاب، پشتیبانی جامعه</td>
+<td>نیاز به اشتراک، پیچیدگی در تنظیمات</td>
+</tr>
+<tr>
+<td>Stable Diffusion</td>
+<td>رایگان (open-source)</td>
+<td>متغیر (بستگی به سخت‌افزار)</td>
+<td>خوب</td>
+<td>سفارشی‌سازی بالا، مدل‌های متنوع</td>
+<td>انعطاف‌پذیری، بدون هزینه</td>
+<td>نیاز به تخصص فنی، کیفیت متغیر</td>
+</tr>
+</tbody>
+</table>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-30T08:33:13.000Z","children":"۸ شهریور ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"تحلیل جامع معرفی Gemini Nano Banana توسط Google"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"Gemini Nano Banana یک مدل AI مولد تصویر از Google است که با سرعت بالا و هزینه پایین (۰.۰۳۹ دلار/تصویر) قابلیت‌هایی مانند ترکیب تصاویر، ویرایش مبتنی بر زبان طبیعی، و حفظ ثبات شخصیت را ارائه می‌دهد. این مدل با دانش جهانی Gemini ادغام شده و برای توسعه‌دهندگان از طریق Gemini API و Google AI Studio در دسترس است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","nano-banana",{"children":["$","bdi",null,{"children":["#","Nano Banana"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-8019",{"href":"/fa/news/گوگل-با-صدرنشینی-gemini-در-اپ-استور،-مرزهای-ح","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-19T21:00:30.000Z","children":"۲۹ شهریور ۱۴۰۴"}],["$","h3",null,{"children":"گوگل با صدرنشینی Gemini در اپ استور، مرزهای حریم خصوصی هوش مصنوعی را جابجا می‌کند"}],["$","p",null,{"children":"این خبر نشان‌دهنده پیروزی Gemini است که نه تنها ChatGPT را به چالش می‌کشد، بلکه با پیشبرد حریم خصوصی (از طریق watermarking و کنترل‌های کاربر) استانداردهای جدیدی تعریف می‌کند. موفقیت Nano Banana &#8220;turning point&#8221; در adoption موبایل است، اما کاربران باید هوشیار باشند."}]]}],["$","$L3","legacy-7600",{"href":"/fa/news/gemini-ai-با-قابلیت-تولید-فیگورهای-اکشن-مینیا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-08T10:20:23.000Z","children":"۱۷ شهریور ۱۴۰۴"}],["$","h3",null,{"children":"Gemini AI با قابلیت تولید فیگورهای اکشن مینیاتوری وایرال شد"}],["$","p",null,{"children":"یک ویژگی جدید در Gemini AI منتشر شده که به کاربران امکان می‌دهد فیگورهای اکشن مینیاتوری و دیجیتال بسازند. این ابزار به سرعت در شبکه‌های اجتماعی محبوبیت پیدا کرده است."}]]}],["$","$L3","legacy-12231",{"href":"/fa/news/گوگل-سال-را-با-عقبماندگی-در-رقابت-هوش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-24T08:00:11.000Z","children":"۳ دی ۱۴۰۴"}],["$","h3",null,{"children":"گوگل سال را با عقب‌ماندگی در رقابت هوش مصنوعی شروع کرد اما در پایان ۲۰۲۵ پیشتاز شد"}],["$","p",null,{"children":"رقابت AI را داغ‌تر می‌کند، ممکن است ۲۵٪ سهم بازار cloud AI را به گوگل منتقل کند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/گوگل-ویژگیهای-عاملمحور-را-به-حالت-ه","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"گوگل ویژگی‌های عامل‌محور را به حالت هوش مصنوعی اضافه می‌کند"}]]}],["$","$L3",null,{"href":"/fa/news/چین،-نظم-در-توسعه-ai-را-الزامی-میدانند؛","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"چین، نظم در توسعه AI را الزامی می‌دانند؛ از رقابت بی‌قانون خودداری شود"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"تحلیل جامع معرفی Gemini Nano Banana توسط Google | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"Gemini Nano Banana یک مدل AI مولد تصویر از Google است که با سرعت بالا و هزینه پایین (۰.۰۳۹ دلار/تصویر) قابلیت‌هایی مانند ترکیب تصاویر، ویرایش مبتنی بر زبان طبیعی، و حفظ ثبات شخصیت را ارائه می‌دهد. این مدل با دانش جهانی Gemini ادغام شده و برای توسعه‌دهندگان از طریق Gemini API و Google AI Studio در دسترس است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D8%AD%D9%84%DB%8C%D9%84-%D8%AC%D8%A7%D9%85%D8%B9-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-gemini-nano-banana-%D8%AA%D9%88%D8%B3%D8%B7-google/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D8%AD%D9%84%DB%8C%D9%84-%D8%AC%D8%A7%D9%85%D8%B9-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-gemini-nano-banana-%D8%AA%D9%88%D8%B3%D8%B7-google/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%AD%D9%84%DB%8C%D9%84-%D8%AC%D8%A7%D9%85%D8%B9-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-gemini-nano-banana-%D8%AA%D9%88%D8%B3%D8%B7-google/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%AD%D9%84%DB%8C%D9%84-%D8%AC%D8%A7%D9%85%D8%B9-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-gemini-nano-banana-%D8%AA%D9%88%D8%B3%D8%B7-google/"}],["$","meta","16",{"property":"og:title","content":"تحلیل جامع معرفی Gemini Nano Banana توسط Google"}],["$","meta","17",{"property":"og:description","content":"Gemini Nano Banana یک مدل AI مولد تصویر از Google است که با سرعت بالا و هزینه پایین (۰.۰۳۹ دلار/تصویر) قابلیت‌هایی مانند ترکیب تصاویر، ویرایش مبتنی بر زبان طبیعی، و حفظ ثبات شخصیت را ارائه می‌دهد. این مدل با دانش جهانی Gemini ادغام شده و برای توسعه‌دهندگان از طریق Gemini API و Google AI Studio در دسترس است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%AA%D8%AD%D9%84%DB%8C%D9%84-%D8%AC%D8%A7%D9%85%D8%B9-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-gemini-nano-banana-%D8%AA%D9%88%D8%B3%D8%B7-google/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"تحلیل جامع معرفی Gemini Nano Banana توسط Google"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-08-30T08:33:13.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-08-30T08:36:02.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"تحلیل جامع معرفی Gemini Nano Banana توسط Google"}]
+20:["$","meta","30",{"name":"twitter:description","content":"Gemini Nano Banana یک مدل AI مولد تصویر از Google است که با سرعت بالا و هزینه پایین (۰.۰۳۹ دلار/تصویر) قابلیت‌هایی مانند ترکیب تصاویر، ویرایش مبتنی بر زبان طبیعی، و حفظ ثبات شخصیت را ارائه می‌دهد. این مدل با دانش جهانی Gemini ادغام شده و برای توسعه‌دهندگان از طریق Gemini API و Google AI Studio در دسترس است."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"تحلیل جامع معرفی Gemini Nano Banana توسط Google"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

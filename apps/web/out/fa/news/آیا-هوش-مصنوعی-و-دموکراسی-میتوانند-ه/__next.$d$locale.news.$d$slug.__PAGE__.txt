@@ -1,0 +1,173 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7b1,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/آیا-هوش-مصنوعی-و-دموکراسی-میتوانند-ه#article","headline":"آیا هوش مصنوعی و دموکراسی می‌توانند همگام باشند؟","description":"نویسنده‌ای در واشنگتن پست می‌پرسد آیا سیستم‌های بزرگ هوش مصنوعی می‌توانند با روندهای دموکراتیک هم‌راستا باشند یا اینکه ماهیت متمرکزشان خطراتی مانند سانسور و انحصار را تقویت می‌کند. پیشنهاد می‌شود توسعه AI به‌صورت باز و مشارکتی (مانند ساختار Wikipedia) شکل بگیرد.","inLanguage":"fa-IR","datePublished":"2025-09-03T11:24:41.000Z","dateModified":"2025-09-03T11:53:26.000Z","articleSection":"سیاست","keywords":"AI, ChatGPT, Generative AI, Google, Journal of Democracy, OpenAI, Politics, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/آیا-هوش-مصنوعی-و-دموکراسی-میتوانند-ه"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/آیا-هوش-مصنوعی-و-دموکراسی-میتوانند-ه#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"سیاست","item":"https://amirmotefaker.ir/fa/news/آیا-هوش-مصنوعی-و-دموکراسی-میتوانند-ه"}]}]}4:T330a,<p>مقاله‌ای با عنوان &#8220;How AI Threatens Democracy&#8221; منتشرشده در اکتبر ۲۰۲۳ در <a href="https://www.journalofdemocracy.org/articles/how-ai-threatens-democracy/" target="_blank">Journal of Democracy</a> توسط سارا کرپس و داگ کرینر از دانشگاه کرنل، به بررسی تأثیرات دوگانه هوش مصنوعی مولد (Generative AI) بر دموکراسی می‌پردازد. این مقاله استدلال می‌کند که AI، در حالی که می‌تواند مشارکت مدنی را تقویت کند (مانند کمک به نوشتن نامه به مقامات یا پیمایش در بوروکراسی)، تهدیدات جدی برای <strong>نمایندگی دموکراتیک</strong>، <strong>پاسخگویی دموکراتیک</strong>، و <strong>اعتماد اجتماعی و سیاسی</strong> ایجاد می‌کند. نگرانی اصلی این است که توانایی AI در تولید اطلاعات نادرست (misinformation) و اطلاعات جعلی (disinformation) در مقیاس بزرگ می‌تواند این ارکان دموکراسی را تضعیف کند. مقاله واشنگتن پست نیز، با اشاره به این موضوع، بر نیاز به توسعه باز و مشارکتی AI (مشابه ساختار ویکی‌پدیا) برای کاهش خطراتی مانند سانسور و انحصار تأکید دارد.</p>
+
+<p>از دیدگاه تحلیلی، این بحث در زمینه رشد انفجاری AI مولد، مانند ChatGPT که در یک ماه به ۱۰۰ میلیون کاربر رسید، مطرح می‌شود. این رشد سریع، همراه با پتانسیل AI برای تولید محتوای جعلی یا گمراه‌کننده، نگرانی‌هایی را در مورد تأثیر آن بر فرآیندهای دموکراتیک ایجاد کرده است. مقاله کرپس و کرینر با شواهد تجربی و نظری، تهدیدات را در سه حوزه کلیدی بررسی می‌کند و راهکارهایی مانند شناسایی محتوای تولیدشده توسط AI، خودتنظیمی پلتفرم‌ها، و افزایش سواد دیجیتال ارائه می‌دهد.</p>
+
+<h3>جزئیات و یافته‌های کلیدی</h3>
+
+<ul>
+<li><strong>تهدیدات برای دموکراسی</strong>:</li>
+
+<li><strong>نمایندگی دموکراتیک</strong>: AI می‌تواند با تولید حجم عظیمی از نظرات جعلی (astroturfing) صدای واقعی شهروندان را خفه کند. به عنوان مثال، میلیون‌ها نظر جعلی در مورد خنثی‌سازی شبکه (net neutrality) به FCC ارسال شد که تشخیص نظرات واقعی را دشوار کرد.</li>
+
+<li><strong>پاسخگویی دموکراتیک</strong>: اطلاعات نادرست تولیدشده توسط AI، مانند اخبار جعلی یا محتوای دستکاری‌شده، توانایی رأی‌دهندگان برای نظارت بر عملکرد مقامات را مختل می‌کند. گزارش سنا در سال ۲۰۱۶ نشان داد که کمپین‌های اطلاعات نادرست خارجی از فناوری‌های مشابه برای تأثیر بر انتخابات استفاده کردند.</li>
+
+<li><strong>اعتماد اجتماعی و سیاسی</strong>: محتوای تولیدشده توسط AI می‌تواند بدبینی عمومی را افزایش دهد، زیرا تمایز بین اطلاعات معتبر و جعلی دشوار می‌شود. این می‌تواند به &#8220;نیهیلیسم شناختی&#8221; منجر شود، جایی که مردم هیچ اطلاعاتی را باور نمی‌کنند، که اعتماد به نهادهای دموکراتیک را تضعیف می‌کند.</li>
+
+<li><strong>شواهد و مثال‌ها</strong>:</li>
+
+<li><strong>رشد سریع AI</strong>: ChatGPT در یک ماه به ۱۰۰ میلیون کاربر رسید، در حالی که نتفلیکس برای رسیدن به یک میلیون کاربر ۳.۵ سال زمان نیاز داشت.</li>
+
+<li><strong>تأثیرات عملی</strong>: AI می‌تواند محتوای متقاعدکننده‌ای مانند تبلیغات سیاسی جعلی تولید کند که تشخیص آن‌ها از محتوای واقعی دشوار است. مطالعه‌ای در سال ۲۰۲۳ نشان داد که AI می‌تواند پروپاگاندای متقاعدکننده تولید کند.</li>
+
+<li><strong>سابقه تاریخی</strong>: کمپین‌های اطلاعات نادرست در انتخابات ۲۰۱۶ آمریکا نشان داد که فناوری‌های دیجیتال می‌توانند اعتماد عمومی را کاهش دهند.</li>
+
+<li><strong>راهکارهای پیشنهادی</strong>:</li>
+
+<li><strong>شبکه‌های عصبی شناسایی‌کننده</strong>: توسعه ابزارهایی برای شناسایی محتوای تولیدشده توسط AI، مانند واترمارک‌های دیجیتال یا الگوریتم‌های تشخیص.</li>
+
+<li><strong>خودتنظیمی پلتفرم‌ها</strong>: پلتفرم‌های AI باید سیاست‌هایی برای محدود کردن تولید اطلاعات نادرست پیاده کنند، مانند محدودیت‌های Meta بر محتوای حساس برای نوجوانان.</li>
+
+<li><strong>سواد دیجیتال</strong>: آموزش عمومی و نخبگان برای تشخیص اطلاعات جعلی و استفاده مسئولانه از AI ضروری است.</li>
+
+<li><strong>توسعه باز و مشارکتی</strong>: واشنگتن پست پیشنهاد می‌دهد که AI به صورت غیرمتمرکز و مشارکتی (مانند ویکی‌پدیا) توسعه یابد تا از انحصار و سانسور جلوگیری شود.</li>
+</ul>
+
+<p>از دیدگاه تحلیلی، این تهدیدات به دلیل ماهیت غیرقابل تشخیص محتوای AI و مقیاس‌پذیری آن تشدید می‌شوند. با این حال، پتانسیل AI برای تقویت مشارکت مدنی نشان می‌دهد که با مدیریت صحیح، می‌تواند به دموکراسی کمک کند.</p>
+
+<h3>مزایای کلیدی</h3>
+
+<ul>
+<li><strong>برای دموکراسی</strong>:</li>
+
+<li><strong>تقویت مشارکت مدنی</strong>: AI می‌تواند به شهروندان کمک کند تا در فرآیندهای دموکراتیک مشارکت کنند، مانند نوشتن نامه به مقامات یا درک قوانین پیچیده.</li>
+
+<li><strong>دسترسی‌پذیری</strong>: ابزارهای AI می‌توانند موانع زبانی یا آموزشی را کاهش دهند و مشارکت را برای گروه‌های حاشیه‌ای افزایش دهند.</li>
+
+<li><strong>برای جامعه</strong>:</li>
+
+<li><strong>افزایش آگاهی</strong>: بحث‌های عمومی درباره تهدیدات AI می‌تواند به وضع مقررات بهتر منجر شود.</li>
+
+<li><strong>نوآوری مسئولانه</strong>: توسعه باز AI می‌تواند انحصار شرکت‌های بزرگ را کاهش دهد و نوآوری را دموکراتیزه کند.</li>
+
+<li><strong>برای افراد</strong>:</li>
+
+<li><strong>ابزارهای توانمندساز</strong>: AI می‌تواند به افراد کمک کند تا اطلاعات را سریع‌تر پردازش کنند و در بحث‌های عمومی مشارکت کنند.</li>
+</ul>
+
+<h3>چالش‌ها و ریسک‌های اخلاقی</h3>
+
+<ul>
+<li><strong>چالش‌های فنی</strong>:</li>
+
+<li><strong>تشخیص محتوای جعلی</strong>: ابزارهای شناسایی AI هنوز کامل نیستند و محتوای جعلی ممکن است از فیلترها عبور کند.</li>
+
+<li><strong>مقیاس‌پذیری اطلاعات نادرست</strong>: AI می‌تواند در چند ثانیه محتوای جعلی گسترده تولید کند، که مهار آن دشوار است.</li>
+
+<li><strong>ریسک‌های اخلاقی</strong>:</li>
+
+<li><strong>سانسور و انحصار</strong>: تمرکز AI در دست چند شرکت بزرگ (مانند OpenAI و Google) می‌تواند به سانسور یا سوگیری منجر شود. پیشنهاد توسعه باز واشنگتن پست برای رفع این مشکل است.</li>
+
+<li><strong>حریم خصوصی</strong>: استفاده از داده‌های کاربران برای آموزش AI می‌تواند نگرانی‌های حریم خصوصی را افزایش دهد.</li>
+
+<li><strong>اجتماعی</strong>:</li>
+
+<li><strong>کاهش اعتماد</strong>: اطلاعات نادرست AI می‌تواند اعتماد به رسانه‌ها و نهادها را کاهش دهد. Pew Research نشان داد که اعتماد عمومی به دولت آمریکا از ۱۹۵۸ تا ۲۰۲۳ کاهش یافته است.</li>
+
+<li><strong>قطبی‌سازی</strong>: محتوای جعلی می‌تواند شکاف‌های سیاسی را تشدید کند، همان‌طور که در انتخابات ۲۰۱۶ دیده شد.</li>
+
+<li><strong>اضطراب عمومی</strong>: ترس از &#8220;ربایش دموکراسی&#8221; می‌تواند پذیرش AI را کند کند.</li>
+</ul>
+
+<h3>تأثیرات اقتصادی و اجتماعی</h3>
+
+<ul>
+<li><strong>اقتصادی</strong>:</li>
+
+<li><strong>هزینه‌های اصلاح</strong>: توسعه ابزارهای شناسایی و تنظیم AI هزینه‌های بالایی دارد. بازار جهانی AI در سال ۲۰۲۵ به ۴۲۰ میلیارد دلار رسید، اما هزینه‌های تنظیم ممکن است این رشد را محدود کند.</li>
+
+<li><strong>تأثیر بر رسانه‌ها</strong>: AI می‌تواند مشاغل روزنامه‌نگاری را تهدید کند، اما در عین حال ابزارهای جدیدی برای تولید محتوا ارائه می‌دهد.</li>
+
+<li><strong>اجتماعی</strong>:</li>
+
+<li><strong>بحث‌های عمومی</strong>: پست‌های X نشان‌دهنده دوگانگی است: برخی AI را تهدید می‌دانند، در حالی که دیگران آن را فرصتی برای مشارکت مدنی می‌بینند.</li>
+
+<li><strong>تضعیف اعتماد</strong>: کاهش اعتماد به اطلاعات می‌تواند مشارکت دموکراتیک را کاهش دهد، همان‌طور که در کاهش مشارکت رأی‌دهی در برخی کشورها دیده شده است.</li>
+
+<li><strong>تأثیر بر انتخابات</strong>: اطلاعات نادرست AI می‌تواند نتایج انتخابات را تحت تأثیر قرار دهد، همان‌طور که در سال ۲۰۱۶ مشاهده شد.</li>
+</ul>
+
+<h3>چشم‌انداز آینده و پیشنهادها</h3>
+
+<p>تا سال ۲۰۳۰، انتظار می‌رود AI نقش بزرگ‌تری در فرآیندهای دموکراتیک ایفا کند، اما بدون تنظیمات مناسب، تهدیدات آن افزایش خواهد یافت. توسعه باز و مشارکتی AI می‌تواند این خطرات را کاهش دهد.</p>
+
+<ul>
+<li><strong>برای شرکت‌ها</strong>:</li>
+
+<li>پیاده‌سازی واترمارک‌های دیجیتال برای شناسایی محتوای AI.</li>
+
+<li>همکاری با نهادهای مستقل برای توسعه استانداردهای اخلاقی.</li>
+
+<li><strong>برای دولت‌ها و سیاست‌گذاران</strong>:</li>
+
+<li>وضع مقرراتی مانند EU AI Act برای محدود کردن اطلاعات نادرست.</li>
+
+<li>حمایت از توسعه غیرمتمرکز AI برای کاهش انحصار.</li>
+
+<li><strong>برای عموم</strong>:</li>
+
+<li>آموزش سواد دیجیتال برای تشخیص محتوای جعلی.</li>
+
+<li>مشارکت در پلتفرم‌های باز AI برای تأثیرگذاری بر توسعه فناوری.</li>
+</ul>
+
+<h3>نتیجه‌گیری</h3>
+
+<p>هوش مصنوعی مولد پتانسیل تقویت دموکراسی را دارد، اما تهدیدات آن برای نمایندگی، پاسخگویی، و اعتماد جدی است. مقاله کرپس و کرینر و پیشنهاد واشنگتن پست نشان می‌دهند که بدون مدیریت مناسب، AI می‌تواند دموکراسی را تضعیف کند. با توسعه باز، خودتنظیمی، و افزایش سواد دیجیتال، می‌توان این تهدیدات را کاهش داد و AI را با دموکراسی هم‌راستا کرد.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"سیاست"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-03T11:24:41.000Z","children":"۱۲ شهریور ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۶"," ","دقیقه مطالعه"]}],[["$","span","سیاست",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سیاست"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"آیا هوش مصنوعی و دموکراسی می‌توانند همگام باشند؟"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"نویسنده‌ای در واشنگتن پست می‌پرسد آیا سیستم‌های بزرگ هوش مصنوعی می‌توانند با روندهای دموکراتیک هم‌راستا باشند یا اینکه ماهیت متمرکزشان خطراتی مانند سانسور و انحصار را تقویت می‌کند. پیشنهاد می‌شود توسعه AI به‌صورت باز و مشارکتی (مانند ساختار Wikipedia) شکل بگیرد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2c:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2d:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","generative-ai",{"children":["$","bdi",null,{"children":["#","Generative AI"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","journal-of-democracy",{"children":["$","bdi",null,{"children":["#","Journal of Democracy"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","politics",{"children":["$","bdi",null,{"children":["#","Politics"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12128",{"href":"/fa/news/مردم-اخبار-خود-را-از-ai-میگیرند-و-این-دید","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-20T09:42:57.000Z","children":"۲۹ آذر ۱۴۰۴"}],["$","h3",null,{"children":"مردم اخبار خود را از AI می‌گیرند و این دیدگاه‌هایشان را تغییر می‌دهد"}],["$","p",null,{"children":"رسانه را AI-محور می‌کند، ممکن است ۲۵٪ اعتماد به اخبار سنتی را کم کند و بحث‌های اخلاقی را افزایش دهد."}]]}],["$","$L3","legacy-10291",{"href":"/fa/news/شی-جینپینگ-پیشنهاد-تاسیس-سازمان-جها","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-01T09:14:05.000Z","children":"۱۰ آبان ۱۴۰۴"}],["$","h3",null,{"children":"شی جین‌پینگ پیشنهاد تاسیس «سازمان جهانی همکاری هوش مصنوعی» را در اجلاس APEC مطرح کرد"}],["$","p",null,{"children":"شرکت‌ها و کشورها باید آماده شوند تا در فرآیند تدوین این استانداردها نقش ایفا کنند یا در مقابل فشارهای تنظیمی مقاومت داشته باشند."}]]}],["$","$L3","legacy-1146",{"href":"/fa/news/هوش-مصنوعی-مولدgenerative-ai-چیست-و-چگونه-به-ما-کم","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-07-06T11:22:13.000Z","children":"۱۵ تیر ۱۴۰۴"}],["$","h3",null,{"children":"هوش مصنوعی مولد (Generative AI) چیست و چگونه به ما کمک میکند؟"}],["$","p",null,{"children":"هوش مصنوعی مولد (Generative AI) نوعی از هوش مصنوعی است که قادر به تولید محتوای جدید مانند متن، تصویر، صدا، ویدئو یا حتی داده‌های مصنوعی است."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/رشد-درآمد-مبتنی-بر-ai-در-سرویسهای-saas؛-تحو","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"رشد درآمد مبتنی بر AI در سرویس‌های SaaS؛ تحول اساسی در صنعت نرم‌افزار"}]]}],["$","$L3",null,{"href":"/fa/news/۹۵٪-شرکتها-هنوز-بازده-مالی-از-ai-نمیگ","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"۹۵٪ شرکت‌ها هنوز بازده مالی از AI نمی‌گیرند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"آیا هوش مصنوعی و دموکراسی می‌توانند همگام باشند؟ | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"نویسنده‌ای در واشنگتن پست می‌پرسد آیا سیستم‌های بزرگ هوش مصنوعی می‌توانند با روندهای دموکراتیک هم‌راستا باشند یا اینکه ماهیت متمرکزشان خطراتی مانند سانسور و انحصار را تقویت می‌کند. پیشنهاد می‌شود توسعه AI به‌صورت باز و مشارکتی (مانند ساختار Wikipedia) شکل بگیرد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%A2%DB%8C%D8%A7-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%88-%D8%AF%D9%85%D9%88%DA%A9%D8%B1%D8%A7%D8%B3%DB%8C-%D9%85%DB%8C%D8%AA%D9%88%D8%A7%D9%86%D9%86%D8%AF-%D9%87/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A2%DB%8C%D8%A7-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%88-%D8%AF%D9%85%D9%88%DA%A9%D8%B1%D8%A7%D8%B3%DB%8C-%D9%85%DB%8C%D8%AA%D9%88%D8%A7%D9%86%D9%86%D8%AF-%D9%87/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A2%DB%8C%D8%A7-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%88-%D8%AF%D9%85%D9%88%DA%A9%D8%B1%D8%A7%D8%B3%DB%8C-%D9%85%DB%8C%D8%AA%D9%88%D8%A7%D9%86%D9%86%D8%AF-%D9%87/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A2%DB%8C%D8%A7-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%88-%D8%AF%D9%85%D9%88%DA%A9%D8%B1%D8%A7%D8%B3%DB%8C-%D9%85%DB%8C%D8%AA%D9%88%D8%A7%D9%86%D9%86%D8%AF-%D9%87/"}],["$","meta","16",{"property":"og:title","content":"آیا هوش مصنوعی و دموکراسی می‌توانند همگام باشند؟"}],["$","meta","17",{"property":"og:description","content":"نویسنده‌ای در واشنگتن پست می‌پرسد آیا سیستم‌های بزرگ هوش مصنوعی می‌توانند با روندهای دموکراتیک هم‌راستا باشند یا اینکه ماهیت متمرکزشان خطراتی مانند سانسور و انحصار را تقویت می‌کند. پیشنهاد می‌شود توسعه AI به‌صورت باز و مشارکتی (مانند ساختار Wikipedia) شکل بگیرد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%A2%DB%8C%D8%A7-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%88-%D8%AF%D9%85%D9%88%DA%A9%D8%B1%D8%A7%D8%B3%DB%8C-%D9%85%DB%8C%D8%AA%D9%88%D8%A7%D9%86%D9%86%D8%AF-%D9%87/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}]}],"$L2b"]}]
+f:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+15:true
+2e:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1c:["$","meta","24",{"property":"og:image:alt","content":"آیا هوش مصنوعی و دموکراسی می‌توانند همگام باشند؟"}]
+1d:["$","meta","25",{"property":"og:type","content":"article"}]
+1e:["$","meta","26",{"property":"article:published_time","content":"2025-09-03T11:24:41.000Z"}]
+1f:["$","meta","27",{"property":"article:modified_time","content":"2025-09-03T11:53:26.000Z"}]
+20:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+21:["$","meta","29",{"name":"twitter:title","content":"آیا هوش مصنوعی و دموکراسی می‌توانند همگام باشند؟"}]
+22:["$","meta","30",{"name":"twitter:description","content":"نویسنده‌ای در واشنگتن پست می‌پرسد آیا سیستم‌های بزرگ هوش مصنوعی می‌توانند با روندهای دموکراتیک هم‌راستا باشند یا اینکه ماهیت متمرکزشان خطراتی مانند سانسور و انحصار را تقویت می‌کند. پیشنهاد می‌شود توسعه AI به‌صورت باز و مشارکتی (مانند ساختار Wikipedia) شکل بگیرد."}]
+23:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+24:["$","meta","32",{"name":"twitter:image:alt","content":"آیا هوش مصنوعی و دموکراسی می‌توانند همگام باشند؟"}]
+25:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+26:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+27:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+28:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+29:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2a:["$","$L2e","38",{}]
+2b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

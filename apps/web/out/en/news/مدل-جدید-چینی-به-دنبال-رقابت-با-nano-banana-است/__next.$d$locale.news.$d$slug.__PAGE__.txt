@@ -1,0 +1,160 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T743,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/مدل-جدید-چینی-به-دنبال-رقابت-با-nano-banana-است#article","headline":"مدل جدید چینی به دنبال رقابت با «Nano Banana» است","description":"غول فناوری چینی با تمرکز بر محتوای ویدیویی (TikTok) و AI، از سال‌های اخیر بر توسعه مدل‌های generative AI سرمایه‌گذاری کرده. SeedDream 4.0، محصول بخش Seed این شرکت، ادامه‌دهنده سری SeedDream است.","inLanguage":"en-US","datePublished":"2025-09-19T18:08:36.000Z","dateModified":"2025-09-19T18:12:05.000Z","articleSection":"هوش مصنوعی","keywords":"AI, ByteDance, Doubao AI, Gemini, Jimeng, MagicBench, Nano Banana, Reddit, SCMP, SeedDream, TikTok, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/مدل-جدید-چینی-به-دنبال-رقابت-با-nano-banana-است"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/مدل-جدید-چینی-به-دنبال-رقابت-با-nano-banana-است#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/مدل-جدید-چینی-به-دنبال-رقابت-با-nano-banana-است"}]}]}4:T28d2,<p>این خبر به معرفی <a href="https://www.hindustantimes.com/world-news/us-news/seeddream-4-0-the-viral-ai-image-model-rivaling-gemini-nano-banana-101757859952737.html" target="_blank">SeedDream</a> 4.0 (یا Seedream 4.0) توسط ByteDance، شرکت مادر TikTok، می‌پردازد. این مدل AI برای تولید و ویرایش تصاویر، به عنوان رقیب مستقیم Gemini 2.5 Flash Image گوگل (معروف به &#8220;Nano Banana&#8221;) معرفی شده است. تحلیل زیر بر اساس محتوای مقالات، بنچمارک‌های داخلی <a href="https://www.scmp.com/tech/big-tech/article/3325058/bytedance-unveils-new-ai-image-model-rival-google-deepminds-nano-banana" target="_blank">ByteDance</a>، نظرات کارشناسان و بحث‌های اخیر در وب و X (توییتر سابق) انجام شده. هدف، بررسی زمینه، ویژگی‌ها، مقایسه‌ها، دسترسی و پیامدهای استراتژیک است. توجه: ادعاهای ByteDance بر اساس بنچمارک داخلی MagicBench است و هنوز گزارش فنی رسمی منتشر نشده، که این موضوع ابهاماتی ایجاد می‌کند.</p>
+
+<h4>۱. زمینه تاریخی و معرفی مدل</h4>
+
+<p>ByteDance، غول فناوری چینی با تمرکز بر محتوای ویدیویی (TikTok) و AI، از سال‌های اخیر بر توسعه مدل‌های generative AI سرمایه‌گذاری کرده. SeedDream 4.0، محصول بخش Seed این شرکت، ادامه‌دهنده سری SeedDream است و در ۱۰ سپتامبر ۲۰۲۵ (۱۹ شهریور ۱۴۰۴) رونمایی شد. این مدل ترکیبی از:</p>
+
+<ul>
+<li><strong>تولید تصویر از متن (Text-to-Image)</strong>: بر پایه SeedDream 3.0.</li>
+
+<li><strong>ویرایش تصویر (Image Editing)</strong>: بر پایه SeedEdit 3.0.</li>
+</ul>
+
+<p>طبق SCMP، این ترکیب یک &#8220;تکامل قابل توجه&#8221; (significant evolution) است و مدل را برای کاربردهای خلاقانه مانند storyboard، طراحی IP یا تولید محتوای یکپارچه مناسب می‌کند. Hindustan Times تأکید می‌کند که این ابزار ۱۰ برابر سریع‌تر از مدل‌های قبلی عمل می‌کند و در بازاری روبه‌رشد چین (با بازیگرانی مانند Kuaishou، Tencent و Shengshu AI) قرار دارد. دولت چین از سال ۲۰۲۳ حقوق کپی‌رایت محتوای AI را به رسمیت شناخته، اما الزام به برچسب‌زنی اجباری برای محتوای تولیدشده توسط AI وضع کرده – این امر به گسترش ابزارهایی مانند Vidu (از Tsinghua University) کمک کرده.</p>
+
+<h4>۲. ویژگی‌های کلیدی SeedDream 4.0</h4>
+
+<p>این مدل بر سادگی و سرعت تمرکز دارد و کاربران را قادر می‌سازد با پرامپت‌های متنی ساده، تصاویر را ایجاد یا ویرایش کنند. ویژگی‌های اصلی بر اساس مقالات:</p>
+
+<ul>
+<li><strong>تولید تصویر از متن و ویرایش</strong>: پشتیبانی از ویرایش‌های دقیق مانند تغییر سبک، ادغام عناصر یا حفظ consistency شخصیت‌ها.</li>
+
+<li><strong>تولید تصاویر متوالی</strong>: تا ۱۵ تصویر پیوسته با سبک و شخصیت یکسان (مفید برای کمیک یا storyboard).</li>
+
+<li><strong>ادغام چندتصویری</strong>: ترکیب تا ۱۰ تصویر مرجع برای کنترل حرفه‌ای.</li>
+
+<li><strong>رزولوشن بالا و سرعت</strong>: تصاویر 4K در ۱.۸ ثانیه (در مقابل چند ثانیه برای رقبا).</li>
+
+<li><strong>رندرینگ متن دقیق</strong>: بهبود در نمایش متن در تصاویر (مشکل رایج مدل‌های AI).</li>
+
+<li><strong>حالت‌های پیشرفته</strong>: مانند reference-based generation و multi-image creation.</li>
+</ul>
+
+<p>مثال از SCMP: پرامپت &#8220;تبدیل Star Ferry به یک فضاپیما که از کرم‌چاله عبور می‌کند&#8221; – Seedream 4.0 تصویری خلاقانه و هم‌خوان تولید می‌کند (تصویر موجود در مقاله).</p>
+
+<h4>۳. مقایسه با Gemini Nano Banana</h4>
+
+<p>Gemini 2.5 Flash Image (Nano Banana) از اواخر اوت ۲۰۲۵ محبوبیت زیادی کسب کرده، به‌ویژه با ترندهای 3D figurine و saree در اینستاگرام، به دلیل دقت ویرایش و consistency. ByteDance ادعا می‌کند SeedDream 4.0 در بنچمارک داخلی MagicBench برتر است، اما این ادعاها مستقل تأیید نشده. برای شفافیت، جدولی از مقایسه بر اساس مقالات و جستجوهای وب (مانند Mint و Bizzbuzz) تهیه کرده‌ام:</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>جنبه مقایسه</th>
+<th>SeedDream 4.0 (ByteDance)</th>
+<th>Gemini Nano Banana (Google DeepMind)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>دقت پرامپت (Prompt Adherence)</strong></td>
+<td>برتر (بالاتر در MagicBench و Artificial Analysis)</td>
+<td>خوب، اما گاهی جزئیات چهره را از دست می‌دهد</td>
+</tr>
+<tr>
+<td><strong>هم‌خوانی تصویر (Alignment)</strong></td>
+<td>برتر، حفظ consistency در ویرایش‌های پیچیده</td>
+<td>عالی در ویرایش کلی، اما resolution را کاهش می‌دهد</td>
+</tr>
+<tr>
+<td><strong>زیبایی‌شناسی (Aesthetics)</strong></td>
+<td>برتر در ELO score (رتبه ۱ در Artificial Analysis)</td>
+<td>رتبه ۲، قوی در 3D و hologram، اما کمتر نوآورانه</td>
+</tr>
+<tr>
+<td><strong>سرعت تولید</strong></td>
+<td>۱.۸ ثانیه، ۱۰ برابر سریع‌تر از نسخه‌های قبلی</td>
+<td>چند ثانیه، کندتر در batch processing</td>
+</tr>
+<tr>
+<td><strong>تعداد تصاویر همزمان</strong></td>
+<td>تا ۹-۱۵ تصویر در batch، با ۶-۱۰ مرجع</td>
+<td>محدود به ۱-۲، مرجع محدود</td>
+</tr>
+<tr>
+<td><strong>قیمت (per image)</strong></td>
+<td>۰.۰۳ دلار (یا ۳۰ دلار برای ۱۰۰۰ تصویر)</td>
+<td>۰.۰۳۹ دلار</td>
+</tr>
+<tr>
+<td><strong>نقاط ضعف</strong></td>
+<td>بنچمارک داخلی (عدم انتشار رسمی)، چالش در 3D کامل</td>
+<td>از دست دادن جزئیات در ویرایش‌های کوچک</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>در تست‌های مستقل (مانند Mint با ۵ پرامپت)، SeedDream در تولید کلی برتر است، اما Nano Banana در ویرایش 3D (مانند figurine) پیشتاز باقی مانده. بحث‌های Reddit نشان‌دهنده شکاف است: برخی SeedDream را &#8220;بهتر در aesthetics&#8221; می‌دانند، اما دیگران Nano Banana را &#8220;نوآورانه‌تر&#8221; توصیف می‌کنند.</p>
+
+<h4>۴. دسترسی و قیمت‌گذاری</h4>
+
+<ul>
+<li><strong>در چین</strong>: از طریق اپ‌های Jimeng و Doubao AI، و برای مشتریان شرکتی از Volcano Engine (cloud service).</li>
+
+<li><strong>جهانی</strong>: روی پلتفرم‌هایی مانند Fal.ai (۰.۰۳ دلار per image)، Pollo AI (با ۶۰ استفاده رایگان برای کاربران پرداختی تا ۲۰ سپتامبر)، و Lovart (اشتراک با دسترسی نامحدود تا ۲۰ سپتامبر).</li>
+
+<li><strong>قیمت کلی</strong>: ارزان‌تر از رقبا، با تمرکز بر دسترسی‌پذیری (مثلاً ۳۰ دلار برای ۱۰۰۰ تولید).</li>
+</ul>
+
+<h4>۵. پیامدهای خبر و جنبه‌های استراتژیک</h4>
+
+<ul>
+<li><strong>برای ByteDance</strong>: این مدل موقعیت TikTok را در محتوای generative تقویت می‌کند و به رقابت با Google در بازار جهانی AI (ارزش بیش از ۲۰۰ میلیارد دلار) کمک می‌کند. با توجه به ترندهای ویروسی Nano Banana، ByteDance از سرعت و قیمت پایین برای جذب کاربران خلاق (مانند طراحان و marketers) استفاده می‌کند. پست‌های X نشان‌دهنده هیجان برای کاربردهای رایگان 4K است.</li>
+
+<li><strong>برای صنعت AI</strong>: افزایش رقابت چین-آمریکا را برجسته می‌کند. ابزارهایی مانند Vidu (۰.۰۹ دلار per image با ۷ مرجع) نشان‌دهنده روند ارزان‌سازی است، اما مسائل مانند bias یا labeling (الزامی در چین) چالش‌برانگیز هستند. در X، کاربران از &#8220;رقابت سرمایه‌داری ByteDance&#8221; انتقاد می‌کنند، اما آن را &#8220;عصر جدید خلاقیت&#8221; می‌نامند.</li>
+
+<li><strong>نقاط قوت</strong>: سرعت و consistency، ایده‌آل برای تولید محتوای انبوه (مانند TikTok).</li>
+
+<li><strong>نقاط ضعف و ریسک‌ها</strong>: عدم شفافیت بنچمارک‌ها (انتقاد در Reddit)، و چالش‌های فنی مانند distortion چهره. علاوه بر این، تحریم‌های احتمالی US علیه ByteDance می‌تواند دسترسی جهانی را محدود کند.</li>
+
+<li><strong>تأثیر بر بازار</strong>: سهام ByteDance و Google ممکن است نوسان داشته باشد؛ ترندهای جدید (مانند 3D در X) می‌تواند به ویروسی شدن SeedDream کمک کند.</li>
+</ul>
+
+<p>در مجموع، SeedDream 4.0 یک گام جسورانه ByteDance برای رهبری در AI تصویری است، اما موفقیت آن به انتشار بنچمارک‌های مستقل و ادغام در TikTok بستگی دارد. این خبر سیگنال مثبتی برای نوآوری چینی است، اما رقابت با Google همچنان داغ خواهد ماند.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-19T18:08:36.000Z","children":"September 19, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"مدل جدید چینی به دنبال رقابت با «Nano Banana» است"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"غول فناوری چینی با تمرکز بر محتوای ویدیویی (TikTok) و AI، از سال‌های اخیر بر توسعه مدل‌های generative AI سرمایه‌گذاری کرده. SeedDream 4.0، محصول بخش Seed این شرکت، ادامه‌دهنده سری SeedDream است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","bytedance",{"children":["$","bdi",null,{"children":["#","ByteDance"]}]}],["$","span","doubao-ai",{"children":["$","bdi",null,{"children":["#","Doubao AI"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","jimeng",{"children":["$","bdi",null,{"children":["#","Jimeng"]}]}],["$","span","magicbench",{"children":["$","bdi",null,{"children":["#","MagicBench"]}]}],["$","span","nano-banana",{"children":["$","bdi",null,{"children":["#","Nano Banana"]}]}],["$","span","reddit",{"children":["$","bdi",null,{"children":["#","Reddit"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-8019",{"href":"/en/news/گوگل-با-صدرنشینی-gemini-در-اپ-استور،-مرزهای-ح","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-19T21:00:30.000Z","children":"September 20, 2025"}],["$","h3",null,{"children":"گوگل با صدرنشینی Gemini در اپ استور، مرزهای حریم خصوصی هوش مصنوعی را جابجا می‌کند"}],["$","p",null,{"children":"این خبر نشان‌دهنده پیروزی Gemini است که نه تنها ChatGPT را به چالش می‌کشد، بلکه با پیشبرد حریم خصوصی (از طریق watermarking و کنترل‌های کاربر) استانداردهای جدیدی تعریف می‌کند. موفقیت Nano Banana &#8220;turning point&#8221; در adoption موبایل است، اما کاربران باید هوشیار باشند."}]]}],["$","$L3","legacy-11372",{"href":"/en/news/bytedance-دستیار-صوتی-ai-برای-گوشیهای-چینی-عرض","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-02T09:32:03.000Z","children":"December 2, 2025"}],["$","h3",null,{"children":"ByteDance دستیار صوتی AI برای گوشی‌های چینی عرضه کرد"}],["$","p",null,{"children":"این اقدام نشان‌دهنده گسترش AI در زندگی روزمره کاربران است. گوشی هوشمند بعلاوه دستیار صوتی برابر است با AI همیشه همراه."}]]}],["$","$L3","legacy-10960",{"href":"/en/news/عرضه-رسمی-gemini-3-توسط-گوگل","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-22T09:14:04.000Z","children":"November 22, 2025"}],["$","h3",null,{"children":"عرضه رسمی Gemini 3 توسط گوگل"}],["$","p",null,{"children":"این یک جهش بزرگ برای گوگل است، چون به جای نگه‌داشتن مدل LLM در اپلیکیشن‌های محدود، آن را به هسته‌ی تجربه‌ی جستجو وارد کرده است. یعنی هوش مصنوعی نقش “هم‌فکر” (thought partner) را در جستجو و کارهای روزمره کاربران بازی می‌کند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/بهروزرسانی-جدید-کلود-به-چتبات-قدرت","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"به‌روزرسانی جدید Claude به چت‌بات قدرت حافظه می‌دهد"}]]}],["$","$L3",null,{"href":"/en/news/همکاری-جدید-openai-و-مایکروسافت","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"همکاری جدید OpenAI و مایکروسافت"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"مدل جدید چینی به دنبال رقابت با «Nano Banana» است | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"غول فناوری چینی با تمرکز بر محتوای ویدیویی (TikTok) و AI، از سال‌های اخیر بر توسعه مدل‌های generative AI سرمایه‌گذاری کرده. SeedDream 4.0، محصول بخش Seed این شرکت، ادامه‌دهنده سری SeedDream است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%AF%D9%84-%D8%AC%D8%AF%DB%8C%D8%AF-%DA%86%DB%8C%D9%86%DB%8C-%D8%A8%D9%87-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%A8%D8%A7-nano-banana-%D8%A7%D8%B3%D8%AA/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%85%D8%AF%D9%84-%D8%AC%D8%AF%DB%8C%D8%AF-%DA%86%DB%8C%D9%86%DB%8C-%D8%A8%D9%87-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%A8%D8%A7-nano-banana-%D8%A7%D8%B3%D8%AA/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%AF%D9%84-%D8%AC%D8%AF%DB%8C%D8%AF-%DA%86%DB%8C%D9%86%DB%8C-%D8%A8%D9%87-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%A8%D8%A7-nano-banana-%D8%A7%D8%B3%D8%AA/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%AF%D9%84-%D8%AC%D8%AF%DB%8C%D8%AF-%DA%86%DB%8C%D9%86%DB%8C-%D8%A8%D9%87-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%A8%D8%A7-nano-banana-%D8%A7%D8%B3%D8%AA/"}],["$","meta","16",{"property":"og:title","content":"مدل جدید چینی به دنبال رقابت با «Nano Banana» است"}],["$","meta","17",{"property":"og:description","content":"غول فناوری چینی با تمرکز بر محتوای ویدیویی (TikTok) و AI، از سال‌های اخیر بر توسعه مدل‌های generative AI سرمایه‌گذاری کرده. SeedDream 4.0، محصول بخش Seed این شرکت، ادامه‌دهنده سری SeedDream است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D9%85%D8%AF%D9%84-%D8%AC%D8%AF%DB%8C%D8%AF-%DA%86%DB%8C%D9%86%DB%8C-%D8%A8%D9%87-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%A8%D8%A7-nano-banana-%D8%A7%D8%B3%D8%AA/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"مدل جدید چینی به دنبال رقابت با «Nano Banana» است"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-09-19T18:08:36.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-09-19T18:12:05.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"مدل جدید چینی به دنبال رقابت با «Nano Banana» است"}]
+20:["$","meta","30",{"name":"twitter:description","content":"غول فناوری چینی با تمرکز بر محتوای ویدیویی (TikTok) و AI، از سال‌های اخیر بر توسعه مدل‌های generative AI سرمایه‌گذاری کرده. SeedDream 4.0، محصول بخش Seed این شرکت، ادامه‌دهنده سری SeedDream است."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"مدل جدید چینی به دنبال رقابت با «Nano Banana» است"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

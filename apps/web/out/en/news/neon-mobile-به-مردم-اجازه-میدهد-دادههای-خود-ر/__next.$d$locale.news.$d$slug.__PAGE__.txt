@@ -1,0 +1,144 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6ef,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/neon-mobile-به-مردم-اجازه-میدهد-دادههای-خود-ر#article","headline":"Neon Mobile به مردم اجازه می‌دهد داده‌های خود را به شرکت‌های هوش مصنوعی بفروشند","description":"اپلیکیشن Neon Mobile به کاربران پیشنهاد می‌دهد تا تماس‌های تلفنی‌شان را ضبط کنند و در ازای آن پول بگیرند، سپس این داده‌های صوتی را به شرکت‌های AI بفروشد.","inLanguage":"en-US","datePublished":"2025-09-26T18:33:09.000Z","dateModified":"2025-09-30T19:03:48.000Z","articleSection":"اپلیکیشن","keywords":"AI, Neon Mobile, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/neon-mobile-به-مردم-اجازه-میدهد-دادههای-خود-ر"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/neon-mobile-به-مردم-اجازه-میدهد-دادههای-خود-ر#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"اپلیکیشن","item":"https://amirmotefaker.ir/en/news/neon-mobile-به-مردم-اجازه-میدهد-دادههای-خود-ر"}]}]}4:T285e,<h3>جزئیات و عملکرد Neon Mobile</h3>
+
+<ul>
+<li><strong>چیست و چگونه کار می‌کند؟</strong><br>اپلیکیشن <a href="https://neonmobile.com/" target="_blank"><strong>Neon Mobile</strong></a> به کاربران پیشنهاد می‌دهد تا تماس‌های تلفنی‌شان را ضبط کنند و در ازای آن پول بگیرند، سپس این داده‌های صوتی را به شرکت‌های AI بفروشد. <br>نرخ پیشنهادی پرداخت: تقریباً <a href="https://www.pcmag.com/news/viral-call-recording-app-neon-goes-offline-amid-data-privacy-concerns" target="_blank"><strong>۰٫۳۰ دلار به ازای هر دقیقه</strong></a> (برای تماس با کاربران Neon) و سقف روزانه حدود <strong>۳۰ دلار</strong> برای تماس با افراد غیر-Neon. <br>طبق شرایط استفاده، Neon ادعا می‌کند که فقط <a href="https://techcrunch.com/2025/09/24/neon-the-no-2-social-app-on-the-apple-app-store-pays-users-to-record-their-phone-calls-and-sells-data-to-ai-firms/" target="_blank">“یک طرف مکالمه”</a> را ضبط می‌کند مگر آنکه طرف مقابل نیز از Neon استفاده کند. <br>اما در عمل، شرایط استفاده Neon به شرکت این اجازه را می‌دهد که ضبط‌ها را <a href="https://www.techradar.com/computing/websites-apps/this-viral-app-paid-users-to-sell-their-private-phone-calls-to-ai-firms-now-its-offline-after-a-shocking-data-breach" target="_blank"><strong>در سراسر جهان و با حق‌ امتیاز وسیع</strong> </a>بفروشد، اصلاح کند، ذخیره کند و توزیع کند.</li>
+
+<li><strong>نشت داده و عدم امنیت</strong><br>پس از مدتی فعالیت، Neon دسترسی کاربران به داده‌های دیگر کاربران، شامل شماره تلفن‌ها، ضبط‌های صوتی و متون مکالمات را ممکن ساخت. به عبارت دیگر، نقص امنیتی قابل توجهی وجود داشت که اجازه می‌داد هر کاربر وارد سرور شود و داده کاربران دیگر را دریافت کند. <br>TechCrunch این نقص را کشف کرد و پس از اطلاع‌رسانی به تیم Neon، اپلیکیشن را به‌صورت موقت آفلاین کردند. <br>این نقص به حدی ساده و جدی بود که با ابزار تحلیل ترافیک شبکه (مثلاً Burp Suite) قابل بهره‌برداری بود.</li>
+
+<li><strong>تماس با اپ استورها / وضعیت فعلی</strong><br>پس از افشای نقص امنیتی، Neon موقتاً سرورها را خاموش کرده و اپ را آفلاین کرده است. <br>زمان بازگشت به سرویس هنوز مشخص نیست و اپ استورها (اپل، گوگل) نیز هنوز واکنشی علنی در مورد انطباق Neon با سیاست‌های توسعه‌دهندگان خود نشان نداده‌اند.</li>
+</ul>
+<hr>
+<h3>چرا این خبر مهم است؟</h3>
+
+<ol>
+<li><strong>داده صوتی = داده فوق‌حساس</strong><br>صدا و مکالمه خصوصی از لحاظ حساسیت بالاتر از بسیاری داده‌های متنی است؛ می‌تواند نشان‌دهنده موقعیت، لحن، تُن صدا، شخصیت و جزئیات دیگر باشد که بعداً برای جعل صدا، فیشینگ صوتی، جعل هویت یا تولید deepfake صوتی استفاده شود.</li>
+
+<li><strong>تعادل سود کوتاه‌مدت با ریسک بلندمدت</strong><br>کاربران ممکن است برای چند دلار اندک حاضر باشند حریم خصوصی‌شان را بفروشند، اما اگر آن داده لو برود یا سوء‌استفاده شود، زیان آن به مراتب بیشتر خواهد بود.</li>
+
+<li><strong>پیش‌روی مدل «پرداخت در مقابل داده»</strong><br>این حرکت نشان‌دهنده تمایلی است که کم‌تر دیده می‌شد: اینکه کاربران بخواهند نه فقط استفاده از خدمات رایگان بدهند بلکه مستقیماً داده‌شان را بفروشند. اما این مدل تجاری به شدت نیازمند اعتماد، امنیت و شفافیت است.</li>
+
+<li><strong>اهمیت اکوسیستم حقوقی و نظارتی</strong><br>این نوع اپلیکیشن چالش‌های حقوقی زیادی (گوشی قانون ضبط تماس، قانون حفاظت از داده، موافقت دو طرف مکالمه، انطباق با GDPR، California CCPA و سایر قوانین منطقه‌ای) ایجاد می‌کند. اینکه اپ توانایی دسترسی و فروش صداها را دارد، نیاز به چارچوب قانونی دقیق دارد.</li>
+
+<li><strong>هشداری به کل صنعت داده و هوش مصنوعی</strong><br>اگر اپ‌های مشابه اجازه پیدا کنند که بدون محافظت مناسب داده حساس را ثبت و بفروشند، اعتماد عمومی نسبت به شرکت‌های AI به‌شدت آسیب خواهد دید.</li>
+</ol>
+<hr>
+<h3>پیامدهای کوتاه‌مدت و میان‌مدت</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>حوزه</th>
+<th>پیامد کوتاه‌مدت</th>
+<th>پیامد میان‌مدت</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>کاربران</td>
+<td>افشای ناخواسته مکالمات، نگرانی از امنیت و حذف اپ</td>
+<td>کاهش اعتماد به اپلیکیشن‌های پرداخت‌در-قبال-داده، احتیاط بیشتر در اشتراک‌گذاری داده شخصی</td>
+</tr>
+<tr>
+<td>سرمایه‌گذاران</td>
+<td>تردید در پشتیبانی مالی پروژه‌ای با نقص امنیتی علنی</td>
+<td>فشار برای شفافیت امنیتی و گزارش ریسک بیشتر</td>
+</tr>
+<tr>
+<td>اپلیکیشن‌های مشابه</td>
+<td>بررسی رقابتی، بازنگری مدل کسب‌وکار</td>
+<td>برخی ممکن است از مسیر سود بر مبنای داده خام دست بکشند و به مدل‌های داده پاک‌تر یا لایسنس‌شده بروند</td>
+</tr>
+<tr>
+<td>مقررات و نهادها</td>
+<td>احتمال بازبینی قوانین‌ ضبط مکالمه و کنترل اپ‌ها</td>
+<td>تصویب قوانین سخت‌تر در حوزه داده صوتی، الزام به گزارش شکاف و اطلاع‌رسانی کاربران</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>توصیه‌های عملی برای کاربران، توسعه‌دهندگان و نهادها</h3>
+
+<ul>
+<li><strong>برای کاربران:</strong>
+<ul>
+<li>قبل از استفاده، شرایط سرویس و سیاست حفظ حریم خصوصی را با دقت بخوان.</li>
+
+<li>اگر اپلیکیشنی درخواست ضبط صدا یا دسترسی به میکروفون دارد، مطمئن باش که شهرت و امنیت آن تاییدشده باشد.</li>
+
+<li>استفاده از دستگاه‌ها و اپ‌هایی را ترجیح بده که امکان کنترل دسترسی صوتی، رمزگذاری و حذف داده شخصی را داشته باشند.</li>
+</ul>
+</li>
+
+<li><strong>برای توسعه‌دهندگان/شرکت‌های AI:</strong>
+<ul>
+<li>اگر قصد استفاده از داده صوتی کاربران را داری، باید امنیت انتها به انتها، کنترل دسترسی دقیق، ممیزی داخلی و شفافیت کامل را تضمین کنی.</li>
+
+<li>ساختن مدل تجاری «پرداخت به کاربران به ازای داده» باید با قبول ریسک جدی همراه باشد؛ قراردادها باید واضح و قابل فهم باشد و حقوق کاربران به‌خوبی محافظت شود.</li>
+
+<li>در فرآیند طراحی، حضور تیم حقوقی و رعایت قوانین محلی و منطقه‌ای (GDPR، قوانین ضبط تماس، قوانین حفظ داده) حیاتی است.</li>
+
+<li>آماده باش که در مواجهه با شکاف‌های امنیتی، فوراً کاربران را اطلاع‌ دهی، داده آسیب دیده را قفل کنی و روند جبران خسارت داشته باشی.</li>
+</ul>
+</li>
+
+<li><strong>برای نهادهای نظارتی و قانونی:</strong>
+<ul>
+<li>اهمیت بررسی اپلیکیشن‌هایی که داده صوتی حساس را جمع‌آوری می‌کنند و الزام به گزارش شکاف امنیتی باید بیشتر شود.</li>
+
+<li>تنظیم قوانین مشخص درباره رضایت کاربران در ضبط صدای مکالمه، اطلاع‌رسانی دقیق قبل از ضبط، حقوق برداشت داده و حذف آن ضروری است.</li>
+
+<li>اپ استورها (اپل، گوگل) باید نظارت پیشرفته‌تری بر اپ‌هایی که داده صوتی می‌فروشند داشته باشند.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<p><strong>جمع‌بندی نهایی:</strong><br>Neon Mobile نمونه‌ای افشاگر از ترکیب امتیاز ناشناخته‌ی فناوری AI با تجارت داده‌ی حساس است؛ اگرچه ایده «پرداخت به کاربران برای داده صوتی» از نظر بازاری جذاب به نظر می‌رسد، اما اگر امنیت و شفافیت کافی نداشته باشد، به شکست، رسوایی و از دست دادن اعتماد منتهی می‌شود. این رویداد باید مانند آینه‌ای پیش‌روی تمام اکوسیستم AI باشد تا نشان دهد <strong>داده صوتی، ارزشمند و پرریسک است؛ نه چیزی که بشود به سادگی «در بازار فروخت».<br><br></strong></p>
+<p><a href="https://primesys.ir/" target="_blank"><strong>پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</strong></a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"اپلیکیشن"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-26T18:33:09.000Z","children":"September 26, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["4"," ","min read"]}],[["$","span","اپلیکیشن",{"className":"NewsExperience-module__WTt2zq__catChip","children":"اپلیکیشن"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Neon Mobile به مردم اجازه می‌دهد داده‌های خود را به شرکت‌های هوش مصنوعی بفروشند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"اپلیکیشن Neon Mobile به کاربران پیشنهاد می‌دهد تا تماس‌های تلفنی‌شان را ضبط کنند و در ازای آن پول بگیرند، سپس این داده‌های صوتی را به شرکت‌های AI بفروشد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","neon-mobile",{"children":["$","bdi",null,{"children":["#","Neon Mobile"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-12158",{"href":"/en/news/مرورگرهای-هوش-مصنوعی-برای-غلبه-بر-غول","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-21T10:08:34.000Z","children":"December 21, 2025"}],["$","h3",null,{"children":"مرورگرهای هوش مصنوعی برای غلبه بر غول‌های قدیمی تلاش می‌کنند"}],["$","p",null,{"children":"وب را AI-محور می‌کند، ممکن است ۲۰٪ کاربران را به مرورگرهای جدید سوق دهد."}]]}],["$","$L3","legacy-12134",{"href":"/en/news/شرکت-runware-پنجاه-میلیون-دلار-برای-پلتفرم-یک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-20T10:00:02.000Z","children":"December 20, 2025"}],["$","h3",null,{"children":"شرکت Runware پنجاه میلیون دلار برای پلتفرم یک API برای همه مدل‌های AI جذب کرد"}],["$","p",null,{"children":"توسعه AI را ساده می‌کند، ممکن است ۲۵٪ توسعه‌دهندگان را جذب کند."}]]}],["$","$L3","legacy-11675",{"href":"/en/news/سامسونگ-galaxy-s26-با-ai-on-device-رونمایی-شد،-دقت-۹۶٪-در-پ","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-09T12:26:47.000Z","children":"December 9, 2025"}],["$","h3",null,{"children":"سامسونگ Galaxy S26 با AI on-device رونمایی شد، دقت ۹۶٪ در پردازش محلی"}],["$","p",null,{"children":"موبایل AI را محلی‌تر می‌کند، ممکن است بازار گوشی‌های هوشمند را ۲۵٪ رشد دهد و رقابت با iPhone ۱۷ را شدیدتر سازد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/chatgpt-یک-ابزار-اطلاعرسانی-صبحگاهی-دریاف","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"ChatGPT یک ابزار اطلاع‌رسانی صبحگاهی دریافت می‌کند"}]]}],["$","$L3",null,{"href":"/en/news/nvidia-با-alibaba-در-حوزه-هوش-مصنوعی-قرارداد-امضا-ک","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"NVIDIA با Alibaba در حوزه هوش مصنوعی قرارداد امضا کرد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Neon Mobile به مردم اجازه می‌دهد داده‌های خود را به شرکت‌های هوش مصنوعی بفروشند | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"اپلیکیشن Neon Mobile به کاربران پیشنهاد می‌دهد تا تماس‌های تلفنی‌شان را ضبط کنند و در ازای آن پول بگیرند، سپس این داده‌های صوتی را به شرکت‌های AI بفروشد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/neon-mobile-%D8%A8%D9%87-%D9%85%D8%B1%D8%AF%D9%85-%D8%A7%D8%AC%D8%A7%D8%B2%D9%87-%D9%85%DB%8C%D8%AF%D9%87%D8%AF-%D8%AF%D8%A7%D8%AF%D9%87%D9%87%D8%A7%DB%8C-%D8%AE%D9%88%D8%AF-%D8%B1/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/neon-mobile-%D8%A8%D9%87-%D9%85%D8%B1%D8%AF%D9%85-%D8%A7%D8%AC%D8%A7%D8%B2%D9%87-%D9%85%DB%8C%D8%AF%D9%87%D8%AF-%D8%AF%D8%A7%D8%AF%D9%87%D9%87%D8%A7%DB%8C-%D8%AE%D9%88%D8%AF-%D8%B1/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/neon-mobile-%D8%A8%D9%87-%D9%85%D8%B1%D8%AF%D9%85-%D8%A7%D8%AC%D8%A7%D8%B2%D9%87-%D9%85%DB%8C%D8%AF%D9%87%D8%AF-%D8%AF%D8%A7%D8%AF%D9%87%D9%87%D8%A7%DB%8C-%D8%AE%D9%88%D8%AF-%D8%B1/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/neon-mobile-%D8%A8%D9%87-%D9%85%D8%B1%D8%AF%D9%85-%D8%A7%D8%AC%D8%A7%D8%B2%D9%87-%D9%85%DB%8C%D8%AF%D9%87%D8%AF-%D8%AF%D8%A7%D8%AF%D9%87%D9%87%D8%A7%DB%8C-%D8%AE%D9%88%D8%AF-%D8%B1/"}],["$","meta","16",{"property":"og:title","content":"Neon Mobile به مردم اجازه می‌دهد داده‌های خود را به شرکت‌های هوش مصنوعی بفروشند"}],["$","meta","17",{"property":"og:description","content":"اپلیکیشن Neon Mobile به کاربران پیشنهاد می‌دهد تا تماس‌های تلفنی‌شان را ضبط کنند و در ازای آن پول بگیرند، سپس این داده‌های صوتی را به شرکت‌های AI بفروشد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/neon-mobile-%D8%A8%D9%87-%D9%85%D8%B1%D8%AF%D9%85-%D8%A7%D8%AC%D8%A7%D8%B2%D9%87-%D9%85%DB%8C%D8%AF%D9%87%D8%AF-%D8%AF%D8%A7%D8%AF%D9%87%D9%87%D8%A7%DB%8C-%D8%AE%D9%88%D8%AF-%D8%B1/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"Neon Mobile به مردم اجازه می‌دهد داده‌های خود را به شرکت‌های هوش مصنوعی بفروشند"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-09-26T18:33:09.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-09-30T19:03:48.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"Neon Mobile به مردم اجازه می‌دهد داده‌های خود را به شرکت‌های هوش مصنوعی بفروشند"}]
+20:["$","meta","30",{"name":"twitter:description","content":"اپلیکیشن Neon Mobile به کاربران پیشنهاد می‌دهد تا تماس‌های تلفنی‌شان را ضبط کنند و در ازای آن پول بگیرند، سپس این داده‌های صوتی را به شرکت‌های AI بفروشد."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"Neon Mobile به مردم اجازه می‌دهد داده‌های خود را به شرکت‌های هوش مصنوعی بفروشند"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

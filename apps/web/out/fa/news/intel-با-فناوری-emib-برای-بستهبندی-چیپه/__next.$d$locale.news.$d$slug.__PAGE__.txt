@@ -1,0 +1,212 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T727,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/intel-با-فناوری-emib-برای-بستهبندی-چیپه#article","headline":"‎Intel با فناوری «EMIB» برای بسته‌بندی چیپ‌های AI در حال جذب مشتریان بزرگ","description":"وقتی بسته-بندی و زیرساخت چیپ AI این‌قدر مورد توجه قرار می‌گیرد، یعنی مسیر سخت‌افزار برای هوش مصنوعی دارد به یکی از گلوگاه‌های رقابت تبدیل می‌شود.","inLanguage":"fa-IR","datePublished":"2025-11-24T07:33:10.000Z","dateModified":"2025-11-24T07:33:57.000Z","articleSection":"تراشه","keywords":"AI, Apple, Chip, EMIB, EMIB (Embedded Multi-die Interconnect Bridge), Intel, Nvidia, Qualcomm, TSMC, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/intel-با-فناوری-emib-برای-بستهبندی-چیپه"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/intel-با-فناوری-emib-برای-بستهبندی-چیپه#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تراشه","item":"https://amirmotefaker.ir/fa/news/intel-با-فناوری-emib-برای-بستهبندی-چیپه"}]}]}4:T2bee,<p>شرکت Intel گزارش شده که فناوری <a href="https://www.trendforce.com/news/2025/11/24/news-intels-emib-reportedly-gains-traction-with-ai-asic-smartphone-clients-could-package-tsmc-dies" target="_blank">«EMIB (Embedded Multi-die Interconnect Bridge)»</a> آن برای بسته-بندی چیپ‌های AI به‌ویژه در حوزه گوشی‌های هوشمند و ASICهای هوش مصنوعی، مورد توجه قرار گرفته است. <br><strong>جزئیات</strong>: به‌گزارش ‎Commercial Times، شرکت‌هایی مانند ‎Apple و ‎Qualcomm مهندسانی با تخصص EMIB را جذب کرده‌اند. این بدان معناست که بسته‌بندی گِریز از ظرفیت محدود شرکت‌هایی مانند ‎TSMC در حال افزایش است.<br><strong>اهمیت</strong>: وقتی بسته-بندی و زیرساخت چیپ AI این‌قدر مورد توجه قرار می‌گیرد، یعنی مسیر سخت‌افزار برای هوش مصنوعی دارد به یکی از گلوگاه‌های رقابت تبدیل می‌شود.</p>
+
+<h3><strong>📰 خلاصه خبر</strong></h3>
+
+<ul>
+<li>فناوری <strong>EMIB (Embedded Multi-die Interconnect Bridge)</strong> اینتل، که یک روش پیشرفته برای <strong>بسته‌بندی چیپ‌های چندتراشه‌ای</strong> است، در سال 2025 توجه شرکت‌های بزرگ مانند Apple و Qualcomm را جلب کرده.</li>
+
+<li>گزارش TrendForce و Commercial Times نشان می‌دهد که این شرکت‌ها حتی <strong>مهندسان متخصص EMIB</strong> را جذب کرده‌اند.</li>
+
+<li>دلیل اهمیت: ظرفیت TSMC و برخی کارخانه‌های بسته‌بندی آسیایی محدود شده، و شرکت‌ها دنبال <strong>گزینه‌های جدید برای بسته‌بندی پیشرفته AI chips</strong> هستند.</li>
+
+<li>پیام کلیدی: <strong>بسته‌بندی چیپ</strong> (نه طراحی یا تولید) دارد تبدیل به گلوگاه اصلی دنیای AI می‌شود.</li>
+</ul>
+<hr>
+<strong>1) EMIB چیست و چرا مهم است؟</strong>
+
+<p>EMIB یک فناوری بسته‌بندی پیشرفته است که اجازه می‌دهد چندین قطعه سیلیکون (chiplets) با پهنای‌باند بالا و تأخیر بسیار کم کنار هم کار کنند بدون اینکه نیاز به «interposer» بزرگ (مثل CoWoS TSMC) باشد.</p>
+
+<h3><strong>مزایا:</strong></h3>
+
+<ul>
+<li><strong>هزینه کمتر</strong> نسبت به CoWoS</li>
+
+<li><strong>مصرف انرژی کمتر</strong></li>
+
+<li><strong>پهنای‌باند بسیار بالا</strong> برای مدل‌های بزرگ AI</li>
+
+<li><strong>انعطاف‌پذیری بیشتر</strong> برای ساخت چیپ‌لت‌ها</li>
+</ul>
+
+<p>بنابراین، شرکت‌هایی که می‌خواهند چیپ‌های AI یا مودم/CPU موبایل پیشرفته بسازند، به EMIB جذب می‌شوند.</p>
+<hr>
+<strong>2) چرا Apple و Qualcomm به EMIB علاقه نشان می‌دهند؟</strong>
+
+<h3><strong>Apple:</strong></h3>
+
+<ul>
+<li>در حال ساخت چیپ‌های AI اختصاصی برای iPhone و Mac است.</li>
+
+<li>پروژه‌های Vision Pro و AI-on-device به <strong>پهنای‌باند بالا بین CPU/GPU/NPU</strong> نیاز دارند.</li>
+
+<li>وابستگی اپل به TSMC بیش‌ازحد زیاد شده؛ EMIB یعنی یک مسیر جایگزین.</li>
+</ul>
+
+<h3><strong>Qualcomm:</strong></h3>
+
+<ul>
+<li>برای چیپ‌های Snapdragon X و چیپ‌های AI موبایل و لپ‌تاپ، نیاز به <strong>اتصال سریع CPU + GPU + NPU</strong> دارد.</li>
+
+<li>رقابت با NVIDIA و MediaTek سخت‌تر شده؛ EMIB یک مزیت آینده است.</li>
+</ul>
+<hr>
+<strong>3) چرا این خبر از نظر صنعتی انفجاری است؟</strong>
+
+<h3><strong>🧨 اتفاق بزرگ:</strong></h3>
+
+<p>در سال 2025 <strong>گلوگاه AI دیگر طراحی مدل یا GPU نیست</strong>؛<br>بلکه <strong>بسته‌بندی چیپ (Chip Packaging)</strong> است:</p>
+
+<ul>
+<li>ظرفیت <strong>TSMC CoWoS</strong> پر شده</li>
+
+<li>NVIDIA، AMD، و Google از کمبود بسته‌بندی رنج می‌برند</li>
+
+<li>مدل‌های LLM به پهنای‌باند وحشتناک زیاد نیاز دارند</li>
+</ul>
+
+<p>شرکتی که بتواند <strong>بسته‌بندی سریع‌تر و ارزان‌تر</strong> بدهد → برنده بازار AI می‌شود.</p>
+
+<p>اینتل دقیقاً همین جا وارد شده.</p>
+<hr>
+<strong>4) پیامدها برای بازار جهانی</strong>
+
+<h3><strong>الف) افزایش رقابت با TSMC</strong></h3>
+
+<p>TSMC سال‌ها رهبر بسته‌بندی پیشرفته بوده، اما:</p>
+
+<ul>
+<li>ظرفیت محدود</li>
+
+<li>هزینه بالا</li>
+
+<li>متمرکز بودن در تایوان</li>
+</ul>
+
+<p>اینتل با EMIB و حتی Foveros دارد یک تهدید واقعی می‌شود.</p>
+
+<h3><strong>ب) حرکت به سمت معماری &#8220;Chiplet&#8221;</strong></h3>
+
+<p>سال 2025 همه چیز chiplet شده:</p>
+
+<ul>
+<li>AMD Zen</li>
+
+<li>Apple M-series</li>
+
+<li>AI accelerators</li>
+
+<li>سرورهای Hyperscaler</li>
+</ul>
+
+<p>و chiplet بدون بسته‌بندی پیشرفته <em>بی‌فایده</em> است.</p>
+
+<h3><strong>ج) چین، آمریکا و جنگ فناوری</strong></h3>
+
+<p>کمبود ظرفیت، پروژه‌های AI چینی و محدودیت‌های صادراتی آمریکا →<br>همه شرکت‌ها (از آمریکا تا چین) دنبال <strong>تنوع تأمین</strong> هستند.<br>اینتل از این وضعیت سود می‌برد.</p>
+<hr>
+<strong>5) اهمیت این خبر برای شما و بازار ایران</strong>
+
+<h3><strong>الف) فروشندگان سخت‌افزار</strong></h3>
+
+<ul>
+<li>چیپ‌های AI آینده بر اساس <strong>chiplet + بسته‌بندی</strong> ساخته می‌شوند، نه صرفاً &#8220;نانومتر&#8221;.</li>
+
+<li>این یعنی در تولید محتوا می‌توانید یک «زاویه جدید» بزنید:<br><strong>تفاوت بین لیتوگرافی و بسته‌بندی را برای Gen Z توضیح دهید.</strong></li>
+</ul>
+
+<h3><strong>ب) تولید محتوا برای نسل Z</strong></h3>
+
+<ul>
+<li>موضوعات AI + چیپ‌لت‌ها همیشه وایرال می‌شوند.</li>
+
+<li>همه درباره NVIDIA می‌دانند؛ کمتر کسی قدرت بسته‌بندی را می‌فهمد.</li>
+</ul>
+
+<p>👉 پتانسیل یک ویدیو 60 ثانیه‌ای:<br>«چرا بسته‌بندی چیپ مهم‌تر از GHz و نانومتر شده؟»</p>
+
+<h3><strong>ج) فرصت کسب‌وکار در ایران</strong></h3>
+
+<ul>
+<li>شرکت‌های AI داخلی یا دیتاسنترها نیاز دارند بدانند:
+<ul>
+<li>کدام سخت‌افزار AI وارد شود؟</li>
+
+<li>آینده GPU scarcity چیست؟</li>
+
+<li>آیا ASICهای AI مقرون‌به‌صرفه‌تر می‌شوند؟</li>
+</ul>
+</li>
+</ul>
+
+<p>این تحلیل‌ها می‌تواند تبدیل به «خدمت مشاوره» برای کسب‌وکارها شود.</p>
+<hr>
+<strong>جمع‌بندی نهایی</strong>
+
+<p>این خبر یک نشانه بسیار مهم از تغییر مسیر صنعت نیمه‌هادی است:</p>
+
+<h3><strong>چیپ‌های آینده = مسابقه در بسته‌بندی نه لیتوگرافی.</strong></h3>
+
+<p>شرکتی که بهترین بسته‌بندی را ارائه دهد → برنده رقابت AI است.</p>
+
+<p>و اینتل بعد از ۱۰ سال شکست، <strong>دوباره دارد در بازی برنده می‌شود.</strong></p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p>پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تراشه"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-24T07:33:10.000Z","children":"۳ آذر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","تراشه",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تراشه"}],["$","span","تکنولوژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تکنولوژی"}],["$","span","تلفن-همراهmobile",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تلفن همراه(Mobile)"}]]]}],["$","h1",null,{"children":"‎Intel با فناوری «EMIB» برای بسته‌بندی چیپ‌های AI در حال جذب مشتریان بزرگ"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"وقتی بسته-بندی و زیرساخت چیپ AI این‌قدر مورد توجه قرار می‌گیرد، یعنی مسیر سخت‌افزار برای هوش مصنوعی دارد به یکی از گلوگاه‌های رقابت تبدیل می‌شود."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+27:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+28:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","apple",{"children":["$","bdi",null,{"children":["#","Apple"]}]}],["$","span","chip",{"children":["$","bdi",null,{"children":["#","Chip"]}]}],["$","span","emib",{"children":["$","bdi",null,{"children":["#","EMIB"]}]}],["$","span","emib-embedded-multi-die-interconnect-bridge",{"children":["$","bdi",null,{"children":["#","EMIB (Embedded Multi-die Interconnect Bridge)"]}]}],["$","span","intel",{"children":["$","bdi",null,{"children":["#","Intel"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","qualcomm",{"children":["$","bdi",null,{"children":["#","Qualcomm"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-9532",{"href":"/fa/news/openai-با-broadcom-وارد-همکاری-ساخت-چیپ-سفارشی-میش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-14T08:35:06.000Z","children":"۲۲ مهر ۱۴۰۴"}],["$","h3",null,{"children":"OpenAI با Broadcom وارد همکاری ساخت چیپ سفارشی می‌شود"}],["$","p",null,{"children":"OpenAI اعلام کرده است که با Broadcom همکاری خواهد کرد تا اولین چیپ هوش مصنوعی اختصاصی خود را طراحی کنند، با هدف استقرار در زیرساخت محاسباتی عظیم در بازه زمانی ۲۰۲۶ تا ۲۰۲۹."}]]}],["$","$L3","legacy-11245",{"href":"/fa/news/افزایش-رقابت-زیرساخت-چیپ-ai،-فشار-بر-رهب","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-28T15:26:51.000Z","children":"۷ آذر ۱۴۰۴"}],["$","h3",null,{"children":"افزایش رقابت زیرساخت چیپ AI، فشار بر رهبری قدیمی بازار"}],["$","p",null,{"children":"این تغییر ساختار در بازار چیپ و زیرساخت AI می‌تواند رقابت را شدیدتر کند و باعث شود شرکت‌ها انتخاب‌های بیشتری داشته باشند."}]]}],["$","$L3","legacy-12784",{"href":"/fa/news/لنوو-ai-cloud-gigafactory-با-انویدیا-اعلام-کرد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-10T08:09:29.000Z","children":"۲۰ دی ۱۴۰۴"}],["$","h3",null,{"children":"لنوو AI Cloud Gigafactory با انویدیا اعلام کرد"}],["$","p",null,{"children":"cloud AI را دموکراتیک می‌کند، ممکن است ۳۰٪ دسترسی enterprise افزایش یابد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/مطالعهای-از-forbes-چه-تأثیری-ai-بر-مغز-انس","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"مطالعه‌ای از ‎Forbes: «چه تأثیری AI بر مغز انسان‌ها دارد؟»"}]]}],["$","$L3",null,{"href":"/fa/news/adobe-در-کنفرانس-adobe-max-2025،-ابزارهای-هوش-مصنوعی-جد","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"Adobe در کنفرانس Adobe MAX 2025، ابزارهای هوش مصنوعی جدید معرفی کرد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"‎Intel با فناوری «EMIB» برای بسته‌بندی چیپ‌های AI در حال جذب مشتریان بزرگ | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"وقتی بسته-بندی و زیرساخت چیپ AI این‌قدر مورد توجه قرار می‌گیرد، یعنی مسیر سخت‌افزار برای هوش مصنوعی دارد به یکی از گلوگاه‌های رقابت تبدیل می‌شود."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/intel-%D8%A8%D8%A7-%D9%81%D9%86%D8%A7%D9%88%D8%B1%DB%8C-emib-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%B3%D8%AA%D9%87%D8%A8%D9%86%D8%AF%DB%8C-%DA%86%DB%8C%D9%BE%D9%87/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/intel-%D8%A8%D8%A7-%D9%81%D9%86%D8%A7%D9%88%D8%B1%DB%8C-emib-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%B3%D8%AA%D9%87%D8%A8%D9%86%D8%AF%DB%8C-%DA%86%DB%8C%D9%BE%D9%87/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/intel-%D8%A8%D8%A7-%D9%81%D9%86%D8%A7%D9%88%D8%B1%DB%8C-emib-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%B3%D8%AA%D9%87%D8%A8%D9%86%D8%AF%DB%8C-%DA%86%DB%8C%D9%BE%D9%87/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/intel-%D8%A8%D8%A7-%D9%81%D9%86%D8%A7%D9%88%D8%B1%DB%8C-emib-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%B3%D8%AA%D9%87%D8%A8%D9%86%D8%AF%DB%8C-%DA%86%DB%8C%D9%BE%D9%87/"}],["$","meta","16",{"property":"og:title","content":"‎Intel با فناوری «EMIB» برای بسته‌بندی چیپ‌های AI در حال جذب مشتریان بزرگ"}],["$","meta","17",{"property":"og:description","content":"وقتی بسته-بندی و زیرساخت چیپ AI این‌قدر مورد توجه قرار می‌گیرد، یعنی مسیر سخت‌افزار برای هوش مصنوعی دارد به یکی از گلوگاه‌های رقابت تبدیل می‌شود."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/intel-%D8%A8%D8%A7-%D9%81%D9%86%D8%A7%D9%88%D8%B1%DB%8C-emib-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%B3%D8%AA%D9%87%D8%A8%D9%86%D8%AF%DB%8C-%DA%86%DB%8C%D9%BE%D9%87/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"‎Intel با فناوری «EMIB» برای بسته‌بندی چیپ‌های AI در حال جذب مشتریان بزرگ"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-11-24T07:33:10.000Z"}],["$","meta","27",{"property":"article:modified_time","content":"2025-11-24T07:33:57.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}]}],"$L26"]}]
+f:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+15:true
+29:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1c:["$","meta","29",{"name":"twitter:title","content":"‎Intel با فناوری «EMIB» برای بسته‌بندی چیپ‌های AI در حال جذب مشتریان بزرگ"}]
+1d:["$","meta","30",{"name":"twitter:description","content":"وقتی بسته-بندی و زیرساخت چیپ AI این‌قدر مورد توجه قرار می‌گیرد، یعنی مسیر سخت‌افزار برای هوش مصنوعی دارد به یکی از گلوگاه‌های رقابت تبدیل می‌شود."}]
+1e:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1f:["$","meta","32",{"name":"twitter:image:alt","content":"‎Intel با فناوری «EMIB» برای بسته‌بندی چیپ‌های AI در حال جذب مشتریان بزرگ"}]
+20:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+21:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+22:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+23:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+24:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+25:["$","$L29","38",{}]
+26:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

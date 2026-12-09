@@ -1,0 +1,123 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T731,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/افزایش-بودجه-دولت-آمریکا-برای-تحقیقات#article","headline":"افزایش بودجه دولت آمریکا برای تحقیقات سرطان کودکان با تکیه بر هوش مصنوعی","description":"وزارت بهداشت و خدمات انسانی آمریکا (HHS) اعلام کرده است که بودجه تحقیقاتی مرتبط با ابتکار داده کودکان مبتلا به سرطان (Childhood Cancer Data Initiative) را از ۵۰ میلیون دلار به ۱۰۰ میلیون دلار افزایش می‌دهد.","inLanguage":"fa-IR","datePublished":"2025-10-02T11:28:54.000Z","dateModified":"2025-10-02T11:34:34.000Z","articleSection":"پزشکی","keywords":"AI, Cancer, CT scan, HHS, MRI, هوش مصنوعی","wordCount":600,"timeRequired":"PT3M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/افزایش-بودجه-دولت-آمریکا-برای-تحقیقات"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/افزایش-بودجه-دولت-آمریکا-برای-تحقیقات#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"پزشکی","item":"https://amirmotefaker.ir/fa/news/افزایش-بودجه-دولت-آمریکا-برای-تحقیقات"}]}]}4:T1fdc,<p>وزارت بهداشت و خدمات انسانی آمریکا (<a href="https://www.hhs.gov/press-room/hhs-doubles-ai-backed-childhood-cancer-research-funding.html" target="_blank">HHS</a>) اعلام کرده است که بودجه تحقیقاتی مرتبط با ابتکار داده کودکان مبتلا به سرطان (Childhood Cancer Data Initiative) را از <strong>۵۰ میلیون دلار</strong> به <strong>۱۰۰ میلیون دلار</strong> افزایش می‌دهد. <br>این سرمایه‌گذاری با تأکید ویژه بر استفاده از هوش مصنوعی برای بهبود تشخیص، درمان و پیش‌آگهی سرطان کودکان همراه خواهد بود. <br>هم‌زمان، دستور اجرایی «Unlocking Cures for Pediatric Cancer with Artificial Intelligence» نیز صادر شده است تا منابع دولتی و بخش خصوصی را همگرا کند.</p>
+
+<p><strong>تحلیل:</strong></p>
+
+<ul>
+<li>این حرکت نشان‌دهنده یک جهت مهم در تقاطع میان سلامت و هوش مصنوعی است: دولت‌ها تمایل دارند از AI نه صرفاً به عنوان موضوع فناورانه صرف، بلکه به عنوان ابزاری برای حل چالش‌های حیاتی انسانی استفاده کنند.</li>
+
+<li>افزایش بودجه می‌تواند به جذب شرکت‌های بیوتکنولوژی و استارتاپ‌های AI در حوزه سلامت کمک کند، به ویژه پروژه‌هایی که بر داده‌های جداول بالینی، تصویر پزشکی و مدل‌های پیش‌بینی‌کننده تمرکز دارند.</li>
+
+<li>از منظر مقررات، در مقالات آینده باید به جنبه‌های حریم خصوصی، تبادل داده‌ها و مسئولیت مدل‌ها توجه ویژه شود (مثلاً اگر مدل اشتباه تشخیص دهد، مسئول کیست؟).</li>
+
+<li>برای سایر کشورها، این الگو ممکن است الهام‌بخش باشد تا پژوهش‌های مشابه را با پشتیبانی دولتی آغاز کنند، به خصوص در کشورهایی که بار بیماری‌های کودکان زیاد است.</li>
+</ul>
+
+<h3>1. <strong>اهمیت استراتژیک سرمایه‌گذاری</strong></h3>
+
+<ul>
+<li>دو برابر شدن بودجه (از ۵۰ به ۱۰۰ میلیون دلار) برای Childhood Cancer Data Initiative نشان می‌دهد که دولت آمریکا قصد دارد <strong>AI را به ستون اصلی تحقیق و درمان سرطان کودکان</strong> تبدیل کند.</li>
+
+<li>این حرکت یک سیگنال قدرتمند برای اکوسیستم جهانی سلامت است که نشان می‌دهد <strong>AI دیگر یک ابزار جانبی نیست، بلکه بخشی از سیاست‌های کلان سلامت عمومی است</strong>.</li>
+</ul>
+<hr>
+<h3>2. <strong>کاربردهای عملی AI در سرطان کودکان</strong></h3>
+
+<ul>
+<li><strong>تشخیص زودهنگام</strong>: مدل‌های یادگیری عمیق می‌توانند با تحلیل تصاویر MRI، CT یا پاتولوژی، ضایعات کوچک یا الگوهای غیرمعمول را زودتر از پزشکان تشخیص دهند.</li>
+
+<li><strong>درمان شخصی‌سازی‌شده</strong>: با پردازش داده‌های ژنومیک و بالینی، AI می‌تواند پروتکل درمانی خاص برای هر کودک پیشنهاد دهد (Precision Medicine).</li>
+
+<li><strong>پیش‌آگهی دقیق‌تر</strong>: مدل‌های پیش‌بینی‌کننده می‌توانند احتمال عود بیماری یا پاسخ به داروها را محاسبه کنند و پزشکان را در انتخاب استراتژی درمانی یاری دهند.</li>
+</ul>
+<hr>
+<h3>3. <strong>ابعاد اقتصادی و نوآوری</strong></h3>
+
+<ul>
+<li>افزایش بودجه می‌تواند به <strong>شتاب‌گیری همکاری میان دولت، دانشگاه‌ها، استارتاپ‌های AI و شرکت‌های داروسازی</strong> منجر شود.</li>
+
+<li>فضای بزرگی برای استارتاپ‌های فعال در:
+<ul>
+<li><strong>پردازش داده‌های ژنومیک</strong></li>
+
+<li><strong>هوش مصنوعی در تصویربرداری پزشکی</strong></li>
+
+<li><strong>پلتفرم‌های داده‌محور سلامت</strong><br>ایجاد خواهد شد.</li>
+</ul>
+</li>
+
+<li>این حرکت همچنین می‌تواند <strong>مهاجرت استعدادهای جهانی در حوزه AI و سلامت</strong> به آمریکا را تقویت کند.</li>
+</ul>
+<hr>
+<h3>4. <strong>چالش‌های قانونی و اخلاقی</strong></h3>
+
+<ul>
+<li><strong>حریم خصوصی داده‌ها</strong>: داده‌های بیماران خردسال بسیار حساس هستند و اشتراک‌گذاری آن‌ها میان مؤسسات نیازمند چارچوب‌های سختگیرانه است.</li>
+
+<li><strong>مسئولیت حقوقی</strong>: اگر AI اشتباه کند و منجر به درمان غلط شود، <strong>مسئولیت متوجه کیست؟ پزشک، شرکت توسعه‌دهنده، یا دولت؟</strong></li>
+
+<li><strong>سوگیری داده‌ها</strong>: داده‌های مربوط به جمعیت خاص (مثلاً کودکان آمریکایی) ممکن است برای دیگر کشورها یا گروه‌های قومی دقیق نباشند.</li>
+</ul>
+<hr>
+<h3>5. <strong>ابعاد بین‌المللی و الگوبرداری</strong></h3>
+
+<ul>
+<li>این طرح می‌تواند الگویی برای سایر کشورها باشد تا <strong>سرمایه‌گذاری ملی در AI سلامت کودکان</strong> انجام دهند.</li>
+
+<li>کشورهایی با بار بالای سرطان کودکان (مانند هند، چین، و برخی کشورهای خاورمیانه) ممکن است با الهام از این ابتکار، پروژه‌های مشابهی تعریف کنند.</li>
+
+<li>در سطح ژئوپلیتیک، آمریکا با این اقدام <strong>پیشگامی در AI سلامت</strong> را تثبیت کرده و رقابت فناورانه با اروپا و چین را در این حوزه شدت می‌بخشد.</li>
+</ul>
+<hr>
+<p>✅ <strong>جمع‌بندی:</strong><br>این خبر نشان می‌دهد که <strong>AI از یک تکنولوژی آینده‌نگر به یک سیاست ملی در سلامت عمومی ارتقا یافته است.</strong><br>دولت آمریکا با افزایش بودجه و صدور دستور اجرایی، عملاً هوش مصنوعی را به یک ابزار حیاتی در مبارزه با سرطان کودکان تبدیل کرده است. این اقدام هم نوآوری فناورانه را تقویت می‌کند، هم پرسش‌های جدی اخلاقی و حقوقی ایجاد خواهد کرد.</p>
+
+<p><strong>پرایم سیستم: راهکار هوشمند برای مدیریت رستوران‌ها</strong><br>پرایم سیستم، پلتفرم ابری پیشرو، با فناوری‌های ۲۰۲۵ مثل AI و IoT، تجربه مشتری را متحول کرده و فروش را ۳۰۰% افزایش می‌دهد. پرایم سیستم هزینه‌ها را ۳۰% کاهش داده و با منوی دیجیتال، سفارش‌گیری را هوشمند می‌سازد. پرایم سیستم، شریک مطمئن برای موفقیت است، پرایم سیستم، آینده F&amp;B را می‌سازد! پرایم سیستم، با پشتیبانی محلی در قزوین و زنجان، کسب‌وکارتان را به اوج می‌رساند.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"پزشکی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-02T11:28:54.000Z","children":"۱۰ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۳"," ","دقیقه مطالعه"]}],[["$","span","پزشکی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"پزشکی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"افزایش بودجه دولت آمریکا برای تحقیقات سرطان کودکان با تکیه بر هوش مصنوعی"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"وزارت بهداشت و خدمات انسانی آمریکا (HHS) اعلام کرده است که بودجه تحقیقاتی مرتبط با ابتکار داده کودکان مبتلا به سرطان (Childhood Cancer Data Initiative) را از ۵۰ میلیون دلار به ۱۰۰ میلیون دلار افزایش می‌دهد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2c:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2d:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","cancer",{"children":["$","bdi",null,{"children":["#","Cancer"]}]}],["$","span","ct-scan",{"children":["$","bdi",null,{"children":["#","CT scan"]}]}],["$","span","hhs",{"children":["$","bdi",null,{"children":["#","HHS"]}]}],["$","span","mri",{"children":["$","bdi",null,{"children":["#","MRI"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10500",{"href":"/fa/news/microsoft-راهاندازی-تیم-سوپرهوش-با-تمرکز-ب","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-08T08:53:26.000Z","children":"۱۷ آبان ۱۴۰۴"}],["$","h3",null,{"children":"Microsoft راه‌اندازی تیم «سوپرهوش» با تمرکز بر تشخیص پزشکی"}],["$","p",null,{"children":"این حرکت نشان می‌دهد که مرحله‌ی بعدی AI، مدل‌های عمومی نیستند بلکه مدل‌های تخصصی و فوق‌پیشرفته هستند که در حوزه‌های خاص عملکرد انسان‌مانند یا فراترش خواهند داشت."}]]}],["$","$L3","legacy-12659",{"href":"/fa/news/هشدار-در-مورد-خلاصههای-ai-گوگل-که-اطلاع","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-06T08:17:56.000Z","children":"۱۶ دی ۱۴۰۴"}],["$","h3",null,{"children":"هشدار در مورد خلاصه‌های AI گوگل که اطلاعات پزشکی غلط ارائه می‌دهند"}],["$","p",null,{"children":"این موضوع یکی از مهم‌ترین چالش‌های AI در دنیای واقعی است، چرا که استفاده‌ی گسترده از خلاصه‌های خودکار می‌تواند باعث انتشار اطلاعات غلط به کاربران عادی شود."}]]}],["$","$L3","legacy-12171",{"href":"/fa/news/هوش-مصنوعی-قوانین-ساده-را-در-میان-آشفتگ","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-22T11:14:39.000Z","children":"۱ دی ۱۴۰۴"}],["$","h3",null,{"children":"هوش مصنوعی قوانین ساده را در میان آشفتگی سیستم‌های پیچیده کشف می‌کند"}],["$","p",null,{"children":"تحقیقات علمی را تحول می‌بخشد، ممکن است ۳۰٪ زمان تحلیل سیستم‌های پیچیده را کاهش دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/رونمایی-filevine-در-کنفرانس-lex-هوش-مصنوعی-به-عنو","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"رونمایی Filevine در کنفرانس LEX: هوش مصنوعی به عنوان شریک حقوقی"}]]}],["$","$L3",null,{"href":"/fa/news/قراردادهای-زیرساختی-میلیارد-دلاری-در","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"قراردادهای زیرساختی میلیارد دلاری در پس‌زمینه «رشد انفجاری AI»"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"افزایش بودجه دولت آمریکا برای تحقیقات سرطان کودکان با تکیه بر هوش مصنوعی | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"وزارت بهداشت و خدمات انسانی آمریکا (HHS) اعلام کرده است که بودجه تحقیقاتی مرتبط با ابتکار داده کودکان مبتلا به سرطان (Childhood Cancer Data Initiative) را از ۵۰ میلیون دلار به ۱۰۰ میلیون دلار افزایش می‌دهد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D8%AF%D9%88%D9%84%D8%AA-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%AD%D9%82%DB%8C%D9%82%D8%A7%D8%AA/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D8%AF%D9%88%D9%84%D8%AA-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%AD%D9%82%DB%8C%D9%82%D8%A7%D8%AA/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D8%AF%D9%88%D9%84%D8%AA-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%AD%D9%82%DB%8C%D9%82%D8%A7%D8%AA/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D8%AF%D9%88%D9%84%D8%AA-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%AD%D9%82%DB%8C%D9%82%D8%A7%D8%AA/"}],["$","meta","16",{"property":"og:title","content":"افزایش بودجه دولت آمریکا برای تحقیقات سرطان کودکان با تکیه بر هوش مصنوعی"}],["$","meta","17",{"property":"og:description","content":"وزارت بهداشت و خدمات انسانی آمریکا (HHS) اعلام کرده است که بودجه تحقیقاتی مرتبط با ابتکار داده کودکان مبتلا به سرطان (Childhood Cancer Data Initiative) را از ۵۰ میلیون دلار به ۱۰۰ میلیون دلار افزایش می‌دهد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D8%AF%D9%88%D9%84%D8%AA-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%AD%D9%82%DB%8C%D9%82%D8%A7%D8%AA/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}]}],"$L2b"]}]
+f:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+15:true
+2e:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1c:["$","meta","24",{"property":"og:image:alt","content":"افزایش بودجه دولت آمریکا برای تحقیقات سرطان کودکان با تکیه بر هوش مصنوعی"}]
+1d:["$","meta","25",{"property":"og:type","content":"article"}]
+1e:["$","meta","26",{"property":"article:published_time","content":"2025-10-02T11:28:54.000Z"}]
+1f:["$","meta","27",{"property":"article:modified_time","content":"2025-10-02T11:34:34.000Z"}]
+20:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+21:["$","meta","29",{"name":"twitter:title","content":"افزایش بودجه دولت آمریکا برای تحقیقات سرطان کودکان با تکیه بر هوش مصنوعی"}]
+22:["$","meta","30",{"name":"twitter:description","content":"وزارت بهداشت و خدمات انسانی آمریکا (HHS) اعلام کرده است که بودجه تحقیقاتی مرتبط با ابتکار داده کودکان مبتلا به سرطان (Childhood Cancer Data Initiative) را از ۵۰ میلیون دلار به ۱۰۰ میلیون دلار افزایش می‌دهد."}]
+23:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+24:["$","meta","32",{"name":"twitter:image:alt","content":"افزایش بودجه دولت آمریکا برای تحقیقات سرطان کودکان با تکیه بر هوش مصنوعی"}]
+25:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+26:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+27:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+28:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+29:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2a:["$","$L2e","38",{}]
+2b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

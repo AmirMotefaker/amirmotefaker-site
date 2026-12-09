@@ -1,0 +1,337 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6f1,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/تمرکز-گوگل-بر-توسعه-محیطهای-عاملی-google-ant#article","headline":"تمرکز گوگل بر توسعه محیط‌های عاملی: «Google Antigravity»","description":"در این محیط، می‌توان از Gemini 3 Pro به عنوان مغز عامل‌های هوش مصنوعی استفاده کرد و هم‌زمان به کنترل ابزار و منابع خارجی مثل وب‌سرچ، اجرا‌ی کد و غیره پرداخت.","inLanguage":"en-US","datePublished":"2025-11-22T10:09:38.000Z","dateModified":"2025-11-22T10:11:45.000Z","articleSection":"اپلیکیشن","keywords":"Agentic IDE, AI, Gemini, Google, IDE, پرایم سیستم, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/تمرکز-گوگل-بر-توسعه-محیطهای-عاملی-google-ant"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/تمرکز-گوگل-بر-توسعه-محیطهای-عاملی-google-ant#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"اپلیکیشن","item":"https://amirmotefaker.ir/en/news/تمرکز-گوگل-بر-توسعه-محیطهای-عاملی-google-ant"}]}]}4:T3170,<p>یکی از بخش‌های مهم عرضه‌ی Gemini 3، <a href="https://www.wired.com/story/google-launches-gemini-3-ai-bubble-search/" target="_blank"><strong>Google Antigravity</strong></a> است: یک محیط کدنویسی (IDE) که به توسعه‌دهندگان اجازه می‌دهد مامورهای هوش مصنوعی (agents) بسازند و از آن‌ها در کارهای پیچیده استفاده کنند.</p>
+
+<ul>
+<li>این IDE به توسعه‌دهندگان امکان می‌دهد کد‌نویسی را به «گله‌ای از agentها» محول کنند که وظایف را برنامه‌ریزی، اجرا و اصلاح می‌کنند.</li>
+
+<li>در این محیط، می‌توان از Gemini 3 Pro به عنوان مغز عامل‌های هوش مصنوعی استفاده کرد و هم‌زمان به کنترل ابزار و منابع خارجی مثل وب‌سرچ، اجرا‌ی کد و غیره پرداخت.</li>
+</ul>
+
+<p><strong>چرا مهم است؟</strong> این نشان می‌دهد که گوگل فقط به مدل‌های چت و تولید فکر نمی‌کند، بلکه به سطحی از هوش مصنوعی که بتواند برنامه‌ریزی بلندمدت و تعاملی با جهان واقعی داشته باشد، ورود کرده است. برای شرکت‌ها و تیم‌های فنی، این امکان یک گام بزرگ در ساخت سیستم‌های خودکار و هوشمند است.</p>
+
+<p>Google Antigravity یک <strong>IDE عاملی (Agentic IDE)</strong> است؛ یعنی نه صرفاً یک محیط کدنویسی، بلکه یک محیط <strong>ساخت، اجرای و مدیریت مامورهای هوش مصنوعی</strong> که می‌توانند:</p>
+
+<ul>
+<li>برنامه‌ریزی کنند</li>
+
+<li>ابزارهای واقعی را کنترل کنند</li>
+
+<li>کد تولید کنند</li>
+
+<li>pipeline بسازند</li>
+
+<li>و کارها را در یک زنجیره عملی انجام دهند</li>
+</ul>
+
+<p>این سیستم بخشی از عرضه Gemini 3 است و نشان می‌دهد گوگل وارد نسل جدیدی از AI شده.</p>
+<hr>
+<h3><strong>1) Antigravity چیست؟ — یک IDE + سیستم فرماندهی Agentها</strong></h3>
+
+<p>Google Antigravity یک محیط کاملاً جدید است که ترکیب می‌کند:</p>
+
+<h3>✔ IDE (کدنویسی)</h3>
+
+<h3>✔ سیستم orchestration برای Agentها</h3>
+
+<h3>✔ موتور reasoning با Gemini 3 Pro</h3>
+
+<h3>✔ ابزارهای کنترل‌شده (Web, Code, APIs)</h3>
+
+<h3>✔ pipelineهای چندمرحله‌ای</h3>
+
+<p>یعنی این محیط طراحی شده تا:</p>
+
+<h3><strong>کدنویسی را به خود Agent‌ها بسپارد.</strong></h3>
+<hr>
+<h3><strong>2) مفهوم “گله‌ای از Agentها” — Swarm-Based AI Programming</strong></h3>
+
+<p>طبق گزارش blog.google، توسعه‌دهنده می‌تواند کار را به “A swarm of agents” واگذار کند.</p>
+
+<p>از نظر فنی یعنی:</p>
+
+<h3>✔ چندین Agent با نقش‌های متفاوت</h3>
+
+<p>مثل:</p>
+
+<ul>
+<li>Architect agent</li>
+
+<li>Planner agent</li>
+
+<li>Code agent</li>
+
+<li>Debugger agent</li>
+
+<li>Tester agent</li>
+
+<li>Reviewer agent</li>
+
+<li>Deployment agent</li>
+</ul>
+
+<h3>✔ این Agentها بین خودشان ارتباط دارند</h3>
+
+<p>و تصمیمات را تقسیم می‌کنند، کد می‌نویسند و اصلاح می‌کنند.</p>
+
+<h3>✔ شبیه Multi-Agent Systems</h3>
+
+<p>اما با قدرت reasoning عمیق Gemini 3 Pro.</p>
+
+<p>این چیزی است که OpenAI هنوز رسماً ارائه نکرده و گوگل یک قدم جلو زده.</p>
+<hr>
+<h3><strong>3) Gemini 3 Pro = مغز عامل‌ها</strong></h3>
+
+<p>گوگل تأکید کرده که در Antigravity، Gemini 3 Pro:</p>
+
+<ul>
+<li>برنامه‌ریزی بلندمدت می‌کند</li>
+
+<li>طراحی معماری کد انجام می‌دهد</li>
+
+<li>ابزارها را واقعا کنترل می‌کند</li>
+
+<li>context چندسندی و چندمرحله‌ای را نگه می‌دارد</li>
+</ul>
+
+<p>این یعنی یک «Agent با حافظه» که می‌تواند:</p>
+
+<h3>🔹 تصمیم بگیرد</h3>
+
+<h3>🔹 اجرا کند</h3>
+
+<h3>🔹 خطا اصلاح کند</h3>
+
+<h3>🔹 وظیفه را تکمیل کند</h3>
+
+<p>این سطح، یک LLM معمولی نیست.<br>این <strong>شکل ابتدایی یک AI Engineer</strong> است.</p>
+<hr>
+<h3><strong>4) اجرای کد، وب‌سرچ، API و ابزار خارجی</strong></h3>
+
+<p>Antigravity یک sandbox عملیاتی دارد که می‌تواند:</p>
+
+<h3>✔ کد را اجرا کند</h3>
+
+<p>(compile/run با امنیت کنترل‌شده)</p>
+
+<h3>✔ به وب دسترسی داشته باشد</h3>
+
+<p>(برای جمع‌آوری اطلاعات یا verifiable search)</p>
+
+<h3>✔ API فراخوانی کند</h3>
+
+<p>(برای ساخت pipelineهای واقعی)</p>
+
+<h3>✔ فایل‌ها و پروژه‌ها را مدیریت کند</h3>
+
+<p>(ایجاد، ویرایش، merge، build)</p>
+
+<p>این یعنی Agent نه‌تنها فکر می‌کند، بلکه:</p>
+
+<h3>⭐ در محیط واقعی دست به کار می‌شود</h3>
+
+<p>(Real-world operational AI)</p>
+<hr>
+<h3><strong>5) ساختار احتمالی معماری Agent در Antigravity</strong></h3>
+
+<p>طبق داده‌های منتشرشده، معماری احتمالاً این شکل را دارد:</p>
+
+<pre><code>User Prompt
+ │
+ ▼
+Gemini 3 Pro (Reasoning Brain)
+ │
+ ▼
+Planner Agent ──► Task Graph Builder
+ │
+ ▼
+Swarm Agents (Role-Based Agents)
+ │
+ ├── Code Writer Agent
+ ├── Debugger Agent
+ ├── Reviewer Agent
+ ├── Tool-Caller Agent
+ ├── Web Agent
+ └── Test Agent
+ │
+ ▼
+Execution Sandbox (Code/Web/API)
+ │
+ ▼
+Final Result + Iterative Refinement
+</code></pre>
+
+<p>این <strong>اولین بار</strong> است که یک شرکت Big Tech، چنین IDE «ماژولار و تکاملی» را به شکل رسمی ارائه می‌کند.</p>
+<hr>
+<h3><strong>6) چرا این خبر از نظر فنی بسیار مهم است؟</strong></h3>
+
+<h3>📌 این حرکت گوگل به معنای آغاز دوره «AI Agents Engineering» است</h3>
+
+<p>LLMها از مرحله:</p>
+
+<ul>
+<li>پرسش و پاسخ</li>
+
+<li>تولید متن</li>
+
+<li>تولید تصویر</li>
+</ul>
+
+<p>عبور کرده‌اند و وارد مرحله:</p>
+
+<h3>🔥 “AI that does things”</h3>
+
+<p>(هوشی که کار انجام می‌دهد)</p>
+<hr>
+<h3>📌 این IDE برای پروژه‌های پیچیده بسیار کاراست</h3>
+
+<p>مثل:</p>
+
+<ul>
+<li>ساخت اپ کامل</li>
+
+<li>طراحی سیستم</li>
+
+<li>تحلیل چندمرحله‌ای</li>
+
+<li>اجرای pipelineهای ML</li>
+
+<li>ساخت ابزارهای اتوماسیون سازمانی</li>
+</ul>
+<hr>
+<h3>📌 نقطه تمایز بزرگ با Copilot و GPT-4.1</h3>
+
+<p>OpenAI تا امروز فقط <strong>“Agents Framework”</strong> معرفی کرده<br>مایکروسافت Copilot Studio دارد<br>اما:</p>
+
+<h3>⭐ هیچ‌کدام محیط یکپارچه IDE واقعی برای Agentها ارائه نکرده‌اند.</h3>
+
+<p>Antigravity اولین IDE عاملی full-stack در دنیاست.</p>
+<hr>
+<h3><strong>7) چرا برای شرکت‌ها یک انقلاب است؟</strong></h3>
+
+<p>برای شرکت‌ها Antigravity به معنی:</p>
+
+<h3>✔ کاهش هزینه توسعه نرم‌افزار</h3>
+
+<h3>✔ افزایش سرعت تیم‌های DevOps / Data / Backend</h3>
+
+<h3>✔ ساخت اتوماسیون‌های سازمانی</h3>
+
+<h3>✔ امکان ساخت تیم‌های نیمه‌خودکار هوشمند</h3>
+
+<h3>✔ ساخت Agentهای قابل اعتماد با دسترسی به ابزارهای واقعی</h3>
+
+<p>این سیستم می‌تواند:</p>
+
+<ul>
+<li>Bug اصلاح کند</li>
+
+<li>بخش‌هایی از پروژه را خودش بسازد</li>
+
+<li>مستندات فنی تولید کند</li>
+
+<li>API طراحی کند</li>
+
+<li>CI/CD اتوماتیک انجام دهد</li>
+</ul>
+
+<p>و این یعنی:</p>
+
+<h3>⭐ شرکت‌ها برای اولین بار می‌توانند یک «تیم کمکی از Agentها» بسازند.</h3>
+<hr>
+<h3><strong>8) چرا گوگل این مسیر را انتخاب کرده؟</strong></h3>
+
+<p>چون:</p>
+
+<ul>
+<li>ChatGPT = تجربه مکالمه</li>
+
+<li>Copilot = AI روی ابزارها</li>
+
+<li>Claude = reasoning</li>
+
+<li>xAI = سرعت</li>
+</ul>
+
+<p>اما گوگل می‌خواهد:</p>
+
+<h3><strong>یک اکوسیستم کامل Agentic AI بسازد</strong></h3>
+
+<p>نه فقط مدل تولید متن.</p>
+
+<p>Antigravity = غول‌مرحله دوم گوگل<br>پس از:</p>
+
+<ul>
+<li>Google Assistant</li>
+
+<li>Google Search</li>
+
+<li>Gemini Models</li>
+</ul>
+
+<p>این قدم، بسیار استراتژیک است.</p>
+<hr>
+<h3>جمع‌بندی (یک جمله‌ای)</h3>
+
+<p>📌 <strong>Google Antigravity یعنی پایان دوره «LLM برای چت» و آغاز دوره «Agent‌هایی که برنامه‌ریزی می‌کنند، تصمیم می‌گیرند و در جهان واقعی دست به کار می‌شوند».</strong></p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p>پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"اپلیکیشن"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-22T10:09:38.000Z","children":"November 22, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["6"," ","min read"]}],[["$","span","اپلیکیشن",{"className":"NewsExperience-module__WTt2zq__catChip","children":"اپلیکیشن"}],["$","span","برنامه-نویسی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"برنامه نویسی"}],["$","span","نرمافزار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"نرم‌افزار"}]]]}],["$","h1",null,{"children":"تمرکز گوگل بر توسعه محیط‌های عاملی: «Google Antigravity»"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"در این محیط، می‌توان از Gemini 3 Pro به عنوان مغز عامل‌های هوش مصنوعی استفاده کرد و هم‌زمان به کنترل ابزار و منابع خارجی مثل وب‌سرچ، اجرا‌ی کد و غیره پرداخت."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+29:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2a:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agentic-ide",{"children":["$","bdi",null,{"children":["#","Agentic IDE"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","ide",{"children":["$","bdi",null,{"children":["#","IDE"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10701",{"href":"/en/news/ضعفهای-امنیتی-جدی-در-فریمورکهای-ا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-14T17:41:42.000Z","children":"November 14, 2025"}],["$","h3",null,{"children":"ضعف‌های امنیتی جدی در فریم‌ورک‌های استنتاج AI کشف شد"}],["$","p",null,{"children":"پژوهشگران شرکت Oligo Security نقایص امنیتی «اجرای کد از راه دور» (RCE) را در فریم‌ورک‌های استنتاج AI مانند Meta’s Llama Stack، Nvidia’s TensorRT-LLM، vLLM و SGLang کشف کرده‌اند."}]]}],["$","$L3","legacy-12158",{"href":"/en/news/مرورگرهای-هوش-مصنوعی-برای-غلبه-بر-غول","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-21T10:08:34.000Z","children":"December 21, 2025"}],["$","h3",null,{"children":"مرورگرهای هوش مصنوعی برای غلبه بر غول‌های قدیمی تلاش می‌کنند"}],["$","p",null,{"children":"وب را AI-محور می‌کند، ممکن است ۲۰٪ کاربران را به مرورگرهای جدید سوق دهد."}]]}],["$","$L3","legacy-11462",{"href":"/en/news/aws-قابلیتهای-بیشتر-برای-توسعهدهندگا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-04T09:09:07.000Z","children":"December 4, 2025"}],["$","h3",null,{"children":"AWS قابلیت‌های بیشتر برای توسعه‌دهندگان با IDE هوشمند خود عرضه کرد"}],["$","p",null,{"children":"این به معنای گسترش «AI as platform» برای توسعه‌دهندگان است؛ یعنی شرکت‌ها و برنامه‌نویسان می‌توانند سریع‌تر و سفارشی‌تر ابزارهای خودکار بر اساس AI تولید کنند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/سرمایهگذاری-معنوی-و-چشمانداز-عمیق","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"سرمایه‌گذاری معنوی و چشم‌انداز عمیق‌تر گوگل: اشاره Hassabis به “بزرگ‌ترین عرضه AI در ۲۰۲۵”"}]]}],["$","$L3",null,{"href":"/en/news/عرضه-grok-4-1-توسط-xai","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"عرضه Grok 4.1 توسط xAI"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"تمرکز گوگل بر توسعه محیط‌های عاملی: «Google Antigravity» | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"در این محیط، می‌توان از Gemini 3 Pro به عنوان مغز عامل‌های هوش مصنوعی استفاده کرد و هم‌زمان به کنترل ابزار و منابع خارجی مثل وب‌سرچ، اجرا‌ی کد و غیره پرداخت."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%AA%D9%85%D8%B1%DA%A9%D8%B2-%DA%AF%D9%88%DA%AF%D9%84-%D8%A8%D8%B1-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D9%85%D8%AD%DB%8C%D8%B7%D9%87%D8%A7%DB%8C-%D8%B9%D8%A7%D9%85%D9%84%DB%8C-google-ant/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D9%85%D8%B1%DA%A9%D8%B2-%DA%AF%D9%88%DA%AF%D9%84-%D8%A8%D8%B1-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D9%85%D8%AD%DB%8C%D8%B7%D9%87%D8%A7%DB%8C-%D8%B9%D8%A7%D9%85%D9%84%DB%8C-google-ant/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AA%D9%85%D8%B1%DA%A9%D8%B2-%DA%AF%D9%88%DA%AF%D9%84-%D8%A8%D8%B1-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D9%85%D8%AD%DB%8C%D8%B7%D9%87%D8%A7%DB%8C-%D8%B9%D8%A7%D9%85%D9%84%DB%8C-google-ant/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AA%D9%85%D8%B1%DA%A9%D8%B2-%DA%AF%D9%88%DA%AF%D9%84-%D8%A8%D8%B1-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D9%85%D8%AD%DB%8C%D8%B7%D9%87%D8%A7%DB%8C-%D8%B9%D8%A7%D9%85%D9%84%DB%8C-google-ant/"}],["$","meta","16",{"property":"og:title","content":"تمرکز گوگل بر توسعه محیط‌های عاملی: «Google Antigravity»"}],["$","meta","17",{"property":"og:description","content":"در این محیط، می‌توان از Gemini 3 Pro به عنوان مغز عامل‌های هوش مصنوعی استفاده کرد و هم‌زمان به کنترل ابزار و منابع خارجی مثل وب‌سرچ، اجرا‌ی کد و غیره پرداخت."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%AA%D9%85%D8%B1%DA%A9%D8%B2-%DA%AF%D9%88%DA%AF%D9%84-%D8%A8%D8%B1-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D9%85%D8%AD%DB%8C%D8%B7%D9%87%D8%A7%DB%8C-%D8%B9%D8%A7%D9%85%D9%84%DB%8C-google-ant/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"تمرکز گوگل بر توسعه محیط‌های عاملی: «Google Antigravity»"}],["$","meta","25",{"property":"og:type","content":"article"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}]}],"$L28"]}]
+f:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+15:true
+2b:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","26",{"property":"article:published_time","content":"2025-11-22T10:09:38.000Z"}]
+1c:["$","meta","27",{"property":"article:modified_time","content":"2025-11-22T10:11:45.000Z"}]
+1d:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1e:["$","meta","29",{"name":"twitter:title","content":"تمرکز گوگل بر توسعه محیط‌های عاملی: «Google Antigravity»"}]
+1f:["$","meta","30",{"name":"twitter:description","content":"در این محیط، می‌توان از Gemini 3 Pro به عنوان مغز عامل‌های هوش مصنوعی استفاده کرد و هم‌زمان به کنترل ابزار و منابع خارجی مثل وب‌سرچ، اجرا‌ی کد و غیره پرداخت."}]
+20:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+21:["$","meta","32",{"name":"twitter:image:alt","content":"تمرکز گوگل بر توسعه محیط‌های عاملی: «Google Antigravity»"}]
+22:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+23:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+24:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+25:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+26:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+27:["$","$L2b","38",{}]
+28:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

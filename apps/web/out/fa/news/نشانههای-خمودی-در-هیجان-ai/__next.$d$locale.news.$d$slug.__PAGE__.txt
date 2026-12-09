@@ -1,0 +1,193 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T697,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/نشانههای-خمودی-در-هیجان-ai#article","headline":"نشانه‌های خمودی در هیجان AI","description":"این نشانه‌ها احتمالا به یک &#8220;فاز تعدیل&#8221; در چرخه hype–تب–واقعیت AI اشاره می‌کنند؛ جایی که سرمایه‌گذاران بعد از موج اولیه انتظار، به دنبال ارزش واقعی و پایداری در این فناوری هستند.","inLanguage":"fa-IR","datePublished":"2025-08-27T12:45:35.000Z","dateModified":"2025-08-27T12:47:18.000Z","articleSection":"هوش مصنوعی","keywords":"AI, AI Act, ChatGPT, GPU, Nvidia, OpenAI, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/نشانههای-خمودی-در-هیجان-ai"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/نشانههای-خمودی-در-هیجان-ai#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/نشانههای-خمودی-در-هیجان-ai"}]}]}4:T2f03,<p>کاهش جو هیجان‌زدگی در بازار AI در حال آغاز است. حتی OpenAI نیز با احتیاط بیشتری نسبت به گذشته برخورد می‌کند. <a href="https://www.theguardian.com/technology/2025/aug/25/artificial-intelligence-openai-tiktok" target="_blank">شاخص‌های فناوری و سهام AI قافیه‌ای از رکود را نشان می‌دهند.</a><br><strong>تحلیل:</strong> این نشانه‌ها احتمالا به یک &#8220;فاز تعدیل&#8221; در چرخه hype–تب–واقعیت AI اشاره می‌کنند؛ جایی که سرمایه‌گذاران بعد از موج اولیه انتظار، به دنبال ارزش واقعی و پایداری در این فناوری هستند.</p>
+
+<p>پس از دو سال رشد بی‌سابقه و توجه جهانی به هوش مصنوعی (به‌ویژه پس از معرفی ChatGPT و مدل‌های مولد در ۲۰۲۲–۲۰۲۳)، بازار و فضای عمومی اکنون با پدیده‌ای روبه‌رو شده است که می‌توان آن را <strong>&#8220;خستگی هیجانی&#8221; (AI Hype Fatigue)</strong> نامید. این خمودی نشانه‌هایی در <strong>سرمایه‌گذاری، پذیرش عمومی، و حتی سیاست‌گذاری‌ها</strong> نشان می‌دهد.</p>
+<hr>
+<h3>۱. عوامل بروز خمودی در هیجان AI</h3>
+
+<p>🔹 <strong>اشباع رسانه‌ای</strong>: کاربران و رسانه‌ها پس از موج‌های ابتدایی نوآوری، کمتر به‌واسطه خبرهای کوچک شگفت‌زده می‌شوند. معرفی مدل جدید، دیگر به‌اندازه سال ۲۰۲۳ جذابیت ایجاد نمی‌کند.</p>
+
+<p>🔹 <strong>چالش سودآوری</strong>: شرکت‌های AI با سرمایه‌گذاری‌های میلیاردی، هنوز به مدل‌های تجاری پایدار نرسیده‌اند. هزینه دیتاسنتر و چیپ‌های گران‌قیمت (مثل GPUهای NVIDIA) به‌قدری بالاست که بازگشت سرمایه را کند کرده.</p>
+
+<p>🔹 <strong>ریسک‌های اجتماعی و اخلاقی</strong>: نگرانی از جایگزینی شغل‌ها، گسترش دیپ‌فیک‌ها و تهدیدات امنیتی باعث کاهش اعتماد عمومی و فشار بر دولت‌ها برای محدودسازی شده است.</p>
+
+<p>🔹 <strong>رقابت فشرده و کاهش تمایز</strong>: زمانی معرفی هر مدل جدید تفاوت چشمگیر داشت؛ اما اکنون اکثر مدل‌ها (OpenAI، Anthropic، Google Gemini، Meta LLaMA، xAI Grok) عملکردی نزدیک دارند و تمایز کم‌رنگ شده است.</p>
+<hr>
+<h3>۲. نشانه‌های واقعی خمودی</h3>
+
+<ol>
+<li><strong>کاهش ارزش سهام برخی استارتاپ‌های AI</strong> → به‌ویژه شرکت‌هایی که مدل تجاری واضحی ندارند.</li>
+
+<li><strong>کند شدن سرمایه‌گذاری جسورانه (VC)</strong> → سرمایه‌گذاران محتاط‌تر شده‌اند و بیشتر روی پروژه‌های کاربردی (AI در سلامت، فین‌تک، انرژی) تمرکز می‌کنند تا مدل‌های عمومی.</li>
+
+<li><strong>واکنش کاربران نهایی</strong> → بسیاری از کاربران نسل Z و کارمندان اداری، از AI به‌عنوان ابزار کمکی استفاده می‌کنند، اما دیگر به آن به‌چشم &#8220;جادوی مطلق&#8221; نگاه نمی‌کنند.</li>
+
+<li><strong>سیاست‌گذاری سخت‌گیرانه‌تر</strong> → اتحادیه اروپا با AI Act و آمریکا با سیاست‌های ایمنی، سرعت تجاری‌سازی را کاهش داده‌اند.</li>
+</ol>
+<hr>
+<h3>۳. پیامدهای کوتاه‌مدت و بلندمدت</h3>
+
+<p>🔸 <strong>کوتاه‌مدت</strong>:</p>
+
+<ul>
+<li>ریزش برخی استارتاپ‌ها و ادغام شرکت‌های کوچک‌تر در غول‌های فناوری.</li>
+
+<li>کاهش نرخ رشد سرمایه‌گذاری‌های عمومی.</li>
+
+<li>تمرکز روی کاربردهای فوری و ارزش‌آفرین (مثل اتوماسیون کسب‌وکار، پزشکی، آموزش).</li>
+</ul>
+
+<p>🔸 <strong>بلندمدت</strong>:</p>
+
+<ul>
+<li>تثبیت بازار و عبور از فاز هیجانی به فاز &#8220;واقع‌گرایانه&#8221; (AI Utility Phase).</li>
+
+<li>شناسایی برندگان اصلی (NVIDIA در سخت‌افزار، OpenAI و گوگل در مدل‌ها، مایکروسافت در پلتفرم‌های سازمانی).</li>
+
+<li>تنظیم بازار کار و شکل‌گیری قوانین برای ایمنی و اخلاق AI.</li>
+</ul>
+<hr>
+<h3>۴. تحلیل برای ایران و منطقه</h3>
+
+<ul>
+<li>در ایران نیز تب اولیه ChatGPT و مدل‌های خارجی، حالا جای خود را به <strong>پرسش از کاربردهای واقعی در صنعت و آموزش</strong> داده است.</li>
+
+<li><strong>استارتاپ‌های داخلی</strong> اگر به‌جای تقلید از غول‌ها، روی نیازهای بومی (آموزش هوشمند، پزشکی، انرژی، کشاورزی) تمرکز کنند، می‌توانند از این فاز خمودی به‌عنوان فرصت استفاده کنند.</li>
+
+<li>سازمان‌ها اکنون بیش از &#8220;هیجان&#8221; به دنبال <strong>کاربرد عملی و ROI مشخص</strong> از AI هستند؛ این تغییر، نقطه طلایی برای عرضه راهکارهای ایرانی است.</li>
+</ul>
+<hr>
+<h3>۵. جمع‌بندی</h3>
+
+<p>پدیده <strong>خمودی در هیجان AI</strong> نشانه ضعف این فناوری نیست، بلکه مرحله‌ای طبیعی در چرخه نوآوری است (Gartner Hype Cycle: پس از قله انتظارات اغراق‌شده، سقوط به دره ناامیدی، و سپس صعود تدریجی به بهره‌وری واقعی).</p>
+
+<p><strong>کلید آینده</strong> در این است که چه شرکت‌ها و کشورهایی می‌توانند از این فرصت برای عبور از هیجان و ورود به کاربرد واقعی بهره بگیرند. برندگان اصلی کسانی هستند که <strong>AI را از یک &#8220;هیجان رسانه‌ای&#8221; به یک &#8220;زیرساخت پایدار&#8221; برای اقتصاد و جامعه تبدیل کنند.</strong></p>
+
+<h3>🔹 ماتریس فرصت–تهدید (TOWS) در شرایط کاهش هیجان AI</h3>
+
+<h4>۱. فرصت‌ها (Opportunities)</h4>
+
+<ul>
+<li><strong>تمرکز روی کاربردهای واقعی و پایدار</strong>: صنایع به دنبال بازدهی عملی (ROI) سریع‌تر هستند.</li>
+
+<li><strong>تقاضا در بخش‌های سنتی</strong> مثل بهداشت، مالی، انرژی و تولید که نیاز واقعی دارند.</li>
+
+<li><strong>نوآوری در مدل‌های سبک‌تر و بومی‌سازی شده</strong> (AI کوچک و کاربردی، نه فقط مدل‌های غول‌پیکر).</li>
+
+<li><strong>همکاری میان‌صنعتی</strong> برای حل مسائل خاص (مثلاً AI در کشاورزی هوشمند یا شهر هوشمند).</li>
+
+<li><strong>فضای رشد برای شرکت‌های کوچک و استارتاپ‌های چابک</strong> چون غول‌های فناوری درگیر فشار سرمایه‌گذاران می‌شوند.</li>
+</ul>
+<hr>
+<h4>۲. تهدیدها (Threats)</h4>
+
+<ul>
+<li><strong>ریزش سرمایه‌گذاری ریسک‌پذیر (VC)</strong> به دلیل اشباع انتظارات.</li>
+
+<li><strong>افزایش نگاه انتقادی دولت‌ها و تنظیم‌گری سخت‌گیرانه‌تر</strong>.</li>
+
+<li><strong>خطر bubble شبیه به دات‌کام</strong> اگر نوآوری واقعی ارائه نشود.</li>
+
+<li><strong>رقابت شدید سخت‌افزاری (NVIDIA، AMD، و چین)</strong> که هزینه‌ها را بالا می‌برد.</li>
+
+<li><strong>فرسودگی کاربران و بازار</strong>: انتظار داشتند AI همه چیز را متحول کند، اما تجربه‌ها هنوز محدود است.</li>
+</ul>
+<hr>
+<h4>۳. نقاط قوت (Strengths)</h4>
+
+<ul>
+<li><strong>زیرساخت سخت‌افزاری قوی</strong> (GPUها، مراکز داده).</li>
+
+<li><strong>افزایش مهارت نیروی انسانی در AI</strong> (دانشجویان، توسعه‌دهندگان، و متخصصان داده).</li>
+
+<li><strong>حمایت بلندمدت دولت‌ها از AI به‌عنوان فناوری راهبردی</strong>.</li>
+
+<li><strong>ورود مدل‌های منبع‌باز (Open Source)</strong> که توسعه را سریع‌تر و ارزان‌تر می‌کنند.</li>
+</ul>
+<hr>
+<h4>۴. نقاط ضعف (Weaknesses)</h4>
+
+<ul>
+<li><strong>وابستگی شدید به هزینه‌های بالای محاسبات (Compute Costs)</strong>.</li>
+
+<li><strong>کمبود مدل‌های سودده واقعی در مقیاس بزرگ</strong>.</li>
+
+<li><strong>ناپختگی محصولات برای مصرف‌کنندگان عادی (UX ضعیف)</strong>.</li>
+
+<li><strong>بزرگ‌نمایی رسانه‌ای و فاصله بین وعده‌ها و واقعیت</strong>.</li>
+</ul>
+<hr>
+<h3>🔹 ماتریس TOWS: مسیرهای عمل</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th><strong>ابعاد</strong></th>
+<th><strong>فرصت‌ها (O)</strong></th>
+<th><strong>تهدیدها (T)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>قدرت‌ها (S)</strong></td>
+<td><strong>استراتژی SO (سرمایه‌گذاری)</strong>:<br>۱. استفاده از GPU و مراکز داده موجود برای ساخت پلتفرم‌های کاربردی‌تر.<br>۲. بهره‌گیری از موج Open Source برای ورود سریع به بازارهای خاص (پزشکی، حقوقی، صنعتی).</td>
+<td><strong>استراتژی ST (دفاعی)</strong>:<br>۱. تکیه بر برند و زیرساخت برای مقابله با ریزش سرمایه‌گذاران.<br>۲. توسعه استانداردها و همکاری با دولت‌ها برای کاهش ریسک تنظیم‌گری.</td>
+</tr>
+<tr>
+<td><strong>ضعف‌ها (W)</strong></td>
+<td><strong>استراتژی WO (توسعه‌ای)</strong>:<br>۱. سرمایه‌گذاری روی مدل‌های کم‌هزینه‌تر و سبک‌تر برای رفع ضعف هزینه بالا.<br>۲. بهبود تجربه کاربری برای مصرف‌کننده عادی تا فاصله وعده و عمل کاهش یابد.</td>
+<td><strong>استراتژی WT (احتیاطی)</strong>:<br>۱. اجتناب از ورود به پروژه‌های بیش‌ازحد تبلیغ‌شده (مثل AGI عمومی در کوتاه‌مدت).<br>۲. مدیریت هزینه‌های تحقیق‌وتوسعه برای جلوگیری از شکست‌های سنگین.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<p>✅ <strong>جمع‌بندی عملی:</strong></p>
+
+<ul>
+<li>سرمایه‌گذاری مناسب: <strong>AI سبک، کاربردی و میان‌صنعتی</strong> (Healthcare، Energy، Logistics).</li>
+
+<li>احتیاط لازم: <strong>سرمایه‌گذاری‌های پرریسک در AGI یا مدل‌های صرفاً بزرگ</strong> که هنوز سوددهی ندارند.</li>
+
+<li>فرصت برای استارتاپ‌ها: <strong>بازارهای niche</strong> و <strong>مدل‌های بومی‌سازی‌شده</strong>.</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-27T12:45:35.000Z","children":"۵ شهریور ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"نشانه‌های خمودی در هیجان AI"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این نشانه‌ها احتمالا به یک &#8220;فاز تعدیل&#8221; در چرخه hype–تب–واقعیت AI اشاره می‌کنند؛ جایی که سرمایه‌گذاران بعد از موج اولیه انتظار، به دنبال ارزش واقعی و پایداری در این فناوری هستند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+24:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+25:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-act",{"children":["$","bdi",null,{"children":["#","AI Act"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-9408",{"href":"/fa/news/تأمین-سرمایه-سنگین-برای-reflection-ai-توسط-انویدی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-10T17:04:20.000Z","children":"۱۸ مهر ۱۴۰۴"}],["$","h3",null,{"children":"تأمین سرمایه سنگین برای Reflection AI توسط انویدیا"}],["$","p",null,{"children":"شرکت Reflection AI که توسط انویدیا پشتیبانی می‌شود، موفق شد در دور جدید سرمایه‌گذاری ۲ میلیارد دلار جذب کند و ارزش خود را به ۸ میلیارد دلار برساند."}]]}],["$","$L3","legacy-9351",{"href":"/fa/news/اتحادیه-اروپا-برنامه-۱٫۱-میلیارد-یورو","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-09T08:30:12.000Z","children":"۱۷ مهر ۱۴۰۴"}],["$","h3",null,{"children":"اتحادیه اروپا برنامه ۱٫۱ میلیارد یورویی را برای گسترش AI در صنایع کلیدی اعلام می‌کند"}],["$","p",null,{"children":"کمیسیون اروپا یک برنامه ۱٫۱ میلیارد یورویی (۱ میلیارد یورویی) با نام توسعه «Apply AI» را برای تقویت پیاده‌سازی هوش مصنوعی در بخش‌هایی مانند سلامت، انرژی، خودروسازی، داروسازی و تولید اعلام کرد تا وابستگی اروپا به فناوری‌های آمریکایی و چینی را کاهش دهد."}]]}],["$","$L3","legacy-7326",{"href":"/fa/news/openai-در-مسیر-تولید-چیپ-اختصاصی-برای-۲۰۲۶","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-05T18:49:48.000Z","children":"۱۴ شهریور ۱۴۰۴"}],["$","h3",null,{"children":"OpenAI در مسیر تولید چیپ اختصاصی برای ۲۰۲۶"}],["$","p",null,{"children":"گزارش تازه‌ای از Financial Times حکایت از آن دارد که OpenAI قصد دارد اولین چیپ AI اختصاصی خود را با همکاری Broadcom در سال ۲۰۲۶ عرضه کند. این چیپ صرفاً برای استفاده داخلی طراحی شده است تا از وابستگی به تراشه‌های NVIDIA کاسته شده و تأمین زیرساخت محاسباتی AI پایدارتر شود."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/برنامه-چین-برای-سهبرابر-کردن-تولید","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"برنامه‌ چین برای سه‌برابر کردن تولید چیپ‌های AI در تلاش برای کاهش وابستگی به NVIDIA"}]]}],["$","$L3",null,{"href":"/fa/news/nvidia-مأمن-امید-ai؛-نتایج-مالی-تحت-ذرهبین","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"NVIDIA مأمن امید AI؛ نتایج مالی تحت ذره‌بین"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"نشانه‌های خمودی در هیجان AI | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این نشانه‌ها احتمالا به یک &#8220;فاز تعدیل&#8221; در چرخه hype–تب–واقعیت AI اشاره می‌کنند؛ جایی که سرمایه‌گذاران بعد از موج اولیه انتظار، به دنبال ارزش واقعی و پایداری در این فناوری هستند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D9%86%D8%B4%D8%A7%D9%86%D9%87%D9%87%D8%A7%DB%8C-%D8%AE%D9%85%D9%88%D8%AF%DB%8C-%D8%AF%D8%B1-%D9%87%DB%8C%D8%AC%D8%A7%D9%86-ai/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%86%D8%B4%D8%A7%D9%86%D9%87%D9%87%D8%A7%DB%8C-%D8%AE%D9%85%D9%88%D8%AF%DB%8C-%D8%AF%D8%B1-%D9%87%DB%8C%D8%AC%D8%A7%D9%86-ai/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%86%D8%B4%D8%A7%D9%86%D9%87%D9%87%D8%A7%DB%8C-%D8%AE%D9%85%D9%88%D8%AF%DB%8C-%D8%AF%D8%B1-%D9%87%DB%8C%D8%AC%D8%A7%D9%86-ai/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%86%D8%B4%D8%A7%D9%86%D9%87%D9%87%D8%A7%DB%8C-%D8%AE%D9%85%D9%88%D8%AF%DB%8C-%D8%AF%D8%B1-%D9%87%DB%8C%D8%AC%D8%A7%D9%86-ai/"}],["$","meta","16",{"property":"og:title","content":"نشانه‌های خمودی در هیجان AI"}],["$","meta","17",{"property":"og:description","content":"این نشانه‌ها احتمالا به یک &#8220;فاز تعدیل&#8221; در چرخه hype–تب–واقعیت AI اشاره می‌کنند؛ جایی که سرمایه‌گذاران بعد از موج اولیه انتظار، به دنبال ارزش واقعی و پایداری در این فناوری هستند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D9%86%D8%B4%D8%A7%D9%86%D9%87%D9%87%D8%A7%DB%8C-%D8%AE%D9%85%D9%88%D8%AF%DB%8C-%D8%AF%D8%B1-%D9%87%DB%8C%D8%AC%D8%A7%D9%86-ai/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"نشانه‌های خمودی در هیجان AI"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-08-27T12:45:35.000Z"}],["$","meta","27",{"property":"article:modified_time","content":"2025-08-27T12:47:18.000Z"}],["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","29",{"name":"twitter:title","content":"نشانه‌های خمودی در هیجان AI"}],["$","meta","30",{"name":"twitter:description","content":"این نشانه‌ها احتمالا به یک &#8220;فاز تعدیل&#8221; در چرخه hype–تب–واقعیت AI اشاره می‌کنند؛ جایی که سرمایه‌گذاران بعد از موج اولیه انتظار، به دنبال ارزش واقعی و پایداری در این فناوری هستند."}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22"]}]}]}],"$L23"]}]
+f:["$","$1","c",{"children":[null,["$","$L24",null,{"parallelRouterKey":"children","template":["$","$L25",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L24",null,{"parallelRouterKey":"children","template":["$","$L25",null,{}]}]]}]
+15:true
+26:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1c:["$","meta","32",{"name":"twitter:image:alt","content":"نشانه‌های خمودی در هیجان AI"}]
+1d:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+1e:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+1f:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+20:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+21:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+22:["$","$L26","38",{}]
+23:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

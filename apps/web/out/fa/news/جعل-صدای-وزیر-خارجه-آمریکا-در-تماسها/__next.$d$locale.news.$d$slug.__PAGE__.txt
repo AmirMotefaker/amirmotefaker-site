@@ -1,0 +1,384 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T665,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/جعل-صدای-وزیر-خارجه-آمریکا-در-تماسها#article","headline":"جعل صدای وزیر خارجه آمریکا در تماس‌ها با استفاده از AI","description":"فردی از صدای مصنوعی AI برای جعل صدای «Marco Rubio» تماس گرفته با سه وزیر خارجه و دو سیاستمدار در Signal.","inLanguage":"fa-IR","datePublished":"2025-07-08T18:58:19.000Z","dateModified":"2025-07-08T19:26:26.000Z","articleSection":"هوش مصنوعی","keywords":"AI, Generative Voice, USA, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/جعل-صدای-وزیر-خارجه-آمریکا-در-تماسها"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/جعل-صدای-وزیر-خارجه-آمریکا-در-تماسها#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/جعل-صدای-وزیر-خارجه-آمریکا-در-تماسها"}]}]}4:T43f5,<ul>
+<li>فردی از <strong>صدای مصنوعی AI</strong> برای جعل صدای «Marco Rubio» تماس گرفته با سه وزیر خارجه و دو سیاستمدار در Signal.</li>
+
+<li>هدف: هدایت برای دریافت اطلاعات حساس یا دسترسی به حساب‌ها؛ رویکرد شامل voicemail و پیام متنی.</li>
+
+<li>وزارت خارجه آمریکا هشدار صادر کرده و دفاتر دیپلماتیک خود را مطلع کرده است.</li>
+
+<li>پیشینه: مشابه حمله روسیه (آوریل ۲۰۲۵) با ایمیل تقلبی و phishing پیشرفته مشابه تهدید فعلی.</li>
+</ul>
+
+<h3>تحلیل:</h3>
+
+<ul>
+<li><strong>تهدید جدی امنیت ملی:</strong> استفاده از Generative Voice برای جعل هویت مقامات، تلاشی هوشمندانه برای نفوذ اطلاعاتی است.</li>
+
+<li><strong>حفاظت سریع‌السیر:</strong> وزارتخانه باید پروتکل‌های آموزشی برای شناسایی هوش مصنوعی در تماس‌ها و پیام‌ها را جدی‌تر کند.</li>
+
+<li><strong>تأثیر جهانی:</strong> دیپلماسی دیجیتال به بخش مقابله با شبیه‌سازی صوتی/تصویری مجهز باید شود و همکاری بین‌المللی برای پاسخ امنیتی اهمیت بیشتری پیدا کند.</li>
+</ul>
+
+<h3>خلاصه خبر</h3>
+
+<p>در <strong>اواسط ژوئن ۲۰۲۵</strong>، یک فرد یا گروه ناشناس با استفاده از <a href="https://www.reuters.com/world/us/rubio-impersonator-used-ai-calls-foreign-ministers-cable-shows-2025-07-08/" target="_blank"><strong>تکنولوژی AI</strong></a> صدای مصنوعی مارکو روبیو، وزیر خارجه آمریکا، را تقلید کردند. این تماس‌ها از طریق پیام‌رسان <strong>Signal</strong> انجام شد و شامل پیام صوتی و متنی بود که به سه وزیر خارجه دیگر کشورها، یک فرماندار ایالتی و یک نماینده کنگره ارسال شد.</p>
+
+<h3>منابع اصلی:</h3>
+
+<ul>
+<li><strong>Reuters</strong>: افشای این رخداد توسط یک کابل داخلی وزارت خارجه در تاریخ ۳ ژوئیه، هشدار به محفوظ شدن اطلاعات دیپلماتیک .</li>
+
+<li><strong>The <a href="https://www.theguardian.com/us-news/2024/sep/26/ben-cardin-dmytro-kuleba-deepfake-ukraine" target="_blank">Guardian</a></strong>: برجسته‌سازی تهدیدات عمیق این حوزه با واکنش مشاوران سیاسی مثل دیوید اکسلرود.</li>
+
+<li><strong>Washington Post</strong>: ارائه جزئیات تماس با مقامات و بررسی نحوه شناسایی این کلاهبرداری .</li>
+</ul>
+<hr>
+<h3>تحلیل فنی و قضیه تهدید</h3>
+
+<ol>
+<li><strong>قابلیت‌های جعل صدای AI</strong>
+<ul>
+<li>این فناوری با استفاده از نمونه صوتی‌های کوتاه می‌تواند صدای فرد را با دقت بالا جعل کند.</li>
+
+<li>بر اساس گزارش‌های قبلی، «تشخیص جعلی بودن این تماس‌ها حتی برای آگاه‌ترین افراد هم دشوار است».</li>
+</ul>
+</li>
+
+<li><a href="https://www.newsmax.com/us/signal-chat-ai/2025/07/08/id/1217987/" target="_blank"><strong>عدم نیاز به دسترسی به پلتفرم رسمی</strong></a>
+<ul>
+<li>تماس از طریق Signal با نام انتخاب‌شده &#8220;<a href="mailto:Marco.Rubio@state.gov">Marco.Rubio@state.gov</a>&#8221; اتفاق افتاد، بدون دسترسی مستقیم به ایمیل رسمی وزارت خارجه.</li>
+</ul>
+</li>
+
+<li><a href="https://www.washingtonpost.com/national-security/2025/07/08/marco-rubio-ai-imposter-signal/" target="_blank"><strong>هدف انجام عملیات مهندسی اجتماعی</strong></a>
+<ul>
+<li>این حمله به‌منظور به‌دست‌آوردن اطلاعات داخلی یا دسترسی حساب‌ها طراحی شده بود؛ هرچند هنوز مشخص نیست آیا موفق بوده است یا خیر.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h3>اهمیت برای سیاست‌گذاران و امنیت ملی</h3>
+
+<ol>
+<li><strong>تهدید علیه اعتماد دیپلماتیک</strong>
+<ul>
+<li>استفاده از صدای رسمی وزیر خارجه می‌تواند رابطه بین‌المللی را تحت تأثیر قرار دهد؛ مقامات به‌راحتی ممکن است دستورات جعلی را اجرا کنند.</li>
+</ul>
+</li>
+
+<li><strong>کمبود آمادگی جهانی</strong>
+<ul>
+<li>تکنولوژی deepfake نیازمند آموزش امنیتی و چارچوب قانونی جدیدی برای حفاظت از دیپلمات‌ها و مقامات دارد .</li>
+</ul>
+</li>
+
+<li><strong>احتمال نقش بازیگران دولتی</strong>
+<ul>
+<li>متخصصان قبلاً این نوع حملات را مرتبط با دولت روسیه یا ایران معرفی کرده‌اند؛ به همین دلیل لازم است پروتکل‌های امنیتی داخلی و دیپلماسی جهانی تقویت شود .</li>
+</ul>
+</li>
+</ol>
+
+<h3>راهکارها و توصیه‌ها</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>دسته</th>
+<th>اقدام پیشنهادی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>آموزشی</strong></td>
+<td>آموزش تشخیص جعلی بودن صدا برای کارمندان دیپلماتیک</td>
+</tr>
+<tr>
+<td><strong>فنی</strong></td>
+<td>استفاده از سامانه‌های شناسایی deepfake مبتنی بر AI (مثلاً DeepSonar: دقت ~98٪)</td>
+</tr>
+<tr>
+<td><strong>قانونی</strong></td>
+<td>اجرای قوانین مشابه ELVIS Act برای محافظت از هویت صدایی</td>
+</tr>
+<tr>
+<td><strong>امنیتی</strong></td>
+<td>ایجاد خطوط تماس امنیتی رسمی و رمزگذاری دو مرحله‌ای برای تأیید هویت</td>
+</tr>
+<tr>
+<td><strong>همکاری‌ بین‌المللی</strong></td>
+<td>توافق برای برچسب‌گذاری تماس‌های دیجیتال رسمی و آموزش دیپلمات‌ها درباره deepfake</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>نتیجه‌گیری</h3>
+
+<p>این حادثه نماد یک <strong>خطر جدید در عرصه امنیت اطلاعات</strong> و <strong>حملات مهندسی اجتماعی پیشرفته</strong> است. به‌کارگیری AI برای جعل صدای مقامات، جلوه‌ای عینی از تهدیدات دیجیتال در سطح دولتی است. این موضوع باید با اقدامات هماهنگ در سه حوزه آموزشی، فنی و حقوقی پاسخ داده شود. برای رهبران و دستگاه سیاست‌گذاری، این یک زنگ خطر روشن برای تقویت سیستم‌های امنیت صوتی و افزایش آگاهی دیپلمات‌ها در سطح جهانی است.</p>
+
+<h3>چک‌لیست عملیاتی پیاده‌سازی پلتفرم ضد-Deepfake در سازمان‌ها</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>مرحله</th>
+<th>اقدام</th>
+<th>توضیح</th>
+<th>مسئول اجرا</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. ارزیابی اولیه تهدیدات</strong></td>
+<td>تحلیل ریسک امنیتی سازمان</td>
+<td>شناسایی حوزه‌هایی که بیشترین تهدید Deepfake را دارند (جلسات آنلاین، تماس صوتی، انتشار رسانه‌ای)</td>
+<td>تیم امنیت سایبری</td>
+</tr>
+<tr>
+<td><strong>2. تعیین اهداف سازمانی</strong></td>
+<td>مشخص‌کردن اهداف ضد-Deepfake</td>
+<td>آیا هدف تشخیص، مسدودسازی یا هشدار است؟ در چه رسانه‌هایی؟</td>
+<td>مدیریت فناوری</td>
+</tr>
+<tr>
+<td><strong>3. انتخاب پلتفرم مناسب</strong></td>
+<td>بررسی و مقایسه ابزارها</td>
+<td>مانند: <strong>Microsoft Video Authenticator</strong>, <strong>Deepware Scanner</strong>, <strong>Reality Defender</strong>, <strong>Sentinel</strong>, <strong>Hive Moderation</strong>, <strong>DeepSonar</strong></td>
+<td>تیم تحقیق و خرید فناوری</td>
+</tr>
+<tr>
+<td><strong>4. تست امنیتی اولیه</strong></td>
+<td>تست نسخه دمو با داده‌های واقعی</td>
+<td>استفاده از ویدئوها یا صداهای تست برای بررسی دقت سیستم</td>
+<td>واحد تست امنیت</td>
+</tr>
+<tr>
+<td><strong>5. ارزیابی فنی مدل‌ها</strong></td>
+<td>دقت مدل تشخیص deepfake را بسنجید</td>
+<td>دقت، نرخ خطا، سرعت پردازش، قابلیت API</td>
+<td>تیم فنی (Data/AI)</td>
+</tr>
+<tr>
+<td><strong>6. تعریف سیاست امنیتی داخلی</strong></td>
+<td>تدوین پروتکل برخورد با محتوای جعلی</td>
+<td>تعریف نحوه گزارش، بررسی، اطلاع‌رسانی و اقدام در برابر شناسایی محتوای deepfake</td>
+<td>حراست و واحد حقوقی</td>
+</tr>
+<tr>
+<td><strong>7. آموزش کاربران کلیدی</strong></td>
+<td>آموزش تیم‌های مهم سازمان</td>
+<td>آموزش مدیران، تیم روابط عمومی و امنیت اطلاعات درباره نشانه‌های deepfake</td>
+<td>واحد منابع انسانی و IT</td>
+</tr>
+<tr>
+<td><strong>8. پیاده‌سازی زیرساخت فنی</strong></td>
+<td>یکپارچه‌سازی پلتفرم با سیستم سازمان</td>
+<td>اتصال با سامانه ایمیل، ویدئوکنفرانس، سیستم‌های انتشار محتوا، و فایل‌های امنیتی</td>
+<td>تیم DevOps و امنیت</td>
+</tr>
+<tr>
+<td><strong>9. مانیتورینگ و هشداردهی</strong></td>
+<td>راه‌اندازی سیستم هشدار سریع</td>
+<td>اطلاع فوری در صورت کشف محتوای deepfake یا تلاش برای فریب</td>
+<td>SOC یا مرکز عملیات امنیتی</td>
+</tr>
+<tr>
+<td><strong>10. گزارش‌گیری و تحلیل ماهانه</strong></td>
+<td>ارائه گزارش‌های عملکرد سیستم</td>
+<td>تعداد محتواهای بررسی‌شده، کشف‌شده، منابع تولید</td>
+<td>مدیریت امنیت</td>
+</tr>
+<tr>
+<td><strong>11. به‌روزرسانی و بهینه‌سازی مداوم</strong></td>
+<td>دریافت آخرین آپدیت‌ها</td>
+<td>به‌روزرسانی الگوریتم‌ها و پایگاه داده‌ها برای مقابله با Deepfakeهای جدیدتر</td>
+<td>پشتیبانی فنی/AI Ops</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>ویژگی‌های کلیدی پلتفرم ضد-Deepfake پیشنهادی</h3>
+
+<ul>
+<li>🔍 تشخیص چهره، صدا و ویدئوی جعلی با دقت &gt;95%</li>
+
+<li>📊 داشبورد هشدار آنی برای تصمیم‌گیری سریع</li>
+
+<li>🧩 API برای اتصال به سیستم‌های موجود سازمان</li>
+
+<li>🛡 دارای استانداردهای امنیتی GDPR, NIST, ISO27001</li>
+
+<li>📈 قابلیت یادگیری مستمر با استفاده از داده‌های داخلی</li>
+</ul>
+
+<h3>منابع و ریفرنس‌های پیشنهادی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ابزار/سرویس</th>
+<th>توضیح</th>
+<th>لینک</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Microsoft Video Authenticator</td>
+<td>ابزار رسمی مایکروسافت برای شناسایی deepfake در ویدئوها</td>
+<td><a href="https://blogs.microsoft.com/on-the-issues/2020/09/01/disinformation-deepfakes-newsguard-video-authenticator/" target="_blank">Microsoft</a></td>
+</tr>
+<tr>
+<td>Deepware Scanner</td>
+<td>سرویس ابری تشخیص جعلی‌بودن ویدئوها</td>
+<td><a href="https://www.deepware.ai/" target="_blank">Deepware.ai</a></td>
+</tr>
+<tr>
+<td>Reality Defender</td>
+<td>یکی از دقیق‌ترین پلتفرم‌ها با داشبورد جامع</td>
+<td><a href="https://www.realitydefender.ai/" target="_blank">realitydefender.ai</a></td>
+</tr>
+<tr>
+<td>DeepSonar (arXiv)</td>
+<td>مدل تحقیقاتی با دقت بالای 98٪ برای تشخیص تقلب صوتی</td>
+<td><a href="https://arxiv.org/abs/2005.13770" target="_blank">arxiv.org/abs/2005.13770</a></td>
+</tr>
+<tr>
+<td>Sentinel</td>
+<td>سرویس مستقر روی مرورگر با گزارش‌دهی بلادرنگ</td>
+<td><a href="https://www.sentinel.com/" target="_blank">sentinel.com</a></td>
+</tr>
+</tbody>
+</table>
+</figure>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <ul>
+<li>
+<p><strong>مخاطب حمله:</strong> سه وزیر خارجه دیگر کشورها، یک فرماندار ایالتی و یک نماینده کنگره آمریکا. تماس‌ها از طریق پیام‌رسان امن <strong>Signal</strong> با صدای AI شبیه روبیو انجام شده و پیام‌هایی ارسال شده تا درخواست اطلاعات یا دسترسی به حساب‌ها صورت گیرد.</p>
+</li>
+<li>
+<p><strong>زمان آغاز:</strong> اواسط ژوئن ۲۰۲۵، که در کابل وزارت خارجه آمریکا (سه‌یوی‌ئی ۳ ژوئیه) ثبت شد .</p>
+</li>
+<li>
+<p><strong>پیام دولت:</strong> وزارت خارجه به سفارت‌ها هشدار داده و تأکید کرده که اقدام فوری برای هشدار به شرکای خارجی ضروری است، گرچه هنوز شواهدی مبنی بر موفقیت در سرقت اطلاعات وجود ندارد .</p>
+</li>
+</ul>
+<hr>
+<h3>جزئیات فنی و فرایند حمله</h3>
+<ul>
+<li>
+<p><strong>نمونه صدای کوتاه کافی است:</strong><br><a href="https://dailycaller.com/2025/07/08/marco-rubio-artificial-intelligence-high-level-officials-state-department-deepfake/" target="_blank">استاد دیجیتال فورنز UC Berkeley</a>، هانی فرید، می‌گوید:</p>
+<blockquote>
+<p>“You just need 15 to 20 seconds of audio… upload it… click a button… then type what you want him to say.”.</p>
+</blockquote>
+</li>
+<li>
+<p><strong>روش انجام:</strong> تماس صوتی و پیام متنی روی Signal با نام «<a href="mailto:Marco.Rubio@state.gov">Marco.Rubio@state.gov</a>» انجام شده؛ هرچند آدرس تقلبی است، ولی مصالحه اعتمادپذیری ایجاد کرده.</p>
+</li>
+</ul> 
+ 
+ 
+ 
+ <h3>تحلیل پیامدها</h3>
+
+<table>
+<thead>
+<tr>
+<th>موضوع</th>
+<th>تحلیل</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.latintimes.com/impostor-used-ai-pose-marco-rubio-contact-foreign-ministers-signal-precisely-why-you-586328" target="_blank"><strong>تهدید به امنیت دیپلماتیک</strong></a></td>
+<td>جعل صدا از مقامات رسمی مانند روبیو اعتماد بین‌المللی را تهدید می‌کند، احتمال اجرای دستورهای مهم را افزایش می‌دهد.</td>
+</tr>
+<tr>
+<td><strong>چالش استفاده از پیام‌رسان‌های امن</strong></td>
+<td>استفاده از Signal به‌عنوان کانال امن، ولی این حادثه نشان می‌دهد که امنیت تکنیکی کافی نیست.</td>
+</tr>
+<tr>
+<td><strong>اهمیت آموزش و آگاهی</strong></td>
+<td>کاربران حتی با تجربه نیز نمی‌توانند به‌راحتی Deepfake را تشخیص دهند؛ تنها در 73٪ موارد موفق هستند.</td>
+</tr>
+<tr>
+<td><strong>نیاز به پاسخ قانونی و فنی سریع</strong></td>
+<td>دولت باید چارچوبی ترکیبی از آموزش، تطبیق قانونی و فناوری‌های Challenge-Response مانند PITCH ایجاد کند برای مقابله با تماس‌های خودکار AI.</td>
+</tr>
+</tbody>
+</table>
+
+ 
+ 
+ 
+ 
+ <h3>جمع‌بندی</h3>
+<p>این حادثه، نمونه‌ای واقعی و هشداردهنده از <strong>تهاجم دیپلماتیک با ابزار AI</strong> است. فناوری جعل صدای کم‌هزینه به‌راحتی در اختیار عموم قرار گرفته و می‌تواند به تهدیدی برای امنیت ملی بدل شود.</p>
+<p>با توجه به موارد زیر، اجرای فوری اقدامات حفاظتی ضروری است:</p>
+<ol>
+<li>
+<p>طراحی <strong>پروتکل تأیید هویتی چندمرحله‌ای</strong> برای تماس‌های رسمی.</p>
+</li>
+<li>
+<p>برگزاری <strong>دوره‌های آموزشی</strong> برای شناسایی Deepfake و ایجاد حساسیت در بین کارکنان.</p>
+</li>
+<li>
+<p>توسعه ابزارهای <strong>فنی تشخیص سریع Deepfake صوتی</strong> (Challenge-Response).</p>
+</li>
+<li>
+<p>تصویب <strong>چارچوب‌های قانونی دیپلماتیک و ملی</strong> برای اعمال مجازات و سازوکار نظارتی.</p>
+</li>
+</ol>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-08T18:58:19.000Z","children":"۱۷ تیر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۶"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"جعل صدای وزیر خارجه آمریکا در تماس‌ها با استفاده از AI"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"فردی از صدای مصنوعی AI برای جعل صدای «Marco Rubio» تماس گرفته با سه وزیر خارجه و دو سیاستمدار در Signal."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+27:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+28:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","generative-voice",{"children":["$","bdi",null,{"children":["#","Generative Voice"]}]}],["$","span","usa",{"children":["$","bdi",null,{"children":["#","USA"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12653",{"href":"/fa/news/افتتاح-نمایشگاه-فناوری-ces-2026-با-محوریت-هوش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-06T08:07:56.000Z","children":"۱۶ دی ۱۴۰۴"}],["$","h3",null,{"children":"افتتاح نمایشگاه فناوری CES 2026 با محوریت هوش مصنوعی"}],["$","p",null,{"children":"نمایشگاه CES معمولاً روندهای فناوری سال آینده را مشخص می‌کند و تمرکز این دوره روی AI نشان می‌دهد که این فناوری همچنان نقش محوری در توسعه‌ی محصول، خدمات مصرفی و اینترنت اشیا خواهد داشت."}]]}],["$","$L3","legacy-12405",{"href":"/fa/news/از-هوش-مصنوعی-گرفته-تا-تراشهها،-شرکت","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-29T08:10:43.000Z","children":"۸ دی ۱۴۰۴"}],["$","h3",null,{"children":"از هوش مصنوعی گرفته تا تراشه‌ها، شرکت‌های بزرگ فناوری هر آنچه را که از ترامپ می‌خواهند، دریافت می‌کنند"}],["$","p",null,{"children":"رقابت AI را برای Big Tech آسان‌تر می‌کند، ممکن است ۲۵٪ نوآوری آمریکایی را تسریع کند."}]]}],["$","$L3","legacy-11904",{"href":"/fa/news/دستور-ترامپ-در-مورد-ai-ممکن-است-قوانین-ای","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-13T10:10:33.000Z","children":"۲۲ آذر ۱۴۰۴"}],["$","h3",null,{"children":"دستور ترامپ در مورد AI ممکن است قوانین ایالتی را بازدارد"}],["$","p",null,{"children":"سیاست AI را پیچیده می‌کند، ممکن است ۲۰٪ دعاوی حقوقی ایجاد کند و رقابت فدرال-ایالتی را داغ‌تر سازد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/معرفی-grok-4-از-xai-پشتیبانی-از-meme،-چندرسانهای","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"معرفی Grok 4 از xAI: پشتیبانی از Meme، چندرسانه‌ای و رویکرد ضد سانسور"}]]}],["$","$L3",null,{"href":"/fa/news/رونمایی-ibm-از-تراشهها-و-سرورهای-power11-برای","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"رونمایی IBM از تراشه‌ها و سرورهای Power11 برای پیاده‌سازی AI سازمانی"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"جعل صدای وزیر خارجه آمریکا در تماس‌ها با استفاده از AI | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"فردی از صدای مصنوعی AI برای جعل صدای «Marco Rubio» تماس گرفته با سه وزیر خارجه و دو سیاستمدار در Signal."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%AC%D8%B9%D9%84-%D8%B5%D8%AF%D8%A7%DB%8C-%D9%88%D8%B2%DB%8C%D8%B1-%D8%AE%D8%A7%D8%B1%D8%AC%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%AA%D9%85%D8%A7%D8%B3%D9%87%D8%A7/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AC%D8%B9%D9%84-%D8%B5%D8%AF%D8%A7%DB%8C-%D9%88%D8%B2%DB%8C%D8%B1-%D8%AE%D8%A7%D8%B1%D8%AC%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%AA%D9%85%D8%A7%D8%B3%D9%87%D8%A7/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AC%D8%B9%D9%84-%D8%B5%D8%AF%D8%A7%DB%8C-%D9%88%D8%B2%DB%8C%D8%B1-%D8%AE%D8%A7%D8%B1%D8%AC%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%AA%D9%85%D8%A7%D8%B3%D9%87%D8%A7/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AC%D8%B9%D9%84-%D8%B5%D8%AF%D8%A7%DB%8C-%D9%88%D8%B2%DB%8C%D8%B1-%D8%AE%D8%A7%D8%B1%D8%AC%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%AA%D9%85%D8%A7%D8%B3%D9%87%D8%A7/"}],["$","meta","16",{"property":"og:title","content":"جعل صدای وزیر خارجه آمریکا در تماس‌ها با استفاده از AI"}],["$","meta","17",{"property":"og:description","content":"فردی از صدای مصنوعی AI برای جعل صدای «Marco Rubio» تماس گرفته با سه وزیر خارجه و دو سیاستمدار در Signal."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%AC%D8%B9%D9%84-%D8%B5%D8%AF%D8%A7%DB%8C-%D9%88%D8%B2%DB%8C%D8%B1-%D8%AE%D8%A7%D8%B1%D8%AC%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%AA%D9%85%D8%A7%D8%B3%D9%87%D8%A7/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"جعل صدای وزیر خارجه آمریکا در تماس‌ها با استفاده از AI"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-07-08T18:58:19.000Z"}],["$","meta","27",{"property":"article:modified_time","content":"2025-07-08T19:26:26.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}]}],"$L26"]}]
+f:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+15:true
+29:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1c:["$","meta","29",{"name":"twitter:title","content":"جعل صدای وزیر خارجه آمریکا در تماس‌ها با استفاده از AI"}]
+1d:["$","meta","30",{"name":"twitter:description","content":"فردی از صدای مصنوعی AI برای جعل صدای «Marco Rubio» تماس گرفته با سه وزیر خارجه و دو سیاستمدار در Signal."}]
+1e:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1f:["$","meta","32",{"name":"twitter:image:alt","content":"جعل صدای وزیر خارجه آمریکا در تماس‌ها با استفاده از AI"}]
+20:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+21:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+22:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+23:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+24:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+25:["$","$L29","38",{}]
+26:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

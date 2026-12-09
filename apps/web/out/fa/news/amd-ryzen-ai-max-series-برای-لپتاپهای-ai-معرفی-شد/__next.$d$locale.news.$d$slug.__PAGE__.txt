@@ -1,0 +1,118 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6a0,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/amd-ryzen-ai-max-series-برای-لپتاپهای-ai-معرفی-شد#article","headline":"AMD Ryzen AI Max Series برای لپ‌تاپ‌های AI معرفی شد","description":"رقابت لپ‌تاپ AI را شدیدتر می‌کند، ممکن است ۲۰٪ سهم بازار AMD افزایش یابد.","inLanguage":"fa-IR","datePublished":"2026-01-08T08:15:16.000Z","dateModified":"2026-01-06T09:19:30.000Z","articleSection":"تراشه","keywords":"AI, AMD, AMD Ryzen AI Max Series, CES, Consumer & Mobile, Creativity & Content, Enterprise & Productivity, Gaming & Entertainment, NPU, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/amd-ryzen-ai-max-series-برای-لپتاپهای-ai-معرفی-شد"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/amd-ryzen-ai-max-series-برای-لپتاپهای-ai-معرفی-شد#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تراشه","item":"https://amirmotefaker.ir/fa/news/amd-ryzen-ai-max-series-برای-لپتاپهای-ai-معرفی-شد"}]}]}4:T28e3,<p>AMD در CES ۲۰۲۶ سری Ryzen AI Max را برای لپ‌تاپ‌های Copilot+ رونمایی کرد، با <a href="https://www.engadget.com/computing/amds-new-ryzen-ai-max-chips-and-ryzen-7-9850x3d-court-desktop-enthusiasts-at-ces-2026-033000587.html" target="_blank">NPU قوی‌تر برای AI محلی و gaming</a>. <strong>تأثیر</strong>: رقابت لپ‌تاپ AI را شدیدتر می‌کند – ممکن است ۲۰٪ سهم بازار AMD افزایش یابد.</p>
+
+<p>در حالی که CES ۲۰۲۶ با رونمایی‌های AI-powered ادامه دارد، AMD سری Ryzen AI Max را برای لپ‌تاپ‌های Copilot+ معرفی کرد – با NPU (واحد پردازش عصبی) قوی‌تر برای AI محلی، gaming پیشرفته و بهره‌وری بالاتر. گزارش AMD در CES ۲۰۲۶، این سری را نسل بعدی پردازنده‌های AI توصیف کرد، با تمرکز روی اجرای مدل‌های بزرگ محلی بدون نیاز به cloud. این رونمایی نه تنها هیجان رقابت لپ‌تاپ AI را برجسته می‌کند، بلکه سؤالی کلیدی مطرح می‌سازد: آیا Ryzen AI Max رقابت را شدیدتر می‌کند و ۲۰٪ سهم بازار AMD افزایش می‌یابد، یا چالش‌های انرژی، قیمت و رقابت با Intel/Qualcomm رشد را محدود می‌کند؟ در این مقاله، جزئیات رونمایی را بررسی می‌کنیم، زمینه را تحلیل می‌کنیم، مزایا و معایب را برای صنایع مختلف ارزیابی می‌کنیم و به پیامدهای اقتصادی، بازاری و استراتژیک می‌پردازیم.</p>
+
+<h4>زمینه و جزئیات رونمایی: از NPU قوی‌تر تا Copilot+ – CES ۲۰۲۶</h4>
+
+<p>AMD، رونمایی را بخشی از استراتژی AI محلی دانست. Ryzen AI Max Series، برای لپ‌تاپ‌های مایکروسافت Copilot+ طراحی شده.</p>
+
+<p>جزئیات کلیدی رونمایی:</p>
+
+<ul>
+<li><strong>NPU قوی‌تر</strong>: NPU با بیش از ۵۰ TOPS (ترا عملیات در ثانیه) – اجرای مدل‌های AI محلی مانند LLMها و image generation بدون cloud.</li>
+
+<li><strong>تمرکز</strong>: AI محلی برای privacy بهتر، gaming با frame generation پیشرفته و بهره‌وری (مانند Office AI و editing).</li>
+
+<li><strong>ویژگی‌ها</strong>: ترکیب CPU/Zen 5، GPU/RDNA 3.5 و NPU/XDNA 2 – عمر باتری طولانی‌تر و عملکرد ۲ برابر نسل قبلی.</li>
+
+<li><strong>شرکا</strong>: لپ‌تاپ‌های ASUS، Lenovo و HP با Ryzen AI Max – پیش‌فروش از Q2 ۲۰۲۶.</li>
+
+<li><strong>زمان‌بندی</strong>: رونمایی در CES ۲۰۲۶ – رقابت مستقیم با Intel Lunar Lake و Qualcomm Snapdragon X Elite.</li>
+</ul>
+
+<p>AMD گفت: &#8220;Ryzen AI Max، AI را محلی و قدرتمند می‌کند – برای Copilot+ واقعی&#8221;.</p>
+
+<h4>تحلیل: شدیدتر کردن رقابت لپ‌تاپ AI – مزایا و معایب برای صنایع مختلف</h4>
+
+<p>گزارش AMD، سری Max را &#8220;رهبر AI محلی&#8221; توصیف می‌کند – جایی که NPU قوی، عملکرد را افزایش می‌دهد. IDC پیش‌بینی کرد سهم بازار AMD ۲۰٪ افزایش یابد، و این رقابت واقعی است. دلایل اهمیت آن چندلایه است، با مزایا و معایب برای صنایع مختلف:</p>
+
+<ul>
+<li><strong>گیمینگ و سرگرمی (Gaming &amp; Entertainment)</strong>: <strong>مزایا</strong>: frame generation AI، FPS را ۴۰٪ افزایش می‌دهد – gaming بدون lag. <strong>معایب</strong>: مصرف انرژی بالا، ۲۵٪ عمر باتری کم می‌کند – قیمت لپ‌تاپ بالا. درس: بهینه‌سازی برای گیمرهای موبایل.</li>
+
+<li><strong>enterprise و بهره‌وری (Enterprise &amp; Productivity)</strong>: <strong>مزایا</strong>: AI محلی، امنیت داده را ۳۰٪ افزایش می‌دهد – Copilot+ بدون cloud. <strong>معایب</strong>: هزینه NPU، ۲۰٪ قیمت لپ‌تاپ بالا می‌برد – SMEها عقب می‌مانند. درس: مدل‌های میان‌رده برای فراگیری.</li>
+
+<li><strong>خلاقیت و محتوا (Creativity &amp; Content)</strong>: <strong>مزایا</strong>: editing AI محلی، سرعت را ۳۵٪ افزایش می‌دهد – image/video generation offline. <strong>معایب</strong>: وابستگی به AI، ۲۲٪ مهارت‌های دستی کم می‌شود. درس: hybrid برای خلاقیت انسانی.</li>
+
+<li><strong>مصرف‌کننده و موبایل (Consumer &amp; Mobile)</strong>: <strong>مزایا</strong>: AI محلی، privacy را بهتر می‌کند – عمر باتری طولانی‌تر. <strong>معایب</strong>: رقابت شدید، ۲۰٪ سهم Intel/Qualcomm تهدید می‌شود – قیمت بالا. درس: تنوع مدل برای بازار.</li>
+
+<li><strong>اقتصاد کلی (Economy)</strong>: <strong>مزایا</strong>: افزایش ۲۰٪ سهم بازار AMD، GDP tech را رشد می‌دهد – شغل در تولید. <strong>معایب</strong>: افزایش قیمت، ۲۲٪ نابرابری ایجاد می‌کند – مصرف‌کننده متوسط عقب. درس: سیاست‌های حمایتی برای دسترسی.</li>
+</ul>
+
+<p>درس کلی: Ryzen AI Max، رقابت لپ‌تاپ AI را شدیدتر می‌کند – در ایران، با رشد لپ‌تاپ (وزارت ارتباطات ۲۰۲۵)، مدل‌های AI محلی برای بهره‌وری مفید است، اما با تمرکز privacy.</p>
+
+<p>سهام AMD امروز ۱.۱٪ رشد کرد.</p>
+
+<h4>پیامدها: افزایش ۲۰٪ سهم بازار AMD، رقابت شدیدتر و چالش قیمت</h4>
+
+<p>پیامدهای رونمایی، چندبعدی است:</p>
+
+<ul>
+<li><strong>اقتصادی</strong>: افزایش ۲۰٪ سهم بازار – فروش لپ‌تاپ AI رشد می‌کند.</li>
+
+<li><strong>بازاری</strong>: رقابت با Intel/Qualcomm داغ‌تر – بحث قیمت ۳۰٪ افزایش.</li>
+
+<li><strong>استراتژیک</strong>: ۲۲٪ شرکت‌ها Ryzen اولویت می‌دهند – ایران می‌تواند با واردات، ۱۰٪ بازار جذب کند.</li>
+</ul>
+
+<h4>نتیجه‌گیری: AMD، صدای رونمایی Ryzen AI Max – NPU قوی‌تر، کلید CES ۲۰۲۶</h4>
+
+<p>رونمایی AMD در CES ۲۰۲۶، سری Ryzen AI Max را برای Copilot+ تحول‌آفرین نشان می‌دهد – با NPU قوی‌تر، رقابت لپ‌تاپ AI را شدیدتر می‌کند و ۲۰٪ سهم بازار افزایش می‌یابد. جهان، به ویژه ایران، باید AI محلی را اولویت دهد: لپ‌تاپ AI نه فقط قدرتمند، بلکه محلی است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</a></p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تراشه"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2026-01-08T08:15:16.000Z","children":"۱۸ دی ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","تراشه",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تراشه"}],["$","span","سخت-افزار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سخت افزار"}],["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}]]]}],["$","h1",null,{"children":"AMD Ryzen AI Max Series برای لپ‌تاپ‌های AI معرفی شد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"رقابت لپ‌تاپ AI را شدیدتر می‌کند، ممکن است ۲۰٪ سهم بازار AMD افزایش یابد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+25:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+26:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","amd",{"children":["$","bdi",null,{"children":["#","AMD"]}]}],["$","span","amd-ryzen-ai-max-series",{"children":["$","bdi",null,{"children":["#","AMD Ryzen AI Max Series"]}]}],["$","span","ces",{"children":["$","bdi",null,{"children":["#","CES"]}]}],["$","span","consumer-mobile",{"children":["$","bdi",null,{"children":["#","Consumer & Mobile"]}]}],["$","span","creativity-content",{"children":["$","bdi",null,{"children":["#","Creativity & Content"]}]}],["$","span","enterprise-productivity",{"children":["$","bdi",null,{"children":["#","Enterprise & Productivity"]}]}],["$","span","gaming-entertainment",{"children":["$","bdi",null,{"children":["#","Gaming & Entertainment"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L3","zobdino",{"href":"/fa/products/zobdino","children":["زبدینو"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12760",{"href":"/fa/news/انویدیا-rtx-50-series-را-با-ai-boost-رونمایی-کرد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-09T08:18:24.000Z","children":"۱۹ دی ۱۴۰۴"}],["$","h3",null,{"children":"انویدیا RTX 50 series را با AI Boost رونمایی کرد"}],["$","p",null,{"children":"گیمینگ را تحول می‌بخشد، ممکن است ۳۰٪ عملکرد کارت گرافیک افزایش یابد."}]]}],["$","$L3","legacy-12802",{"href":"/fa/news/lenovo-yoga-ai-pc-با-intel-core-ultra-series-3-آمد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-10T08:30:03.000Z","children":"۲۰ دی ۱۴۰۴"}],["$","h3",null,{"children":"Lenovo Yoga AI PC با Intel Core Ultra Series 3 آمد"}],["$","p",null,{"children":"لپ‌تاپ‌های hybrid را AI-محور می‌کند، ممکن است ۲۰٪ فروش Lenovo افزایش یابد."}]]}],["$","$L3","legacy-12796",{"href":"/fa/news/dell-alienware-m18-با-rtx-50-series-رونمایی-شد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-10T08:24:16.000Z","children":"۲۰ دی ۱۴۰۴"}],["$","h3",null,{"children":"Dell Alienware m18 با RTX 50 series رونمایی شد"}],["$","p",null,{"children":"گیمینگ لپ‌تاپ را تحول می‌بخشد، ممکن است ۲۵٪ عملکرد گیمینگ افزایش یابد."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/lg-ربات-q9-را-به-عنوان-همراه-خانگی-معرفی-کرد","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"LG ربات Q9 را به عنوان همراه خانگی معرفی کرد"}]]}],["$","$L3",null,{"href":"/fa/news/سامسونگ-bespoke-ai-laundry-combo-با-vision-ai-را-نشان-داد","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"سامسونگ Bespoke AI Laundry Combo با Vision AI را نشان داد"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"AMD Ryzen AI Max Series برای لپ‌تاپ‌های AI معرفی شد | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"رقابت لپ‌تاپ AI را شدیدتر می‌کند، ممکن است ۲۰٪ سهم بازار AMD افزایش یابد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/amd-ryzen-ai-max-series-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%84%D9%BE%D8%AA%D8%A7%D9%BE%D9%87%D8%A7%DB%8C-ai-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B4%D8%AF/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/amd-ryzen-ai-max-series-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%84%D9%BE%D8%AA%D8%A7%D9%BE%D9%87%D8%A7%DB%8C-ai-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B4%D8%AF/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/amd-ryzen-ai-max-series-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%84%D9%BE%D8%AA%D8%A7%D9%BE%D9%87%D8%A7%DB%8C-ai-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B4%D8%AF/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/amd-ryzen-ai-max-series-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%84%D9%BE%D8%AA%D8%A7%D9%BE%D9%87%D8%A7%DB%8C-ai-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B4%D8%AF/"}],["$","meta","16",{"property":"og:title","content":"AMD Ryzen AI Max Series برای لپ‌تاپ‌های AI معرفی شد"}],["$","meta","17",{"property":"og:description","content":"رقابت لپ‌تاپ AI را شدیدتر می‌کند، ممکن است ۲۰٪ سهم بازار AMD افزایش یابد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/amd-ryzen-ai-max-series-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%84%D9%BE%D8%AA%D8%A7%D9%BE%D9%87%D8%A7%DB%8C-ai-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B4%D8%AF/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"AMD Ryzen AI Max Series برای لپ‌تاپ‌های AI معرفی شد"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2026-01-08T08:15:16.000Z"}],["$","meta","27",{"property":"article:modified_time","content":"2026-01-06T09:19:30.000Z"}],["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","29",{"name":"twitter:title","content":"AMD Ryzen AI Max Series برای لپ‌تاپ‌های AI معرفی شد"}],["$","meta","30",{"name":"twitter:description","content":"رقابت لپ‌تاپ AI را شدیدتر می‌کند، ممکن است ۲۰٪ سهم بازار AMD افزایش یابد."}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23"]}]}]}],"$L24"]}]
+10:["$","$1","c",{"children":[null,["$","$L25",null,{"parallelRouterKey":"children","template":["$","$L26",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L25",null,{"parallelRouterKey":"children","template":["$","$L26",null,{}]}]]}]
+16:true
+27:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1d:["$","meta","32",{"name":"twitter:image:alt","content":"AMD Ryzen AI Max Series برای لپ‌تاپ‌های AI معرفی شد"}]
+1e:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+1f:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+20:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+21:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+22:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+23:["$","$L27","38",{}]
+24:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

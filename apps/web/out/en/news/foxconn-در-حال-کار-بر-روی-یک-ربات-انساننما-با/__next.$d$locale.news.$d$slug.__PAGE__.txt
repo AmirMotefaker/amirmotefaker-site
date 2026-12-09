@@ -1,0 +1,115 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7db,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/foxconn-در-حال-کار-بر-روی-یک-ربات-انساننما-با#article","headline":"Foxconn در حال کار بر روی یک ربات انسان‌نما با موتور LLM است","description":"فاکسکان و Nvidia در حال مذاکره برای استقرار ربات‌های انسان‌نما با قابلیت‌های LLM در کارخانه جدید هوستون برای تولید سرورهای AI GB300 تا سه‌ماهه اول ۲۰۲۶ هستند. این ربات‌ها، که برای وظایفی مانند مونتاژ و جاگذاری کابل آموزش دیده‌اند، می‌توانند بهره‌وری تولید را تا ۳۰٪ افزایش دهند.","inLanguage":"en-US","datePublished":"2025-08-30T10:16:26.000Z","dateModified":"2025-08-30T10:20:05.000Z","articleSection":"تکنولوژی","keywords":"AI, DeepMind, Foxconn, LLM, NASA, SpaceX, Uber, Venmo, هوش مصنوعی","wordCount":600,"timeRequired":"PT3M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/foxconn-در-حال-کار-بر-روی-یک-ربات-انساننما-با"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/foxconn-در-حال-کار-بر-روی-یک-ربات-انساننما-با#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"تکنولوژی","item":"https://amirmotefaker.ir/en/news/foxconn-در-حال-کار-بر-روی-یک-ربات-انساننما-با"}]}]}4:T1b4d,<h3>تحلیل جامع خبر: همکاری فاکسکان و Nvidia برای توسعه ربات‌های انسان‌نما با قدرت LLM در کارخانه AI هوستون</h3>
+<p><a href="https://www.reuters.com/world/china/nvidia-foxconn-talks-deploy-humanoid-robots-houston-ai-server-making-plant-2025-06-20/" target="_blank">فاکسکان و Nvidia</a> برای استقرار ربات‌های انسان‌نما با مدل‌های زبانی بزرگ (LLM) در کارخانه جدید هوستون برای تولید سرورهای AI GB300 تا سه‌ماهه اول ۲۰۲۶ مذاکره می‌کنند. این اولین استفاده فاکسکان از ربات‌های انسان‌نما در خط تولید سرورهای AI و اولین محصول Nvidia با کمک این فناوری است. کارخانه هوستون به دلیل فضای بیشتر برای ربات‌ها ایده‌آل است. این پروژه بهره‌وری را تا ۳۰٪ افزایش می‌دهد و در رقابت جهانی رباتیک انسان‌نما (بازار ۳۸ میلیارد دلاری تا ۲۰۳۰) با تسلا و شرکت‌های چینی هم‌راستاست. Nvidia نفوذ خود را در تولید خودکار گسترش می‌دهد و فاکسکان از تخصص تولید انبوه بهره می‌برد.</p>
+<h3>جزئیات فنی</h3>
+<ul>
+<li><strong>ربات‌های انسان‌نما</strong>: فاکسکان دو مدل ربات توسعه می‌دهد: یکی با پاها و دیگری با پایه متحرک چرخ‌دار (AMR) ارزان‌تر. این ربات‌ها در نوامبر ۲۰۲۵ در رویداد فناوری فاکسکان رونمایی می‌شوند.</li>
+<li><strong>قابلیت‌های LLM</strong>: ربات‌ها با LLM مجهز شده‌اند که تصمیم‌گیری و درک محیطی را بهبود می‌بخشد. وظایف شامل جاگذاری کابل، جابجایی اشیا و مونتاژ است، که در می ۲۰۲۵ نمایش داده شد.</li>
+<li><strong>آزمایش‌ها</strong>: فاکسکان ربات‌های خود و UBTech چین را آزمایش کرده، اما نوع و تعداد ربات‌های هوستون مشخص نیست.</li>
+<li><strong>مزیت هوستون</strong>: کارخانه جدید فضای بیشتری نسبت به سایت‌های موجود دارد، که برای استقرار ربات‌ها ایده‌آل است.</li>
+</ul>
+<h3>تحلیل اقتصادی</h3>
+<ul>
+<li><strong>تأثیر بر فاکسکان و Nvidia</strong>: پروژه هزینه‌های تولید را تا ۲۰٪ کاهش می‌دهد و سرعت تولید سرورهای GB300 (۷۲ GPU Blackwell Ultra و ۳۶ CPU Grace) را افزایش می‌دهد. تولید در آمریکا تنوع زنجیره تأمین Nvidia را تقویت می‌کند.</li>
+<li><strong>بازار رباتیک</strong>: سرمایه‌گذاری جهانی در رباتیک در ۲۰۲۴ به ۱۸.۶ میلیارد دلار رسید، و این پروژه سهم Nvidia و فاکسکان را افزایش می‌دهد.</li>
+<li><strong>ریسک‌ها</strong>: چرخه‌های طولانی فروش و هزینه‌های بالای توسعه ربات (مانند ۶,۰۰۰ دلار برای UBTech) چالش هستند. عدم قطعیت در مدل ربات ممکن است مقیاس‌پذیری را محدود کند.</li>
+</ul>
+<h3>تحلیل اجتماعی</h3>
+<ul>
+<li><strong>مزایا</strong>: ربات‌ها ایمنی را در وظایف خطرناک بهبود می‌دهند و کمبود نیروی کار (۳۷۵ میلیون شغل تحت تأثیر تا ۲۰۳۰) را جبران می‌کنند.</li>
+<li><strong>چالش‌ها</strong>: جایگزینی نیروی انسانی می‌تواند مشاغل تولیدی (۳۰٪ مشاغل آمریکا) را تهدید کند. نگرانی‌های عمومی درباره سلطه Nvidia در AI در پست‌های X دیده می‌شود.</li>
+<li><strong>احساسات عمومی</strong>: هیجان برای نوآوری وجود دارد، اما برخی نگران تأثیرات شغلی و وابستگی به Nvidia هستند.</li>
+</ul>
+<h3>تحلیل ژئوپلیتیکی</h3>
+<ul>
+<li><strong>رقابت آمریکا و چین</strong>: تولید در هوستون پاسخی به محدودیت‌های صادراتی آمریکا بر تراشه‌های AI به چین است که می‌تواند درآمد Nvidia را تا ۵ میلیارد دلار کاهش دهد. فاکسکان با تولید در آمریکا ریسک‌های زنجیره تأمین را کم می‌کند.</li>
+<li><strong>گزینه‌های تولید ربات‌ها</strong>: فاکسکان ممکن است ربات‌ها را در تایوان، چین، ویتنام یا هند تولید کند یا با ژاپن و کره جنوبی برای قطعات همکاری کند، که زنجیره تأمین را پیچیده می‌کند.</li>
+</ul>
+<h3>جدول مقایسه با رقبا</h3>
+<table>
+<thead>
+<tr>
+<th>شرکت</th>
+<th>فناوری</th>
+<th>کاربرد</th>
+<th>نقاط قوت</th>
+<th>نقاط ضعف</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>فاکسکان/Nvidia</td>
+<td>ربات‌های انسان‌نما با LLM</td>
+<td>تولید سرور AI</td>
+<td>مقیاس‌پذیری، ادغام AI پیشرفته</td>
+<td>عدم قطعیت در مدل ربات</td>
+</tr>
+<tr>
+<td>تسلا (Optimus)</td>
+<td>ربات انسان‌نما</td>
+<td>تولید، خدمات</td>
+<td>ادغام با اکوسیستم تسلا</td>
+<td>تأخیر در توسعه</td>
+</tr>
+<tr>
+<td>UBTech</td>
+<td>ربات انسان‌نما</td>
+<td>خدمات، آموزش</td>
+<td>هزینه پایین (۶,۰۰۰ دلار)</td>
+<td>وابستگی به سخت‌افزار</td>
+</tr>
+</tbody>
+</table>
+<h3>چشم‌انداز آینده</h3>
+<p>این پروژه می‌تواند استانداردی برای تولید خودکار با ربات‌های LLM-powered ایجاد کند. در صورت موفقیت تا Q1 2026، فاکسکان و Nvidia می‌توانند ۱۵٪ از بازار رباتیک صنعتی را تا ۲۰۳۰ تصاحب کنند. رقابت با شرکت‌های چینی مانند Baidu، هزینه‌های توسعه و نگرانی‌های شغلی چالش‌هایی هستند. گسترش به شهرهای دیگر آمریکا (مانند دالاس) و بین‌المللی (ژاپن) محتمل است.</p>
+<h3>نتیجه‌گیری</h3>
+<p>همکاری فاکسکان و Nvidia برای استقرار ربات‌های انسان‌نما با LLM در هوستون، نوآوری بزرگی در تولید AI است که بهره‌وری و ایمنی را افزایش می‌دهد. مدیریت چالش‌های شغلی و رقابتی حیاتی است.</p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تکنولوژی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-30T10:16:26.000Z","children":"August 30, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["3"," ","min read"]}],[["$","span","تکنولوژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تکنولوژی"}],["$","span","رباتیک",{"className":"NewsExperience-module__WTt2zq__catChip","children":"رباتیک"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Foxconn در حال کار بر روی یک ربات انسان‌نما با موتور LLM است"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"فاکسکان و Nvidia در حال مذاکره برای استقرار ربات‌های انسان‌نما با قابلیت‌های LLM در کارخانه جدید هوستون برای تولید سرورهای AI GB300 تا سه‌ماهه اول ۲۰۲۶ هستند. این ربات‌ها، که برای وظایفی مانند مونتاژ و جاگذاری کابل آموزش دیده‌اند، می‌توانند بهره‌وری تولید را تا ۳۰٪ افزایش دهند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2e:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2f:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","deepmind",{"children":["$","bdi",null,{"children":["#","DeepMind"]}]}],["$","span","foxconn",{"children":["$","bdi",null,{"children":["#","Foxconn"]}]}],["$","span","llm",{"children":["$","bdi",null,{"children":["#","LLM"]}]}],["$","span","nasa",{"children":["$","bdi",null,{"children":["#","NASA"]}]}],["$","span","spacex",{"children":["$","bdi",null,{"children":["#","SpaceX"]}]}],["$","span","uber",{"children":["$","bdi",null,{"children":["#","Uber"]}]}],["$","span","venmo",{"children":["$","bdi",null,{"children":["#","Venmo"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"Linked portfolio products"}],["$","div",null,{"children":[["$","$L3","fahmio",{"href":"/en/products/fahmio","children":["Fahmio"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-12596",{"href":"/en/news/lg-ربات-خانگی-را-در-ces-۲۰۲۶-رونمایی-میکند","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-04T08:14:23.000Z","children":"January 4, 2026"}],["$","h3",null,{"children":"LG ربات خانگی را در CES ۲۰۲۶ رونمایی می‌کند"}],["$","p",null,{"children":"خانه‌های هوشمند را تحول می‌بخشد، ممکن است ۲۵٪ ربات‌های خانگی افزایش یابد."}]]}],["$","$L3","legacy-8163",{"href":"/en/news/قرار-است-behavior-1k-برای-رباتیک-همان-چیزی-باشد-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-22T09:57:29.000Z","children":"September 22, 2025"}],["$","h3",null,{"children":"قرار است BEHAVIOR-1K برای رباتیک همان چیزی باشد که ImageNet برای بینایی کامپیوتر بود."}],["$","p",null,{"children":"دانشگاه استنفورد بنچمارک BEHAVIOR-1K را معرفی کرد که به عنوان &#8220;استاندارد طلایی&#8221; برای ربات‌های عمومی عمل می‌کند. این مجموعه داده، مشابه ImageNet که بیش از یک دهه پیش بینایی کامپیوتر را متحول کرد (با میلیون‌ها تصویر برچسب‌دار که الگوریتم‌های شناسایی تصویر را پیش برد)، قرار است پیشرفت رباتیک را تسریع کند. Imag"}]]}],["$","$L3","legacy-6905",{"href":"/en/news/fieldai-با-حمایت-nvidia-به-ارزش-۲-میلیارد-دلار-رسید","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-08-30T09:26:53.000Z","children":"August 30, 2025"}],["$","h3",null,{"children":"FieldAI با حمایت Nvidia به ارزش ۲ میلیارد دلار رسید"}],["$","p",null,{"children":"FieldAI، استارت‌آپ دوساله رباتیک، با جذب ۴۰۵ میلیون دلار سرمایه از Nvidia، جف بزوس، بیل گیتس و دیگران به ارزش ۲ میلیارد دلار رسید. این بودجه برای گسترش جهانی، دو برابر کردن نیروی انسانی و توسعه فناوری‌های حرکت و دستکاری ربات‌ها در صنایع مختلف استفاده خواهد شد."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/ابرمارکت-ابری-alibaba-رشد-چشمگیر-ai-در-کلاد-با-و","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"ابرمارکت ابری Alibaba: رشد چشمگیر AI در کلاد با وجود افت کلی درآمد"}]]}],["$","$L3",null,{"href":"/en/news/fieldai-با-حمایت-nvidia-به-ارزش-۲-میلیارد-دلار-رسید","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"FieldAI با حمایت Nvidia به ارزش ۲ میلیارد دلار رسید"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Foxconn در حال کار بر روی یک ربات انسان‌نما با موتور LLM است | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"فاکسکان و Nvidia در حال مذاکره برای استقرار ربات‌های انسان‌نما با قابلیت‌های LLM در کارخانه جدید هوستون برای تولید سرورهای AI GB300 تا سه‌ماهه اول ۲۰۲۶ هستند. این ربات‌ها، که برای وظایفی مانند مونتاژ و جاگذاری کابل آموزش دیده‌اند، می‌توانند بهره‌وری تولید را تا ۳۰٪ افزایش دهند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/foxconn-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%DA%A9%D8%A7%D8%B1-%D8%A8%D8%B1-%D8%B1%D9%88%DB%8C-%DB%8C%DA%A9-%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%86%D8%B3%D8%A7%D9%86%D9%86%D9%85%D8%A7-%D8%A8%D8%A7/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/foxconn-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%DA%A9%D8%A7%D8%B1-%D8%A8%D8%B1-%D8%B1%D9%88%DB%8C-%DB%8C%DA%A9-%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%86%D8%B3%D8%A7%D9%86%D9%86%D9%85%D8%A7-%D8%A8%D8%A7/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/foxconn-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%DA%A9%D8%A7%D8%B1-%D8%A8%D8%B1-%D8%B1%D9%88%DB%8C-%DB%8C%DA%A9-%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%86%D8%B3%D8%A7%D9%86%D9%86%D9%85%D8%A7-%D8%A8%D8%A7/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/foxconn-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%DA%A9%D8%A7%D8%B1-%D8%A8%D8%B1-%D8%B1%D9%88%DB%8C-%DB%8C%DA%A9-%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%86%D8%B3%D8%A7%D9%86%D9%86%D9%85%D8%A7-%D8%A8%D8%A7/"}],["$","meta","16",{"property":"og:title","content":"Foxconn در حال کار بر روی یک ربات انسان‌نما با موتور LLM است"}],["$","meta","17",{"property":"og:description","content":"فاکسکان و Nvidia در حال مذاکره برای استقرار ربات‌های انسان‌نما با قابلیت‌های LLM در کارخانه جدید هوستون برای تولید سرورهای AI GB300 تا سه‌ماهه اول ۲۰۲۶ هستند. این ربات‌ها، که برای وظایفی مانند مونتاژ و جاگذاری کابل آموزش دیده‌اند، می‌توانند بهره‌وری تولید را تا ۳۰٪ افزایش دهند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/foxconn-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%DA%A9%D8%A7%D8%B1-%D8%A8%D8%B1-%D8%B1%D9%88%DB%8C-%DB%8C%DA%A9-%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%86%D8%B3%D8%A7%D9%86%D9%86%D9%85%D8%A7-%D8%A8%D8%A7/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}]}],"$L2d"]}]
+10:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+16:true
+30:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1d:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1e:["$","meta","24",{"property":"og:image:alt","content":"Foxconn در حال کار بر روی یک ربات انسان‌نما با موتور LLM است"}]
+1f:["$","meta","25",{"property":"og:type","content":"article"}]
+20:["$","meta","26",{"property":"article:published_time","content":"2025-08-30T10:16:26.000Z"}]
+21:["$","meta","27",{"property":"article:modified_time","content":"2025-08-30T10:20:05.000Z"}]
+22:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+23:["$","meta","29",{"name":"twitter:title","content":"Foxconn در حال کار بر روی یک ربات انسان‌نما با موتور LLM است"}]
+24:["$","meta","30",{"name":"twitter:description","content":"فاکسکان و Nvidia در حال مذاکره برای استقرار ربات‌های انسان‌نما با قابلیت‌های LLM در کارخانه جدید هوستون برای تولید سرورهای AI GB300 تا سه‌ماهه اول ۲۰۲۶ هستند. این ربات‌ها، که برای وظایفی مانند مونتاژ و جاگذاری کابل آموزش دیده‌اند، می‌توانند بهره‌وری تولید را تا ۳۰٪ افزایش دهند."}]
+25:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+26:["$","meta","32",{"name":"twitter:image:alt","content":"Foxconn در حال کار بر روی یک ربات انسان‌نما با موتور LLM است"}]
+27:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+28:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+29:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2a:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2b:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2c:["$","$L30","38",{}]
+2d:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

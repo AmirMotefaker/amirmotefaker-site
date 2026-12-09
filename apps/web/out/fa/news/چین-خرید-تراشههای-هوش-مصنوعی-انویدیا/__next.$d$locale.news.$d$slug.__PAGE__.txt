@@ -1,0 +1,146 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T794,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/چین-خرید-تراشههای-هوش-مصنوعی-انویدیا#article","headline":"چین خرید تراشه‌های هوش مصنوعی انویدیا توسط شرکت‌های فناوری را ممنوع کرد","description":"ممنوعیت خرید تراشه‌های NVIDIA توسط چین بخشی از یک استراتژی گسترده‌تر برای کاهش وابستگی به فناوری‌های خارجی و تقویت صنعت داخلی است. این تصمیم در بستر تنش‌های ژئوپلیتیکی بین چین و آمریکا و در پاسخ به محدودیت‌های صادراتی ایالات متحده اتخاذ شده است.","inLanguage":"fa-IR","datePublished":"2025-09-21T08:39:57.000Z","dateModified":"2025-09-21T08:41:20.000Z","articleSection":"تراشه","keywords":"AI, Alibaba, ByteDance, Nvidia, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/چین-خرید-تراشههای-هوش-مصنوعی-انویدیا"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/چین-خرید-تراشههای-هوش-مصنوعی-انویدیا#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تراشه","item":"https://amirmotefaker.ir/fa/news/چین-خرید-تراشههای-هوش-مصنوعی-انویدیا"}]}]}4:T2cd4,<p>تحلیل خبر مربوط به ممنوعیت خرید تراشه‌های هوش مصنوعی <a href="https://www.engadget.com/ai/china-reportedly-bans-tech-companies-from-buying-nvidias-ai-chips-120143740.html" target="_blank">NVIDIA</a> توسط شرکت‌های فناوری چینی، بر اساس مقاله منتشرشده در وب‌سایت <a href="https://www.cnbc.com/2025/09/17/nvidia-ceo-disappointed-after-reports-china-has-banned-its-ai-chips.html" target="_blank">Engadget</a>، ابعاد مختلفی از جمله مسائل ژئوپلیتیکی، رقابت فناوری، و تأثیرات اقتصادی را در بر می‌گیرد. در ادامه، این خبر را با جزئیات و به‌صورت ساختاریافته تحلیل می‌کنم:</p>
+<hr>
+<h3>۱. <strong>خلاصه خبر</strong></h3>
+
+<ul>
+<li><strong>موضوع اصلی</strong>: اداره <a href="https://www.cnbc.com/2025/09/18/china-blocks-nvidia-ai-chips.html" target="_blank">فضای سایبری چین (CAC)</a> به شرکت‌های فناوری چینی مانند ByteDance و Alibaba دستور داده است که سفارش‌های خود برای خرید تراشه هوش مصنوعی RTX Pro 6000D شرکت NVIDIA را لغو کنند و آزمایش این تراشه‌ها را متوقف سازند.</li>
+
+<li><strong>زمینه</strong>: این ممنوعیت در ادامه محدودیت‌های قبلی چین علیه تراشه‌های H20 شرکت NVIDIA اعمال شده و به نظر می‌رسد واکنشی به محدودیت‌های صادراتی ایالات متحده و همچنین پیشرفت‌های داخلی چین در حوزه تولید تراشه‌های هوش مصنوعی باشد.</li>
+
+<li><strong>پیامدها</strong>: این تصمیم می‌تواند روابط تجاری NVIDIA با چین را تحت تأثیر قرار دهد و رقابت بین تراشه‌سازان چینی و خارجی را تشدید کند.</li>
+</ul>
+<hr>
+<h3>۲. <strong>ابعاد ژئوپلیتیکی</strong></h3>
+
+<h4><strong>الف. تنش‌های آمریکا و چین</strong></h4>
+
+<ul>
+<li><strong>محدودیت‌های صادراتی آمریکا</strong>: ایالات متحده در آوریل ۲۰۲۵ صادرات تراشه‌های H20 NVIDIA به چین را محدود کرد، به دلیل نگرانی از استفاده این تراشه‌ها در توسعه فناوری‌های هوش مصنوعی با کاربردهای نظامی توسط چین. این تصمیم بخشی از جنگ فناوری بین دو کشور است که با هدف محدود کردن دسترسی چین به فناوری‌های پیشرفته انجام شده است.</li>
+
+<li><strong>واکنش چین</strong>: چین در پاسخ به این محدودیت‌ها و همچنین اظهارات تحریک‌آمیز مقامات آمریکایی (مانند وزیر بازرگانی آمریکا، هاوارد لاتنیک)، ابتدا توصیه‌ای غیررسمی علیه خرید تراشه‌های H20 صادر کرد و اکنون با ممنوعیت رسمی RTX Pro 6000D، موضع سخت‌تری اتخاذ کرده است.</li>
+
+<li><strong>اظهارات مدیرعامل NVIDIA</strong>: جنسن هوانگ، مدیرعامل NVIDIA، ضمن ابراز ناامیدی از این ممنوعیت، اعلام کرده که از سیاست‌های ایالات متحده حمایت می‌کند و به محدودیت‌های ژئوپلیتیکی احترام می‌گذارد. این نشان‌دهنده تلاش NVIDIA برای حفظ تعادل در روابط با هر دو کشور است.</li>
+</ul>
+
+<h4><strong>ب. اتهامات ضد انحصار</strong></h4>
+
+<ul>
+<li>اخیراً، اداره تنظیم بازار چین (SAMR) NVIDIA را به نقض قوانین ضد انحصار این کشور به دلیل خرید شرکت Mellanox متهم کرده است. این اتهام به شرایطی برمی‌گردد که چین هنگام تصویب این خرید در سال‌های گذشته تعیین کرده بود، از جمله تأمین مداوم GPU و رعایت اصول &#8220;منصفانه، معقول و غیرتبعیض‌آمیز&#8221;.</li>
+
+<li>این اتهام می‌تواند به‌عنوان ابزاری سیاسی برای فشار بر NVIDIA و کاهش نفوذ این شرکت در بازار چین استفاده شود.</li>
+</ul>
+<hr>
+<h3>۳. <strong>ابعاد فناوری</strong></h3>
+
+<h4><strong>الف. رقابت تراشه‌های داخلی و خارجی</strong></h4>
+
+<ul>
+<li><strong>پیشرفت تراشه‌های چینی</strong>: گزارش‌ها حاکی از آن است که مقامات چینی معتقدند تراشه‌های هوش مصنوعی تولیدشده توسط شرکت‌های داخلی مانند هواوی و بایدو، اکنون با تراشه‌های NVIDIA قابل‌مقایسه یا حتی برتر هستند. این ادعا می‌تواند انگیزه‌ای برای ممنوعیت خرید تراشه‌های NVIDIA باشد تا بازار به سمت تولیدات داخلی سوق پیدا کند.</li>
+
+<li><strong>تراشه RTX Pro 6000D</strong>: این تراشه که بر پایه معماری Blackwell NVIDIA طراحی شده، مخصوص بازار چین توسعه یافته بود تا با محدودیت‌های صادراتی آمریکا سازگار باشد. با این حال، استقبال سرد شرکت‌های چینی و انتظار برای مدل قوی‌تر B30A نشان‌دهنده عدم رضایت کامل از این محصول است.</li>
+
+<li><strong>تراشه‌های H20</strong>: پیش‌تر، چین توصیه‌ای غیررسمی برای عدم خرید تراشه‌های H20 صادر کرده بود. این تراشه‌ها نیز با هدف انطباق با محدودیت‌های آمریکا طراحی شده بودند، اما به نظر می‌رسد چین تمایل دارد وابستگی خود به فناوری خارجی را کاهش دهد.</li>
+</ul>
+
+<h4><strong>ب. تأثیر بر توسعه هوش مصنوعی</strong></h4>
+
+<ul>
+<li>ممنوعیت خرید تراشه‌های NVIDIA می‌تواند توسعه فناوری هوش مصنوعی در چین را تحت تأثیر قرار دهد، به‌ویژه اگر تراشه‌های داخلی هنوز به سطح عملکرد NVIDIA نرسیده باشند.</li>
+
+<li>با این حال، اگر ادعای برتری تراشه‌های چینی صحت داشته باشد، این می‌تواند نشانه‌ای از پیشرفت قابل‌توجه چین در فناوری‌های پیشرفته باشد که تهدیدی برای سلطه NVIDIA در بازار جهانی هوش مصنوعی محسوب می‌شود.</li>
+</ul>
+<hr>
+<h3>۴. <strong>ابعاد اقتصادی</strong></h3>
+
+<h4><strong>الف. تأثیر بر NVIDIA</strong></h4>
+
+<ul>
+<li><strong>از دست دادن بازار چین</strong>: چین یکی از بازارهای کلیدی NVIDIA است. ممنوعیت خرید تراشه‌های RTX Pro 6000D و کاهش تقاضا برای H20 می‌تواند به کاهش درآمد این شرکت در منطقه منجر شود.</li>
+
+<li><strong>توقف تولید</strong>: گزارش شده که NVIDIA به تأمین‌کنندگان خود دستور داده تولید قطعات مرتبط با تراشه H20 را متوقف کنند، که نشان‌دهنده کاهش انتظارات این شرکت از بازار چین است.</li>
+
+<li><strong>رقابت با مدل‌های جدید</strong>: انتظار شرکت‌های چینی برای تراشه B30A (که هنوز مجوز صادرات آمریکا را دریافت نکرده) نشان می‌دهد که NVIDIA ممکن است با چالش‌های بیشتری برای حفظ سهم بازار خود مواجه شود.</li>
+</ul>
+
+<h4><strong>ب. تقویت شرکت‌های چینی</strong></h4>
+
+<ul>
+<li>این ممنوعیت فرصت بزرگی برای شرکت‌های چینی مانند هواوی و بایدو فراهم می‌کند تا سهم بازار خود را در حوزه تراشه‌های هوش مصنوعی افزایش دهند.</li>
+
+<li>دولت چین احتمالاً با حمایت مالی و سیاستی از این شرکت‌ها، به دنبال کاهش وابستگی به فناوری‌های غربی و تقویت خودکفایی است.</li>
+</ul>
+<hr>
+<h3>۵. <strong>تحلیل پیامدها</strong></h3>
+
+<h4><strong>الف. کوتاه‌مدت</strong></h4>
+
+<ul>
+<li><strong>برای NVIDIA</strong>: کاهش فروش در چین و نیاز به بازنگری استراتژی‌های بازار این شرکت.</li>
+
+<li><strong>برای شرکت‌های چینی</strong>: افزایش فشار برای استفاده از تراشه‌های داخلی، که ممکن است در کوتاه‌مدت با چالش‌های کیفی یا عملکردی همراه باشد.</li>
+
+<li><strong>برای بازار جهانی</strong>: تشدید تنش‌های فناوری بین چین و آمریکا می‌تواند زنجیره تأمین جهانی تراشه‌ها را مختل کند.</li>
+</ul>
+
+<h4><strong>ب. بلندمدت</strong></h4>
+
+<ul>
+<li><strong>خودکفایی چین</strong>: اگر تراشه‌های چینی واقعاً به سطح رقابتی رسیده باشند، این می‌تواند نقطه عطفی در کاهش وابستگی چین به فناوری‌های غربی باشد.</li>
+
+<li><strong>رقابت جهانی</strong>: افزایش رقابت بین تراشه‌سازان چینی و شرکت‌هایی مانند NVIDIA، AMD و Intel می‌تواند به نوآوری‌های جدید منجر شود، اما همچنین خطر تقسیم بازار جهانی به دو بلوک شرقی و غربی را افزایش می‌دهد.</li>
+
+<li><strong>تأثیر بر هوش مصنوعی</strong>: محدودیت دسترسی به تراشه‌های پیشرفته ممکن است سرعت توسعه هوش مصنوعی در چین را تحت تأثیر قرار دهد، اما در عین حال می‌تواند انگیزه‌ای برای نوآوری‌های داخلی باشد.</li>
+</ul>
+<hr>
+<h3>۶. <strong>نتیجه‌گیری</strong></h3>
+
+<p>ممنوعیت خرید تراشه‌های NVIDIA توسط چین بخشی از یک استراتژی گسترده‌تر برای کاهش وابستگی به فناوری‌های خارجی و تقویت صنعت داخلی است. این تصمیم در بستر تنش‌های ژئوپلیتیکی بین چین و آمریکا و در پاسخ به محدودیت‌های صادراتی ایالات متحده اتخاذ شده است. در حالی که این ممنوعیت می‌تواند به NVIDIA آسیب بزند، فرصتی برای شرکت‌های چینی مانند هواوی و بایدو فراهم می‌کند تا در بازار هوش مصنوعی پیشرفت کنند. با این حال، موفقیت این استراتژی به توانایی چین در تولید تراشه‌هایی با عملکرد قابل‌مقایسه با NVIDIA بستگی دارد.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تراشه"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-21T08:39:57.000Z","children":"۳۰ شهریور ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","تراشه",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تراشه"}],["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"چین خرید تراشه‌های هوش مصنوعی انویدیا توسط شرکت‌های فناوری را ممنوع کرد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"ممنوعیت خرید تراشه‌های NVIDIA توسط چین بخشی از یک استراتژی گسترده‌تر برای کاهش وابستگی به فناوری‌های خارجی و تقویت صنعت داخلی است. این تصمیم در بستر تنش‌های ژئوپلیتیکی بین چین و آمریکا و در پاسخ به محدودیت‌های صادراتی ایالات متحده اتخاذ شده است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","alibaba",{"children":["$","bdi",null,{"children":["#","Alibaba"]}]}],["$","span","bytedance",{"children":["$","bdi",null,{"children":["#","ByteDance"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12784",{"href":"/fa/news/لنوو-ai-cloud-gigafactory-با-انویدیا-اعلام-کرد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-10T08:09:29.000Z","children":"۲۰ دی ۱۴۰۴"}],["$","h3",null,{"children":"لنوو AI Cloud Gigafactory با انویدیا اعلام کرد"}],["$","p",null,{"children":"cloud AI را دموکراتیک می‌کند، ممکن است ۳۰٪ دسترسی enterprise افزایش یابد."}]]}],["$","$L3","legacy-12760",{"href":"/fa/news/انویدیا-rtx-50-series-را-با-ai-boost-رونمایی-کرد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-09T08:18:24.000Z","children":"۱۹ دی ۱۴۰۴"}],["$","h3",null,{"children":"انویدیا RTX 50 series را با AI Boost رونمایی کرد"}],["$","p",null,{"children":"گیمینگ را تحول می‌بخشد، ممکن است ۳۰٪ عملکرد کارت گرافیک افزایش یابد."}]]}],["$","$L3","legacy-12164",{"href":"/fa/news/آیا-nvidia-هوش-مصنوعی-نظامی-چین-را-تقویت-می","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-21T10:40:43.000Z","children":"۳۰ آذر ۱۴۰۴"}],["$","h3",null,{"children":"آیا Nvidia هوش مصنوعی نظامی چین را تقویت می‌کند؟"}],["$","p",null,{"children":"تنش‌های AI جهانی را افزایش می‌دهد، ممکن است ۲۰٪ سیاست‌های صادراتی را تغییر دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/مدلهای-هوش-مصنوعی-در-سختترین-مسابق","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"مدل‌های هوش مصنوعی در سخت‌ترین مسابقه کدنویسی از انسان‌ها پیشی گرفتند"}]]}],["$","$L3",null,{"href":"/fa/news/عینکهای-meta-ray-ban-به-تازگی-نمایشگری-دارند-ک","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"عینک‌های Meta Ray-Ban به تازگی نمایشگری دارند که می‌توانید آن را با دست خود کنترل کنید"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"چین خرید تراشه‌های هوش مصنوعی انویدیا توسط شرکت‌های فناوری را ممنوع کرد | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"ممنوعیت خرید تراشه‌های NVIDIA توسط چین بخشی از یک استراتژی گسترده‌تر برای کاهش وابستگی به فناوری‌های خارجی و تقویت صنعت داخلی است. این تصمیم در بستر تنش‌های ژئوپلیتیکی بین چین و آمریکا و در پاسخ به محدودیت‌های صادراتی ایالات متحده اتخاذ شده است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%DA%86%DB%8C%D9%86-%D8%AE%D8%B1%DB%8C%D8%AF-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%DA%86%DB%8C%D9%86-%D8%AE%D8%B1%DB%8C%D8%AF-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%DA%86%DB%8C%D9%86-%D8%AE%D8%B1%DB%8C%D8%AF-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%DA%86%DB%8C%D9%86-%D8%AE%D8%B1%DB%8C%D8%AF-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7/"}],["$","meta","16",{"property":"og:title","content":"چین خرید تراشه‌های هوش مصنوعی انویدیا توسط شرکت‌های فناوری را ممنوع کرد"}],["$","meta","17",{"property":"og:description","content":"ممنوعیت خرید تراشه‌های NVIDIA توسط چین بخشی از یک استراتژی گسترده‌تر برای کاهش وابستگی به فناوری‌های خارجی و تقویت صنعت داخلی است. این تصمیم در بستر تنش‌های ژئوپلیتیکی بین چین و آمریکا و در پاسخ به محدودیت‌های صادراتی ایالات متحده اتخاذ شده است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%DA%86%DB%8C%D9%86-%D8%AE%D8%B1%DB%8C%D8%AF-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}]
+f:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+15:true
+2f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1c:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1d:["$","meta","24",{"property":"og:image:alt","content":"چین خرید تراشه‌های هوش مصنوعی انویدیا توسط شرکت‌های فناوری را ممنوع کرد"}]
+1e:["$","meta","25",{"property":"og:type","content":"article"}]
+1f:["$","meta","26",{"property":"article:published_time","content":"2025-09-21T08:39:57.000Z"}]
+20:["$","meta","27",{"property":"article:modified_time","content":"2025-09-21T08:41:20.000Z"}]
+21:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","29",{"name":"twitter:title","content":"چین خرید تراشه‌های هوش مصنوعی انویدیا توسط شرکت‌های فناوری را ممنوع کرد"}]
+23:["$","meta","30",{"name":"twitter:description","content":"ممنوعیت خرید تراشه‌های NVIDIA توسط چین بخشی از یک استراتژی گسترده‌تر برای کاهش وابستگی به فناوری‌های خارجی و تقویت صنعت داخلی است. این تصمیم در بستر تنش‌های ژئوپلیتیکی بین چین و آمریکا و در پاسخ به محدودیت‌های صادراتی ایالات متحده اتخاذ شده است."}]
+24:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+25:["$","meta","32",{"name":"twitter:image:alt","content":"چین خرید تراشه‌های هوش مصنوعی انویدیا توسط شرکت‌های فناوری را ممنوع کرد"}]
+26:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+27:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+28:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+29:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2a:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2b:["$","$L2f","38",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

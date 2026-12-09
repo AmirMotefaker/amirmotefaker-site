@@ -1,0 +1,131 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T703,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/تهدید-حملات-صفر-روزه-ai-zero-day-ai-attack#article","headline":"تهدید حملات صفر-روزه AI (Zero-day AI attack)","description":"گزارش‌های اخیر هشداری ارائه داده‌اند که عاملان مخرب با استفاده از عامل‌های خودکار AI ممکن است به حملات سایبری جدیدی روی بیاورند که به سختی قابل ردگیری‌اند و از آسیب‌پذیری‌های شخصی‌سازی‌شده استفاده می‌کنند.","inLanguage":"en-US","datePublished":"2025-09-14T12:53:18.000Z","dateModified":"2025-09-14T12:54:56.000Z","articleSection":"امنیت و هک","keywords":"AI, AI Agent, Cybersecurity, Zero-day AI attack, هوش مصنوعی","wordCount":400,"timeRequired":"PT2M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/تهدید-حملات-صفر-روزه-ai-zero-day-ai-attack"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/تهدید-حملات-صفر-روزه-ai-zero-day-ai-attack#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"امنیت و هک","item":"https://amirmotefaker.ir/en/news/تهدید-حملات-صفر-روزه-ai-zero-day-ai-attack"}]}]}4:T17c9,<p>گزارش‌های اخیر هشداری ارائه داده‌اند که عاملان مخرب با استفاده از<a href="https://www.axios.com/newsletters/axios-ai-plus-eafb70c7-71fb-4dab-ba52-5006df10529e" target="_blank"> عامل‌های خودکار AI</a> ممکن است به حملات سایبری جدیدی روی بیاورند که به سختی قابل ردگیری‌اند و از آسیب‌پذیری‌های شخصی‌سازی‌شده استفاده می‌کنند.</p>
+
+<p>در پاسخ، گروه‌هایی در حوزه امنیت سایبری به دنبال ابزارهای نوین تشخیص و واکنش (AI Detection &amp; Response) هستند.</p>
+
+<ul>
+<li><strong>موضوع:</strong> ظهور نسل جدیدی از حملات سایبری مبتنی بر AI، موسوم به <strong>Zero-day AI attacks</strong>.</li>
+
+<li><strong>ماهیت حمله:</strong>
+<ul>
+<li>عاملان مخرب از <strong>عامل‌های خودکار AI (AI agents)</strong> برای شناسایی سریع آسیب‌پذیری‌های ناشناخته (zero-day vulnerabilities) استفاده می‌کنند.</li>
+
+<li>حملات می‌توانند <strong>شخصی‌سازی‌شده</strong> باشند، به این معنا که هر هدف (کاربر یا سازمان) با تکنیک خاص خودش مورد حمله قرار می‌گیرد.</li>
+
+<li>به دلیل <strong>خودکار بودن و سرعت بالا</strong>، شناسایی و ردیابی این حملات بسیار دشوار است.</li>
+</ul>
+</li>
+
+<li><strong>پاسخ‌ها:</strong> شرکت‌ها و گروه‌های امنیت سایبری در حال توسعه <strong>ابزارهای هوش مصنوعی برای تشخیص و واکنش (AI Detection &amp; Response)</strong> هستند تا بتوانند الگوهای رفتاری مشکوک را شناسایی و جلوی حملات را بگیرند.</li>
+</ul>
+<hr>
+<h3>تحلیل چندلایه</h3>
+
+<h3>1. <strong>ابعاد تهدید</strong></h3>
+
+<ul>
+<li><strong>شتاب در اکسپلویت:</strong> AI می‌تواند در چند ثانیه هزاران کد یا پروتکل را برای یافتن ضعف‌ها بررسی کند؛ چیزی که برای یک هکر انسانی روزها یا هفته‌ها طول می‌کشد.</li>
+
+<li><strong>حملات بدون ردپا:</strong> عامل‌های AI می‌توانند الگوهای رفتاری انسانی را تقلید کنند، بنابراین شناسایی آنها سخت‌تر می‌شود.</li>
+
+<li><strong>شخصی‌سازی حمله:</strong> به جای حملات عمومی، هر کاربر یا شرکت ممکن است با <strong>بدافزار یا فیشینگ اختصاصی</strong> هدف قرار گیرد (highly targeted).</li>
+</ul>
+<hr>
+<h3>2. <strong>چرا اکنون خطرناک‌تر است؟</strong></h3>
+
+<ul>
+<li>رشد سریع <strong>agentic AI</strong> (هوش مصنوعی‌های خودکار و مستقل).</li>
+
+<li>افزایش دسترسی به <strong>مدل‌های متن‌باز (open-source LLMs)</strong> که می‌توانند به راحتی برای اهداف خرابکارانه fine-tune شوند.</li>
+
+<li>وابستگی شدید سازمان‌ها به زیرساخت دیجیتال و ابری → حملات موفق می‌تواند زنجیره تأمین جهانی را مختل کند.</li>
+</ul>
+<hr>
+<h3>3. <strong>پاسخ‌ها و راهکارها</strong></h3>
+
+<ul>
+<li><strong>AI Detection &amp; Response (AIDR):</strong>
+<ul>
+<li>تشخیص رفتارهای غیرعادی در شبکه (behavioral anomaly detection).</li>
+
+<li>استفاده از مدل‌های دفاعی که <strong>یاد می‌گیرند حملات جدید</strong> را شناسایی کنند، حتی بدون وجود امضای (signature) قبلی.</li>
+</ul>
+</li>
+
+<li><strong>Red-teaming مبتنی بر AI:</strong> استفاده از همان ابزارهای AI برای شبیه‌سازی حملات پیش از وقوع آنها.</li>
+
+<li><strong>مقررات و همکاری‌های بین‌المللی:</strong> مشابه قوانین ضدتروریسم سایبری، اما متمرکز بر AI.</li>
+</ul>
+<hr>
+<h3>4. <strong>فرصت‌های نوآوری در امنیت سایبری</strong></h3>
+
+<ul>
+<li>بازار بزرگ برای استارتاپ‌های امنیتی در حوزه <strong>AI-first security</strong>.</li>
+
+<li>توسعه پلتفرم‌های <strong>Self-Healing Systems</strong> که خودشان می‌توانند ضعف‌های کد را در لحظه اصلاح کنند.</li>
+
+<li>ادغام AI امنیتی با <strong>SIEM/SOC</strong> سنتی برای واکنش بلادرنگ.</li>
+</ul>
+<hr>
+<h3>5. <strong>چالش‌ها و تهدیدهای ادامه‌دار</strong></h3>
+
+<ul>
+<li>رقابت تسلیحاتی AI بین مهاجمان و مدافعان → بازی موش و گربه دائمی.</li>
+
+<li>ریسک اعتماد بیش از حد به دفاع‌های AI (ممکن است خود سیستم‌های دفاعی فریب داده شوند).</li>
+
+<li>امکان استفاده گروه‌های تروریستی یا دولت‌های متخاصم از <strong>Zero-day AI attacks</strong> به عنوان سلاح سایبری.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<p>این خبر نشان می‌دهد که <strong>امنیت سایبری وارد عصر جدیدی شده</strong>؛ جایی که نه تنها انسان‌ها، بلکه <strong>هوش مصنوعی‌ها علیه هم می‌جنگند</strong>.</p>
+
+<ul>
+<li>مهاجمان با <strong>AI agents</strong> آسیب‌پذیری‌ها را کشف و بهره‌برداری می‌کنند.</li>
+
+<li>مدافعان نیز به <strong>AI Detection &amp; Response</strong> متکی می‌شوند.</li>
+</ul>
+
+<p>به بیان دیگر، آینده امنیت سایبری یک <strong>رقابت AI در برابر AI</strong> خواهد بود.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"امنیت و هک"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-14T12:53:18.000Z","children":"September 14, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["2"," ","min read"]}],[["$","span","امنیت-و-هک",{"className":"NewsExperience-module__WTt2zq__catChip","children":"امنیت و هک"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"تهدید حملات صفر-روزه AI (Zero-day AI attack)"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"گزارش‌های اخیر هشداری ارائه داده‌اند که عاملان مخرب با استفاده از عامل‌های خودکار AI ممکن است به حملات سایبری جدیدی روی بیاورند که به سختی قابل ردگیری‌اند و از آسیب‌پذیری‌های شخصی‌سازی‌شده استفاده می‌کنند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+26:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+27:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-agent",{"children":["$","bdi",null,{"children":["#","AI Agent"]}]}],["$","span","cybersecurity",{"children":["$","bdi",null,{"children":["#","Cybersecurity"]}]}],["$","span","zero-day-ai-attack",{"children":["$","bdi",null,{"children":["#","Zero-day AI attack"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-12008",{"href":"/en/news/هوش-مصنوعی-ممکن-است-پاسخ-بهتری-برای-مقا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-16T12:01:01.000Z","children":"December 16, 2025"}],["$","h3",null,{"children":"هوش مصنوعی ممکن است پاسخ بهتری برای مقاومت در برابر فیشینگ باشد"}],["$","p",null,{"children":"امنیت سایبری را تقویت می‌کند، ممکن است ۳۰٪ حملات فیشینگ را کاهش دهد و رقابت ابزارهای امنیتی را افزایش دهد."}]]}],["$","$L3","legacy-11574",{"href":"/en/news/هوش-مصنوعی-در-۲۰۲۶-رشد-و-تقاضای-امنیتی-ج","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-07T08:31:37.000Z","children":"December 7, 2025"}],["$","h3",null,{"children":"هوش مصنوعی در ۲۰۲۶ رشد و تقاضای امنیتی جدید ایجاد می‌کند"}],["$","p",null,{"children":"شرکت‌های امنیتی را تقویت می‌کند، ممکن است بازار cybersecurity AI را ۴۰٪ رشد دهد و مقررات را سخت‌تر سازد."}]]}],["$","$L3","legacy-11413",{"href":"/en/news/آمازون-سه-عامل-ai-جدید-frontier-agents-را-معرفی-کرد،-ا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-03T10:30:39.000Z","children":"December 3, 2025"}],["$","h3",null,{"children":"آمازون سه عامل AI جدید (Frontier Agents) را معرفی کرد، از کدنویسی تا امنیت"}],["$","p",null,{"children":"عامل‌های AI را برای enterprise واقعی می‌کند، ممکن است بهره‌وری توسعه‌دهندگان را ۴۰٪ افزایش دهد و رقابت با GitHub Copilot را شدیدتر کند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/پرونده-قضایی-penske-علیه-google-به-دلیل-استفاده-از","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"پرونده قضایی Penske علیه Google به دلیل استفاده از “AI Overviews”"}]]}],["$","$L3",null,{"href":"/en/news/مقامهای-بریتانیا-و-آمریکا-در-آستانه","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"مقام‌های بریتانیا و آمریکا در آستانه امضای توافق‌نامه فناوری چند میلیارد دلاری"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"تهدید حملات صفر-روزه AI (Zero-day AI attack) | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"گزارش‌های اخیر هشداری ارائه داده‌اند که عاملان مخرب با استفاده از عامل‌های خودکار AI ممکن است به حملات سایبری جدیدی روی بیاورند که به سختی قابل ردگیری‌اند و از آسیب‌پذیری‌های شخصی‌سازی‌شده استفاده می‌کنند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%AA%D9%87%D8%AF%DB%8C%D8%AF-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%B5%D9%81%D8%B1-%D8%B1%D9%88%D8%B2%D9%87-ai-zero-day-ai-attack/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D9%87%D8%AF%DB%8C%D8%AF-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%B5%D9%81%D8%B1-%D8%B1%D9%88%D8%B2%D9%87-ai-zero-day-ai-attack/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AA%D9%87%D8%AF%DB%8C%D8%AF-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%B5%D9%81%D8%B1-%D8%B1%D9%88%D8%B2%D9%87-ai-zero-day-ai-attack/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AA%D9%87%D8%AF%DB%8C%D8%AF-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%B5%D9%81%D8%B1-%D8%B1%D9%88%D8%B2%D9%87-ai-zero-day-ai-attack/"}],["$","meta","16",{"property":"og:title","content":"تهدید حملات صفر-روزه AI (Zero-day AI attack)"}],["$","meta","17",{"property":"og:description","content":"گزارش‌های اخیر هشداری ارائه داده‌اند که عاملان مخرب با استفاده از عامل‌های خودکار AI ممکن است به حملات سایبری جدیدی روی بیاورند که به سختی قابل ردگیری‌اند و از آسیب‌پذیری‌های شخصی‌سازی‌شده استفاده می‌کنند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%AA%D9%87%D8%AF%DB%8C%D8%AF-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%B5%D9%81%D8%B1-%D8%B1%D9%88%D8%B2%D9%87-ai-zero-day-ai-attack/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"تهدید حملات صفر-روزه AI (Zero-day AI attack)"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-09-14T12:53:18.000Z"}],["$","meta","27",{"property":"article:modified_time","content":"2025-09-14T12:54:56.000Z"}],["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24"]}]}]}],"$L25"]}]
+f:["$","$1","c",{"children":[null,["$","$L26",null,{"parallelRouterKey":"children","template":["$","$L27",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L26",null,{"parallelRouterKey":"children","template":["$","$L27",null,{}]}]]}]
+15:true
+28:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","29",{"name":"twitter:title","content":"تهدید حملات صفر-روزه AI (Zero-day AI attack)"}]
+1c:["$","meta","30",{"name":"twitter:description","content":"گزارش‌های اخیر هشداری ارائه داده‌اند که عاملان مخرب با استفاده از عامل‌های خودکار AI ممکن است به حملات سایبری جدیدی روی بیاورند که به سختی قابل ردگیری‌اند و از آسیب‌پذیری‌های شخصی‌سازی‌شده استفاده می‌کنند."}]
+1d:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1e:["$","meta","32",{"name":"twitter:image:alt","content":"تهدید حملات صفر-روزه AI (Zero-day AI attack)"}]
+1f:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+20:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+21:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+22:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+23:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+24:["$","$L28","38",{}]
+25:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

@@ -1,0 +1,115 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T79c,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/ibm-گزارش-میدهد-دو-سوم-شرکتهای-بزرگ-در#article","headline":"IBM گزارش می‌دهد: دو-سوم شرکت‌های بزرگ در منطقه EMEA از AI سود قابل‌توجه گرفته‌اند","description":"طبق گزارش جدید IBM که روی بیش از ۳٬۵۰۰ مدیر ارشد در کشورهای اروپا، خاورمیانه و آفریقا منتشر شده، حدود ۶۶٪ از شرکت‌ها بیان کرده‌اند که هوش مصنوعی به بهبود «بهره‌وری عملیاتی» آن‌ها کمک کرده است.","inLanguage":"en-US","datePublished":"2025-10-28T09:01:06.000Z","dateModified":"2025-10-28T09:02:11.000Z","articleSection":"سرمایه‌گذاری","keywords":"AI, ChatGPT, Claude, Copilot, CRM, Data Governance, EMEA, ERP, IBM, MVP, PoC, SaaS, SME, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/ibm-گزارش-میدهد-دو-سوم-شرکتهای-بزرگ-در"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/ibm-گزارش-میدهد-دو-سوم-شرکتهای-بزرگ-در#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"سرمایه‌گذاری","item":"https://amirmotefaker.ir/en/news/ibm-گزارش-میدهد-دو-سوم-شرکتهای-بزرگ-در"}]}]}4:T24be,<p>طبق گزارش جدید IBM که روی بیش از ۳٬۵۰۰ مدیر ارشد در کشورهای اروپا، خاورمیانه و آفریقا منتشر شده، حدود <a href="https://newsroom.ibm.com/2025-10-28-Two-thirds-of-surveyed-enterprises-in-EMEA-report-significant-productivity-gains-from-AI%2C-finds-new-IBM-study" target="_blank"><strong>۶۶٪</strong></a> از شرکت‌ها بیان کرده‌اند که هوش مصنوعی به بهبود «بهره‌وری عملیاتی» آن‌ها کمک کرده است.<br><strong>جزییات بیشتر:</strong></p>
+
+<ul>
+<li>در میان شرکت‌های بزرگ (۱٬۰۰۱ تا ۵٬۰۰۰ کارمند)، حدود <strong>۷۲٪</strong> از آن‌ها بهبود بهره‌وری را گزارش داده‌اند، در حالی که فقط <strong>۵۵٪</strong> از شرکت‌های کوچک و متوسط چنین ادعایی دارند.</li>
+
+<li>حدود <strong>۴۱٪</strong> پاسخ‌دهندگان انتظار دارند ظرف یک سال بازگشت سرمایه (ROI) از پروژه‌های AI داشته باشند.<br><strong>تحلیل:</strong></li>
+
+<li>این گزارش تأکید می‌کند که AI دیگر فقط پروژه «آزمایشی» نیست، بلکه به مرحله‌ی عملیاتی رسیده و شرکت‌های بزرگ از آن بهره برده‌اند.</li>
+
+<li>با این حال، شکاف میان شرکت بزرگ و SME نشان می‌دهد که <strong>مقیاس‌پذیری، زیرساخت و مهارت‌ها</strong> هنوز مانعی برای بسیاری است.</li>
+
+<li>نتیجه برای مدیران ایران: اگر شرکت بزرگ هستید، وقت آن است که AI را به جای پروژه‌های جداگانه، در قالب مدل بهره‌وری کلان (enterprise scale) ببینید؛ اگر SME هستید، باید برای شکاف مهارتی و سخت‌افزاری آماده باشید.</li>
+</ul>
+
+<h3><strong>تحلیل تفصیلی</strong></h3>
+
+<h4>۱. <strong>تغییر پارادایم از آزمایش به عملیات</strong></h4>
+
+<p>تا همین چند سال پیش، اکثر سازمان‌ها پروژه‌های هوش مصنوعی را در قالب PoC (اثبات مفهوم) یا MVP اجرا می‌کردند — یعنی پروژه‌های محدود و کم‌ریسک.<br>اکنون با رسیدن به عدد ۶۶٪ بهره‌وری، به وضوح وارد فاز «استقرار واقعی» شده‌ایم. این یعنی AI دیگر ابزار تجملی یا تبلیغاتی نیست؛ بلکه <strong>عنصر عملیاتی در قلب فرایندها</strong> است:<br>از بهینه‌سازی لجستیک گرفته تا تحلیل رفتار مشتری و خودکارسازی تصمیمات روزانه.</p>
+<hr>
+<h4>۲. <strong>شکاف قابل‌توجه میان شرکت‌های بزرگ و SME</strong></h4>
+
+<p>در داده‌ها می‌بینیم که شرکت‌های بزرگ ۷۲٪ بهبود را تجربه کرده‌اند، در حالی که شرکت‌های کوچک فقط ۵۵٪.<br>دلایل این شکاف:</p>
+
+<ul>
+<li>شرکت‌های بزرگ توان مالی برای سرمایه‌گذاری در زیرساخت GPU و مدل‌سازی اختصاصی دارند.</li>
+
+<li>SMEها بیشتر به ابزارهای آماده SaaS یا APIهای عمومی (مثل ChatGPT، Claude یا Copilot) متکی‌اند که عمق سفارشی‌سازی کمتری دارند.</li>
+
+<li>همچنین کمبود متخصص داده و مهارت‌های مهندسی AI در SMEها یک گلوگاه اصلی است.</li>
+</ul>
+
+<p>💡 <strong>پیام واضح:</strong> فاصله دیجیتال جدید در جهان، فقط «دسترسی به اینترنت» نیست؛ بلکه <strong>دسترسی به مدل و زیرساخت AI</strong> است.</p>
+<hr>
+<h4>۳. <strong>ROI یک‌ساله؛ نشانه بلوغ بازار</strong></h4>
+
+<p>۴۱٪ از مدیران انتظار بازگشت سرمایه ظرف ۱۲ ماه دارند — این یک شاخص حیاتی است.<br>در گذشته، پروژه‌های AI به‌دلیل پیچیدگی داده و هزینه‌های مدل‌سازی، افق بازگشت ۳ تا ۵ ساله داشتند.<br>اکنون با ظهور مدل‌های آماده (Foundation Models) و ابزارهای low-code/autoML، اجرای AI سریع‌تر و اقتصادی‌تر شده است.<br>این یعنی سازمان‌ها یاد گرفته‌اند که <strong>AI را مثل ERP یا CRM</strong> ببینند — نه یک پروژه تحقیقاتی، بلکه بخشی از زیرساخت عملیاتی.</p>
+<hr>
+<h4>۴. <strong>پیام برای مدیران ایرانی</strong></h4>
+
+<p>در فضای ایران، بسیاری از سازمان‌های بزرگ هنوز در فاز «جست‌وجوی کاربرد» برای AI هستند، در حالی که دنیا وارد فاز «نرمال‌سازی» شده است.<br>پیشنهاد تحلیلی:</p>
+
+<ul>
+<li>شرکت‌های بزرگ (بانک‌ها، پتروشیمی، بیمه، خرده‌فروشی) باید <strong>AI را در چارچوب بهره‌وری سازمانی</strong> تعریف کنند: تصمیم‌سازی، پیش‌بینی فروش، تحلیل مشتری، بهینه‌سازی موجودی.</li>
+
+<li>SMEها نیز باید به سمت استفاده از پلتفرم‌های بومی یا APIهای داخلی بروند تا وابستگی زیرساختی و هزینه GPU کاهش یابد.</li>
+
+<li>آموزش نیروی انسانی (AI Literacy) و ساختار حکمرانی داده (Data Governance) حیاتی است؛ بدون آن، ROI واقعی حاصل نمی‌شود.</li>
+</ul>
+<hr>
+<h4>۵. <strong>چشم‌انداز کلان</strong></h4>
+
+<p>این داده‌ها نشان می‌دهد که <strong>EMEA به قطب دوم AI کاربردی جهان بعد از آمریکا</strong> در حال تبدیل است — به‌ویژه با رشد سریع سیاست‌های AI Act اتحادیه اروپا و سرمایه‌گذاری دولت‌های خاورمیانه در زیرساخت‌های محاسباتی (مثل عربستان و امارات).<br>بنابراین، این گزارش فقط درباره بهره‌وری نیست؛ درباره <strong>جهت حرکت بازار جهانی AI</strong> است — از هیجان به بهره‌وری، از نوآوری به بازدهی.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"سرمایه‌گذاری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-28T09:01:06.000Z","children":"October 28, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["4"," ","min read"]}],[["$","span","سرمایهگذاری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سرمایه‌گذاری"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"IBM گزارش می‌دهد: دو-سوم شرکت‌های بزرگ در منطقه EMEA از AI سود قابل‌توجه گرفته‌اند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"طبق گزارش جدید IBM که روی بیش از ۳٬۵۰۰ مدیر ارشد در کشورهای اروپا، خاورمیانه و آفریقا منتشر شده، حدود ۶۶٪ از شرکت‌ها بیان کرده‌اند که هوش مصنوعی به بهبود «بهره‌وری عملیاتی» آن‌ها کمک کرده است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","claude",{"children":["$","bdi",null,{"children":["#","Claude"]}]}],["$","span","copilot",{"children":["$","bdi",null,{"children":["#","Copilot"]}]}],["$","span","crm",{"children":["$","bdi",null,{"children":["#","CRM"]}]}],["$","span","data-governance",{"children":["$","bdi",null,{"children":["#","Data Governance"]}]}],["$","span","emea",{"children":["$","bdi",null,{"children":["#","EMEA"]}]}],["$","span","erp",{"children":["$","bdi",null,{"children":["#","ERP"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10534",{"href":"/en/news/بازار-سهام-فناوری-آمریکا-تحت-فشار-قرار","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-09T09:14:53.000Z","children":"November 9, 2025"}],["$","h3",null,{"children":"بازار سهام فناوری آمریکا تحت فشار قرار گرفت به دلیل تردید درباره بازگشت سرمایه AI"}],["$","p",null,{"children":"طبق گزارش Reuters، شاخص‌های فناوری در آمریکا با توجه به نگرانی سرمایه‌گذاران درباره بازگشت سرمایه در حوزه هوش مصنوعی دچار نوسان شده‌اند؛ بخش فناوری در شاخص S&#038;P ۵۰۰ حدود ۳۶٪ وزن دارد."}]]}],["$","$L3","legacy-10667",{"href":"/en/news/ibm-گزارش-جهانی-از-شکاف-میان-جاهطلبی-ai-و-آ","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-13T08:47:52.000Z","children":"November 13, 2025"}],["$","h3",null,{"children":"IBM: گزارش جهانی از شکاف میان جاه‌طلبی AI و آمادگی داده‌ای"}],["$","p",null,{"children":"مطالعه جدید از سوی IBM که بر پاسخِ بیش از ۱,۷۰۰ مقام ارشد داده‌محور (Chief Data Officers) انجام شده است، نشان می‌دهد ۸۱٪ از آن‌ها سرمایه‌گذاری در توانمندی‌های AI را اولویت قرار داده‌اند."}]]}],["$","$L3","legacy-10584",{"href":"/en/news/رونق-ai،-شهرهای-کوچک-آمریکا-را-به-پایتخت","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-10T10:10:57.000Z","children":"November 10, 2025"}],["$","h3",null,{"children":"رونق AI، شهرهای کوچک آمریکا را به “پایتخت‌های دیتاسنتر” تبدیل کرده – اما موقتی است"}],["$","p",null,{"children":"این تحول، نابرابری‌های جغرافیایی را کاهش داده اما ریسک‌های زیست‌محیطی را افزایش می‌دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/google-llc-برنامه-از-سرگیری-یک-نیروگاه-هستهای","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Google LLC برنامه از سرگیری یک نیروگاه هسته‌ای برای تأمین برق مراکز داده AI"}]]}],["$","$L3",null,{"href":"/en/news/menu-order-ai-برنامه-جدید-هوش-مصنوعی-برای-تغذیه","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"MENU – ORDER AI برنامه جدید هوش مصنوعی برای تغذیه سالم در رستوران‌ها عرضه می‌کند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"IBM گزارش می‌دهد: دو-سوم شرکت‌های بزرگ در منطقه EMEA از AI سود قابل‌توجه گرفته‌اند | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"طبق گزارش جدید IBM که روی بیش از ۳٬۵۰۰ مدیر ارشد در کشورهای اروپا، خاورمیانه و آفریقا منتشر شده، حدود ۶۶٪ از شرکت‌ها بیان کرده‌اند که هوش مصنوعی به بهبود «بهره‌وری عملیاتی» آن‌ها کمک کرده است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/ibm-%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D9%85%DB%8C%D8%AF%D9%87%D8%AF-%D8%AF%D9%88-%D8%B3%D9%88%D9%85-%D8%B4%D8%B1%DA%A9%D8%AA%D9%87%D8%A7%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%AF%D8%B1/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/ibm-%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D9%85%DB%8C%D8%AF%D9%87%D8%AF-%D8%AF%D9%88-%D8%B3%D9%88%D9%85-%D8%B4%D8%B1%DA%A9%D8%AA%D9%87%D8%A7%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%AF%D8%B1/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/ibm-%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D9%85%DB%8C%D8%AF%D9%87%D8%AF-%D8%AF%D9%88-%D8%B3%D9%88%D9%85-%D8%B4%D8%B1%DA%A9%D8%AA%D9%87%D8%A7%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%AF%D8%B1/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/ibm-%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D9%85%DB%8C%D8%AF%D9%87%D8%AF-%D8%AF%D9%88-%D8%B3%D9%88%D9%85-%D8%B4%D8%B1%DA%A9%D8%AA%D9%87%D8%A7%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%AF%D8%B1/"}],["$","meta","16",{"property":"og:title","content":"IBM گزارش می‌دهد: دو-سوم شرکت‌های بزرگ در منطقه EMEA از AI سود قابل‌توجه گرفته‌اند"}],["$","meta","17",{"property":"og:description","content":"طبق گزارش جدید IBM که روی بیش از ۳٬۵۰۰ مدیر ارشد در کشورهای اروپا، خاورمیانه و آفریقا منتشر شده، حدود ۶۶٪ از شرکت‌ها بیان کرده‌اند که هوش مصنوعی به بهبود «بهره‌وری عملیاتی» آن‌ها کمک کرده است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/ibm-%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D9%85%DB%8C%D8%AF%D9%87%D8%AF-%D8%AF%D9%88-%D8%B3%D9%88%D9%85-%D8%B4%D8%B1%DA%A9%D8%AA%D9%87%D8%A7%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%AF%D8%B1/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"IBM گزارش می‌دهد: دو-سوم شرکت‌های بزرگ در منطقه EMEA از AI سود قابل‌توجه گرفته‌اند"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-10-28T09:01:06.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-10-28T09:02:11.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"IBM گزارش می‌دهد: دو-سوم شرکت‌های بزرگ در منطقه EMEA از AI سود قابل‌توجه گرفته‌اند"}]
+20:["$","meta","30",{"name":"twitter:description","content":"طبق گزارش جدید IBM که روی بیش از ۳٬۵۰۰ مدیر ارشد در کشورهای اروپا، خاورمیانه و آفریقا منتشر شده، حدود ۶۶٪ از شرکت‌ها بیان کرده‌اند که هوش مصنوعی به بهبود «بهره‌وری عملیاتی» آن‌ها کمک کرده است."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"IBM گزارش می‌دهد: دو-سوم شرکت‌های بزرگ در منطقه EMEA از AI سود قابل‌توجه گرفته‌اند"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

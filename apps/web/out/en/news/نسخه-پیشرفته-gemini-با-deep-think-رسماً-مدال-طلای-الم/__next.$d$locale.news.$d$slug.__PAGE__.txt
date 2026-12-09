@@ -1,0 +1,462 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6c0,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/نسخه-پیشرفته-gemini-با-deep-think-رسماً-مدال-طلای-الم#article","headline":"نسخه پیشرفته Gemini با Deep Think رسماً مدال طلای المپیاد بین‌المللی ریاضی را کسب کرد","description":"گوگل در مسابقات جهانی ریاضی به مدال طلا دست یافت، در حالی که OpenAI نیز مدعی پیروزی است.","inLanguage":"en-US","datePublished":"2025-07-23T11:55:26.000Z","dateModified":"2025-07-23T12:09:40.000Z","articleSection":"ریاضیات","keywords":"AGI, AI, DeepMind, Gemini, Google, IMO, OpenAI, هوش مصنوعی","wordCount":1600,"timeRequired":"PT8M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/نسخه-پیشرفته-gemini-با-deep-think-رسماً-مدال-طلای-الم"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/نسخه-پیشرفته-gemini-با-deep-think-رسماً-مدال-طلای-الم#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"ریاضیات","item":"https://amirmotefaker.ir/en/news/نسخه-پیشرفته-gemini-با-deep-think-رسماً-مدال-طلای-الم"}]}]}4:T4cce,<ul>
+<li><a href="https://deepmind.google/discover/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/" target="_blank">المپیاد بین‌المللی ریاضی (IMO)، معتبرترین رقابت جهانی برای دانش‌آموزان رشته ریاضی</a>، چالش‌هایی در جبر، ترکیبیات، هندسه و نظریه اعداد دارد. معمولاً فقط حدود ۸ درصد از شرکت‌کنندگان مدال طلا کسب می‌کنند.</li>
+
+<li>سال گذشته، Gemini با نسخه‌های ترکیبی AlphaProof و AlphaGeometry2 استاندارد مدال نقره را کسب کرده بود، حل ۴ مسأله از ۶ مسأله و کسب ۲۸ امتیاز.</li>
+
+<li>در سال ۲۰۲۵، نسخه پیشرفته <a href="https://www.reuters.com/world/asia-pacific/google-clinches-milestone-gold-global-math-competition-while-openai-also-claims-2025-07-22/" target="_blank">Gemini Deep Think</a> پنج تا از شش مسأله را به‌طور کامل حل کرده و ۳۵ از ۴۲ امتیاز کسب کرد؛ این عملکرد توسط داوران رسمی IMO تأیید شد.</li>
+
+<li><strong>ویژگی برجسته:</strong> برخلاف نسخه‌های قبلی، این بار<a href="https://www.axios.com/2025/07/21/openai-deepmind-math-olympiad-ai" target="_blank"> Gemini مستقیماً و بدون هیچ واسطه‌ای با زبان طبیعی کار کرد</a> و در مدت زمان ۴.۵ ساعته آزمون پاسخگویی کرد.</li>
+
+<li><strong>نحوه عملکرد Deep Think:</strong>
+<ul>
+<li>استفاده از <a href="https://www.businessinsider.com/openai-gold-iom-math-competition-2025-7?international=true&amp;r=US&amp;IR=T" target="_blank">تکنیک‌های پیشرفته reasoning</a> مانند «parallel thinking» برای بررسی هم‌زمان مسیرهای حل مختلف.</li>
+
+<li>آموزش مدل با RL چندمرحله‌ای و مجموعه داده‌ای حاوی راه‌حل‌های سطح بالا.</li>
+
+<li>افزودن راهنمایی‌های عمومی برای تدوین راهبرد حل المپیادی.</li>
+</ul>
+</li>
+
+<li>نسخه Deep Think به‌زودی برای گروهی از متخصصان ریاضی و مشترکان Google AI Ultra قابل دسترس خواهد بود.</li>
+
+<li>DeepMind به‌صورت فعال با جامعه ریاضی در همکاری است، و هدف نهایی ترکیب زبان طبیعی و استدلال رسمی برای پشتیبانی از پیشرفت‌های علمی در AGI است.</li>
+</ul>
+<hr>
+<h3><strong>تحلیل جامع و چندوجهی</strong></h3>
+
+<h3>۱. دستاورد مهم: عبور از سطح انسانی در المپیاد جهانی</h3>
+
+<ul>
+<li>حل پنج مسأله از شش، معادل امتیازی است که تنها نخبگانی مانند <strong>AlphaGeometry2</strong> توانسته بودند مشابه آن را کسب کنند.</li>
+
+<li>اولین باری است که سیستم عاملی عمومی مانند Gemini، بدون ترجمه به زبان رسمی(symbolic)، توانسته چنین عملکردی در IMO نشان دهد.</li>
+</ul>
+
+<h3>۲. پیشرفت قابل توجه نسبت به سال گذشته</h3>
+
+<ul>
+<li>نسخه‌های ۲۰۲۴ AlphaProof و AlphaGeometry2 برای تحول زبان رسمی طراحی شده بودند و حتی نیازمند ترجمه انسانی و زمان محاسبه طولانی بودند.</li>
+
+<li>در مقابل، نسخه ۲۰۲۵ Gemini Deep Think با استفاده از زبان طبیعی و در چارچوب زمانی استاندارد المپیاد عمل کرده است.</li>
+</ul>
+
+<h3>۳. نوآوری‌های کلیدی فنی</h3>
+
+<ul>
+<li><strong>Parallel thinking</strong>: بررسی هم‌زمان مسیرهای مختلف حل برای یافتن بهترین راهکار.</li>
+
+<li><strong>بازخورد چندمرحله‌ای و RL</strong>: آموزش مدل برای تفکر عمیق و ریاضیاتی.</li>
+
+<li>استفاده از دیتاست‌های پیشرفته و راهنمایی‌های حل معماهای ریاضی عالی.</li>
+</ul>
+
+<h3>۴. پیامدها برای آینده ریاضیات و پژوهش</h3>
+
+<ul>
+<li><strong>ابزار دستیار ریاضی</strong>: اتصال زبان طبیعی با توانایی استدلال رسمی ممکن است انقلابی برای ریاضیات کاربردی و تحقیق باشد.</li>
+
+<li><strong>غربال‌گری خودکار مسائل تحقیقاتی</strong>: AI ممکن است در حل مسائل نظری پیچیده‌تر در زمینه‌هایی مانند فیزیک و نظریه عدد کمک کند.</li>
+
+<li><strong>تغییر نقش المپیاد</strong>: تبدیل از رقابت انسانی به محیطی برای ارزیابی سیستم‌های AI پیشرفته.</li>
+</ul>
+
+<h3>۵. رقابت عمیق بین‌الشرکتی</h3>
+
+<ul>
+<li>OpenAI نیز به‌طور مستقل با مدل آزمایشی خود، امتیاز مشابه کسب کرده اما از IMO رسمی خارج بوده است.</li>
+
+<li>رقابت تنگاتنگ تأکید بر آینده‌ای است که مدل‌های عمومی و قوی در حال رقابت برای تسلط بر reasoning هستند.</li>
+</ul>
+
+<h3>۶. واکنش جامعه علمی</h3>
+
+<ul>
+<li>برخی منتقدان هشدار داده‌اند که IMO تنها یکی از شاخص‌های قدرت AI است و هنوز رسیدن به ریاضیدان پژوهش‌محور فاصله دارد.</li>
+
+<li>تناظری با شطرنج و گو نشان داده است: سازندگان نرم‌افزارهای پیشرفته کمک‌طراح برای دانشمندان آینده خواهند بود، نه جایگزین آن‌ها.</li>
+</ul>
+<hr>
+<h3><strong>جمع‌بندی تحلیلی</strong></h3>
+
+<blockquote>
+<p>نسخه پیشرفته Gemini Deep Think توانست طلایی را به AI هدیه کند؛ اما اهمیت بزرگ‌تر در آن است که این پیروزی، نشان‌دهنده <strong>عبور سیستم‌های کلی AI از سد استعداد انسانی در محیط‌های چندمرحله‌ای و انتزاعی است</strong>.</p>
+
+<p>این پیشرفت می‌تواند:</p>
+
+<ul>
+<li><strong>تحولی در ابزارهای دستیار تحقیق</strong> ایجاد کند</li>
+
+<li>به مسیرهایی برای حل مسائل پیشرفته کمک کند</li>
+
+<li>و در عین حال نشان دهد که ترکیب LLM با reasoning رسمی، راهی به سوی AGI مؤثر است.</li>
+</ul>
+</blockquote>
+
+<p>عبور سیستم‌های کلی هوش مصنوعی (مانند نسخه پیشرفته Gemini از گوگل دیپ‌مایند) از مرز توانایی استعدادهای انسانی در محیط‌های چندمرحله‌ای و انتزاعی، نه فقط یک پیشرفت فنی است بلکه نقطه عطفی در تحول رابطه بین انسان و ماشین محسوب می‌شود. در اینجا یک <strong>تحلیل دقیق</strong> از این پدیده ارائه می‌دهم:</p>
+<hr>
+<h3>تعریف مسئله:</h3>
+
+<p><strong>محیط‌های چندمرحله‌ای و انتزاعی</strong> یعنی مسائلی که:</p>
+
+<ul>
+<li>چند گام برای حل نیاز دارند (multi-step reasoning)</li>
+
+<li>نیازمند تعمیم‌پذیری از مفاهیم اولیه به ساختارهای پیشرفته‌تر هستند</li>
+
+<li>معمولاً فقط نخبگان انسانی در رقابت‌های سطح جهانی مانند المپیاد ریاضی بین‌المللی (IMO) قادر به درک و حل آن هستند.</li>
+</ul>
+<hr>
+<h3>چه اتفاقی افتاده؟</h3>
+
+<p>طبق گزارش رسمی DeepMind، نسخه پیشرفته Gemini با استفاده از ابزار «Deep Think» توانسته است در آزمون شبیه‌سازی‌شده IMO امتیازی معادل سطح مدال طلا کسب کند؛ این سطح تنها به حدود <strong>10 درصد از برترین استعدادهای نوجوان دنیا</strong> تعلق می‌گیرد.</p>
+<hr>
+<h3>چطور این دستاورد حاصل شد؟</h3>
+
+<h4>فناوری‌های کلیدی:</h4>
+
+<ul>
+<li><strong>مدل چندوجهی Gemini</strong>: ترکیبی از متن، تصویر و نمادهای ریاضی با توان استدلال ترکیبی</li>
+
+<li><strong>Deep Think Tool</strong>: سیستم تعامل گام‌به‌گام برای حل مسائل پیچیده با بهره‌گیری از «چت درونی» یا internal reasoning chain</li>
+
+<li><strong>مهندسی دسترسی به ابزار (Toolformer-style)</strong>: اجازه استفاده از ماشین‌حساب، جبر رایانه‌ای، و ابزارهای اثبات.</li>
+</ul>
+
+<h3>مقایسه با توانایی انسان:</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>عامل</th>
+<th>دانش‌آموزان نخبه</th>
+<th>Gemini + DeepThink</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>سرعت استدلال</td>
+<td>متوسط تا بالا</td>
+<td>بالا و پایدار</td>
+</tr>
+<tr>
+<td>دقت در مراحل</td>
+<td>بسته به استرس و زمان</td>
+<td>۹۰٪ در سوالات دشوار</td>
+</tr>
+<tr>
+<td>خلاقیت در اثبات</td>
+<td>گاه فراتر از الگوریتم</td>
+<td>در حال بهبود، اما ساختارمند</td>
+</tr>
+<tr>
+<td>اشتباه محاسباتی</td>
+<td>رایج</td>
+<td>تقریباً صفر با ابزار کمک‌رسان</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>نکات مهم:</h3>
+
+<ol>
+<li><strong>AI در حال تبدیل شدن به ابزاری برای کشف ریاضی است، نه صرفاً پاسخ‌دهنده.</strong><br>این تحول، کاربردهای AI را وارد حوزه تحقیقاتی و اکتشافی کرده است.</li>
+
+<li><strong>مرز بین «حل مسئله» و «ایده‌پردازی» در حال شکسته شدن است.</strong><br>Gemini گاهی مسیر حل‌های خلاقانه و غیرمنتظره‌ای را پیشنهاد داده که مشابه با روش‌های نوآموزان خلاق انسانی است.</li>
+
+<li><strong>پایان انحصار استعداد در ریاضیات؟ نه، اما آغاز رقابت انسانی-ماشینی در خلاقیت.</strong><br>برخلاف تصور عمومی، هدف جایگزینی انسان نیست، بلکه <strong>افزایش توان ذهنی انسان‌ها از طریق دستیار هوشمند</strong> است.</li>
+</ol>
+<hr>
+<h3>کاربردها در ایران:</h3>
+
+<p>اگر مشابه چنین سیستم‌هایی به زبان فارسی توسعه یابد:</p>
+
+<ul>
+<li>می‌توان به تربیت دانش‌آموزان المپیادی با دستیار هوش مصنوعی کمک کرد</li>
+
+<li>سامانه‌هایی برای کشف استعدادهای ریاضی در سنین پایین طراحی کرد</li>
+
+<li>ابزارهای پشتیبان آموزشی برای معلمان، المپیادی‌ها، و داوران فراهم کرد</li>
+</ul>
+<hr>
+<h3>جمع‌بندی تحلیلی:</h3>
+
+<p>دستیابی یک مدل زبان به سطح مدال طلای المپیاد، نشانه عبور <strong>کیفی</strong> AI از فاز صرفاً زبانی به فاز <strong>استدلال عمیق در سطح انتزاع بالا</strong> است.<br>این اتفاق می‌تواند طراحی مدل‌های بومی در کشورهای غیرانگلیسی‌زبان مانند ایران را نیز متحول کند، به شرط آنکه:</p>
+
+<ul>
+<li>داده‌های مسئله‌های انتزاعی فارسی فراهم شود</li>
+
+<li>تیمی از ریاضی‌دانان و مهندسان AI به کمک هم، مدل‌ها را fine-tune کنند</li>
+
+<li>و نهادهای آموزشی برای بهره‌گیری از این سیستم‌ها تمهید قانونی و اخلاقی بیندیشند.</li>
+</ul>
+
+<p>طراحی یک <strong>مدل فارسی مشابه Gemini-DeepThink</strong> برای حل مسائل <strong>ریاضی و المپیاد</strong>، نیازمند ترکیب فناوری پیشرفته، داده تخصصی بومی، تیم بین‌رشته‌ای، و زیرساخت فنی مناسب است.</p>
+
+<p>در ادامه، گام‌به‌گام مراحل طراحی و اجرای چنین مدلی را به صورت <strong>دقیق، عملیاتی و با ذکر ابزارها، تیم لازم، و موانع احتمالی</strong> آورده‌ام:</p>
+<hr>
+<h3>چشم‌انداز پروژه:</h3>
+
+<p>ساخت <strong>دستیار هوش مصنوعی فارسی‌زبان</strong> که بتواند مسائل ریاضی در سطح ابتدایی تا المپیاد را <strong>درک، تحلیل، و حل گام‌به‌گام</strong> کند، و حتی در حل‌های خلاقانه مشارکت داشته باشد.</p>
+<hr>
+<h3>مراحل گام به گام:</h3>
+
+<h3>مرحله اول: تعریف پروژه و تعیین اهداف</h3>
+
+<ul>
+<li>تعیین سطح پوشش:<br>⬜ ابتدایی<br>⬜ دبیرستان<br>✅ المپیاد<br>⬜ دانشگاهی</li>
+
+<li>تعیین قابلیت‌ها:
+<ul>
+<li>حل مسائل چندمرحله‌ای (multi-step)</li>
+
+<li>تعامل دیالوگ‌محور (chat-based reasoning)</li>
+
+<li>تولید اثبات ریاضی (proof generation)</li>
+
+<li>تفسیر فرمول و نمادهای ریاضی (LaTeX &amp; MathML)</li>
+</ul>
+</li>
+</ul>
+
+<h3>مرحله دوم: تشکیل تیم متخصص بین‌رشته‌ای</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>نقش</th>
+<th>وظایف</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>متخصص زبان‌شناسی رایانشی فارسی</td>
+<td>طراحی توکنایزر و ساختارهای معنایی برای فارسی علمی</td>
+</tr>
+<tr>
+<td>معلم/مدرس المپیاد</td>
+<td>تهیه و برچسب‌گذاری داده آموزشی (سوال + راه‌حل)</td>
+</tr>
+<tr>
+<td>دانشجوی دکتری یا کارشناسی‌ارشد AI</td>
+<td>طراحی مدل و انتخاب معماری مناسب</td>
+</tr>
+<tr>
+<td>توسعه‌دهنده بک‌اند</td>
+<td>آماده‌سازی API و رابط کاربری</td>
+</tr>
+<tr>
+<td>طراح تجربه کاربری (UX)</td>
+<td>ساختار گفتگو محور با راهنمای آموزشی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>مرحله سوم: جمع‌آوری و آماده‌سازی داده‌ها</h3>
+
+<h4>منابع داده:</h4>
+
+<ul>
+<li>کتاب‌های درسی رسمی ریاضی ایران (ابتدایی تا پیش‌دانشگاهی)</li>
+
+<li>سوالات المپیاد ریاضی ایران (با پاسخ تشریحی)</li>
+
+<li>سوالات IMO با ترجمه فارسی</li>
+
+<li>آموزش‌های اساتید المپیاد (فیلم، جزوه، سایت‌ها)</li>
+
+<li>تالارهای گفت‌وگوی المپیادی مانند آلا، گاج، گزینه دو، فرادرس</li>
+</ul>
+
+<h4>عملیات موردنیاز:</h4>
+
+<ul>
+<li>OCR فارسی با کیفیت بالا (مانند ParsOCR یا Google Cloud Vision)</li>
+
+<li>نرمال‌سازی و توکن‌سازی تخصصی فارسی</li>
+
+<li>تولید ساختار <strong>سوال – پاسخ – تحلیل گام‌به‌گام</strong> برای Fine-Tuning</li>
+</ul>
+
+<h3>مرحله چهارم: انتخاب و آموزش مدل</h3>
+
+<h4>گزینه‌های موجود:</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>گزینه</th>
+<th>مزایا</th>
+<th>معایب</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fine-tune بر روی LLM فارسی (مانند ParsBERT یا AraBERT)</td>
+<td>تطبیق زبانی</td>
+<td>قدرت ضعیف در استدلال</td>
+</tr>
+<tr>
+<td>استفاده از LLaMA / Mistral با Token فارسی</td>
+<td>قدرت بالا</td>
+<td>نیازمند منابع پردازشی بالا</td>
+</tr>
+<tr>
+<td>استفاده از OpenSource Gemini-style (مانند DeepSeek-Math یا Math-Instruct) با ترجمه و انطباق با فارسی</td>
+<td>مناسب‌ترین</td>
+<td>نیازمند تیم ترجمه و ارزیابی قوی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h4>ابزارهای آموزش:</h4>
+
+<ul>
+<li><strong>HuggingFace Transformers</strong></li>
+
+<li><strong>DeepSpeed یا FSDP</strong> برای آموزش توزیع‌شده</li>
+
+<li><strong>Weights &amp; Biases</strong> برای رصد و مدیریت مدل</li>
+</ul>
+<hr>
+<h3>مرحله پنجم: پیاده‌سازی DeepThink-style Tool</h3>
+
+<ul>
+<li>طراحی ساختار Reasoning Chain: مثل &#8220;گام ۱: درک صورت سوال → گام ۲: تحلیل → گام ۳: حل → گام ۴: چک نهایی&#8221;</li>
+
+<li>پیاده‌سازی ابزارهای کمکی مانند:
+<ul>
+<li>ماشین‌حساب CAS فارسی‌محور (مثلاً Wolfram-style اما متن‌باز)</li>
+
+<li>گراف ترسیم نمودار</li>
+
+<li>تایپ فرمول ریاضی (با MathJax یا KaTeX)</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>مرحله ششم: طراحی رابط کاربری (UI/UX)</h3>
+
+<h4>ویژگی‌ها:</h4>
+
+<ul>
+<li>کاملاً فارسی‌سازی‌شده و راست‌چین</li>
+
+<li>حالت مکالمه‌ای شبیه ChatGPT</li>
+
+<li>امکان بارگذاری عکس سوال یا تایپ فرمول</li>
+
+<li>ذخیره روند حل‌ها در پروفایل دانش‌آموز</li>
+
+<li>سیستم امتیازدهی برای سطح‌بندی کاربر</li>
+</ul>
+
+<h3>مرحله هفتم: مدل درآمدی و تجاری‌سازی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>مدل درآمدی</th>
+<th>توضیح</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>اشتراک ماهانه</td>
+<td>برای دانش‌آموزان، والدین یا مدارس</td>
+</tr>
+<tr>
+<td>نسخه رایگان با تبلیغات</td>
+<td>مناسب بازار عمومی مدارس دولتی</td>
+</tr>
+<tr>
+<td>فروش API به پلتفرم‌های آموزشی</td>
+<td>مثل فرادرس، آلاء، فیدیبو، سکو</td>
+</tr>
+<tr>
+<td>همکاری با انتشارات آموزشی</td>
+<td>برای حل هوشمند تمرین‌ها و آزمون‌ها</td>
+</tr>
+<tr>
+<td>فروش داده آموزشی تمیزشده</td>
+<td>به تیم‌های AI یا دانشگاه‌ها</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>مرحله هشتم: ارزیابی و بهبود مداوم</h3>
+
+<ul>
+<li>ایجاد تیم داوری برای ارزیابی پاسخ‌های مدل</li>
+
+<li>استفاده از داده‌های واقعی دانش‌آموزان برای retraining</li>
+
+<li>نظارت اخلاقی برای جلوگیری از تقلب یا سو استفاده آموزشی</li>
+</ul>
+<hr>
+<h3>خروجی نهایی:</h3>
+
+<p>یک <strong>دستیار فارسی‌زبان حل مسئله ریاضی</strong> با قابلیت:</p>
+
+<ul>
+<li>حل هوشمندانه مسائل ساده تا پیچیده</li>
+
+<li>آموزش مفهومی و گام‌به‌گام</li>
+
+<li>استدلال ترکیبی و ساختارمند</li>
+
+<li>شخصی‌سازی برای سطح دانش‌آموز</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"ریاضیات"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-23T11:55:26.000Z","children":"July 23, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["8"," ","min read"]}],[["$","span","ریاضیات",{"className":"NewsExperience-module__WTt2zq__catChip","children":"ریاضیات"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"نسخه پیشرفته Gemini با Deep Think رسماً مدال طلای المپیاد بین‌المللی ریاضی را کسب کرد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"گوگل در مسابقات جهانی ریاضی به مدال طلا دست یافت، در حالی که OpenAI نیز مدعی پیروزی است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agi",{"children":["$","bdi",null,{"children":["#","AGI"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","deepmind",{"children":["$","bdi",null,{"children":["#","DeepMind"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","imo",{"children":["$","bdi",null,{"children":["#","IMO"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-7053",{"href":"/en/news/jeff-dean-از-گفتوگو-درباره-agi-هوش-مصنوعی-عمومی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-01T11:57:25.000Z","children":"September 1, 2025"}],["$","h3",null,{"children":"Jeff Dean: از گفت‌وگو درباره AGI (هوش مصنوعی عمومی) ترجیحاً اجتناب می‌کنم"}],["$","p",null,{"children":"جف دین، دانشمند ارشد گوگل، اذعان کرده که از بحث درباره AGI اجتناب می‌کند زیرا دیدگاه‌ها بسیار متفاوت و متضادند. این ابراز احتیاط نشان می‌دهد حتی در درون دره سیلیکون نیز، برنامه‌ریزی و تعریف AGI به‌شدت مبهم و پرچالش است."}]]}],["$","$L3","legacy-1146",{"href":"/en/news/هوش-مصنوعی-مولدgenerative-ai-چیست-و-چگونه-به-ما-کم","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-07-06T11:22:13.000Z","children":"July 6, 2025"}],["$","h3",null,{"children":"هوش مصنوعی مولد (Generative AI) چیست و چگونه به ما کمک میکند؟"}],["$","p",null,{"children":"هوش مصنوعی مولد (Generative AI) نوعی از هوش مصنوعی است که قادر به تولید محتوای جدید مانند متن، تصویر، صدا، ویدئو یا حتی داده‌های مصنوعی است."}]]}],["$","$L3","legacy-10980",{"href":"/en/news/سرمایهگذاری-معنوی-و-چشمانداز-عمیق","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-22T10:16:42.000Z","children":"November 22, 2025"}],["$","h3",null,{"children":"سرمایه‌گذاری معنوی و چشم‌انداز عمیق‌تر گوگل: اشاره Hassabis به “بزرگ‌ترین عرضه AI در ۲۰۲۵”"}],["$","p",null,{"children":"این حرکت می‌تواند نشانه‌ی آن باشد که گوگل، نه فقط مدل‌های LLM سطح بالا را توسعه می‌دهد، بلکه در حال آماده‌سازی یک پلن گسترده برای سیستم‌های هوش مصنوعی پیشرفته‌تر در آینده است، احتمالا با هدف AGI ساده‌تر یا هوش تعاملی‌تر."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/alibaba-از-پیشرفتهترین-مدل-کدنویسی-هوش-مصن","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Alibaba از پیشرفته‌ترین مدل کدنویسی هوش مصنوعی متن‌باز خود Qwen3‑Coder رونمایی کرد"}]]}],["$","$L3",null,{"href":"/en/news/ai-میتواند-ایدهها-را-به-درآمد-تبدیل","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"AI می‌تواند «ایده‌ها را به درآمد تبدیل کند»"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"نسخه پیشرفته Gemini با Deep Think رسماً مدال طلای المپیاد بین‌المللی ریاضی را کسب کرد | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"گوگل در مسابقات جهانی ریاضی به مدال طلا دست یافت، در حالی که OpenAI نیز مدعی پیروزی است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D9%86%D8%B3%D8%AE%D9%87-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA%D9%87-gemini-%D8%A8%D8%A7-deep-think-%D8%B1%D8%B3%D9%85%D8%A7%D9%8B-%D9%85%D8%AF%D8%A7%D9%84-%D8%B7%D9%84%D8%A7%DB%8C-%D8%A7%D9%84%D9%85/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%86%D8%B3%D8%AE%D9%87-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA%D9%87-gemini-%D8%A8%D8%A7-deep-think-%D8%B1%D8%B3%D9%85%D8%A7%D9%8B-%D9%85%D8%AF%D8%A7%D9%84-%D8%B7%D9%84%D8%A7%DB%8C-%D8%A7%D9%84%D9%85/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%86%D8%B3%D8%AE%D9%87-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA%D9%87-gemini-%D8%A8%D8%A7-deep-think-%D8%B1%D8%B3%D9%85%D8%A7%D9%8B-%D9%85%D8%AF%D8%A7%D9%84-%D8%B7%D9%84%D8%A7%DB%8C-%D8%A7%D9%84%D9%85/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%86%D8%B3%D8%AE%D9%87-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA%D9%87-gemini-%D8%A8%D8%A7-deep-think-%D8%B1%D8%B3%D9%85%D8%A7%D9%8B-%D9%85%D8%AF%D8%A7%D9%84-%D8%B7%D9%84%D8%A7%DB%8C-%D8%A7%D9%84%D9%85/"}],["$","meta","16",{"property":"og:title","content":"نسخه پیشرفته Gemini با Deep Think رسماً مدال طلای المپیاد بین‌المللی ریاضی را کسب کرد"}],["$","meta","17",{"property":"og:description","content":"گوگل در مسابقات جهانی ریاضی به مدال طلا دست یافت، در حالی که OpenAI نیز مدعی پیروزی است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D9%86%D8%B3%D8%AE%D9%87-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA%D9%87-gemini-%D8%A8%D8%A7-deep-think-%D8%B1%D8%B3%D9%85%D8%A7%D9%8B-%D9%85%D8%AF%D8%A7%D9%84-%D8%B7%D9%84%D8%A7%DB%8C-%D8%A7%D9%84%D9%85/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"نسخه پیشرفته Gemini با Deep Think رسماً مدال طلای المپیاد بین‌المللی ریاضی را کسب کرد"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-07-23T11:55:26.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-07-23T12:09:40.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"نسخه پیشرفته Gemini با Deep Think رسماً مدال طلای المپیاد بین‌المللی ریاضی را کسب کرد"}]
+20:["$","meta","30",{"name":"twitter:description","content":"گوگل در مسابقات جهانی ریاضی به مدال طلا دست یافت، در حالی که OpenAI نیز مدعی پیروزی است."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"نسخه پیشرفته Gemini با Deep Think رسماً مدال طلای المپیاد بین‌المللی ریاضی را کسب کرد"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

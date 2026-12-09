@@ -1,0 +1,117 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T720,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/افزایش-نگرانی-متخصصان-امنیت-از-تهدیدا#article","headline":"افزایش نگرانی متخصصان امنیت از تهدیدات AI در سال ۲۰۲۶","description":"گزارش جدید از ISACA نشان می‌دهد که ۵۱٪ از متخصصان امنیت سایبری در اروپا بر این باورند که تهدیدات مبتنی بر هوش مصنوعی و دیپ‌فیک‌ها مهم‌ترین چالش امنیتی سال آینده خواهند بود.","inLanguage":"en-US","datePublished":"2025-10-22T09:01:56.000Z","dateModified":"2025-10-22T09:06:14.000Z","articleSection":"امنیت و هک","keywords":"AI, AI Security Framework, CFO, Cybersecurity, ISACA, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/افزایش-نگرانی-متخصصان-امنیت-از-تهدیدا"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/افزایش-نگرانی-متخصصان-امنیت-از-تهدیدا#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"امنیت و هک","item":"https://amirmotefaker.ir/en/news/افزایش-نگرانی-متخصصان-امنیت-از-تهدیدا"}]}]}4:T2644,<p>گزارش جدید از ISACA نشان می‌دهد که <a href="https://www.helpnetsecurity.com/2025/10/22/2026-ai-driven-cyber-threats-report/" target="_blank"><strong>۵۱٪</strong> از متخصصان امنیت سایبری</a> در اروپا بر این باورند که تهدیدات مبتنی بر هوش مصنوعی و دیپ‌فیک‌ها مهم‌ترین چالش امنیتی سال آینده خواهند بود.<br><strong>تحلیل:</strong> این داده نشان می‌دهد که همراه با گستردگی کاربرد AI، سطح ریسک نیز افزایش یافته است. بسیاری از سازمان‌ها هنوز زیرساخت‌های لازم برای مدیریت ریسک‌های AI را ندارند. شرکت‌ها باید اکنون نه فقط درباره بهره‌گیری از AI فکر کنند، بلکه درباره حفاظت در برابر سوءاستفاده از آن نیز. موضوعی که اگر نادیده گرفته شود، می‌تواند خسارت‌های جبران ناپذیری ایجاد کند.</p>
+
+<p>طبق گزارش جدید منتشرشده از سوی <strong>ISACA</strong>، بیش از <strong>۵۱٪ از متخصصان امنیت سایبری در اروپا</strong> پیش‌بینی کرده‌اند که در سال ۲۰۲۶، <strong>تهدیدات مبتنی بر هوش مصنوعی، حملات دیپ‌فیک، و جعل داده‌های دیجیتال</strong> به بزرگ‌ترین چالش امنیتی تبدیل خواهند شد. این گزارش که توسط <strong>Help Net Security</strong> منتشر شده، هشدار می‌دهد بسیاری از سازمان‌ها هنوز <strong>چارچوب مشخصی برای مدیریت ریسک‌های AI</strong> ندارند و درک عمومی از تهدیدات جدید هوش مصنوعی، به‌ویژه در حوزه‌های تشخیص تصویر، گفتار و تولید محتوا، هنوز بسیار سطحی است.</p>
+<hr>
+<h3>تحلیل</h3>
+
+<h4>۱. تغییر ماهیت تهدیدات سایبری</h4>
+
+<p>با گسترش کاربردهای هوش مصنوعی در همه صنایع، تهدیدات سایبری از حالت سنتی (بدافزار، فیشینگ و نفوذ مستقیم) به تهدیدات <strong>هوشمند، تطبیق‌پذیر و شخصی‌سازی‌شده</strong> تغییر کرده‌اند.<br>دیپ‌فیک‌ها اکنون می‌توانند صدای مدیرعامل را تقلید کنند، تصویر او را بازسازی کنند و حتی پیام‌های تصویری جعلی بسازند که کارکنان را فریب دهد. در نتیجه، مرز بین واقعیت و جعل دیجیتال به‌سرعت در حال محو شدن است.</p>
+
+<h4>۲. خطر حملات «هوش مصنوعی علیه هوش مصنوعی»</h4>
+
+<p>یکی از مهم‌ترین روندها در سال ۲۰۲۶، نبرد <strong>AI در برابر AI</strong> خواهد بود:</p>
+
+<ul>
+<li>حملات با استفاده از مدل‌های یادگیری عمیق برای کشف نقاط ضعف سیستم‌ها.</li>
+
+<li>و در مقابل، سامانه‌های دفاعی هوش مصنوعی برای شناسایی و مقابله با همین حملات.<br>این چرخه رقابتی باعث می‌شود <strong>سرعت حملات بسیار بالاتر از ظرفیت انسانی برای واکنش</strong> باشد، و تنها سازمان‌هایی که به خودکارسازی امنیت فکر کرده‌اند، قادر به مقاومت خواهند بود.</li>
+</ul>
+
+<h4>۳. ضعف آمادگی سازمان‌ها</h4>
+
+<p>نتایج ISACA نشان می‌دهد که تنها بخش کوچکی از شرکت‌ها در اروپا <strong>چارچوب امنیتی مخصوص هوش مصنوعی</strong> طراحی کرده‌اند.<br>بیشتر سازمان‌ها هنوز از استانداردهای سنتی امنیت سایبری استفاده می‌کنند، در حالی که تهدیدات AI نیاز به سیاست‌های نوینی دارند مانند:</p>
+
+<ul>
+<li>مدیریت داده‌های آموزشی برای جلوگیری از دستکاری مدل‌ها؛</li>
+
+<li>نظارت بر خروجی مدل‌های تولیدی جهت تشخیص سوءاستفاده؛</li>
+
+<li>ارزیابی امنیتی برای مدل‌های شخص ثالثی که در کسب‌وکار استفاده می‌شوند.</li>
+</ul>
+
+<h4>۴. تأثیر اقتصادی و اعتباری</h4>
+
+<p>تهدیدات مبتنی بر AI صرفاً مشکل فنی نیستند، بلکه می‌توانند به سرعت منجر به <strong>خسارت مالی و اعتباری عظیم</strong> شوند.<br>نمونه‌های اخیر از دیپ‌فیک‌های مالی (مثلاً جعل تماس تصویری CFO برای انتقال پول) نشان می‌دهد که تنها یک حمله موفق می‌تواند میلیون‌ها دلار خسارت وارد کند.<br>در دنیایی که ویدئو و صدا قابل جعل‌اند، اعتماد — که اساس تعاملات دیجیتال است — شکننده‌تر از همیشه شده است.</p>
+
+<h4>۵. مسیر پیشنهادی برای ۲۰۲۶</h4>
+
+<p>برای مقابله با این روند، سازمان‌ها باید:</p>
+
+<ol>
+<li><strong>چارچوب امنیت AI</strong> (AI Security Framework) تدوین کنند.</li>
+
+<li>آموزش‌های امنیتی کارکنان را از «تشخیص ایمیل فیشینگ» به «تشخیص محتوای دیپ‌فیک» گسترش دهند.</li>
+
+<li>از <strong>مدل‌های دفاعی مبتنی بر یادگیری ماشین</strong> برای شناسایی جعل و دستکاری استفاده کنند.</li>
+
+<li>سیاست‌های حریم خصوصی و حفاظت از داده را با در نظر گرفتن تهدیدات تولیدی AI بازنویسی کنند.</li>
+
+<li>همکاری میان بخش امنیت، فناوری و مدیریت را برای واکنش سریع‌تر به تهدیدات یکپارچه کنند.</li>
+</ol>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<p>گزارش ISACA در واقع زنگ خطری برای دنیای دیجیتال ۲۰۲۶ است. اگر تا دیروز امنیت سایبری به معنای دفاع در برابر هکرها بود، امروز باید از <strong>دستکاری واقعیت دیجیتال توسط هوش مصنوعی</strong> محافظت کنیم.<br>سازمان‌هایی که از هم‌اکنون به فکر طراحی چارچوب امنیتی برای هوش مصنوعی نباشند، ممکن است در آینده نه‌چندان دور قربانی بزرگ‌ترین موج تهدیدات تاریخ فضای سایبری شوند — موجی که از درون هوش مصنوعی برمی‌خیزد.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"امنیت و هک"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-22T09:01:56.000Z","children":"October 22, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["4"," ","min read"]}],[["$","span","امنیت-و-هک",{"className":"NewsExperience-module__WTt2zq__catChip","children":"امنیت و هک"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"افزایش نگرانی متخصصان امنیت از تهدیدات AI در سال ۲۰۲۶"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"گزارش جدید از ISACA نشان می‌دهد که ۵۱٪ از متخصصان امنیت سایبری در اروپا بر این باورند که تهدیدات مبتنی بر هوش مصنوعی و دیپ‌فیک‌ها مهم‌ترین چالش امنیتی سال آینده خواهند بود."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-security-framework",{"children":["$","bdi",null,{"children":["#","AI Security Framework"]}]}],["$","span","cfo",{"children":["$","bdi",null,{"children":["#","CFO"]}]}],["$","span","cybersecurity",{"children":["$","bdi",null,{"children":["#","Cybersecurity"]}]}],["$","span","isaca",{"children":["$","bdi",null,{"children":["#","ISACA"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-12008",{"href":"/en/news/هوش-مصنوعی-ممکن-است-پاسخ-بهتری-برای-مقا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-16T12:01:01.000Z","children":"December 16, 2025"}],["$","h3",null,{"children":"هوش مصنوعی ممکن است پاسخ بهتری برای مقاومت در برابر فیشینگ باشد"}],["$","p",null,{"children":"امنیت سایبری را تقویت می‌کند، ممکن است ۳۰٪ حملات فیشینگ را کاهش دهد و رقابت ابزارهای امنیتی را افزایش دهد."}]]}],["$","$L3","legacy-11574",{"href":"/en/news/هوش-مصنوعی-در-۲۰۲۶-رشد-و-تقاضای-امنیتی-ج","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-07T08:31:37.000Z","children":"December 7, 2025"}],["$","h3",null,{"children":"هوش مصنوعی در ۲۰۲۶ رشد و تقاضای امنیتی جدید ایجاد می‌کند"}],["$","p",null,{"children":"شرکت‌های امنیتی را تقویت می‌کند، ممکن است بازار cybersecurity AI را ۴۰٪ رشد دهد و مقررات را سخت‌تر سازد."}]]}],["$","$L3","legacy-11413",{"href":"/en/news/آمازون-سه-عامل-ai-جدید-frontier-agents-را-معرفی-کرد،-ا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-03T10:30:39.000Z","children":"December 3, 2025"}],["$","h3",null,{"children":"آمازون سه عامل AI جدید (Frontier Agents) را معرفی کرد، از کدنویسی تا امنیت"}],["$","p",null,{"children":"عامل‌های AI را برای enterprise واقعی می‌کند، ممکن است بهره‌وری توسعه‌دهندگان را ۴۰٪ افزایش دهد و رقابت با GitHub Copilot را شدیدتر کند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/zalando-از-رباتهای-مبتنی-بر-هوش-مصنوعی-در-ان","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Zalando از ربات‌های مبتنی بر هوش مصنوعی در انبارهای خود رونمایی می‌کند"}]]}],["$","$L3",null,{"href":"/en/news/openai-مرورگر-جدید-atlas-مبتنی-بر-هوش-مصنوعی-را","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"OpenAI مرورگر جدید «Atlas» مبتنی بر هوش مصنوعی را رونمایی کرد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"افزایش نگرانی متخصصان امنیت از تهدیدات AI در سال ۲۰۲۶ | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"گزارش جدید از ISACA نشان می‌دهد که ۵۱٪ از متخصصان امنیت سایبری در اروپا بر این باورند که تهدیدات مبتنی بر هوش مصنوعی و دیپ‌فیک‌ها مهم‌ترین چالش امنیتی سال آینده خواهند بود."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%86%DA%AF%D8%B1%D8%A7%D9%86%DB%8C-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A7%D9%86-%D8%A7%D9%85%D9%86%DB%8C%D8%AA-%D8%A7%D8%B2-%D8%AA%D9%87%D8%AF%DB%8C%D8%AF%D8%A7/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%86%DA%AF%D8%B1%D8%A7%D9%86%DB%8C-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A7%D9%86-%D8%A7%D9%85%D9%86%DB%8C%D8%AA-%D8%A7%D8%B2-%D8%AA%D9%87%D8%AF%DB%8C%D8%AF%D8%A7/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%86%DA%AF%D8%B1%D8%A7%D9%86%DB%8C-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A7%D9%86-%D8%A7%D9%85%D9%86%DB%8C%D8%AA-%D8%A7%D8%B2-%D8%AA%D9%87%D8%AF%DB%8C%D8%AF%D8%A7/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%86%DA%AF%D8%B1%D8%A7%D9%86%DB%8C-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A7%D9%86-%D8%A7%D9%85%D9%86%DB%8C%D8%AA-%D8%A7%D8%B2-%D8%AA%D9%87%D8%AF%DB%8C%D8%AF%D8%A7/"}],["$","meta","16",{"property":"og:title","content":"افزایش نگرانی متخصصان امنیت از تهدیدات AI در سال ۲۰۲۶"}],["$","meta","17",{"property":"og:description","content":"گزارش جدید از ISACA نشان می‌دهد که ۵۱٪ از متخصصان امنیت سایبری در اروپا بر این باورند که تهدیدات مبتنی بر هوش مصنوعی و دیپ‌فیک‌ها مهم‌ترین چالش امنیتی سال آینده خواهند بود."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%86%DA%AF%D8%B1%D8%A7%D9%86%DB%8C-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A7%D9%86-%D8%A7%D9%85%D9%86%DB%8C%D8%AA-%D8%A7%D8%B2-%D8%AA%D9%87%D8%AF%DB%8C%D8%AF%D8%A7/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"افزایش نگرانی متخصصان امنیت از تهدیدات AI در سال ۲۰۲۶"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-10-22T09:01:56.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-10-22T09:06:14.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"افزایش نگرانی متخصصان امنیت از تهدیدات AI در سال ۲۰۲۶"}]
+20:["$","meta","30",{"name":"twitter:description","content":"گزارش جدید از ISACA نشان می‌دهد که ۵۱٪ از متخصصان امنیت سایبری در اروپا بر این باورند که تهدیدات مبتنی بر هوش مصنوعی و دیپ‌فیک‌ها مهم‌ترین چالش امنیتی سال آینده خواهند بود."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"افزایش نگرانی متخصصان امنیت از تهدیدات AI در سال ۲۰۲۶"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

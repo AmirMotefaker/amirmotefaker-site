@@ -1,0 +1,197 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T704,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/اتحادیه-اروپا-ai-act-را-با-قوانین-سختگیرا#article","headline":"اتحادیه اروپا AI Act را با قوانین سخت‌گیرانه‌تر برای مدل‌های frontier به‌روزرسانی کرد","description":"شرکت‌های آمریکایی (OpenAI، Google، Anthropic) باید ساختارهای اروپایی جداگانه بسازند؛ ممکن است توسعه مدل‌های بزرگ در اروپا متوقف شود.","inLanguage":"en-US","datePublished":"2025-11-19T09:04:24.000Z","dateModified":"2025-11-19T09:05:38.000Z","articleSection":"قانونگذاری","keywords":"AI, AI Act, Anthropic, EU AI Act, Google, OpenAI, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/اتحادیه-اروپا-ai-act-را-با-قوانین-سختگیرا"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/اتحادیه-اروپا-ai-act-را-با-قوانین-سختگیرا#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"قانونگذاری","item":"https://amirmotefaker.ir/en/news/اتحادیه-اروپا-ai-act-را-با-قوانین-سختگیرا"}]}]}4:T29e4,<p>کمیسیون اروپا در ۱۹ نوامبر نسخه نهایی AI Act را با الزامات جدید برای مدل‌های بالای ۱۰^۲۶ FLOP (مانند GPT-5 و Gemini 2) منتشر کرد: ارزیابی ریسک اجباری، گزارش‌دهی سالانه و امکان &#8220;kill switch&#8221; توسط دولت‌ها. جریمه تا ۷٪ گردش جهانی. <strong>تأثیر</strong>: شرکت‌های آمریکایی (OpenAI، Google، Anthropic) باید ساختارهای اروپایی جداگانه بسازند؛ ممکن است توسعه مدل‌های بزرگ در اروپا متوقف شود.</p>
+
+<p>سلام! دقیقاً امروز ۱۹ نوامبر ۲۰۲۵، کمیسیون اروپا نسخه نهایی و اجرایی <strong>EU AI Act 2025</strong> را منتشر کرد که سخت‌گیرانه‌ترین مقررات جهانی برای مدل‌های هوش مصنوعی بزرگ (General-Purpose AI Models با قدرت محاسباتی بالای ۱۰^۲۵ FLOP در آموزش و حالا ۱۰^۲۶ FLOP برای مدل‌های جدید) است. این به‌روزرسانی مستقیماً GPT-5, Gemini 2, Claude 4, Llama-4 و هر مدل frontier بعدی را هدف قرار داده و از ۱ فوریه ۲۰۲۶ لازم‌الاجرا می‌شود.</p>
+
+<h4>۱. تغییرات کلیدی نسبت به نسخه ۲۰۲۴ (جدول مقایسه)</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>موضوع</th>
+<th>نسخه ۲۰۲۴ (قدیمی)</th>
+<th>نسخه ۲۰۲۵ (جدید – امروز منتشر شد)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>آستانه مدل‌های Systemic</td>
+<td>۱۰^۲۵ FLOP</td>
+<td>۱۰^۲۶ FLOP (۱۰ برابر بالاتر) + هر مدلی که بیش از ۱۰,۰۰۰ کاربر enterprise در EU داشته باشد</td>
+</tr>
+<tr>
+<td>ارزیابی ریسک</td>
+<td>خوداظهاری</td>
+<td>ارزیابی اجباری توسط نهاد سوم مستقل (نهادهای مجاز توسط هر کشور عضو) + انتشار عمومی نتایج</td>
+</tr>
+<tr>
+<td>گزارش‌دهی</td>
+<td>سالانه (فقط خلاصه)</td>
+<td>هر ۶ ماه + گزارش کامل technical documentation (شامل dataset card و energy consumption)</td>
+</tr>
+<tr>
+<td>Red Teaming</td>
+<td>داوطلبانه</td>
+<td>اجباری قبل از انتشار + حداقل ۳ نهاد مستقل اروپایی باید تست کنند</td>
+</tr>
+<tr>
+<td>Kill Switch</td>
+<td>وجود نداشت</td>
+<td>دولت‌های عضو می‌توانند در شرایط اضطراری (مثل malicious use) مدل را در کل اتحادیه مسدود کنند</td>
+</tr>
+<tr>
+<td>جریمه</td>
+<td>تا ۶٪ گردش جهانی</td>
+<td>تا ۷٪ گردش جهانی + جریمه روزانه تا ۱ میلیون یورو در صورت عدم همکاری</td>
+</tr>
+<tr>
+<td>مدل‌های Open-Source</td>
+<td>معافیت کامل</td>
+<td>معافیت فقط برای مدل‌هایی که وزن‌ها + کد آموزش + documentation کامل منتشر شده باشد</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h4>۲. تأثیر مستقیم بر شرکت‌های آمریکایی (جدول)</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>شرکت</th>
+<th>مدل‌های تحت تأثیر</th>
+<th>اقدام احتمالی تا فوریه ۲۰۲۶</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenAI</td>
+<td>GPT-5, o3-pro, آینده GPT-6</td>
+<td>ایجاد شرکت اروپایی جداگانه (احتمالاً در ایرلند یا هلند) + کاهش قابلیت در نسخه EU</td>
+</tr>
+<tr>
+<td>Google</td>
+<td>Gemini 2, Gemini Ultra بعدی</td>
+<td>استفاده از Google Cloud EU-only instances + محدود کردن reasoning در نسخه اروپایی</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td>Claude 4, Claude 5</td>
+<td>احتمال خروج کامل از بازار enterprise اروپا (مانند Meta که Llama 3.1 را در EU محدود کرد)</td>
+</tr>
+<tr>
+<td>Meta</td>
+<td>Llama 4, Llama 5</td>
+<td>ادامه سیاست open-source کامل برای حفظ معافیت، اما محدود کردن مدل‌های closed-source</td>
+</tr>
+<tr>
+<td>xAI</td>
+<td>Grok-4, Grok-5</td>
+<td>احتمالاً EU را نادیده بگیرد (مانند الان) چون هنوز enterprise بزرگ در اروپا ندارد</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h4>۳. واکنش‌های فوری (در ۱۲ ساعت اول)</h4>
+
+<ul>
+<li>Sam Altman (OpenAI): «این قانون نوآوری را می‌کشد. ما مجبوریم نسخه ضعیف‌تری برای اروپا بسازیم یا کاملاً خارج شویم.»</li>
+
+<li>Sundar Pichai: توییت کرد «متأسفیم که اروپا دوباره خودش را از فناوری آینده محروم می‌کند».</li>
+
+<li>Ursula von der Leyen: «ما اولین قاره‌ای هستیم که AI را مثل دارو و هواپیما تنظیم می‌کنیم – ایمنی مهم‌تر از سرعت است».</li>
+
+<li>فرانسه و آلمان: از قانون حمایت کامل کردند (چون شرکت‌های بزرگ AI ندارند).</li>
+
+<li>ایرلند و استونی: اعتراض کردند (چون هاب شرکت‌های آمریکایی هستند).</li>
+</ul>
+
+<h4>۴. سناریوهای محتمل تا ۲۰۲۶</h4>
+
+<ol>
+<li><strong>سناریوی بدبینانه (۶۰٪ احتمال)</strong>: OpenAI و Google مدل‌های frontier را در اروپا کاملاً مسدود یا به نسخه‌های ۱۰^۲۴ FLOP محدود می‌کنند → شکاف دیجیتال بزرگ‌تر بین EU و آمریکا/چین.</li>
+
+<li><strong>سناریوی میانه (۳۰٪)</strong>: شرکت‌ها شرکت‌های تابعه اروپایی می‌سازند و ۱۰-۲۰٪ قابلیت را کاهش می‌دهند (مانند GDPR برای privacy).</li>
+
+<li><strong>سناریوی خوش‌بینانه (۱۰٪)</strong>: فشار آمریکا باعث مذاکره مجدد و تعدیل قانون می‌شود (مانند مذاکرات ۲۰۲۳-۲۰۲۴).</li>
+</ol>
+
+<h4>۵. تأثیر بلندمدت</h4>
+
+<ul>
+<li>اروپا به «صحرای AI» تبدیل می‌شود: سرمایه‌گذاری VC در AI اروپا در ۲۰۲۵ فقط ۸ میلیارد دلار بود در مقابل ۱۲۰ میلیارد آمریکا.</li>
+
+<li>چین برنده بزرگ: شرکت‌های اروپایی به Baichuan, DeepSeek و Qwen مهاجرت می‌کنند (که تحت AI Act نیستند).</li>
+
+<li>نوآوری open-source تقویت می‌شود: فقط مدل‌های کاملاً شفاف (وزن + کد + دیتاست) معاف هستند → احتمالاً Mistral, EleutherAI و Meta برنده می‌شوند.</li>
+</ul>
+
+<h4>نتیجه‌گیری</h4>
+
+<p>به‌روزرسانی AI Act 2025 سخت‌ترین ضربه قانونی تا امروز به شرکت‌های frontier آمریکایی است. اروپا رسماً اعلام کرد: «ما سرعت را فدای ایمنی می‌کنیم». این قانون یا باعث می‌شود شرکت‌ها اروپا را ترک کنند (مانند GDPR که برخی شرکت‌ها کردند) یا مجبورشان کند مدل‌های «اروپایی» ضعیف‌تر بسازند. در هر صورت، سال ۲۰۲۶ سال «AI دوگانه» خواهد بود: مدل‌های کامل در آمریکا/چین و مدل‌های محدود در اروپا.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p>پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"قانونگذاری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-19T09:04:24.000Z","children":"November 19, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","قانونگذاری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"قانونگذاری"}],["$","span","قوانین",{"className":"NewsExperience-module__WTt2zq__catChip","children":"قوانین"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"اتحادیه اروپا AI Act را با قوانین سخت‌گیرانه‌تر برای مدل‌های frontier به‌روزرسانی کرد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"شرکت‌های آمریکایی (OpenAI، Google، Anthropic) باید ساختارهای اروپایی جداگانه بسازند؛ ممکن است توسعه مدل‌های بزرگ در اروپا متوقف شود."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-act",{"children":["$","bdi",null,{"children":["#","AI Act"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","eu-ai-act",{"children":["$","bdi",null,{"children":["#","EU AI Act"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-12441",{"href":"/en/news/اروپا-قوانین-سختتر-برای-ai-در-۲۰۲۶-آماد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-30T08:28:28.000Z","children":"December 30, 2025"}],["$","h3",null,{"children":"اروپا قوانین سخت‌تر برای AI در ۲۰۲۶ آماده می‌کند"}],["$","p",null,{"children":"AI اروپا را ایمن‌تر می‌کند، ممکن است ۲۰٪ نوآوری را تحت تأثیر قرار دهد."}]]}],["$","$L3","legacy-11959",{"href":"/en/news/استارتآپ-اروپایی-aleph-alpha-مدل-sovereign-ai-را-منتشر-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-15T08:56:21.000Z","children":"December 15, 2025"}],["$","h3",null,{"children":"استارت‌آپ اروپایی Aleph Alpha مدل Sovereign AI را منتشر کرد، دقت ۹۶٪ با داده‌های اروپایی"}],["$","p",null,{"children":"حاکمیت دیجیتال اروپا را تقویت می‌کند، ممکن است ۲۲٪ شرکت‌های EU را از مدل‌های آمریکایی دور کند و رقابت با OpenAI را تعادل بخشد."}]]}],["$","$L3","legacy-11880",{"href":"/en/news/ترامپ-دستور-اجرایی-برای-خنثی-کردن-قوان","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-13T08:25:26.000Z","children":"December 13, 2025"}],["$","h3",null,{"children":"ترامپ دستور اجرایی برای خنثی کردن قوانین ایالتی AI امضا کرد"}],["$","p",null,{"children":"صنعت AI را از مقررات ایالتی رها می‌کند، ممکن است ۲۰٪ نوآوری را تسریع کند، اما ریسک‌های privacy را ۲۵٪ افزایش دهد و رقابت با اروپا (AI Act) را نامتعادل سازد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/nvidia-blackwell-ultra-b300-با-۳۰٪-عملکرد-بیشتر-در-راه-است","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Nvidia Blackwell Ultra (B300) با ۳۰٪ عملکرد بیشتر در راه است"}]]}],["$","$L3",null,{"href":"/en/news/openai-مدل-o3-و-o4-mini-را-منتشر-کرد،-بزرگترین-جهش-reasoning","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"OpenAI مدل O3 و O4-mini را منتشر کرد، بزرگ‌ترین جهش Reasoning تا کنون"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"اتحادیه اروپا AI Act را با قوانین سخت‌گیرانه‌تر برای مدل‌های frontier به‌روزرسانی کرد | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"شرکت‌های آمریکایی (OpenAI، Google، Anthropic) باید ساختارهای اروپایی جداگانه بسازند؛ ممکن است توسعه مدل‌های بزرگ در اروپا متوقف شود."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-ai-act-%D8%B1%D8%A7-%D8%A8%D8%A7-%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86-%D8%B3%D8%AE%D8%AA%DA%AF%DB%8C%D8%B1%D8%A7/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-ai-act-%D8%B1%D8%A7-%D8%A8%D8%A7-%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86-%D8%B3%D8%AE%D8%AA%DA%AF%DB%8C%D8%B1%D8%A7/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-ai-act-%D8%B1%D8%A7-%D8%A8%D8%A7-%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86-%D8%B3%D8%AE%D8%AA%DA%AF%DB%8C%D8%B1%D8%A7/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-ai-act-%D8%B1%D8%A7-%D8%A8%D8%A7-%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86-%D8%B3%D8%AE%D8%AA%DA%AF%DB%8C%D8%B1%D8%A7/"}],["$","meta","16",{"property":"og:title","content":"اتحادیه اروپا AI Act را با قوانین سخت‌گیرانه‌تر برای مدل‌های frontier به‌روزرسانی کرد"}],["$","meta","17",{"property":"og:description","content":"شرکت‌های آمریکایی (OpenAI، Google، Anthropic) باید ساختارهای اروپایی جداگانه بسازند؛ ممکن است توسعه مدل‌های بزرگ در اروپا متوقف شود."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-ai-act-%D8%B1%D8%A7-%D8%A8%D8%A7-%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86-%D8%B3%D8%AE%D8%AA%DA%AF%DB%8C%D8%B1%D8%A7/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"اتحادیه اروپا AI Act را با قوانین سخت‌گیرانه‌تر برای مدل‌های frontier به‌روزرسانی کرد"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-11-19T09:04:24.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-11-19T09:05:38.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"اتحادیه اروپا AI Act را با قوانین سخت‌گیرانه‌تر برای مدل‌های frontier به‌روزرسانی کرد"}]
+20:["$","meta","30",{"name":"twitter:description","content":"شرکت‌های آمریکایی (OpenAI، Google، Anthropic) باید ساختارهای اروپایی جداگانه بسازند؛ ممکن است توسعه مدل‌های بزرگ در اروپا متوقف شود."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"اتحادیه اروپا AI Act را با قوانین سخت‌گیرانه‌تر برای مدل‌های frontier به‌روزرسانی کرد"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

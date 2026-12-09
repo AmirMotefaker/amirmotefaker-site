@@ -1,0 +1,126 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T89a,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/عرضه-پلتفرم-gemini-enterprise-توسط-گوگل-برای-مشتریان#article","headline":"عرضه پلتفرم Gemini Enterprise توسط گوگل برای مشتریان سازمانی","description":"گوگل اعلام کرده است که پلتفرم جدیدی به نام Gemini Enterprise را به منظور خدمت‌رسانی به سازمان‌ها عرضه می‌کند. این پلتفرم امکان تعامل گفتاری کارکنان با داده‌ها، اسناد و اپلیکیشن‌های داخلی شرکت‌ها را فراهم می‌سازد. همچنین شرکت‌ها می‌توانند عامل‌های AI سفارشی بسازند و در فرآیندهایشان ادغام کنند.","inLanguage":"fa-IR","datePublished":"2025-10-10T16:37:34.000Z","dateModified":"2025-10-10T16:40:16.000Z","articleSection":"هوش مصنوعی","keywords":"AI, AI-as-a-Service, AIaaS, AWS, Azure, Copilot, Enterprise AI, GDPR, Gemini, Gemini Enterprise, Google, HIPAA, Microsoft, Microsoft 365, OpenAI, SQL, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/عرضه-پلتفرم-gemini-enterprise-توسط-گوگل-برای-مشتریان"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/عرضه-پلتفرم-gemini-enterprise-توسط-گوگل-برای-مشتریان#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/عرضه-پلتفرم-gemini-enterprise-توسط-گوگل-برای-مشتریان"}]}]}4:T2518,<p>گوگل اعلام کرده است که پلتفرم جدیدی به نام <a href="https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise" target="_blank"><strong>Gemini Enterprise</strong></a> را به منظور خدمت‌رسانی به <a href="https://www.reuters.com/business/google-launches-gemini-enterprise-ai-platform-business-clients-2025-10-09/" target="_blank">سازمان‌ها</a> عرضه می‌کند. این پلتفرم امکان تعامل گفتاری کارکنان با داده‌ها، اسناد و اپلیکیشن‌های داخلی شرکت‌ها را فراهم می‌سازد. همچنین شرکت‌ها می‌توانند عامل‌های AI سفارشی بسازند و در فرآیندهایشان ادغام کنند.</p>
+
+<p><strong>تحلیل:</strong></p>
+
+<ul>
+<li>گوگل با این حرکت می‌خواهد جایگاه خود را از یک ارائه‌دهنده مدل عمومی به ارائه‌دهنده AI سازمانی تثبیت کند.</li>
+
+<li>تمرکز بر عامل‌های سفارشی و تعامل با داده‌های داخلی، نشانه این است که سازمان‌ها خواهان ابزار هوشمندی هستند که دقیقاً با ساختار و سیستم‌شان منطبق باشد.</li>
+
+<li>اما چالش بزرگی پیش است: تضمین امنیت، حریم خصوصی و کنترل دسترسی برای داده‌های حساس سازمانی — به خصوص در صنایع مثل مالی، سلامت یا انرژی.</li>
+</ul>
+
+<p>این خبر یکی از <strong>مهم‌ترین تحولات استراتژیک گوگل در سال ۲۰۲۵</strong> محسوب می‌شود و نشان می‌دهد که شرکت در حال انتقال تمرکز خود از بازار عمومی AI (برای کاربران فردی) به <strong>بازار سازمانی (Enterprise AI)</strong> است — جایی که رقابت اصلی با <strong>Microsoft Copilot</strong> و <strong>OpenAI Enterprise</strong> در جریان است.</p>
+
+<p>در ادامه تحلیل دقیق‌تر ابعاد مختلف این خبر:</p>
+<hr>
+<h3>🔹 ۱. هدف اصلی: ورود رسمی به AI سازمانی</h3>
+
+<p>پلتفرم <strong>Gemini Enterprise</strong> در واقع نسخه‌ای از مدل‌های Gemini است که برای شرکت‌ها طراحی شده تا بتوانند از قابلیت‌های هوش مصنوعی در زیرساخت‌ها، داده‌ها و نرم‌افزارهای داخلی خود استفاده کنند.<br>این پلتفرم نه‌تنها پاسخ به ابزارهایی مثل <strong>Copilot for Microsoft 365</strong> است، بلکه نشان می‌دهد گوگل می‌خواهد جایگاه خود را به عنوان <strong>ارائه‌دهنده راه‌حل کامل سازمانی (end-to-end AI provider)</strong> تثبیت کند.</p>
+<hr>
+<h3>🔹 ۲. تفاوت کلیدی: «تعامل گفتاری با داده‌ها»</h3>
+
+<p>قابلیت گفت‌وگوی زبانی مستقیم با اسناد و داده‌های شرکت، یکی از نقاط متمایز Gemini Enterprise است.<br>این یعنی کاربر سازمانی دیگر لازم نیست گزارش‌های پیچیده یا Queryهای SQL بنویسد — کافی است به زبان طبیعی بپرسد:</p>
+
+<blockquote>
+<p>«فروش ما در منطقه جنوب شرق در سه‌ماهه دوم چقدر کاهش داشت و دلیل احتمالی چیست؟»</p>
+</blockquote>
+
+<p>این نوع تعامل می‌تواند <strong>فرهنگ داده‌محور در سازمان‌ها را تسریع کند</strong> و وابستگی به تیم‌های تحلیلی را کاهش دهد.</p>
+<hr>
+<h3>🔹 ۳. عامل‌های هوشمند سفارشی (Custom AI Agents)</h3>
+
+<p>گوگل اجازه می‌دهد هر شرکت، <strong>عامل اختصاصی خود را</strong> بسازد که روی داده‌های داخلی آموزش ببیند و در فرایندهای خاص مثل پشتیبانی مشتری، مدیریت پروژه یا پردازش اسناد فعال شود.<br>این قابلیت، بازاری عظیم ایجاد می‌کند برای <strong>AI-as-a-Service</strong>؛ یعنی شرکت‌ها بدون ساخت مدل از صفر، می‌توانند از زیرساخت گوگل برای شخصی‌سازی استفاده کنند.</p>
+<hr>
+<h3>🔹 ۴. چالش‌های بزرگ در مسیر</h3>
+
+<p>با وجود جذابیت بالا، Gemini Enterprise با چند مانع اساسی روبه‌رو است:</p>
+
+<ul>
+<li><strong>امنیت و محرمانگی داده‌ها:</strong> شرکت‌ها از اشتراک داده‌های حساس با سرورهای ابری نگران‌اند.</li>
+
+<li><strong>انطباق با مقررات محلی:</strong> به‌ویژه در اتحادیه اروپا و بخش سلامت، الزامات GDPR و HIPAA باید به‌دقت رعایت شوند.</li>
+
+<li><strong>ادغام با سیستم‌های موجود:</strong> بسیاری از سازمان‌ها از زیرساخت Microsoft یا AWS استفاده می‌کنند؛ گوگل باید سازگاری قوی ارائه دهد تا پذیرش را تسهیل کند.</li>
+</ul>
+<hr>
+<h3>🔹 ۵. پیامد استراتژیک برای بازار جهانی AI</h3>
+
+<ul>
+<li>این اقدام رقابت مستقیم بین <strong>گوگل، مایکروسافت و آمازون</strong> را تشدید می‌کند.</li>
+
+<li>شرکت‌هایی که به دنبال AI بومی و امن هستند، اکنون گزینه سومی فراتر از Azure OpenAI و AWS Bedrock دارند.</li>
+
+<li>در بلندمدت، ممکن است <strong>تقسیم بازار سازمانی AI بین سه ابرغول</strong> شکل بگیرد — هر کدام با مزیت‌های متفاوت در داده، زیرساخت و اکوسیستم نرم‌افزاری.</li>
+</ul>
+<hr>
+<h3>🔹 جمع‌بندی</h3>
+
+<p>پلتفرم <strong>Gemini Enterprise</strong> نه‌فقط یک محصول جدید، بلکه <strong>تغییر جهت استراتژیک گوگل به سمت سازمان‌ها</strong> است.<br>در صورتی که گوگل بتواند اعتماد امنیتی سازمان‌ها را جلب کند و ادغام فنی روانی با سیستم‌های موجود ارائه دهد، این پلتفرم می‌تواند در سه‌ماهه پایانی ۲۰۲۵ یکی از مهم‌ترین موتورهای رشد گوگل کلود باشد.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-10T16:37:34.000Z","children":"۱۸ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"عرضه پلتفرم Gemini Enterprise توسط گوگل برای مشتریان سازمانی"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"گوگل اعلام کرده است که پلتفرم جدیدی به نام Gemini Enterprise را به منظور خدمت‌رسانی به سازمان‌ها عرضه می‌کند. این پلتفرم امکان تعامل گفتاری کارکنان با داده‌ها، اسناد و اپلیکیشن‌های داخلی شرکت‌ها را فراهم می‌سازد. همچنین شرکت‌ها می‌توانند عامل‌های AI سفارشی بسازند و در فرآیندهایشان ادغام کنند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2f:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+30:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-as-a-service",{"children":["$","bdi",null,{"children":["#","AI-as-a-Service"]}]}],["$","span","aiaas",{"children":["$","bdi",null,{"children":["#","AIaaS"]}]}],["$","span","aws",{"children":["$","bdi",null,{"children":["#","AWS"]}]}],["$","span","azure",{"children":["$","bdi",null,{"children":["#","Azure"]}]}],["$","span","copilot",{"children":["$","bdi",null,{"children":["#","Copilot"]}]}],["$","span","enterprise-ai",{"children":["$","bdi",null,{"children":["#","Enterprise AI"]}]}],["$","span","gdpr",{"children":["$","bdi",null,{"children":["#","GDPR"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L3","farsio",{"href":"/fa/products/farsio","children":["فارسیو"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10764",{"href":"/fa/news/سرمایهگذاریهای-ai-غولهای-فناوری-ر","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-17T07:33:13.000Z","children":"۲۶ آبان ۱۴۰۴"}],["$","h3",null,{"children":"سرمایه‌گذاری‌های AI غول‌های فناوری را ضعیف‌تر می‌کند"}],["$","p",null,{"children":"سرمایه‌گذاران را وادار به بازنگری در ارزش‌گذاری شرکت‌های tech می‌کند و ممکن است به تمرکز بیشتر بر AI سودآور (مانند ابزارهای کاربردی) منجر شود، در حالی که استارت‌آپ‌های کوچک‌تر فرصت رشد پیدا می‌کنند."}]]}],["$","$L3","legacy-10825",{"href":"/fa/news/مایکروسافت-در-ignite-2025-نوآوریهای-جدید-ai-را-ر","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-18T08:58:20.000Z","children":"۲۷ آبان ۱۴۰۴"}],["$","h3",null,{"children":"مایکروسافت در Ignite 2025 نوآوری‌های جدید AI را رونمایی می‌کند"}],["$","p",null,{"children":"این به‌روزرسانی‌ها بهره‌وری کسب‌وکارها را افزایش می‌دهد و رقابت با Google Gemini و OpenAI را تشدید می‌کند، با کاربردهای واقعی در cybersecurity و cloud."}]]}],["$","$L3","legacy-10125",{"href":"/fa/news/anthropic-با-گوگل-توافقی-چندمیلیارد-دلاری-برا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-26T08:49:01.000Z","children":"۴ آبان ۱۴۰۴"}],["$","h3",null,{"children":"Anthropic با گوگل توافقی چندمیلیارد دلاری برای استفاده از تراشه‌های TPU امضا کرد"}],["$","p",null,{"children":"این قرارداد نشان‌دهنده رقابت شدید در بازار سخت‌افزار AI است؛ Anthropic می‌خواهد وابستگی به انویدیا را کاهش دهد و تنوع تأمین‌کنندگان را افزایش دهد."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/نظارت-مالی-جهانی-بر-ai-تقویت-میشود","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"نظارت مالی جهانی بر AI تقویت می‌شود"}]]}],["$","$L3",null,{"href":"/fa/news/معرفی-silicon-one-شرکت-cisco-مقیاسپذیرترین-و-قابل-ب","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"معرفی Silicon One شرکت Cisco مقیاس‌پذیرترین و قابل برنامه‌ریزی‌ترین معماری شبکه یکپارچه در صنعت"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"عرضه پلتفرم Gemini Enterprise توسط گوگل برای مشتریان سازمانی | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"گوگل اعلام کرده است که پلتفرم جدیدی به نام Gemini Enterprise را به منظور خدمت‌رسانی به سازمان‌ها عرضه می‌کند. این پلتفرم امکان تعامل گفتاری کارکنان با داده‌ها، اسناد و اپلیکیشن‌های داخلی شرکت‌ها را فراهم می‌سازد. همچنین شرکت‌ها می‌توانند عامل‌های AI سفارشی بسازند و در فرآیندهایشان ادغام کنند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%B9%D8%B1%D8%B6%D9%87-%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85-gemini-enterprise-%D8%AA%D9%88%D8%B3%D8%B7-%DA%AF%D9%88%DA%AF%D9%84-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B4%D8%AA%D8%B1%DB%8C%D8%A7%D9%86/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%B9%D8%B1%D8%B6%D9%87-%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85-gemini-enterprise-%D8%AA%D9%88%D8%B3%D8%B7-%DA%AF%D9%88%DA%AF%D9%84-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B4%D8%AA%D8%B1%DB%8C%D8%A7%D9%86/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%B9%D8%B1%D8%B6%D9%87-%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85-gemini-enterprise-%D8%AA%D9%88%D8%B3%D8%B7-%DA%AF%D9%88%DA%AF%D9%84-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B4%D8%AA%D8%B1%DB%8C%D8%A7%D9%86/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%B9%D8%B1%D8%B6%D9%87-%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85-gemini-enterprise-%D8%AA%D9%88%D8%B3%D8%B7-%DA%AF%D9%88%DA%AF%D9%84-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B4%D8%AA%D8%B1%DB%8C%D8%A7%D9%86/"}],["$","meta","16",{"property":"og:title","content":"عرضه پلتفرم Gemini Enterprise توسط گوگل برای مشتریان سازمانی"}],["$","meta","17",{"property":"og:description","content":"گوگل اعلام کرده است که پلتفرم جدیدی به نام Gemini Enterprise را به منظور خدمت‌رسانی به سازمان‌ها عرضه می‌کند. این پلتفرم امکان تعامل گفتاری کارکنان با داده‌ها، اسناد و اپلیکیشن‌های داخلی شرکت‌ها را فراهم می‌سازد. همچنین شرکت‌ها می‌توانند عامل‌های AI سفارشی بسازند و در فرآیندهایشان ادغام کنند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%B9%D8%B1%D8%B6%D9%87-%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85-gemini-enterprise-%D8%AA%D9%88%D8%B3%D8%B7-%DA%AF%D9%88%DA%AF%D9%84-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B4%D8%AA%D8%B1%DB%8C%D8%A7%D9%86/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}]}],"$L2e"]}]
+10:["$","$1","c",{"children":[null,["$","$L2f",null,{"parallelRouterKey":"children","template":["$","$L30",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L2f",null,{"parallelRouterKey":"children","template":["$","$L30",null,{}]}]]}]
+16:true
+31:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1d:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1e:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1f:["$","meta","24",{"property":"og:image:alt","content":"عرضه پلتفرم Gemini Enterprise توسط گوگل برای مشتریان سازمانی"}]
+20:["$","meta","25",{"property":"og:type","content":"article"}]
+21:["$","meta","26",{"property":"article:published_time","content":"2025-10-10T16:37:34.000Z"}]
+22:["$","meta","27",{"property":"article:modified_time","content":"2025-10-10T16:40:16.000Z"}]
+23:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+24:["$","meta","29",{"name":"twitter:title","content":"عرضه پلتفرم Gemini Enterprise توسط گوگل برای مشتریان سازمانی"}]
+25:["$","meta","30",{"name":"twitter:description","content":"گوگل اعلام کرده است که پلتفرم جدیدی به نام Gemini Enterprise را به منظور خدمت‌رسانی به سازمان‌ها عرضه می‌کند. این پلتفرم امکان تعامل گفتاری کارکنان با داده‌ها، اسناد و اپلیکیشن‌های داخلی شرکت‌ها را فراهم می‌سازد. همچنین شرکت‌ها می‌توانند عامل‌های AI سفارشی بسازند و در فرآیندهایشان ادغام کنند."}]
+26:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+27:["$","meta","32",{"name":"twitter:image:alt","content":"عرضه پلتفرم Gemini Enterprise توسط گوگل برای مشتریان سازمانی"}]
+28:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+29:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2a:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2b:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2c:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2d:["$","$L31","38",{}]
+2e:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

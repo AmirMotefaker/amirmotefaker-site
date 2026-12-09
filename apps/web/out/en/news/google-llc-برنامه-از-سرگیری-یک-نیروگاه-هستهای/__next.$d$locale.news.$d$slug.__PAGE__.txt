@@ -1,0 +1,132 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T805,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/google-llc-برنامه-از-سرگیری-یک-نیروگاه-هستهای#article","headline":"Google LLC برنامه از سرگیری یک نیروگاه هسته‌ای برای تأمین برق مراکز داده AI","description":"گوگل با شرکت تولید برق NextEra Energy قرارداد امضا کرده است تا نیروگاه هسته‌ای «Duane Arnold Energy Center» در ایالت آیووا (که در ۲۰۲۰ تعطیل شده بود) را بازراه‌اندازی کرده و از سال ۲۰۲۹ بخشی از برق مراکز داده و زیرساخت AI خود را تأمین کند.","inLanguage":"en-US","datePublished":"2025-10-28T09:07:41.000Z","dateModified":"2025-10-28T09:08:58.000Z","articleSection":"انرژی","keywords":"AI, AI Compute Zones, AI Infrastructure, AI Power Plants, AI-Industrialization, Duane Arnold Energy Center, Gemini, Gemini Ultra, Google, GPT, GPU, NextEra Energy, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/google-llc-برنامه-از-سرگیری-یک-نیروگاه-هستهای"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/google-llc-برنامه-از-سرگیری-یک-نیروگاه-هستهای#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"انرژی","item":"https://amirmotefaker.ir/en/news/google-llc-برنامه-از-سرگیری-یک-نیروگاه-هستهای"}]}]}4:T2832,<p>گوگل با شرکت تولید برق <a href="https://eng.mizzima.com/2025/10/28/27665" target="_blank">NextEra Energy</a> قرارداد امضا کرده است تا نیروگاه هسته‌ای «Duane Arnold Energy Center» در ایالت آیووا (که در ۲۰۲۰ تعطیل شده بود) را بازراه‌اندازی کرده و از سال ۲۰۲۹ بخشی از برق مراکز داده و زیرساخت AI خود را تأمین کند.<br><strong>تحلیل:</strong></p>
+
+<ul>
+<li>این تصمیم نشان می‌دهد که زیرساخت برق مراکز داده AI به‌عنوان «گلوگاه کلیدی» شناخته شده است — نه صرفاً چیپ، بلکه توان برق، خنک‌کنندگی و تأمین پایدار.</li>
+
+<li>گوگل با این اقدام، هزینه‌های بلندمدت و ریسک‌های تأمین انرژی را کنترل می‌کند و در مقابل فشار تأمین برق از منابع تجدیدپذیر یا شبکه عمومی، موقعیت استراتژیک می‌گیرد.</li>
+
+<li>اما این پروژه با چالش‌هایی نظیر مجوزهای نظارتی، ایمنی هسته‌ای، و هماهنگی با شبکه برق همراه است. برای شرکت‌های ایرانی یا منطقه‌ای که قصد زیرساخت AI دارند، این راهبرد می‌تواند الگو باشد اما نیازمند سرمایه‌گذاری جدی در انرژی است.</li>
+</ul>
+
+<p>این خبر یکی از <strong>نشانه‌های مهم ورود غول‌های فناوری به عصر “AI-Industrialization”</strong> است — یعنی مرحله‌ای که رشد هوش مصنوعی دیگر فقط به پیشرفت مدل‌ها یا تراشه‌ها بستگی ندارد، بلکه به زیرساخت انرژی و قدرت محاسباتی پایدار گره خورده است.</p>
+<hr>
+<h3>۱. معنای راهبردی این تصمیم</h3>
+
+<p>بازراه‌اندازی نیروگاه هسته‌ای Duane Arnold توسط <strong>Google و NextEra Energy</strong>، نشان می‌دهد که گوگل دیگر صرفاً مصرف‌کننده انرژی نیست؛ بلکه وارد <strong>تولید مستقیم برق برای AI</strong> شده است.<br>در عصر مدل‌های مولد و عامل‌های بزرگ (Agentic Systems)، مراکز داده باید بارهای محاسباتی بسیار عظیمی را تحمل کنند — به‌ویژه برای مدل‌های چندتریلیون‌پارامتری و inference هم‌زمان میلیون‌ها درخواست.</p>
+
+<p>🔹 بنابراین، تأمین برق پایدار، ارزان و کم‌کربن اکنون <strong>هسته‌ی مزیت رقابتی در AI Cloud</strong> است، نه فقط سخت‌افزار GPU.</p>
+<hr>
+<h3>۲. چرا نیروگاه هسته‌ای؟</h3>
+
+<p>گوگل پیش‌تر تعهد داده بود تا سال ۲۰۳۰ تمام مراکز داده خود را با <strong>انرژی بدون کربن (Carbon-Free Energy)</strong> تغذیه کند.<br>در عین حال، رشد انفجاری AI باعث شده است که انرژی خورشیدی و بادی به‌تنهایی پاسخگو نباشند، زیرا:</p>
+
+<ul>
+<li><strong>پایداری تولید ندارند</strong> (وابسته به شرایط جوی)</li>
+
+<li><strong>چگالی توان پایین‌تر</strong> نسبت به نیاز GPU Farms دارند</li>
+
+<li>و <strong>زیرساخت انتقال انرژی</strong> در برخی مناطق محدود است.</li>
+</ul>
+
+<p>🔹 انرژی هسته‌ای از نظر پایداری، چگالی بالا و آلودگی کم، گزینه‌ای ایده‌آل برای مراکز داده بزرگ است.<br>اما نیازمند مجوزهای سنگین، کنترل ایمنی و هماهنگی دقیق با شبکه برق منطقه است.</p>
+<hr>
+<h3>۳. پیام برای صنعت AI و زیرساخت جهانی</h3>
+
+<p>این پروژه نشان می‌دهد که <strong>انرژی به اندازه الگوریتم مهم شده است</strong>.<br>در واقع، مدل‌های آینده مثل Gemini Ultra یا GPT-Next، نه فقط به تراشه‌های قوی‌تر بلکه به شبکه‌های برق اختصاصی نیاز دارند.<br>در حال حاضر، تخمین زده می‌شود که هر مرکز داده بزرگ AI حدود <strong>۵۰ تا ۱۰۰ مگاوات</strong> برق مصرف می‌کند — معادل مصرف ۱۰۰٬۰۰۰ خانوار.</p>
+
+<p>🔹 از این منظر، ورود گوگل به انرژی هسته‌ای به معنای شروع <strong>دوره “AI Power Plants”</strong> است — جایی که شرکت‌های فناوری مستقیماً مالک یا شریک نیروگاه‌های برق خواهند شد.<br>مایکروسافت نیز در سپتامبر ۲۰۲۴ اعلام کرد در حال استخدام متخصص هسته‌ای برای پروژه مشابه است.</p>
+<hr>
+<h3>۴. منطق اقتصادی پشت تصمیم</h3>
+
+<p>با افزایش شدید هزینه برق در ایالات متحده و اروپا، تأمین انرژی به یکی از گران‌ترین اجزای هزینه مراکز داده تبدیل شده است.<br>بازراه‌اندازی یک نیروگاه غیرفعال، هرچند پرهزینه است، اما در بلندمدت:</p>
+
+<ul>
+<li>هزینه انرژی را به‌طور قابل‌توجهی کاهش می‌دهد،</li>
+
+<li>دسترسی پایدار و اختصاصی به برق فراهم می‌کند،</li>
+
+<li>و باعث می‌شود گوگل در برابر نوسانات بازار انرژی مصون بماند.</li>
+</ul>
+
+<p>به زبان ساده، گوگل در حال تبدیل انرژی به <strong>“Moat” (خندق رقابتی)</strong> خود است.</p>
+<hr>
+<h3>۵. پیام برای اکوسیستم فناوری ایران و منطقه</h3>
+
+<p>برای کشورهای در حال توسعه که به دنبال ورود به بازار AI Infrastructure هستند، این حرکت چند درس کلیدی دارد:</p>
+
+<ol>
+<li><strong>بدون استراتژی انرژی، زیرساخت AI شکل نمی‌گیرد.</strong><br>یعنی GPU، دیتاسنتر و نرم‌افزار بدون برق پایدار، بی‌ارزش‌اند.</li>
+
+<li><strong>تنوع منابع انرژی (ترکیب برق حرارتی، تجدیدپذیر و حتی هسته‌ای)</strong> باید در برنامه‌ ملی AI لحاظ شود.</li>
+
+<li>در ایران، فرصت بزرگی برای <strong>استفاده از ظرفیت نیروگاه‌های نیمه‌فعال و ایجاد “AI Compute Zones”</strong> وجود دارد، مشابه آنچه گوگل در آیووا انجام می‌دهد.</li>
+</ol>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<p>این اقدام گوگل یک نشانه ساده از بازگشت نیروگاه هسته‌ای نیست — بلکه <strong>آغاز فصل جدیدی از همگرایی فناوری اطلاعات، انرژی و زیرساخت ملی</strong> است.<br>از این پس، شرکت‌هایی که برق، خنک‌سازی و محاسبات را یکپارچه ببینند، رهبران واقعی عصر هوش مصنوعی خواهند بود.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"انرژی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-28T09:07:41.000Z","children":"October 28, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["4"," ","min read"]}],[["$","span","انرژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"انرژی"}],["$","span","برق",{"className":"NewsExperience-module__WTt2zq__catChip","children":"برق"}],["$","span","مراکز-داده",{"className":"NewsExperience-module__WTt2zq__catChip","children":"مراکز داده"}]]]}],["$","h1",null,{"children":"Google LLC برنامه از سرگیری یک نیروگاه هسته‌ای برای تأمین برق مراکز داده AI"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"گوگل با شرکت تولید برق NextEra Energy قرارداد امضا کرده است تا نیروگاه هسته‌ای «Duane Arnold Energy Center» در ایالت آیووا (که در ۲۰۲۰ تعطیل شده بود) را بازراه‌اندازی کرده و از سال ۲۰۲۹ بخشی از برق مراکز داده و زیرساخت AI خود را تأمین کند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-compute-zones",{"children":["$","bdi",null,{"children":["#","AI Compute Zones"]}]}],["$","span","ai-infrastructure",{"children":["$","bdi",null,{"children":["#","AI Infrastructure"]}]}],["$","span","ai-power-plants",{"children":["$","bdi",null,{"children":["#","AI Power Plants"]}]}],["$","span","ai-industrialization",{"children":["$","bdi",null,{"children":["#","AI-Industrialization"]}]}],["$","span","duane-arnold-energy-center",{"children":["$","bdi",null,{"children":["#","Duane Arnold Energy Center"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","gemini-ultra",{"children":["$","bdi",null,{"children":["#","Gemini Ultra"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10115",{"href":"/en/news/رشد-تقاضا-برای-مراکز-داده-و-ai-در-حوزه-انر","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-25T10:58:10.000Z","children":"October 25, 2025"}],["$","h3",null,{"children":"رشد تقاضا برای مراکز داده و AI در حوزه انرژی در کنفرانسی در پنسیلوانیا"}],["$","p",null,{"children":"در کنفرانس انرژی ایالت پنسیلوانیا، از جمله موضوعات اصلی مورد بحث، نیاز رو به افزایش انرژی و زیرساخت برای مراکز داده و هوش مصنوعی بود. افزون بر این، نگرانی بیان شد که شبکه انتقال برق منطقه (PJM) ممکن است تا سال ۲۰۳۰ با تنش تامین انرژی مواجه شود."}]]}],["$","$L3","legacy-12526",{"href":"/en/news/کمبود-انرژی-مراکز-داده-ai-چالش-پایان-سال","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-02T08:08:20.000Z","children":"January 2, 2026"}],["$","h3",null,{"children":"کمبود انرژی مراکز داده AI چالش پایان سال شد"}],["$","p",null,{"children":"هزینه AI را بالا می‌برد، ممکن است ۲۰٪ پروژه‌ها را کند کند."}]]}],["$","$L3","legacy-10749",{"href":"/en/news/سرمایهگذاری-۴۰-میلیارد-دلاری-گوگل-در","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-16T08:33:07.000Z","children":"November 16, 2025"}],["$","h3",null,{"children":"سرمایه‌گذاری ۴۰ میلیارد دلاری گوگل در مراکز داده تگزاس برای گسترش AI"}],["$","p",null,{"children":"این مراکز از انرژی تجدیدپذیر استفاده خواهند کرد و بر پایه مدل‌های Gemini طراحی شده‌اند تا تقاضای رو به رشد برای آموزش مدل‌های بزرگ AI را پاسخ دهند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/foxconn-رباتهای-انساننما-را-در-خط-تولید-سر","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Foxconn ربات‌های انسان‌نما را در خط تولید سرور AI مستقر می‌کند"}]]}],["$","$L3",null,{"href":"/en/news/ibm-گزارش-میدهد-دو-سوم-شرکتهای-بزرگ-در","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"IBM گزارش می‌دهد: دو-سوم شرکت‌های بزرگ در منطقه EMEA از AI سود قابل‌توجه گرفته‌اند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Google LLC برنامه از سرگیری یک نیروگاه هسته‌ای برای تأمین برق مراکز داده AI | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"گوگل با شرکت تولید برق NextEra Energy قرارداد امضا کرده است تا نیروگاه هسته‌ای «Duane Arnold Energy Center» در ایالت آیووا (که در ۲۰۲۰ تعطیل شده بود) را بازراه‌اندازی کرده و از سال ۲۰۲۹ بخشی از برق مراکز داده و زیرساخت AI خود را تأمین کند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/google-llc-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%A7%D8%B2-%D8%B3%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C-%DB%8C%DA%A9-%D9%86%DB%8C%D8%B1%D9%88%DA%AF%D8%A7%D9%87-%D9%87%D8%B3%D8%AA%D9%87%D8%A7%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/google-llc-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%A7%D8%B2-%D8%B3%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C-%DB%8C%DA%A9-%D9%86%DB%8C%D8%B1%D9%88%DA%AF%D8%A7%D9%87-%D9%87%D8%B3%D8%AA%D9%87%D8%A7%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/google-llc-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%A7%D8%B2-%D8%B3%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C-%DB%8C%DA%A9-%D9%86%DB%8C%D8%B1%D9%88%DA%AF%D8%A7%D9%87-%D9%87%D8%B3%D8%AA%D9%87%D8%A7%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/google-llc-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%A7%D8%B2-%D8%B3%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C-%DB%8C%DA%A9-%D9%86%DB%8C%D8%B1%D9%88%DA%AF%D8%A7%D9%87-%D9%87%D8%B3%D8%AA%D9%87%D8%A7%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"Google LLC برنامه از سرگیری یک نیروگاه هسته‌ای برای تأمین برق مراکز داده AI"}],["$","meta","17",{"property":"og:description","content":"گوگل با شرکت تولید برق NextEra Energy قرارداد امضا کرده است تا نیروگاه هسته‌ای «Duane Arnold Energy Center» در ایالت آیووا (که در ۲۰۲۰ تعطیل شده بود) را بازراه‌اندازی کرده و از سال ۲۰۲۹ بخشی از برق مراکز داده و زیرساخت AI خود را تأمین کند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/google-llc-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%A7%D8%B2-%D8%B3%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C-%DB%8C%DA%A9-%D9%86%DB%8C%D8%B1%D9%88%DA%AF%D8%A7%D9%87-%D9%87%D8%B3%D8%AA%D9%87%D8%A7%DB%8C/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}]
+f:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+15:true
+2f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1c:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1d:["$","meta","24",{"property":"og:image:alt","content":"Google LLC برنامه از سرگیری یک نیروگاه هسته‌ای برای تأمین برق مراکز داده AI"}]
+1e:["$","meta","25",{"property":"og:type","content":"article"}]
+1f:["$","meta","26",{"property":"article:published_time","content":"2025-10-28T09:07:41.000Z"}]
+20:["$","meta","27",{"property":"article:modified_time","content":"2025-10-28T09:08:58.000Z"}]
+21:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","29",{"name":"twitter:title","content":"Google LLC برنامه از سرگیری یک نیروگاه هسته‌ای برای تأمین برق مراکز داده AI"}]
+23:["$","meta","30",{"name":"twitter:description","content":"گوگل با شرکت تولید برق NextEra Energy قرارداد امضا کرده است تا نیروگاه هسته‌ای «Duane Arnold Energy Center» در ایالت آیووا (که در ۲۰۲۰ تعطیل شده بود) را بازراه‌اندازی کرده و از سال ۲۰۲۹ بخشی از برق مراکز داده و زیرساخت AI خود را تأمین کند."}]
+24:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+25:["$","meta","32",{"name":"twitter:image:alt","content":"Google LLC برنامه از سرگیری یک نیروگاه هسته‌ای برای تأمین برق مراکز داده AI"}]
+26:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+27:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+28:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+29:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2a:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2b:["$","$L2f","38",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

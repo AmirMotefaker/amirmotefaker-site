@@ -1,0 +1,246 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T705,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/هشدار-تحلیلگر-bank-of-america-درباره-همکاری-شرکت#article","headline":"هشدار تحلیل‌گر Bank of America درباره همکاری شرکت‌های بزرگ با OpenAI","description":"این خبر نشانه‌ است که صنعت هوش مصنوعی دارد از فاز «هیجان اولیه» عبور می‌کند و وارد فاز «ارزیابی ریسک و پایداری» شده است.","inLanguage":"en-US","datePublished":"2025-11-23T08:34:24.000Z","dateModified":"2025-11-23T08:45:00.000Z","articleSection":"اقتصاد","keywords":"Agentic AI, AI, AWS, Bank of America, Google Cloud, LLM, Microsoft, OpenAI, Oracle, USA, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/هشدار-تحلیلگر-bank-of-america-درباره-همکاری-شرکت"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/هشدار-تحلیلگر-bank-of-america-درباره-همکاری-شرکت#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"اقتصاد","item":"https://amirmotefaker.ir/en/news/هشدار-تحلیلگر-bank-of-america-درباره-همکاری-شرکت"}]}]}4:T3043,<p>بر اساس گزارش، یک تحلیل‌گر در بانک آمریکا به شرکت‌های بزرگ فناوری هشدار داده که همکاری گسترده با <a href="https://timesofindia.indiatimes.com/technology/tech-news/risk-is-two-sided-bank-of-america-analyst-warns-ai-giants-rushing-to-sign-deals-with-chatgpt-maker-openai/articleshow/125511660.cms" target="_blank">OpenAI</a> ممکن است دو سویه باشد: هم فرصت دارد و هم ریسک‌های بزرگی به همراه دارد.</p>
+
+<p>او گفته است که اگر OpenAI موفق شود، رقبای آن ممکن است با کاهش درآمد سرویس‌های ابری مواجه شوند؛ و اگر OpenAI ناکام بماند، شرکت‌هایی که خیلی زود وارد شده‌اند ممکن است ضرر کنند.</p>
+
+<p><strong>چرا مهم است؟</strong>: این خبر نشانه‌ است که صنعت هوش مصنوعی دارد از فاز «هیجان اولیه» عبور می‌کند و وارد فاز «ارزیابی ریسک و پایداری» شده است.</p>
+
+<p><strong>برای ایران / شما</strong>: اگر بخواهید با مدل‌های هوش مصنوعی بومی یا صادراتی کار کنید، باید این ریسک را در تحلیل بازار و شریک‌یابی لحاظ کنید؛ نه فقط فرصت را.</p>
+
+<p>این خبر در ظاهر یک “هشدار اقتصادی” به نظر می‌رسد، اما در واقع <strong>سه لایه مهم دارد: لایه فنی، لایه بازار زیرساخت، و لایه استراتژی رقابتی</strong>. هر سه لایه برای شما—چه به عنوان سازنده مدل بومی، چه به عنوان فعال بازار AI—اهمیت جدی دارد.</p>
+<hr>
+<h3>1️⃣ لایه فنی: <strong>چرا همکاری با OpenAI می‌تواند ریسک فنی داشته باشد؟</strong></h3>
+
+<p>تحلیلگر Bank of America اشاره مستقیم به دو حالت کرده:</p>
+
+<h3><strong>حالت اول: OpenAI موفق شود</strong></h3>
+
+<p>اگر OpenAI در مدل‌های سری GPT-5، GPT-6، یا مدل‌های Agentic جدید موفق شود:</p>
+
+<ul>
+<li>مدل‌های OpenAI شدیداً compute-hungry هستند</li>
+
+<li>inference آن‌ها روی GPUهای گران اجرا می‌شود</li>
+
+<li>هرچه مدل بزرگ‌تر شود → هزینه پردازش برای شرکت‌های همکار بیشتر می‌شود</li>
+
+<li>وابستگی به API افزایش می‌یابد و lock-in ایجاد می‌کند</li>
+</ul>
+
+<p><strong>نتیجه فنی:</strong><br>شرکت‌هایی که تصمیم گرفتند سرویس‌های خود را “کاملاً روی OpenAI” بنا کنند، در صورت افزایش هزینه API یا تغییر سیاست مدل‌ها، آسیب‌پذیر می‌شوند.</p>
+<hr>
+<h3><strong>حالت دوم: OpenAI شکست بخورد</strong></h3>
+
+<p>سناریوی شکست از نظر فنی یعنی:</p>
+
+<ul>
+<li>مدل‌ها به اندازه ادعا خوب کار نکنند</li>
+
+<li>ضعف در hallucination کاهش نیابد</li>
+
+<li>رقبا (xAI، Google، Anthropic) از آن پیشی بگیرند</li>
+
+<li>یا مشکلات “agent reliability” بروز کند</li>
+</ul>
+
+<p><strong>در این حالت:</strong><br>شرکت‌هایی که زود و سنگین روی OpenAI سرمایه‌گذاری کردند باید کل استک فنی خود را migrate کنند<br>→ یعنی دوباره‌کاری عظیم، هزینه بالا، و توقف محصول.</p>
+<hr>
+<h3>2️⃣ لایه اقتصادی: <strong>چرا بانک آمریکا نگران درآمد سرویس‌های ابری است؟</strong></h3>
+
+<p>این قسمت بسیار مهم است.</p>
+
+<p>OpenAI برای اجرا به حجم عظیمی از زیرساخت نیاز دارد.</p>
+
+<h3>اگر OpenAI موفق شود:</h3>
+
+<ul>
+<li>استفاده از Azure شدیداً افزایش می‌یابد</li>
+
+<li>هزینه inference بالا می‌رود</li>
+
+<li>شرکت‌هایی مثل Google Cloud، AWS، Oracle Cloud ممکن است مشتریان خود را از دست بدهند</li>
+
+<li>«قدرت بازار» در دست Microsoft + OpenAI متمرکز می‌شود</li>
+</ul>
+
+<p>این همان چیزی است که تحلیلگر Bank of America هشدار داده:</p>
+
+<blockquote>
+<p>اگر OpenAI رشد بسیار زیاد داشته باشد، ممکن است به اکوسیستم ابریِ بقیه بازیگران ضربه بزند.</p>
+</blockquote>
+<hr>
+<h3>اگر OpenAI شکست بخورد:</h3>
+
+<ul>
+<li>شرکت‌هایی که قراردادهای سنگین و بلندمدت با OpenAI بسته‌اند ممکن است متضرر شوند</li>
+
+<li>ارزش سهام سرویس‌های ابری مرتبط ممکن است آسیب ببیند</li>
+
+<li>هزینه‌های سرمایه‌گذاری روی GPU بدون بازده باقی می‌ماند</li>
+</ul>
+
+<p>از نظر نهادی (institutional investors)، این یعنی:</p>
+
+<blockquote>
+<p>ریسک نامتقارن (Asymmetric Risk)<br>یعنی زیان می‌تواند از سود بسیار بزرگ‌تر باشد.</p>
+</blockquote>
+<hr>
+<h3>3️⃣ لایه استراتژی رقابت جهانی: <strong>فاز هیجان تمام شده، فاز واقع‌گرایی شروع شده</strong></h3>
+
+<p>این هشدار نشان می‌دهد که هوش مصنوعی دارد وارد مرحله جدیدی می‌شود:</p>
+
+<h2>🔵 فاز اول: هیجان (2022–2024)</h2>
+
+<ul>
+<li>مدل‌ها جدید بودند</li>
+
+<li>همه فکر می‌کردند LLM‌ها همه‌چیز را حل می‌کنند</li>
+
+<li>شرکت‌ها بدون محاسبه دقیق وارد شدند</li>
+</ul>
+
+<h2>🟠 فاز دوم: ارزیابی (2025 به بعد)</h2>
+
+<ul>
+<li>شرکت‌ها یاد می‌گیرند که LLM ها <em>هزینه خلق می‌کنند قبل از اینکه ارزش خلق کنند</em></li>
+
+<li>وابستگی به یک vendor، بزرگ‌ترین خطر است</li>
+
+<li>مدل‌های open-source قدرتمندتر شده‌اند</li>
+
+<li>تنوع‌سازی (Vendor Diversification) اهمیت فوق‌العاده پیدا کرده</li>
+</ul>
+
+<p>این دقیقاً چیزی است که تحلیلگر Bank of America می‌گوید:</p>
+
+<blockquote>
+<p>همکاری با OpenAI خوب است، اما “همه تخم‌مرغ‌ها را در یک سبد نگذارید”.</p>
+</blockquote>
+<hr>
+<h3>4️⃣ <strong>اهمیت این خبر برای ایران / برای شما</strong></h3>
+
+<p>این بخش بسیار مهم است چون مستقیم به تصمیم‌گیری شما درباره مدل‌های بومی یا راهکارهای هوش مصنوعی در ایران مرتبط است.</p>
+
+<h3>۱) اگر مدل بومی طراحی می‌کنید</h3>
+
+<p>این خبر به شما می‌گوید:</p>
+
+<ul>
+<li>مدل کوچک‌تر + قابل استقرار محلی</li>
+
+<li>Open-source اولویت دارد</li>
+
+<li>هزینه زیرساخت باید واقعی حساب شود</li>
+
+<li>RAG و مدل‌های تخصصی صنعتی، آینده‌اند</li>
+</ul>
+
+<h3>۲) اگر قصد صادرات مدل یا سرویس دارید</h3>
+
+<p>بازار جهانی در حال حرکت از «مدل غول‌پیکر» به سمت:</p>
+
+<ul>
+<li>مدل‌های کوچک‌تر</li>
+
+<li>agentهای عملیاتی</li>
+
+<li>مدل‌های on-device</li>
+
+<li>و سیستم‌های domain-specific است</li>
+</ul>
+
+<h3>۳) اگر برنامه بازاریابی برای مدل آموزشی (Qwen3-Coder بومی‌شده) طراحی می‌کنید</h3>
+
+<p>این خبر نشان می‌دهد:</p>
+
+<ul>
+<li>شرکت‌ها دیگر به‌سادگی مدل‌های آمریکایی را انتخاب نمی‌کنند</li>
+
+<li>نیاز به مدل‌های تخصصی و ارزان‌تر افزایش می‌یابد</li>
+
+<li>این یک فرصت بزرگ برای <strong>مدل ایرانی کاربردی و سبک</strong> است<br>(به‌خصوص در حوزه آموزش و کدنویسی)</li>
+</ul>
+<hr>
+<h3>5️⃣ جمع‌بندی استراتژیک</h3>
+
+<h3>🔥 چرا این خبر بزرگ و مهم است؟</h3>
+
+<p>چون به‌صورت غیرمستقیم می‌گوید:</p>
+
+<blockquote>
+<p>«دوره وابستگی کامل به OpenAI تمام شده؛ بازار دنبال تنوع، پایداری و مدل‌های قابل کنترل است.»</p>
+</blockquote>
+
+<p>این پیام برای شما یعنی:</p>
+
+<ul>
+<li>مدل بومی شانس رشد بالایی دارد</li>
+
+<li>مدل‌های کوچک و کاربردی بازار را خواهند گرفت</li>
+
+<li>شرکت‌ها نیاز به جایگزین‌های امن دارند</li>
+
+<li>آینده متعلق به agentها و مدل‌هایی است که <em>ارزش عملی</em> ارائه می‌کنند، نه فقط تولید متن</li>
+</ul>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p>پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"اقتصاد"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-23T08:34:24.000Z","children":"November 23, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","اقتصاد",{"className":"NewsExperience-module__WTt2zq__catChip","children":"اقتصاد"}],["$","span","بانک",{"className":"NewsExperience-module__WTt2zq__catChip","children":"بانک"}],["$","span","سرمایهگذاری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سرمایه‌گذاری"}]]]}],["$","h1",null,{"children":"هشدار تحلیل‌گر Bank of America درباره همکاری شرکت‌های بزرگ با OpenAI"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این خبر نشانه‌ است که صنعت هوش مصنوعی دارد از فاز «هیجان اولیه» عبور می‌کند و وارد فاز «ارزیابی ریسک و پایداری» شده است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+29:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2a:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agentic-ai",{"children":["$","bdi",null,{"children":["#","Agentic AI"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","aws",{"children":["$","bdi",null,{"children":["#","AWS"]}]}],["$","span","bank-of-america",{"children":["$","bdi",null,{"children":["#","Bank of America"]}]}],["$","span","google-cloud",{"children":["$","bdi",null,{"children":["#","Google Cloud"]}]}],["$","span","llm",{"children":["$","bdi",null,{"children":["#","LLM"]}]}],["$","span","microsoft",{"children":["$","bdi",null,{"children":["#","Microsoft"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-9325",{"href":"/en/news/شرکت-confluent-برای-فروش-بررسی-میشود","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-08T08:23:46.000Z","children":"October 8, 2025"}],["$","h3",null,{"children":"شرکت Confluent برای فروش بررسی می‌شود"}],["$","p",null,{"children":"شرکت تولید نرم‌افزار جریان داده (data streaming) به نام Confluent در حال بررسی فروش با کمک سرمایه‌گذاران خصوصی است، چون ارزش آن در بازار تحت فشار است و تقاضا برای زیرساخت داده‌ای در حوزه AI رشد چشمگیری دارد."}]]}],["$","$L3","legacy-12231",{"href":"/en/news/گوگل-سال-را-با-عقبماندگی-در-رقابت-هوش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-24T08:00:11.000Z","children":"December 24, 2025"}],["$","h3",null,{"children":"گوگل سال را با عقب‌ماندگی در رقابت هوش مصنوعی شروع کرد اما در پایان ۲۰۲۵ پیشتاز شد"}],["$","p",null,{"children":"رقابت AI را داغ‌تر می‌کند، ممکن است ۲۵٪ سهم بازار cloud AI را به گوگل منتقل کند."}]]}],["$","$L3","legacy-11213",{"href":"/en/news/بانکهای-مرکزی-نسبت-به-ریسک-ai-هشدار-داد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-27T11:54:48.000Z","children":"November 27, 2025"}],["$","h3",null,{"children":"بانک‌های مرکزی نسبت به ریسک AI هشدار داده‌اند"}],["$","p",null,{"children":"این هشدار یعنی AI دیگر صرفاً حوزه تکنولوژی نیست، بلکه به مسائل کلان مالی، نظام بانکی و اقتصاد جهانی نیز ارتباط دارد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/bill-gates-درباره-حباب-احتمالی-سرمایهگذاری-د","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Bill Gates درباره حباب احتمالی سرمایه‌گذاری در AI هشدار داد"}]]}],["$","$L3",null,{"href":"/en/news/سرمایهگذاری-معنوی-و-چشمانداز-عمیق","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"سرمایه‌گذاری معنوی و چشم‌انداز عمیق‌تر گوگل: اشاره Hassabis به “بزرگ‌ترین عرضه AI در ۲۰۲۵”"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"هشدار تحلیل‌گر Bank of America درباره همکاری شرکت‌های بزرگ با OpenAI | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"این خبر نشانه‌ است که صنعت هوش مصنوعی دارد از فاز «هیجان اولیه» عبور می‌کند و وارد فاز «ارزیابی ریسک و پایداری» شده است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AA%D8%AD%D9%84%DB%8C%D9%84%DA%AF%D8%B1-bank-of-america-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D8%B4%D8%B1%DA%A9%D8%AA/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AA%D8%AD%D9%84%DB%8C%D9%84%DA%AF%D8%B1-bank-of-america-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D8%B4%D8%B1%DA%A9%D8%AA/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AA%D8%AD%D9%84%DB%8C%D9%84%DA%AF%D8%B1-bank-of-america-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D8%B4%D8%B1%DA%A9%D8%AA/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AA%D8%AD%D9%84%DB%8C%D9%84%DA%AF%D8%B1-bank-of-america-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D8%B4%D8%B1%DA%A9%D8%AA/"}],["$","meta","16",{"property":"og:title","content":"هشدار تحلیل‌گر Bank of America درباره همکاری شرکت‌های بزرگ با OpenAI"}],["$","meta","17",{"property":"og:description","content":"این خبر نشانه‌ است که صنعت هوش مصنوعی دارد از فاز «هیجان اولیه» عبور می‌کند و وارد فاز «ارزیابی ریسک و پایداری» شده است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AA%D8%AD%D9%84%DB%8C%D9%84%DA%AF%D8%B1-bank-of-america-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D8%B4%D8%B1%DA%A9%D8%AA/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"هشدار تحلیل‌گر Bank of America درباره همکاری شرکت‌های بزرگ با OpenAI"}],["$","meta","25",{"property":"og:type","content":"article"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}]}],"$L28"]}]
+f:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+15:true
+2b:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","26",{"property":"article:published_time","content":"2025-11-23T08:34:24.000Z"}]
+1c:["$","meta","27",{"property":"article:modified_time","content":"2025-11-23T08:45:00.000Z"}]
+1d:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1e:["$","meta","29",{"name":"twitter:title","content":"هشدار تحلیل‌گر Bank of America درباره همکاری شرکت‌های بزرگ با OpenAI"}]
+1f:["$","meta","30",{"name":"twitter:description","content":"این خبر نشانه‌ است که صنعت هوش مصنوعی دارد از فاز «هیجان اولیه» عبور می‌کند و وارد فاز «ارزیابی ریسک و پایداری» شده است."}]
+20:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+21:["$","meta","32",{"name":"twitter:image:alt","content":"هشدار تحلیل‌گر Bank of America درباره همکاری شرکت‌های بزرگ با OpenAI"}]
+22:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+23:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+24:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+25:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+26:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+27:["$","$L2b","38",{}]
+28:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

@@ -1,0 +1,212 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T73f,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/fujitsu-تنها-شرکت-ژاپنی-شناختهشده-به-عنوان-eme#article","headline":"Fujitsu تنها شرکت ژاپنی شناخته‌شده به عنوان Emerging Leader در Gartner برای Generative AI Engineering","description":"سال ۲۰۲۶ احتمالاً سالی خواهد بود که Fujitsu از یک شرکت &#8220;ژاپنی-محور&#8221; به یک بازیگر واقعی جهانی در GenAI تبدیل می‌شود.","inLanguage":"fa-IR","datePublished":"2025-11-20T09:44:59.000Z","dateModified":"2025-11-20T09:45:39.000Z","articleSection":"تحقیقات","keywords":"Agentic AI, AI, Alibaba, Azure, Baidu, Emerging Leader, Fujitsu, Gartner, Generative AI, Google, HPE, IBM, Microsoft, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/fujitsu-تنها-شرکت-ژاپنی-شناختهشده-به-عنوان-eme"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/fujitsu-تنها-شرکت-ژاپنی-شناختهشده-به-عنوان-eme#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تحقیقات","item":"https://amirmotefaker.ir/fa/news/fujitsu-تنها-شرکت-ژاپنی-شناختهشده-به-عنوان-eme"}]}]}4:T25a9,<p>Gartner در گزارش <a href="https://global.fujitsu/en-global/pr/news/2025/11/19-01" target="_blank"><strong>Innovation Guide for Generative AI Engineering</strong></a> (منتشرشده ۱۳ نوامبر، اعلام عمومی ۱۹ نوامبر) برای اولین بار Fujitsu را به عنوان <strong>تنها شرکت ژاپنی</strong> در دسته &#8220;Emerging Leader&#8221; معرفی کرد. این گزارش که بخشی از سری Gartner Innovation Guides است، شرکت‌هایی را که در مهندسی مدل‌های generative (از ساخت تا fine-tuning، deployment و governance) نوآوری واقعی و تأثیرگذار دارند، ارزیابی می‌کند. Fujitsu از مارس ۲۰۲۵ این جایگاه را حفظ کرده و حالا رسماً به عنوان یکی از پیشتازان جهانی شناخته می‌شود.</p>
+
+<h4>۱. معیارهای Gartner برای &#8220;Emerging Leader&#8221;</h4>
+
+<p>Gartner چهار دسته اصلی دارد:</p>
+
+<ul>
+<li><strong>Leader</strong>: AWS, Microsoft Azure, Google Cloud, IBM</li>
+
+<li><strong>Strong Performer</strong>: Databricks, HPE, Snowflake</li>
+
+<li><strong>Emerging Leader</strong>: Fujitsu, Alibaba Cloud, Baidu AI Cloud</li>
+
+<li><strong>Challenger/Niche</strong>: دیگران</li>
+</ul>
+
+<p>Fujitsu تنها نماینده ژاپن در کل گزارش است – هیچ‌کدام از Hitachi, NEC یا NTT در لیست نیستند.</p>
+
+<h4>۲. دلایل انتخاب Fujitsu توسط Gartner (جزئیات فنی)</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>حوزه ارزیابی Gartner</th>
+<th>نقاط قوت Fujitsu</th>
+<th>ابزار/محصول کلیدی Fujitsu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Model Engineering &amp; Fine-tuning</td>
+<td>پلتفرم یکپارچه برای ساخت، fine-tuning و deployment مدل‌های generative با هزینه پایین</td>
+<td>Fujitsu Kozuchi (GenAI Platform)</td>
+</tr>
+<tr>
+<td>Data Governance &amp; Privacy</td>
+<td>سیستم Takane برای privacy-preserving AI + Federated Learning کاملاً عملیاتی</td>
+<td>Takane Service</td>
+</tr>
+<tr>
+<td>Enterprise Integration</td>
+<td>اتصال مستقیم با سیستم‌های legacy ژاپنی (mainframe) و SAP/Oracle</td>
+<td>Fujitsu Data Intelligence PaaS</td>
+</tr>
+<tr>
+<td>Responsible AI</td>
+<td>ابزارهای built-in برای bias detection, explainability و carbon footprint tracking</td>
+<td>Kozuchi AutoML + Responsible AI Dashboard</td>
+</tr>
+<tr>
+<td>Asia-Pacific Focus</td>
+<td>قوی‌ترین حضور در بازار ژاپن و آسیا (بیش از ۵۰٪ مشتریان enterprise در گزارش)</td>
+<td>۱۰+ پروژه بزرگ با شرکت‌های ژاپنی (Toyota, Mitsubishi, etc.)</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>Gartner به طور خاص از <strong>Fujitsu Kozuchi</strong> به عنوان &#8220;یکی از کامل‌ترین پلتفرم‌های GenAI enterprise-grade در آسیا&#8221; نام برد.</p>
+
+<h4>۳. عملکرد Fujitsu در سال ۲۰۲۵ (آمار رسمی شرکت)</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>معیار</th>
+<th>عدد ۲۰۲۵</th>
+<th>رشد نسبت به ۲۰۲۴</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>تعداد مشتریان Kozuchi</td>
+<td>بیش از ۳۵۰ شرکت</td>
+<td>+۲۱۰٪</td>
+</tr>
+<tr>
+<td>درآمد بخش AI &amp; Data</td>
+<td>حدود ۱.۸ میلیارد دلار</td>
+<td>+۶۸٪</td>
+</tr>
+<tr>
+<td>تعداد مدل‌های deploy شده</td>
+<td>بیش از ۱,۲۰۰ پروژه</td>
+<td>+۱۵۰٪</td>
+</tr>
+<tr>
+<td>سهم بازار GenAI در ژاپن</td>
+<td>رتبه ۱ (بالای NEC و NTT)</td>
+<td>&#8211;</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h4>۴. تأثیرات کوتاه‌مدت و بلندمدت</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>حوزه</th>
+<th>تأثیر کوتاه‌مدت (۲۰۲۶)</th>
+<th>تأثیر بلندمدت (۲۰۲۷+)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>بازار سهام</td>
+<td>سهام Fujitsu در توکیو +۷.۲٪ در روز اعلام</td>
+<td>احتمال ورود به شاخص Nikkei AI Leaders</td>
+</tr>
+<tr>
+<td>رقابت جهانی</td>
+<td>فشار بیشتر روی AWS/Azure/Google در بازار آسیا</td>
+<td>Fujitsu به عنوان جایگزین &#8220;غیرآمریکایی&#8221; برای شرکت‌های آسیایی</td>
+</tr>
+<tr>
+<td>مشتریان enterprise</td>
+<td>قراردادهای بزرگ جدید با شرکت‌های ژاپنی و آسیایی</td>
+<td>تبدیل به یکی از ۵ پلتفرم اصلی GenAI enterprise در جهان</td>
+</tr>
+<tr>
+<td>دولت ژاپن</td>
+<td>حمایت بیشتر (بودجه AI ژاپن ۲۰۲۶ احتمالاً به Fujitsu می‌رسد)</td>
+<td>تبدیل شدن به &#8220;قهرمان ملی&#8221; در استراتژی AI ژاپن</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h4>۵. واکنش‌های فوری (۲۰ نوامبر ۲۰۲۵)</h4>
+
+<ul>
+<li><strong>مدیرعامل Fujitsu (Takahito Tokita)</strong>: «این شناخت نشان می‌دهد ژاپن می‌تواند در AI جهانی پیشتاز باشد – نه فقط دنبال‌کننده.»</li>
+
+<li><strong>AWS Japan</strong>: تبریک گفت اما با اشاره به &#8220;رقابت سالم&#8221;.</li>
+
+<li><strong>وزارت اقتصاد ژاپن (METI)</strong>: اعلام کرد این موفقیت را در استراتژی AI ۲۰۳۰ برجسته خواهد کرد.</li>
+</ul>
+
+<h4>نتیجه‌گیری</h4>
+
+<p>این عنوان Gartner برای Fujitsu فقط یک لوح افتخار نیست – یک <strong>بلیت طلایی برای بازار enterprise آسیا</strong> است. در حالی که شرکت‌های آمریکایی (AWS, Azure, Google) در ژاپن و آسیای جنوب‌شرقی با نگرانی‌های &#8220;داده در آمریکا&#8221; و &#8220;تحریم‌های احتمالی&#8221; مواجه‌اند، Fujitsu حالا به عنوان گزینه &#8220;محلی، امن و کاملاً enterprise-ready&#8221; معرفی می‌شود.</p>
+
+<p>سال ۲۰۲۶ احتمالاً سالی خواهد بود که Fujitsu از یک شرکت &#8220;ژاپنی-محور&#8221; به یک بازیگر واقعی جهانی در GenAI تبدیل می‌شود – دقیقاً وقتی که بازار آسیا بزرگ‌ترین رشد GenAI را خواهد داشت.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p>پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تحقیقات"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-20T09:44:59.000Z","children":"۲۹ آبان ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","تحقیقات",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تحقیقات"}],["$","span","سخت-افزار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سخت افزار"}],["$","span","صنعت",{"className":"NewsExperience-module__WTt2zq__catChip","children":"صنعت"}]]]}],["$","h1",null,{"children":"Fujitsu تنها شرکت ژاپنی شناخته‌شده به عنوان Emerging Leader در Gartner برای Generative AI Engineering"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"سال ۲۰۲۶ احتمالاً سالی خواهد بود که Fujitsu از یک شرکت &#8220;ژاپنی-محور&#8221; به یک بازیگر واقعی جهانی در GenAI تبدیل می‌شود."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agentic-ai",{"children":["$","bdi",null,{"children":["#","Agentic AI"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","alibaba",{"children":["$","bdi",null,{"children":["#","Alibaba"]}]}],["$","span","azure",{"children":["$","bdi",null,{"children":["#","Azure"]}]}],["$","span","baidu",{"children":["$","bdi",null,{"children":["#","Baidu"]}]}],["$","span","emerging-leader",{"children":["$","bdi",null,{"children":["#","Emerging Leader"]}]}],["$","span","fujitsu",{"children":["$","bdi",null,{"children":["#","Fujitsu"]}]}],["$","span","gartner",{"children":["$","bdi",null,{"children":["#","Gartner"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-11353",{"href":"/fa/news/فوجیتسو-فناوری-همکاری-چندعامل-ai-را-برای","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-01T09:57:04.000Z","children":"۱۰ آذر ۱۴۰۴"}],["$","h3",null,{"children":"فوجیتسو فناوری همکاری چندعامل AI را برای بهینه‌سازی امن توسعه داد"}],["$","p",null,{"children":"همکاری عامل‌های AI را ایمن‌تر می‌کند، می‌تواند بازار enterprise AI آسیا را ۲۰٪ رشد دهد و رقابت با AWS را شدیدتر کند."}]]}],["$","$L3","legacy-10862",{"href":"/fa/news/nvidia-blackwell-ultra-b300-با-۳۰٪-عملکرد-بیشتر-در-راه-است","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-19T09:57:35.000Z","children":"۲۸ آبان ۱۴۰۴"}],["$","h3",null,{"children":"Nvidia Blackwell Ultra (B300) با ۳۰٪ عملکرد بیشتر در راه است"}],["$","p",null,{"children":"کمبود GPU ادامه دارد اما قیمت inference را تا ۲۵٪ کاهش خواهد داد؛ رقابت با چیپ‌های چینی (Huawei Ascend) شدیدتر می‌شود."}]]}],["$","$L3","legacy-12014",{"href":"/fa/news/meta-مدل-llama-4-1-را-با-قابلیتهای-agentic-پیشرفته-منتش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-17T10:37:03.000Z","children":"۲۶ آذر ۱۴۰۴"}],["$","h3",null,{"children":"Meta مدل Llama 4.1 را با قابلیت‌های agentic پیشرفته منتشر کرد، دقت ۹۸٪ در وظایف زنجیره‌ای"}],["$","p",null,{"children":"مدل‌های باز را پیشرفته‌تر می‌کند، ممکن است ۲۵٪ توسعه‌دهندگان را به Llama سوق دهد و رقابت با Claude را داغ‌تر سازد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/افزایش-شدید-سرمایهگذاری-در-هوش-مصنوع","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"افزایش شدید سرمایه‌گذاری در هوش مصنوعی و نگرانی از بدهی شرکت‌های بزرگ"}]]}],["$","$L3",null,{"href":"/fa/news/nokia-ساختار-سازمانی-خود-را-برای-تمرکز-کامل","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"Nokia ساختار سازمانی خود را برای تمرکز کامل روی زیرساخت AI ساده‌سازی کرد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Fujitsu تنها شرکت ژاپنی شناخته‌شده به عنوان Emerging Leader در Gartner برای Generative AI Engineering | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"سال ۲۰۲۶ احتمالاً سالی خواهد بود که Fujitsu از یک شرکت &#8220;ژاپنی-محور&#8221; به یک بازیگر واقعی جهانی در GenAI تبدیل می‌شود."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/fujitsu-%D8%AA%D9%86%D9%87%D8%A7-%D8%B4%D8%B1%DA%A9%D8%AA-%DA%98%D8%A7%D9%BE%D9%86%DB%8C-%D8%B4%D9%86%D8%A7%D8%AE%D8%AA%D9%87%D8%B4%D8%AF%D9%87-%D8%A8%D9%87-%D8%B9%D9%86%D9%88%D8%A7%D9%86-eme/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/fujitsu-%D8%AA%D9%86%D9%87%D8%A7-%D8%B4%D8%B1%DA%A9%D8%AA-%DA%98%D8%A7%D9%BE%D9%86%DB%8C-%D8%B4%D9%86%D8%A7%D8%AE%D8%AA%D9%87%D8%B4%D8%AF%D9%87-%D8%A8%D9%87-%D8%B9%D9%86%D9%88%D8%A7%D9%86-eme/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/fujitsu-%D8%AA%D9%86%D9%87%D8%A7-%D8%B4%D8%B1%DA%A9%D8%AA-%DA%98%D8%A7%D9%BE%D9%86%DB%8C-%D8%B4%D9%86%D8%A7%D8%AE%D8%AA%D9%87%D8%B4%D8%AF%D9%87-%D8%A8%D9%87-%D8%B9%D9%86%D9%88%D8%A7%D9%86-eme/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/fujitsu-%D8%AA%D9%86%D9%87%D8%A7-%D8%B4%D8%B1%DA%A9%D8%AA-%DA%98%D8%A7%D9%BE%D9%86%DB%8C-%D8%B4%D9%86%D8%A7%D8%AE%D8%AA%D9%87%D8%B4%D8%AF%D9%87-%D8%A8%D9%87-%D8%B9%D9%86%D9%88%D8%A7%D9%86-eme/"}],["$","meta","16",{"property":"og:title","content":"Fujitsu تنها شرکت ژاپنی شناخته‌شده به عنوان Emerging Leader در Gartner برای Generative AI Engineering"}],["$","meta","17",{"property":"og:description","content":"سال ۲۰۲۶ احتمالاً سالی خواهد بود که Fujitsu از یک شرکت &#8220;ژاپنی-محور&#8221; به یک بازیگر واقعی جهانی در GenAI تبدیل می‌شود."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/fujitsu-%D8%AA%D9%86%D9%87%D8%A7-%D8%B4%D8%B1%DA%A9%D8%AA-%DA%98%D8%A7%D9%BE%D9%86%DB%8C-%D8%B4%D9%86%D8%A7%D8%AE%D8%AA%D9%87%D8%B4%D8%AF%D9%87-%D8%A8%D9%87-%D8%B9%D9%86%D9%88%D8%A7%D9%86-eme/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"Fujitsu تنها شرکت ژاپنی شناخته‌شده به عنوان Emerging Leader در Gartner برای Generative AI Engineering"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-11-20T09:44:59.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-11-20T09:45:39.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"Fujitsu تنها شرکت ژاپنی شناخته‌شده به عنوان Emerging Leader در Gartner برای Generative AI Engineering"}]
+20:["$","meta","30",{"name":"twitter:description","content":"سال ۲۰۲۶ احتمالاً سالی خواهد بود که Fujitsu از یک شرکت &#8220;ژاپنی-محور&#8221; به یک بازیگر واقعی جهانی در GenAI تبدیل می‌شود."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"Fujitsu تنها شرکت ژاپنی شناخته‌شده به عنوان Emerging Leader در Gartner برای Generative AI Engineering"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

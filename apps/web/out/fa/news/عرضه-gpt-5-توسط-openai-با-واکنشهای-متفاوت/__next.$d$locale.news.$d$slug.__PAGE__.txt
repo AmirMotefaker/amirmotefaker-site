@@ -1,0 +1,144 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7c8,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/عرضه-gpt-5-توسط-openai-با-واکنشهای-متفاوت#article","headline":"عرضه GPT-5 توسط OpenAI با واکنش‌های متفاوت","description":"OpenAI مدل GPT-5 را ارائه کرده که وعده “سطح Ph.D.” را برای کاربران رایگان داشت، اما بلافاصله با انتقادات به‌خاطر خطاهای پایه‌ای در ریاضیات و جغرافیا مواجه شد. این واکنش‌ها نشان می‌دهند که سطح انتظارات عمومی از AI تا چه حد بالا رفته است. با وجود این، سم آلتمن (مدیر عامل OpenAI) اعلام کرد که تیم در حال رفع این مشکلات است","inLanguage":"fa-IR","datePublished":"2025-08-12T14:45:42.000Z","dateModified":"2025-08-12T14:50:17.000Z","articleSection":"هوش مصنوعی","keywords":"AI, ChatGPT, GPT-5, OpenAI, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/عرضه-gpt-5-توسط-openai-با-واکنشهای-متفاوت"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/عرضه-gpt-5-توسط-openai-با-واکنشهای-متفاوت#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/عرضه-gpt-5-توسط-openai-با-واکنشهای-متفاوت"}]}]}4:T2829,<p>OpenAI مدل GPT-5 را ارائه کرده که وعده “سطح Ph.D.” را برای کاربران رایگان داشت، اما بلافاصله با انتقادات به‌خاطر <a href="https://www.wired.com/story/openai-gpt-5-backlash-sam-altman/" target="_blank">خطاهای پایه‌ای در ریاضیات و جغرافیا</a> مواجه شد. این واکنش‌ها نشان می‌دهند که سطح انتظارات عمومی از AI تا چه حد بالا رفته است. با وجود این، <a href="https://www.axios.com/2025/08/12/gpt-5-bumpy-launch-openai" target="_blank">سم آلتمن (مدیر عامل OpenAI)</a> اعلام کرد که تیم در حال رفع این مشکلات است.<br><strong>تحلیل:</strong> این مسئله تأکید می‌کند که حتی پیشرفت‌های عظیم فناوری نیز نیازمند <a href="https://www.tomsguide.com/ai/chatgpt/chatgpt-5-users-are-not-impressed-heres-why-it-feels-like-a-downgrade" target="_blank">پذیرش تدریجی و رفع تدریجی نقص‌ها</a> هستند. این تجربه می‌تواند الگوی مفیدی برای سایر توسعه‌دهندگان AI باشد تا ضمن مدیریت تبلیغات، به شفاف‌سازی انتظارات بپردازند.</p>
+
+<h3>تحلیل: عرضه GPT-5 با واکنش‌های ترکیبی</h3>
+
+<h4>1. رویداد عرضه و نوآوری‌های فنی</h4>
+
+<ul>
+<li><strong>روانسازی جامع:</strong> در تاریخ ۷ آگوست ۲۰۲۵، OpenAI مدل GPT-5 را برای همه کاربران رایگان و اشتراک‌دار ChatGPT و همچنین از طریق API عرضه کرد. این مدل شامل چهار نسخه — استاندارد، مینی، نانو، و پرو — همراه با حالت «تفکر» (Thinking Mode) برای انجام پرس‌وجوهای پیچیده‌تر بود.</li>
+
+<li><strong>قابلیت‌های پیشرفته:</strong> GPT-5 با عملکردی در سطح Ph.D. در حوزه‌هایی مانند ریاضی، کدنویسی، تشخیص چندرسانه‌ای و سلامت همراه بود. به‌عنوان مثال، در معیارهای کدنویسی «SWE-bench Verified» ۷۴.۹٪ و در «Aider Polyglot» ۸۸٪ امتیاز گرفت؛ همچنین نرخ خطای کمتر در تولید واقعی مشهود بود.</li>
+
+<li><strong>هزینه‌های اقتصادی:</strong> قیمت ورودی و خروجی مدل بالاتر بود (مثلاً $1.25 برای هر میلیون توکن ورودی و $10 برای خروجی) تا اجرای سطح تولیدی آن توجیه‌پذیر باشد.</li>
+</ul>
+
+<h4>2. خطاها و مسائل فنی در ارائه داده‌ها</h4>
+
+<ul>
+<li><strong>اشتباهات بصری:</strong> در ارائه ویژگی‌ها، نمودارهایی نشان‌دهنده نتایج بهتر برای GPT-5 بودند اما به‌صورت گرافیکی خلاف آن را نمایش می‌دادند؛ به‌عنوان مثال بارهای نموداری با عدد ۵۰٪ کوچکتر از بار ۴۷٪ بودند، و تصحیح عددی بعداً به ۱۶.۵٪ انجام شد.</li>
+</ul>
+
+<h4>3. واکنش کاربران: ناامیدی و سردرگمی</h4>
+
+<ul>
+<li><strong>بازخورد منفی گسترده:</strong> کاربران در ردیت، تا حدود ۵٬۰۰۰ نفر، خوشنود نبودند و از مدل به‌عنوان «پسرفت» یاد کردند. آن‌ها پاسخ‌هایی کوتاه‌تر، کمتر مفید و با لحن عصبی‌تر دریافت کرده‌اند. همچنین امکان بازگشت به نسخه‌های قبلی مانند GPT-4o تاثیری محدود داشت.</li>
+
+<li><strong>تغییر در لحن و شخصیت:</strong> بسیاری از کاربران لحنی &#8220;سرد&#8221; و فاصله‌دار را تجربه کردند که با لحن انسانی‌تر GPT-4o تفاوت داشت. برخی GPT-5 را «مأمور خسته» یا «منشی عصبی» توصیف کردند.</li>
+</ul>
+
+<h4>4. واکنش پلتفرم و OpenAI</h4>
+
+<ul>
+<li><strong>عیب‌زدایی‌های فوری:</strong> OpenAI نسخه GPT-4o را برای مشترکین Plus دوباره فعال کرد، موقتاً مدل سوئیچ خودکار را بهبود بخشید و قول داد گزینه‌های دستی برای حالت ‘‘تفکر’’ اضافه شود.</li>
+
+<li><strong>واکنش سم آلتمن:</strong> او پذیرش کرد که عرضه «بیشتر از آنچه انتظار داشتیم پرموج بود»، اما تأکید کرد که ساخت شبکه کاربری گسترده و پیشرفت در مقیاس همچنان هدف اصلی است.</li>
+</ul>
+
+<h4>5. دیدگاه‌های بلندمدت و مسیر پیش رو</h4>
+
+<ul>
+<li><strong>مرحله‌ای از مسیر به سوی AGI:</strong> آلتمن اعلام کرد که GPT-5 گامی مهم به سمت AGI است، اما هنوز فاقد یادگیری خودمختار واقعی است که ویژگی‌های ضروری AGI محسوب می‌شود.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<p>عرضه GPT-5 در ۷ آگوست ۲۰۲۵، ترکیبی از نوآوری فنی قابل‌توجه و واکنش‌های نامطلوب از سوی کاربران بود. اگرچه در معیارهای عملکردی و قابلیت‌های فنی جهش‌هایی ایجاد شد، اما مشکلات اجرایی، بالا بودن انتظارات عمومی، و تغییر ناگهانی در تجربه کاربری، زمینه‌ساز ناامیدی شد. پاسخ OpenAI با برگرداندن گزینه‌های قبلی و اصلاح راهکارها نمونه‌ای از مدیریت آسیب در به‌روزرسانی‌های فناوری است. این عرضه، در عین حال، نمایانگر چالش‌های بنیادینی است که مسیر دستیابی به AGI را هموار می‌سازد.</p>
+
+<p>در گزارش‌ها و بازخورد کاربران بعد از عرضه <strong>GPT-5</strong>، دو مشکل پرتکرار و مهم دیده می‌شود که ارزش تحلیل دارند:</p>
+<hr>
+<h3><strong>پاسخ‌های کوتاه‌تر و کم‌عمق‌تر نسبت به GPT-4o</strong></h3>
+
+<ul>
+<li><strong>شرح مشکل:</strong><br>کاربران در ردیت و توییتر گفتند که GPT-5 در مقایسه با GPT-4o، تمایل دارد پاسخ‌ها را کوتاه، ساده و گاهی سطحی ارائه دهد—even وقتی که درخواست پاسخ تحلیلی یا طولانی بوده.</li>
+
+<li><strong>ریشه احتمالی:</strong><br>به نظر می‌رسد تنظیمات «alignment» یا «safety» مدل به‌گونه‌ای بهینه‌سازی شده که خطر تولید اطلاعات نادرست (hallucination) را کاهش دهد. این امر باعث محافظه‌کاری بیش‌ازحد مدل در جزئیات و توضیحات شده است.</li>
+
+<li><strong>پیامد:</strong><br>این تغییر باعث شد کاربرانی که به GPT به‌عنوان یک ابزار یادگیری و تحقیق وابسته بودند، احساس کنند که کیفیت خروجی پایین آمده و نیاز به پیگیری‌های مکرر (follow-up prompts) پیدا کنند، که بهره‌وری را کاهش می‌دهد.</li>
+</ul>
+<hr>
+<h3>۲. <strong>تغییر در لحن و شخصیت (احساس «سرد» و رسمی بودن بیش‌ازحد)</strong></h3>
+
+<ul>
+<li><strong>شرح مشکل:</strong><br>بسیاری از کاربران گفتند که GPT-5 نسبت به GPT-4o حس انسانی و دوستانه کمتری دارد. لحن مکالمات رسمی‌تر، خشک‌تر و حتی گاهی «عصبی» یا «مأمور اداری» توصیف شد.</li>
+
+<li><strong>ریشه احتمالی:</strong><br>این تغییر می‌تواند ناشی از بازطراحی سیستم <em>persona</em> و <em>style prompt</em> داخلی مدل باشد تا برای استفاده سازمانی و تجاری ایمن‌تر شود.</li>
+
+<li><strong>پیامد:</strong><br>این تغییر لحن، تجربه کاربر را به‌ویژه برای مکالمات خلاقانه یا نیازمند همدلی تضعیف کرد. برند ChatGPT تا حدی بر حس «همراه هوشمند» بنا شده بود، و این فاصله عاطفی باعث شد کاربران حس کنند با یک «ماشین بی‌روح» صحبت می‌کنند.</li>
+</ul>
+
+<h4>در این جدول، تفاوت‌های <strong>GPT-4o</strong> و <strong>GPT-5</strong> را براساس دو مشکل اصلی گزارش‌شده توسط کاربران می‌بینی:</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ویژگی / مشکل</th>
+<th>GPT-4o</th>
+<th>GPT-5</th>
+<th>تحلیل اثر تغییر</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>طول و عمق پاسخ‌ها</strong></td>
+<td>تمایل به ارائه پاسخ‌های نسبتاً بلند، با جزئیات و مثال‌های بیشتر—even در حالت پیش‌فرض.</td>
+<td>پاسخ‌ها کوتاه‌تر، ساده‌تر و محافظه‌کارانه‌تر—even در پرسش‌های تحلیلی.</td>
+<td>بهینه‌سازی برای کاهش خطا باعث محافظه‌کاری بیش از حد شده و نیاز به درخواست‌های پی‌درپی را افزایش داده.</td>
+</tr>
+<tr>
+<td><strong>لحن و شخصیت مکالمه</strong></td>
+<td>لحن دوستانه‌تر، محاوره‌ای و در برخی موارد شوخ‌طبع؛ حس «همراه هوشمند».</td>
+<td>لحن رسمی‌تر، خشک‌تر و گاهی «بی‌روح» یا «عصبی»؛ شبیه یک دستیار اداری.</td>
+<td>احتمالاً برای استفاده سازمانی و ایمنی محتوایی تغییر کرده، اما باعث کاهش جذابیت برای کاربران عادی شده.</td>
+</tr>
+</tbody>
+</table>
+</figure>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-12T14:45:42.000Z","children":"۲۱ مرداد ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"عرضه GPT-5 توسط OpenAI با واکنش‌های متفاوت"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"OpenAI مدل GPT-5 را ارائه کرده که وعده “سطح Ph.D.” را برای کاربران رایگان داشت، اما بلافاصله با انتقادات به‌خاطر خطاهای پایه‌ای در ریاضیات و جغرافیا مواجه شد. این واکنش‌ها نشان می‌دهند که سطح انتظارات عمومی از AI تا چه حد بالا رفته است. با وجود این، سم آلتمن (مدیر عامل OpenAI) اعلام کرد که تیم در حال رفع این مشکلات است"}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2c:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2d:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","gpt-5",{"children":["$","bdi",null,{"children":["#","GPT-5"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-5640",{"href":"/fa/news/gpt-5-بهعنوان-پیشرفتهترین-مدل-openai-معرفی-ش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-08-09T11:15:51.000Z","children":"۱۸ مرداد ۱۴۰۴"}],["$","h3",null,{"children":"GPT-5 به‌عنوان پیشرفته‌ترین مدل OpenAI معرفی شد"}],["$","p",null,{"children":"یک سیستم یکپارچه است که بسته به نیاز، بین پاسخ سریع و «تفکر عمیق» (reasoning) سوئیچ می‌کند. این کنترل توسط یک روتر بلادرنگ انجام می‌شود که به‌طور خودکار مدل مناسب را انتخاب می‌نماید — بنابراین کاربران خودشان نیازی به انتخاب مدل ندارند و همه‌چیز خودکار اتفاق می‌افتد."}]]}],["$","$L3","legacy-12808",{"href":"/fa/news/شرکتهای-فناوری-چینی-به-رهبری-zhipu-ai-در-بور","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-11T08:00:01.000Z","children":"۲۱ دی ۱۴۰۴"}],["$","h3",null,{"children":"شرکت‌های فناوری چینی به رهبری Zhipu AI در بورس هنگ‌کنگ رشد کردند"}],["$","p",null,{"children":"بازار AI آسیا را تقویت می‌کند، ممکن است ۲۵٪ سرمایه‌گذاری در AI چینی افزایش یابد."}]]}],["$","$L3","legacy-12545",{"href":"/fa/news/بهترین-و-بدترین-ai-۲۰۲۵-درسهای-پایان-سا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-02T08:30:08.000Z","children":"۱۲ دی ۱۴۰۴"}],["$","h3",null,{"children":"بهترین و بدترین AI ۲۰۲۵: درس‌های پایان سال"}],["$","p",null,{"children":"نوآوری را محتاط‌تر می‌کند، ممکن است ۲۰٪ تمرکز روی ایمنی افزایش دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/سقوط-۲۹٪-ارزش-سهام-bigbear-ai-پس-از-اعلام-عملکرد","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"سقوط ۲۹٪ ارزش سهام BigBear.ai پس از اعلام عملکرد مالی ضعیف"}]]}],["$","$L3",null,{"href":"/fa/news/تاسیس-آکادمی-هوش-مصنوعی-در-فیلیپین-برا","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"تاسیس آکادمی هوش مصنوعی در فیلیپین برای توانمندسازی نیروی کار"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"عرضه GPT-5 توسط OpenAI با واکنش‌های متفاوت | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"OpenAI مدل GPT-5 را ارائه کرده که وعده “سطح Ph.D.” را برای کاربران رایگان داشت، اما بلافاصله با انتقادات به‌خاطر خطاهای پایه‌ای در ریاضیات و جغرافیا مواجه شد. این واکنش‌ها نشان می‌دهند که سطح انتظارات عمومی از AI تا چه حد بالا رفته است. با وجود این، سم آلتمن (مدیر عامل OpenAI) اعلام کرد که تیم در حال رفع این مشکلات است"}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%B9%D8%B1%D8%B6%D9%87-gpt-5-%D8%AA%D9%88%D8%B3%D8%B7-openai-%D8%A8%D8%A7-%D9%88%D8%A7%DA%A9%D9%86%D8%B4%D9%87%D8%A7%DB%8C-%D9%85%D8%AA%D9%81%D8%A7%D9%88%D8%AA/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%B9%D8%B1%D8%B6%D9%87-gpt-5-%D8%AA%D9%88%D8%B3%D8%B7-openai-%D8%A8%D8%A7-%D9%88%D8%A7%DA%A9%D9%86%D8%B4%D9%87%D8%A7%DB%8C-%D9%85%D8%AA%D9%81%D8%A7%D9%88%D8%AA/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%B9%D8%B1%D8%B6%D9%87-gpt-5-%D8%AA%D9%88%D8%B3%D8%B7-openai-%D8%A8%D8%A7-%D9%88%D8%A7%DA%A9%D9%86%D8%B4%D9%87%D8%A7%DB%8C-%D9%85%D8%AA%D9%81%D8%A7%D9%88%D8%AA/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%B9%D8%B1%D8%B6%D9%87-gpt-5-%D8%AA%D9%88%D8%B3%D8%B7-openai-%D8%A8%D8%A7-%D9%88%D8%A7%DA%A9%D9%86%D8%B4%D9%87%D8%A7%DB%8C-%D9%85%D8%AA%D9%81%D8%A7%D9%88%D8%AA/"}],["$","meta","16",{"property":"og:title","content":"عرضه GPT-5 توسط OpenAI با واکنش‌های متفاوت"}],["$","meta","17",{"property":"og:description","content":"OpenAI مدل GPT-5 را ارائه کرده که وعده “سطح Ph.D.” را برای کاربران رایگان داشت، اما بلافاصله با انتقادات به‌خاطر خطاهای پایه‌ای در ریاضیات و جغرافیا مواجه شد. این واکنش‌ها نشان می‌دهند که سطح انتظارات عمومی از AI تا چه حد بالا رفته است. با وجود این، سم آلتمن (مدیر عامل OpenAI) اعلام کرد که تیم در حال رفع این مشکلات است"}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%B9%D8%B1%D8%B6%D9%87-gpt-5-%D8%AA%D9%88%D8%B3%D8%B7-openai-%D8%A8%D8%A7-%D9%88%D8%A7%DA%A9%D9%86%D8%B4%D9%87%D8%A7%DB%8C-%D9%85%D8%AA%D9%81%D8%A7%D9%88%D8%AA/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}]}],"$L2b"]}]
+f:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+15:true
+2e:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1c:["$","meta","24",{"property":"og:image:alt","content":"عرضه GPT-5 توسط OpenAI با واکنش‌های متفاوت"}]
+1d:["$","meta","25",{"property":"og:type","content":"article"}]
+1e:["$","meta","26",{"property":"article:published_time","content":"2025-08-12T14:45:42.000Z"}]
+1f:["$","meta","27",{"property":"article:modified_time","content":"2025-08-12T14:50:17.000Z"}]
+20:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+21:["$","meta","29",{"name":"twitter:title","content":"عرضه GPT-5 توسط OpenAI با واکنش‌های متفاوت"}]
+22:["$","meta","30",{"name":"twitter:description","content":"OpenAI مدل GPT-5 را ارائه کرده که وعده “سطح Ph.D.” را برای کاربران رایگان داشت، اما بلافاصله با انتقادات به‌خاطر خطاهای پایه‌ای در ریاضیات و جغرافیا مواجه شد. این واکنش‌ها نشان می‌دهند که سطح انتظارات عمومی از AI تا چه حد بالا رفته است. با وجود این، سم آلتمن (مدیر عامل OpenAI) اعلام کرد که تیم در حال رفع این مشکلات است"}]
+23:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+24:["$","meta","32",{"name":"twitter:image:alt","content":"عرضه GPT-5 توسط OpenAI با واکنش‌های متفاوت"}]
+25:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+26:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+27:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+28:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+29:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2a:["$","$L2e","38",{}]
+2b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

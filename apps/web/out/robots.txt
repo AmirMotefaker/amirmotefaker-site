@@ -1,0 +1,92 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /fa/login
+Disallow: /en/login
+Disallow: /fa/sign-in
+Disallow: /en/sign-in
+Disallow: /fa/sign-up
+Disallow: /en/sign-up
+
+User-Agent: Googlebot
+Allow: /
+Disallow: /api/
+Disallow: /fa/login
+Disallow: /en/login
+Disallow: /fa/sign-in
+Disallow: /en/sign-in
+Disallow: /fa/sign-up
+Disallow: /en/sign-up
+
+User-Agent: Bingbot
+Allow: /
+Disallow: /api/
+Disallow: /fa/login
+Disallow: /en/login
+Disallow: /fa/sign-in
+Disallow: /en/sign-in
+Disallow: /fa/sign-up
+Disallow: /en/sign-up
+
+User-Agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /fa/login
+Disallow: /en/login
+Disallow: /fa/sign-in
+Disallow: /en/sign-in
+Disallow: /fa/sign-up
+Disallow: /en/sign-up
+
+User-Agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+Disallow: /fa/login
+Disallow: /en/login
+Disallow: /fa/sign-in
+Disallow: /en/sign-in
+Disallow: /fa/sign-up
+Disallow: /en/sign-up
+
+User-Agent: Claude-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /fa/login
+Disallow: /en/login
+Disallow: /fa/sign-in
+Disallow: /en/sign-in
+Disallow: /fa/sign-up
+Disallow: /en/sign-up
+
+User-Agent: Claude-User
+Allow: /
+Disallow: /api/
+Disallow: /fa/login
+Disallow: /en/login
+Disallow: /fa/sign-in
+Disallow: /en/sign-in
+Disallow: /fa/sign-up
+Disallow: /en/sign-up
+
+User-Agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Disallow: /fa/login
+Disallow: /en/login
+Disallow: /fa/sign-in
+Disallow: /en/sign-in
+Disallow: /fa/sign-up
+Disallow: /en/sign-up
+
+User-Agent: Perplexity-User
+Allow: /
+Disallow: /api/
+Disallow: /fa/login
+Disallow: /en/login
+Disallow: /fa/sign-in
+Disallow: /en/sign-in
+Disallow: /fa/sign-up
+Disallow: /en/sign-up
+
+Host: https://amirmotefaker.ir
+Sitemap: https://amirmotefaker.ir/sitemap.xml

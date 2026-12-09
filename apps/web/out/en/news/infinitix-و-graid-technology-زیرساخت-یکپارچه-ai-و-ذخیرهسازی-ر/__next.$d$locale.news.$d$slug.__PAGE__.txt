@@ -1,0 +1,146 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7a0,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/infinitix-و-graid-technology-زیرساخت-یکپارچه-ai-و-ذخیرهسازی-ر#article","headline":"INFINITIX و Graid Technology زیرساخت یکپارچه AI و ذخیره‌سازی را معرفی می‌کنند","description":"شرکت INFINITIX اعلام کرده است که در نمایشگاه Tech Week سن‌بیاس قصد دارد زیرساختی یکپارچه برای AI ارائه کند که ترکیبی از مدیریت منابع GPU و ذخیره‌سازی پیشرفته است، با همکاری Graid Technology.","inLanguage":"en-US","datePublished":"2025-10-03T13:09:20.000Z","dateModified":"2025-10-03T13:39:19.000Z","articleSection":"ذخیره‌سازی","keywords":"AI, AMD, AWS, Graid Technology, H100, INFINITIX, MI300X, Nvidia, SupremeStore, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/infinitix-و-graid-technology-زیرساخت-یکپارچه-ai-و-ذخیرهسازی-ر"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/infinitix-و-graid-technology-زیرساخت-یکپارچه-ai-و-ذخیرهسازی-ر#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"ذخیره‌سازی","item":"https://amirmotefaker.ir/en/news/infinitix-و-graid-technology-زیرساخت-یکپارچه-ai-و-ذخیرهسازی-ر"}]}]}4:T27f9,<p>شرکت <a href="https://www.prnewswire.com/apac/news-releases/infinitix-to-showcase-next-generation-ai-infrastructure-with-graid-technology-at-tech-week-singapore-2025-302573448.html" target="_blank">INFINITIX</a> اعلام کرده است که در نمایشگاه Tech Week سن‌بیاس قصد دارد زیرساختی یکپارچه برای AI ارائه کند که ترکیبی از مدیریت منابع GPU و ذخیره‌سازی پیشرفته است، با همکاری Graid Technology.</p>
+
+<ul>
+<li>پلتفرم <strong>AI-Stack</strong> این شرکت قادر است از بهره‌وری GPU به بیش از ۹۰٪ برسد، زمان اجرای کاری را تا ۱۰ برابر سریع‌تر کند و محیط راه‌اندازی را در تنها یک دقیقه فراهم نماید.</li>
+
+<li>در کنار آن، سیستم ذخیره‌سازی پیشرفته <strong>SupremeStore</strong> با توان عملیاتی بالا و I/O بهینه، تنگناهای ذخیره‌سازی داده را کاهش می‌دهد.</li>
+</ul>
+
+<p><strong>تحلیل:</strong></p>
+
+<ul>
+<li>این حرکت نشان‌دهنده تمرکز بیشتر صنعت بر <strong>هماهنگی میان محاسبه (compute)</strong> و <strong>ذخیره‌سازی (storage)</strong> است؛ یکی از چالش‌های اصلی در پیاده‌سازی AI بزرگ.</li>
+
+<li>اگر این راهکار بتواند کارایی و سرعت را بهبود دهد، شرکت‌ها را قادر می‌سازد مدل‌های بزرگ‌تر را با هزینه کمتر عملیاتی کنند.</li>
+
+<li>اما رقابت شدید است: بزرگان مثل Nvidia، AMD، AWS هم در این حوزه فعال‌اند. INFINITIX باید در عملکرد و مقبولیت خریداران متمایز باشد.</li>
+
+<li>پذیرش در بازارهای مختلف بستگی به قابلیت ادغام با اکوسیستم فعلی شرکت‌ها (cloud، دیتاسنتر داخلی) دارد.</li>
+</ul>
+
+<h3>۱. <strong>ماهیت نوآوری</strong></h3>
+
+<p>این خبر به یکی از چالش‌های اصلی <strong>AI در مقیاس بزرگ</strong> می‌پردازد: هماهنگی میان <strong>GPU</strong> (قدرت محاسباتی) و <strong>Storage</strong> (ذخیره‌سازی داده).</p>
+
+<ul>
+<li>پلتفرم <strong>AI-Stack</strong> ادعا می‌کند:
+<ul>
+<li>بهره‌وری GPU را تا <strong>۹۰٪+</strong> افزایش می‌دهد.</li>
+
+<li>زمان اجرای کاری (job runtime) را تا <strong>۱۰ برابر سریع‌تر</strong> می‌کند.</li>
+
+<li>راه‌اندازی محیط (deployment) را به <strong>یک دقیقه</strong> کاهش می‌دهد.</li>
+</ul>
+</li>
+
+<li>در کنار آن، سیستم <strong>SupremeStore</strong> از Graid Technology تنگناهای ذخیره‌سازی (storage bottlenecks) را هدف قرار داده و توان عملیاتی (throughput) بالاتر و I/O بهینه ارائه می‌دهد.</li>
+</ul>
+
+<p>این یعنی تلاش برای ایجاد یک <strong>زیرساخت end-to-end</strong> که هم محاسبات و هم داده را همزمان بهینه کند.</p>
+<hr>
+<h3>۲. <strong>اهمیت استراتژیک</strong></h3>
+
+<ul>
+<li><strong>گلوگاه فعلی AI:</strong> حتی اگر GPUهای پرقدرت (مثل H100 یا MI300X) در دسترس باشند، اگر داده سریع نرسد، GPU بیکار می‌ماند → بهره‌وری پایین و هزینه زیاد.</li>
+
+<li><strong>ارزش این راهکار:</strong> اگر AI-Stack + SupremeStore واقعاً بتواند GPUها را نزدیک به حداکثر ظرفیتشان به کار گیرد، هزینه آموزش و استقرار مدل‌ها (TCO) به شدت پایین می‌آید.</li>
+
+<li><strong>بازار هدف:</strong> شرکت‌هایی که دیتاسنتر داخلی (on-prem) دارند یا پروژه‌های <strong>AI enterprise</strong> با بار کاری سنگین اجرا می‌کنند.</li>
+</ul>
+<hr>
+<h3>۳. <strong>مقایسه با رقبا</strong></h3>
+
+<ul>
+<li><strong>NVIDIA:</strong> با <strong>DGX SuperPOD</strong> و <strong>NVLink + GPUDirect Storage</strong> به دنبال همین هدف است.</li>
+
+<li><strong>AMD + ROCm:</strong> تمرکز روی GPU efficiency و storage integration.</li>
+
+<li><strong>AWS / Azure / GCP:</strong> راهکارهای ابری یکپارچه که compute + storage را در مقیاس hyperscale عرضه می‌کنند.</li>
+</ul>
+
+<p>در این فضا، <strong>INFINITIX + Graid</strong> باید <strong>مزیت niche</strong> ارائه کنند:</p>
+
+<ul>
+<li>شاید تمرکز روی <strong>سهولت راه‌اندازی</strong> (deployment در یک دقیقه) و <strong>هزینه کمتر برای سازمان‌های غیرhyperscaler</strong>.</li>
+
+<li>یا <strong>انعطاف بالاتر برای مشتریانی که نمی‌خواهند vendor lock-in (قفل‌شدگی به یک تأمین‌کننده مثل AWS یا NVIDIA) داشته باشند</strong>.</li>
+</ul>
+<hr>
+<h3>۴. <strong>چالش‌ها</strong></h3>
+
+<ol>
+<li><strong>اعتماد و مقیاس‌پذیری:</strong> شرکت‌ها باید مطمئن شوند این زیرساخت در بارهای کاری واقعی (نه فقط benchmark) هم کارآمد است.</li>
+
+<li><strong>رقابت برندهای بزرگ:</strong> غول‌ها مثل NVIDIA و AWS مزیت اکوسیستم و مشتریان تثبیت‌شده دارند.</li>
+
+<li><strong>ادغام با سیستم‌های موجود:</strong> بازار به شدت به راهکارهایی نیاز دارد که بتوانند بدون بازطراحی کامل دیتاسنتر، پیاده‌سازی شوند.</li>
+
+<li><strong>امنیت داده:</strong> وقتی ذخیره‌سازی با AI یکپارچه می‌شود، حملات به storage می‌تواند تهدید جدی باشد.</li>
+</ol>
+<hr>
+<h3>۵. <strong>چشم‌انداز</strong></h3>
+
+<ul>
+<li>اگر موفق شوند، این همکاری می‌تواند نمونه‌ای از <strong>نسل جدید &#8220;AI Infrastructure as a Service&#8221; در مقیاس سازمانی</strong> باشد.</li>
+
+<li>در کوتاه‌مدت: جذاب برای شرکت‌های <strong>mid-size</strong> که می‌خواهند به AI وارد شوند ولی هزینه hyperscale cloud برایشان زیاد است.</li>
+
+<li>در بلندمدت: ممکن است هدف خرید (acquisition) توسط غول‌های بزرگ‌تر شوند تا فناوری SupremeStore + AI-Stack را جذب کنند.</li>
+</ul>
+<hr>
+<p>✅ <strong>جمع‌بندی:</strong><br>حرکت INFINITIX و Graid نشانه‌ای است از اینکه نبرد اصلی AI فقط در سطح مدل‌ها یا GPUها نیست، بلکه در <strong>هماهنگی کل زنجیره compute + storage</strong> است. اگر وعده‌های کارایی و سرعت واقعاً در عمل اثبات شوند، این محصول می‌تواند سهم قابل‌توجهی از بازار <strong>AI infrastructure</strong> را بگیرد، هرچند رقابت با بازیگران تثبیت‌شده مثل NVIDIA و hyperscalers آسان نخواهد بود.<br><br></p>
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+<p><strong>۲- سیناپ: <br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+<p><strong>۳- ماپرا: <br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+<p><strong>۴- سخت‌افزار: <br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+<p><strong>۵- نیلپر: <br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong> <br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+<p><strong>۶- زبرآسیا: <br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"ذخیره‌سازی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-03T13:09:20.000Z","children":"October 3, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["4"," ","min read"]}],[["$","span","ذخیرهسازی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"ذخیره‌سازی"}],["$","span","مراکز-داده",{"className":"NewsExperience-module__WTt2zq__catChip","children":"مراکز داده"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"INFINITIX و Graid Technology زیرساخت یکپارچه AI و ذخیره‌سازی را معرفی می‌کنند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"شرکت INFINITIX اعلام کرده است که در نمایشگاه Tech Week سن‌بیاس قصد دارد زیرساختی یکپارچه برای AI ارائه کند که ترکیبی از مدیریت منابع GPU و ذخیره‌سازی پیشرفته است، با همکاری Graid Technology."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2b:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2c:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","amd",{"children":["$","bdi",null,{"children":["#","AMD"]}]}],["$","span","aws",{"children":["$","bdi",null,{"children":["#","AWS"]}]}],["$","span","graid-technology",{"children":["$","bdi",null,{"children":["#","Graid Technology"]}]}],["$","span","h100",{"children":["$","bdi",null,{"children":["#","H100"]}]}],["$","span","infinitix",{"children":["$","bdi",null,{"children":["#","INFINITIX"]}]}],["$","span","mi300x",{"children":["$","bdi",null,{"children":["#","MI300X"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10194",{"href":"/en/news/qualcomm-تراشههای-جدید-ai-برای-مراکز-داده-معرف","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-28T08:42:02.000Z","children":"October 28, 2025"}],["$","h3",null,{"children":"Qualcomm تراشه‌های جدید AI برای مراکز داده معرفی کرد"}],["$","p",null,{"children":"این تراشه‌ها برای کاربردهای مراکز داده طراحی شده‌اند و Qualcomm قصد دارد وارد رقابت جدی با بازیگرانی مانند NVIDIA شود."}]]}],["$","$L3","legacy-10143",{"href":"/en/news/reliance-industries-قصد-سرمایهگذاری-۱۲-تا-۱۵-میلیارد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-26T09:41:48.000Z","children":"October 26, 2025"}],["$","h3",null,{"children":"Reliance Industries قصد سرمایه‌گذاری ۱۲ تا ۱۵ میلیارد دلار در زیرساخت AI دارد"}],["$","p",null,{"children":"بر اساس گزارش منتشرشده، Reliance Industries در هندوستان برنامه دارد طی چند سال آینده مبلغی حدود ۱۲ تا ۱۵ میلیارد دلار برای ساخت زیرساخت‌های هوش مصنوعی – شامل مرکز داده ۱ گیگاواتی – هزینه کند."}]]}],["$","$L3","legacy-11981",{"href":"/en/news/nvidia-با-blackwell-ultra-رکورد-سرعت-آموزش-ai-را-شکست","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-16T08:32:11.000Z","children":"December 16, 2025"}],["$","h3",null,{"children":"Nvidia با Blackwell Ultra رکورد سرعت آموزش AI را شکست"}],["$","p",null,{"children":"آموزش AI را ارزان‌تر می‌کند، ممکن است ۲۵٪ هزینه‌های مراکز داده را کم کند و رقابت با AMD را شدیدتر سازد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/mcgraw-hill-ابزار-آموزشی-ai-محور-sharpen-advantage-را-رونمایی-م","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"McGraw Hill ابزار آموزشی AI محور «Sharpen Advantage» را رونمایی می‌کند"}]]}],["$","$L3",null,{"href":"/en/news/پروژه-پیشبینی-تشنج-با-ai-آیندهنگر-ب","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"پروژه «پیش‌بینی تشنج» با AI آینده‌نگر بهبود می‌یابد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"INFINITIX و Graid Technology زیرساخت یکپارچه AI و ذخیره‌سازی را معرفی می‌کنند | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"شرکت INFINITIX اعلام کرده است که در نمایشگاه Tech Week سن‌بیاس قصد دارد زیرساختی یکپارچه برای AI ارائه کند که ترکیبی از مدیریت منابع GPU و ذخیره‌سازی پیشرفته است، با همکاری Graid Technology."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/infinitix-%D9%88-graid-technology-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA-%DB%8C%DA%A9%D9%BE%D8%A7%D8%B1%DA%86%D9%87-ai-%D9%88-%D8%B0%D8%AE%DB%8C%D8%B1%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-%D8%B1/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/infinitix-%D9%88-graid-technology-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA-%DB%8C%DA%A9%D9%BE%D8%A7%D8%B1%DA%86%D9%87-ai-%D9%88-%D8%B0%D8%AE%DB%8C%D8%B1%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-%D8%B1/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/infinitix-%D9%88-graid-technology-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA-%DB%8C%DA%A9%D9%BE%D8%A7%D8%B1%DA%86%D9%87-ai-%D9%88-%D8%B0%D8%AE%DB%8C%D8%B1%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-%D8%B1/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/infinitix-%D9%88-graid-technology-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA-%DB%8C%DA%A9%D9%BE%D8%A7%D8%B1%DA%86%D9%87-ai-%D9%88-%D8%B0%D8%AE%DB%8C%D8%B1%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-%D8%B1/"}],["$","meta","16",{"property":"og:title","content":"INFINITIX و Graid Technology زیرساخت یکپارچه AI و ذخیره‌سازی را معرفی می‌کنند"}],["$","meta","17",{"property":"og:description","content":"شرکت INFINITIX اعلام کرده است که در نمایشگاه Tech Week سن‌بیاس قصد دارد زیرساختی یکپارچه برای AI ارائه کند که ترکیبی از مدیریت منابع GPU و ذخیره‌سازی پیشرفته است، با همکاری Graid Technology."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/infinitix-%D9%88-graid-technology-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA-%DB%8C%DA%A9%D9%BE%D8%A7%D8%B1%DA%86%D9%87-ai-%D9%88-%D8%B0%D8%AE%DB%8C%D8%B1%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-%D8%B1/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]}]}],"$L2a"]}]
+f:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+15:true
+2d:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","24",{"property":"og:image:alt","content":"INFINITIX و Graid Technology زیرساخت یکپارچه AI و ذخیره‌سازی را معرفی می‌کنند"}]
+1c:["$","meta","25",{"property":"og:type","content":"article"}]
+1d:["$","meta","26",{"property":"article:published_time","content":"2025-10-03T13:09:20.000Z"}]
+1e:["$","meta","27",{"property":"article:modified_time","content":"2025-10-03T13:39:19.000Z"}]
+1f:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+20:["$","meta","29",{"name":"twitter:title","content":"INFINITIX و Graid Technology زیرساخت یکپارچه AI و ذخیره‌سازی را معرفی می‌کنند"}]
+21:["$","meta","30",{"name":"twitter:description","content":"شرکت INFINITIX اعلام کرده است که در نمایشگاه Tech Week سن‌بیاس قصد دارد زیرساختی یکپارچه برای AI ارائه کند که ترکیبی از مدیریت منابع GPU و ذخیره‌سازی پیشرفته است، با همکاری Graid Technology."}]
+22:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+23:["$","meta","32",{"name":"twitter:image:alt","content":"INFINITIX و Graid Technology زیرساخت یکپارچه AI و ذخیره‌سازی را معرفی می‌کنند"}]
+24:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+25:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+26:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+27:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+28:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+29:["$","$L2d","38",{}]
+2a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

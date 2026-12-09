@@ -1,0 +1,125 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T895,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/ایلان-ماسک-آینده-تسلا-را-روی-ابتکار-optimus-آ#article","headline":"ایلان ماسک آینده تسلا را روی ابتکار Optimus آن شرط بندی می‌کند","description":"این استراتژی، در حالی که فروش خودروهای الکتریکی (EV) تسلا در حال کاهش است، نشان‌دهنده شرط‌بندی جسورانه ماسک بر رباتیک است. این تحلیل بر اساس گزارش‌های Fortune، Investopedia و Gizmodo، به بررسی جزئیات بیانیه ماسک، برنامه Master Plan، چالش‌های تولید، رقابت در بازار، نظرات تحلیلگران، و تأثیرات بالقوه بر تسلا و صنعت می‌پرد","inLanguage":"fa-IR","datePublished":"2025-09-07T11:12:35.000Z","dateModified":"2025-09-07T12:22:51.000Z","articleSection":"خودرو","keywords":"AI, Bezos Expeditions, Elon Musk, Figure AI, HSBC Qianhai, Humanoid Robots, Intel Capital, JPMorgan, K-Scale Labs, Microsoft, Morgan Stanley, Nvidia, Optimus, Robotics, Tesla, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/ایلان-ماسک-آینده-تسلا-را-روی-ابتکار-optimus-آ"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/ایلان-ماسک-آینده-تسلا-را-روی-ابتکار-optimus-آ#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"خودرو","item":"https://amirmotefaker.ir/fa/news/ایلان-ماسک-آینده-تسلا-را-روی-ابتکار-optimus-آ"}]}]}c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"خودرو"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-07T11:12:35.000Z","children":"۱۶ شهریور ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۶"," ","دقیقه مطالعه"]}],[["$","span","خودرو",{"className":"NewsExperience-module__WTt2zq__catChip","children":"خودرو"}],["$","span","رباتیک",{"className":"NewsExperience-module__WTt2zq__catChip","children":"رباتیک"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"ایلان ماسک آینده تسلا را روی ابتکار Optimus آن شرط بندی می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این استراتژی، در حالی که فروش خودروهای الکتریکی (EV) تسلا در حال کاهش است، نشان‌دهنده شرط‌بندی جسورانه ماسک بر رباتیک است. این تحلیل بر اساس گزارش‌های Fortune، Investopedia و Gizmodo، به بررسی جزئیات بیانیه ماسک، برنامه Master Plan، چالش‌های تولید، رقابت در بازار، نظرات تحلیلگران، و تأثیرات بالقوه بر تسلا و صنعت می‌پرد"}],null,null,null]}],"$L4","$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+30:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+31:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+16:T3360,<p>ایلان ماسک، مدیرعامل تسلا، در پستی در پلتفرم X (توییتر سابق) در ۱ سپتامبر ۲۰۲۵ اعلام کرد که حدود ۸۰ درصد ارزش آینده تسلا از ربات‌های <a href="https://fortune.com/2025/09/02/elon-musk-optimus-robots-tesla-master-plan/" target="_blank">humanoid Optimus</a> ناشی خواهد شد. این بیانیه همزمان با انتشار &#8220;Master Plan Part IV&#8221; تسلا صورت گرفت که بر <a href="https://www.investopedia.com/elon-musk-says-about-80-percent-of-tesla-value-could-eventually-come-from-optimus-robots-11801554" target="_blank">&#8220;هوش مصنوعی فیزیکی&#8221; (physical AI)</a> تأکید دارد و ربات‌های Optimus را به عنوان کلیدی برای آینده شرکت معرفی می‌کند. این استراتژی، در حالی که فروش <a href="https://gizmodo.com/musk-optimus-robots-2000653481" target="_blank">خودروهای الکتریکی (EV)</a> تسلا در حال کاهش است، نشان‌دهنده شرط‌بندی جسورانه ماسک بر رباتیک است. این تحلیل بر اساس گزارش‌های Fortune، Investopedia و Gizmodo، به بررسی جزئیات بیانیه ماسک، برنامه Master Plan، چالش‌های تولید، رقابت در بازار، نظرات تحلیلگران، و تأثیرات بالقوه بر تسلا و صنعت می‌پردازد.</p>
+
+<h3>بیانیه ایلان ماسک و نقش Optimus</h3>
+
+<p>ایلان ماسک در پستی در X نوشت: &#8220;~۸۰% ارزش تسلا از Optimus خواهد بود.&#8221; این ربات humanoid که در سال ۲۰۲۱ معرفی شد، برای انجام وظایف کارخانه‌ای خسته‌کننده و خطرناک طراحی شده است. ماسک پیش‌بینی کرده که Optimus می‌تواند &#8220;درخواست‌های ساده کارخانه‌ای&#8221; را انجام دهد و تا پایان ۲۰۲۵، هزاران ربات در کارخانه‌های تسلا مستقر شوند. همچنین، تولید سالانه به ۱ میلیون واحد تا سال ۲۰۳۰ برسد، با قیمت هر ربات بین ۲۰,۰۰۰ تا ۳۰,۰۰۰ دلار. ماسک در کنفرانس درآمدی سه‌ماهه دوم (ژوئیه ۲۰۲۵) گفت: &#8220;احتمالاً نمونه‌های اولیه Optimus 3 تا پایان سال و تولید انبوه در سال بعد.&#8221; این ربات‌ها ابتدا برای فروش به شرکت‌های دیگر و سپس مصرف‌کنندگان عرضه خواهند شد، و ماسک درآمد بلندمدت بیش از ۱۰ تریلیون دلار را پیش‌بینی کرده است.</p>
+
+<h3>Master Plan Part IV</h3>
+
+<p>تسلا در ۱ سپتامبر ۲۰۲۵ &#8220;Master Plan Part IV&#8221; را منتشر کرد که برای اولین بار Optimus را برجسته می‌کند. این برنامه بر &#8220;آوردن هوش مصنوعی به جهان فیزیکی&#8221; تمرکز دارد و می‌گوید: &#8220;این فصل بعدی داستان تسلا به ما کمک می‌کند تا جهانی را تصور کنیم که تازه شروع به تصور آن کرده‌ایم و در مقیاسی که هنوز ندیده‌ایم.&#8221; برنامه بر محصولات و خدمات مبتنی بر AI فیزیکی تأکید دارد و Optimus را به عنوان عاملی برای تغییر &#8220;درک، دسترسی و قابلیت نیروی کار&#8221; معرفی می‌کند. این برنامه، تمرکز تسلا را از EVها به سمت رباتیک و AI تغییر می‌دهد، در حالی که ماسک ۱۵ سال تجربه AI تسلا در خودروها را به عنوان پایه‌ای برای ورود به ماشین‌های خودمختار دیگر توصیف می‌کند.</p>
+
+<h3>چالش‌های فروش EV و وضعیت مالی تسلا</h3>
+
+<p>این شرط‌بندی در حالی صورت می‌گیرد که کسب‌وکار اصلی تسلا (EV) در بحران است. فروش جهانی در نیمه اول ۲۰۲۵ حدود ۱۳ درصد کاهش یافت و تحویل در اتحادیه اروپا در ژوئیه ۴۰ درصد سقوط کرد. درآمد سه‌ماهه دوم ۱۲ درصد نسبت به سال قبل به ۲۲.۵ میلیارد دلار رسید، که کمتر از انتظارات بود. ماسک هشدار داد که &#8220;چند فصل سخت&#8221; پیش رو است، به ویژه با انقضای اعتبارهای مالیاتی EV در ماه جاری، پس از امضای &#8220;One Big Beautiful Bill&#8221; توسط ترامپ در ژوئیه. سهام تسلا حدود ۲ درصد در معاملات اخیر افت کرد و از ابتدای سال تقریباً ۲۰ درصد از ارزش خود را از دست داد، که بخشی از آن به دلیل عدم اطمینان تعرفه‌ها است.</p>
+
+<h3>رقابت و بازار ربات‌های humanoid</h3>
+
+<p>بازار ربات‌های humanoid در حال رشد سریع است. Morgan Stanley پیش‌بینی می‌کند بازار تا ۲۰۵۰ به ۵ تریلیون دلار برسد، با احتمال استفاده از ۱ میلیارد ربات در ۲۵ سال آینده. رقبای تسلا عبارتند از:</p>
+
+<ul>
+<li><strong>Figure AI</strong> (آمریکایی، تأسیس ۲۰۲۲): بیش از ۷۰۰ میلیون دلار سرمایه جذب کرده از جمله از Bezos Expeditions، Intel Capital، Microsoft و Nvidia. در فوریه ۲۰۲۵، دور سرمایه‌گذاری ۱.۵ میلیارد دلاری با ارزش‌گذاری ۴۰ میلیارد دلار گزارش شد.</li>
+
+<li><strong>K-Scale Labs</strong> (کالیفرنیا): رباتی به قیمت ۹,۰۰۰ دلار عرضه می‌کند، کمتر از نصف قیمت پیش‌بینی‌شده Optimus.</li>
+
+<li><strong>رقبا در چین</strong>: فروش ربات‌های صنعتی چین از ۲۰۱۷ تا ۲۰۲۴ تقریباً دو برابر شد (از ۱۵۰,۰۰۰ به ۳۰۰,۰۰۰ واحد). HSBC Qianhai گزارش داد که پیشرفت چینی‌ها در تجاری‌سازی سریع‌تر از همتایان خارجی است و بر توسعه open-source تأکید دارند تا هزینه‌ها را کاهش دهند.</li>
+</ul>
+
+<p>آمازون با بیش از ۷۵۰,۰۰۰ ربات صنعتی در انبارها، بر اتوماسیون غیر-humanoid تمرکز دارد و فلسفه متفاوتی در رباتیک دارد. تحلیلگران می‌گویند رقابت شدید است و تسلا باید با استارت‌آپ‌های ارزان‌تر و بازیگران بزرگ مانند Figure رقابت کند.</p>
+
+<h3>نظرات تحلیلگران و سرمایه‌گذاران</h3>
+
+<p>واکنش‌ها مختلط اما عمدتاً مثبت بلندمدت است. سهام تسلا پس از اعلام ۱.۴ درصد افزایش یافت. Marc Benioff، مدیرعامل Salesforce، پس از بازدید از تأسیسات ربات تسلا، پیشرفت AI را ستود. تحلیلگران UBS، Wedbush و Cantor Fitzgerald پتانسیل AI و رباتیک تسلا (از جمله robotaxi و Optimus) را برجسته کردند، هرچند اصول کوتاه‌مدت ضعیف است. Dan Ives از Wedbush و Mikey Legg از Benchmark دیدگاه‌های صعودی بلندمدت دارند و نقدینگی تسلا و جاه‌طلبی‌های AI را پایه رشد می‌دانند. Goldman Sachs سال گذشته ربات‌های humanoid را &#8220;فناوری بعدی پس از EV و گوشی‌های هوشمند&#8221; توصیف کرد.</p>
+
+<p>با این حال، شکاکیت وجود دارد. JPMorgan و Morgan Stanley پیش‌بینی‌ها را کاهش دادند و گفتند بازدهی AI و رباتیک سال‌ها طول می‌کشد. سرمایه‌گذاران مانند James McRitchie نگران فروش EV و حواس‌پرتی‌های سیاسی هستند و می‌گویند ارزش سهام تسلا به &#8220;عشق به ایلان و ربات‌هایی که همه کارها را انجام دهند&#8221; وابسته است، اما بدون ماسک &#8220;خانه‌ای از کارت‌ها&#8221; است. Kevin Cook از Zacks گفت: &#8220;ایلان تنها نیست در دیدن آینده بزرگ رباتیک و AI فیزیکی&#8221;، اما &#8220;رقابت زیادی دارد با استارت‌آپ‌های ارزان و open-source و بازیگران بزرگ مانند Figure.&#8221;</p>
+
+<h3>چالش‌ها و نگرانی‌ها</h3>
+
+<h3>تأخیرهای تولید و موانع فنی</h3>
+
+<p>Optimus با شک اولیه تحلیلگران روبرو شد. پیش‌بینی ماسک برای هزاران واحد در ۲۰۲۵ با مشکلات تجاری ترامپ با چین (کنترل صادرات مواد کمیاب برای موتورها) مختل شد. Milan Kovac، مسئول توسعه Optimus، در ژوئن استعفا داد. تسلا هنوز ربات‌ها را به مشتریان نفروخته و commercialization سریع چینی‌ها ممکن است پیشرفت تسلا را تحت‌الشعاع قرار دهد.</p>
+
+<h3>عدم roadmap تجاری و ریسک‌های مالی</h3>
+
+<p>سؤال اصلی: &#8220;چگونه پول درمی‌آورند؟&#8221; تسلا roadmap تجاری واضح، زمان‌بندی واقعی توسعه، یا شواهدی از مقیاس‌پذیری سودآور humanoid robotics ندارد. این می‌تواند به وعده‌های ناکام فناوری بپیوندد. کاهش ۱۳ درصدی فروش EV و انقضای اعتبارهای مالیاتی، فشار مالی ایجاد می‌کند.</p>
+
+<h3>رقابت و مسائل استراتژیک</h3>
+
+<p>رقابت از استارت‌آپ‌های ارزان (مانند K-Scale) و غول‌هایی مانند آمازون (تمرکز بر ربات‌های غیر-humanoid) شدید است. پیشرفت open-source چین هزینه‌ها را کاهش می‌دهد و تسلا را در معرض خطر عقب‌ماندگی قرار می‌دهد.</p>
+
+<h3>تأثیرات بالقوه</h3>
+
+<h3>بر تسلا</h3>
+
+<ul>
+<li><strong>ارزش بازار</strong>: اگر Optimus موفق شود، ۸۰ درصد ارزش تسلا (پتانسیل تریلیون‌ها دلار) از رباتیک می‌آید، اما شکست می‌تواند سهام را بیشتر کاهش دهد (تاکنون ۲۰ درصد افت YTD).</li>
+
+<li><strong>تحول استراتژیک</strong>: تمرکز بر AI فیزیکی، تسلا را از تولید خودرو به اکوسیستم رباتیک تبدیل می‌کند، اما ممکن است حواس‌پرتی از EV ایجاد کند.</li>
+</ul>
+
+<h3>بر صنعت و اقتصاد</h3>
+
+<ul>
+<li><strong>بازار رباتیک</strong>: پیش‌بینی ۵ تریلیون دلاری تا ۲۰۵۰، با ۱ میلیارد ربات، می‌تواند بهره‌وری را مانند گوشی‌های هوشمند افزایش دهد و اقتصادها را بازسازی کند.</li>
+
+<li><strong>رقابت جهانی</strong>: پیشرفت چین و استارت‌آپ‌های آمریکایی، تسلا را وادار به نوآوری می‌کند، اما ممکن است بازار را دموکراتیک‌تر کند.</li>
+</ul>
+
+<h3>بر سرمایه‌گذاران و نیروی کار</h3>
+
+<p>سرمایه‌گذاران بلندمدت امیدوارند، اما کوتاه‌مدت نگران. Optimus می‌تواند شغل‌های خطرناک را جایگزین کند، اما نیاز به نیروی کار ماهر AI ایجاد می‌کند.</p>
+
+<h3>نتیجه‌گیری</h3>
+
+<p>شرط‌بندی ایلان ماسک بر Optimus، یک قمار جسورانه برای نجات تسلا از رکود EV است. Master Plan Part IV، Optimus را به عنوان ۸۰ درصد ارزش آینده معرفی می‌کند، اما تأخیرها، رقابت شدید (از Figure AI تا چین)، و عدم roadmap تجاری، ریسک‌های بالایی ایجاد می‌کند. نظرات مثبت تحلیلگران بلندمدت وجود دارد، اما شکاکیت در مورد فروش EV و اجرای عملی غالب است. موفقیت Optimus می‌تواند تسلا را به رهبر AI فیزیکی تبدیل کند و بازار رباتیک را متحول سازد، اما شکست ممکن است به عنوان وعده‌ای ناکام ثبت شود. این استراتژی، تسلا را از خودروساز به شرکت فناوری رباتیک تبدیل می‌کند، اما موفقیت آن به اجرای دقیق بستگی دارد.</p>4:["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$16"}}]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","bezos-expeditions",{"children":["$","bdi",null,{"children":["#","Bezos Expeditions"]}]}],["$","span","elon-musk",{"children":["$","bdi",null,{"children":["#","Elon Musk"]}]}],["$","span","figure-ai",{"children":["$","bdi",null,{"children":["#","Figure AI"]}]}],["$","span","hsbc-qianhai",{"children":["$","bdi",null,{"children":["#","HSBC Qianhai"]}]}],["$","span","humanoid-robots",{"children":["$","bdi",null,{"children":["#","Humanoid Robots"]}]}],["$","span","intel-capital",{"children":["$","bdi",null,{"children":["#","Intel Capital"]}]}],["$","span","jpmorgan",{"children":["$","bdi",null,{"children":["#","JPMorgan"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-11035",{"href":"/fa/news/همزمان-با-رشد-هوش-مصنوعی،-بحث-حباب-سر","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-24T07:59:39.000Z","children":"۳ آذر ۱۴۰۴"}],["$","h3",null,{"children":"هم‌زمان با رشد هوش مصنوعی، بحث حباب سرمایه‌گذاری و اثرات اجتماعی روبه‌رشد است"}],["$","p",null,{"children":"قاله می‌گوید بازار هوش مصنوعی ممکن است به حباب تبدیل شود؛ به‌ویژه حوزه‌هایی مثل ربات‌های انسان‌مانند (humanoids) که سرمایه زیادی جذب کرده‌اند اما بازده مالی تضمین‌شده ندارند."}]]}],["$","$L3","legacy-8199",{"href":"/fa/news/شرکت-رباتیک-هوش-مصنوعی-figure-ai-رقم-سرمایهگ","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-22T10:42:43.000Z","children":"۳۱ شهریور ۱۴۰۴"}],["$","h3",null,{"children":"شرکت رباتیک هوش مصنوعی Figure AI: رقم سرمایه‌گذاری سری C یک میلیارد دلار و ارزش‌گذاری پس از جذب سرمایه ۳۹ میلیارد دلار"}],["$","p",null,{"children":"با این سرمایه، Figure timeline تجاری را تسریع می‌کند: ارسال ۱۰۰,۰۰۰ ربات تا ۲۰۲۹، با Helix برای وظایف unstructured. چشم‌انداز: بازار humanoid تا ۵۰ میلیارد دلار تا ۲۰۳۰، با Figure به عنوان رهبر، اما موفقیت به dataset Go-Big و استقرار واقعی بستگی دارد. این رویداد، رباتیک را به frontier بعدی AI تبدیل می‌کند، با پتانسیل ت"}]]}],["$","$L3","legacy-12754",{"href":"/fa/news/ces-۲۰۲۶-هوش-مصنوعی-در-همه-چیز-غالب-است","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-09T08:09:47.000Z","children":"۱۹ دی ۱۴۰۴"}],["$","h3",null,{"children":"CES ۲۰۲۶: هوش مصنوعی در همه چیز غالب است"}],["$","p",null,{"children":"روندهای سال را شکل می‌دهد، ممکن است ۳۰٪ نوآوری مصرفی افزایش یابد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/رباتهای-چین-به-این-کشور-کمک-میکنند-ت","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"ربات‌های چین به این کشور کمک می‌کنند تا رقابت تجاری جهانی را تضعیف کند."}]]}],["$","$L3",null,{"href":"/fa/news/اپل-۵۰۰-میلیارد-دلار-روی-رباتها-برای","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"اپل ۵۰۰ میلیارد دلار روی ربات‌ها برای جایگزینی کارگران آیفون سرمایه‌گذاری می‌کند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+d:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ایلان ماسک آینده تسلا را روی ابتکار Optimus آن شرط بندی می‌کند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این استراتژی، در حالی که فروش خودروهای الکتریکی (EV) تسلا در حال کاهش است، نشان‌دهنده شرط‌بندی جسورانه ماسک بر رباتیک است. این تحلیل بر اساس گزارش‌های Fortune، Investopedia و Gizmodo، به بررسی جزئیات بیانیه ماسک، برنامه Master Plan، چالش‌های تولید، رقابت در بازار، نظرات تحلیلگران، و تأثیرات بالقوه بر تسلا و صنعت می‌پرد"}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%A7%DB%8C%D9%84%D8%A7%D9%86-%D9%85%D8%A7%D8%B3%DA%A9-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%D8%AA%D8%B3%D9%84%D8%A7-%D8%B1%D8%A7-%D8%B1%D9%88%DB%8C-%D8%A7%D8%A8%D8%AA%DA%A9%D8%A7%D8%B1-optimus-%D8%A2/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%DB%8C%D9%84%D8%A7%D9%86-%D9%85%D8%A7%D8%B3%DA%A9-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%D8%AA%D8%B3%D9%84%D8%A7-%D8%B1%D8%A7-%D8%B1%D9%88%DB%8C-%D8%A7%D8%A8%D8%AA%DA%A9%D8%A7%D8%B1-optimus-%D8%A2/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%DB%8C%D9%84%D8%A7%D9%86-%D9%85%D8%A7%D8%B3%DA%A9-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%D8%AA%D8%B3%D9%84%D8%A7-%D8%B1%D8%A7-%D8%B1%D9%88%DB%8C-%D8%A7%D8%A8%D8%AA%DA%A9%D8%A7%D8%B1-optimus-%D8%A2/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%DB%8C%D9%84%D8%A7%D9%86-%D9%85%D8%A7%D8%B3%DA%A9-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%D8%AA%D8%B3%D9%84%D8%A7-%D8%B1%D8%A7-%D8%B1%D9%88%DB%8C-%D8%A7%D8%A8%D8%AA%DA%A9%D8%A7%D8%B1-optimus-%D8%A2/"}],["$","meta","16",{"property":"og:title","content":"ایلان ماسک آینده تسلا را روی ابتکار Optimus آن شرط بندی می‌کند"}],["$","meta","17",{"property":"og:description","content":"این استراتژی، در حالی که فروش خودروهای الکتریکی (EV) تسلا در حال کاهش است، نشان‌دهنده شرط‌بندی جسورانه ماسک بر رباتیک است. این تحلیل بر اساس گزارش‌های Fortune، Investopedia و Gizmodo، به بررسی جزئیات بیانیه ماسک، برنامه Master Plan، چالش‌های تولید، رقابت در بازار، نظرات تحلیلگران، و تأثیرات بالقوه بر تسلا و صنعت می‌پرد"}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%A7%DB%8C%D9%84%D8%A7%D9%86-%D9%85%D8%A7%D8%B3%DA%A9-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%D8%AA%D8%B3%D9%84%D8%A7-%D8%B1%D8%A7-%D8%B1%D9%88%DB%8C-%D8%A7%D8%A8%D8%AA%DA%A9%D8%A7%D8%B1-optimus-%D8%A2/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}]}],"$L2f"]}]
+f:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L30",null,{"parallelRouterKey":"children","template":["$","$L31",null,{}]}]]}]
+15:true
+32:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","20",{"property":"og:locale","content":"fa_IR"}]
+1d:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1e:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1f:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+20:["$","meta","24",{"property":"og:image:alt","content":"ایلان ماسک آینده تسلا را روی ابتکار Optimus آن شرط بندی می‌کند"}]
+21:["$","meta","25",{"property":"og:type","content":"article"}]
+22:["$","meta","26",{"property":"article:published_time","content":"2025-09-07T11:12:35.000Z"}]
+23:["$","meta","27",{"property":"article:modified_time","content":"2025-09-07T12:22:51.000Z"}]
+24:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+25:["$","meta","29",{"name":"twitter:title","content":"ایلان ماسک آینده تسلا را روی ابتکار Optimus آن شرط بندی می‌کند"}]
+26:["$","meta","30",{"name":"twitter:description","content":"این استراتژی، در حالی که فروش خودروهای الکتریکی (EV) تسلا در حال کاهش است، نشان‌دهنده شرط‌بندی جسورانه ماسک بر رباتیک است. این تحلیل بر اساس گزارش‌های Fortune، Investopedia و Gizmodo، به بررسی جزئیات بیانیه ماسک، برنامه Master Plan، چالش‌های تولید، رقابت در بازار، نظرات تحلیلگران، و تأثیرات بالقوه بر تسلا و صنعت می‌پرد"}]
+27:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+28:["$","meta","32",{"name":"twitter:image:alt","content":"ایلان ماسک آینده تسلا را روی ابتکار Optimus آن شرط بندی می‌کند"}]
+29:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+2a:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2b:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2c:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2d:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2e:["$","$L32","38",{}]
+2f:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

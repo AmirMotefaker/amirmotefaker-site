@@ -1,0 +1,209 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T75f,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/بازار-ai-و-سختافزار-تحت-فشار-سرمایهگذ#article","headline":"بازار AI و سخت‌افزار تحت فشار سرمایه‌گذاران بدهکار، نشانه هشدار برای حباب احتمالی","description":"تحلیلگران تأکید کرده‌اند که با وجود رشد سریع در حوزه AI و زیرساخت، بخش عمده‌ای از آن با بدهی تأمین شده‌اند و اگر بازده سریع نباشد فشارها برای بازپرداخت سنگین خواهد بود.","inLanguage":"en-US","datePublished":"2025-11-28T15:46:04.000Z","dateModified":"2025-11-28T15:47:02.000Z","articleSection":"سرمایه‌گذاری","keywords":"AI, AMD, Data Center, Google, GPU, Intel, Meta, NPU, Nvidia, TPU, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/بازار-ai-و-سختافزار-تحت-فشار-سرمایهگذ"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/بازار-ai-و-سختافزار-تحت-فشار-سرمایهگذ#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"سرمایه‌گذاری","item":"https://amirmotefaker.ir/en/news/بازار-ai-و-سختافزار-تحت-فشار-سرمایهگذ"}]}]}4:T2942,<ul>
+<li><strong>جزئیات:</strong> تحلیلگران تأکید کرده‌اند که با وجود رشد سریع در حوزه <a href="https://www.reuters.com/commentary/breakingviews/bond-investors-hitch-one-way-ride-ai-big-dipper-2025-11-26/" target="_blank">AI و زیرساخت</a>، بخش عمده‌ای از آن با بدهی تأمین شده‌اند و اگر بازده سریع نباشد (مثلاً در پروژه‌های دولتی یا مقیاس بزرگ) فشارها برای بازپرداخت سنگین خواهد بود.</li>
+
+<li><strong>تحلیل:</strong> این هشدار از سمت بازار بدهی است: درست است که AI و زیرساخت آن جذاب است، ولی هر شیب صعودی ممکن است با دوراهی بازده یا بحران مالی همراه شود. سرمایه‌گذاران و شرکت‌ها باید سناریوهای مختلف را پیش‌بینی کنند — آیا بازگشت سرمایه سریع است؟ آیا پروژه‌ها پایدار هستند؟ این وضعیت برای شرکت‌ها (خصوصاً تخصصی‌تر یا کوچک‌تر) اهمیت دارد: اگر بخواهند وارد ساخت زیرساخت شوند، لازم است احتیاط و سنجش ریسک را جدی بگیرند.</li>
+</ul>
+
+<h3>📌 <strong>۱) ماهیت هشدار چیست؟</strong></h3>
+
+<p>رشد انفجاری هوش مصنوعی و زیرساخت‌های مرتبط (GPU، مراکز داده، فیبر نوری، نیروگاه و&#8230;) باعث شده شرکت‌ها برای توسعه سریع، <strong>به‌جای سرمایه نقدی، سراغ بدهی سنگین بروند</strong>.<br>تحلیلگران روی این نکته دست گذاشته‌اند که:</p>
+
+<ul>
+<li>بسیاری از پروژه‌های AI با <strong>وام، اوراق بدهی، و سرمایه‌گذاری‌های لوریج‌شده</strong> پیش می‌روند.</li>
+
+<li>اگر بازده این پروژه‌ها <strong>زودتر از موعد</strong> محقق نشود، کسب‌وکارها با فشار مالی روبه‌رو می‌شوند.</li>
+
+<li>این الگو شباهت‌هایی با <strong>حباب دات‌کام ۲۰۰۱</strong> و <strong>حباب انرژی سبز ۲۰۱۰</strong> دارد.</li>
+</ul>
+
+<p><strong>این همان نشانه‌های اولیه حباب AI است.</strong></p>
+<hr>
+📌 <strong>۲) چرا این هشدار مهم است؟</strong>
+
+<h3>🔹 ۱) شکاف بین رشد واقعی و رشد سرمایه‌ای</h3>
+
+<p>تقاضای GPU و زیرساخت AI در حال انفجار است، اما <strong>درآمد شرکت‌های نهایی (کاربردهای AI)</strong> هنوز متناسب رشد نکرده.<br>شرکت‌ها میلیاردها دلار خرج می‌کنند ولی:</p>
+
+<ul>
+<li>مدل‌های هوش مصنوعی هنوز به سودآوری قطعی + پایدار نرسیده‌اند</li>
+
+<li>مدل‌های تجاری (Business Models) هنوز تثبیت نشده</li>
+</ul>
+
+<p>این <strong>عدم تعادل</strong> سیگنال حباب است.</p>
+<hr>
+📌 <strong>۳) آثار این وضعیت بر بازار AI و سخت‌افزار</strong>
+
+<h3>🔸 <strong>A) اثر روی تولیدکنندگان چیپ (NVIDIA, AMD, Google, Meta, Intel)</strong></h3>
+
+<ul>
+<li>ممکن است <strong>سرمایه‌گذاری بیش‌ازحد در GPU و TPU</strong> رخ دهد.</li>
+
+<li>اگر تقاضا کمی کاهش یابد، ارزش شرکت‌ها به‌شدت نوسان می‌کند.</li>
+
+<li>شرکت‌هایی که بدهی بالاتر دارند، زودتر در فشار قرار می‌گیرند.</li>
+</ul>
+
+<h3>🔸 <strong>B) اثر روی مراکز داده (Data Centers)</strong></h3>
+
+<p>دیتاسنترها بزرگ‌ترین وام‌گیرندگان هستند چون نیاز به:</p>
+
+<ul>
+<li>زمین</li>
+
+<li>خنک‌سازی</li>
+
+<li>برق</li>
+
+<li>امنیت</li>
+
+<li>تجهیزات میلیاردی</li>
+</ul>
+
+<p>دارند.</p>
+
+<p>اگر بازار AI کُند شود، این شرکت‌ها اولین قربانی خواهند بود.</p>
+<hr>
+📌 <strong>۴) چرا این هشدار برای شرکت‌های کوچک‌تر و منطقه‌ای مهم‌تر است؟</strong>
+
+<h3>💡 مهم‌ترین درس برای بازیگران کوچک و متوسط:</h3>
+
+<blockquote>
+<p><strong>وارد ساخت زیرساخت AI نشوید مگر اینکه یک مدل درآمدی واقعی و تضمین‌شده داشته باشید.</strong></p>
+</blockquote>
+
+<p>چون:</p>
+
+<ul>
+<li>زیرساخت AI بسیار پرهزینه است</li>
+
+<li>زمان بازگشت سرمایه (ROI) طولانی است</li>
+
+<li>بازار به‌شدت متغیر است</li>
+
+<li>واردکنندگان سخت‌افزار به‌راحتی از رقبا ضربه می‌خورند</li>
+</ul>
+
+<p>این پیام برای شرکت‌های خاورمیانه و ایران <strong>دو برابر مهم‌تر</strong> است، چون:</p>
+
+<ul>
+<li>هزینه واردات GPU بالاتر از جهان است</li>
+
+<li>نوسان ارزی شدید است</li>
+
+<li>دسترسی به سرمایه محدود است</li>
+</ul>
+
+<p>پس <strong>ریسک بدهی = تهدید جدی</strong>.</p>
+<hr>
+📌 <strong>۵) نتیجه‌گیری: آیا واقعاً حباب در حال شکل‌گیری است؟</strong>
+
+<p>نشانه‌ها می‌گویند:</p>
+
+<ul>
+<li>وام‌های سنگین</li>
+
+<li>رشد سریع ارزش بازار شرکت‌ها</li>
+
+<li>پروژه‌های عظیم بدون مدل درآمدی واضح</li>
+
+<li>رقابت شدید زیرساختی (GPU, TPU, NPU)</li>
+
+<li>فشار روی انرژی و برق</li>
+</ul>
+
+<p>= <strong>تشکیل حباب محتمل است.</strong></p>
+
+<p>اما:<br><strong>این حباب شبیه حباب دات‌کام نیست.</strong><br>چون AI برخلاف دات‌کام، یک فناوری «هسته‌ای» و «زیرساختی» است و حتی در صورت ترکیدن حباب، <strong>نابود نمی‌شود</strong> — فقط اصلاح می‌شود.</p>
+<hr>
+📌 جمع‌بندی عملی برای شما (تحلیل کاربردی)
+
+<h3>اگر شما یا کسب‌وکارتان در یکی از دسته‌های زیر هستید، این هشدار حیاتی است:</h3>
+
+<h4>✔ فروشنده سخت‌افزار</h4>
+
+<ul>
+<li>بهتر است <strong>موجودی سنگین GPU</strong> انبار نکنید.</li>
+
+<li>تمرکز روی <strong>راهکار</strong> به‌جای قطعه سودآورتر است.</li>
+</ul>
+
+<h4>✔ شرکت نرم‌افزاری/AI</h4>
+
+<ul>
+<li>ساخت دیتاسنتر اختصاصی فعلاً خطرناک است.</li>
+
+<li>استفاده از GPU اجاره‌ای اقتصادی‌تر است.</li>
+</ul>
+
+<h4>✔ فعال حوزه فناوری (پرسونال برندینگ شما)</h4>
+
+<ul>
+<li>این موضوع یکی از داغ‌ترین بحث‌های ۲۰۲۵–۲۰۲۶ است</li>
+
+<li>می‌تواند یک <strong>پست تحلیلی عالی</strong> یا <strong>ریلز ۶۰ ثانیه‌ای</strong> برای مخاطبان شما باشد.</li>
+</ul>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر<br></strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"سرمایه‌گذاری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-28T15:46:04.000Z","children":"November 28, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["4"," ","min read"]}],[["$","span","سرمایهگذاری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سرمایه‌گذاری"}],["$","span","سخت-افزار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سخت افزار"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"بازار AI و سخت‌افزار تحت فشار سرمایه‌گذاران بدهکار، نشانه هشدار برای حباب احتمالی"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"تحلیلگران تأکید کرده‌اند که با وجود رشد سریع در حوزه AI و زیرساخت، بخش عمده‌ای از آن با بدهی تأمین شده‌اند و اگر بازده سریع نباشد فشارها برای بازپرداخت سنگین خواهد بود."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","amd",{"children":["$","bdi",null,{"children":["#","AMD"]}]}],["$","span","data-center",{"children":["$","bdi",null,{"children":["#","Data Center"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","intel",{"children":["$","bdi",null,{"children":["#","Intel"]}]}],["$","span","meta",{"children":["$","bdi",null,{"children":["#","Meta"]}]}],["$","span","npu",{"children":["$","bdi",null,{"children":["#","NPU"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-11493",{"href":"/en/news/آمازون-trainium3-را-رونمایی-کرد،-چیپ-ai-با-۵۰٪-سرع","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-05T11:53:10.000Z","children":"December 5, 2025"}],["$","h3",null,{"children":"آمازون Trainium3 را رونمایی کرد، چیپ AI با ۵۰٪ سرعت بیشتر از Blackwell"}],["$","p",null,{"children":"وابستگی به Nvidia را کاهش می‌دهد، ممکن است هزینه‌های آموزش هوش مصنوعی را ۳۰٪ کم کند و AWS را به رهبر ابر AI تبدیل کند."}]]}],["$","$L3","legacy-11265",{"href":"/en/news/گوگل-به-عنوان-داغترین-شرکت-ai-جدید-شنا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-29T18:39:27.000Z","children":"November 29, 2025"}],["$","h3",null,{"children":"گوگل به عنوان “داغ‌ترین شرکت AI جدید” شناخته شد"}],["$","p",null,{"children":"رقابت گوگل با Nvidia شدیدتر می‌شود و ممکن است قیمت چیپ‌های AI را ۱۵-۲۰٪ کاهش دهد."}]]}],["$","$L3","legacy-11258",{"href":"/en/news/افزایش-فروش-اوراق-بدهی-و-تأمین-مالی-برا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-28T15:57:25.000Z","children":"November 28, 2025"}],["$","h3",null,{"children":"افزایش فروش اوراق بدهی و تأمین مالی برای غول‌های AI"}],["$","p",null,{"children":"هرچند تامین این سرمایه عظیم نشانه اعتماد بازار است، اما این حجم بدهی، حساسیت بازار مالی را نسبت به وضعیت شرکت‌ها بالا می‌برد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/افزایش-فروش-اوراق-بدهی-و-تأمین-مالی-برا","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"افزایش فروش اوراق بدهی و تأمین مالی برای غول‌های AI"}]]}],["$","$L3",null,{"href":"/en/news/افزایش-رقابت-زیرساخت-چیپ-ai،-فشار-بر-رهب","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"افزایش رقابت زیرساخت چیپ AI، فشار بر رهبری قدیمی بازار"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"بازار AI و سخت‌افزار تحت فشار سرمایه‌گذاران بدهکار، نشانه هشدار برای حباب احتمالی | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"تحلیلگران تأکید کرده‌اند که با وجود رشد سریع در حوزه AI و زیرساخت، بخش عمده‌ای از آن با بدهی تأمین شده‌اند و اگر بازده سریع نباشد فشارها برای بازپرداخت سنگین خواهد بود."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-ai-%D9%88-%D8%B3%D8%AE%D8%AA%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%D8%AA%D8%AD%D8%AA-%D9%81%D8%B4%D8%A7%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-ai-%D9%88-%D8%B3%D8%AE%D8%AA%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%D8%AA%D8%AD%D8%AA-%D9%81%D8%B4%D8%A7%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-ai-%D9%88-%D8%B3%D8%AE%D8%AA%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%D8%AA%D8%AD%D8%AA-%D9%81%D8%B4%D8%A7%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-ai-%D9%88-%D8%B3%D8%AE%D8%AA%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%D8%AA%D8%AD%D8%AA-%D9%81%D8%B4%D8%A7%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0/"}],["$","meta","16",{"property":"og:title","content":"بازار AI و سخت‌افزار تحت فشار سرمایه‌گذاران بدهکار، نشانه هشدار برای حباب احتمالی"}],["$","meta","17",{"property":"og:description","content":"تحلیلگران تأکید کرده‌اند که با وجود رشد سریع در حوزه AI و زیرساخت، بخش عمده‌ای از آن با بدهی تأمین شده‌اند و اگر بازده سریع نباشد فشارها برای بازپرداخت سنگین خواهد بود."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-ai-%D9%88-%D8%B3%D8%AE%D8%AA%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%D8%AA%D8%AD%D8%AA-%D9%81%D8%B4%D8%A7%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"بازار AI و سخت‌افزار تحت فشار سرمایه‌گذاران بدهکار، نشانه هشدار برای حباب احتمالی"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-11-28T15:46:04.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-11-28T15:47:02.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"بازار AI و سخت‌افزار تحت فشار سرمایه‌گذاران بدهکار، نشانه هشدار برای حباب احتمالی"}]
+20:["$","meta","30",{"name":"twitter:description","content":"تحلیلگران تأکید کرده‌اند که با وجود رشد سریع در حوزه AI و زیرساخت، بخش عمده‌ای از آن با بدهی تأمین شده‌اند و اگر بازده سریع نباشد فشارها برای بازپرداخت سنگین خواهد بود."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"بازار AI و سخت‌افزار تحت فشار سرمایه‌گذاران بدهکار، نشانه هشدار برای حباب احتمالی"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

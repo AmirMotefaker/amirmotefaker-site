@@ -1,0 +1,182 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7af,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/گوگل-از-مدل-هوش-مصنوعی-متنباز-فوقال#article","headline":"گوگل از مدل هوش مصنوعی متن‌باز فوق‌العاده کوچک و کارآمد Gemma 3 برای اجرا روی گوشی‌های هوشمند رونمایی کرد.","description":"این مدل، که به عنوان نسخه‌ای فوق‌العاده کوچک و کارآمد شناخته می‌شود، توانسته است توجهات زیادی را به خود جلب کند. هدف اصلی گوگل از ارائه این مدل، دموکراتیزه کردن هوش مصنوعی و در دسترس قرار دادن آن برای توسعه‌دهندگان در مقیاس وسیع‌تر است.","inLanguage":"en-US","datePublished":"2025-08-16T14:07:58.000Z","dateModified":"2025-08-16T14:09:35.000Z","articleSection":"هوش مصنوعی","keywords":"AI, Gemma 3, Google, هوش مصنوعی","wordCount":1800,"timeRequired":"PT9M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/گوگل-از-مدل-هوش-مصنوعی-متنباز-فوقال"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/گوگل-از-مدل-هوش-مصنوعی-متنباز-فوقال#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/گوگل-از-مدل-هوش-مصنوعی-متنباز-فوقال"}]}]}4:T4b79,<p>انتشار مدل <a href="https://deepmind.google/models/gemma/" target="_blank">Gemma 3 270M</a> توسط گوگل، که جدیدترین عضو خانواده <a href="https://venturebeat.com/ai/google-unveils-ultra-small-and-efficient-open-source-ai-model-gemma-3-270m-that-can-run-on-smartphones/" target="_blank">مدل‌های هوش مصنوعی «وزن باز» (open-weight)</a> این شرکت محسوب می‌شود، صرفاً یک خبر فنی نیست، بلکه نشان‌دهنده تغییر پارادادایمی مهم در صنعت هوش مصنوعی است. این مدل با ۲۷۰ میلیون پارامتر، برخلاف روند رایج رقابت بر سر میلیاردها پارامتر، رویکردی را دنبال می‌کند که بر <a href="https://siliconangle.com/2025/08/14/googles-gemma-3-270m-compact-yet-powerful-ai-model-can-run-toaster/" target="_blank">کارایی فوق‌العاده، تخصص‌گرایی و قابلیت اجرا به صورت محلی (on-device)</a> تمرکز دارد. این فلسفه‌ی <a href="https://www.bgr.com/tech/googles-brilliant-new-ai-app-might-convince-you-to-buy-a-more-expensive-phone/" target="_blank">«هوشمند بساز، نه صرفاً بزرگ»</a> یک راهبرد حیاتی در برابر مدل‌های غول‌پیکر ابری مانند Gemini و GPT-5 است و مزایای مهمی از جمله حفظ حریم خصوصی داده‌ها، کاهش تأخیر، و صرفه‌جویی در هزینه‌های عملیاتی را به همراه دارد.</p>
+
+<p>گوگل با در دسترس قرار دادن مدل‌های Gemma برای جامعه توسعه‌دهندگان، در حال ساختن یک اکوسیستم نوآوری است که به شرکت‌ها و برنامه‌نویسان امکان می‌دهد به جای وابستگی به سرویس‌های ابری گران‌قیمت، راه‌حل‌های هوش مصنوعی اختصاصی خود را بسازند و مالکیت آن را داشته باشند. این اقدام، اگرچه با ریسک‌هایی مانند احتمال سوءاستفاده‌های مخرب از مدل‌های باز همراه است، اما موقعیت گوگل را در آینده هوش مصنوعی، که هم شامل پردازش‌های ابری سنگین و هم کاربردهای هوش مصنوعی فراگیر در دستگاه‌های شخصی است، مستحکم می‌سازد.</p>
+<hr>
+<h3><strong>بخش اول: رویکرد جدید گوگل در هوش مصنوعی: کوچک، کارآمد، باز</strong></h3>
+
+<p>گوگل با معرفی و انتشار مدل Gemma 3 270M، کوچکترین عضو از خانواده مدل‌های هوش مصنوعی Gemma 3، یک فلسفه متفاوت را به نمایش گذاشته است. در حالی که بسیاری از شرکت‌ها و رقبای برجسته در بازار، رقابت اصلی خود را بر اساس تعداد پارامترها و ابعاد مدل‌های خود قرار داده‌اند، گوگل با این مدل جدید، رویکردی را دنبال می‌کند که به جای &#8220;بزرگ و عمومی&#8221;، بر &#8220;کوچک و تخصصی&#8221; متمرکز است. این تغییر در استراتژی، نشان‌دهنده بلوغ صنعت هوش مصنوعی است، به این معنا که رقابت دیگر صرفاً محدود به تولید قدرتمندترین و همه‌فن‌حریف‌ترین مدل‌ها نیست، بلکه به سمت بهینه‌سازی مدل‌ها برای کاربردهای مشخص و زیرساخت‌های محدود در حال حرکت است. این رویکرد به ویژه برای توسعه‌دهندگان مستقل، استارت‌آپ‌ها، و شرکت‌های کوچک که پیش از این به دلیل هزینه‌های بالای محاسباتی و پیچیدگی‌های مرتبط با مدل‌های غول‌پیکر از این حوزه کنار گذاشته شده بودند، فرصت‌های جدیدی را ایجاد می‌کند.</p>
+
+<p>این مدل‌ها به توسعه‌دهندگان اجازه می‌دهند تا به جای استفاده از یک مدل بزرگ و سنگین برای تمام وظایف، راه‌حل‌های هوش مصنوعی سفارشی و مقرون‌به‌صرفه را بسازند. به عنوان مثال، یک شرکت مخابراتی می‌تواند یک مدل کوچک از خانواده Gemma را برای یک کار بسیار خاص مانند دسته‌بندی تماس‌ها یا فیلتر کردن محتوای نامناسب به صورت محلی آموزش دهد، بدون اینکه به یک مدل بزرگ ابری با هزینه‌های سنگین وابسته باشد. این اقدام نه تنها هزینه‌ها را کاهش می‌دهد، بلکه چرخه نوآوری را نیز تسریع می‌بخشد، زیرا آزمایش و بهینه‌سازی یک مدل کوچک در مقایسه با یک مدل چند میلیارد پارامتری، سریع‌تر و کم‌هزینه‌تر است.</p>
+<hr>
+<h3><strong>بخش دوم: کالبدشکافی یک مدل کوچک با توانایی‌های بزرگ</strong></h3>
+
+<p>مدل Gemma 3 270M با ۲۷۰ میلیون پارامتر، در دنیای هوش مصنوعی یک مدل فوق‌فشرده (compact) به شمار می‌رود. با این حال، کوچک بودن اندازه آن به معنای محدود بودن توانایی‌هایش نیست. این مدل برای کاربردهای خاص و پرحجم طراحی شده است و می‌تواند در کارهایی مانند تحلیل احساسات، استخراج موجودیت‌ها از متون، طبقه‌بندی ایمیل‌ها و حتی تولید محتوای خلاقانه ساده به کار گرفته شود. یکی از ویژگی‌های بارز این مدل، توانایی پردازش پنجره زمینه (Context Window) بزرگ تا سقف ۳۲ هزار توکن است که امکان پردازش چندین صفحه متن را در یک درخواست واحد فراهم می‌سازد. این قابلیت آن را از بسیاری از مدل‌های کوچک دیگر متمایز می‌کند.</p>
+
+<p>یکی از جنبه‌های فنی کلیدی که کارایی Gemma 3 270M را ممکن می‌سازد، استفاده از تکنیک کوانتیزاسیون (Quantization) است. این فرآیند به کاهش دقت عددی پارامترهای مدل، برای مثال از ۱۶ بیت به ۴ بیت، اطلاق می‌شود. هدف از این کار، کاهش چشمگیر مصرف حافظه و انرژی بدون افت محسوس در عملکرد است. نکته مهم و استراتژیک در مورد Gemma 3 270M این است که این مدل با استفاده از روش &#8220;کوانتیزاسیون آگاه از آموزش&#8221; (Quantization-Aware Trained) بهینه‌سازی شده است. این رویکرد به مدل اجازه می‌دهد از ابتدا برای کارایی در دقت پایین بهینه شود، که این امر به حفظ کیفیت بالا در حالتی که ابعاد مدل به شدت کاهش یافته، کمک می‌کند.</p>
+
+<p>مصرف انرژی پایین این مدل برای کاربردهای در دستگاه‌های موبایل و لبه (Edge devices) بسیار حیاتی است. طبق گزارش‌های داخلی گوگل، نسخه ۴-بیتی شده (INT4) این مدل تنها ۰.۷۵٪ از شارژ باتری گوشی Pixel 9 Pro را برای ۲۵ مکالمه مصرف کرده است. این داده نشان‌دهنده کارایی فوق‌العاده مدل برای اجرا روی سخت‌افزارهای محدود است. علاوه بر این، مدل Gemma 3 270M برای پشتیبانی از بیش از ۱۴۰ زبان آموزش دیده است که آن را به ابزاری قدرتمند برای توسعه‌دهندگان در سراسر جهان تبدیل می‌کند.</p>
+
+<p>در جدول زیر، مقایسه فنی مدل‌های خانواده Gemma 3 به صورت واضح‌تری به نمایش گذاشته شده است که به درک جایگاه Gemma 3 270M در اکوسیستم بزرگتر گوگل کمک می‌کند.</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<td>پارامترها</td>
+<td>BF16 (۱۶ بیت)</td>
+<td>SFP8 (۸ بیت)</td>
+<td>Q4_0 (۴ بیت)</td>
+<td>قابلیت‌های کلیدی</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gemma 3 270M</td>
+<td>۴۰۰ مگابایت</td>
+<td>۲۹۷ مگابایت</td>
+<td>۲۴۰ مگابایت</td>
+<td>فقط متن، پنجره زمینه ۳۲k توکن</td>
+</tr>
+<tr>
+<td>Gemma 3 1B</td>
+<td>۱.۵ گیگابایت</td>
+<td>۱.۱ گیگابایت</td>
+<td>۸۹۲ مگابایت</td>
+<td>فقط متن، پنجره زمینه ۳۲k توکن</td>
+</tr>
+<tr>
+<td>Gemma 3 4B</td>
+<td>۶.۴ گیگابایت</td>
+<td>۴.۴ گیگابایت</td>
+<td>۳.۴ گیگابایت</td>
+<td>چندوجهی (Multi-modal)، پنجره زمینه ۱۲۸k توکن</td>
+</tr>
+<tr>
+<td>Gemma 3 12B</td>
+<td>۲۰ گیگابایت</td>
+<td>۱۲.۲ گیگابایت</td>
+<td>۸.۷ گیگابایت</td>
+<td>چندوجهی، پنجره زمینه ۱۲۸k توکن</td>
+</tr>
+<tr>
+<td>Gemma 3 27B</td>
+<td>۴۶.۴ گیگابایت</td>
+<td>۲۹.۱ گیگابایت</td>
+<td>۲۱ گیگابایت</td>
+<td>چندوجهی، پنجره زمینه ۱۲۸k توکن</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>جدول ۱: مصرف تقریبی حافظه GPU یا TPU برای اجرای مدل‌های Gemma 3</p>
+<hr>
+<h3><strong>بخش سوم: مزایا و چالش‌های استراتژی هوش مصنوعی محلی (On-Device AI)</strong></h3>
+
+<p>استراتژی اجرای هوش مصنوعی به صورت محلی، که Gemma 3 270M نمونه بارز آن است، دارای مزایای حیاتی و چالش‌های خاص خود است. یکی از مهم‌ترین مزایای این رویکرد، حفظ حریم خصوصی و امنیت داده‌ها است. با پردازش داده‌ها به صورت کامل روی دستگاه کاربر، اطلاعات حساس هرگز به سرورهای ابری منتقل نمی‌شوند. این ویژگی برای کاربردهای سازمانی در حوزه‌هایی مانند پزشکی، مالی و حقوقی که با اطلاعات محرمانه سروکار دارند، بسیار مهم است.</p>
+
+<p>مزیت دیگر، کاهش قابل توجه هزینه‌ها است. شرکت‌ها با اجرای مدل به صورت محلی، از پرداخت هزینه‌های مداوم به ارائه‌دهندگان سرویس‌های ابری برای هر درخواست، که در کاربردهای پرحجم می‌تواند بسیار گران باشد، معاف می‌شوند. همچنین، پردازش محلی باعث کاهش چشمگیر تأخیر (latency) می‌شود و امکان استفاده از برنامه‌ها را در شرایطی که دسترسی به اینترنت ضعیف یا قطع است، فراهم می‌آورد. این موضوع برای کاربردهای حساس به زمان مانند دستیارهای صوتی یا ابزارهای کدنویسی بسیار ارزشمند است.</p>
+
+<p>با این حال، این رویکرد بدون چالش نیست. اجرای هوش مصنوعی، حتی کوچکترین مدل‌ها، نیازمند سخت‌افزار قدرتمند مانند GPUهای اختصاصی و حافظه کافی است که ممکن است برای همه کاربران و کسب‌وکارها مقرون‌به‌صرفه نباشد. علاوه بر این، استفاده از سخت‌افزارهای قدرتمند منجر به افزایش مصرف انرژی و تولید حرارت می‌شود که به سیستم‌های خنک‌کننده مناسب نیاز دارد. همچنین، در حالی که مدل‌های ابری به صورت خودکار به‌روزرسانی می‌شوند، مدل‌های محلی نیازمند نگهداری و به‌روزرسانی دستی هستند که می‌تواند پیچیدگی‌هایی را به همراه داشته باشد.</p>
+
+<p>انتقال از مدل‌های ابری به مدل‌های محلی، تغییر در مدل اقتصادی هوش مصنوعی را نیز نشان می‌دهد. این امر به معنای حرکت از &#8220;هزینه متغیر&#8221; مبتنی بر مصرف سرویس‌های ابری به &#8220;هزینه ثابت&#8221; ناشی از سرمایه‌گذاری اولیه در سخت‌افزار است. این تغییر به شرکت‌ها امکان پیش‌بینی و مدیریت بهتر هزینه‌ها را می‌دهد و تقاضا برای سخت‌افزارهای تخصصی و کم‌مصرف را به شدت افزایش می‌دهد.</p>
+<hr>
+<h3><strong>بخش چهارم: رقابت و پیامدهای استراتژیک در اکوسیستم هوش مصنوعی باز</strong></h3>
+
+<p>مدل Gemma 3 270M در یک بازار رقابتی و پویا برای مدل‌های کوچک قرار دارد. رقبای مستقیمی برای آن وجود دارند، مانند مدل LFM2-350M از شرکت Liquid AI که با وجود پارامترهای کمی بیشتر، عملکرد بهتری را در بنچمارک‌ها به ثبت رسانده است. این واقعیت نشان می‌دهد که تعداد پارامترها تنها عامل تعیین‌کننده نیست و بهینه‌سازی‌های معماری و فرآیندهای آموزشی نقش حیاتی در عملکرد نهایی دارند. دیگر رقبای قابل توجه در این فضا شامل مدل‌هایی مانند Qwen 2.5 0.5B Instruct و همچنین BitNet مایکروسافت با معماری ۱-بیتی هستند که به دلیل کارایی فوق‌العاده در مصرف انرژی شناخته می‌شوند.</p>
+
+<p>در جدول زیر، مقایسه Gemma 3 270M با مدل‌های رقیب کوچک به صورت خلاصه ارائه شده است:</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<td>مدل</td>
+<td>تعداد پارامتر</td>
+<td>عملکرد در بنچمارک (در صورت وجود)</td>
+<td>ویژگی‌های برجسته</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gemma 3 270M</td>
+<td>۲۷۰ میلیون</td>
+<td>عملکرد بالا در کلاس خود</td>
+<td>بهینه‌سازی شده با QAT، پنجره زمینه ۳۲k توکن، مصرف انرژی بسیار پایین</td>
+</tr>
+<tr>
+<td>LFM2-350M</td>
+<td>۳۵۰ میلیون</td>
+<td>۶۵.۱۲٪</td>
+<td>عملکرد بالاتر از Gemma 3 270M در بنچمارک‌های مشابه</td>
+</tr>
+<tr>
+<td>BitNet</td>
+<td>۲ میلیارد</td>
+<td>عملکرد بالا با وجود معماری ۱-بیتی</td>
+<td>معماری ۱-بیتی، فوق‌العاده کارآمد در مصرف انرژی و حافظه</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p><strong>جدول ۲: مقایسه Gemma 3 270M با مدل‌های رقیب در کلاس مدل‌های کوچک</strong></p>
+
+<p>با عرضه مدل‌های &#8220;وزن باز&#8221; (open-weight) مانند Gemma، گوگل در حال پیاده‌سازی یک استراتژی کلان برای تسلط بر اکوسیستم هوش مصنوعی است. این رویکرد به گوگل اجازه می‌دهد تا نوآوری را در جامعه توسعه‌دهندگان تسریع ببخشد، هزینه‌های توسعه را برای اکوسیستم کاهش دهد و در عین حال استانداردهای فنی را شکل دهد. این کار به جذب استعدادهای برتر و ایجاد یک مزیت رقابتی پایدار منجر می‌شود. با این حال، استراتژی باز با ریسک‌هایی همراه است. منتقدان معتقدند که شفافیت کد می‌تواند توسط بازیگران مخرب برای ایجاد محتوای جعلی عمیق (deepfakes) یا حملات سایبری پیشرفته مورد سوءاستفاده قرار گیرد. مثال استفاده از مدل Llama متا توسط چین برای یک ابزار نظامی، نشان می‌دهد که این نگرانی‌ها صرفاً تئوریک نیستند.</p>
+
+<p>در نهایت، رقابت اصلی در حال حاضر فراتر از مدل‌های مجزا است و به سمت رقابت اکوسیستمی سوق پیدا کرده است. گوگل با Gemma، قصد دارد یک شبکه گسترده از توسعه‌دهندگان و محققان را به سمت پلتفرم‌ها و ابزارهای خود (مانند Vertex AI و Colab) جذب کند تا یک مزیت رقابتی بلندمدت و پایدار ایجاد کند که به سادگی قابل کپی‌برداری نیست.</p>
+<hr>
+<h3><strong>بخش پنجم: چشم‌انداز آینده: فراتر از مدل‌های غول‌پیکر</strong></h3>
+
+<p>انتشار مدل Gemma 3 270M توسط گوگل، آینده‌ای را ترسیم می‌کند که در آن هوش مصنوعی تنها در اختیار شرکت‌های بزرگ با ابررایانه‌ها نیست. این اقدام یک تغییر پارادایم از رویکرد &#8220;یک مدل برای همه&#8221; به &#8220;مدل‌های تخصصی و فراوان&#8221; است. در آینده، به جای تکیه بر یک یا دو مدل غول‌پیکر، شاهد ظهور هزاران مدل کوچک و تخصصی خواهیم بود که هر کدام برای یک کار خاص بهینه‌سازی شده‌اند. این مدل‌ها به توسعه‌دهندگان امکان می‌دهند تا &#8220;ناوگانی از مدل‌های تخصصی&#8221; را بدون صرف بودجه‌های هنگفت بسازند و مستقر کنند.</p>
+
+<p>گوگل با سرمایه‌گذاری بر روی Gemma و ارائه ابزارهای توسعه آسان، خود را به عنوان رهبر در حوزه هوش مصنوعی محلی و باز تثبیت می‌کند. عرضه Gemma 3 270M تنها یک خبر فنی نیست، بلکه یک اعلام استراتژیک است که نشان می‌دهد گوگل آینده هوش مصنوعی را در دو جبهه می‌بیند: مدل‌های فوق‌بزرگ ابری برای کارهای پیچیده و مدل‌های کوچک و کارآمد برای همه‌گیر کردن هوش مصنوعی در زندگی روزمره و دستگاه‌های هوشمند. این استراتژی دوگانه، گوگل را در جایگاهی قرار می‌دهد که می‌تواند در هر دو بخش از بازار هوش مصنوعی پیشتاز باشد.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-16T14:07:58.000Z","children":"August 16, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["9"," ","min read"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"گوگل از مدل هوش مصنوعی متن‌باز فوق‌العاده کوچک و کارآمد Gemma 3 برای اجرا روی گوشی‌های هوشمند رونمایی کرد."}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این مدل، که به عنوان نسخه‌ای فوق‌العاده کوچک و کارآمد شناخته می‌شود، توانسته است توجهات زیادی را به خود جلب کند. هدف اصلی گوگل از ارائه این مدل، دموکراتیزه کردن هوش مصنوعی و در دسترس قرار دادن آن برای توسعه‌دهندگان در مقیاس وسیع‌تر است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","gemma-3",{"children":["$","bdi",null,{"children":["#","Gemma 3"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-7277",{"href":"/en/news/معرفی-embeddinggemma-بهترین-مدل-متنباز-گوگل-برای","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-05T17:43:34.000Z","children":"September 5, 2025"}],["$","h3",null,{"children":"معرفی EmbeddingGemma: بهترین مدل متن‌باز گوگل برای تعبیه‌های روی دستگاه"}],["$","p",null,{"children":"این مدل، که بر اساس معماری Gemma ۳ ساخته شده، با ۳۰۸ میلیون پارامتر طراحی شده و برای اجرا روی دستگاه‌های محلی (on-device) بهینه‌سازی شده است."}]]}],["$","$L3","legacy-12545",{"href":"/en/news/بهترین-و-بدترین-ai-۲۰۲۵-درسهای-پایان-سا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-02T08:30:08.000Z","children":"January 2, 2026"}],["$","h3",null,{"children":"بهترین و بدترین AI ۲۰۲۵: درس‌های پایان سال"}],["$","p",null,{"children":"نوآوری را محتاط‌تر می‌کند، ممکن است ۲۰٪ تمرکز روی ایمنی افزایش دهد."}]]}],["$","$L3","legacy-12526",{"href":"/en/news/کمبود-انرژی-مراکز-داده-ai-چالش-پایان-سال","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-02T08:08:20.000Z","children":"January 2, 2026"}],["$","h3",null,{"children":"کمبود انرژی مراکز داده AI چالش پایان سال شد"}],["$","p",null,{"children":"هزینه AI را بالا می‌برد، ممکن است ۲۰٪ پروژه‌ها را کند کند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/anthropic-حالت-یادگیری-کلود-را-برای-کاربران","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Anthropic «حالت یادگیری» کلود را برای کاربران عادی و توسعه‌دهندگان به ارمغان می‌آورد"}]]}],["$","$L3",null,{"href":"/en/news/threads-به-بیش-از-۴۰۰-میلیون-کاربر-فعال-ماهان","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"Threads به بیش از ۴۰۰ میلیون کاربر فعال ماهانه رسید: رقابتی فزاینده با X"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"گوگل از مدل هوش مصنوعی متن‌باز فوق‌العاده کوچک و کارآمد Gemma 3 برای اجرا روی گوشی‌های هوشمند رونمایی کرد. | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"این مدل، که به عنوان نسخه‌ای فوق‌العاده کوچک و کارآمد شناخته می‌شود، توانسته است توجهات زیادی را به خود جلب کند. هدف اصلی گوگل از ارائه این مدل، دموکراتیزه کردن هوش مصنوعی و در دسترس قرار دادن آن برای توسعه‌دهندگان در مقیاس وسیع‌تر است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%DA%AF%D9%88%DA%AF%D9%84-%D8%A7%D8%B2-%D9%85%D8%AF%D9%84-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%85%D8%AA%D9%86%D8%A8%D8%A7%D8%B2-%D9%81%D9%88%D9%82%D8%A7%D9%84/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%DA%AF%D9%88%DA%AF%D9%84-%D8%A7%D8%B2-%D9%85%D8%AF%D9%84-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%85%D8%AA%D9%86%D8%A8%D8%A7%D8%B2-%D9%81%D9%88%D9%82%D8%A7%D9%84/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%DA%AF%D9%88%DA%AF%D9%84-%D8%A7%D8%B2-%D9%85%D8%AF%D9%84-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%85%D8%AA%D9%86%D8%A8%D8%A7%D8%B2-%D9%81%D9%88%D9%82%D8%A7%D9%84/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%DA%AF%D9%88%DA%AF%D9%84-%D8%A7%D8%B2-%D9%85%D8%AF%D9%84-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%85%D8%AA%D9%86%D8%A8%D8%A7%D8%B2-%D9%81%D9%88%D9%82%D8%A7%D9%84/"}],["$","meta","16",{"property":"og:title","content":"گوگل از مدل هوش مصنوعی متن‌باز فوق‌العاده کوچک و کارآمد Gemma 3 برای اجرا روی گوشی‌های هوشمند رونمایی کرد."}],["$","meta","17",{"property":"og:description","content":"این مدل، که به عنوان نسخه‌ای فوق‌العاده کوچک و کارآمد شناخته می‌شود، توانسته است توجهات زیادی را به خود جلب کند. هدف اصلی گوگل از ارائه این مدل، دموکراتیزه کردن هوش مصنوعی و در دسترس قرار دادن آن برای توسعه‌دهندگان در مقیاس وسیع‌تر است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%DA%AF%D9%88%DA%AF%D9%84-%D8%A7%D8%B2-%D9%85%D8%AF%D9%84-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%85%D8%AA%D9%86%D8%A8%D8%A7%D8%B2-%D9%81%D9%88%D9%82%D8%A7%D9%84/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}]
+f:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+15:true
+2f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1c:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1d:["$","meta","24",{"property":"og:image:alt","content":"گوگل از مدل هوش مصنوعی متن‌باز فوق‌العاده کوچک و کارآمد Gemma 3 برای اجرا روی گوشی‌های هوشمند رونمایی کرد."}]
+1e:["$","meta","25",{"property":"og:type","content":"article"}]
+1f:["$","meta","26",{"property":"article:published_time","content":"2025-08-16T14:07:58.000Z"}]
+20:["$","meta","27",{"property":"article:modified_time","content":"2025-08-16T14:09:35.000Z"}]
+21:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","29",{"name":"twitter:title","content":"گوگل از مدل هوش مصنوعی متن‌باز فوق‌العاده کوچک و کارآمد Gemma 3 برای اجرا روی گوشی‌های هوشمند رونمایی کرد."}]
+23:["$","meta","30",{"name":"twitter:description","content":"این مدل، که به عنوان نسخه‌ای فوق‌العاده کوچک و کارآمد شناخته می‌شود، توانسته است توجهات زیادی را به خود جلب کند. هدف اصلی گوگل از ارائه این مدل، دموکراتیزه کردن هوش مصنوعی و در دسترس قرار دادن آن برای توسعه‌دهندگان در مقیاس وسیع‌تر است."}]
+24:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+25:["$","meta","32",{"name":"twitter:image:alt","content":"گوگل از مدل هوش مصنوعی متن‌باز فوق‌العاده کوچک و کارآمد Gemma 3 برای اجرا روی گوشی‌های هوشمند رونمایی کرد."}]
+26:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+27:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+28:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+29:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2a:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2b:["$","$L2f","38",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

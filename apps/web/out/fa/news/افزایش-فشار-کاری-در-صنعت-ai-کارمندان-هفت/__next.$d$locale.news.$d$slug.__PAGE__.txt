@@ -1,0 +1,121 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T713,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/افزایش-فشار-کاری-در-صنعت-ai-کارمندان-هفت#article","headline":"افزایش فشار کاری در صنعت AI: کارمندان هفته‌ای ۱۰۰ ساعت کار می‌کنند","description":"مقاله‌ای در The Wall Street Journal گزارش داده است که برخی از کارمندان صنعت هوش مصنوعی در تلاش برای رقابت شدید، هفته‌ای تا ۱۰۰ ساعت کار می‌کنند.","inLanguage":"fa-IR","datePublished":"2025-10-23T08:41:42.000Z","dateModified":"2025-10-23T08:42:58.000Z","articleSection":"استخدام","keywords":"AI, Anthropic, Baidu, Burnout, Google DeepMind, GPU, OpenAI, WSJ, xAI, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/افزایش-فشار-کاری-در-صنعت-ai-کارمندان-هفت"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/افزایش-فشار-کاری-در-صنعت-ai-کارمندان-هفت#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"استخدام","item":"https://amirmotefaker.ir/fa/news/افزایش-فشار-کاری-در-صنعت-ai-کارمندان-هفت"}]}]}4:T2679,<p>مقاله‌ای در The Wall Street Journal گزارش داده است که برخی از کارمندان صنعت هوش مصنوعی در تلاش برای رقابت شدید، هفته‌ای تا <a href="https://www.wsj.com/tech/ai/ai-race-tech-workers-schedule-1ea9a116?gaa_at=eafs&amp;gaa_n=AWEtsqdj-l36zhRsIN1TyTNtN7tiZSCznoMmsKMIOB-NMv3SPB7HFUUjjQU9&amp;gaa_sig=FcU03_VWXTCPviZsRhwNIZy-_EL9vNzYMtLeiCiUpPV2IYEW3csOuN-Vp7byHqb63ilZ_5_JMxA261O4dtnMig%3D%3D&amp;gaa_ts=68f9b63b" target="_blank"><strong>۱۰۰ ساعت</strong></a> کار می‌کنند.</p>
+
+<p>این وضعیت نشان‌دهنده فشار سنگین رقابت، تحولات سریع فناوری و کمبود نیروی انسانی ماهر در حوزه AI است. از نگاه مدیران منابع انسانی، این می‌تواند منجر به خستگی، کاهش خلاقیت و خروج نیرو شود — حفظ تعادل کار و زندگی باید در راهبردهای شرکت‌ها دیده شود.</p>
+
+<p>گزارش اخیر <strong>The Wall Street Journal</strong> از واقعیتی نگران‌کننده در قلب صنعت هوش مصنوعی پرده برمی‌دارد: بسیاری از کارکنان شرکت‌های بزرگ و استارتاپ‌های AI در ایالات متحده و چین <strong>هفته‌ای تا ۱۰۰ ساعت کار می‌کنند</strong>.<br>این حجم کاری که یادآور دوران «کریزی استارتاپی» سیلیکون‌ولی در دهه ۲۰۱۰ است، اکنون در حوزه‌ای رخ می‌دهد که به‌سرعت به یکی از رقابتی‌ترین و پرشتاب‌ترین صنایع جهان تبدیل شده است.</p>
+<hr>
+<h3>۱. رقابت در مرز زمان و نوآوری</h3>
+
+<p>در اکوسیستم فعلی، شرکت‌هایی مانند <strong>OpenAI، Anthropic، Google DeepMind، xAI، و Baidu</strong> در حال رقابتی بی‌وقفه برای دستیابی به مدل‌های قوی‌تر، ارزان‌تر و مقیاس‌پذیرتر هستند.<br>در چنین بازاری، حتی <strong>چند هفته تأخیر در عرضه محصول</strong> می‌تواند به معنی از دست دادن میلیاردها دلار ارزش بازار باشد.<br>به همین دلیل، تیم‌های تحقیق و توسعه در این شرکت‌ها تقریباً بدون توقف در حال کار، آزمایش و انتشار نسخه‌های جدید هستند.</p>
+
+<blockquote>
+<p>🔍 نمونه بارز آن، رقابت بین OpenAI و Anthropic در انتشار مدل‌های GPT-5 و Claude 4 است که به گزارش WSJ، برنامه‌نویسان و مهندسان را به کار مداوم شبانه‌روزی واداشته است.</p>
+</blockquote>
+<hr>
+<h3>۲. فشار مهندسی و کمبود نیروی متخصص</h3>
+
+<p>بازار کار در حوزه AI هنوز تعادل عرضه و تقاضا ندارد.<br>تعداد افرادی که توانایی طراحی معماری مدل‌های زبانی، زیرساخت GPU، یا سیستم‌های رباتیک پیچیده را دارند <strong>به‌مراتب کمتر از تقاضا</strong> است.<br>این کمبود موجب می‌شود که مهندسان موجود بار سنگینی را بر دوش بکشند.<br>در برخی شرکت‌ها، گزارش شده که <strong>تیم‌های کوچک ۵ تا ۱۰ نفره</strong> مسئولیت پروژه‌هایی چند میلیارد دلاری را بر عهده دارند.</p>
+<hr>
+<h3>۳. پیامدهای انسانی و سازمانی</h3>
+
+<p>از دیدگاه مدیریت منابع انسانی، چنین سطحی از فشار کاری <strong>پایدار نیست</strong>.<br>مطالعات نشان می‌دهد کار بیش از ۶۰ ساعت در هفته برای مدت طولانی، باعث:</p>
+
+<ul>
+<li>افت تمرکز و افزایش خطای انسانی</li>
+
+<li>کاهش خلاقیت در حل مسئله</li>
+
+<li>فرسودگی شغلی (Burnout)</li>
+
+<li>و حتی افزایش ریسک ترک شغل‌های کلیدی می‌شود.</li>
+</ul>
+
+<p>شرکت‌های AI که امروز به سرعت رشد می‌کنند، اگر به سلامت روانی و تعادل کارکنان توجه نکنند، ممکن است در چند سال آینده با <strong>بحران خروج نخبگان</strong> مواجه شوند — بحرانی که جایگزینی برای آن به‌سادگی وجود ندارد.</p>
+<hr>
+<h3>۴. پارادوکس پیشرفت و فرسایش</h3>
+
+<p>جالب آن‌که فناوری‌ای که قرار است بهره‌وری انسان را افزایش دهد، اکنون در فرآیند تولید خود باعث <strong>کاهش بهره‌وری انسانی</strong> شده است.<br>مهندسانی که روی اتوماسیون، هوش مولد و یادگیری خودکار کار می‌کنند، خود در چرخه‌ای گرفتار شده‌اند که از انسانیت فاصله می‌گیرد.<br>این تضاد، بحث‌های اخلاقی و مدیریتی جدیدی را ایجاد کرده است:<br>آیا <strong>نوآوری بدون تعادل انسانی</strong> واقعاً پیشرفت محسوب می‌شود؟</p>
+<hr>
+<h3>۵. پیام برای مدیران آینده</h3>
+
+<p>مدیران شرکت‌های فناوری و AI باید راهبردهایی طراحی کنند که در آن‌ها <strong>انرژی انسانی به‌اندازه انرژی محاسباتی مهم تلقی شود</strong>.<br>راهکارهای کلیدی عبارت‌اند از:</p>
+
+<ul>
+<li>طراحی چرخه‌های کاری مبتنی بر «پروژه‌های متمرکز و وقفه‌دار» نه مداوم</li>
+
+<li>استفاده از AI برای خودکارسازی فرآیندهای خسته‌کننده</li>
+
+<li>ایجاد سیاست‌های سلامت روان، مرخصی منعطف و فرهنگ استراحت خلاق</li>
+
+<li>و مهم‌تر از همه، <strong>اندازه‌گیری بهره‌وری با خروجی کیفی، نه ساعات کاری.</strong></li>
+</ul>
+<hr>
+<h3>جمع‌بندی تحلیلی</h3>
+
+<p>این خبر نشان می‌دهد که صنعت هوش مصنوعی، در کنار پیشرفت فنی شگفت‌انگیز، در حال ورود به <strong>بحران انسانی در مقیاس بزرگ</strong> است.<br>رقابت شدید، کمبود نیروی متخصص و فشار زمانی، فرهنگ «always-on» را در شرکت‌های فناوری تثبیت کرده است.</p>
+
+<blockquote>
+<p>در آینده‌ای نه‌چندان دور، شرکتی که بتواند میان سرعت نوآوری و سلامت انسانی تعادل برقرار کند، نه‌تنها پایدارتر خواهد بود — بلکه نوآورتر نیز خواهد ماند.</p>
+</blockquote>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"استخدام"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-23T08:41:42.000Z","children":"۱ آبان ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","استخدام",{"className":"NewsExperience-module__WTt2zq__catChip","children":"استخدام"}],["$","span","صنعت",{"className":"NewsExperience-module__WTt2zq__catChip","children":"صنعت"}],["$","span","کارمندان",{"className":"NewsExperience-module__WTt2zq__catChip","children":"کارمندان"}]]]}],["$","h1",null,{"children":"افزایش فشار کاری در صنعت AI: کارمندان هفته‌ای ۱۰۰ ساعت کار می‌کنند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"مقاله‌ای در The Wall Street Journal گزارش داده است که برخی از کارمندان صنعت هوش مصنوعی در تلاش برای رقابت شدید، هفته‌ای تا ۱۰۰ ساعت کار می‌کنند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","baidu",{"children":["$","bdi",null,{"children":["#","Baidu"]}]}],["$","span","burnout",{"children":["$","bdi",null,{"children":["#","Burnout"]}]}],["$","span","google-deepmind",{"children":["$","bdi",null,{"children":["#","Google DeepMind"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","wsj",{"children":["$","bdi",null,{"children":["#","WSJ"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12110",{"href":"/fa/news/گوگل-۲۰٪-مهندسان-نرمافزار-ai-خود-را-از-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-20T08:08:20.000Z","children":"۲۹ آذر ۱۴۰۴"}],["$","h3",null,{"children":"گوگل ۲۰٪ مهندسان نرم‌افزار AI خود را از کارمندان سابق استخدام کرد"}],["$","p",null,{"children":"رقابت برای استعدادهای AI را شدیدتر می‌کند، ممکن است ۲۵٪ شرکت‌های فناوری را به استخدام مجدد وامی‌دارد."}]]}],["$","$L3","legacy-11862",{"href":"/fa/news/بیشتر-مردم-نگران-حباب-ai-نیستند-آنچه-می","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-12T20:03:31.000Z","children":"۲۱ آذر ۱۴۰۴"}],["$","h3",null,{"children":"بیشتر مردم نگران حباب AI نیستند. آنچه می‌ترسند… اخراج‌های انبوه و نابرابری درآمدی است"}],["$","p",null,{"children":"سیاست‌های اجتماعی را تغییر می‌دهد، ممکن است ۲۲٪ دولت‌ها UBI آزمایشی راه‌اندازی کنند و بحث‌های عدالت را داغ‌تر سازد."}]]}],["$","$L3","legacy-12207",{"href":"/fa/news/اخراجهای-ناشی-از-هوش-مصنوعی-در-آمازو","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-23T10:38:30.000Z","children":"۲ دی ۱۴۰۴"}],["$","h3",null,{"children":"اخراج‌های ناشی از هوش مصنوعی در آمازون و مایکروسافت در ۲۰۲۵"}],["$","p",null,{"children":"بازار کار را تغییر می‌دهد، ممکن است بحث‌های UBI را ۳۰٪ افزایش دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/کاربرد-عملی-ai-در-لجستیک-زنجیره-تأمین","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"کاربرد عملی AI در لجستیک زنجیره تأمین"}]]}],["$","$L3",null,{"href":"/fa/news/نگرانیهای-شدید-متخصصان-امنیت-نسبت-به","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"نگرانی‌های شدید متخصصان امنیت نسبت به تهدیدات AI"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"افزایش فشار کاری در صنعت AI: کارمندان هفته‌ای ۱۰۰ ساعت کار می‌کنند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"مقاله‌ای در The Wall Street Journal گزارش داده است که برخی از کارمندان صنعت هوش مصنوعی در تلاش برای رقابت شدید، هفته‌ای تا ۱۰۰ ساعت کار می‌کنند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%81%D8%B4%D8%A7%D8%B1-%DA%A9%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%B5%D9%86%D8%B9%D8%AA-ai-%DA%A9%D8%A7%D8%B1%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D9%87%D9%81%D8%AA/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%81%D8%B4%D8%A7%D8%B1-%DA%A9%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%B5%D9%86%D8%B9%D8%AA-ai-%DA%A9%D8%A7%D8%B1%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D9%87%D9%81%D8%AA/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%81%D8%B4%D8%A7%D8%B1-%DA%A9%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%B5%D9%86%D8%B9%D8%AA-ai-%DA%A9%D8%A7%D8%B1%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D9%87%D9%81%D8%AA/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%81%D8%B4%D8%A7%D8%B1-%DA%A9%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%B5%D9%86%D8%B9%D8%AA-ai-%DA%A9%D8%A7%D8%B1%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D9%87%D9%81%D8%AA/"}],["$","meta","16",{"property":"og:title","content":"افزایش فشار کاری در صنعت AI: کارمندان هفته‌ای ۱۰۰ ساعت کار می‌کنند"}],["$","meta","17",{"property":"og:description","content":"مقاله‌ای در The Wall Street Journal گزارش داده است که برخی از کارمندان صنعت هوش مصنوعی در تلاش برای رقابت شدید، هفته‌ای تا ۱۰۰ ساعت کار می‌کنند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%81%D8%B4%D8%A7%D8%B1-%DA%A9%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%B5%D9%86%D8%B9%D8%AA-ai-%DA%A9%D8%A7%D8%B1%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D9%87%D9%81%D8%AA/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"افزایش فشار کاری در صنعت AI: کارمندان هفته‌ای ۱۰۰ ساعت کار می‌کنند"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-10-23T08:41:42.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-10-23T08:42:58.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"افزایش فشار کاری در صنعت AI: کارمندان هفته‌ای ۱۰۰ ساعت کار می‌کنند"}]
+20:["$","meta","30",{"name":"twitter:description","content":"مقاله‌ای در The Wall Street Journal گزارش داده است که برخی از کارمندان صنعت هوش مصنوعی در تلاش برای رقابت شدید، هفته‌ای تا ۱۰۰ ساعت کار می‌کنند."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"افزایش فشار کاری در صنعت AI: کارمندان هفته‌ای ۱۰۰ ساعت کار می‌کنند"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

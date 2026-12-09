@@ -1,0 +1,229 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T762,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/تأثیر-ai-بر-صنعت-تبلیغات-و-بازاریابی-جست#article","headline":"تأثیر AI بر صنعت تبلیغات و بازاریابی جستجو","description":"اگر کاربران به جای جستجوی متنی، از AI بپرسند و پاسخ دریافت کنند، ترافیک سایت‌ها کاهش می‌یابد و استراتژی سئو قدیمی بی‌اثر می‌شود.","inLanguage":"en-US","datePublished":"2025-10-06T09:22:04.000Z","dateModified":"2025-10-06T09:23:56.000Z","articleSection":"بازاریابی","keywords":"Advertisement, AI, ChatGPT, Conversational UX, CPC, CTR, Gemini, Generative Search Optimization (GSO), Marketing, PageRank, Perplexity, Search Ads, Search Generative Experience (SGE), Search Marketing, SEO, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/تأثیر-ai-بر-صنعت-تبلیغات-و-بازاریابی-جست"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/تأثیر-ai-بر-صنعت-تبلیغات-و-بازاریابی-جست#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"بازاریابی","item":"https://amirmotefaker.ir/en/news/تأثیر-ai-بر-صنعت-تبلیغات-و-بازاریابی-جست"}]}]}4:T2ef3,<p>گزارش Digiday با عنوان <a href="https://digiday.com/media-buying/media-buying-briefing-ais-impact-on-search-forces-agencies-to-rewrite-the-marketing-script/" target="_blank">«AI’s impact on search forces agencies to rewrite the marketing script»</a> می‌گوید که رفتار جستجو تغییر کرده و آژانس‌های تبلیغاتی باید استراتژی‌های خود را بازنویسی کنند. <br>اصطلاحاتی مثل «جستجوی بدون کلیک (zero-click search)» و بهینه‌سازی جستجوی مولد (Generative Search Optimization) به معیاری جدید در بازاریابی تبدیل شده‌اند.</p>
+
+<p><strong>تحلیل و پیامدها:</strong></p>
+
+<ul>
+<li>اگر کاربران به جای جستجوی متنی، از AI بپرسند و پاسخ دریافت کنند، ترافیک سایت‌ها کاهش می‌یابد و استراتژی سئو قدیمی بی‌اثر می‌شود.</li>
+
+<li>آژانس‌های تبلیغاتی باید از SEO سنتی به <strong>SEO مولد مبتنی بر AI</strong> حرکت کنند.</li>
+
+<li>برندهایی که دیر تغییر کنند، ممکن است در دیده‌شدن آنلاین افت کنند.</li>
+</ul>
+
+<p>این خبر یکی از <strong>نقطه‌های عطف تاریخی در صنعت تبلیغات دیجیتال</strong> است — زیرا برای اولین بار از زمان ظهور Google، مفهوم «جستجو» در حال تغییر بنیادین است.<br>Digiday با دقت به یک واقعیت مهم اشاره کرده: <strong>هوش مصنوعی، نه‌تنها ابزار جستجو را تغییر می‌دهد، بلکه منطق بازاریابی جستجو (Search Marketing) را از ریشه بازنویسی می‌کند.</strong></p>
+
+<p>در ادامه تحلیل عمیق لایه‌به‌لایه 👇</p>
+<hr>
+<h3>1. جستجوی سنتی در حال انقراض است</h3>
+
+<p>در مدل سنتی، کاربر یک عبارت تایپ می‌کرد، گوگل چند لینک نمایش می‌داد، و سایت‌ها با <strong>SEO کلاسیک</strong> (کلیدواژه، بک‌لینک، سرعت، و محتوا) برای بالا رفتن در نتایج رقابت می‌کردند.<br>اما در جستجوی AI-محور — مثل ChatGPT، Perplexity، Gemini یا Search Generative Experience (SGE) گوگل — دیگر خبری از لینک‌کلیک نیست.</p>
+
+<p>کاربر <strong>پاسخ را مستقیماً در همان صفحه یا رابط گفتگو دریافت می‌کند.</strong></p>
+
+<p>🔹 نتیجه: کلیک‌ها (CTR) کاهش می‌یابد<br>🔹 زمان تعامل با سایت‌ها کم می‌شود<br>🔹 و عملاً <em>“ترافیک ارگانیک”</em> ارزش سابق خود را از دست می‌دهد</p>
+
+<p>به این پدیده می‌گویند <strong>Zero-Click Search</strong> — یعنی جستجو بدون کلیک.</p>
+<hr>
+<h3>2. تولد مفهومی جدید: Generative Search Optimization (GSO)</h3>
+
+<p>اگر در گذشته برندها محتوای خود را برای موتورهای جستجو بهینه می‌کردند،<br>اکنون باید آن را برای <strong>موتورهای مولد (Generative Engines)</strong> بهینه کنند.</p>
+
+<p>یعنی محتوا باید طوری طراحی شود که مدل‌های زبانی (LLMها) آن را در پاسخ خود مورد استفاده قرار دهند.</p>
+
+<p>📌 به عبارت دیگر، هدف جدید این نیست که در نتایج گوگل ظاهر شوید، بلکه این است که <strong>در پاسخ AI ظاهر شوید.</strong></p>
+
+<p>نمونه:</p>
+
+<ul>
+<li>آیا ChatGPT یا Perplexity برند شما را در پاسخ خود نام می‌برد؟</li>
+
+<li>آیا داده‌های سایت شما به اندازه کافی شفاف و ساخت‌یافته هستند تا توسط مدل‌های AI “فهمیده” شوند؟</li>
+
+<li>آیا محتوای شما ارزش استنادی برای مدل دارد؟</li>
+</ul>
+
+<p>این می‌شود محور <strong>GSO — Generative Search Optimization.</strong></p>
+<hr>
+<h3>3. تهدید مستقیم برای مدل کسب‌وکار تبلیغاتی گوگل و آژانس‌ها</h3>
+
+<p>وقتی کاربران به پاسخ مستقیم AI بسنده می‌کنند، دیگر روی لینک‌های تبلیغاتی کلیک نمی‌کنند.<br>این یعنی <strong>کاهش درآمد تبلیغات جستجو (Search Ads)</strong>.</p>
+
+<p>برای آژانس‌های تبلیغاتی که بخش بزرگی از درآمدشان از Google Ads و SEO است، این تهدیدی ساختاری است.<br>به همین دلیل Digiday می‌گوید:</p>
+
+<blockquote>
+<p>«آژانس‌ها باید اسکریپت بازاریابی خود را بازنویسی کنند.»</p>
+</blockquote>
+
+<p>آن‌ها باید یاد بگیرند چطور در <strong>محیطی بدون لینک و پر از پاسخ مستقیم AI</strong> برند مشتری‌شان را برجسته کنند — مثلاً از طریق:</p>
+
+<ul>
+<li>داده‌های ساخت‌یافته (Structured Data)</li>
+
+<li>همکاری با مدل‌ها (LLM partnerships)</li>
+
+<li>و تولید محتوای منبعی که AI از آن نقل قول کند.</li>
+</ul>
+<hr>
+<h3>4. استراتژی جدید برندها: از Visibility به Verifiability</h3>
+
+<p>در جستجوی جدید، مهم‌تر از «قابل دیده شدن»، <strong>قابل استناد بودن</strong> است.<br>مدل‌های AI فقط از منابع معتبر، منظم و مستند استفاده می‌کنند.</p>
+
+<p>پس برندهایی که:</p>
+
+<ul>
+<li>داده‌های شفاف و سازمان‌یافته ارائه می‌کنند،</li>
+
+<li>محتوای تخصصی و قابل ارجاع تولید می‌کنند،</li>
+
+<li>و روابط B2B داده‌ای (API یا Feed) با موتورهای جستجوی مولد برقرار می‌کنند،</li>
+</ul>
+
+<p>در آینده، جایگاه “قابل اعتماد” خواهند داشت — معادل PageRank جدید.</p>
+<hr>
+<h3>5. پیامد برای آژانس‌ها و متخصصان بازاریابی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>چالش</th>
+<th>تغییر لازم</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SEO سنتی بر اساس کلیدواژه</td>
+<td>GSO بر اساس فهم مدل زبانی</td>
+</tr>
+<tr>
+<td>تبلیغات کلیکی (CPC)</td>
+<td>حضور برند در پاسخ‌های مولد</td>
+</tr>
+<tr>
+<td>تمرکز بر رتبه گوگل</td>
+<td>تمرکز بر داده‌های منبع و citation</td>
+</tr>
+<tr>
+<td>رقابت با سایت‌ها</td>
+<td>همکاری با موتورهای AI</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>آژانس‌هایی که نتوانند <strong>«زبان مدل‌ها»</strong> را بفهمند، عملاً از بازار حذف خواهند شد.<br>در مقابل، کسانی که بتوانند محتوای خود را در پاسخ‌های AI ادغام کنند، برندهای آینده را خواهند ساخت.</p>
+<hr>
+<h3>6. اثر کلان‌تر بر رفتار کاربر و صنعت</h3>
+
+<ul>
+<li>کاربران کمتر بین سایت‌ها جابه‌جا می‌شوند → افزایش تمرکز داده در مدل‌های بزرگ</li>
+
+<li>برندها نیاز به استراتژی جدید برای کشف‌پذیری دارند (Discovery strategy)</li>
+
+<li>تجربه کاربر از جستجو به تجربه گفتگو (Conversational UX) تبدیل می‌شود</li>
+
+<li>و در نهایت، <strong>AI به دروازه اصلی اینترنت تبدیل می‌شود.</strong></li>
+</ul>
+<hr>
+<h3>جمع‌بندی تحلیلی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>محور</th>
+<th>وضعیت گذشته</th>
+<th>تحول فعلی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>نوع جستجو</td>
+<td>متنی و لینک‌محور</td>
+<td>تعاملی و مولد</td>
+</tr>
+<tr>
+<td>شاخص موفقیت</td>
+<td>رتبه در گوگل</td>
+<td>حضور در پاسخ AI</td>
+</tr>
+<tr>
+<td>ابزار اصلی</td>
+<td>SEO و Ads</td>
+<td>GSO و مدل‌های LLM</td>
+</tr>
+<tr>
+<td>نوع محتوا</td>
+<td>کلمات کلیدی</td>
+<td>معنا و استناد</td>
+</tr>
+<tr>
+<td>نقش برند</td>
+<td>تبلیغ‌کننده</td>
+<td>منبع معتبر دانش</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<p>🔹 <strong>نتیجه نهایی:</strong><br>هوش مصنوعی دارد <em>جستجو را از “کلیک” به “گفتگو” تبدیل می‌کند.</em><br>آژانس‌های تبلیغاتی باید از «مهندسی کلیدواژه» به سمت <strong>«مهندسی معنا و داده»</strong> حرکت کنند.<br>در این فاز جدید، برنده کسی است که نه بیشتر فریاد می‌زند، بلکه <strong>بهتر شنیده می‌شود — توسط هوش مصنوعی.</strong></p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"بازاریابی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-06T09:22:04.000Z","children":"October 6, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","بازاریابی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"بازاریابی"}],["$","span","بهینهسازی-سایتseo",{"className":"NewsExperience-module__WTt2zq__catChip","children":"بهینه‌سازی سایت(SEO)"}],["$","span","تبلیغات",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تبلیغات"}]]]}],["$","h1",null,{"children":"تأثیر AI بر صنعت تبلیغات و بازاریابی جستجو"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"اگر کاربران به جای جستجوی متنی، از AI بپرسند و پاسخ دریافت کنند، ترافیک سایت‌ها کاهش می‌یابد و استراتژی سئو قدیمی بی‌اثر می‌شود."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+28:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+29:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","advertisement",{"children":["$","bdi",null,{"children":["#","Advertisement"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","conversational-ux",{"children":["$","bdi",null,{"children":["#","Conversational UX"]}]}],["$","span","cpc",{"children":["$","bdi",null,{"children":["#","CPC"]}]}],["$","span","ctr",{"children":["$","bdi",null,{"children":["#","CTR"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","generative-search-optimization-gso",{"children":["$","bdi",null,{"children":["#","Generative Search Optimization (GSO)"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-11518",{"href":"/en/news/گوگل-جستوجوی-ai-را-گسترش-میدهد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-05T12:38:36.000Z","children":"December 5, 2025"}],["$","h3",null,{"children":"گوگل جست‌وجوی AI را گسترش می‌دهد"}],["$","p",null,{"children":"این تغییر می‌تواند تأثیر عمده‌ای بر اکوسیستم وب، ناشران، SEO، رسانه‌ها و تولید محتوا داشته باشد."}]]}],["$","$L3","legacy-9374",{"href":"/en/news/حقوق-نشر-و-دعاوی-کپیرایت-علیه-ai-در-وضعی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-09T09:28:48.000Z","children":"October 9, 2025"}],["$","h3",null,{"children":"حقوق نشر و دعاوی کپی‌رایت علیه AI در وضعیت رکود، هیچ حکم جدیدی تا ۲۰۲۶"}],["$","p",null,{"children":"در گزارشی درباره وضعیت انواع دعاوی حقوقی ضد AI، گفته شده است که در سال ۲۰۲۵ هیچ رأی جدیدی درباره استفاده عادلانه (fair use) در آموزش AI صادر نخواهد شد و پرونده‌های مختلف بین شرکت‌ها در مرحله بررسی و تجدیدنظر باقی مانده‌اند."}]]}],["$","$L3","legacy-9263",{"href":"/en/news/همکاری-mattel-با-openai-برای-مدل-ویدیویی-sora-2","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-07T09:35:20.000Z","children":"October 7, 2025"}],["$","h3",null,{"children":"همکاری Mattel با OpenAI برای مدل ویدیویی Sora 2"}],["$","p",null,{"children":"شرکت اسباب‌بازی‌سازی Mattel اعلام کرده است که با OpenAI همکاری می‌کند تا مدل ویدیویی جدید Sora 2 را آزمایش کند. مطابق گفته Sam Altman، طراحی‌ها به صورت اسکچ شروع می‌شوند و به ویدیوهای کامل و قابل اشتراک‌گذاری تبدیل می‌شوند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/سرمایهگذاری-خطرپذیر-ai-به-رکورد-جدیدی","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"سرمایه‌گذاری خطرپذیر AI به رکورد جدیدی رسیده است"}]]}],["$","$L3",null,{"href":"/en/news/تولید-محتوا-با-ai-فشار-بر-خالقان-انسانم","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"تولید محتوا با AI فشار بر خالقان انسان‌محور ایجاد می‌کند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"تأثیر AI بر صنعت تبلیغات و بازاریابی جستجو | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"اگر کاربران به جای جستجوی متنی، از AI بپرسند و پاسخ دریافت کنند، ترافیک سایت‌ها کاهش می‌یابد و استراتژی سئو قدیمی بی‌اثر می‌شود."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%A3%D8%AB%DB%8C%D8%B1-ai-%D8%A8%D8%B1-%D8%B5%D9%86%D8%B9%D8%AA-%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%D8%A7%D8%AA-%D9%88-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%DB%8C%D8%A7%D8%A8%DB%8C-%D8%AC%D8%B3%D8%AA/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D8%A3%D8%AB%DB%8C%D8%B1-ai-%D8%A8%D8%B1-%D8%B5%D9%86%D8%B9%D8%AA-%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%D8%A7%D8%AA-%D9%88-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%DB%8C%D8%A7%D8%A8%DB%8C-%D8%AC%D8%B3%D8%AA/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%A3%D8%AB%DB%8C%D8%B1-ai-%D8%A8%D8%B1-%D8%B5%D9%86%D8%B9%D8%AA-%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%D8%A7%D8%AA-%D9%88-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%DB%8C%D8%A7%D8%A8%DB%8C-%D8%AC%D8%B3%D8%AA/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%A3%D8%AB%DB%8C%D8%B1-ai-%D8%A8%D8%B1-%D8%B5%D9%86%D8%B9%D8%AA-%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%D8%A7%D8%AA-%D9%88-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%DB%8C%D8%A7%D8%A8%DB%8C-%D8%AC%D8%B3%D8%AA/"}],["$","meta","16",{"property":"og:title","content":"تأثیر AI بر صنعت تبلیغات و بازاریابی جستجو"}],["$","meta","17",{"property":"og:description","content":"اگر کاربران به جای جستجوی متنی، از AI بپرسند و پاسخ دریافت کنند، ترافیک سایت‌ها کاهش می‌یابد و استراتژی سئو قدیمی بی‌اثر می‌شود."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%AA%D8%A3%D8%AB%DB%8C%D8%B1-ai-%D8%A8%D8%B1-%D8%B5%D9%86%D8%B9%D8%AA-%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%D8%A7%D8%AA-%D9%88-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%DB%8C%D8%A7%D8%A8%DB%8C-%D8%AC%D8%B3%D8%AA/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"تأثیر AI بر صنعت تبلیغات و بازاریابی جستجو"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-10-06T09:22:04.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}]}],"$L27"]}]
+f:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+15:true
+2a:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","27",{"property":"article:modified_time","content":"2025-10-06T09:23:56.000Z"}]
+1c:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1d:["$","meta","29",{"name":"twitter:title","content":"تأثیر AI بر صنعت تبلیغات و بازاریابی جستجو"}]
+1e:["$","meta","30",{"name":"twitter:description","content":"اگر کاربران به جای جستجوی متنی، از AI بپرسند و پاسخ دریافت کنند، ترافیک سایت‌ها کاهش می‌یابد و استراتژی سئو قدیمی بی‌اثر می‌شود."}]
+1f:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+20:["$","meta","32",{"name":"twitter:image:alt","content":"تأثیر AI بر صنعت تبلیغات و بازاریابی جستجو"}]
+21:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+22:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+23:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+24:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+25:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+26:["$","$L2a","38",{}]
+27:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

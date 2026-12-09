@@ -1,0 +1,238 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7ee,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/gpt-5-codex-openai-مدلی-متمرکز-بر-کد-را-راهاندازی-می#article","headline":"GPT-5 Codex: OpenAI مدلی متمرکز بر کد را راه‌اندازی می‌کند","description":"، با تفکر پویا و تمرکز agentic، Codex را به ابزاری تحول‌آفرین برای مهندسی نرم‌افزار تبدیل می‌کند و بهره‌وری را با ایمنی متعادل می‌سازد. این راه‌اندازی، OpenAI را در بازار رقابتی ۲۰۲۵ تقویت می‌کند، اما نیاز به بررسی دستی و گسترش ویژگی‌ها (مانند mid-task interaction) دارد.","inLanguage":"en-US","datePublished":"2025-09-22T10:26:38.000Z","dateModified":"2025-09-22T10:28:22.000Z","articleSection":"نرم‌افزار","keywords":"Agentic AI, AI, Business, ChatGPT, Cloud-based, codex-1, Enterprise, OpenAI, SDLC, UI/UX, هوش مصنوعی","wordCount":1400,"timeRequired":"PT7M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/gpt-5-codex-openai-مدلی-متمرکز-بر-کد-را-راهاندازی-می"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/gpt-5-codex-openai-مدلی-متمرکز-بر-کد-را-راهاندازی-می#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"نرم‌افزار","item":"https://amirmotefaker.ir/en/news/gpt-5-codex-openai-مدلی-متمرکز-بر-کد-را-راهاندازی-می"}]}]}4:T3a83,<p>OpenAI مدل جدیدی به نام <a href="https://openai.com/index/introducing-codex/" target="_blank">GPT-5-Codex</a> را برای عامل مهندسی نرم‌افزار ابری خود، Codex، معرفی کرد. این ارتقا، بر پایه مدل GPT-5، با تمرکز بر <a href="https://techcrunch.com/2025/09/15/openai-upgrades-codex-with-a-new-version-of-gpt-5/" target="_blank">&#8220;تفکر پویا&#8221; (dynamic thinking)</a> طراحی شده و زمان پردازش وظایف کدنویسی را از چند ثانیه تا هفت ساعت تنظیم می‌کند، که عملکرد را در بنچمارک‌های agentic (عامل‌محور) بهبود می‌بخشد. Codex، که در ۱۶ می ۲۰۲۵ به عنوان پیش‌نمایش تحقیقاتی راه‌اندازی شد، حالا برای کاربران ChatGPT Plus، Pro، Business، Edu و Enterprise در دسترس است و به API مشتریان گسترش می‌یابد. این خبر، بخشی از تلاش OpenAI برای رقابت در بازار شلوغ ابزارهای کدنویسی AI (مانند Cursor با ARR ۵۰۰ میلیون دلاری یا Claude Code) است، و پتانسیل تحول workflowهای توسعه‌دهندگان را برجسته می‌کند. تحلیل بر اساس اعلام رسمی OpenAI و گزارش TechCrunch تهیه شده است.</p>
+
+<p><strong>جزئیات مدل GPT-5-Codex و ویژگی‌های Codex</strong><br>Codex، عامل ابری مبتنی بر codex-1 (نسخه‌ای از o3 بهینه‌شده برای مهندسی نرم‌افزار)، وظایفی مانند نوشتن ویژگی‌ها، پاسخ به سؤالات codebase، رفع باگ و پیشنهاد pull request را در sandboxهای ایزوله (پیش‌بارگذاری‌شده با repository کاربر) انجام می‌دهد. هر وظیفه مستقل پردازش می‌شود (۱-۳۰ دقیقه، بسته به پیچیدگی)، با نظارت واقعی‌زمان و commit تغییرات در محیط خود. کاربران از sidebar ChatGPT با پرامپت &#8220;Code&#8221; وظایف را واگذار می‌کنند یا با &#8220;Ask&#8221; سؤال می‌پرسند؛ Codex فایل‌ها را ویرایش، دستورات (تست‌ها، linterها، type checkerها) اجرا می‌کند و شواهد (terminal logs، خروجی تست‌ها) ارائه می‌دهد.</p>
+
+<p>GPT-5-Codex، ارتقای جدید، بدون router (برخلاف GPT-5) زمان تفکر را پویا تنظیم می‌کند – مثلاً، پس از ۵ دقیقه تصمیم به ادامه یک ساعته می‌گیرد – و تا ۷ ساعت برای وظایف پیچیده زمان می‌برد. این ویژگی، به گفته Alexander Embiricos (رهبر محصول Codex)، مزیت بر routerهای ثابت دارد و عملکرد را در SWE-Bench Verified (بنچمارک agentic) و refactoring کدهای بزرگ بهبود می‌بخشد. مدل برای code review آموزش دیده، با نظرسنجی از مهندسان نرم‌افزار که نشان داد نظرات آن کمتر نادرست و بیشتر &#8220;high-impact&#8221; است.</p>
+
+<p>راهنمایی با AGENTS.md (فایل‌های متنی مانند README.md) برای conventions کدنویسی، تست‌ها و ساختار codebase ضروری است؛ فایل‌های nested اولویت دارند و دستورات کاربر بر آن‌ها غالب است. سیستم پیام codex-1 (به اشتراک گذاشته‌شده) رفتار را توصیف می‌کند: commit بدون branch جدید، اجرای تمام تست‌ها، و citations برای فایل‌ها/terminal (مانند 【F:†L】). به‌روزرسانی ۳ ژوئن ۲۰۲۵: دسترسی به Plus و اینترنت محدود در اجرای وظایف.</p>
+
+<p><strong>زمینه و سابقه Codex</strong><br>Codex از codex-1 (آموزش‌شده با RL بر وظایف واقعی کدنویسی) شروع شد و برای سبک انسانی، پیروی دقیق از دستورات و تست‌های تکراری بهینه‌سازی گردید. بنچمارک‌های داخلی (SWE tasks OpenAI) و SWE-Bench (با حذف ۲۳ نمونه غیرقابل اجرا) عملکرد قوی بدون AGENTS.md نشان می‌دهند. در مقایسه با o3، codex-1 پچ‌های تمیزتری برای review انسانی تولید می‌کند.</p>
+
+<p>بازار ابزارهای کدنویسی AI در ۲۰۲۵ رقابتی است: Cursor به ARR ۵۰۰ میلیون رسید، Windsurf با جنگ خرید (تقسیم تیم بین Google و Cognition) روبرو شد، و رقبایی مانند GitHub Copilot (Microsoft) و Claude Code فشار می‌آورند. OpenAI با Codex CLI (مدل codex-mini-latest با latency پایین، قیمت ۱.۵۰ دلار/M input و ۶ دلار/M output tokens، ۷۵٪ تخفیف caching) و ادغام GitHub، workflowهای async/multi-agent را هدف قرار داده. دسترسی: Pro/Enterprise/Team فوری، Plus/Edu به‌زودی؛ اعتبار رایگان API (۵-۵۰ دلار برای ۳۰ روز) برای Plus/Pro.</p>
+
+<p><strong>پیامدهای فنی، ایمنی و کاربردی</strong></p>
+
+<ul>
+<li><strong>بهبود بهره‌وری</strong>: Codex وظایف تکراری (refactoring، تست‌نویسی، scaffolding) را offload می‌کند، context-switching را کاهش می‌دهد و تمرکز را افزایش می‌دهد. تیم‌های OpenAI برای triage on-call و برنامه‌ریزی روزانه استفاده می‌کنند؛ شرکای خارجی مانند Cisco (ایده‌های سریع)، Temporal (debugging)، Superhuman (تست coverage) و Kodiak (ابزارهای debugging برای خودروهای خودران) آن را برای real-world ارزیابی می‌کنند.</li>
+
+<li><strong>ایمنی و اعتماد</strong>: اجرای ایزوله (بدون اینترنت، فقط repo و dependencies پیش‌نصب‌شده) و آموزش برای رد malware (در حالی که low-level kernel engineering مشروع را پشتیبانی می‌کند) کلیدی است. citations و logs برای verification، و ارتباط صریح عدم قطعیت‌ها، بررسی دستی را ضروری می‌کند. addendum System Card o3 ایمنی را توصیف می‌کند.</li>
+
+<li><strong>محدودیت‌ها</strong>: پیش‌نمایش تحقیقاتی فاقد ورودی تصویر (برای frontend) و course-correction mid-task است؛ delegation async ممکن است عادت‌سازی کند.</li>
+</ul>
+
+<p><strong>تحلیل عمیق‌تر: تأثیر بر صنعت و آینده</strong><br>GPT-5-Codex workflowها را به سمت async collaboration (مانند همکاران) می‌برد، با همگرایی real-time pairing (CLI) و delegation (ChatGPT). آینده: guidance mid-task، updates proactive، و ادغام با issue trackers/CI. OpenAI بر implications (workflows، مهارت‌ها، جغرافیاها) تمرکز دارد، با gains بهره‌وری برای تیم‌های کوچک. در بازار ۲۰۲۵، این ارتقا OpenAI را در رقابت با Cursor (۵۰۰M ARR) و Copilot پیش می‌برد، اما چالش‌هایی مانند latency و sim-to-real (انتقال به محیط‌های واقعی) باقی است.</p>
+
+<p><strong>نتیجه‌گیری</strong><br>GPT-5-Codex، با تفکر پویا و تمرکز agentic، Codex را به ابزاری تحول‌آفرین برای مهندسی نرم‌افزار تبدیل می‌کند و بهره‌وری را با ایمنی متعادل می‌سازد. این راه‌اندازی، OpenAI را در بازار رقابتی ۲۰۲۵ تقویت می‌کند، اما نیاز به بررسی دستی و گسترش ویژگی‌ها (مانند mid-task interaction) دارد. آینده: workflowهای unified با AI agents، که توسعه‌دهندگان را سریع‌تر و متمرکزتر می‌کند.</p>
+
+<h3>معرفی قابلیت</h3>
+
+<ul>
+<li>این ابزار یک <strong>عامل هوشمند مبتنی بر هوش مصنوعی</strong> است که می‌تواند هم‌زمان روی چندین وظیفه (parallel tasks) کار کند.</li>
+
+<li>موتور اصلی آن بر پایه‌ی <strong>Codex-1</strong> ساخته شده است (نسخه‌ی جدید مدل‌های کدنویسی OpenAI).</li>
+
+<li>دسترسی به آن در حال حاضر برای کاربران <strong>ChatGPT Pro، Business و Enterprise</strong> فعال است و به‌زودی برای کاربران <strong>Plus</strong> هم ارائه خواهد شد.</li>
+</ul>
+<hr>
+<h3>قابلیت‌ها</h3>
+
+<ol>
+<li><strong>اجرای موازی وظایف (Parallel Execution):</strong><br>این عامل می‌تواند چندین کار مختلف در زمینه‌ی مهندسی نرم‌افزار را همزمان انجام دهد.<br>مثلا:
+<ul>
+<li>همزمان باگ یک سیستم را بررسی کند</li>
+
+<li>کدی جدید تولید کند</li>
+
+<li>مستندات پروژه را بنویسد</li>
+
+<li>تست‌های نرم‌افزاری اجرا کند</li>
+</ul>
+</li>
+
+<li><strong>ابرپایه (Cloud-based):</strong><br>به دلیل اجرا روی فضای ابری، نیازی نیست کاربر سخت‌افزار یا منابع محاسباتی قوی داشته باشد. همه‌ی پردازش‌ها در سرورهای OpenAI انجام می‌شود.</li>
+
+<li><strong>قدرت گرفته از Codex-1:</strong><br>این نسخه از مدل Codex برای کدنویسی و مهندسی نرم‌افزار بهینه‌سازی شده و نسبت به نسخه‌های قبلی:
+<ul>
+<li>سرعت بیشتر</li>
+
+<li>درک بهتر از ساختار پروژه‌های نرم‌افزاری</li>
+
+<li>پشتیبانی از زبان‌ها و فریم‌ورک‌های متنوع‌تر دارد.</li>
+</ul>
+</li>
+
+<li><strong>پشتیبانی از همکاری تیمی:</strong><br>چون این قابلیت برای Business و Enterprise فعال شده، می‌تواند در محیط‌های تیمی استفاده شود، جایی که چند نفر روی یک پروژه کار می‌کنند و عامل هوشمند هم وظایف موازی را مدیریت و اجرا می‌کند.</li>
+
+<li><strong>کاربرد در چرخه توسعه نرم‌افزار (SDLC):</strong><br>این عامل می‌تواند در مراحل مختلف چرخه توسعه نرم‌افزار حضور داشته باشد:
+<ul>
+<li>تحلیل نیازمندی‌ها</li>
+
+<li>طراحی و معماری</li>
+
+<li>کدنویسی</li>
+
+<li>تست و رفع اشکال</li>
+
+<li>مستندسازی</li>
+
+<li>دیپلوی و نگهداری</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h3>مزایا برای کاربران</h3>
+
+<ul>
+<li>صرفه‌جویی در زمان با اجرای همزمان چند کار</li>
+
+<li>کاهش هزینه‌های زیرساختی (چون همه‌چیز روی cloud اجرا می‌شود)</li>
+
+<li>افزایش کیفیت کد و کاهش خطا</li>
+
+<li>امکان استفاده در تیم‌های بزرگ و پروژه‌های سازمانی</li>
+</ul>
+
+<h3>سناریو: توسعه یک اپلیکیشن موبایل سفارش غذا</h3>
+
+<h3>محیط کاری</h3>
+
+<p>شرکت &#8220;فودتِک&#8221; قصد داره یک اپلیکیشن موبایل برای سفارش آنلاین غذا توسعه بده. تیم شامل:</p>
+
+<ul>
+<li>یک مدیر پروژه</li>
+
+<li>۳ توسعه‌دهنده (فرانت‌اند، بک‌اند، موبایل)</li>
+
+<li>یک تستر (QA)</li>
+
+<li>یک طراح UI/UX</li>
+</ul>
+
+<p>شرکت تصمیم می‌گیره از <strong>Cloud-based Software Engineering Agent (با قدرت Codex-1)</strong> برای سرعت دادن به پروژه استفاده کنه.</p>
+<hr>
+<h3>مراحل استفاده</h3>
+
+<h4>1. تحلیل نیازمندی‌ها</h4>
+
+<ul>
+<li>مدیر پروژه توضیح می‌ده که اپ باید شامل ثبت‌نام، منو، سبد خرید، پرداخت آنلاین و رهگیری سفارش باشه.</li>
+
+<li>عامل هوش مصنوعی این نیازها رو به <strong>User Stories و مستندات اولیه</strong> تبدیل می‌کنه و به تیم تحویل می‌ده.</li>
+</ul>
+
+<h4>2. طراحی معماری</h4>
+
+<ul>
+<li>عامل در فضای ابری یک <strong>پیشنهاد معماری</strong> می‌سازه:
+<ul>
+<li>بک‌اند با Node.js و Express</li>
+
+<li>دیتابیس PostgreSQL</li>
+
+<li>فرانت‌اند React Native برای موبایل</li>
+</ul>
+</li>
+
+<li>دیاگرام‌های معماری رو هم تولید می‌کنه.</li>
+</ul>
+
+<h4>3. کدنویسی همزمان (Parallel Tasks)</h4>
+
+<p>عامل چند کار رو به صورت همزمان پیش می‌بره:</p>
+
+<ul>
+<li>تولید API برای ثبت‌نام و ورود کاربران</li>
+
+<li>نوشتن کد React Native برای نمایش منو و سبد خرید</li>
+
+<li>آماده‌سازی تست‌های اولیه (unit test)</li>
+
+<li>نوشتن فایل README برای توضیحات پروژه</li>
+</ul>
+
+<blockquote>
+<p>این باعث می‌شه تیم توسعه‌دهنده به جای درگیر شدن با کارهای تکراری، روی تصمیم‌های کلان تمرکز کنه.</p>
+</blockquote>
+
+<h4>4. تست و رفع اشکال</h4>
+
+<ul>
+<li>QA تست‌های اتوماتیک ساخته‌شده توسط عامل رو اجرا می‌کنه.</li>
+
+<li>عامل در لحظه خطاها رو پیدا کرده و <strong>Patch</strong> (کد اصلاحی) تولید می‌کنه.</li>
+</ul>
+
+<h4>5. دیپلوی روی محیط آزمایشی (Staging)</h4>
+
+<ul>
+<li>عامل، Dockerfile و اسکریپت‌های CI/CD می‌سازه.</li>
+
+<li>اپ روی یک سرور تست در AWS بالا میاد.</li>
+</ul>
+
+<h4>6. نگهداری و مستندسازی</h4>
+
+<ul>
+<li>هر بار تغییر کد انجام بشه، عامل مستندات رو خودکار به‌روز می‌کنه.</li>
+
+<li>لاگ خطاها رو تحلیل کرده و به تیم گزارش می‌ده.</li>
+</ul>
+<hr>
+<h3>نتیجه</h3>
+
+<ul>
+<li>زمان توسعه پروژه از ۶ ماه به ۳ ماه کاهش پیدا می‌کنه.</li>
+
+<li>کیفیت کد بالاتر می‌ره چون تست‌ها به صورت موازی و خودکار انجام می‌شن.</li>
+
+<li>تیم می‌تونه سریع‌تر اپ رو وارد بازار کنه و رقبا رو پشت سر بذاره.</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"نرم‌افزار"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-22T10:26:38.000Z","children":"September 22, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["7"," ","min read"]}],[["$","span","نرمافزار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"نرم‌افزار"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"GPT-5 Codex: OpenAI مدلی متمرکز بر کد را راه‌اندازی می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"، با تفکر پویا و تمرکز agentic، Codex را به ابزاری تحول‌آفرین برای مهندسی نرم‌افزار تبدیل می‌کند و بهره‌وری را با ایمنی متعادل می‌سازد. این راه‌اندازی، OpenAI را در بازار رقابتی ۲۰۲۵ تقویت می‌کند، اما نیاز به بررسی دستی و گسترش ویژگی‌ها (مانند mid-task interaction) دارد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agentic-ai",{"children":["$","bdi",null,{"children":["#","Agentic AI"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","business",{"children":["$","bdi",null,{"children":["#","Business"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","cloud-based",{"children":["$","bdi",null,{"children":["#","Cloud-based"]}]}],["$","span","codex-1",{"children":["$","bdi",null,{"children":["#","codex-1"]}]}],["$","span","enterprise",{"children":["$","bdi",null,{"children":["#","Enterprise"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-11826",{"href":"/en/news/متا-مدل-ai-جدیدی-برای-رقابت-با-chatgpt-و-gemini-برنامه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-11T08:11:49.000Z","children":"December 11, 2025"}],["$","h3",null,{"children":"متا مدل AI جدیدی برای رقابت با ChatGPT و Gemini برنامه‌ریزی می‌کند"}],["$","p",null,{"children":"مدل‌های باز AI را رقابتی‌تر می‌کند، ممکن است ۲۲٪ توسعه‌دهندگان را از OpenAI دور کند و رقابت با Google را داغ‌تر سازد."}]]}],["$","$L3","legacy-11580",{"href":"/en/news/مدیرعامل-openai-کد-قرمز-برای-بهبود-chatgpt-اعلام-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-07T08:41:43.000Z","children":"December 7, 2025"}],["$","h3",null,{"children":"مدیرعامل OpenAI “کد قرمز” برای بهبود ChatGPT اعلام کرد"}],["$","p",null,{"children":"OpenAI را به رقابت شدیدتر می‌کشاند، ممکن است دقت مدل‌ها را ۲۰٪ افزایش دهد و VCها را به سمت آن سوق دهد."}]]}],["$","$L3","legacy-10637",{"href":"/en/news/ntt-data-در-گزارش-peak-matrix-2025-به-عنوان-رهبر-۵g-و-ai-انتخا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-12T09:09:40.000Z","children":"November 12, 2025"}],["$","h3",null,{"children":"NTT DATA در گزارش «PEAK Matrix 2025» به عنوان رهبر ۵G و AI انتخاب شد"}],["$","p",null,{"children":"این خبر بیانگر هم‌افزایی بین فناوری‌های کلیدی مانند ۵G و AI است—مشخصاً به این معنا که شبکه پرسرعت و پایدار (۵G) زیربنای نسل بعدی کاربردهای AI خواهد بود (مثل IoT، رباتیک، تحلیل بلادرنگ). شرکت‌ها باید تصور «AI تنها مدل نرم‌افزاری» را کنار بگذارند و به زیرساخت و اتصال نیز توجه جدی نشان دهند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/شرکت-رباتیک-هوش-مصنوعی-figure-ai-رقم-سرمایهگ","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"شرکت رباتیک هوش مصنوعی Figure AI: رقم سرمایه‌گذاری سری C یک میلیارد دلار و ارزش‌گذاری پس از جذب سرمایه ۳۹ میلیارد دلار"}]]}],["$","$L3",null,{"href":"/en/news/زنگ-خطر-توسط-deepseek-در-مورد-خروجیهای-سوگیر","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"زنگ خطر توسط DeepSeek در مورد خروجی‌های سوگیری‌شده هوش مصنوعی و ریسک سازمانی به صدا درآمد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"GPT-5 Codex: OpenAI مدلی متمرکز بر کد را راه‌اندازی می‌کند | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"، با تفکر پویا و تمرکز agentic، Codex را به ابزاری تحول‌آفرین برای مهندسی نرم‌افزار تبدیل می‌کند و بهره‌وری را با ایمنی متعادل می‌سازد. این راه‌اندازی، OpenAI را در بازار رقابتی ۲۰۲۵ تقویت می‌کند، اما نیاز به بررسی دستی و گسترش ویژگی‌ها (مانند mid-task interaction) دارد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/gpt-5-codex-openai-%D9%85%D8%AF%D9%84%DB%8C-%D9%85%D8%AA%D9%85%D8%B1%DA%A9%D8%B2-%D8%A8%D8%B1-%DA%A9%D8%AF-%D8%B1%D8%A7-%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%D9%85%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/gpt-5-codex-openai-%D9%85%D8%AF%D9%84%DB%8C-%D9%85%D8%AA%D9%85%D8%B1%DA%A9%D8%B2-%D8%A8%D8%B1-%DA%A9%D8%AF-%D8%B1%D8%A7-%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%D9%85%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/gpt-5-codex-openai-%D9%85%D8%AF%D9%84%DB%8C-%D9%85%D8%AA%D9%85%D8%B1%DA%A9%D8%B2-%D8%A8%D8%B1-%DA%A9%D8%AF-%D8%B1%D8%A7-%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%D9%85%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/gpt-5-codex-openai-%D9%85%D8%AF%D9%84%DB%8C-%D9%85%D8%AA%D9%85%D8%B1%DA%A9%D8%B2-%D8%A8%D8%B1-%DA%A9%D8%AF-%D8%B1%D8%A7-%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%D9%85%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"GPT-5 Codex: OpenAI مدلی متمرکز بر کد را راه‌اندازی می‌کند"}],["$","meta","17",{"property":"og:description","content":"، با تفکر پویا و تمرکز agentic، Codex را به ابزاری تحول‌آفرین برای مهندسی نرم‌افزار تبدیل می‌کند و بهره‌وری را با ایمنی متعادل می‌سازد. این راه‌اندازی، OpenAI را در بازار رقابتی ۲۰۲۵ تقویت می‌کند، اما نیاز به بررسی دستی و گسترش ویژگی‌ها (مانند mid-task interaction) دارد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/gpt-5-codex-openai-%D9%85%D8%AF%D9%84%DB%8C-%D9%85%D8%AA%D9%85%D8%B1%DA%A9%D8%B2-%D8%A8%D8%B1-%DA%A9%D8%AF-%D8%B1%D8%A7-%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-%D9%85%DB%8C/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}]
+f:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+15:true
+2f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1c:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1d:["$","meta","24",{"property":"og:image:alt","content":"GPT-5 Codex: OpenAI مدلی متمرکز بر کد را راه‌اندازی می‌کند"}]
+1e:["$","meta","25",{"property":"og:type","content":"article"}]
+1f:["$","meta","26",{"property":"article:published_time","content":"2025-09-22T10:26:38.000Z"}]
+20:["$","meta","27",{"property":"article:modified_time","content":"2025-09-22T10:28:22.000Z"}]
+21:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","29",{"name":"twitter:title","content":"GPT-5 Codex: OpenAI مدلی متمرکز بر کد را راه‌اندازی می‌کند"}]
+23:["$","meta","30",{"name":"twitter:description","content":"، با تفکر پویا و تمرکز agentic، Codex را به ابزاری تحول‌آفرین برای مهندسی نرم‌افزار تبدیل می‌کند و بهره‌وری را با ایمنی متعادل می‌سازد. این راه‌اندازی، OpenAI را در بازار رقابتی ۲۰۲۵ تقویت می‌کند، اما نیاز به بررسی دستی و گسترش ویژگی‌ها (مانند mid-task interaction) دارد."}]
+24:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+25:["$","meta","32",{"name":"twitter:image:alt","content":"GPT-5 Codex: OpenAI مدلی متمرکز بر کد را راه‌اندازی می‌کند"}]
+26:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+27:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+28:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+29:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2a:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2b:["$","$L2f","38",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

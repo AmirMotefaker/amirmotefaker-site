@@ -1,0 +1,211 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6ff,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/بازرسی-چین-از-تراشههای-h20-انویدیا-به#article","headline":"بازرسی چین از تراشه‌های H20 انویدیا به‌دلیل نگرانی‌های امنیتی و قابلیت ردیابی","description":"چین، از طریق نهاد Cyberspace Administration of China (CAC)، نمایندگان شرکت Nvidia را برای توضیح درباره احتمال وجود ویژگی‌های ردیابی و خاموش‌سازی از راه دور در تراشه H20 دعوت کرده است.","inLanguage":"en-US","datePublished":"2025-08-02T19:21:25.000Z","dateModified":"2025-08-02T19:26:27.000Z","articleSection":"هوش مصنوعی","keywords":"AI, CAC, H20, Nvidia, TSMC, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/بازرسی-چین-از-تراشههای-h20-انویدیا-به"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/بازرسی-چین-از-تراشههای-h20-انویدیا-به#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/بازرسی-چین-از-تراشههای-h20-انویدیا-به"}]}]}4:T2e65,<ul>
+<li>چین، از طریق نهاد <a href="https://www.cnbc.com/2025/07/31/china-probes-nvidia-h20-chips-for-tracking-risks.html" target="_blank"><strong>Cyberspace Administration of China (CAC)</strong></a>، نمایندگان شرکت Nvidia را برای توضیح درباره احتمال وجود <a href="https://www.bloomberg.com/news/articles/2025-08-01/china-state-media-asks-nvidia-to-prove-h20-chips-are-secure" target="_blank"><strong>ویژگی‌های ردیابی و خاموش‌سازی از راه دور</strong></a> در تراشه H20 دعوت کرده است. این تراشه برای بازار چین طراحی شده و اخیراً پس از رفع ممنوعیت واردات توسط دولت آمریکا، اجازه فروش یافته است.</li>
+
+<li>مسئولان چینی خواهان بررسی خطر <a href="https://www.ainvest.com/news/china-probes-nvidia-h20-chips-security-concerns-2508/" target="_blank"><strong>درهای پشتی (backdoors)</strong></a> تراشه هستند که ممکن است دسترسی یا کنترل از راه دور را فراهم کند، موضوعی که آمریکا نیز در قانون <em>Chip Security Act</em> مدنظر قرار داده‌اند.</li>
+
+<li>Nvidia ضمن تأکید بر پایبندی به امنیت سایبری، اعلام کرده است که <a href="https://www.reuters.com/world/china/nvidia-says-its-chips-have-no-backdoors-after-china-flags-h20-security-concerns-2025-07-31/" target="_blank">هیچ ویژگی مرموزی در تراشه‌های H20 وجود ندارد</a> و آن‌ها فاقد backdoor هستند.</li>
+</ul>
+<hr>
+<h3>اهمیت بازار و واکنش شرکت</h3>
+
+<ul>
+<li>تراشه H20 که به‌طور خاص برای چین توسعه یافته، سهم قابل توجهی از بازار دیتاسنتر، مراکز AI و گیمینگ این کشور را تحت پوشش دارد و تقاضای گسترده‌ای در شرکت‌ها، دانشگاه‌ها و نهادهای دولتی دارد.</li>
+
+<li>Nvidia دستور تولید حدود <strong>۳۰۰٬۰۰۰ واحد تراشه H20</strong> را با همکاری TSMC صادر کرده تا بتواند به تقاضای بازار چین پاسخ دهد.</li>
+</ul>
+<hr>
+<h3>ابعاد ژئوپلیتیک و سیاستگذاری</h3>
+
+<ul>
+<li>این بررسی در ادامه تنش‌های موجود بین چین و آمریکا درباره <strong>کنترل فناوری پیشرفته AI</strong> و <strong>صادرات تراشه</strong> رخ می‌دهد.</li>
+
+<li>صادرات H20، پس از لغو ممنوعیت توسط دولت ترامپ (و باز شدن مسیر مذاکره با آمریکا)، به یکی از نقاط چالش‌ساز سیاست تکنولوژی تبدیل شده است.</li>
+
+<li>قوانین پیشنهادی آمریکا شامل الزامی کردن <strong>سیستم‌های ردیابی موقعیت chip</strong> (location verification) برای جلوگیری از استفاده غیرمجاز است؛ موضوعی که چین نیز به آن اشراف دارد و نگرانی مشابهی ابراز کرده است.</li>
+</ul>
+<hr>
+<h3>تاثیر بر اقتصاد فناوری و واکنش بازار</h3>
+
+<h3>China:</h3>
+
+<ul>
+<li>این اقدام ممکن است فروش <strong>H20</strong> را در چین با چالش جدی مواجه کند، اما برخی تحلیل‌ها می‌گویند احتمال اعمال ممنوعیت کامل پایین است، چون همچنان وابستگی به فناوری CUDA همچنان پابرجاست.</li>
+
+<li>چین همچنان به توسعه تراشه‌های داخلی مانند <strong>Cambricon، Biren و Huawei</strong> ادامه می‌دهد و این بررسی می‌تواند ابزاری برای تقویت تولید ملی باشد.</li>
+</ul>
+
+<h3>Nvidia:</h3>
+
+<ul>
+<li>ممکن است با فشار regulatory و بررسی‌های آنتی‌تراست در چین مواجه شود – هم‌زمان با جلساتی برای اثبات شفافیت تراشه‌های خود.</li>
+
+<li>بازگشت به بازار چین پس از لغو محدودیت می‌تواند چند میلیارد دلار درآمد اضافی برای این شرکت به همراه داشته باشد؛ با این حال، تنش‌های سیاسی ممکن است این مسیر را پیچیده کند.</li>
+</ul>
+<hr>
+<h3>تحلیل تأثیر بر بازار، زیرساخت و سیاست‌های فناوری</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>موضوع</th>
+<th>تأثیر احتمالی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>رقابت تراشه در چین</strong></td>
+<td>به نفع تراشه‌های داخلی؛ دلیل آزمایش رسمی چین برای ایجاد موانع قانونی و تبلیغ تولید داخلی</td>
+</tr>
+<tr>
+<td><strong>امنیت فناوری</strong></td>
+<td>تکیه بر ارزشیابی امنیتی تراشه از منبع فروش، افزایش فشار بر شرکت‌ها برای ارائه شفافیت</td>
+</tr>
+<tr>
+<td><strong>سیاست صادرات AI</strong></td>
+<td>چرخش سیاست امریکا از تحریم به ردیابی تراشه؛ نقطه دانشگاهی برای مدل‌های صادرات‌محور</td>
+</tr>
+<tr>
+<td><strong>بازار GPU و زیرساخت</strong></td>
+<td>وابستگی چین به تراشه‌های انویدیا در زمان توسعه AI نشان‌دهنده جایگاه تسلط Nvidia در اکوسیستم محاسبات AI</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>جمع‌بندی تحلیلی</h3>
+
+<ul>
+<li>چین با بررسی تراشه H20 انویدیا، یک پیام قوی صادر کرده درباره تأکید بر <strong>حاکمیت بر امنیت سایبری و اتکای کمتر به فناوری خارجی</strong>.</li>
+
+<li>Nvidia در موقعیتی قرار گرفته که باید همزمان سیاست‌های آمریکا و چین را مدیریت کند؛ هر دو کشور خواهان حفظ یا گسترش کنترل در زنجیره ارزش AI هستند.</li>
+
+<li>این تنش‌های تکنولوژیک می‌تواند مصداق بارزی از رقابت ژئوپلیتیک پیرامون “بازار محاسباتی” تلقی شود؛ جایی که زیرساخت، صادرات و کنترل امنیتی همزمان حکم‌فرما هستند.</li>
+</ul>
+<hr>
+<h3>چیپ H20: یک استراتژی کلیدی از سوی NVIDIA</h3>
+
+<ul>
+<li><strong>مابین ابتکارات صادراتی و منافع بازارِ بزرگ چین شکل گرفت</strong>. H20 یک نسخه محدودتر از تراشه‌های پرقدرت H100/H200 است که با هدف پاسخ به مقررات تحریمی آمریکا برای چین توسعه یافت.</li>
+
+<li>با وجود قدرت کمتر، H20 در برخی وظایف <strong>Inference</strong> حدود <strong>۲۰٪ سریع‌تر</strong> از H100 است، و از همه در چین برای استقرار مدل‌های AI مقیاس‌پذیر استفاده می‌شود.</li>
+</ul>
+<hr>
+<h3>کاربردهای اصلی آن در صنعت</h3>
+
+<ul>
+<li><strong>Inference</strong>: اجرا و پاسخ‌دهی مدل هوش مصنوعی (مانند تعامل Chatbots، پاسخ‌دهی real-time)</li>
+
+<li><strong>AI Training سبک و Reasoning Models</strong>: بخصوص مدل‌های جدیدی مثل DeepSeek R1 یا o1 که روی استدلال بلادرنگ تمرکز دارند.</li>
+
+<li>استفاده در شرکت‌ها و مراکزی: <strong>Alibaba، Tencent، Baidu، ByteDance، DeepSeek</strong></li>
+</ul>
+<hr>
+<h3>سهم بازار و قدرت استراتژیک NVIDIA</h3>
+
+<ul>
+<li>NVIDIA حدود <strong>۹۰٪ بازار چیپ‌های AI</strong> (Inference &amp; Training) را در اختیار دارد. آن‌ها تقریباً <strong>تولید تمام چیپ‌های پیشرفته AI</strong> مورد استفاده در دیتاسنترها را کنترل می‌کنند.</li>
+
+<li>H20 به‌عنوان یک چیپ ساختارشکسته، راهی برای حفظ نفوذ NVIDIA در بازار چین بوده است.</li>
+</ul>
+<hr>
+<h3>ابعاد اقتصادی</h3>
+
+<ul>
+<li><strong>نیاز مجدد:</strong> تقاضا برای H20 در چین بسیار بالا است. پس از برداشتن ممنوعیت، NVIDIA دستور تولید <strong>۳۰۰،۰۰۰ واحد اضافه</strong> از این چیپ را به TSMC داده است؛ در کنار انباری با حدود <strong>۶۰۰ تا ۷۰۰ هزار واحد موجود</strong>.</li>
+
+<li><strong>تاثیر مالی تحریم:</strong> ممنوعیت صادرات H20 در آوریل ۲۰۲۵ منجر به خسارت حدود <strong>۵.۵ میلیارد دلار</strong> برای NVIDIA شد.</li>
+
+<li>با شروع معامله جدید و ورود به بازار چین، سهام NVIDIA برای سومین روز متوالی به رکورد زد؛ تحلیلگران انتظار دارند درآمد سهم هر سهم پس از شروع فروش مجدد H20 به بیش از <strong>۷ دلار</strong> برسد.</li>
+</ul>
+<hr>
+<h3>تهدیدات امنیتی و تحلیلی</h3>
+
+<ul>
+<li>کارشناسان ملی‌امنی آمریکا، فروش H20 به چین را یک <strong>اشتباه استراتژیک</strong> تلقی کرده‌اند و خواهان بازگرداندن ممنوعیت هستند — زیرا این چیپ می‌تواند قدرت محاسبات استنتاج مدل‌های پیشرفته را افزایش دهد و جایگاه فناوری آمریکا را تضعیف کند.</li>
+
+<li>چین نیز نگرانی‌های امنیتی درباره <strong>آلودگی تراشه به backdoor یا رصد موقعیت مکانی</strong> مطرح کرده و از NVIDIA خواسته توضیحات ارائه نماید — اگرچه NVIDIA این ادعاها را رد کرده است.</li>
+</ul>
+<hr>
+<h3>خلاصه تحلیلی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>محور</th>
+<th>تحلیل</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>استراتژی بازار چین</strong></td>
+<td>استفاده از H20 راهبردی برای حفظ حضور در بازار چین با رعایت محدودیت‌های تحریمی</td>
+</tr>
+<tr>
+<td><strong>نقطه قوت تراشه</strong></td>
+<td>عملکرد بالا در Inference و Reasoning با هزینه کمتر نسبت به H100</td>
+</tr>
+<tr>
+<td><strong>ریسک امنیتی</strong></td>
+<td>نگرانی شرکای جهانی درباره گسترش توانایی AI چین برای اهداف نظامی یا نظارتی</td>
+</tr>
+<tr>
+<td><strong>اثر بر زنجیره تأمین جهانی</strong></td>
+<td>تداوم سلطه NVIDIA بر تولید و عرضه چیپ‌های AI، همراه با کنترل سیاست‌های صادراتی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>نتیجه‌گیری</h3>
+
+<p>چیپ <strong>H20</strong> نه تنها یک محصول فنی است، بلکه یک <strong>قطعه کلیدی استراتژی دوجانبه</strong> در میدان رقابت فناوری بین آمریکا و چین محسوب می‌شود. NVIDIA با حفظ حضور خود در بزرگ‌ترین بازار AI دنیا، سعی دارد همزمان منافع اقتصادی و نفوذ تکنولوژیک خود را تثبیت کند.</p>
+
+<p>اما این حرکت، همراه با چالش‌های سیاسی پیچیده و احتمال از دست دادن برتری AI در صورت رشد سریع چین است.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-02T19:21:25.000Z","children":"August 2, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"بازرسی چین از تراشه‌های H20 انویدیا به‌دلیل نگرانی‌های امنیتی و قابلیت ردیابی"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"چین، از طریق نهاد Cyberspace Administration of China (CAC)، نمایندگان شرکت Nvidia را برای توضیح درباره احتمال وجود ویژگی‌های ردیابی و خاموش‌سازی از راه دور در تراشه H20 دعوت کرده است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","cac",{"children":["$","bdi",null,{"children":["#","CAC"]}]}],["$","span","h20",{"children":["$","bdi",null,{"children":["#","H20"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","tsmc",{"children":["$","bdi",null,{"children":["#","TSMC"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-7062",{"href":"/en/news/سقوط-سهام-nvidia-در-حالی-که-alibaba-بر-بازار-ai-در-چین","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-01T12:05:38.000Z","children":"September 1, 2025"}],["$","h3",null,{"children":"سقوط سهام Nvidia در حالی که Alibaba بر بازار AI در چین تسلط می‌یابد"}],["$","p",null,{"children":"بازار سرمایه با نوساناتی روبرو شد: گزارش حضور Alibaba در حوزه تولید چیپ AI باعث رشد ۱۲.۹٪ در سهام این شرکت شد، در حالی که سهام Nvidia کاهش یافت. این نشانگر عبور آرام بازار چین از وابستگی به NVIDIA و ورود به فاز رقابت مستقل‌تر است."}]]}],["$","$L3","legacy-6571",{"href":"/en/news/نقش-چیپهای-انویدیا-در-جنگ-تجاری-ایال","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-08-24T12:31:30.000Z","children":"August 24, 2025"}],["$","h3",null,{"children":"نقش چیپ‌های انویدیا در جنگ تجاری ایالات متحده و چین"}],["$","p",null,{"children":"این اعلام، فصلی جدید در مناقشه طولانی‌مدت میان ایالات متحده و چین بر سر فناوری‌های پیشرفته، به‌ویژه چیپ‌های هوش مصنوعی (AI)، گشوده است. این گزارش، که توسط آسوشیتدپرس منتشر شده، نشان‌دهنده نقش محوری انویدیا در جنگ تجاری ایالات متحده و چین و تأثیر کنترل‌های صادراتی بر این صنعت است."}]]}],["$","$L3","legacy-2810",{"href":"/en/news/لغو-محدودیت-صادرات-چیپهای-h20-nvidia-به-چین","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-07-15T17:41:52.000Z","children":"July 15, 2025"}],["$","h3",null,{"children":"لغو محدودیت صادرات چیپ‌های H20 Nvidia به چین"}],["$","p",null,{"children":"این تحولات می‌تواند ارزش بازار Nvidia را بیش از ۲۰۰ میلیارد دلار افزایش دهد و باعث دومین پله صعودی بزرگ سهام این شرکت شود."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/تأمین-سرمایه-۸-۳-میلیارد-دلاری-با-ارزش","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"تأمین سرمایه ۸.۳ میلیارد دلاری با ارزش‌گذاری ۳۰۰ میلیارد دلار برای OpenAI"}]]}],["$","$L3",null,{"href":"/en/news/apple-قصد-دارد-برای-جبران-فاصله-با-microsoft-و-google،-سرم","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"Apple قصد دارد برای جبران فاصله با Microsoft و Google، سرمایه‌گذاری گسترده‌ای در هوش مصنوعی انجام دهد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"بازرسی چین از تراشه‌های H20 انویدیا به‌دلیل نگرانی‌های امنیتی و قابلیت ردیابی | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"چین، از طریق نهاد Cyberspace Administration of China (CAC)، نمایندگان شرکت Nvidia را برای توضیح درباره احتمال وجود ویژگی‌های ردیابی و خاموش‌سازی از راه دور در تراشه H20 دعوت کرده است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%A8%D8%A7%D8%B2%D8%B1%D8%B3%DB%8C-%DA%86%DB%8C%D9%86-%D8%A7%D8%B2-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7%DB%8C-h20-%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%D8%A8%D9%87/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A8%D8%A7%D8%B2%D8%B1%D8%B3%DB%8C-%DA%86%DB%8C%D9%86-%D8%A7%D8%B2-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7%DB%8C-h20-%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%D8%A8%D9%87/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A8%D8%A7%D8%B2%D8%B1%D8%B3%DB%8C-%DA%86%DB%8C%D9%86-%D8%A7%D8%B2-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7%DB%8C-h20-%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%D8%A8%D9%87/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A8%D8%A7%D8%B2%D8%B1%D8%B3%DB%8C-%DA%86%DB%8C%D9%86-%D8%A7%D8%B2-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7%DB%8C-h20-%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%D8%A8%D9%87/"}],["$","meta","16",{"property":"og:title","content":"بازرسی چین از تراشه‌های H20 انویدیا به‌دلیل نگرانی‌های امنیتی و قابلیت ردیابی"}],["$","meta","17",{"property":"og:description","content":"چین، از طریق نهاد Cyberspace Administration of China (CAC)، نمایندگان شرکت Nvidia را برای توضیح درباره احتمال وجود ویژگی‌های ردیابی و خاموش‌سازی از راه دور در تراشه H20 دعوت کرده است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%A8%D8%A7%D8%B2%D8%B1%D8%B3%DB%8C-%DA%86%DB%8C%D9%86-%D8%A7%D8%B2-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87%D9%87%D8%A7%DB%8C-h20-%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7-%D8%A8%D9%87/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"بازرسی چین از تراشه‌های H20 انویدیا به‌دلیل نگرانی‌های امنیتی و قابلیت ردیابی"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-08-02T19:21:25.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-08-02T19:26:27.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"بازرسی چین از تراشه‌های H20 انویدیا به‌دلیل نگرانی‌های امنیتی و قابلیت ردیابی"}]
+20:["$","meta","30",{"name":"twitter:description","content":"چین، از طریق نهاد Cyberspace Administration of China (CAC)، نمایندگان شرکت Nvidia را برای توضیح درباره احتمال وجود ویژگی‌های ردیابی و خاموش‌سازی از راه دور در تراشه H20 دعوت کرده است."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"بازرسی چین از تراشه‌های H20 انویدیا به‌دلیل نگرانی‌های امنیتی و قابلیت ردیابی"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

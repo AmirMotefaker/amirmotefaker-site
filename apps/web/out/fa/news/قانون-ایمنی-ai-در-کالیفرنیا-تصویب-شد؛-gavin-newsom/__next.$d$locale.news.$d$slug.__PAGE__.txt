@@ -1,0 +1,144 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T71b,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/قانون-ایمنی-ai-در-کالیفرنیا-تصویب-شد؛-gavin-newsom#article","headline":"قانون ایمنی AI در کالیفرنیا تصویب شد؛ Gavin Newsom مقابل چالش بزرگ","description":"ایالت کالیفرنیا، با قانون جدید، شرکت‌های AI را مجبور می‌کند تا آزمون‌های ایمنی مدل‌های frontier AI خود را افشا و تأیید کنند.","inLanguage":"fa-IR","datePublished":"2025-09-14T12:13:03.000Z","dateModified":"2025-09-14T12:14:21.000Z","articleSection":"قانونگذاری","keywords":"AI, AI Act, Anthropic, California, DeepMind, EU, Gavin Newsom, GDPR, Google, Meta, OpenAI, USA, هوش مصنوعی","wordCount":400,"timeRequired":"PT2M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/قانون-ایمنی-ai-در-کالیفرنیا-تصویب-شد؛-gavin-newsom"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/قانون-ایمنی-ai-در-کالیفرنیا-تصویب-شد؛-gavin-newsom#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"قانونگذاری","item":"https://amirmotefaker.ir/fa/news/قانون-ایمنی-ai-در-کالیفرنیا-تصویب-شد؛-gavin-newsom"}]}]}4:T192d,<ul>
+<li><strong>موضوع:</strong> ایالت کالیفرنیا قانونی تصویب کرده است که شرکت‌های توسعه‌دهنده <strong>frontier AI models</strong> (مدل‌های پیشرفته و بزرگ) را ملزم می‌کند قبل از عرضه یا استقرار گسترده، <strong>آزمون‌های ایمنی</strong> خود را افشا و تأیید کنند.</li>
+
+<li><strong>هدف قانون:</strong> افزایش شفافیت، کاهش ریسک‌های اجتماعی، جلوگیری از سوءاستفاده‌های احتمالی (deepfake، جرایم سایبری، تصمیم‌گیری‌های حساس)، و ایجاد <a href="https://www.politico.com/news/2025/09/13/california-lawmakers-pass-landmark-bill-that-will-test-gavin-newsom-on-ai-00562956" target="_blank"><strong>استاندارد پیشرو در آمریکا</strong></a>.</li>
+
+<li><strong>چالش:</strong> اکنون فرماندار <strong>گَویِن نیوسوم</strong> باید بین حمایت از نوآوری سیلیکون‌ولی و فشار عمومی/قانون‌گذاران برای تضمین ایمنی توازن برقرار کند.</li>
+</ul>
+<hr>
+<h3>تحلیل چندلایه</h3>
+
+<h3>1. <strong>پیامد برای شرکت‌های AI</strong></h3>
+
+<ul>
+<li><strong>مثبت:</strong>
+<ul>
+<li>شرکت‌هایی مثل OpenAI، Anthropic، Google DeepMind یا Meta می‌توانند با پیروی از این استانداردها، اعتماد عمومی و برند &#8220;مسئولانه بودن&#8221; را تقویت کنند.</li>
+
+<li>ایجاد <em>چارچوب رقابتی</em> که در آن رعایت ایمنی می‌تواند مزیت تجاری باشد (compliance به عنوان یک selling point).</li>
+</ul>
+</li>
+
+<li><strong>منفی:</strong>
+<ul>
+<li>افزایش <strong>هزینه و زمان توسعه</strong>؛ شرکت‌ها باید تیم‌های تخصصی safety و compliance بزرگ‌تر تشکیل دهند.</li>
+
+<li>استارتاپ‌های کوچک‌تر ممکن است توان مالی و انسانی لازم برای اجرای چنین آزمون‌هایی را نداشته باشند → <strong>تمرکز بیشتر قدرت در دست غول‌های AI</strong>.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>2. <strong>پیامد برای دولت‌ها و مقررات‌گذاران</strong></h3>
+
+<ul>
+<li>کالیفرنیا به‌عنوان <strong>مرکز سیلیکون‌ولی</strong> نقشی شبیه <em>EU با GDPR</em> ایفا می‌کند: ممکن است این قانون به <strong>استاندارد ملی یا حتی بین‌المللی</strong> تبدیل شود.</li>
+
+<li>ایالات دیگر آمریکا و حتی فدرال دولت ممکن است فشار بیاورند که چنین چارچوبی را سراسری کنند.</li>
+
+<li>چالش برای دولت: <strong>حفظ نوآوری و سرمایه‌گذاری</strong> در برابر <strong>مقررات سختگیرانه‌ای</strong> که شاید شرکت‌ها را به مکان‌های با مقررات سبک‌تر (مثل تگزاس یا کشورهای آسیایی) سوق دهد.</li>
+</ul>
+<hr>
+<h3>3. <strong>پیامد برای بازار و جامعه</strong></h3>
+
+<ul>
+<li>افزایش <strong>اعتماد عمومی</strong> به محصولات AI، چون مردم احساس می‌کنند یک چارچوب ایمنی وجود دارد.</li>
+
+<li>احتمال <strong>کند شدن نوآوری‌های سریع و پرریسک</strong> (مثل مدل‌های بازمتن با ریسک سوءاستفاده) و حرکت به سمت توسعه‌های کنترل‌شده.</li>
+
+<li>این قانون می‌تواند بر <strong>نظم بازار سرمایه</strong> هم اثر بگذارد: سرمایه‌گذاران به شرکت‌هایی تمایل بیشتری خواهند داشت که توان رعایت مقررات را دارند.</li>
+</ul>
+<hr>
+<h3>4. <strong>مقایسه با استانداردهای جهانی</strong></h3>
+
+<ul>
+<li><strong>اروپا (EU AI Act):</strong> تمرکز روی <em>risk-based approach</em> (تقسیم‌بندی بر اساس ریسک).</li>
+
+<li><strong>چین:</strong> کنترل شدیدتر بر داده‌ها و کاربردهای اجتماعی-سیاسی.</li>
+
+<li><strong>کالیفرنیا:</strong> رویکرد <em>test disclosure &amp; transparency</em>، نزدیک‌تر به استانداردهای غربی، اما عملی‌تر و متمرکز بر شرکت‌ها.</li>
+</ul>
+<hr>
+<h3>فرصت‌ها و تهدیدها (SWOTمختصر)</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th> </th>
+<th><strong>فرصت‌ها (O)</strong></th>
+<th><strong>تهدیدها (T)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>نقاط قوت (S)</strong></td>
+<td>برندینگ به‌عنوان <em>AI ایمن</em>، اعتماد عمومی، پذیرش در بازارهای جهانی</td>
+<td>افزایش هزینه‌های داخلی، ریسک خروج نوآوران به مناطق دیگر</td>
+</tr>
+<tr>
+<td><strong>نقاط ضعف (W)</strong></td>
+<td>ایجاد بازار جدید خدمات ممیزی و تست ایمنی، رشد شرکت‌های مشاوره‌ای</td>
+<td>استارتاپ‌های کوچک توان بقا نخواهند داشت، تمرکز قدرت در دست Big Tech</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<p>قانون جدید کالیفرنیا می‌تواند همان نقشی را در AI بازی کند که <strong>GDPR در حوزه داده‌ها</strong> ایفا کرد:</p>
+
+<ul>
+<li>استانداردی جهانی برای شفافیت و ایمنی.</li>
+
+<li>مزیت رقابتی برای شرکت‌هایی که توان رعایت آن را دارند.</li>
+
+<li>اما در عین حال تهدیدی برای استارتاپ‌های کوچک و خطر کاهش سرعت نوآوری.</li>
+</ul>
+
+<p>این قانون، فرماندار نیوسوم را در موقعیت حساس قرار داده: یا باید <strong>حامی سیلیکون‌ولی</strong> باقی بماند و قانون را ملایم‌تر اجرا کند، یا با اجرای کامل آن <strong>کالیفرنیا را به رهبر جهانی ایمنی AI</strong> تبدیل نماید.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"قانونگذاری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-14T12:13:03.000Z","children":"۲۳ شهریور ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۲"," ","دقیقه مطالعه"]}],[["$","span","قانونگذاری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"قانونگذاری"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"قانون ایمنی AI در کالیفرنیا تصویب شد؛ Gavin Newsom مقابل چالش بزرگ"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"ایالت کالیفرنیا، با قانون جدید، شرکت‌های AI را مجبور می‌کند تا آزمون‌های ایمنی مدل‌های frontier AI خود را افشا و تأیید کنند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+29:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2a:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-act",{"children":["$","bdi",null,{"children":["#","AI Act"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","california",{"children":["$","bdi",null,{"children":["#","California"]}]}],["$","span","deepmind",{"children":["$","bdi",null,{"children":["#","DeepMind"]}]}],["$","span","eu",{"children":["$","bdi",null,{"children":["#","EU"]}]}],["$","span","gavin-newsom",{"children":["$","bdi",null,{"children":["#","Gavin Newsom"]}]}],["$","span","gdpr",{"children":["$","bdi",null,{"children":["#","GDPR"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-9947",{"href":"/fa/news/قانون-جدید-کالیفرنیا-چتباتها-باید","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-21T08:32:02.000Z","children":"۲۹ مهر ۱۴۰۴"}],["$","h3",null,{"children":"قانون جدید کالیفرنیا: چت‌بات‌ها باید آشکار کنند که هوش مصنوعی هستند"}],["$","p",null,{"children":"ایالت کالیفرنیا قانون جدیدی (Senate Bill 243) تصویب کرده که تولیدکنندگان چت‌بات را ملزم می‌کند زمانی که کاربر با هوش مصنوعی تعامل می‌کند، اطلاع واضح داده شود که طرف مقابل انسان نیست. همچنین الزاماتی برای گزارش سالانه درباره کاربران که ممکن است افکار خودکشی داشته باشند تعیین شده است."}]]}],["$","$L3","legacy-7860",{"href":"/fa/news/تشدید-مناقشه-بین-ایالات-متحده-و-ایالت-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-17T12:35:10.000Z","children":"۲۶ شهریور ۱۴۰۴"}],["$","h3",null,{"children":"تشدید مناقشه بین ایالات متحده و ایالت کالیفرنیا بر سر قوانین AI"}],["$","p",null,{"children":"این اختلاف سیاستی می‌تواند منجر به رقابت در مقررات و اختلاف بین ایالت‌ها شود. مزیت اینکه ایالاتی مثل کالیفرنیا رویکرد پیشرو را اتخاذ کرده‌اند این است که اگر مقرراتی موفق شود، الگوی ملی خواهد شد. اما خطر شکست یا تعارض مقررات وجود دارد که ممکن است به سردرگمی حقوقی و کاهش سرمایه‌گذاری منجر شود."}]]}],["$","$L3","legacy-10901",{"href":"/fa/news/اتحادیه-اروپا-ai-act-2025-را-با-kill-switch-برای-مدلهای-front","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-20T07:54:53.000Z","children":"۲۹ آبان ۱۴۰۴"}],["$","h3",null,{"children":"اتحادیه اروپا AI Act 2025 را با Kill Switch برای مدل‌های frontier اجرایی کرد"}],["$","p",null,{"children":"OpenAI و Google اعلام کردند مدل‌های frontier را در اروپا محدود یا مسدود می‌کنند، شکاف دیجیتال بزرگ‌تر می‌شود."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/مقامهای-بریتانیا-و-آمریکا-در-آستانه","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"مقام‌های بریتانیا و آمریکا در آستانه امضای توافق‌نامه فناوری چند میلیارد دلاری"}]]}],["$","$L3",null,{"href":"/fa/news/نیاز-به-برچسبگذاری-محتواهای-تولیدشد","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"نیاز به برچسب‌گذاری محتواهای تولیدشده توسط AI برای حفظ اعتماد عمومی و مقابله با deepfake و «اطلاعات جعلی»"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"قانون ایمنی AI در کالیفرنیا تصویب شد؛ Gavin Newsom مقابل چالش بزرگ | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"ایالت کالیفرنیا، با قانون جدید، شرکت‌های AI را مجبور می‌کند تا آزمون‌های ایمنی مدل‌های frontier AI خود را افشا و تأیید کنند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%DB%8C%D9%85%D9%86%DB%8C-ai-%D8%AF%D8%B1-%DA%A9%D8%A7%D9%84%DB%8C%D9%81%D8%B1%D9%86%DB%8C%D8%A7-%D8%AA%D8%B5%D9%88%DB%8C%D8%A8-%D8%B4%D8%AF%D8%9B-gavin-newsom/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%DB%8C%D9%85%D9%86%DB%8C-ai-%D8%AF%D8%B1-%DA%A9%D8%A7%D9%84%DB%8C%D9%81%D8%B1%D9%86%DB%8C%D8%A7-%D8%AA%D8%B5%D9%88%DB%8C%D8%A8-%D8%B4%D8%AF%D8%9B-gavin-newsom/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%DB%8C%D9%85%D9%86%DB%8C-ai-%D8%AF%D8%B1-%DA%A9%D8%A7%D9%84%DB%8C%D9%81%D8%B1%D9%86%DB%8C%D8%A7-%D8%AA%D8%B5%D9%88%DB%8C%D8%A8-%D8%B4%D8%AF%D8%9B-gavin-newsom/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%DB%8C%D9%85%D9%86%DB%8C-ai-%D8%AF%D8%B1-%DA%A9%D8%A7%D9%84%DB%8C%D9%81%D8%B1%D9%86%DB%8C%D8%A7-%D8%AA%D8%B5%D9%88%DB%8C%D8%A8-%D8%B4%D8%AF%D8%9B-gavin-newsom/"}],["$","meta","16",{"property":"og:title","content":"قانون ایمنی AI در کالیفرنیا تصویب شد؛ Gavin Newsom مقابل چالش بزرگ"}],["$","meta","17",{"property":"og:description","content":"ایالت کالیفرنیا، با قانون جدید، شرکت‌های AI را مجبور می‌کند تا آزمون‌های ایمنی مدل‌های frontier AI خود را افشا و تأیید کنند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%DB%8C%D9%85%D9%86%DB%8C-ai-%D8%AF%D8%B1-%DA%A9%D8%A7%D9%84%DB%8C%D9%81%D8%B1%D9%86%DB%8C%D8%A7-%D8%AA%D8%B5%D9%88%DB%8C%D8%A8-%D8%B4%D8%AF%D8%9B-gavin-newsom/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"قانون ایمنی AI در کالیفرنیا تصویب شد؛ Gavin Newsom مقابل چالش بزرگ"}],["$","meta","25",{"property":"og:type","content":"article"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}]}],"$L28"]}]
+f:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+15:true
+2b:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","26",{"property":"article:published_time","content":"2025-09-14T12:13:03.000Z"}]
+1c:["$","meta","27",{"property":"article:modified_time","content":"2025-09-14T12:14:21.000Z"}]
+1d:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1e:["$","meta","29",{"name":"twitter:title","content":"قانون ایمنی AI در کالیفرنیا تصویب شد؛ Gavin Newsom مقابل چالش بزرگ"}]
+1f:["$","meta","30",{"name":"twitter:description","content":"ایالت کالیفرنیا، با قانون جدید، شرکت‌های AI را مجبور می‌کند تا آزمون‌های ایمنی مدل‌های frontier AI خود را افشا و تأیید کنند."}]
+20:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+21:["$","meta","32",{"name":"twitter:image:alt","content":"قانون ایمنی AI در کالیفرنیا تصویب شد؛ Gavin Newsom مقابل چالش بزرگ"}]
+22:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+23:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+24:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+25:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+26:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+27:["$","$L2b","38",{}]
+28:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

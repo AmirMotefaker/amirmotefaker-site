@@ -1,0 +1,166 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7ca,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/sam-altman-فکر-میکند-هوش-مصنوعی-تا-سال-۲۰۳۰-از#article","headline":"Sam Altman فکر می‌کند هوش مصنوعی تا سال ۲۰۳۰ از هوش انسانی پیشی خواهد گرفت.","description":"مصاحبه Altman با Jan Philipp Burgard (ویراستار Welt) بخشی از Axel Springer Global Reporters Network هست و موضوعات گسترده‌ای مثل پیشرفت AI، تأثیر شغلی، تربیت فرزندان، انتقادها و hardware OpenAI رو پوشش می‌ده. هدف: نشان دادن optimism Altman در مورد AGI (هوش مصنوعی عمومی) و superintelligence، در حالی که به نگرانی‌ها (مثل ","inLanguage":"fa-IR","datePublished":"2025-09-29T09:42:30.000Z","dateModified":"2025-09-30T18:54:11.000Z","articleSection":"تکنولوژی","keywords":"AI, OpenAI, Sam Altman, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/sam-altman-فکر-میکند-هوش-مصنوعی-تا-سال-۲۰۳۰-از"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/sam-altman-فکر-میکند-هوش-مصنوعی-تا-سال-۲۰۳۰-از#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تکنولوژی","item":"https://amirmotefaker.ir/fa/news/sam-altman-فکر-میکند-هوش-مصنوعی-تا-سال-۲۰۳۰-از"}]}]}4:T2aca,<p>سلام! مصاحبه <a href="https://www.businessinsider.com/sam-altman-predicts-ai-agi-surpass-human-intelligence-2030-2025-9" target="_blank">Sam Altman</a> (CEO OpenAI) با Welt (و پوشش در Business Insider و Fortune) در ۲۵-۲۶ سپتامبر ۲۰۲۵، یکی از جسورانه‌ترین پیش‌بینی‌هایش رو نشون می‌ده: AI تا پایان دهه (۲۰۳۰) به <a href="https://fortune.com/2025/09/26/sam-altman-openai-ceo-superintelligence-technology/" target="_blank">&#8220;superintelligence&#8221; (هوش مصنوعی فوق‌العاده)</a> می‌رسه و ۳۰-۴۰% وظایف اقتصادی رو انجام می‌ده. این مصاحبه در برلین (جایزه Axel Springer) انجام شده و Altman رو به عنوان بهینه‌گر AI نشون می‌ده، با تمرکز روی پیشرفت سریع، تأثیر شغلی و hardware آینده. من بر اساس محتوای رسمی مصاحبه، مقالات Business Insider و Fortune، و جستجوهای به‌روز (تا ۲۹ سپتامبر ۲۰۲۵) این خبر رو با جزئیات تحلیل می‌کنم. تحلیل رو به بخش‌های مختلف تقسیم کردم. اگر جزئیات بیشتری بخواید، بگید!</p>
+
+<h4>۱. معرفی و هدف اصلی مصاحبه</h4>
+
+<p>مصاحبه Altman با Jan Philipp Burgard (ویراستار Welt) بخشی از Axel Springer Global Reporters Network هست و موضوعات گسترده‌ای مثل پیشرفت AI، تأثیر شغلی، تربیت فرزندان، انتقادها و hardware OpenAI رو پوشش می‌ده. هدف: نشان دادن optimism Altman در مورد AGI (هوش مصنوعی عمومی) و superintelligence، در حالی که به نگرانی‌ها (مثل job loss) پاسخ می‌ده.</p>
+
+<ul>
+<li><strong>پیش‌بینی کلیدی</strong>: تا ۲۰۳۰، مدل‌های AI &#8220;چیزهایی انجام می‌دن که انسان‌ها نمی‌تونن&#8221;، مثل کشف‌های علمی مستقل. Altman می‌گه GPT-5 &#8220;در بسیاری جنبه‌ها از من باهوش‌تره&#8221;، و پیشرفت &#8220;شیب تندی&#8221; داره – از ۲۰۲۴-۲۰۲۵، تا ۲۰۲۶ مدل‌های &#8220;شگفت‌انگیز&#8221; می‌بینیم.</li>
+
+<li><strong>زمینه</strong>: Altman به عنوان پدر تازه (۲۰۲۵)، به تربیت فرزندان برای &#8220;یادگیری چگونگی یادگیری&#8221; و resilience اشاره می‌کنه. Fortune این رو &#8220;کمتر optimistic از رقبا&#8221; می‌دونه، چون Dario Amodei (Anthropic) ۲۰۲۷ و Elon Musk ۲۰۲۶ رو پیش‌بینی کردن.</li>
+
+<li><strong>تفاوت با قبل</strong>: Altman قبلاً AGI رو &#8220;سریع&#8221; می‌دونست، اما حالا timeline مشخص (۲۰۳۰) و تمرکز روی &#8220;لایوینگ پارانت&#8221; (مثل Ilya Sutskever) به جای &#8220;ants&#8221; (مثل Yudkowsky).</li>
+</ul>
+
+<p>از منبع Business Insider: Altman می‌گه &#8220;انسان‌ها همیشه مرکز داستان همدیگه هستن&#8221;، حتی با AI.</p>
+
+<h4>۲. ویژگی‌های کلیدی پیش‌بینی‌ها</h4>
+
+<p>Altman AI رو &#8220;ابزار فوق‌العاده&#8221; می‌بینه که ۳۰-۴۰% tasks رو اتومات می‌کنه، نه jobs کامل. بیاید جزئیات رو در جدول خلاصه کنیم:</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>موضوع</th>
+<th>توضیح Altman</th>
+<th>مثال از مصاحبه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>پیشرفت AI</strong></td>
+<td>شیب تند؛ GPT-5 باهوش‌تر از انسان در برخی جنبه‌ها؛ superintelligence با کشف‌های علمی (مثل درمان سرطان).</td>
+<td>&#8220;در چند سال، AI کشف‌هایی می‌کنه که انسان‌ها نمی‌تونن&#8221;؛ ۲۰۲۶ مدل‌های &#8220;surprising&#8221;.</td>
+</tr>
+<tr>
+<td><strong>تأثیر شغلی</strong></td>
+<td>۳۰-۴۰% tasks (نه jobs) جایگزین؛ jobs هر ۷۵ سال نصف می‌شن، حالا سریع‌تر.</td>
+<td>تمرکز روی &#8220;meta-skill&#8221; مثل adaptability و &#8220;فهمیدن خواسته‌های مردم&#8221;.</td>
+</tr>
+<tr>
+<td><strong>رابطه AI-انسان</strong></td>
+<td>AI مثل &#8220;لایوینگ پارانت&#8221;؛ align با human values ضروری.</td>
+<td>رد ترس Yudkowsky: &#8220;AI intentionality نداره، اما consequences رو باید مدیریت کنیم&#8221;.</td>
+</tr>
+<tr>
+<td><strong>hardware آینده</strong></td>
+<td>&#8220;خانواده دستگاه‌ها&#8221; برای reimagine کامپیوتر (بدون mouse/keyboard)؛ استخدام طراح Apple.</td>
+<td>&#8220;بگید کاری پیچیده، AI انجام می‌ده و وقتی نیاز به کمک داشت برمی‌گرده&#8221;؛ نه زود، اما تحول‌آمیز.</td>
+</tr>
+<tr>
+<td><strong>انتقادها</strong></td>
+<td>OpenAI nonprofit مونده؛ اشتباهات رو قبول، اما proud از safety و توزیع.</td>
+<td>&#8220;پیشرفت گاهی نیاز به forge ahead داره&#8221;.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>Fortune اشاره می‌کنه Altman infrastructure (مثل Stargate با Oracle/SoftBank) رو برای GPT-5+ کلیدی می‌دونه، چون انرژی/داده محدوده.</p>
+
+<h4>۳. مثال‌های عملی و استفاده real-world</h4>
+
+<ul>
+<li><strong>از مصاحبه</strong>: Altman می‌گه AI tasks رو مثل &#8220;یک سؤال nuanced&#8221; انجام می‌ده، بدون اپ‌ها/نوتیفیکیشن‌ها – مثلاً برنامه‌ریزی ماهانه بدون intervention. برای فرزندش: &#8220;یادگیری resilience و خلاقیت&#8221;، چون &#8220;انسان‌ها همیشه مفید بودن برای همدیگه رو می‌خوان&#8221;.</li>
+
+<li><strong>از Fortune</strong>: Altman در Texas event گفت Stargate (۸۰۰-acre) &#8220;فقط fraction&#8221; نیاز ChatGPT هست؛ AI discoveries مثل درمان سرطان &#8220;soon after&#8221; superintelligence.</li>
+
+<li><strong>real-world</strong>: Altman ChatGPT رو برای relationship advice استفاده نمی‌کنه (&#8220;نه big use case من&#8221;)، اما می‌دونه مردم استفاده می‌کنن. Musk/xAI رو به عنوان رقیب، با پیش‌بینی ۲۰۲۶، مقایسه می‌کنه.</li>
+</ul>
+
+<h4>۴. محدودیت‌ها و چالش‌ها</h4>
+
+<p>Altman به چالش‌ها اذعان می‌کنه، اما optimistic مونده:</p>
+
+<ul>
+<li><strong>job loss</strong>: ۳۰-۴۰% tasks، اما &#8220;نه mass layoffs&#8221;؛ jobs redesign می‌شن، مثل انقلاب صنعتی.</li>
+
+<li><strong>infrastructure</strong>: مدل‌های پیشرفته‌تر از GPT-5 آماده‌ن، اما بدون data centers نمی‌تونن release بشن.</li>
+
+<li><strong>انتقادها</strong>: تبدیل OpenAI به commercial (از nonprofit) و نادیده گرفتن risks؛ Altman رد می‌کنه و می‌گه nonprofit governance مونده.</li>
+
+<li><strong>اخلاقی</strong>: AI بدون intentionality، اما &#8220;consequences نامفهوم&#8221;؛ نیاز به alignment.</li>
+</ul>
+
+<p>Politico این رو &#8220;weighing in on ants&#8221; می‌دونه، با ترس از &#8220;destroy us&#8221;.</p>
+
+<h4>۵. استراتژی OpenAI و زمینه بزرگ‌تر</h4>
+
+<ul>
+<li><strong>تغییر پارادایم</strong>: Altman AI رو &#8220;enormously capable tool&#8221; می‌بینه که &#8220;put into people&#8217;s hands&#8221; می‌شه؛ تمرکز روی safety، nonprofit mission و توزیع گسترده.</li>
+
+<li><strong>رقابت</strong>: کمتر از Amodei (۲۰۲۷) و Musk (۲۰۲۶) optimistic، اما همچنان bullish. Fortune به infrastructure (Stargate، ۵ data center جدید) اشاره می‌کنه.</li>
+
+<li><strong>سیاسی</strong>: حمایت از Trump برای pro-business (infrastructure آسان‌تر)؛ AI رو برای کمک به presidents (نه جایگزین) می‌بینه.</li>
+</ul>
+
+<p>این بخشی از &#8220;gentle singularity&#8221; Altman (ژوئن ۲۰۲۵) هست، جایی که AI ubiquitous می‌شه.</p>
+
+<h4>۶. واکنش‌های عمومی (تا ۲۹ سپتامبر ۲۰۲۵)</h4>
+
+<p>واکنش‌ها مخلوط هستن: optimism برای پیشرفت، نگرانی از jobs. از جستجوهای وب و X:</p>
+
+<ul>
+<li><strong>مثبت</strong>: در X، @Mylovanov (۲۸ سپتامبر، ۳۶ لایک) پیش‌بینی رو &#8220;transforming science&#8221; می‌دونه [post:0]. @IndiaTodayTech (۲۷ سپتامبر، ۲ لایک) روی job redesign تمرکز کرده [post:12]. وب: FinalRoundAI Altman رو &#8220;prophet&#8221; می‌دونه و skill &#8220;learning to learn&#8221; رو برجسته ؛ Indian Express به &#8220;loving parent&#8221; اشاره .</li>
+
+<li><strong>منفی/انتقادی</strong>: @shanaka86 (۲۷ سپتامبر، ۱ لایک) می‌پرسه &#8220;شاید superintelligence قبلاً اینجاست؟&#8221; و انسان‌ها رو &#8220;functions&#8221; می‌بینه [post:13]. @chadgptai (۲۸ سپتامبر، ۱ لایک) &#8220;reckoning&#8221; می‌گه و آماده‌سازی رو urging [post:3]. وب: Times of India نگرانی از ۴۰% jobs ؛ The New Stack به &#8220;collective superintelligence&#8221; اشاره، اما jobs رو چالش .</li>
+
+<li><strong>عمومی</strong>: بیش از ۱۵ مقاله (مثل Politico: &#8220;what quality AI can&#8217;t replace&#8221; ) و ۲۰ پست X در ۴ روز، بیشتر خبری (مثل @Tech_Informer_ [post:2]) با #AIRevolution. هیچ backlash بزرگی نیست، اما بحث jobs زیاده.</li>
+</ul>
+
+<h4>۷. تأثیرات آینده و نظر من</h4>
+
+<p>پیش‌بینی Altman می‌تونه AI رو به &#8220;scientific discoveries&#8221; (مثل سرطان) ببره، اما job redesign (۳۰-۴۰% tasks) نیاز به آموزش resilience داره. تصور کنید: ۲۰۳۰ با AI که &#8220;لایوینگ پارانت&#8221; هست، اما اگر infrastructure عقب بمونه، delay می‌شه. در کل، optimistic اما grounded – رقابت با Musk/Amodei هیجان‌انگیزه، اما alignment کلیدی. اگر به ایران برسه، jobs tech رو boost می‌کنه، اما تحریم‌ها چالش.<br><br></p>
+<p><a href="https://primesys.ir/" target="_blank"><strong>پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</strong></a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تکنولوژی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-29T09:42:30.000Z","children":"۷ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","تکنولوژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تکنولوژی"}],["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}],["$","span","هوش-انسانی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش انسانی"}]]]}],["$","h1",null,{"children":"Sam Altman فکر می‌کند هوش مصنوعی تا سال ۲۰۳۰ از هوش انسانی پیشی خواهد گرفت."}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"مصاحبه Altman با Jan Philipp Burgard (ویراستار Welt) بخشی از Axel Springer Global Reporters Network هست و موضوعات گسترده‌ای مثل پیشرفت AI، تأثیر شغلی، تربیت فرزندان، انتقادها و hardware OpenAI رو پوشش می‌ده. هدف: نشان دادن optimism Altman در مورد AGI (هوش مصنوعی عمومی) و superintelligence، در حالی که به نگرانی‌ها (مثل "}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2f:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+30:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","sam-altman",{"children":["$","bdi",null,{"children":["#","Sam Altman"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-9932",{"href":"/fa/news/andrej-karpathy-هوش-مصنوعی-عمومی-agi-هنوز-یک-دهه-با-ما-ف","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-20T09:32:16.000Z","children":"۲۸ مهر ۱۴۰۴"}],["$","h3",null,{"children":"Andrej Karpathy: هوش مصنوعی عمومی (AGI) هنوز یک دهه با ما فاصله دارد"}],["$","p",null,{"children":"Andrej Karpathy، یکی از چهره‌های مطرح در حوزه هوش مصنوعی، در مصاحبه‌ای عنوان کرده است که رسیدن به هوش مصنوعی عمومی (AGI) هنوز حدود یک دهه زمان خواهد برد. او معتقد است اگرچه مسیر فنی برای AGI “قابل حل” است، اما چالش‌های متعددی باقی مانده است که زمان‌بر هستند."}]]}],["$","$L3","legacy-12249",{"href":"/fa/news/openai-امنیت-مدل-جدید-خود-را-برجسته-کرد-و-روی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-24T08:18:49.000Z","children":"۳ دی ۱۴۰۴"}],["$","h3",null,{"children":"OpenAI امنیت مدل جدید خود را برجسته کرد و روی طبیعت دوگانه AI تمرکز کرد"}],["$","p",null,{"children":"ایمنی AI را اولویت می‌کند، ممکن است ۲۰٪ مقررات را تغییر دهد."}]]}],["$","$L3","legacy-10901",{"href":"/fa/news/اتحادیه-اروپا-ai-act-2025-را-با-kill-switch-برای-مدلهای-front","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-20T07:54:53.000Z","children":"۲۹ آبان ۱۴۰۴"}],["$","h3",null,{"children":"اتحادیه اروپا AI Act 2025 را با Kill Switch برای مدل‌های frontier اجرایی کرد"}],["$","p",null,{"children":"OpenAI و Google اعلام کردند مدل‌های frontier را در اروپا محدود یا مسدود می‌کنند، شکاف دیجیتال بزرگ‌تر می‌شود."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/مایکروسافت-و-openai-از-تلاش-sap-برای-حاکمیت-هوش","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"مایکروسافت و OpenAI از تلاش SAP برای حاکمیت هوش مصنوعی اتحادیه اروپا حمایت می‌کنند"}]]}],["$","$L3",null,{"href":"/fa/news/openai-اندازهگیری-عملکرد-مدلهای-ما-در-وظ","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"OpenAI: اندازه‌گیری عملکرد مدل‌های ما در وظایف دنیای واقعی"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sam Altman فکر می‌کند هوش مصنوعی تا سال ۲۰۳۰ از هوش انسانی پیشی خواهد گرفت. | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"مصاحبه Altman با Jan Philipp Burgard (ویراستار Welt) بخشی از Axel Springer Global Reporters Network هست و موضوعات گسترده‌ای مثل پیشرفت AI، تأثیر شغلی، تربیت فرزندان، انتقادها و hardware OpenAI رو پوشش می‌ده. هدف: نشان دادن optimism Altman در مورد AGI (هوش مصنوعی عمومی) و superintelligence، در حالی که به نگرانی‌ها (مثل "}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/sam-altman-%D9%81%DA%A9%D8%B1-%D9%85%DB%8C%DA%A9%D9%86%D8%AF-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AA%D8%A7-%D8%B3%D8%A7%D9%84-%DB%B2%DB%B0%DB%B3%DB%B0-%D8%A7%D8%B2/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/sam-altman-%D9%81%DA%A9%D8%B1-%D9%85%DB%8C%DA%A9%D9%86%D8%AF-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AA%D8%A7-%D8%B3%D8%A7%D9%84-%DB%B2%DB%B0%DB%B3%DB%B0-%D8%A7%D8%B2/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/sam-altman-%D9%81%DA%A9%D8%B1-%D9%85%DB%8C%DA%A9%D9%86%D8%AF-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AA%D8%A7-%D8%B3%D8%A7%D9%84-%DB%B2%DB%B0%DB%B3%DB%B0-%D8%A7%D8%B2/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/sam-altman-%D9%81%DA%A9%D8%B1-%D9%85%DB%8C%DA%A9%D9%86%D8%AF-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AA%D8%A7-%D8%B3%D8%A7%D9%84-%DB%B2%DB%B0%DB%B3%DB%B0-%D8%A7%D8%B2/"}],["$","meta","16",{"property":"og:title","content":"Sam Altman فکر می‌کند هوش مصنوعی تا سال ۲۰۳۰ از هوش انسانی پیشی خواهد گرفت."}],["$","meta","17",{"property":"og:description","content":"مصاحبه Altman با Jan Philipp Burgard (ویراستار Welt) بخشی از Axel Springer Global Reporters Network هست و موضوعات گسترده‌ای مثل پیشرفت AI، تأثیر شغلی، تربیت فرزندان، انتقادها و hardware OpenAI رو پوشش می‌ده. هدف: نشان دادن optimism Altman در مورد AGI (هوش مصنوعی عمومی) و superintelligence، در حالی که به نگرانی‌ها (مثل "}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/sam-altman-%D9%81%DA%A9%D8%B1-%D9%85%DB%8C%DA%A9%D9%86%D8%AF-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AA%D8%A7-%D8%B3%D8%A7%D9%84-%DB%B2%DB%B0%DB%B3%DB%B0-%D8%A7%D8%B2/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}]}],"$L2e"]}]
+f:["$","$1","c",{"children":[null,["$","$L2f",null,{"parallelRouterKey":"children","template":["$","$L30",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2f",null,{"parallelRouterKey":"children","template":["$","$L30",null,{}]}]]}]
+15:true
+31:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","20",{"property":"og:locale","content":"fa_IR"}]
+1c:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1d:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1e:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1f:["$","meta","24",{"property":"og:image:alt","content":"Sam Altman فکر می‌کند هوش مصنوعی تا سال ۲۰۳۰ از هوش انسانی پیشی خواهد گرفت."}]
+20:["$","meta","25",{"property":"og:type","content":"article"}]
+21:["$","meta","26",{"property":"article:published_time","content":"2025-09-29T09:42:30.000Z"}]
+22:["$","meta","27",{"property":"article:modified_time","content":"2025-09-30T18:54:11.000Z"}]
+23:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+24:["$","meta","29",{"name":"twitter:title","content":"Sam Altman فکر می‌کند هوش مصنوعی تا سال ۲۰۳۰ از هوش انسانی پیشی خواهد گرفت."}]
+25:["$","meta","30",{"name":"twitter:description","content":"مصاحبه Altman با Jan Philipp Burgard (ویراستار Welt) بخشی از Axel Springer Global Reporters Network هست و موضوعات گسترده‌ای مثل پیشرفت AI، تأثیر شغلی، تربیت فرزندان، انتقادها و hardware OpenAI رو پوشش می‌ده. هدف: نشان دادن optimism Altman در مورد AGI (هوش مصنوعی عمومی) و superintelligence، در حالی که به نگرانی‌ها (مثل "}]
+26:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+27:["$","meta","32",{"name":"twitter:image:alt","content":"Sam Altman فکر می‌کند هوش مصنوعی تا سال ۲۰۳۰ از هوش انسانی پیشی خواهد گرفت."}]
+28:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+29:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2a:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2b:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2c:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2d:["$","$L31","38",{}]
+2e:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

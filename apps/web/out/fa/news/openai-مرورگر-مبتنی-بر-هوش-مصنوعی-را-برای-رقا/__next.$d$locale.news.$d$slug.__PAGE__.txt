@@ -1,0 +1,410 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T752,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/openai-مرورگر-مبتنی-بر-هوش-مصنوعی-را-برای-رقا#article","headline":"OpenAI مرورگر مبتنی بر هوش مصنوعی را برای رقابت با گوگل کروم عرضه می‌کند","description":"این مرورگر از قابلیت‌های پیشرفته هوش مصنوعی برای ارائه تجربه‌ای شخصی‌سازی‌شده و هوشمند استفاده می‌کند، از جمله جستجوی سریع‌تر، پیشنهادهای مبتنی بر رفتار کاربر، و ادغام با ابزارهای مولد AI.","inLanguage":"fa-IR","datePublished":"2025-07-10T17:05:49.000Z","dateModified":"2025-07-10T17:16:10.000Z","articleSection":"فناوری","keywords":"AI, Chrome, Google, OpenAI, هوش مصنوعی","wordCount":1600,"timeRequired":"PT8M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/openai-مرورگر-مبتنی-بر-هوش-مصنوعی-را-برای-رقا"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/openai-مرورگر-مبتنی-بر-هوش-مصنوعی-را-برای-رقا#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"فناوری","item":"https://amirmotefaker.ir/fa/news/openai-مرورگر-مبتنی-بر-هوش-مصنوعی-را-برای-رقا"}]}]}4:T5286,<p>شرکت اوپن‌ای‌آی (OpenAI)، سازنده چت‌جی‌پی‌تی، اعلام کرده که طی هفته‌های آینده یک <a href="https://www.reuters.com/business/media-telecom/openai-release-web-browser-challenge-google-chrome-2025-07-09/" target="_blank">مرورگر اینترنتی مبتنی بر هوش مصنوعی</a> را عرضه خواهد کرد. این مرورگر با هدف تغییر اساسی در نحوه تعامل کاربران با اینترنت طراحی شده و به‌طور مستقیم با گوگل کروم رقابت خواهد کرد. به گزارش رویترز، این مرورگر از قابلیت‌های پیشرفته هوش مصنوعی برای ارائه تجربه‌ای شخصی‌سازی‌شده و هوشمند استفاده می‌کند، از جمله جستجوی سریع‌تر، پیشنهادهای مبتنی بر رفتار کاربر، و ادغام با ابزارهای مولد AI. این حرکت بخشی از تلاش اوپن‌ای‌آی برای گسترش نفوذ خود در بازار فناوری است و می‌تواند رقابت در صنعت مرورگرها را تشدید کند.</p>
+
+<h3>اهداف کلیدی OpenAI:</h3>
+
+<ul>
+<li>کاهش زمان جستجوی اطلاعات برای کاربران</li>
+
+<li><a href="https://www.techradar.com/computing/forget-google-chrome-openai-will-reportedly-launch-its-own-web-browser-soon-and-it-could-be-a-game-changer-with-one-drawback" target="_blank">ارائه مرورگر با <strong>هوش تعاملی</strong></a> برای تحلیل و مرور سریع صفحات</li>
+
+<li>افزایش یکپارچگی بین ChatGPT و استفاده از وب</li>
+</ul>
+
+<h3>تحلیل رقابتی:</h3>
+
+<ul>
+<li>Google Chrome با برتری مطلق بازار، اکنون با چالشی جدی روبروست.</li>
+
+<li>Microsoft نیز با ادغام Copilot در Edge جایگاه خود را تقویت کرده.</li>
+
+<li><a href="https://www.cnbc.com/2025/07/09/openai-to-release-web-browser-in-challenge-to-google-chrome.html" target="_blank">مرورگر OpenAI احتمالاً کاربران حرفه‌ای و محققان را هدف می‌گیرد.</a></li>
+</ul>
+
+<h3>تاثیرات ممکن:</h3>
+
+<ul>
+<li>تحول تجربه جستجوی وب</li>
+
+<li>چالش برای موتورهای جستجو</li>
+
+<li>افزایش رقابت در زمینه “AI Browsing Assistants”</li>
+</ul>
+
+<h3>مقایسه مرورگرها در ابعاد مختلف</h3>
+
+<h4>۱. <strong>پلتفرم و فناوری پایه</strong></h4>
+
+<ul>
+<li><strong>مرورگر اوپن‌ای‌آی</strong>:
+<ul>
+<li><strong>پلتفرم</strong>: بر اساس گزارش رویترز، این مرورگر بر پایه <strong>کرومیوم</strong> (Chromium)، کد منبع باز گوگل، ساخته شده است. این بدان معناست که از نظر سازگاری با وب‌سایت‌ها و استانداردهای وب، مشابه کروم، اج و بریو خواهد بود.</li>
+
+<li><strong>ویژگی خاص</strong>: ادغام عمیق با هوش مصنوعی، به‌ویژه رابطی شبیه به چت‌جی‌پی‌تی، که به کاربران امکان می‌دهد بدون نیاز به کلیک روی لینک‌ها، از طریق مکالمه با AI به اطلاعات دسترسی پیدا کنند یا وظایفی مانند پر کردن فرم‌ها و رزرو انجام دهند.</li>
+</ul>
+</li>
+
+<li><strong>گوگل کروم</strong>:
+<ul>
+<li><strong>پلتفرم</strong>: مبتنی بر کرومیوم، با موتور رندر Blink. کروم پرچمدار مرورگرهای مبتنی بر کرومیوم است و بیش از ۶۶٪ سهم بازار جهانی را در اختیار دارد (طبق StatCounter، آوریل ۲۰۲۵).</li>
+
+<li><strong>ویژگی خاص</strong>: سرعت بالا، اکوسیستم گسترده افزونه‌ها، و ادغام با سرویس‌های گوگل مانند جمینای (Gemini AI) و Google Lens برای جستجوی بصری.</li>
+</ul>
+</li>
+
+<li><strong>مایکروسافت اج</strong>:
+<ul>
+<li><strong>پلتفرم</strong>: مبتنی بر کرومیوم، با موتور Blink. اج از نظر سازگاری با وب‌سایت‌ها مشابه کروم است اما با تمرکز بر ادغام با سرویس‌های مایکروسافت.</li>
+
+<li><strong>ویژگی خاص</strong>: ادغام با <strong>کوپایلت (Copilot)</strong>، دستیار هوش مصنوعی مایکروسافت، که امکان خلاصه‌سازی صفحات وب، توضیح محتوا و تعامل در حین مرور را فراهم می‌کند.</li>
+</ul>
+</li>
+
+<li><strong>بریو (Brave)</strong>:
+<ul>
+<li><strong>پلتفرم</strong>: مبتنی بر کرومیوم، با تمرکز بر حریم خصوصی.</li>
+
+<li><strong>ویژگی خاص</strong>: مجهز به دستیار هوش مصنوعی <strong>لئو (Leo)</strong> (مبتنی بر Mixtral) و قابلیت‌های مسدودسازی تبلیغات و ردیاب‌ها به‌صورت پیش‌فرض. همچنین سیستم پاداش‌دهی مبتنی بر توکن BAT برای مشاهده تبلیغات اختیاری دارد.</li>
+</ul>
+</li>
+
+<li><strong>موزیلا فایرفاکس</strong>:
+<ul>
+<li><strong>پلتفرم</strong>: برخلاف سایرین، از موتور رندر مستقل <strong>Gecko</strong> استفاده می‌کند، که آن را از وابستگی به کرومیوم آزاد می‌کند. این امر تنوع در استانداردهای وب را حفظ می‌کند اما ممکن است با برخی وب‌سایت‌های بهینه‌شده برای کرومیوم ناسازگاری داشته باشد.</li>
+
+<li><strong>ویژگی خاص</strong>: دسترسی به چندین چت‌بات هوش مصنوعی (مانند Claude، ChatGPT، Gemini) از طریق میانبر سایدبار (از نسخه ۱۳۳ به بعد). فایرفاکس همچنین بر حریم خصوصی و محافظت در برابر ردیابی تمرکز دارد.</li>
+</ul>
+</li>
+</ul>
+
+<p><strong>تحلیل</strong>: مرورگر اوپن‌ای‌آی به دلیل استفاده از کرومیوم، از نظر سازگاری با وب‌سایت‌ها مشابه کروم، اج و بریو خواهد بود. با این حال، فایرفاکس به دلیل موتور Gecko ممکن است در برخی موارد عملکرد متفاوتی داشته باشد. ادغام هوش مصنوعی در اوپن‌ای‌آی و اج آن‌ها را از نظر نوآوری متمایز می‌کند، در حالی که بریو و فایرفاکس بر حریم خصوصی تأکید دارند.</p>
+<hr>
+<h4>۲. <strong>ویژگی‌های هوش مصنوعی</strong></h4>
+
+<ul>
+<li><strong>مرورگر اوپن‌ای‌آی</strong>:
+<ul>
+<li>مجهز به رابط مکالمه‌ای شبیه به چت‌جی‌پی‌تی، که امکان تعامل مستقیم با AI را بدون نیاز به بازدید از وب‌سایت‌ها فراهم می‌کند.</li>
+
+<li>قابلیت‌های AI مانند انجام وظایف خودکار (رزرو، پر کردن فرم) و جستجوی مکالمه‌ای، که تجربه وب‌گردی را تغییر می‌دهد.</li>
+
+<li>احتمال ادغام با <strong>Operator</strong>، محصول هوش مصنوعی اوپن‌ای‌آی برای انجام وظایف کاربر.</li>
+</ul>
+</li>
+
+<li><strong>گوگل کروم</strong>:
+<ul>
+<li>ادغام با <strong>جمینای (Gemini)</strong> برای ویژگی‌های هوش مصنوعی مانند جستجوی بصری با Google Lens و پیشنهادهای هوشمند.</li>
+
+<li>تمرکز بر بهبود تجربه جستجو و نمایش نتایج مرتبط با استفاده از AI.</li>
+</ul>
+</li>
+
+<li><strong>مایکروسافت اج</strong>:
+<ul>
+<li>ادغام عمیق با <strong>کوپایلت</strong>، که امکان خلاصه‌سازی صفحات وب، توضیح ویدئوهای یوتیوب، و تعامل در حین مرور را فراهم می‌کند.</li>
+
+<li>میانبرهای ساده (مانند Shift+Cmd+.) برای دسترسی سریع به کوپایلت.</li>
+</ul>
+</li>
+
+<li><strong>بریو</strong>:
+<ul>
+<li>مجهز به دستیار <strong>لئو</strong> و قابلیت‌های هوش مصنوعی در Brave Search، که پاسخ‌های مستقیم به سؤالات ارائه می‌دهد بدون نیاز به بازدید از وب‌سایت‌ها.</li>
+
+<li>امکان تعامل با لئو از طریق سایدبار در حین مرور.</li>
+</ul>
+</li>
+
+<li><strong>موزیلا فایرفاکس</strong>:
+<ul>
+<li>پشتیبانی از چندین چت‌بات هوش مصنوعی (مانند ChatGPT، Claude، Gemini) از طریق سایدبار، که انعطاف‌پذیری بالایی به کاربران می‌دهد.</li>
+
+<li>قابلیت‌هایی مانند خلاصه‌سازی، توضیح و ویرایش متن انتخاب‌شده در صفحات وب.</li>
+</ul>
+</li>
+</ul>
+
+<p><strong>تحلیل</strong>: مرورگر اوپن‌ای‌آی با رابط مکالمه‌ای و ادغام عمیق با چت‌جی‌پی‌تی، تجربه‌ای نوآورانه ارائه می‌دهد که از مدل سنتی مرور وب فاصله دارد. اج و کروم با کوپایلت و جمینای قابلیت‌های هوش مصنوعی قوی دارند، اما بریو و فایرفاکس با تمرکز بر حریم خصوصی و انعطاف‌پذیری، گزینه‌های متفاوتی ارائه می‌کنند.</p>
+<hr>
+<h4>۳. <strong>حریم خصوصی و امنیت</strong></h4>
+
+<ul>
+<li><strong>مرورگر اوپن‌ای‌آی</strong>:
+<ul>
+<li>اطلاعات دقیقی درباره سیاست‌های حریم خصوصی هنوز منتشر نشده، اما به دلیل دسترسی به داده‌های کاربران برای ارائه خدمات AI، ممکن است نگرانی‌هایی درباره جمع‌آوری داده‌ها ایجاد شود، مشابه کروم.</li>
+
+<li>احتمالاً از ویژگی‌های امنیتی کرومیوم مانند sandboxing و محافظت در برابر فیشینگ استفاده خواهد کرد.</li>
+</ul>
+</li>
+
+<li><strong>گوگل کروم</strong>:
+<ul>
+<li>از نظر امنیت، از sandboxing و محافظت در برابر فیشینگ بهره می‌برد، اما به دلیل جمع‌آوری گسترده داده‌ها برای تبلیغات، در زمینه حریم خصوصی انتقاداتی دریافت کرده است.</li>
+</ul>
+</li>
+
+<li><strong>مایکروسافت اج</strong>:
+<ul>
+<li>دارای ویژگی‌های امنیتی مانند Website Typo Protection برای جلوگیری از فیشینگ و حالت InPrivate برای مرور خصوصی.</li>
+
+<li>ادغام با سرویس‌های مایکروسافت ممکن است داده‌ها را برای کاربران اکوسیستم مایکروسافت به اشتراک بگذارد.</li>
+</ul>
+</li>
+
+<li><strong>بریو</strong>:
+<ul>
+<li>متمرکز بر حریم خصوصی با مسدودسازی پیش‌فرض تبلیغات و ردیاب‌ها.</li>
+
+<li>سیستم پاداش‌دهی BAT به کاربران اجازه می‌دهد تبلیغات اختیاری را مشاهده کنند، که حریم خصوصی را حفظ می‌کند.</li>
+</ul>
+</li>
+
+<li><strong>موزیلا فایرفاکس</strong>:
+<ul>
+<li>با <strong>Enhanced Tracking Protection</strong> و حالت مرور خصوصی، یکی از بهترین گزینه‌ها برای حریم خصوصی است.</li>
+
+<li>به دلیل غیرانتفاعی بودن موزیلا، داده‌های کاربران برای اهداف تبلیغاتی جمع‌آوری نمی‌شود.</li>
+</ul>
+</li>
+</ul>
+
+<p><strong>تحلیل</strong>: بریو و فایرفاکس در زمینه حریم خصوصی پیشتاز هستند، در حالی که کروم و احتمالاً اوپن‌ای‌آی به دلیل وابستگی به داده‌های کاربر برای ارائه خدمات AI ممکن است نگرانی‌هایی ایجاد کنند. اج در این زمینه متعادل است.</p>
+<hr>
+<h4>۴. <strong>عملکرد و مصرف منابع</strong></h4>
+
+<ul>
+<li><strong>مرورگر اوپن‌ای‌آی</strong>:
+<ul>
+<li>اطلاعات دقیقی درباره مصرف منابع هنوز در دسترس نیست، اما به دلیل استفاده از کرومیوم، احتمالاً مشابه کروم و اج عمل خواهد کرد.</li>
+</ul>
+</li>
+
+<li><strong>گوگل کروم</strong>:
+<ul>
+<li>بالاترین امتیاز در بنچمارک Speedometer 3.0 برای پاسخگویی و عملکرد گرافیکی (MotionMark). با این حال، مصرف رم بالایی دارد، به‌ویژه با چندین تب باز.</li>
+</ul>
+</li>
+
+<li><strong>مایکروسافت اج</strong>:
+<ul>
+<li>مصرف رم کمتر از کروم با ۱۰ تب باز، که آن را برای سیستم‌های با منابع محدود مناسب‌تر می‌کند.</li>
+</ul>
+</li>
+
+<li><strong>بریو</strong>:
+<ul>
+<li>به دلیل مسدودسازی تبلیغات، مصرف منابع کمتری نسبت به کروم دارد و سرعت بارگذاری صفحات را افزایش می‌دهد.</li>
+</ul>
+</li>
+
+<li><strong>موزیلا فایرفاکس</strong>:
+<ul>
+<li>مصرف رم بالاتری نسبت به کروم و اج دارد (طبق تست‌های HTML5 و مصرف حافظه). با این حال، موتور Quantum عملکرد روان را تضمین می‌کند.</li>
+</ul>
+</li>
+</ul>
+
+<p><strong>تحلیل</strong>: کروم و اج از نظر سرعت پیشتاز هستند، اما بریو به دلیل مسدودسازی تبلیغات عملکرد بهتری در بارگذاری صفحات دارد. فایرفاکس کمی سنگین‌تر است. مرورگر اوپن‌ای‌آی احتمالاً مشابه کروم خواهد بود، اما عملکرد واقعی آن پس از عرضه مشخص می‌شود.</p>
+<hr>
+<h4>۵. <strong>اکوسیستم افزونه‌ها</strong></h4>
+
+<ul>
+<li><strong>مرورگر اوپن‌ای‌آی</strong>:
+<ul>
+<li>به دلیل پایه کرومیوم، احتمالاً از افزونه‌های کروم پشتیبانی خواهد کرد، اما جزئیات مشخص نیست.</li>
+</ul>
+</li>
+
+<li><strong>گوگل کروم</strong>:
+<ul>
+<li>بزرگ‌ترین اکوسیستم افزونه‌ها با هزاران گزینه در Chrome Web Store، از جمله ابزارهای مرتبط با چت‌جی‌پی‌تی مانند AIPRM و Ghostwrite.</li>
+</ul>
+</li>
+
+<li><strong>مایکروسافت اج</strong>:
+<ul>
+<li>از افزونه‌های کروم پشتیبانی می‌کند، اما اکوسیستم اختصاصی کوچک‌تری دارد.</li>
+</ul>
+</li>
+
+<li><strong>بریو</strong>:
+<ul>
+<li>از اکثر افزونه‌های کروم پشتیبانی می‌کند، اما تمرکز بر ویژگی‌های داخلی مانند لئو و Brave Search است.</li>
+</ul>
+</li>
+
+<li><strong>موزیلا فایرفاکس</strong>:
+<ul>
+<li>اکوسیستم افزونه‌های قوی اما کوچک‌تر از کروم. افزونه‌هایی مانند ChatGPTBox و ChatGPT for Search Engines برای بهبود تجربه AI در دسترس هستند.</li>
+</ul>
+</li>
+</ul>
+
+<p><strong>تحلیل</strong>: کروم در زمینه افزونه‌ها بی‌رقیب است. اوپن‌ای‌آی، اج و بریو به دلیل کرومیوم از این مزیت بهره‌مند هستند، اما فایرفاکس گزینه‌های کمتری دارد.</p>
+<hr>
+<h4>۶. <strong>سهم بازار و پذیرش کاربران</strong></h4>
+
+<ul>
+<li><strong>مرورگر اوپن‌ای‌آی</strong>:
+<ul>
+<li>هنوز عرضه نشده، اما با پشتوانه ۴۰۰ میلیون کاربر فعال هفتگی چت‌جی‌پی‌تی، پتانسیل جذب کاربران قابل‌توجهی دارد.</li>
+</ul>
+</li>
+
+<li><strong>گوگل کروم</strong>:
+<ul>
+<li>با بیش از ۳ میلیارد کاربر و ۶۶٪ سهم بازار، غالب‌ترین مرورگر جهان است.</li>
+</ul>
+</li>
+
+<li><strong>مایکروسافت اج</strong>:
+<ul>
+<li>حدود ۴.۲۳٪ سهم بازار، با رشد در میان کاربران ویندوز و مایکروسافت ۳۶۵.</li>
+</ul>
+</li>
+
+<li><strong>بریو</strong>:
+<ul>
+<li>سهم بازار محدودی دارد (کمتر از ۱٪)، اما در میان کاربران متمرکز بر حریم خصوصی محبوب است.</li>
+</ul>
+</li>
+
+<li><strong>موزیلا فایرفاکس</strong>:
+<ul>
+<li>حدود ۳.۰۱٪ سهم بازار، با پایگاه کاربری وفادار به دلیل تمرکز بر حریم خصوصی و منبع باز بودن.</li>
+</ul>
+</li>
+</ul>
+
+<p><strong>تحلیل</strong>: کروم به دلیل نفوذ گسترده و عادات کاربری، همچنان پیشتاز است. اوپن‌ای‌آی با پایگاه کاربری چت‌جی‌پی‌تی شانس خوبی برای جذب کاربران دارد، اما تغییر عادات کاربران چالش بزرگی خواهد بود.</p>
+<hr>
+<h3>جدول مقایسه خلاصه</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>معیار</th>
+<th>اوپن‌ای‌آی</th>
+<th>گوگل کروم</th>
+<th>مایکروسافت اج</th>
+<th>بریو</th>
+<th>موزیلا فایرفاکس</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>پلتفرم</strong></td>
+<td>کرومیوم</td>
+<td>کرومیوم</td>
+<td>کرومیوم</td>
+<td>کرومیوم</td>
+<td>Gecko</td>
+</tr>
+<tr>
+<td><strong>هوش مصنوعی</strong></td>
+<td>رابط چت‌جی‌پی‌تی، وظایف خودکار</td>
+<td>جمینای، Google Lens</td>
+<td>کوپایلت، خلاصه‌سازی صفحات</td>
+<td>لئو، Brave Search</td>
+<td>پشتیبانی از چند چت‌بات</td>
+</tr>
+<tr>
+<td><strong>حریم خصوصی</strong></td>
+<td>نامشخص</td>
+<td>ضعیف (جمع‌آوری داده‌ها)</td>
+<td>متعادل</td>
+<td>بسیار قوی (مسدودسازی ردیاب)</td>
+<td>بسیار قوی (Enhanced Tracking Protection)</td>
+</tr>
+<tr>
+<td><strong>عملکرد</strong></td>
+<td>نامشخص (احتمالاً مشابه کروم)</td>
+<td>بسیار سریع، مصرف رم بالا</td>
+<td>سریع، مصرف رم کمتر</td>
+<td>سریع، مصرف رم کم</td>
+<td>سریع، مصرف رم بالا</td>
+</tr>
+<tr>
+<td><strong>افزونه‌ها</strong></td>
+<td>احتمالاً مشابه کروم</td>
+<td>گسترده‌ترین اکوسیستم</td>
+<td>مشابه کروم، محدودتر</td>
+<td>مشابه کروم، محدودتر</td>
+<td>قوی، اما کمتر از کروم</td>
+</tr>
+<tr>
+<td><strong>سهم بازار</strong></td>
+<td>هنوز عرضه نشده (پتانسیل بالا)</td>
+<td>۶۶٪</td>
+<td>۴.۲۳٪</td>
+<td>کمتر از ۱٪</td>
+<td>۳.۰۱٪</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>نتیجه‌گیری</h3>
+
+<ul>
+<li><strong>مرورگر اوپن‌ای‌آی</strong>: با پشتوانه چت‌جی‌پی‌تی و قابلیت‌های نوآورانه هوش مصنوعی، پتانسیل تغییر تجربه وب‌گردی را دارد، اما موفقیت آن به پذیرش کاربران و سیاست‌های حریم خصوصی بستگی دارد.</li>
+
+<li><strong>گوگل کروم</strong>: همچنان پیشتاز بازار با سرعت و اکوسیستم افزونه‌ها، اما در حریم خصوصی ضعیف عمل می‌کند.</li>
+
+<li><strong>مایکروسافت اج</strong>: گزینه‌ای متعادل با ادغام قوی AI و مناسب برای کاربران مایکروسافت.</li>
+
+<li><strong>بریو</strong>: بهترین انتخاب برای حریم خصوصی و سرعت، اما با پایگاه کاربری محدود.</li>
+
+<li><strong>فایرفاکس</strong>: انتخابی عالی برای حریم خصوصی و انعطاف‌پذیری، اما در عملکرد و افزونه‌ها کمی عقب‌تر است.</li>
+</ul>
+
+<p>اگر اولویت شما <strong>هوش مصنوعی پیشرفته</strong> است، اوپن‌ای‌آی و اج گزینه‌های جذابی خواهند بود. برای <strong>حریم خصوصی</strong>، بریو و فایرفاکس بهترین هستند. برای <strong>سرعت و افزونه‌ها</strong>، کروم همچنان پیشتاز است.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"فناوری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-10T17:05:49.000Z","children":"۱۹ تیر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۸"," ","دقیقه مطالعه"]}],[["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"OpenAI مرورگر مبتنی بر هوش مصنوعی را برای رقابت با گوگل کروم عرضه می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این مرورگر از قابلیت‌های پیشرفته هوش مصنوعی برای ارائه تجربه‌ای شخصی‌سازی‌شده و هوشمند استفاده می‌کند، از جمله جستجوی سریع‌تر، پیشنهادهای مبتنی بر رفتار کاربر، و ادغام با ابزارهای مولد AI."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2c:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2d:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","chrome",{"children":["$","bdi",null,{"children":["#","Chrome"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12545",{"href":"/fa/news/بهترین-و-بدترین-ai-۲۰۲۵-درسهای-پایان-سا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-02T08:30:08.000Z","children":"۱۲ دی ۱۴۰۴"}],["$","h3",null,{"children":"بهترین و بدترین AI ۲۰۲۵: درس‌های پایان سال"}],["$","p",null,{"children":"نوآوری را محتاط‌تر می‌کند، ممکن است ۲۰٪ تمرکز روی ایمنی افزایش دهد."}]]}],["$","$L3","legacy-12116",{"href":"/fa/news/وزارت-انرژی-آمریکا-قراردادهای-همکاری-ai","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-20T09:06:38.000Z","children":"۲۹ آذر ۱۴۰۴"}],["$","h3",null,{"children":"وزارت انرژی آمریکا قراردادهای همکاری AI با شرکت‌های بزرگ فناوری امضا کرد"}],["$","p",null,{"children":"تحقیق AI را دولتی‌تر می‌کند، ممکن است ۲۰٪ بودجه انرژی را به AI اختصاص دهد و نوآوری سبز را افزایش دهد."}]]}],["$","$L3","legacy-11610",{"href":"/fa/news/ضررهای-شغلی-هوش-مصنوعی-در-راه-است،-مدیر","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-08T09:17:14.000Z","children":"۱۷ آذر ۱۴۰۴"}],["$","h3",null,{"children":"ضررهای شغلی هوش مصنوعی در راه است، مدیران فناوری می‌گویند، سؤال این است که چه کسانی بیشتر در خطرند"}],["$","p",null,{"children":"بازار کار را بازسازی می‌کند، ممکن است ۳۰٪ شرکت‌ها برنامه‌های آموزشی AI راه‌اندازی کنند و بحث‌های UBI را افزایش دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/گوگل-قابلیتهای-جدید-هوش-مصنوعی-را-به","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"گوگل قابلیت‌های جدید هوش مصنوعی را به ساعت‌های هوشمند گلکسی سامسونگ اضافه می‌کند"}]]}],["$","$L3",null,{"href":"/fa/news/بیشتر-شغلها-تا-۲۰۴۵-جای-خود-را-به-ai-می","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"بیشتر شغل‌ها تا ۲۰۴۵ جای خود را به AI می‌دهند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"OpenAI مرورگر مبتنی بر هوش مصنوعی را برای رقابت با گوگل کروم عرضه می‌کند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این مرورگر از قابلیت‌های پیشرفته هوش مصنوعی برای ارائه تجربه‌ای شخصی‌سازی‌شده و هوشمند استفاده می‌کند، از جمله جستجوی سریع‌تر، پیشنهادهای مبتنی بر رفتار کاربر، و ادغام با ابزارهای مولد AI."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/openai-%D9%85%D8%B1%D9%88%D8%B1%DA%AF%D8%B1-%D9%85%D8%A8%D8%AA%D9%86%DB%8C-%D8%A8%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D9%82%D8%A7/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/openai-%D9%85%D8%B1%D9%88%D8%B1%DA%AF%D8%B1-%D9%85%D8%A8%D8%AA%D9%86%DB%8C-%D8%A8%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D9%82%D8%A7/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/openai-%D9%85%D8%B1%D9%88%D8%B1%DA%AF%D8%B1-%D9%85%D8%A8%D8%AA%D9%86%DB%8C-%D8%A8%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D9%82%D8%A7/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/openai-%D9%85%D8%B1%D9%88%D8%B1%DA%AF%D8%B1-%D9%85%D8%A8%D8%AA%D9%86%DB%8C-%D8%A8%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D9%82%D8%A7/"}],["$","meta","16",{"property":"og:title","content":"OpenAI مرورگر مبتنی بر هوش مصنوعی را برای رقابت با گوگل کروم عرضه می‌کند"}],["$","meta","17",{"property":"og:description","content":"این مرورگر از قابلیت‌های پیشرفته هوش مصنوعی برای ارائه تجربه‌ای شخصی‌سازی‌شده و هوشمند استفاده می‌کند، از جمله جستجوی سریع‌تر، پیشنهادهای مبتنی بر رفتار کاربر، و ادغام با ابزارهای مولد AI."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/openai-%D9%85%D8%B1%D9%88%D8%B1%DA%AF%D8%B1-%D9%85%D8%A8%D8%AA%D9%86%DB%8C-%D8%A8%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D9%82%D8%A7/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}]}],"$L2b"]}]
+f:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+15:true
+2e:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1c:["$","meta","24",{"property":"og:image:alt","content":"OpenAI مرورگر مبتنی بر هوش مصنوعی را برای رقابت با گوگل کروم عرضه می‌کند"}]
+1d:["$","meta","25",{"property":"og:type","content":"article"}]
+1e:["$","meta","26",{"property":"article:published_time","content":"2025-07-10T17:05:49.000Z"}]
+1f:["$","meta","27",{"property":"article:modified_time","content":"2025-07-10T17:16:10.000Z"}]
+20:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+21:["$","meta","29",{"name":"twitter:title","content":"OpenAI مرورگر مبتنی بر هوش مصنوعی را برای رقابت با گوگل کروم عرضه می‌کند"}]
+22:["$","meta","30",{"name":"twitter:description","content":"این مرورگر از قابلیت‌های پیشرفته هوش مصنوعی برای ارائه تجربه‌ای شخصی‌سازی‌شده و هوشمند استفاده می‌کند، از جمله جستجوی سریع‌تر، پیشنهادهای مبتنی بر رفتار کاربر، و ادغام با ابزارهای مولد AI."}]
+23:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+24:["$","meta","32",{"name":"twitter:image:alt","content":"OpenAI مرورگر مبتنی بر هوش مصنوعی را برای رقابت با گوگل کروم عرضه می‌کند"}]
+25:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+26:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+27:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+28:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+29:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2a:["$","$L2e","38",{}]
+2b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

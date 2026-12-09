@@ -1,0 +1,118 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T718,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/پلتفرم-عاملمحور-ai-وارد-محیط-مکنتریک#article","headline":"پلتفرم عامل‌محور AI وارد محیط مک‌نتریکی می‌شود","description":"شرکت OpenAI قصد دارد امکانات هوش مصنوعی مبتنی بر «عامل‌ها» (agentic AI) را برای کاربران Mac در محیط سازمانی معرفی کند و نرم‌افزاری به نام Sky را برای macOS به‌کار گیرد.","inLanguage":"en-US","datePublished":"2025-10-24T16:48:44.000Z","dateModified":"2025-10-24T16:49:52.000Z","articleSection":"عامل‌های هوشمند","keywords":"Agentic AI, AI, Apple, ChatGPT, Copilot, CRM, ERP, macOS, OpenAI, Siri, Sky, پرایم سیستم, هوش مصنوعی","wordCount":600,"timeRequired":"PT3M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/پلتفرم-عاملمحور-ai-وارد-محیط-مکنتریک"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/پلتفرم-عاملمحور-ai-وارد-محیط-مکنتریک#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"عامل‌های هوشمند","item":"https://amirmotefaker.ir/en/news/پلتفرم-عاملمحور-ai-وارد-محیط-مکنتریک"}]}]}4:T1f6c,<p>شرکت <a href="https://www.computerworld.com/article/4078662/openai-seeks-to-automate-computer-use-for-macs-in-the-enterprise-2.html" target="_blank">OpenAI</a> قصد دارد امکانات هوش مصنوعی مبتنی بر «عامل‌ها» (agentic AI) را برای کاربران Mac در محیط سازمانی معرفی کند و نرم‌افزاری به نام Sky را برای macOS به‌کار گیرد.</p>
+
+<p>این حرکت مهم است چون نشان می‌دهد هوش مصنوعی دارد حتی <strong>نقش کاربرنده مستقیم در سیستم عامل‌ها</strong> پیدا می‌کند، نه فقط اپلیکیشن. برای شرکت‌ها این یعنی فرصت جدید: اگر بتوانند عامل‌های AI را در امور سازمانی (روی سیستم کاربران) ادغام کنند، بهره‌وری و خودکارسازی را به سطح جدیدی می‌برند. البته ریسک‌هایی مثل امنیت و حریم خصوصی نیز بالا می‌رود.</p>
+
+<h3>🔹 ۱. تغییر پارادایم: از اپلیکیشن به عامل (Agent)</h3>
+
+<p>تا پیش‌ازاین، هوش مصنوعی بیشتر در قالب ابزارها و اپلیکیشن‌ها (مثلاً ChatGPT یا Copilot) به کار می‌رفت. اما ورود <strong>عامل‌های خودکار (AI Agents)</strong> به سطح سیستم‌عامل، یعنی <strong>AI دیگر فقط پاسخ نمی‌دهد؛ عمل می‌کند.</strong><br>عامل می‌تواند به‌صورت خودکار فایل‌ها را مدیریت کند، ایمیل‌ها را پاسخ دهد، داده‌ها را دسته‌بندی کند یا حتی با سایر نرم‌افزارهای سازمانی ارتباط برقرار کند.</p>
+<hr>
+<h3>🔹 ۲. Mac به‌عنوان سکوی سازمانی جدید</h3>
+
+<p>حرکت OpenAI به سمت <strong>macOS در محیط سازمانی</strong> نشان‌دهنده این است که:</p>
+
+<ul>
+<li>اپل در حال تبدیل مک از ابزار خلاقیت فردی به <strong>پلتفرم بهره‌وری سازمانی هوشمند</strong> است.</li>
+
+<li>شرکت‌ها می‌توانند از عامل‌های AI به‌صورت داخلی در تیم‌ها (بدون نیاز به سرویس ابری عمومی) استفاده کنند.</li>
+
+<li>این می‌تواند الگویی برای ورود عامل‌ها به سایر سیستم‌عامل‌ها (مثل ویندوز یا لینوکس) باشد.</li>
+</ul>
+<hr>
+<h3>🔹 ۳. Sky: فراتر از Siri</h3>
+
+<p>نام نرم‌افزار معرفی‌شده <strong>Sky</strong> است که به نظر می‌رسد نسخه‌ای سازمانی‌تر و تعاملی‌تر از دستیارهای فعلی باشد — اما با قابلیت <strong>اجرای وظایف، نه فقط پاسخ دادن.</strong><br>در واقع Sky می‌تواند نقش «دستیار اجرایی دیجیتال» را برای کارمندان ایفا کند.</p>
+<hr>
+<h3>🔹 ۴. فرصت‌های تجاری</h3>
+
+<p>برای شرکت‌ها، این حرکت فرصت‌های کلیدی ایجاد می‌کند:</p>
+
+<ul>
+<li>توسعه <strong>عامل‌های تخصصی</strong> برای امور مالی، فروش یا پشتیبانی درون‌سازمانی.</li>
+
+<li>ادغام مستقیم با ابزارهای ERP، CRM یا مدیریت پروژه.</li>
+
+<li>افزایش بهره‌وری با کاهش زمان انجام کارهای تکراری.</li>
+</ul>
+<hr>
+<h3>🔹 ۵. ریسک‌ها و چالش‌ها</h3>
+
+<p>در کنار مزایا، تهدیداتی هم وجود دارد:</p>
+
+<ul>
+<li><strong>امنیت:</strong> عامل‌ها می‌توانند دسترسی گسترده به فایل‌ها، ایمیل‌ها و داده‌های حساس داشته باشند.</li>
+
+<li><strong>حریم خصوصی:</strong> کنترل فعالیت‌های عامل نیاز به شفافیت و نظارت انسانی دارد.</li>
+
+<li><strong>قانون‌گذاری:</strong> ممکن است نیاز به سیاست‌های جدیدی برای استفاده از عامل‌های خودکار در محیط سازمانی باشد.</li>
+</ul>
+<hr>
+<h3>🔹 ۶. پیام استراتژیک</h3>
+
+<p>OpenAI با این اقدام نشان می‌دهد که در حال <strong>تبدیل هوش مصنوعی از ابزار گفت‌وگومحور به اکوسیستم عملیاتی</strong> است.<br>یعنی آینده‌ی نزدیک، سیستم‌عامل‌ها، نرم‌افزارها و کاربران در کنار هم توسط عامل‌های هوشمند هدایت خواهند شد.</p>
+<hr>
+<h3>جمع‌بندی تحلیلی</h3>
+
+<blockquote>
+<p>«ورود عامل‌های AI به macOS آغاز عصر سیستم‌عامل‌های هوشمند است — جایی که انسان، نرم‌افزار و عامل در یک چرخه خودکار و متصل کار می‌کنند. شرکت‌ها اگر از امروز طراحی و امنیت را جدی نگیرند، فردا از موج اتوماسیون عقب می‌مانند.»</p>
+</blockquote>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"عامل‌های هوشمند"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-24T16:48:44.000Z","children":"October 24, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["3"," ","min read"]}],[["$","span","عاملهای-هوشمند",{"className":"NewsExperience-module__WTt2zq__catChip","children":"عامل‌های هوشمند"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"پلتفرم عامل‌محور AI وارد محیط مک‌نتریکی می‌شود"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"شرکت OpenAI قصد دارد امکانات هوش مصنوعی مبتنی بر «عامل‌ها» (agentic AI) را برای کاربران Mac در محیط سازمانی معرفی کند و نرم‌افزاری به نام Sky را برای macOS به‌کار گیرد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+29:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2a:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agentic-ai",{"children":["$","bdi",null,{"children":["#","Agentic AI"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","apple",{"children":["$","bdi",null,{"children":["#","Apple"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","copilot",{"children":["$","bdi",null,{"children":["#","Copilot"]}]}],["$","span","crm",{"children":["$","bdi",null,{"children":["#","CRM"]}]}],["$","span","erp",{"children":["$","bdi",null,{"children":["#","ERP"]}]}],["$","span","macos",{"children":["$","bdi",null,{"children":["#","macOS"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-11826",{"href":"/en/news/متا-مدل-ai-جدیدی-برای-رقابت-با-chatgpt-و-gemini-برنامه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-11T08:11:49.000Z","children":"December 11, 2025"}],["$","h3",null,{"children":"متا مدل AI جدیدی برای رقابت با ChatGPT و Gemini برنامه‌ریزی می‌کند"}],["$","p",null,{"children":"مدل‌های باز AI را رقابتی‌تر می‌کند، ممکن است ۲۲٪ توسعه‌دهندگان را از OpenAI دور کند و رقابت با Google را داغ‌تر سازد."}]]}],["$","$L3","legacy-11580",{"href":"/en/news/مدیرعامل-openai-کد-قرمز-برای-بهبود-chatgpt-اعلام-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-07T08:41:43.000Z","children":"December 7, 2025"}],["$","h3",null,{"children":"مدیرعامل OpenAI “کد قرمز” برای بهبود ChatGPT اعلام کرد"}],["$","p",null,{"children":"OpenAI را به رقابت شدیدتر می‌کشاند، ممکن است دقت مدل‌ها را ۲۰٪ افزایش دهد و VCها را به سمت آن سوق دهد."}]]}],["$","$L3","legacy-10937",{"href":"/en/news/meta-platforms-پروژه-luna-را-برای-ارائه-خلاصههای-ص","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-21T16:47:40.000Z","children":"November 21, 2025"}],["$","h3",null,{"children":"Meta Platforms پروژه «Luna» را برای ارائه خلاصه‌های صباحگاهی مبتنی بر هوش مصنوعی راه‌اندازی می‌کند"}],["$","p",null,{"children":"شرکت‌های بزرگ فناوری دارند هوش مصنوعی را بسیار عمیق‌تر در تجربه روزمره کاربران جا می‌دهند (نه فقط چت‌بات)."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/گوگل-ai-نرمافزار-علمی-را-پیشرفتهتر-می","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"گوگل AI نرم‌افزار علمی را پیشرفته‌تر می‌کند"}]]}],["$","$L3",null,{"href":"/en/news/روابط-دانشگاه-و-صنعت-برای-هوش-مصنوعی-در","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"روابط دانشگاه و صنعت برای هوش مصنوعی در اروپا تقویت می‌شود"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"پلتفرم عامل‌محور AI وارد محیط مک‌نتریکی می‌شود | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"شرکت OpenAI قصد دارد امکانات هوش مصنوعی مبتنی بر «عامل‌ها» (agentic AI) را برای کاربران Mac در محیط سازمانی معرفی کند و نرم‌افزاری به نام Sky را برای macOS به‌کار گیرد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85-%D8%B9%D8%A7%D9%85%D9%84%D9%85%D8%AD%D9%88%D8%B1-ai-%D9%88%D8%A7%D8%B1%D8%AF-%D9%85%D8%AD%DB%8C%D8%B7-%D9%85%DA%A9%D9%86%D8%AA%D8%B1%DB%8C%DA%A9/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85-%D8%B9%D8%A7%D9%85%D9%84%D9%85%D8%AD%D9%88%D8%B1-ai-%D9%88%D8%A7%D8%B1%D8%AF-%D9%85%D8%AD%DB%8C%D8%B7-%D9%85%DA%A9%D9%86%D8%AA%D8%B1%DB%8C%DA%A9/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85-%D8%B9%D8%A7%D9%85%D9%84%D9%85%D8%AD%D9%88%D8%B1-ai-%D9%88%D8%A7%D8%B1%D8%AF-%D9%85%D8%AD%DB%8C%D8%B7-%D9%85%DA%A9%D9%86%D8%AA%D8%B1%DB%8C%DA%A9/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85-%D8%B9%D8%A7%D9%85%D9%84%D9%85%D8%AD%D9%88%D8%B1-ai-%D9%88%D8%A7%D8%B1%D8%AF-%D9%85%D8%AD%DB%8C%D8%B7-%D9%85%DA%A9%D9%86%D8%AA%D8%B1%DB%8C%DA%A9/"}],["$","meta","16",{"property":"og:title","content":"پلتفرم عامل‌محور AI وارد محیط مک‌نتریکی می‌شود"}],["$","meta","17",{"property":"og:description","content":"شرکت OpenAI قصد دارد امکانات هوش مصنوعی مبتنی بر «عامل‌ها» (agentic AI) را برای کاربران Mac در محیط سازمانی معرفی کند و نرم‌افزاری به نام Sky را برای macOS به‌کار گیرد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85-%D8%B9%D8%A7%D9%85%D9%84%D9%85%D8%AD%D9%88%D8%B1-ai-%D9%88%D8%A7%D8%B1%D8%AF-%D9%85%D8%AD%DB%8C%D8%B7-%D9%85%DA%A9%D9%86%D8%AA%D8%B1%DB%8C%DA%A9/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"پلتفرم عامل‌محور AI وارد محیط مک‌نتریکی می‌شود"}],["$","meta","25",{"property":"og:type","content":"article"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}]}],"$L28"]}]
+f:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+15:true
+2b:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","26",{"property":"article:published_time","content":"2025-10-24T16:48:44.000Z"}]
+1c:["$","meta","27",{"property":"article:modified_time","content":"2025-10-24T16:49:52.000Z"}]
+1d:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1e:["$","meta","29",{"name":"twitter:title","content":"پلتفرم عامل‌محور AI وارد محیط مک‌نتریکی می‌شود"}]
+1f:["$","meta","30",{"name":"twitter:description","content":"شرکت OpenAI قصد دارد امکانات هوش مصنوعی مبتنی بر «عامل‌ها» (agentic AI) را برای کاربران Mac در محیط سازمانی معرفی کند و نرم‌افزاری به نام Sky را برای macOS به‌کار گیرد."}]
+20:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+21:["$","meta","32",{"name":"twitter:image:alt","content":"پلتفرم عامل‌محور AI وارد محیط مک‌نتریکی می‌شود"}]
+22:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+23:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+24:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+25:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+26:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+27:["$","$L2b","38",{}]
+28:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

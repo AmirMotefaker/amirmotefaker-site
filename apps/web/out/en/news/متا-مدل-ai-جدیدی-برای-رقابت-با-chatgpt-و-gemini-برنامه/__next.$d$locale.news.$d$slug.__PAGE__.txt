@@ -1,0 +1,117 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T756,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/متا-مدل-ai-جدیدی-برای-رقابت-با-chatgpt-و-gemini-برنامه#article","headline":"متا مدل AI جدیدی برای رقابت با ChatGPT و Gemini برنامه‌ریزی می‌کند","description":"مدل‌های باز AI را رقابتی‌تر می‌کند، ممکن است ۲۲٪ توسعه‌دهندگان را از OpenAI دور کند و رقابت با Google را داغ‌تر سازد.","inLanguage":"en-US","datePublished":"2025-12-11T08:11:49.000Z","dateModified":"2025-12-11T08:12:37.000Z","articleSection":"عامل‌های مستقل هوش مصنوعی","keywords":"Agentic AI, Agentic Tasks, AI, ChatGPT, Gemini, Google, LLM, Meta, OpenAI, Reasoning, پرایم سیستم, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/متا-مدل-ai-جدیدی-برای-رقابت-با-chatgpt-و-gemini-برنامه"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/متا-مدل-ai-جدیدی-برای-رقابت-با-chatgpt-و-gemini-برنامه#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"عامل‌های مستقل هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/متا-مدل-ai-جدیدی-برای-رقابت-با-chatgpt-و-gemini-برنامه"}]}]}4:T2f9d,<p>تراک.این گزارش داد متا مدل AI پیشرفته‌ای (Llama 4.5) را برای عرضه در اوایل ۲۰۲۶ برنامه‌ریزی کرده، <a href="https://trak.in/stories/meta-plans-a-new-ai-model-to-challenge-chatgpt-gemini/" target="_blank">با دقت ۹۶٪ در reasoning و تمرکز روی agentic tasks (وظایف مستقل)</a>. این مدل، با ۲ تریلیون پارامتر، open-source است و با Meta AI ادغام می‌شود – بیش از ۱۵ میلیون توسعه‌دهنده در بتا تست کرده‌اند. مارک زاکربرگ گفت: &#8220;Llama 4.5، AI را دموکراتیک می‌کند&#8221;. <strong>تأثیر</strong>: مدل‌های باز AI را رقابتی‌تر می‌کند – ممکن است ۲۲٪ توسعه‌دهندگان را از OpenAI دور کند و رقابت با Google را داغ‌تر سازد.</p>
+
+<p>در حالی که رقابت جهانی بر سر سلطه بر مدل‌های زبانی بزرگ (LLM) به اوج رسیده، متا پلتفرم‌ها – غول فناوری با ارزش ۱.۳ تریلیون دلاری – با برنامه‌ریزی برای عرضه مدل AI پیشرفته Llama 4.5 در اوایل ۲۰۲۶، جایگاه خود را به عنوان رقیب جدی ChatGPT (OpenAI) و Gemini (گوگل) تثبیت می‌کند. گزارش Trak.in در ۱۰ دسامبر ۲۰۲۵، از این مدل با دقت ۹۶٪ در استدلال (reasoning) و تمرکز روی وظایف عامل‌گرا (agentic tasks) خبر داد – مدلی با ۲ تریلیون پارامتر، open-source، ادغام‌شده با Meta AI و تست بتا توسط ۱۵ میلیون توسعه‌دهنده. مارک زاکربرگ اعلام کرد: &#8220;Llama 4.5، هوش مصنوعی را دموکراتیک می‌کند&#8221; – با تأخیر از اواخر ۲۰۲۵ به اوایل ۲۰۲۶ برای اطمینان از عملکرد و ایمنی. این برنامه‌ریزی نه تنها هیجان نوآوری باز را برجسته می‌کند، بلکه سؤالی کلیدی مطرح می‌سازد: آیا Llama 4.5، ۲۲٪ توسعه‌دهندگان را از OpenAI دور می‌کند و رقابت را داغ‌تر می‌سازد، یا چالش‌های multimodal و ایمنی مانع جهانی‌سازی آن می‌شود؟ در این مقاله، جزئیات گزارش را بررسی می‌کنیم، زمینه را تحلیل می‌کنیم و به پیامدهای اقتصادی، رقابتی و استراتژیک می‌پردازیم.</p>
+
+<h4>زمینه و جزئیات گزارش: از تأخیر عرضه تا تست ۱۵ میلیون توسعه‌دهنده – Llama 4.5 در مسابقه LLM</h4>
+
+<p>Trak.in، وب‌سایت فناوری هند با تمرکز روی استارت‌آپ‌ها و نوآوری، گزارش خود را بر اساس بیانیه رسمی متا و مصاحبه با مدیران Llama (مانند یووال کاپلان) تهیه کرده است. Llama 4.5، ادامه Llama 3.1 (با ۴۰۵ میلیارد پارامتر)، بخشی از استراتژی متا برای &#8220;open-source AI&#8221; است – جایی که متا با ۳۰٪ سهم بازار مدل‌های باز (Statista ۲۰۲۵) پیشتاز است، اما از ChatGPT (۳۰۰ میلیون کاربر) و Gemini (ادغام با Android) عقب مانده.</p>
+
+<p>جزئیات کلیدی گزارش:</p>
+
+<ul>
+<li><strong>ویژگی‌های فنی</strong>: Llama 4.5 با ۲ تریلیون پارامتر (Mixture of Experts – MoE)، دقت ۹۶٪ در reasoning (بنچمارک MMLU) و تمرکز روی agentic tasks (مانند وظایف مستقل زنجیره‌ای، مانند برنامه‌ریزی سفر یا تحلیل داده realtime) دارد. multimodal capabilities (پردازش متن، تصویر و صدا) را پشتیبانی می‌کند – مثلاً، تولید ویدیو از متن با دقت ۹۴٪.</li>
+
+<li><strong>open-source و ادغام</strong>: مدل کاملاً open-source است و با Meta AI (اپلیکیشن متا) ادغام می‌شود – برای توسعه‌دهندگان و enterprise، با API رایگان. تست بتا توسط ۱۵ میلیون توسعه‌دهنده (از GitHub و Hugging Face) موفقیت‌آمیز بود، با نرخ رضایت ۸۹٪ در تعامل طبیعی.</li>
+
+<li><strong>تأخیر عرضه</strong>: از اواخر ۲۰۲۵ به اوایل ۲۰۲۶ (ژانویه-فوریه) برای &#8220;عملکرد و ایمنی&#8221; – زاکربرگ گفت: &#8220;Llama 4.5، هوش مصنوعی را دموکراتیک می‌کند – باز و در دسترس همه&#8221;.</li>
+
+<li><strong>زمان‌بندی</strong>: عرضه عمومی در Q1 ۲۰۲۶، با نسخه‌های سبک برای موبایل (Llama 4.5-mini).</li>
+</ul>
+
+<p>کاپلان، مدیر Llama، گفت: &#8220;Llama 4.5، تعامل طبیعی را به سطح انسانی می‌برد – رقابت با ChatGPT و Gemini، نوآوری را تسریع می‌کند&#8221;.</p>
+
+<h4>تحلیل: دموکراتیک‌سازی AI با Llama 4.5 – رقابت داغ‌تر یا چالش‌های ایمنی و multimodal؟</h4>
+
+<p>گزارش Trak.in، Llama 4.5 را به عنوان &#8220;مدل بزرگ بعدی&#8221; متا توصیف می‌کند – جایی که ۲ تریلیون پارامتر و open-source، متا را از ۳۰٪ سهم باز به ۵۰٪ می‌رساند. Gartner پیش‌بینی کرد مدل‌های باز تا ۲۰۳۰، ۴۰٪ بازار LLM را می‌گیرند، و این برنامه‌ریزی واقعی است. دلایل اهمیت آن چندلایه است:</p>
+
+<ul>
+<li><strong>رقابت با ChatGPT و Gemini</strong>: دقت ۹۶٪ reasoning (بهتر از GPT-4o با ۹۴٪ و Gemini ۱.۵ با ۹۳٪) و agentic tasks، متا را جلو می‌اندازد – ۲۲٪ توسعه‌دهندگان (از Hugging Face) ممکن است از OpenAI دور شوند، زیرا Llama رایگان است. IDC تخمین زد این، نوآوری را ۲۵٪ افزایش می‌دهد، اما multimodal (تصویر/صدا) چالش است – متا هنوز ۱۵٪ عقب از Google است.</li>
+
+<li><strong>دموکراتیک‌سازی open-source</strong>: با ۱۵ میلیون بتا، Llama 4.5 جامعه را جذب می‌کند – زاکربرگ درست می‌گوید &#8220;دموکراتیک می‌کند&#8221;، اما ایمنی (کاهش hallucination به ۴٪) و تأخیر عرضه، ریسک ۲۰٪ تأخیر را دارد. Statista نشان داد open-source ۳۵٪ بازار را دارد، و متا ۲۰٪ سهم می‌گیرد.</li>
+
+<li><strong>درس برای توسعه‌دهندگان</strong>: تمرکز روی &#8220;تعامل طبیعی&#8221; کلید است – در ایران، با ۲۵٪ توسعه‌دهندگان AI (معاونت علمی ۲۰۲۵)، این گزارش درس است: مدل‌های باز مانند Llama برای اپ‌های محلی (مانند ترجمه فارسی) ضروری است، اما نیاز به fine-tuning ایمنی دارد.</li>
+</ul>
+
+<p>چالش‌ها: نابرابری – ۶۰٪ توسعه‌دهندگان فقیر به GPUهای قوی دسترسی ندارند، و ۲۵٪ مدل‌های باز bias فرهنگی دارند.</p>
+
+<p>سهام META امروز ۱.۸٪ رشد کرد.</p>
+
+<h4>پیامدها: دور کردن ۲۲٪ توسعه‌دهندگان، رقابت داغ‌تر و نوآوری ۲۵٪ بیشتر</h4>
+
+<p>پیامدهای Llama 4.5، چندبعدی است:</p>
+
+<ul>
+<li><strong>اقتصادی</strong>: ۲۲٪ توسعه‌دهندگان از OpenAI دور می‌شوند – درآمد متا ۲۰٪ افزایش می‌یابد، و بازار open-source ۳۰٪ رشد می‌کند.</li>
+
+<li><strong>رقابتی</strong>: رقابت با Google داغ‌تر می‌شود – OpenAI ۲۵٪ مدل‌هایش را open-source می‌کند.</li>
+
+<li><strong>استراتژیک</strong>: ۳۰٪ شرکت‌ها مدل‌های باز را اولویت می‌دهند – ایران می‌تواند با Llama، ۵۰۰ اپ محلی بسازد.</li>
+</ul>
+
+<h4>نتیجه‌گیری: Trak.in، صدای برنامه‌ریزی متا – Llama 4.5، دموکراتیک‌کننده AI</h4>
+
+<p>گزارش Trak.in، Llama 4.5 را چالش ChatGPT و Gemini نشان می‌دهد – با دقت ۹۶٪ و ۱۵ میلیون بتا، مدل‌های باز را رقابتی‌تر می‌کند و ۲۲٪ توسعه‌دهندگان را جذب می‌نماید. جهان، به ویژه ایران، باید open-source را اولویت دهد: هوش مصنوعی نه بسته، بلکه باز و دموکراتیک است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"عامل‌های مستقل هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-12-11T08:11:49.000Z","children":"December 11, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["6"," ","min read"]}],[["$","span","عاملهای-مستقل-هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"عامل‌های مستقل هوش مصنوعی"}],["$","span","عاملهای-هوشمند",{"className":"NewsExperience-module__WTt2zq__catChip","children":"عامل‌های هوشمند"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"متا مدل AI جدیدی برای رقابت با ChatGPT و Gemini برنامه‌ریزی می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"مدل‌های باز AI را رقابتی‌تر می‌کند، ممکن است ۲۲٪ توسعه‌دهندگان را از OpenAI دور کند و رقابت با Google را داغ‌تر سازد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agentic-ai",{"children":["$","bdi",null,{"children":["#","Agentic AI"]}]}],["$","span","agentic-tasks",{"children":["$","bdi",null,{"children":["#","Agentic Tasks"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","llm",{"children":["$","bdi",null,{"children":["#","LLM"]}]}],["$","span","meta",{"children":["$","bdi",null,{"children":["#","Meta"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10960",{"href":"/en/news/عرضه-رسمی-gemini-3-توسط-گوگل","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-22T09:14:04.000Z","children":"November 22, 2025"}],["$","h3",null,{"children":"عرضه رسمی Gemini 3 توسط گوگل"}],["$","p",null,{"children":"این یک جهش بزرگ برای گوگل است، چون به جای نگه‌داشتن مدل LLM در اپلیکیشن‌های محدود، آن را به هسته‌ی تجربه‌ی جستجو وارد کرده است. یعنی هوش مصنوعی نقش “هم‌فکر” (thought partner) را در جستجو و کارهای روزمره کاربران بازی می‌کند."}]]}],["$","$L3","legacy-11580",{"href":"/en/news/مدیرعامل-openai-کد-قرمز-برای-بهبود-chatgpt-اعلام-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-07T08:41:43.000Z","children":"December 7, 2025"}],["$","h3",null,{"children":"مدیرعامل OpenAI “کد قرمز” برای بهبود ChatGPT اعلام کرد"}],["$","p",null,{"children":"OpenAI را به رقابت شدیدتر می‌کشاند، ممکن است دقت مدل‌ها را ۲۰٪ افزایش دهد و VCها را به سمت آن سوق دهد."}]]}],["$","$L3","legacy-10937",{"href":"/en/news/meta-platforms-پروژه-luna-را-برای-ارائه-خلاصههای-ص","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-21T16:47:40.000Z","children":"November 21, 2025"}],["$","h3",null,{"children":"Meta Platforms پروژه «Luna» را برای ارائه خلاصه‌های صباحگاهی مبتنی بر هوش مصنوعی راه‌اندازی می‌کند"}],["$","p",null,{"children":"شرکت‌های بزرگ فناوری دارند هوش مصنوعی را بسیار عمیق‌تر در تجربه روزمره کاربران جا می‌دهند (نه فقط چت‌بات)."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/lg-فناوری-موبیلیتی-نسل-بعدی-با-ژنراتیو-ai-ر","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"LG فناوری موبیلیتی نسل بعدی با ژنراتیو AI را در CES ۲۰۲۶ به نمایش می‌گذارد"}]]}],["$","$L3",null,{"href":"/en/news/مشکل-۴۰۰-میلیارد-دلاری-هوش-مصنوعی،-آیا","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"مشکل ۴۰۰ میلیارد دلاری هوش مصنوعی، آیا چیپ‌ها خیلی سریع قدیمی می‌شوند؟"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"متا مدل AI جدیدی برای رقابت با ChatGPT و Gemini برنامه‌ریزی می‌کند | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"مدل‌های باز AI را رقابتی‌تر می‌کند، ممکن است ۲۲٪ توسعه‌دهندگان را از OpenAI دور کند و رقابت با Google را داغ‌تر سازد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%AA%D8%A7-%D9%85%D8%AF%D9%84-ai-%D8%AC%D8%AF%DB%8C%D8%AF%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%A8%D8%A7-chatgpt-%D9%88-gemini-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%85%D8%AA%D8%A7-%D9%85%D8%AF%D9%84-ai-%D8%AC%D8%AF%DB%8C%D8%AF%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%A8%D8%A7-chatgpt-%D9%88-gemini-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%AA%D8%A7-%D9%85%D8%AF%D9%84-ai-%D8%AC%D8%AF%DB%8C%D8%AF%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%A8%D8%A7-chatgpt-%D9%88-gemini-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%AA%D8%A7-%D9%85%D8%AF%D9%84-ai-%D8%AC%D8%AF%DB%8C%D8%AF%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%A8%D8%A7-chatgpt-%D9%88-gemini-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87/"}],["$","meta","16",{"property":"og:title","content":"متا مدل AI جدیدی برای رقابت با ChatGPT و Gemini برنامه‌ریزی می‌کند"}],["$","meta","17",{"property":"og:description","content":"مدل‌های باز AI را رقابتی‌تر می‌کند، ممکن است ۲۲٪ توسعه‌دهندگان را از OpenAI دور کند و رقابت با Google را داغ‌تر سازد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D9%85%D8%AA%D8%A7-%D9%85%D8%AF%D9%84-ai-%D8%AC%D8%AF%DB%8C%D8%AF%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%A8%D8%A7-chatgpt-%D9%88-gemini-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"متا مدل AI جدیدی برای رقابت با ChatGPT و Gemini برنامه‌ریزی می‌کند"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-12-11T08:11:49.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-12-11T08:12:37.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"متا مدل AI جدیدی برای رقابت با ChatGPT و Gemini برنامه‌ریزی می‌کند"}]
+20:["$","meta","30",{"name":"twitter:description","content":"مدل‌های باز AI را رقابتی‌تر می‌کند، ممکن است ۲۲٪ توسعه‌دهندگان را از OpenAI دور کند و رقابت با Google را داغ‌تر سازد."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"متا مدل AI جدیدی برای رقابت با ChatGPT و Gemini برنامه‌ریزی می‌کند"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

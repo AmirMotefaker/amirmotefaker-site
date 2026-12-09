@@ -1,0 +1,165 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T876,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/دانشمندان-هاروارد-مانع-کلیدی-محاسبات#article","headline":"دانشمندان هاروارد مانع کلیدی محاسبات کوانتومی را حل کردند","description":"محاسبات کوانتومی از خواص کوانتومی ذرات زیراتمی (مثل اتم‌های خنثی) برای پردازش اطلاعات استفاده می‌کنه، که قدرت پردازشی رو به صورت نمایی افزایش می‌ده – برخلاف کامپیوترهای کلاسیک که فقط دوبرابر می‌شن. اما چالش اصلی، ناپایداری کیوبیت‌ها (واحدهای پایه کوانتومی) بوده، به خصوص در سیستم‌های اتم خنثی که اتم‌ها ممکنه &#8220;فرار","inLanguage":"fa-IR","datePublished":"2025-10-04T09:41:25.000Z","dateModified":"2025-10-04T09:42:18.000Z","articleSection":"فناوری","keywords":"AI, Bottleneck, DARPA, Elias Trapp, Harvard University, IARPA, Mikhail Lukin, Neng-Chun Chiu, Quantum Computing, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/دانشمندان-هاروارد-مانع-کلیدی-محاسبات"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/دانشمندان-هاروارد-مانع-کلیدی-محاسبات#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"فناوری","item":"https://amirmotefaker.ir/fa/news/دانشمندان-هاروارد-مانع-کلیدی-محاسبات"}]}]}4:T31dd,<p>این خبر، یکی از پیشرفت‌های بزرگ در حوزه محاسبات کوانتومیه. <a href="https://news.harvard.edu/gazette/story/2025/09/clearing-significant-hurdle-to-quantum-computing/" target="_blank">دانشمندان هاروارد، در همکاری با MIT و شرکت QuEra Computing</a>، یک سیستم ۳۰۰۰ کیوبیت رو توسعه دادن که می‌تونه بیش از دو ساعت بدون توقف کار کنه و اتم‌های از دست‌رفته رو بدون اختلال در اطلاعات کوانتومی جایگزین کنه. این دستاورد، که در مجله <em>Nature</em> منتشر شده، مشکل اصلی &#8220;از دست رفتن اتم‌ها&#8221; رو حل می‌کنه و راه رو برای کامپیوترهای کوانتومی پایدار و مقیاس‌پذیر باز می‌کنه. در ادامه، این خبر رو با جزئیات کامل تحلیل می‌کنم: از زمینه و روش گرفته تا جزئیات فنی، مزایا، نقل قول‌ها و چشم‌انداز آینده.</p>
+
+<h4>چیستی و زمینه خبر</h4>
+
+<p>محاسبات کوانتومی از خواص کوانتومی ذرات زیراتمی (مثل اتم‌های خنثی) برای پردازش اطلاعات استفاده می‌کنه، که قدرت پردازشی رو به صورت نمایی افزایش می‌ده – برخلاف کامپیوترهای کلاسیک که فقط دوبرابر می‌شن. اما چالش اصلی، ناپایداری کیوبیت‌ها (واحدهای پایه کوانتومی) بوده، به خصوص در سیستم‌های اتم خنثی که اتم‌ها ممکنه &#8220;فرار&#8221; کنن و اطلاعات رو از دست بدن. این خبر، که توسط تیمی به سرپرستی Mikhail Lukin (از ابتکار کوانتومی هاروارد) انجام شده، یک سیستم &#8220;پیوسته&#8221; (continuous) رو معرفی می‌کنه که بدون نیاز به توقف و بارگذاری مجدد، کار می‌کنه. این پیشرفت، بخشی از موج اخیر مقالات <em>Nature</em> در مورد آرایه‌های اتم‌های قابل پیکربندی و تصحیح خطا هست و می‌تونه محاسبات کوانتومی رو از آزمایشگاه به کاربرد واقعی ببره.</p>
+
+<h4>مشکل حل‌شده و روش دستیابی</h4>
+
+<p>مشکل کلیدی: &#8220;از دست رفتن اتم&#8221; (atom loss) که قبلاً آزمایش‌ها رو به عملیات &#8220;یک‌بار مصرف&#8221; (one-shot) محدود می‌کرد و نیاز به توقف برای بارگذاری مجدد داشت. تیم هاروارد با روش نوآورانه‌ای این رو حل کردن:</p>
+
+<ul>
+<li><strong>کمربند نقاله شبکه نوری (optical lattice conveyor belts)</strong>: موج‌های لیزر برای حمل اتم‌ها.</li>
+
+<li><strong>انبرهای نوری (optical tweezers)</strong>: پرتوهای لیزر برای دستکاری و قرار دادن اتم‌ها در آرایه‌های شبکه‌ای.</li>
+</ul>
+
+<p>این سیستم، اتم‌های جدید رو با سرعت ۳۰۰,۰۰۰ اتم در ثانیه جایگزین می‌کنه، بدون اینکه اطلاعات کوانتومی موجود (مثل superposition یا entanglement) مختل بشه. در دو ساعت عملیات، بیش از ۵۰ میلیون اتم از سیستم عبور کردن.</p>
+
+<h4>جزئیات فنی</h4>
+
+<p>سیستم از اتم‌های خنثی به عنوان کیوبیت استفاده می‌کنه، که خواص کوانتومی مثل superposition (همزمان صفر، یک یا هر دو بودن) و entanglement (پیوند کوانتومی) رو بهره می‌بره. مقیاس سیستم ۱۰ برابر بزرگ‌تر از قبلی‌هاست. در جدول زیر، خلاصه‌ای از جزئیات فنی و مقایسه با رقبا رو می‌بینی:</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ویژگی</th>
+<th>توضیح</th>
+<th>مقایسه با رقبا</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>تعداد کیوبیت‌ها</strong></td>
+<td>بیش از ۳۰۰۰ کیوبیت در عملیات پیوسته.</td>
+<td>۱۰ برابر بزرگ‌تر از سیستم‌های قبلی؛ Caltech: ۶۱۰۰ کیوبیت اما فقط ۱۳ ثانیه.</td>
+</tr>
+<tr>
+<td><strong>زمان عملیات</strong></td>
+<td>بیش از ۲ ساعت بدون توقف؛ در تئوری، نامحدود.</td>
+<td>قبلی‌ها: عملیات یک‌بار مصرف با توقف.</td>
+</tr>
+<tr>
+<td><strong>سرعت جایگزینی</strong></td>
+<td>۳۰۰,۰۰۰ اتم در ثانیه؛ ۵۰ میلیون اتم در ۲ ساعت.</td>
+<td>حل bottleneck از دست رفتن اتم.</td>
+</tr>
+<tr>
+<td><strong>معماری</strong></td>
+<td>قابل پیکربندی (reconfigurable)؛ اتصالات رو حین محاسبه تغییر می‌ده.</td>
+<td>مثل &#8220;ارگانیسم زنده&#8221;؛ انعطاف‌پذیرتر از سیستم‌های ثابت.</td>
+</tr>
+<tr>
+<td><strong>خواص کوانتومی</strong></td>
+<td>حفظ superposition و entanglement در حین جایگزینی.</td>
+<td>قدرت نمایی برای محاسبات پیچیده.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>این جزئیات، سیستم رو برای محاسبات واقعی آماده می‌کنه، نه فقط آزمایش‌های کوتاه.</p>
+
+<h4>مزایا و implications برای حوزه</h4>
+
+<p>این دستاورد، محاسبات کوانتومی رو به سطح جدیدی می‌بره:</p>
+
+<ul>
+<li><strong>پایداری و مقیاس‌پذیری</strong>: عملیات پیوسته، سیستم رو برای محاسبات طولانی (میلیاردها عملیات در روزها) مناسب می‌کنه، که در زمینه‌هایی مثل علم، پزشکی (مثل شبیه‌سازی مولکول‌ها برای دارو) و مالی (بهینه‌سازی پیچیده) تحول‌آفرینه.</li>
+
+<li><strong>اهمیت فراتر از تعداد کیوبیت</strong>: Lukin تأکید می‌کنه که جایگزینی سریع کیوبیت‌ها مهم‌تر از تعداد مطلقه، چون سیستم رو &#8220;زنده&#8221; نگه می‌داره.</li>
+
+<li><strong>کاربردهای عملی</strong>: می‌تونه به سوپرکامپیوترهایی منجر بشه که مسائل غیرقابل حل کلاسیک رو حل کنن، مثل مدل‌سازی تغییرات آب‌وهوایی یا رمزنگاری پیشرفته.</li>
+</ul>
+
+<p>در کل، این پیشرفت می‌تونه زمان رسیدن به کامپیوترهای کوانتومی کاربردی رو از دهه‌ها به سال‌ها کاهش بده.</p>
+
+<h4>نقل قول‌های کلیدی</h4>
+
+<ul>
+<li><strong>Mikhail Lukin</strong> (نویسنده ارشد): &#8220;ما عملیات پیوسته با سیستم ۳۰۰۰ کیوبیت رو نشون دادیم. اما واضحه که این روش برای اعداد خیلی بزرگ‌تر هم کار می‌کنه… این نوع عملیات پیوسته، با توانایی جایگزینی سریع کیوبیت‌های از دست‌رفته، در عمل مهم‌تر از تعداد خاص کیوبیت‌هاست.&#8221;</li>
+
+<li><strong>Elias Trapp</strong> (دکتری دانشجو): &#8220;ما راهی نشون دادیم که می‌تونید اتم‌های جدید رو در حالی که به طور طبیعی از دست می‌دید، بدون نابود کردن اطلاعاتی که قبلاً در سیستم هست، وارد کنید. این واقعاً حل کردن bottleneck اساسی از دست رفتن اتمه.&#8221;</li>
+
+<li><strong>Neng-Chun Chiu</strong> (نویسنده اصلی): &#8220;چیزی که ما رو متمایز می‌کنه، ترکیب سه چیز هست – مقیاس، حفظ اطلاعات کوانتومی، و سریع کردن کل فرآیند به اندازه‌ای که مفید باشه.&#8221;</li>
+</ul>
+
+<p>این نقل قول‌ها، اعتماد به نفس تیم رو برای مقیاس‌پذیری آینده نشون می‌دن.</p>
+
+<h4>چالش‌های غلبه‌شده و چشم‌انداز آینده</h4>
+
+<p>چالش اصلی (ناپایداری به خاطر از دست رفتن اتم) با دستکاری دقیق اتم‌ها در سرعت بالا حل شده. همکاری با MIT (به سرپرستی Markus Greiner و Vladan Vuletic) و QuEra (استارت‌آپ هاروارد-MIT) کلیدی بوده، و بودجه از وزارت انرژی آمریکا، IARPA، ارتش، DARPA و NSF تأمین شده.</p>
+
+<p>آینده: تیم می‌خواد این فناوری رو برای محاسبات واقعی اعمال کنه. Lukin می‌گه: &#8220;تحقق این رویا حالا برای اولین بار در دید مستقیم ماست. می‌تونید واقعاً یک مسیر مستقیم به سمت تحققش ببینید.&#8221; با مقالات اخیر <em>Nature</em> در مورد تصحیح خطا، هدف مقیاس به میلیاردها عملیات در روزها هست – یعنی کامپیوترهای کوانتومی واقعی در افق نزدیک.</p>
+
+<h4>نتیجه‌گیری</h4>
+
+<p>حل مانع از دست رفتن اتم توسط هاروارد، نه فقط یک پیشرفت فنی، بلکه گام عظیم به سوی محاسبات کوانتومی عملی و پایداره که می‌تونه جهان رو تغییر بده. این خبر نشون‌دهنده سرعت پیشرفت در کوانتومه و می‌تونه الهام‌بخش سرمایه‌گذاری‌های بیشتر بشه.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"فناوری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-04T09:41:25.000Z","children":"۱۲ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}],["$","span","محاسبات-کوانتومی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"محاسبات کوانتومی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"دانشمندان هاروارد مانع کلیدی محاسبات کوانتومی را حل کردند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"محاسبات کوانتومی از خواص کوانتومی ذرات زیراتمی (مثل اتم‌های خنثی) برای پردازش اطلاعات استفاده می‌کنه، که قدرت پردازشی رو به صورت نمایی افزایش می‌ده – برخلاف کامپیوترهای کلاسیک که فقط دوبرابر می‌شن. اما چالش اصلی، ناپایداری کیوبیت‌ها (واحدهای پایه کوانتومی) بوده، به خصوص در سیستم‌های اتم خنثی که اتم‌ها ممکنه &#8220;فرار"}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2f:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+30:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","bottleneck",{"children":["$","bdi",null,{"children":["#","Bottleneck"]}]}],["$","span","darpa",{"children":["$","bdi",null,{"children":["#","DARPA"]}]}],["$","span","elias-trapp",{"children":["$","bdi",null,{"children":["#","Elias Trapp"]}]}],["$","span","harvard-university",{"children":["$","bdi",null,{"children":["#","Harvard University"]}]}],["$","span","iarpa",{"children":["$","bdi",null,{"children":["#","IARPA"]}]}],["$","span","mikhail-lukin",{"children":["$","bdi",null,{"children":["#","Mikhail Lukin"]}]}],["$","span","neng-chun-chiu",{"children":["$","bdi",null,{"children":["#","Neng-Chun Chiu"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12674",{"href":"/fa/news/چین-توانمندیهای-ai-خود-را-در-چشمانداز","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-06T08:30:38.000Z","children":"۱۶ دی ۱۴۰۴"}],["$","h3",null,{"children":"چین توانمندی‌های AI خود را در چشم‌انداز ۲۰۲۶ بازتعریف می‌کند"}],["$","p",null,{"children":"این خبر نشانه‌ی ادامه رقابت جهانی AI است؛ مخصوصاً تلاش‌های چین برای توسعه مدل‌های پایه و زیرساخت‌های محاسباتی پیشرفته."}]]}],["$","$L3","legacy-12615",{"href":"/fa/news/روندهایی-که-ai-و-فناوری-را-در-۲۰۲۶-شکل-می","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-05T08:00:42.000Z","children":"۱۵ دی ۱۴۰۴"}],["$","h3",null,{"children":"روندهایی که AI و فناوری را در ۲۰۲۶ شکل می‌دهند"}],["$","p",null,{"children":"AI را پایدارتر می‌کند، ممکن است ۳۰٪ نوآوری را به سمت اخلاق سوق دهد."}]]}],["$","$L3","legacy-10038",{"href":"/fa/news/گزارش-gartner-درباره-فناوریهای-موثر-در-سال","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-23T08:21:55.000Z","children":"۱ آبان ۱۴۰۴"}],["$","h3",null,{"children":"گزارش Gartner درباره فناوری‌های موثر در سال ۲۰۲۶"}],["$","p",null,{"children":"گارتنر فهرستی از فناوری‌های راهبردی که در سال ۲۰۲۶ تأثیرگذار خواهند بود منتشر کرده است؛ از جمله «پلتفرم‌های امنیت AI»، «محاسبات محرمانه (confidential computing)»، «AI فیزیکی (Physical AI)» و «پیش‌بینی دیجیتال (digital provenance)»."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/doordash-یک-ربات-تحویل-کالای-جدید-رونمایی-کرد","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"DoorDash یک ربات تحویل کالای جدید رونمایی کرد"}]]}],["$","$L3",null,{"href":"/fa/news/جنون-هوش-مصنوعی،-تولیدکنندگان-تراشه-د","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"جنون هوش مصنوعی، تولیدکنندگان تراشه در جهان را به رکوردهای جدیدی رساند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"دانشمندان هاروارد مانع کلیدی محاسبات کوانتومی را حل کردند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"محاسبات کوانتومی از خواص کوانتومی ذرات زیراتمی (مثل اتم‌های خنثی) برای پردازش اطلاعات استفاده می‌کنه، که قدرت پردازشی رو به صورت نمایی افزایش می‌ده – برخلاف کامپیوترهای کلاسیک که فقط دوبرابر می‌شن. اما چالش اصلی، ناپایداری کیوبیت‌ها (واحدهای پایه کوانتومی) بوده، به خصوص در سیستم‌های اتم خنثی که اتم‌ها ممکنه &#8220;فرار"}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%AF%D8%A7%D9%86%D8%B4%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D9%87%D8%A7%D8%B1%D9%88%D8%A7%D8%B1%D8%AF-%D9%85%D8%A7%D9%86%D8%B9-%DA%A9%D9%84%DB%8C%D8%AF%DB%8C-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AF%D8%A7%D9%86%D8%B4%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D9%87%D8%A7%D8%B1%D9%88%D8%A7%D8%B1%D8%AF-%D9%85%D8%A7%D9%86%D8%B9-%DA%A9%D9%84%DB%8C%D8%AF%DB%8C-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AF%D8%A7%D9%86%D8%B4%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D9%87%D8%A7%D8%B1%D9%88%D8%A7%D8%B1%D8%AF-%D9%85%D8%A7%D9%86%D8%B9-%DA%A9%D9%84%DB%8C%D8%AF%DB%8C-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AF%D8%A7%D9%86%D8%B4%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D9%87%D8%A7%D8%B1%D9%88%D8%A7%D8%B1%D8%AF-%D9%85%D8%A7%D9%86%D8%B9-%DA%A9%D9%84%DB%8C%D8%AF%DB%8C-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA/"}],["$","meta","16",{"property":"og:title","content":"دانشمندان هاروارد مانع کلیدی محاسبات کوانتومی را حل کردند"}],["$","meta","17",{"property":"og:description","content":"محاسبات کوانتومی از خواص کوانتومی ذرات زیراتمی (مثل اتم‌های خنثی) برای پردازش اطلاعات استفاده می‌کنه، که قدرت پردازشی رو به صورت نمایی افزایش می‌ده – برخلاف کامپیوترهای کلاسیک که فقط دوبرابر می‌شن. اما چالش اصلی، ناپایداری کیوبیت‌ها (واحدهای پایه کوانتومی) بوده، به خصوص در سیستم‌های اتم خنثی که اتم‌ها ممکنه &#8220;فرار"}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%AF%D8%A7%D9%86%D8%B4%D9%85%D9%86%D8%AF%D8%A7%D9%86-%D9%87%D8%A7%D8%B1%D9%88%D8%A7%D8%B1%D8%AF-%D9%85%D8%A7%D9%86%D8%B9-%DA%A9%D9%84%DB%8C%D8%AF%DB%8C-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}]}],"$L2e"]}]
+f:["$","$1","c",{"children":[null,["$","$L2f",null,{"parallelRouterKey":"children","template":["$","$L30",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2f",null,{"parallelRouterKey":"children","template":["$","$L30",null,{}]}]]}]
+15:true
+31:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","20",{"property":"og:locale","content":"fa_IR"}]
+1c:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1d:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1e:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1f:["$","meta","24",{"property":"og:image:alt","content":"دانشمندان هاروارد مانع کلیدی محاسبات کوانتومی را حل کردند"}]
+20:["$","meta","25",{"property":"og:type","content":"article"}]
+21:["$","meta","26",{"property":"article:published_time","content":"2025-10-04T09:41:25.000Z"}]
+22:["$","meta","27",{"property":"article:modified_time","content":"2025-10-04T09:42:18.000Z"}]
+23:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+24:["$","meta","29",{"name":"twitter:title","content":"دانشمندان هاروارد مانع کلیدی محاسبات کوانتومی را حل کردند"}]
+25:["$","meta","30",{"name":"twitter:description","content":"محاسبات کوانتومی از خواص کوانتومی ذرات زیراتمی (مثل اتم‌های خنثی) برای پردازش اطلاعات استفاده می‌کنه، که قدرت پردازشی رو به صورت نمایی افزایش می‌ده – برخلاف کامپیوترهای کلاسیک که فقط دوبرابر می‌شن. اما چالش اصلی، ناپایداری کیوبیت‌ها (واحدهای پایه کوانتومی) بوده، به خصوص در سیستم‌های اتم خنثی که اتم‌ها ممکنه &#8220;فرار"}]
+26:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+27:["$","meta","32",{"name":"twitter:image:alt","content":"دانشمندان هاروارد مانع کلیدی محاسبات کوانتومی را حل کردند"}]
+28:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+29:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2a:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2b:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2c:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2d:["$","$L31","38",{}]
+2e:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

@@ -1,0 +1,311 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6da,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/ظرفیت-و-توان-محاسباتی-مدلهای-هوش-مصن#article","headline":"ظرفیت و توان محاسباتی مدل‌های هوش مصنوعی هر ۷ ماه دو برابر می‌شود","description":"این یعنی ما در وسط یک شتاب انفجاری در AI هستیم، از تولید محتوا و ابزارهای عمومی تا کاربردهای تخصصی و زیرساختی.","inLanguage":"fa-IR","datePublished":"2025-11-29T21:21:35.000Z","dateModified":"2025-11-29T21:22:51.000Z","articleSection":"محاسبات کوانتومی","keywords":"AI, Anthropic, Google, GPU, LLM, Meta, OpenAI, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/ظرفیت-و-توان-محاسباتی-مدلهای-هوش-مصن"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/ظرفیت-و-توان-محاسباتی-مدلهای-هوش-مصن#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"محاسبات کوانتومی","item":"https://amirmotefaker.ir/fa/news/ظرفیت-و-توان-محاسباتی-مدلهای-هوش-مصن"}]}]}4:T31c0,<p>گزارشی از شرکت تحقیقاتی (Metr) منتشر شده که نشان می‌دهد <a href="https://news.sky.com/story/bigger-than-covid-the-graph-that-explains-why-ai-is-going-to-be-so-huge-13476837" target="_blank">ظرفیت عملیاتی AI (بسته به تعداد مدل‌ها، کاربردها، محاسبات) تقریباً هر هفت ماه دو برابر می‌شود</a>، یعنی رشد فعلی AI ممکن است برای حداقل پنج سال دیگر ادامه یابد.</p>
+
+<p><strong>تحلیل:</strong> این یعنی ما در وسط یک شتاب انفجاری در AI هستیم — از تولید محتوا و ابزارهای عمومی تا کاربردهای تخصصی و زیرساختی. برای شرکت‌ها و دولت‌ها این یک هشدار و فرصت است: باید برای مقیاس‌پذیری، مدیریت داده، انرژی، زیرساخت و امنیت آماده باشند؛ در عین حال باید برای فرصت‌های بزرگ رشد، نوآوری و سرمایه‌گذاری آماده شوند.</p>
+
+1) 📌 این خبر دقیقاً چه می‌گوید؟
+
+<p>گزارش نشان می‌دهد:</p>
+
+<ul>
+<li><strong>توان محاسباتی مدل‌های AI (Compute)</strong></li>
+
+<li><strong>ظرفیت استفاده‌شده در آموزش مدل‌ها</strong></li>
+
+<li><strong>تعداد و مقیاس مدل‌های جدید</strong></li>
+
+<li><strong>و میزان مصرف GPU/TPU</strong></li>
+</ul>
+
+<p>تقریباً <strong>هر ۷ ماه</strong> → <strong>۲ برابر</strong> می‌شود.</p>
+
+<p>این سرعت رشد حتی <strong>از قانون مور (هر ۲۴ ماه)</strong> بسیار سریع‌تر است.</p>
+
+<p>به عبارت دیگر:</p>
+
+<blockquote>
+<p>ما وارد یک «دوران شتاب نمایی» شده‌ایم که تا حداقل پنج سال ادامه خواهد داشت.</p>
+</blockquote>
+<hr>
+2) ⚙️ تحلیل فنی — چرا ۷ ماه؟
+
+<h3>چهار نیروی فنی این شتاب را ایجاد کرده‌اند:</h3>
+
+<h3>✔️ ۲–۱. مدل‌های بزرگ‌تر (LLM + Multimodal)</h3>
+
+<p>شرکت‌های بزرگ (OpenAI, Google, Meta, Anthropic)<br>هر نسل مدل جدید را با:</p>
+
+<ul>
+<li>پارامترهای بیشتر</li>
+
+<li>داده‌های عظیم‌تر</li>
+
+<li>معماری پیچیده‌تر</li>
+</ul>
+
+<p>معرفی می‌کنند.</p>
+<hr>
+<h3>✔️ ۲–۲. زیرساخت GPU و TPU در حال انفجاری رشد می‌کند</h3>
+
+<p>در ۲۰۲۳ ظرفیت جهانی دیتاسنتر AI ≈ <strong>۳۰ گیگاوات</strong><br>در ۲۰۲۵ → <strong>۱۲۰ گیگاوات</strong><br>در ۲۰۲۷ → <strong>۳۰۰–۴۰۰ گیگاوات</strong></p>
+
+<p>این داده‌ها نشان می‌دهد ظرفیت محاسباتی جهان به‌طور <strong>هولناک</strong> در حال گسترش است.</p>
+<hr>
+<h3>✔️ ۲–۳. هوش مصنوعی “خودکارساز” توسعه خودش</h3>
+
+<p>ابزارهای جدید:</p>
+
+<ul>
+<li>AutoML</li>
+
+<li>Agentic AI</li>
+
+<li>Code generation</li>
+
+<li>تصحیح خودکار مدل‌ها</li>
+</ul>
+
+<p>باعث می‌شود تولید مدل‌ها سریع‌تر و ارزان‌تر شود.</p>
+<hr>
+<h3>✔️ ۲–۴. رقابت ژئوپولیتیک (امریکا، چین، اروپا، خاورمیانه)</h3>
+
+<p>کشورها پروژه‌های چند <strong>صد میلیارد دلاری</strong> روی AI آغاز کرده‌اند.<br>این رقابت باعث می‌شود سرعت پیشرفت <strong>کاهش پیدا نکند</strong>.</p>
+<hr>
+3) 📈 تحلیل اقتصادی و بازار
+
+<h2>✔️ ۳–۱. رشد نمایی = فرصت تاریخی</h2>
+
+<p>بخش‌هایی که بیشترین سود را می‌برند:</p>
+
+<ul>
+<li>زیرساخت و دیتاسنتر</li>
+
+<li>تولید چیپ (GPU/ASIC/TPU)</li>
+
+<li>انرژی و برق</li>
+
+<li>نرم‌افزارهای AI-native</li>
+
+<li>امنیت سایبری</li>
+
+<li>کشورهایی که انرژی ارزان دارند</li>
+</ul>
+
+<p>سرمایه‌گذاری‌های چندصد میلیارد دلاری در سال ۲۰۲۴ تا ۲۰۳۰ ادامه خواهد داشت.</p>
+<hr>
+<h2>✔️ ۳–۲. اما این رشد = ریسک مالی</h2>
+
+<p>در کنار رشد، هشدارها نیز وجود دارد:</p>
+
+<ul>
+<li>افزایش بدهی شرکت‌های AI (۷۰۰ میلیارد دلار فقط در ۲۰۲۵)</li>
+
+<li>اشباع GPU ممکن است منجر به افت قیمت شود</li>
+
+<li>شرکت‌هایی که ROI سریع ندارند ممکن است ورشکسته شوند</li>
+
+<li>خطر حباب مشابه Dot-Com</li>
+</ul>
+
+<p>به‌ویژه برای شرکت‌های کوچک و متوسط، مدیریت ریسک حیاتی است.</p>
+<hr>
+4) ⚡ تحلیل انرژی — مهم‌ترین نقطه بحران آینده
+
+<p>اگر ظرفیت محاسباتی هر ۷ ماه دو برابر شود:</p>
+
+<ul>
+<li>مصرف برق دیتاسنترها تا <strong>۵ سال آینده ×۳۲</strong> می‌شود</li>
+
+<li>دولت‌ها باید نیروگاه‌های جدید بسازند</li>
+
+<li>برق به “استراتژیک‌ترین” عنصر AI تبدیل می‌شود</li>
+
+<li>کشورهایی با انرژی ارزان (مثل ایران، عربستان، نروژ، کانادا)<br>تبدیل به مراکز استخراج محاسباتی می‌شوند</li>
+</ul>
+
+<p><strong>AI = انرژی + داده + محاسبات</strong></p>
+
+<p>این معادله آینده ۵ ساله جهان است.</p>
+<hr>
+5) 🔐 تحلیل ریسک‌ها و تهدیدات
+
+<h3>■ ۵–۱. امنیت داده</h3>
+
+<p>با افزایش مدل‌ها، خطر:</p>
+
+<ul>
+<li>نقض داده</li>
+
+<li>حملاتاتوماسیون‌یافته</li>
+
+<li>تولید بدافزار توسط AI<br>افزایش می‌یابد.</li>
+</ul>
+
+<h3>■ ۵–۲. کنترل‌پذیری مدل‌ها</h3>
+
+<p>مدل‌هایی که قدرتشان ۱۰ برابر، ۱۰۰ برابر و ۱۰۰۰ برابر می‌شود،<br>ریسک «رفتار پیش‌بینی‌نشده» را هم افزایش می‌دهند.</p>
+
+<h3>■ ۵–۳. دسترسی نامتوازن جهانی</h3>
+
+<p>کشورهایی که GPU و زیرساخت ندارند، عقب می‌افتند.<br>این شکاف دیجیتال → شکاف اقتصادی و سیاسی می‌شود.</p>
+<hr>
+6) 🌍 تحلیل اجتماعی
+
+<h3>واقعیتی مهم:</h3>
+
+<blockquote>
+<p>رشد سریع AI الزاماً بهره‌وری را افزایش نمی‌دهد.</p>
+</blockquote>
+
+<p>نظرسنجی‌ها (مثل خبر Cybernews) نشان دادند:</p>
+
+<ul>
+<li>۵۶٪ کارکنان گفته‌اند AI بارکاری را <em>زیاد</em> کرده</li>
+
+<li>فقط ۱۸٪ آموزش دیده‌اند</li>
+</ul>
+
+<p>اگر کشورها و شرکت‌ها فقط «فناوری» را بخرند<br>بدون آموزش، فرهنگ سازمانی و طراحی مجدد فرآیندها<br>نتیجه: <strong>پیچیدگی + سردرگمی + ناکارآمدی</strong> خواهد بود.</p>
+<hr>
+7) 🔮 چشم‌انداز ۵ سال آینده (۲۰۲۵–۲۰۳۰)
+
+<p>با ادامه دو برابر شدن هر ۷ ماه:</p>
+
+<h2>✔️ ۷–۱. مدل‌هایی ۱۰۰۰ برابر قوی‌تر از GPT-4 و GPT-5</h2>
+
+<p>این مدل‌ها خواهند توانست:</p>
+
+<ul>
+<li>برنامه‌ریزی</li>
+
+<li>تصمیم‌گیری</li>
+
+<li>اجرای خودکار عملیات</li>
+
+<li>تحلیل‌های پیچیده علمی، مهندسی، ژنتیک</li>
+</ul>
+
+<p>را انجام دهند.</p>
+<hr>
+<h2>✔️ ۷–۲. اقتصاد AI-native</h2>
+
+<p>شرکت‌هایی که از صفر بر اساس AI ساخته شده‌اند،<br>جایگزین کسب‌وکارهای سنتی می‌شوند.</p>
+<hr>
+<h2>✔️ ۷–۳. جنگ بر سر انرژی و دیتاسنتر</h2>
+
+<p>هر کشوری که انرژی ارزان + زمین + مجوز سریع بدهد<br>«هاب محاسبات جهانی» می‌شود.</p>
+<hr>
+<h2>✔️ ۷–۴. تغییر ساختار نیروی انسانی</h2>
+
+<p>۸۰٪ نقش‌های تحلیلی و اداری با AI ترکیبی انجام می‌شود.<br>ولی نیاز به متخصص:</p>
+
+<ul>
+<li>AI Ops</li>
+
+<li>Data governance</li>
+
+<li>امنیت</li>
+
+<li>طراحی سیستم</li>
+</ul>
+
+<p>افزایش می‌یابد.</p>
+<hr>
+🧭 جمع‌بندی نهایی تحلیل
+
+<p>خبر Metr یک پیام بسیار مهم دارد:</p>
+
+<blockquote>
+<p>ما در میانه‌ی یک «انفجار محاسباتی» هستیم؛<br>سرعت پیشرفت AI نه‌تنها کاهش نمی‌یابد، بلکه سریع‌تر هم می‌شود.</p>
+</blockquote>
+
+<p>پیامدها:</p>
+
+<h3>فرصت:</h3>
+
+<ul>
+<li>انفجار نوآوری</li>
+
+<li>بازارهای میلیارد دلاری</li>
+
+<li>پیشرفت علمی</li>
+
+<li>رشد اقتصاد دیجیتال</li>
+</ul>
+
+<h3>تهدید:</h3>
+
+<ul>
+<li>بحران انرژی</li>
+
+<li>ریسک مالی</li>
+
+<li>شکاف دیجیتال</li>
+
+<li>پیچیدگی سازمانی</li>
+
+<li>ریسک‌های امنیتی</li>
+</ul>
+
+<p><strong>کشورها و شرکت‌ها باید از امروز استراتژی ۵ ساله AI داشته باشند.</strong></p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"محاسبات کوانتومی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-29T21:21:35.000Z","children":"۹ آذر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","محاسبات-کوانتومی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"محاسبات کوانتومی"}],["$","span","توان-محاسباتی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"توان محاسباتی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"ظرفیت و توان محاسباتی مدل‌های هوش مصنوعی هر ۷ ماه دو برابر می‌شود"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این یعنی ما در وسط یک شتاب انفجاری در AI هستیم، از تولید محتوا و ابزارهای عمومی تا کاربردهای تخصصی و زیرساختی."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+28:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+29:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","llm",{"children":["$","bdi",null,{"children":["#","LLM"]}]}],["$","span","meta",{"children":["$","bdi",null,{"children":["#","Meta"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10286",{"href":"/fa/news/پیشبینی-افزایش-چشمگیر-مدلهای-frontier-ai-با","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-01T08:56:05.000Z","children":"۱۰ آبان ۱۴۰۴"}],["$","h3",null,{"children":"پیش‌بینی افزایش چشمگیر مدل‌های frontier AI با آستانه محاسبه بالا"}],["$","p",null,{"children":"این پیش‌بینی نشان می‌دهد که رقابت بر سر قدرت محاسباتی بالا (Compute) در AI به سطح مقررات خواهد رسید، یعنی برخی مدل‌ها ممکن است به دلیل مصرف شدید محاسباتی تحت کنترل مقررات قرار گیرند."}]]}],["$","$L3","legacy-10901",{"href":"/fa/news/اتحادیه-اروپا-ai-act-2025-را-با-kill-switch-برای-مدلهای-front","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-20T07:54:53.000Z","children":"۲۹ آبان ۱۴۰۴"}],["$","h3",null,{"children":"اتحادیه اروپا AI Act 2025 را با Kill Switch برای مدل‌های frontier اجرایی کرد"}],["$","p",null,{"children":"OpenAI و Google اعلام کردند مدل‌های frontier را در اروپا محدود یا مسدود می‌کنند، شکاف دیجیتال بزرگ‌تر می‌شود."}]]}],["$","$L3","legacy-11826",{"href":"/fa/news/متا-مدل-ai-جدیدی-برای-رقابت-با-chatgpt-و-gemini-برنامه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-11T08:11:49.000Z","children":"۲۰ آذر ۱۴۰۴"}],["$","h3",null,{"children":"متا مدل AI جدیدی برای رقابت با ChatGPT و Gemini برنامه‌ریزی می‌کند"}],["$","p",null,{"children":"مدل‌های باز AI را رقابتی‌تر می‌کند، ممکن است ۲۲٪ توسعه‌دهندگان را از OpenAI دور کند و رقابت با Google را داغ‌تر سازد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/آمازون-۵۰-میلیارد-دلار-برای-گسترش-ابرر","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"آمازون ۵۰ میلیارد دلار برای گسترش ابررایانه‌های AI سرمایه‌گذاری می‌کند"}]]}],["$","$L3",null,{"href":"/fa/news/استفاده-از-ai-برای-بهبود-پیشبینی-طوفان","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"استفاده از AI برای بهبود پیش‌بینی طوفان و بلایای طبیعی در فیلیپین"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ظرفیت و توان محاسباتی مدل‌های هوش مصنوعی هر ۷ ماه دو برابر می‌شود | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این یعنی ما در وسط یک شتاب انفجاری در AI هستیم، از تولید محتوا و ابزارهای عمومی تا کاربردهای تخصصی و زیرساختی."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D9%88-%D8%AA%D9%88%D8%A7%D9%86-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA%DB%8C-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D9%88-%D8%AA%D9%88%D8%A7%D9%86-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA%DB%8C-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D9%88-%D8%AA%D9%88%D8%A7%D9%86-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA%DB%8C-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D9%88-%D8%AA%D9%88%D8%A7%D9%86-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA%DB%8C-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86/"}],["$","meta","16",{"property":"og:title","content":"ظرفیت و توان محاسباتی مدل‌های هوش مصنوعی هر ۷ ماه دو برابر می‌شود"}],["$","meta","17",{"property":"og:description","content":"این یعنی ما در وسط یک شتاب انفجاری در AI هستیم، از تولید محتوا و ابزارهای عمومی تا کاربردهای تخصصی و زیرساختی."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D9%88-%D8%AA%D9%88%D8%A7%D9%86-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA%DB%8C-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"ظرفیت و توان محاسباتی مدل‌های هوش مصنوعی هر ۷ ماه دو برابر می‌شود"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-11-29T21:21:35.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}]}],"$L27"]}]
+f:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+15:true
+2a:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","27",{"property":"article:modified_time","content":"2025-11-29T21:22:51.000Z"}]
+1c:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1d:["$","meta","29",{"name":"twitter:title","content":"ظرفیت و توان محاسباتی مدل‌های هوش مصنوعی هر ۷ ماه دو برابر می‌شود"}]
+1e:["$","meta","30",{"name":"twitter:description","content":"این یعنی ما در وسط یک شتاب انفجاری در AI هستیم، از تولید محتوا و ابزارهای عمومی تا کاربردهای تخصصی و زیرساختی."}]
+1f:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+20:["$","meta","32",{"name":"twitter:image:alt","content":"ظرفیت و توان محاسباتی مدل‌های هوش مصنوعی هر ۷ ماه دو برابر می‌شود"}]
+21:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+22:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+23:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+24:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+25:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+26:["$","$L2a","38",{}]
+27:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

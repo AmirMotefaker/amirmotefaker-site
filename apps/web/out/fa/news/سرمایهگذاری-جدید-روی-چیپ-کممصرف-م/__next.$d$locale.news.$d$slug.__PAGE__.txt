@@ -1,0 +1,344 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T70a,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/سرمایهگذاری-جدید-روی-چیپ-کممصرف-م#article","headline":"سرمایه‌گذاری جدید روی «چیپ کم‌مصرف مدیریت برد» برای سرورهای AI","description":"هرچه سرورها فشرده‌تر و مؤثرتر شوند، هزینه نصب، برق و خنک‌سازی کاهش خواهد یافت، موضوعی مهم با توجه به بحران حافظه و انرژی که مراکز داده با آن مواجه‌اند.","inLanguage":"fa-IR","datePublished":"2025-12-03T08:52:25.000Z","dateModified":"2025-12-03T08:53:06.000Z","articleSection":"تراشه","keywords":"AI, Axiado, BMC (Baseboard Management Controller), TPM (Trusted Platform Module), پرایم سیستم, هوش مصنوعی","wordCount":1400,"timeRequired":"PT7M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/سرمایهگذاری-جدید-روی-چیپ-کممصرف-م"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/سرمایهگذاری-جدید-روی-چیپ-کممصرف-م#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تراشه","item":"https://amirmotefaker.ir/fa/news/سرمایهگذاری-جدید-روی-چیپ-کممصرف-م"}]}]}4:T3b90,<p>شرکت استارتاپی Axiado که در سیلیکون‌ولی فعالیت می‌کند، اعلام کرد ۱۰۰ میلیون دلار جذب سرمایه کرده است تا چیپی برای <a href="https://www.reuters.com/technology/axiado-raises-100-million-chip-save-space-power-ai-data-centers-2025-12-02/" target="_blank">مدیریت برد سرورهای AI</a> طراحی کند؛ چیپی که فضای کمتر، مصرف برق پایین‌تر و امنیت بیشتر داشته باشد.</p>
+
+<ul>
+<li>این چیپ «مدیریت برد» (board-management)‌، قرار است جایگزینی برای چند قطعه سخت‌افزاری سنتی شود که در همه سرورها وجود دارند. Axiado می‌گوید با این تغییر می‌توان فضای دیتاسنتر را بهتر به GPUها و زیرساخت اصلی AI اختصاص داد.</li>
+</ul>
+
+<p><strong>چرا مهم است؟</strong></p>
+
+<ul>
+<li>هرچه سرورها فشرده‌تر و مؤثرتر شوند، هزینه نصب، برق و خنک‌سازی کاهش خواهد یافت — موضوعی مهم با توجه به بحران حافظه و انرژی که مراکز داده با آن مواجه‌اند.</li>
+
+<li>استارتاپ‌ها و شرکت‌هایی که در طراحی سخت‌افزار سرور فعالند، ممکن است نقش مهمی در عبور از بحران فعلی ایفا کنند.</li>
+
+<li>این‌گونه نوآوری‌ها می‌تواند مسیر را برای «نسل جدید» دیتاسنترها با مصرف بهینه و طراحی بهینه باز کند.</li>
+</ul>
+
+<p><strong>چالش‌ها / ریسک‌ها:</strong></p>
+
+<ul>
+<li>موفقیت در بازار مستلزم اعتماد تولیدکنندگان و هماهنگی با سازندگان عمده سخت‌افزار است.</li>
+
+<li>اگر تقاضا برای سرورهای AI کاهش یابد، سرمایه برای این نوع چیپ‌ها ممکن است مخاطره‌آمیز شود.</li>
+
+<li>امنیت و پشتیبانی نرم‌افزاری باید تضمین شود تا این چیپ‌ها بتوانند در اکوسیستم سرورهای پیچیده قرار گیرند.</li>
+</ul>
+
+<p><strong>پیام برای فعالان بازار:</strong><br>اگر در حوزه دیتاسنتر یا خدمات زیرساختی فعالیت دارید — اینگونه شرکت‌های سخت‌افزاری و مدیریت برد را زیر نظر بگیرید. امکان صرفه‌جویی در هزینه و انرژی با این نوع نوآوری‌ها وجود دارد؛ اما باید ریسک اجرا و مقیاس‌پذیری را جدی بگیرید.</p>
+
+1) <strong>چیپ مدیریت برد چیست و چرا مهم شده؟</strong>
+
+<p>در تمام سرورها — نه فقط سرورهای AI — قطعاتی وجود دارند که وظیفه مدیریت بخش‌های حیاتی را برعهده دارند، مثل:</p>
+
+<ul>
+<li>کنترل روشن/خاموش سیستم</li>
+
+<li>نظارت بر دما</li>
+
+<li>مدیریت شبکه و امنیت پایه</li>
+
+<li>مدیریت تغذیه (power sequencing)</li>
+
+<li>کنترل دسترسی به برد</li>
+
+<li>بازیابی سرور در صورت خطا</li>
+</ul>
+
+<p>این بخش‌ها معمولاً با <strong>چند چیپ جداگانه</strong> انجام می‌شوند:</p>
+
+<ul>
+<li>BMC (Baseboard Management Controller)</li>
+
+<li>TPM (Trusted Platform Module)</li>
+
+<li>کنترلر امنیتی</li>
+
+<li>چیپ‌های تأمین توان</li>
+</ul>
+
+<p>Axiado در تلاش است <strong>همۀ این قطعات را در یک چیپ واحد</strong> ادغام کند:</p>
+
+<h3>✔ فضای کمتر</h3>
+
+<h3>✔ مصرف برق کمتر</h3>
+
+<h3>✔ امنیت بیشتر</h3>
+
+<h3>✔ هزینه ساخت کمتر</h3>
+
+<h3>✔ سازگاری با طراحی‌های نسل جدید دیتاسنتر</h3>
+
+<p>این یعنی «مغز مدیریت سرور» کوچک‌تر و هوشمندتر شود.</p>
+<hr>
+2) <strong>چرا این خبر بزرگ است؟ (اهمیت استراتژیک)</strong>
+
+<h2>🔥 موج جدید مراکز داده AI «حجم» و «تراکم» می‌خواهد</h2>
+
+<p>مراکز داده برای اجرای مدل‌های عظیم AI:</p>
+
+<ul>
+<li>به صدها هزار GPU نیاز دارند</li>
+
+<li>هر یونیت رک باید تعداد بیشتری GPU در خود جا بدهد</li>
+
+<li><strong>کوچک‌سازی قطعات جانبی</strong> یک ضرورت شده</li>
+</ul>
+
+<p>در نسل جدید دیتاسنترها:</p>
+
+<ul>
+<li>هر ۱ سانتی‌متر فضای آزاد = GPU بیشتر</li>
+
+<li>هر ۱ وات صرفه‌جویی = هزینه برق کمتر</li>
+
+<li>هر چیپ امنیتی بهتر = کاهش ریسک حملات</li>
+</ul>
+
+<p>Axiado دقیقاً روی همان بخش «غیرجنسی، حیاتی و همیشه نادیده گرفته‌شده» زوم کرده است.</p>
+<hr>
+3) <strong>تحلیل سخت‌افزاری — چه چیزی این محصول را خاص می‌کند؟</strong>
+
+<h3>🔹 1) ادغام چندین چیپ در یک SoC</h3>
+
+<p>این معماری باعث می‌شود:</p>
+
+<ul>
+<li>تولید ارزان‌تر شود</li>
+
+<li>مصرف برق کاهش یابد</li>
+
+<li>مدیریت امنیتی راحت‌تر باشد</li>
+
+<li>ارتباط داخلی برد سریع‌تر شود</li>
+</ul>
+
+<h3>🔹 2) امنیت سطح سرور (Silicon-backed Security)</h3>
+
+<p>Axiado روی ساخت:</p>
+
+<ul>
+<li>Root of Trust</li>
+
+<li>حفاظت در برابر firmware attacks</li>
+
+<li>محافظت از شبکه مدیریت (IPMI, Redfish)<br>کار می‌کند.</li>
+</ul>
+
+<p>در دنیایی که حملات سایبری روی دیتاسنترها در حال انفجار است، این اهمیت زیادی دارد.</p>
+
+<h3>🔹 3) کم‌مصرف بودن</h3>
+
+<p>مصرف برق دیتاسنترها در حال تبدیل شدن به بحران جهانی است.<br>هر ۱۰ یا ۲۰ وات صرفه‌جویی در یک سرور، در ابعاد دیتاسنترهای ۵۰ هزار نودی، تبدیل می‌شود به:</p>
+
+<p><strong>صرفه‌جویی چند ده مگاواتی!</strong></p>
+<hr>
+4) <strong>تحلیل صنعتی — این نوآوری در کدام مسیر کلان بازار قرار می‌گیرد؟</strong>
+
+<p>این خبر بخشی از یک روند بزرگ‌تر است:</p>
+
+<h2>🌐 <strong>روند جهانی: مینیمالیزه‌کردن سخت‌افزار و کاهش مصرف انرژی دیتاسنترها</strong></h2>
+
+<p>شرکت‌های بزرگ مانند:</p>
+
+<ul>
+<li>Nvidia</li>
+
+<li>Dell</li>
+
+<li>HP</li>
+
+<li>Supermicro</li>
+
+<li>Broadcom</li>
+
+<li>AMD</li>
+</ul>
+
+<p>در حال بازطراحی معماری‌های دیتاسنتر هستند تا:</p>
+
+<ul>
+<li>قطعات جانبی کوچک‌تر شوند</li>
+
+<li>مصرف برق کم شود</li>
+
+<li>امنیت مدیریت سرور افزایش یابد</li>
+
+<li>ظرفیت GPU در هر رک بالا برود</li>
+</ul>
+
+<p>Axiado پیروی‌کننده این ترند است — اما در بخش بسیار تخصصی و اثرگذار زنجیره.</p>
+<hr>
+5) <strong>ابعاد اقتصادی و استارتاپی</strong>
+
+<h3>🔥 جذب ۱۰۰ میلیون دلار، در سالی که سرمایه‌گذاری سخت‌افزار کم شده، خیلی مهم است.</h3>
+
+<p>سرمایه‌گذاران حاضر شده‌اند ریسک کنند چون:</p>
+
+<ul>
+<li>مشکل بسیار واقعی و فوری است</li>
+
+<li>بازار به‌شدت در حال رشد است</li>
+
+<li>جایگزینی برای این نوع نوآوری وجود ندارد</li>
+</ul>
+
+<p>پیش‌بینی بازار:</p>
+
+<ul>
+<li>BMC و چیپ‌های مدیریت برد یک بازار ۴–۷ میلیارد دلاری در سال ۲۰۲۶ خواهند شد</li>
+
+<li>با ظهور نسل جدید GPUها، ارزش بازار حتی بیشتر می‌شود</li>
+</ul>
+<hr>
+6) <strong>چالش‌ها و ریسک‌ها</strong>
+
+<h2>🔸 1) چالش اعتماد صنعت</h2>
+
+<p>BMC قلب امنیت سرورهاست.<br>سازندگان بزرگ مثل Dell، HPE، Lenovo به‌ران‌خود نیستند که از یک استارتاپ ناشناخته خرید کنند.</p>
+
+<h2>🔸 2) ریسک مقیاس‌پذیری</h2>
+
+<p>اگر Axiado نتواند با ظرفیت بالا تولید کند، شکست می‌خورد.</p>
+
+<h2>🔸 3) رقابت با غول‌ها</h2>
+
+<p>Nuvoton، ASPEED، Intel و حتی Nvidia ممکن است وارد این بازار شوند.</p>
+
+<h2>🔸 4) ریسک چرخه بازار AI</h2>
+
+<p>اگر تقاضا برای AI در سال‌های آینده کاهش یابد، ارزش این نوع چیپ‌ها ممکن است دچار نوسان شود.</p>
+<hr>
+7) <strong>تحلیل ژئوپلیتیکی</strong>
+
+<p>دیتاسنترها نه فقط صنعتی — بلکه موضوع امنیت ملی شده‌اند.</p>
+
+<h3>🌍 ایالات متحده</h3>
+
+<p>می‌خواهد کنترل لایه‌های امنیتی سرورها را در داخل خود نگه دارد.<br>هر چیپ امنیتی حساس مثل این، برای دولت آمریکا مهم است.</p>
+
+<h3>🇨🇳 چین</h3>
+
+<p>به دلیل تحریم‌ها BMC‌های جدید را نمی‌تواند وارد کند و تلاش دارد نسخه‌های داخلی بسازد.</p>
+
+<h3>🇪🇺 اروپا</h3>
+
+<p>سعی می‌کند زنجیره امن‌تری برای دیتاسنترهای دولتی ایجاد کند.</p>
+
+<p>Axiado اگر تأییدیه امنیتی بگیرد، احتمالاً وارد قراردادهای دولتی می‌شود.</p>
+<hr>
+8) <strong>پیامدهای بلندمدت (۲–۵ سال)</strong>
+
+<h3>✔ سرورهای AI کوچک‌تر و کم‌مصرف‌تر می‌شوند</h3>
+
+<h3>✔ طراحی دیتاسنترها به معماری «GPU-first» تغییر می‌کند</h3>
+
+<h3>✔ قطعات مدیریت سرور مبتنی‌بر هوش مصنوعی خواهند شد</h3>
+
+<h3>✔ نقش استارتاپ‌های سخت‌افزاری دوباره احیا می‌شود (پس از دهه رکود)</h3>
+<hr>
+9) <strong>جمع‌بندی نهایی (Insight)</strong>
+
+<p>این خبر نشان می‌دهد <strong>گلوگاه آینده AI فقط GPU نیست</strong>، بلکه:</p>
+
+<ul>
+<li>مدیریت برق</li>
+
+<li>امنیت</li>
+
+<li>فضای سرور</li>
+
+<li>مصرف انرژی</li>
+
+<li>و هماهنگی بین قطعات</li>
+</ul>
+
+<p>مهم‌تر از هر زمان دیگری شده‌اند.</p>
+
+<p>Axiado روی دقیقاً همان بخش کلیدی سرمایه‌گذاری کرده: «کنترل و مدیریت سرور».</p>
+
+<p>این یک سیگنال برای شرکت‌های سخت‌افزار است که:</p>
+
+<ul>
+<li>کوچک‌سازی</li>
+
+<li>کم‌مصرف‌سازی</li>
+
+<li>و امنیت لایه مادربرد</li>
+</ul>
+
+<p>بازارهای بعدی رشد هوش مصنوعی خواهند بود.</p>
+<hr>
+🔧 پیام عملی برای شرکت‌ها و فعالان بازار
+
+<p>اگر در حوزه زیرساخت، دیتاسنتر، سرور یا خدمات ابری فعالیت می‌کنید:</p>
+
+<h3>✔ این دسته استارتاپ‌ها (مدیریت برد، امنیت سیلیکون، کنترلرهای توان) را جدی بگیرید</h3>
+
+<h3>✔ به دنبال بردها و سرورهای نسل جدید باشید که انرژی کمتری مصرف می‌کنند</h3>
+
+<h3>✔ در طراحی دیتاسنتر خود به سمت «GPU-first Architecture» حرکت کنید</h3>
+
+<h3>✔ ریسک تأمین و پشتیبانی طولانی‌مدت را ارزیابی کنید</h3>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</a></p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تراشه"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-12-03T08:52:25.000Z","children":"۱۲ آذر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۷"," ","دقیقه مطالعه"]}],[["$","span","تراشه",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تراشه"}],["$","span","استارتاپ",{"className":"NewsExperience-module__WTt2zq__catChip","children":"استارتاپ"}],["$","span","سخت-افزار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سخت افزار"}]]]}],["$","h1",null,{"children":"سرمایه‌گذاری جدید روی «چیپ کم‌مصرف مدیریت برد» برای سرورهای AI"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"هرچه سرورها فشرده‌تر و مؤثرتر شوند، هزینه نصب، برق و خنک‌سازی کاهش خواهد یافت، موضوعی مهم با توجه به بحران حافظه و انرژی که مراکز داده با آن مواجه‌اند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+29:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2a:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","axiado",{"children":["$","bdi",null,{"children":["#","Axiado"]}]}],["$","span","bmc-baseboard-management-controller",{"children":["$","bdi",null,{"children":["#","BMC (Baseboard Management Controller)"]}]}],["$","span","tpm-trusted-platform-module",{"children":["$","bdi",null,{"children":["#","TPM (Trusted Platform Module)"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L3","idehjo",{"href":"/fa/products/idehjo","children":["ایده‌جو"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12027",{"href":"/fa/news/استارتآپ-graphcore-چیپ-ipu-3-0-را-برای-ai-محلی-رونمای","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-17T11:29:04.000Z","children":"۲۶ آذر ۱۴۰۴"}],["$","h3",null,{"children":"استارت‌آپ Graphcore چیپ IPU 3.0 را برای AI محلی رونمایی کرد، مصرف انرژی ۴۰٪ کمتر"}],["$","p",null,{"children":"AI محلی را پایدارتر می‌کند، ممکن است ۲۲٪ شرکت‌ها را از Nvidia دور کند و رقابت با Intel را شدیدتر سازد."}]]}],["$","$L3","legacy-12790",{"href":"/fa/news/qualcomm-snapdragon-xr2-gen-3-برای-هدستهای-ar-vr-معرفی-شد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-10T08:14:07.000Z","children":"۲۰ دی ۱۴۰۴"}],["$","h3",null,{"children":"Qualcomm Snapdragon XR2+ Gen 3 برای هدست‌های AR/VR معرفی شد"}],["$","p",null,{"children":"AR/VR را فراگیرتر می‌کند، ممکن است ۲۵٪ بازار هدست افزایش یابد."}]]}],["$","$L3","legacy-12784",{"href":"/fa/news/لنوو-ai-cloud-gigafactory-با-انویدیا-اعلام-کرد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-10T08:09:29.000Z","children":"۲۰ دی ۱۴۰۴"}],["$","h3",null,{"children":"لنوو AI Cloud Gigafactory با انویدیا اعلام کرد"}],["$","p",null,{"children":"cloud AI را دموکراتیک می‌کند، ممکن است ۳۰٪ دسترسی enterprise افزایش یابد."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/ai-میتواند-شکاف-بین-کشورهای-ثروتمند-و-ف","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"AI می‌تواند شکاف بین کشورهای ثروتمند و فقیر را عمیق‌تر کند"}]]}],["$","$L3",null,{"href":"/fa/news/کمبود-جهانی-حافظه-memory-به-بحران-زنجیره-تأ","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"کمبود جهانی حافظه (Memory) به بحران زنجیره تأمین تبدیل شده است"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"سرمایه‌گذاری جدید روی «چیپ کم‌مصرف مدیریت برد» برای سرورهای AI | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"هرچه سرورها فشرده‌تر و مؤثرتر شوند، هزینه نصب، برق و خنک‌سازی کاهش خواهد یافت، موضوعی مهم با توجه به بحران حافظه و انرژی که مراکز داده با آن مواجه‌اند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B1%D9%88%DB%8C-%DA%86%DB%8C%D9%BE-%DA%A9%D9%85%D9%85%D8%B5%D8%B1%D9%81-%D9%85/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B1%D9%88%DB%8C-%DA%86%DB%8C%D9%BE-%DA%A9%D9%85%D9%85%D8%B5%D8%B1%D9%81-%D9%85/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B1%D9%88%DB%8C-%DA%86%DB%8C%D9%BE-%DA%A9%D9%85%D9%85%D8%B5%D8%B1%D9%81-%D9%85/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B1%D9%88%DB%8C-%DA%86%DB%8C%D9%BE-%DA%A9%D9%85%D9%85%D8%B5%D8%B1%D9%81-%D9%85/"}],["$","meta","16",{"property":"og:title","content":"سرمایه‌گذاری جدید روی «چیپ کم‌مصرف مدیریت برد» برای سرورهای AI"}],["$","meta","17",{"property":"og:description","content":"هرچه سرورها فشرده‌تر و مؤثرتر شوند، هزینه نصب، برق و خنک‌سازی کاهش خواهد یافت، موضوعی مهم با توجه به بحران حافظه و انرژی که مراکز داده با آن مواجه‌اند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B1%D9%88%DB%8C-%DA%86%DB%8C%D9%BE-%DA%A9%D9%85%D9%85%D8%B5%D8%B1%D9%81-%D9%85/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"سرمایه‌گذاری جدید روی «چیپ کم‌مصرف مدیریت برد» برای سرورهای AI"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-12-03T08:52:25.000Z"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}]}],"$L28"]}]
+10:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+16:true
+2b:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","27",{"property":"article:modified_time","content":"2025-12-03T08:53:06.000Z"}]
+1d:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1e:["$","meta","29",{"name":"twitter:title","content":"سرمایه‌گذاری جدید روی «چیپ کم‌مصرف مدیریت برد» برای سرورهای AI"}]
+1f:["$","meta","30",{"name":"twitter:description","content":"هرچه سرورها فشرده‌تر و مؤثرتر شوند، هزینه نصب، برق و خنک‌سازی کاهش خواهد یافت، موضوعی مهم با توجه به بحران حافظه و انرژی که مراکز داده با آن مواجه‌اند."}]
+20:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+21:["$","meta","32",{"name":"twitter:image:alt","content":"سرمایه‌گذاری جدید روی «چیپ کم‌مصرف مدیریت برد» برای سرورهای AI"}]
+22:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+23:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+24:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+25:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+26:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+27:["$","$L2b","38",{}]
+28:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

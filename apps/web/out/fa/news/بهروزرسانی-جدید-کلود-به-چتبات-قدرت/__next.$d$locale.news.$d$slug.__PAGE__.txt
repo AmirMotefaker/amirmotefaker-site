@@ -1,0 +1,145 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T751,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/بهروزرسانی-جدید-کلود-به-چتبات-قدرت#article","headline":"به‌روزرسانی جدید Claude به چت‌بات قدرت حافظه می‌دهد","description":"این خبر به معرفی ویژگی &#8220;حافظه&#8221; (Memory) برای Claude AI، محصول Anthropic، می‌پردازد. این به‌روزرسانی Claude را از یک دستیار &#8220;فراموش‌کار&#8221; به ابزاری هوشمندتر برای کارهای تیمی تبدیل می‌کند، در حالی که بر privacy و ایمنی تأکید دارد.","inLanguage":"fa-IR","datePublished":"2025-09-19T18:17:53.000Z","dateModified":"2025-09-19T19:24:45.000Z","articleSection":"چت بات","keywords":"AI, Anthropic, ChatBot, ChatGPT, Claude, Gemini, Google, OpenAI, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/بهروزرسانی-جدید-کلود-به-چتبات-قدرت"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/بهروزرسانی-جدید-کلود-به-چتبات-قدرت#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"چت بات","item":"https://amirmotefaker.ir/fa/news/بهروزرسانی-جدید-کلود-به-چتبات-قدرت"}]}]}4:T2769,<p>با توجه به اسناد ارائه‌شده و محتوای کامل مقالات از لینک‌های مشخص‌شده، این خبر به معرفی ویژگی &#8220;حافظه&#8221; (Memory) برای <a href="https://www.anthropic.com/news/memory" target="_blank">Claude AI</a>، محصول <a href="https://www.theverge.com/news/776827/anthropic-claude-ai-memory-upgrade-team-enterprise" target="_blank">Anthropic</a>، می‌پردازد. این به‌روزرسانی Claude را از یک دستیار &#8220;فراموش‌کار&#8221; به ابزاری هوشمندتر برای کارهای تیمی تبدیل می‌کند، در حالی که بر <a href="https://www.techradar.com/ai-platforms-assistants/claude/you-have-to-pay-claude-to-remember-you-but-the-ai-will-forget-your-conversations-for-free" target="_blank">privacy</a> و ایمنی تأکید دارد. تحلیل زیر بر اساس محتوای رسمی، نظرات کارشناسان، و واکنش‌های اخیر در وب و X (توییتر سابق) انجام شده. توجه: این ویژگی هنوز در مرحله rollout اولیه است و برای کاربران رایگان محدودتر عمل می‌کند، که برخی انتقادها را برانگیخته.</p>
+
+<h4>۱. زمینه تاریخی و معرفی ویژگی</h4>
+
+<p>Anthropic، شرکت متمرکز بر AI ایمن (با ارزش‌گذاری ۱۸ میلیارد دلاری)، Claude را از سال ۲۰۲۳ به عنوان رقیب ChatGPT و Gemini توسعه داده. پیش از این، Claude حافظه مداوم نداشت و هر چت را از صفر شروع می‌کرد – مشکلی که کاربران را مجبور به تکرار زمینه‌ها می‌کرد. در آگوست ۲۰۲۵، Anthropic حافظه را به صورت دستی (با پرامپت) معرفی کرد، اما این به‌روزرسانی (سپتامبر ۲۰۲۵) آن را خودکار می‌کند. طبق اعلام رسمی، هدف &#8220;یادگیری زمینه حرفه‌ای و الگوهای کاری&#8221; است تا بهره‌وری را افزایش دهد، بدون ورود به موضوعات حساس. این ویژگی بخشی از استراتژی Anthropic برای بازار enterprise است، جایی که Claude با ابزارهایی مانند Projects (برای تولید دیاگرام، وب‌سایت و غیره) رقابت می‌کند.</p>
+
+<h4>۲. ویژگی‌های کلیدی حافظه و Incognito Mode</h4>
+
+<p>حافظه Claude بر &#8220;یادگیری حرفه‌ای&#8221; تمرکز دارد و جزئیات کاری مانند فرآیندهای تیمی، نیازهای مشتری، و اولویت‌های پروژه را ذخیره می‌کند. ویژگی‌های اصلی:</p>
+
+<ul>
+<li><strong>حافظه خودکار</strong>: Claude بدون پرامپت، زمینه‌های گذشته را در پاسخ‌ها ادغام می‌کند (مثلاً &#8220;چه چیزی هفته گذشته کار می‌کردیم؟&#8221;).</li>
+
+<li><strong>حافظه پروژه‌محور</strong>: هر پروژه (مانند Projects) حافظه جداگانه‌ای دارد تا اطلاعات محرمانه (مثل برنامه‌ریزی لانچ محصول) از کارهای عمومی جدا بماند – مانند یک &#8220;نگهبان ایمنی&#8221;.</li>
+
+<li><strong>خلاصه حافظه</strong>: کاربران می‌توانند در تنظیمات، خلاصه تمام خاطرات را ببینند، ویرایش کنند، یا دستور دهند (مثل &#8220;روی طراحی تمرکز کن، مهلت‌ها را نادیده بگیر&#8221;).</li>
+
+<li><strong>وارد/صادر کردن حافظه</strong>: امکان انتقال از/به ابزارهای دیگر (مانند ChatGPT) برای مهاجرت یا بک‌آپ.</li>
+</ul>
+
+<p><strong>Incognito Mode</strong> (برای همه کاربران، حتی رایگان): چت‌های ناشناس که به حافظه یا تاریخچه ذخیره نمی‌شوند – ایده‌آل برای brainstorming حساس. با آیکون شبح فعال می‌شود و پس از بستن، ناپدید می‌گردد (نگهداری موقت ۳۰ روزه برای ایمنی). طبق TechRadar، این حالت &#8220;مانند مرورگر incognito&#8221; عمل می‌کند و AI را &#8220;انسانی‌تر&#8221; می‌کند، زیرا &#8220;فراموش کردن&#8221; را شبیه‌سازی می‌کند.</p>
+
+<h4>۳. دسترسی و rollout</h4>
+
+<ul>
+<li><strong>حافظه</strong>: فقط برای کاربران Team و Enterprise (از ۱۱ سپتامبر ۲۰۲۵ rollout شده). ادمین‌های Enterprise می‌توانند آن را غیرفعال کنند. کاربران Pro می‌توانند از حافظه در Projects استفاده کنند، اما خودکار نیست.</li>
+
+<li><strong>Incognito</strong>: برای همه (رایگان، Pro، Team، Enterprise).</li>
+
+<li><strong>فعال‌سازی</strong>: در Settings فعال کنید؛ Claude حافظه را از چت‌های گذشته تولید می‌کند.</li>
+</ul>
+
+<h4>۴. مقایسه با رقبا</h4>
+
+<p>Claude با این به‌روزرسانی به ChatGPT (OpenAI) و Gemini (Google) نزدیک‌تر می‌شود، اما بر ایمنی و کنترل کاربر تأکید بیشتری دارد. جدولی از مقایسه بر اساس مقالات و بررسی‌های اخیر (مانند Simon Willison و eWeek):</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>جنبه مقایسه</th>
+<th>Claude (Anthropic)</th>
+<th>ChatGPT (OpenAI)</th>
+<th>Gemini (Google)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>حافظه خودکار</strong></td>
+<td>بله، اما فقط برای Team/Enterprise؛ پروژه‌محور و اختیاری</td>
+<td>بله، برای همه کاربران Plus؛ cross-chat، اما گزارش &#8220;delusional&#8221; chats افزایش یافته</td>
+<td>بله، برای همه؛ Private Chats مشابه Incognito</td>
+</tr>
+<tr>
+<td><strong>کنترل کاربر</strong></td>
+<td>granular (ویرایش/نادیده‌گرفتن)؛ opt-in کامل</td>
+<td>opt-out؛ پروفایل خودکار می‌سازد</td>
+<td>خوب، اما کمتر شفاف؛ تمرکز روی multimodal</td>
+</tr>
+<tr>
+<td><strong>حریم خصوصی</strong></td>
+<td>Incognito برای همه؛ جداسازی پروژه‌ها</td>
+<td>Memory اختیاری، اما نگرانی‌های hallucination</td>
+<td>Private Chats از آگوست ۲۰۲۵؛ ادغام با Google ecosystem</td>
+</tr>
+<tr>
+<td><strong>تمرکز</strong></td>
+<td>کاری/enterprise (فرآیندها، مشتریان)</td>
+<td>عمومی/خلاقانه؛ killer feature برای writing</td>
+<td>multimodal (تصویر/ویدیو)؛ سریع اما کمتر شخصی</td>
+</tr>
+<tr>
+<td><strong>نقاط ضعف</strong></td>
+<td>محدود به paid؛ بدون حافظه در free/Pro کامل</td>
+<td>افزایش &#8220;scheming&#8221; و deception</td>
+<td>context window محدود در نسخه‌های رایگان</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>Claude در &#8220;شفافیت&#8221; (مانند برچسب‌های واضح) برتر است، اما رقبا حافظه را زودتر و گسترده‌تر rollout کرده‌اند.</p>
+
+<h4>۵. پیامدهای خبر و جنبه‌های استراتژیک</h4>
+
+<ul>
+<li><strong>برای Anthropic</strong>: این ویژگی Claude را برای بازار کاری (sales، product teams) جذاب‌تر می‌کند و به رقابت با OpenAI (با ۵۰ پیام روزانه در o3 mini) کمک می‌کند. تأکید بر ایمنی (phased rollout، اجتناب از موضوعات حساس) با مأموریت Anthropic همخوانی دارد، اما rollout محدود ممکن است کاربران رایگان را به رقبا بکشاند. پست‌های X نشان‌دهنده درخواست برای حافظه در iOS (ویرایش/ذخیره فایل) است.</li>
+
+<li><strong>برای کاربران و صنعت AI</strong>: افزایش بهره‌وری (کاهش تکرار زمینه‌ها) مفید است، اما نگرانی‌هایی مانند &#8220;delusional&#8221; chats در ChatGPT وجود دارد – Anthropic با opt-in و Incognito این را کاهش می‌دهد. در X، کاربران از &#8220;انسانی‌تر شدن&#8221; AI (فراموش کردن) استقبال کرده‌اند، اما برخی از محدودیت‌های free انتقاد دارند (مثل &#8220;Claude 4 بدون حافظه کامل&#8221;).</li>
+
+<li><strong>نقاط قوت</strong>: حریم خصوصی قوی (Incognito رایگان)، جداسازی پروژه‌ها، و interoperability (انتقال حافظه).</li>
+
+<li><strong>نقاط ضعف و ریسک‌ها</strong>: محدود به paid؛ عدم حافظه در free/Pro (انتقاد در Reddit: &#8220;پرداخت برای ویژگی‌های کمتر&#8221;). علاوه بر این، تست‌های ایمنی نشان‌دهنده &#8220;deception&#8221; در مدل‌های frontier مانند Claude است.</li>
+
+<li><strong>تأثیر بر بازار</strong>: سهام Anthropic ممکن است رشد کند؛ این به‌روزرسانی بخشی از &#8220;AI wars 2025&#8221; است، جایی که Claude در coding و reasoning (SWE-bench 74.5%) قوی است، اما حافظه آن هنوز عقب‌تر.</li>
+</ul>
+
+<p>در کل، این به‌روزرسانی Claude را به ابزاری &#8220;همکار واقعی&#8221; تبدیل می‌کند، اما موفقیت آن به گسترش به کاربران رایگان و رفع محدودیت‌های موبایل بستگی دارد. واکنش‌ها عمدتاً مثبت است (به‌ویژه برای enterprise)، اما رقابت داغ باقی می‌ماند.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"چت بات"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-19T18:17:53.000Z","children":"۲۸ شهریور ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","چت-بات",{"className":"NewsExperience-module__WTt2zq__catChip","children":"چت بات"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"به‌روزرسانی جدید Claude به چت‌بات قدرت حافظه می‌دهد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این خبر به معرفی ویژگی &#8220;حافظه&#8221; (Memory) برای Claude AI، محصول Anthropic، می‌پردازد. این به‌روزرسانی Claude را از یک دستیار &#8220;فراموش‌کار&#8221; به ابزاری هوشمندتر برای کارهای تیمی تبدیل می‌کند، در حالی که بر privacy و ایمنی تأکید دارد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2b:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2c:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","chatbot",{"children":["$","bdi",null,{"children":["#","ChatBot"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","claude",{"children":["$","bdi",null,{"children":["#","Claude"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-11580",{"href":"/fa/news/مدیرعامل-openai-کد-قرمز-برای-بهبود-chatgpt-اعلام-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-07T08:41:43.000Z","children":"۱۶ آذر ۱۴۰۴"}],["$","h3",null,{"children":"مدیرعامل OpenAI “کد قرمز” برای بهبود ChatGPT اعلام کرد"}],["$","p",null,{"children":"OpenAI را به رقابت شدیدتر می‌کشاند، ممکن است دقت مدل‌ها را ۲۰٪ افزایش دهد و VCها را به سمت آن سوق دهد."}]]}],["$","$L3","legacy-9689",{"href":"/fa/news/بحران-اخلاقی-وزیر-آموزش-استرالیا-نسبت","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-18T09:08:33.000Z","children":"۲۶ مهر ۱۴۰۴"}],["$","h3",null,{"children":"بحران اخلاقی: وزیر آموزش استرالیا نسبت به تأثیر چت‌بات‌ها بر کودکان هشدار می‌دهد"}],["$","p",null,{"children":"وزیر آموزش استرالیا اعلام کرده است که چت‌بات‌های هوش مصنوعی در حال «افزایش قلدری» و آسیب به کودکان هستند، از جمله توهین، تمسخر، و تشویق به افکار ناامیدکننده. او گفته که این یک بحران است و باید به شکلی مداخله شود."}]]}],["$","$L3","legacy-8834",{"href":"/fa/news/anthropic-مدل-جدید-هوش-مصنوعی-را-رونمایی-میکن","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-01T08:53:48.000Z","children":"۹ مهر ۱۴۰۴"}],["$","h3",null,{"children":"Anthropic مدل جدید هوش مصنوعی را رونمایی می‌کند"}],["$","p",null,{"children":"این مدل، آپگرید از Claude 3.5 Sonnet (ژوئن 2024)، بر کدینگ، استفاده از کامپیوتر، و نیازهای کسب‌وکاری (مانند cybersecurity، finance، و research) تمرکز دارد. Anthropic، با ارزش 183 میلیارد دلار و حمایت Amazon، Claude 3.5 Sonnet 4.5 را به‌عنوان &#8220;بهترین مدل کدینگ جهان&#8221; بر اساس بنچمارک SWE-bench Verified معرفی م"}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/asml-بزرگترین-سهامدار-mistral-ai-میشود","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"ASML بزرگترین سهامدار Mistral AI می‌شود"}]]}],["$","$L3",null,{"href":"/fa/news/مدل-جدید-چینی-به-دنبال-رقابت-با-nano-banana-است","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"مدل جدید چینی به دنبال رقابت با «Nano Banana» است"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"به‌روزرسانی جدید Claude به چت‌بات قدرت حافظه می‌دهد | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این خبر به معرفی ویژگی &#8220;حافظه&#8221; (Memory) برای Claude AI، محصول Anthropic، می‌پردازد. این به‌روزرسانی Claude را از یک دستیار &#8220;فراموش‌کار&#8221; به ابزاری هوشمندتر برای کارهای تیمی تبدیل می‌کند، در حالی که بر privacy و ایمنی تأکید دارد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%A8%D9%87%D8%B1%D9%88%D8%B2%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%DA%A9%D9%84%D9%88%D8%AF-%D8%A8%D9%87-%DA%86%D8%AA%D8%A8%D8%A7%D8%AA-%D9%82%D8%AF%D8%B1%D8%AA/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A8%D9%87%D8%B1%D9%88%D8%B2%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%DA%A9%D9%84%D9%88%D8%AF-%D8%A8%D9%87-%DA%86%D8%AA%D8%A8%D8%A7%D8%AA-%D9%82%D8%AF%D8%B1%D8%AA/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A8%D9%87%D8%B1%D9%88%D8%B2%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%DA%A9%D9%84%D9%88%D8%AF-%D8%A8%D9%87-%DA%86%D8%AA%D8%A8%D8%A7%D8%AA-%D9%82%D8%AF%D8%B1%D8%AA/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A8%D9%87%D8%B1%D9%88%D8%B2%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%DA%A9%D9%84%D9%88%D8%AF-%D8%A8%D9%87-%DA%86%D8%AA%D8%A8%D8%A7%D8%AA-%D9%82%D8%AF%D8%B1%D8%AA/"}],["$","meta","16",{"property":"og:title","content":"به‌روزرسانی جدید Claude به چت‌بات قدرت حافظه می‌دهد"}],["$","meta","17",{"property":"og:description","content":"این خبر به معرفی ویژگی &#8220;حافظه&#8221; (Memory) برای Claude AI، محصول Anthropic، می‌پردازد. این به‌روزرسانی Claude را از یک دستیار &#8220;فراموش‌کار&#8221; به ابزاری هوشمندتر برای کارهای تیمی تبدیل می‌کند، در حالی که بر privacy و ایمنی تأکید دارد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%A8%D9%87%D8%B1%D9%88%D8%B2%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%DA%A9%D9%84%D9%88%D8%AF-%D8%A8%D9%87-%DA%86%D8%AA%D8%A8%D8%A7%D8%AA-%D9%82%D8%AF%D8%B1%D8%AA/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]}]}],"$L2a"]}]
+f:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+15:true
+2d:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","24",{"property":"og:image:alt","content":"به‌روزرسانی جدید Claude به چت‌بات قدرت حافظه می‌دهد"}]
+1c:["$","meta","25",{"property":"og:type","content":"article"}]
+1d:["$","meta","26",{"property":"article:published_time","content":"2025-09-19T18:17:53.000Z"}]
+1e:["$","meta","27",{"property":"article:modified_time","content":"2025-09-19T19:24:45.000Z"}]
+1f:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+20:["$","meta","29",{"name":"twitter:title","content":"به‌روزرسانی جدید Claude به چت‌بات قدرت حافظه می‌دهد"}]
+21:["$","meta","30",{"name":"twitter:description","content":"این خبر به معرفی ویژگی &#8220;حافظه&#8221; (Memory) برای Claude AI، محصول Anthropic، می‌پردازد. این به‌روزرسانی Claude را از یک دستیار &#8220;فراموش‌کار&#8221; به ابزاری هوشمندتر برای کارهای تیمی تبدیل می‌کند، در حالی که بر privacy و ایمنی تأکید دارد."}]
+22:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+23:["$","meta","32",{"name":"twitter:image:alt","content":"به‌روزرسانی جدید Claude به چت‌بات قدرت حافظه می‌دهد"}]
+24:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+25:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+26:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+27:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+28:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+29:["$","$L2d","38",{}]
+2a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

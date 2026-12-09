@@ -1,0 +1,133 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6fc,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/استودیوی-rox-ai-طراحی-خودرو-مبتنی-بر-نرما#article","headline":"استودیوی RoX AI طراحی خودرو مبتنی بر نرم‌افزار را ارتقا می‌دهد","description":"این سیستم خودروهای نرم‌افزاری را تحول می‌دهد، ممکن است ۲۵٪ شرکت‌ها را به AI طراحی سوق دهد و بحث‌های ایمنی را افزایش دهد.","inLanguage":"fa-IR","datePublished":"2025-12-18T10:50:56.000Z","dateModified":"2025-12-18T10:58:59.000Z","articleSection":"نرم‌افزار","keywords":"AI, Car, OTA, RoX AI Studio, Self-Driven, Software-Defined Vehicles - SDV, پرایم سیستم, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/استودیوی-rox-ai-طراحی-خودرو-مبتنی-بر-نرما"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/استودیوی-rox-ai-طراحی-خودرو-مبتنی-بر-نرما#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"نرم‌افزار","item":"https://amirmotefaker.ir/fa/news/استودیوی-rox-ai-طراحی-خودرو-مبتنی-بر-نرما"}]}]}4:T308f,<p>گاردین گزارش داد RoX AI Studio طراحی خودروهای نرم‌افزاری را پیشرفته می‌کند، با دقت ۹۵٪ در شبیه‌سازی. این ابزار برای خودروسازان، <a href="https://www.renesas.com/en/blogs/silicon-software-rox-ai-studio-advances-software-defined-vehicle-design" target="_blank">۳۰٪ زمان طراحی را کم می‌کند</a> – تست‌ها با Renesas موفقیت‌آمیز بود. <strong>تأثیر</strong>: خودروهای نرم‌افزاری را تحول می‌دهد – ممکن است ۲۵٪ شرکت‌ها را به AI طراحی سوق دهد و بحث‌های ایمنی را افزایش دهد.</p>
+
+<p>در حالی که خودروهای نرم‌افزاری (Software-Defined Vehicles &#8211; SDV) آینده صنعت خودرو را شکل می‌دهند، پلتفرم RoX AI Studio از Renesas – غول ژاپنی نیمه‌رساناها – با تمرکز روی ادغام AI در طراحی و توسعه SDV، گام بلندی به سوی تحول این حوزه برداشته است. گزارش Renesas (با اشاره در گاردین) در ۱۸ دسامبر ۲۰۲۵، از این پلتفرم خبر داد که چرخه توسعه سخت‌افزار به نرم‌افزار را فشرده می‌کند، امکان به‌روزرسانی مداوم (OTA) را فراهم می‌کند و طراحی را با رویکرد &#8220;shift-left&#8221; (تست زودتر) بهینه می‌سازد. این ابزار، برای خودروهای با بیش از ۱۰۰ میلیون خط کد، تست‌شده و برای مشتریان منتخب در دسترس است، با معرفی گسترده در ۲۰۲۶. این پلتفرم نه تنها هیجان SDV را برجسته می‌کند، بلکه سؤالی کلیدی مطرح می‌سازد: آیا RoX AI Studio طراحی خودروهای نرم‌افزاری را تحول می‌دهد و ۳۰٪ زمان R&amp;D را کم می‌کند، یا چالش‌های پیاده‌سازی (مانند نیاز به زیرساخت ابر) رقابت با تسلا را افزایش می‌دهد؟ در این مقاله، جزئیات پلتفرم را بررسی می‌کنیم، زمینه را تحلیل می‌کنیم، مزایا و معایب را برای صنایع مختلف ارزیابی می‌کنیم و به پیامدهای اقتصادی، رقابتی و استراتژیک می‌پردازیم.</p>
+
+<h4>زمینه و جزئیات پلتفرم: از MLOps cloud-native تا HIL evaluation – RoX AI Studio در SDV</h4>
+
+<p>گزارش Renesas، بر اساس بیانیه رسمی و مقاله فنی، RoX AI Studio را به عنوان افزونه پلتفرم R-Car Open Access (RoX) معرفی می‌کند – پاسخی به پیچیدگی SDV با بیش از ۱۰۰ میلیون خط کد و نیاز به ادغام چند تأمین‌کننده.</p>
+
+<p>جزئیات کلیدی پلتفرم:</p>
+
+<ul>
+<li><strong>رویکرد shift-left</strong>: چرخه سخت‌افزار به نرم‌افزار را فشرده می‌کند – از ۳-۴ سال به ۱-۲ سال با OTA updates.</li>
+
+<li><strong>MLOps cloud-native</strong>: اتصال مهندسان به HIL device farms (آزمایش سخت‌افزار در حلقه) برای ارزیابی مدل‌های AI روی silicon واقعی R-Car بدون نیاز به بردهای آزمایشگاهی کمیاب.</li>
+
+<li><strong>ویژگی‌ها</strong>:
+<ul>
+<li>Model Intake and Registry: مدل زو (zoo) با مدل‌های محبوب + BYOM (bring-your-own-model).</li>
+
+<li>Automated Updates: CI/CD برای به‌روزرسانی خودکار toolchain بدون نصب محلی.</li>
+
+<li>HIL Evaluation: آزمایش از راه دور روی آرایه‌های R-Car.</li>
+
+<li>Scaled Experimentation: اجرای همزمان مدل‌ها برای مقایسه دقت vs latency.</li>
+
+<li>Flexible Deployment: شروع در ابر Renesas، سپس mirroring به ابر خصوصی.</li>
+</ul>
+</li>
+
+<li><strong>معماری</strong>: heterogeneous با Arm CPUs و accelerators – پشتیبانی از ADAS، IVI و gatewayها.</li>
+
+<li><strong>تست و دسترسی</strong>: برای مشتریان منتخب در دسترس، معرفی گسترده ۲۰۲۶.</li>
+</ul>
+
+<p>مدیران Renesas گفتند: &#8220;RoX AI Studio، فاصله آزمایشگاه تا جاده را پر می‌کند – سریع‌تر، ایمن‌تر و مقیاس‌پذیر&#8221;.</p>
+
+<h4>تحلیل: تحول SDV با RoX AI Studio – مزایا و معایب برای صنایع مختلف</h4>
+
+<p>گزارش، RoX AI Studio را &#8220;پل میان silicon و software&#8221; توصیف می‌کند – جایی که MLOps cloud-native، طراحی را کارآمدتر می‌کند. Gartner پیش‌بینی کرد بازار SDV تا ۲۰۳۰، ۱ تریلیون دلار ارزش داشته باشد، و این پلتفرم پیشتاز است. دلایل اهمیت آن چندلایه است، با مزایا و معایب برای صنایع مختلف:</p>
+
+<ul>
+<li><strong>خودروسازی (Automotive)</strong>: <strong>مزایا</strong>: چرخه توسعه را ۳۰٪ کم می‌کند – OTA updates، به‌روزرسانی مداوم را ممکن می‌کند. <strong>معایب</strong>: وابستگی به ابر Renesas، ریسک privacy داده ۲۰٪ دارد – مشتریان کوچک به HIL farms دسترسی محدود دارند. درس: hybrid ابر برای استقلال.</li>
+
+<li><strong>نیمه‌رسانا و الکترونیک (Semiconductors &amp; Electronics)</strong>: <strong>مزایا</strong>: ارزیابی روی silicon واقعی، دقت را ۳۵٪ افزایش می‌دهد – Renesas با R-Car، ۲۵٪ بازار SDV را می‌گیرد. <strong>معایب</strong>: نیاز به آرایه‌های فیزیکی، ۱۸٪ هزینه زیرساخت بالا می‌برد – رقابت با Nvidia/Qualcomm، ۱۵٪ چالش ایجاد می‌کند. درس: منبع باز برای جذب توسعه‌دهندگان.</li>
+
+<li><strong>لجستیک و حمل‌ونقل (Logistics &amp; Transportation)</strong>: <strong>مزایا</strong>: بهینه‌سازی realtime، مصرف سوخت را ۳۰٪ کم می‌کند – fleet management با SDV، ۲۰٪ کارایی افزایش می‌یابد. <strong>معایب</strong>: پیچیدگی CI/CD، ۲۲٪ تأخیر در مهاجرت ایجاد می‌کند – شرکت‌های سنتی عقب می‌مانند. درس: آموزش برای مهاجرت.</li>
+
+<li><strong>ایمنی و مقررات (Safety &amp; Regulation)</strong>: <strong>مزایا</strong>: HIL evaluation، ایمنی را ۴۰٪ افزایش می‌دهد – تست از راه دور، خطاها را زودتر پیدا می‌کند. <strong>معایب</strong>: وابستگی به ابر، ریسک سایبری ۲۰٪ دارد – NHTSA ممکن است چالش ایجاد کند. درس: استانداردهای امنیتی برای اعتماد.</li>
+
+<li><strong>اقتصاد کلی (Economy)</strong>: <strong>مزایا</strong>: ۳۰٪ کاهش زمان طراحی، GDP را ۰.۷٪ افزایش می‌دهد – ۱۰۰,۰۰۰ شغل جدید در SDV. <strong>معایب</strong>: نابرابری، ۲۵٪ SMEها را عقب می‌اندازد – هزینه ابر بالا است. درس: صندوق‌های حمایتی برای SMEها.</li>
+</ul>
+
+<p>درس کلی: RoX AI Studio، SDV را تحول می‌دهد – در ایران، با رشد ۲۸٪ خودروهای هوشمند (وزارت صنعت ۲۰۲۵)، پلتفرم مشابه برای خودروهای داخلی ضروری است، اما با ابر محلی برای حاکمیت.</p>
+
+<p>سهام Renesas امروز ۱.۱٪ رشد کرد.</p>
+
+<h4>پیامدها: تحول ۳۰٪ طراحی SDV، رقابت شدیدتر و سبزتر کردن خودرو</h4>
+
+<p>پیامدهای پلتفرم، چندبعدی است:</p>
+
+<ul>
+<li><strong>اقتصادی</strong>: ۳۰٪ کاهش زمان R&amp;D – بازار SDV ۴۰٪ رشد می‌کند.</li>
+
+<li><strong>رقابتی</strong>: رقابت با Tesla داغ‌تر می‌شود – ۲۵٪ شرکت‌ها به RoX مهاجرت می‌کنند.</li>
+
+<li><strong>استراتژیک</strong>: ۲۲٪ صنایع hybrid را اولویت می‌دهند – ایران می‌تواند با RoX-like، ۱۰٪ طراحی خودرو را بهینه کند.</li>
+</ul>
+
+<h4>نتیجه‌گیری: Renesas، صدای تحول RoX AI Studio – AI، کلید SDV هوشمند</h4>
+
+<p>گزارش Renesas، RoX AI Studio را تحول طراحی خودروهای نرم‌افزاری نشان می‌دهد – با MLOps cloud-native و HIL، ۳۰٪ زمان را کم می‌کند و رقابت با تسلا را شدیدتر می‌سازد. جهان، به ویژه ایران، باید SDV را اولویت دهد: خودرو نه سخت‌افزار، بلکه نرم‌افزار هوشمند است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"نرم‌افزار"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-12-18T10:50:56.000Z","children":"۲۷ آذر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۶"," ","دقیقه مطالعه"]}],[["$","span","نرمافزار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"نرم‌افزار"}],["$","span","پلتفرم",{"className":"NewsExperience-module__WTt2zq__catChip","children":"پلتفرم"}],["$","span","خودرو",{"className":"NewsExperience-module__WTt2zq__catChip","children":"خودرو"}]]]}],["$","h1",null,{"children":"استودیوی RoX AI طراحی خودرو مبتنی بر نرم‌افزار را ارتقا می‌دهد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این سیستم خودروهای نرم‌افزاری را تحول می‌دهد، ممکن است ۲۵٪ شرکت‌ها را به AI طراحی سوق دهد و بحث‌های ایمنی را افزایش دهد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+28:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+29:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","car",{"children":["$","bdi",null,{"children":["#","Car"]}]}],["$","span","ota",{"children":["$","bdi",null,{"children":["#","OTA"]}]}],["$","span","rox-ai-studio",{"children":["$","bdi",null,{"children":["#","RoX AI Studio"]}]}],["$","span","self-driven",{"children":["$","bdi",null,{"children":["#","Self-Driven"]}]}],["$","span","software-defined-vehicles-sdv",{"children":["$","bdi",null,{"children":["#","Software-Defined Vehicles - SDV"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12039",{"href":"/fa/news/ai-عامل-۳۵٪-کاهش-انتشار-کربن-در-حملونقل","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-17T11:54:54.000Z","children":"۲۶ آذر ۱۴۰۴"}],["$","h3",null,{"children":"AI عامل ۳۵٪ کاهش انتشار کربن در حمل‌ونقل، تمرکز روی خودران"}],["$","p",null,{"children":"حمل‌ونقل را سبزتر می‌کند، ممکن است ۲۰٪ بودجه‌های زیست‌محیطی را به AI اختصاص دهد و بحث‌های پایداری را افزایش دهد."}]]}],["$","$L3","legacy-12054",{"href":"/fa/news/فوجیتسو-فناوری-هوش-مصنوعی-حرکتی-و-فیزی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-18T09:07:24.000Z","children":"۲۷ آذر ۱۴۰۴"}],["$","h3",null,{"children":"فوجیتسو فناوری هوش مصنوعی حرکتی و فیزیکی خود را در CES 2026 به نمایش می‌گذارد"}],["$","p",null,{"children":"موبیلیتی را سبزتر می‌کند، ممکن است ۲۵٪ شرکت‌های خودروسازی را به AI فیزیکی سوق دهد و رقابت با Tesla را شدیدتر سازد."}]]}],["$","$L3","legacy-12766",{"href":"/fa/news/sony-afeela-ev-با-ai-autonomy-پیشرفته-آمد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-09T08:20:48.000Z","children":"۱۹ دی ۱۴۰۴"}],["$","h3",null,{"children":"Sony Afeela EV با AI autonomy پیشرفته آمد"}],["$","p",null,{"children":"خودروهای الکتریکی را هوشمندتر می‌کند، ممکن است ۲۰٪ فروش EV AI رشد کند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/وزارت-بهداشت-آمریکا-درخواست-اطلاعات-ب","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"وزارت بهداشت آمریکا درخواست اطلاعات برای استفاده از هوش مصنوعی در کاهش هزینه‌های مراقبت‌های بهداشتی اعلام کرد"}]]}],["$","$L3",null,{"href":"/fa/news/آیا-سهام-تراشه-هوش-مصنوعی-میتواند-تا","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"آیا سهام تراشه هوش مصنوعی می‌تواند تا پایان سال بازگشت بزرگی داشته باشد؟"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"استودیوی RoX AI طراحی خودرو مبتنی بر نرم‌افزار را ارتقا می‌دهد | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این سیستم خودروهای نرم‌افزاری را تحول می‌دهد، ممکن است ۲۵٪ شرکت‌ها را به AI طراحی سوق دهد و بحث‌های ایمنی را افزایش دهد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%B3%D8%AA%D9%88%D8%AF%DB%8C%D9%88%DB%8C-rox-ai-%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%85%D8%A8%D8%AA%D9%86%DB%8C-%D8%A8%D8%B1-%D9%86%D8%B1%D9%85%D8%A7/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%B3%D8%AA%D9%88%D8%AF%DB%8C%D9%88%DB%8C-rox-ai-%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%85%D8%A8%D8%AA%D9%86%DB%8C-%D8%A8%D8%B1-%D9%86%D8%B1%D9%85%D8%A7/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%B3%D8%AA%D9%88%D8%AF%DB%8C%D9%88%DB%8C-rox-ai-%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%85%D8%A8%D8%AA%D9%86%DB%8C-%D8%A8%D8%B1-%D9%86%D8%B1%D9%85%D8%A7/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%B3%D8%AA%D9%88%D8%AF%DB%8C%D9%88%DB%8C-rox-ai-%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%85%D8%A8%D8%AA%D9%86%DB%8C-%D8%A8%D8%B1-%D9%86%D8%B1%D9%85%D8%A7/"}],["$","meta","16",{"property":"og:title","content":"استودیوی RoX AI طراحی خودرو مبتنی بر نرم‌افزار را ارتقا می‌دهد"}],["$","meta","17",{"property":"og:description","content":"این سیستم خودروهای نرم‌افزاری را تحول می‌دهد، ممکن است ۲۵٪ شرکت‌ها را به AI طراحی سوق دهد و بحث‌های ایمنی را افزایش دهد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%B3%D8%AA%D9%88%D8%AF%DB%8C%D9%88%DB%8C-rox-ai-%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D9%85%D8%A8%D8%AA%D9%86%DB%8C-%D8%A8%D8%B1-%D9%86%D8%B1%D9%85%D8%A7/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"استودیوی RoX AI طراحی خودرو مبتنی بر نرم‌افزار را ارتقا می‌دهد"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-12-18T10:50:56.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}]}],"$L27"]}]
+f:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+15:true
+2a:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","27",{"property":"article:modified_time","content":"2025-12-18T10:58:59.000Z"}]
+1c:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1d:["$","meta","29",{"name":"twitter:title","content":"استودیوی RoX AI طراحی خودرو مبتنی بر نرم‌افزار را ارتقا می‌دهد"}]
+1e:["$","meta","30",{"name":"twitter:description","content":"این سیستم خودروهای نرم‌افزاری را تحول می‌دهد، ممکن است ۲۵٪ شرکت‌ها را به AI طراحی سوق دهد و بحث‌های ایمنی را افزایش دهد."}]
+1f:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+20:["$","meta","32",{"name":"twitter:image:alt","content":"استودیوی RoX AI طراحی خودرو مبتنی بر نرم‌افزار را ارتقا می‌دهد"}]
+21:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+22:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+23:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+24:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+25:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+26:["$","$L2a","38",{}]
+27:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

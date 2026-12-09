@@ -1,0 +1,130 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7cf,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/amd-و-openai-از-همکاری-استراتژیک-برای-استقرار-۶#article","headline":"AMD و OpenAI از همکاری استراتژیک برای استقرار ۶ گیگاوات پردازنده گرافیکی AMD خبر دادند","description":"AMD⁠ و OpenAI امروز از توافقی ۶ گیگاواتی برای تأمین انرژی زیرساخت هوش مصنوعی نسل بعدی OpenAI در چندین نسل از پردازنده‌های گرافیکی AMD Instinct خبر دادند. قرار است اولین استقرار ۱ گیگاواتی پردازنده‌های گرافیکی AMD Instinct MI450 در نیمه دوم سال ۲۰۲۶ آغاز شود.","inLanguage":"en-US","datePublished":"2025-10-08T08:49:09.000Z","dateModified":"2025-10-08T08:52:10.000Z","articleSection":"تراشه","keywords":"AI, AMD, AMD Instinct MI450, GPU, OpenAI, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/amd-و-openai-از-همکاری-استراتژیک-برای-استقرار-۶"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/amd-و-openai-از-همکاری-استراتژیک-برای-استقرار-۶#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"تراشه","item":"https://amirmotefaker.ir/en/news/amd-و-openai-از-همکاری-استراتژیک-برای-استقرار-۶"}]}]}4:T23ab,<ul>
+<li>OpenAI و AMD قراردادی استراتژیک امضا کردند تا <a href="https://openai.com/index/openai-amd-strategic-partnership/" target="_blank"><strong>۶ گیگاوات (gigawatts)</strong></a> تراشه‌های <a href="https://www.wired.com/story/openai-amd-deal-data-center-chips/" target="_blank">AMD</a> را برای زیرساخت آینده‌ی AI به کار بگیرند.</li>
+
+<li>اولین گام این قرارداد شامل استقرار <strong>۱ گیگاوات تراشه‌های AMD Instinct MI450</strong> در نیمه دوم سال ۲۰۲۶ است.</li>
+
+<li>این همکاری چندنسلی است؛ یعنی OpenAI و AMD می‌خواهند نه فقط یک نسل، بلکه نسل‌های بعدی تراشه‌ها را با هم بهینه‌سازی کنند.</li>
+
+<li>به‌عنوان بخشی از این قرارداد، AMD به OpenAI <strong>حق انتخاب (warrant)</strong> تا ۱۶۰ میلیون سهم از سهام AMD داده است، که با دستیابی به مقاصد فنی و تجاری مختلف، تسهیم می‌شود.</li>
+
+<li>قرارداد شامل نسخه‌بندی سخت‌افزار + نرم‌افزار + بهینه‌سازی مشترک بین تیم‌های AMD و OpenAI است.</li>
+</ul>
+<hr>
+<h2>تحلیل و پیامدها</h2>
+
+<h3>۱. معنا و اهمیت عدد «۶ گیگاوات»</h3>
+
+<p>وقتی می‌بینی “گیگاوات” ذکر شده، می‌فهمی که مسئله دیگر صرفاً تعداد GPU نیست، بلکه <strong>مقیاس انرژی و توان محاسباتی عظیم</strong> است.<br>برای مقایسه: هر گیگاوات معادل هزار مگاوات است — بخشی از ظرفیت برق شهری. این یعنی زیرساخت برق و خنک‌سازی مراکز داده باید در سطح بسیار بزرگ طراحی شود.</p>
+
+<p>این عدد نشان می‌دهد OpenAI در دوره بعدی می‌خواهد <strong>زیرساخت ابرکامپیوتری</strong> برای نسل‌های آتی AI بسازد، نه فقط مراکز کوچک.</p>
+<hr>
+<h3>۲. توازن تأمین‌کننده و رقابت با انویدیا</h3>
+
+<p>تا حالا انویدیا تقریباً انحصار GPUهای AI را داشت. این قرارداد به AMD فرصت بزرگی می‌دهد تا وارد باشگاه تأمین‌کنندگان بزرگ شود.<br>برای OpenAI هم مزیت بزرگ است: کاهش ریسک وابستگی به یک تأمین‌کننده واحد (انویدیا) و امکان چانه‌زنی بهتر بر قیمت، نوآوری و زمان تحویل.</p>
+
+<p>اگر AMD بتواند در عمل تراشه‌هایی با کارایی نزدیک به رقبا ارائه کند، بازار GPU AI ممکن است شاهد تغییرات جدی شود.</p>
+<hr>
+<h3>۳. راهبرد بلندمدت ترکیب سخت‌افزار و نرم‌افزار</h3>
+
+<p>این قرارداد نه فقط فروش تراشه، بلکه همکاری در بهینه‌سازی آنها برای مدل‌های مولد است.<br>به عبارت دیگر، AMD دیگر صرفاً تولیدکننده سخت‌افزار نیست، بلکه شریک فناوری (Technology Partner) OpenAI خواهد بود — در بهینه‌سازی مدل، مدیریت مصرف انرژی، کانال‌های اتصال و عملکرد کلی.</p>
+
+<p>این یعنی آینده AI به ترکیب سخت‌افزار + نرم‌افزار + بهینه‌سازی دقیق وابسته است، نه صرفاً مدل‌های بزرگ.</p>
+<hr>
+<h3>۴. انگیزه مالی و سهامی</h3>
+
+<p>حق انتخاب ۱۶۰ میلیون سهم به OpenAI داده شده است که با دستیابی به مراحل مختلف فعال می‌شود.<br>این سازوکار انگیزشی دو نکته دارد:</p>
+
+<ul>
+<li>‌OpenAI انگیزه دارد پروژه‌های خود را موفق کند تا ارزش سهام AMD بالا برود.</li>
+
+<li>برای AMD، موفقیت OpenAI در استقرار تراشه‌ها مستقیماً به سود مالی شرکت بازمی‌گردد.</li>
+</ul>
+
+<p>این نوع سهیم‌شدن در موفقیت مشترک، همکاری را متعهدتر می‌کند.</p>
+<hr>
+<h3>۵. چالش‌ها و مخاطرات</h3>
+
+<ul>
+<li><strong>تأمین برق و خنک‌سازی:</strong> مراکز داده‌ای با ۶ گیگاوات مصرف باید دسترسی مطمئن به برق و راهکارهای خنک‌سازی بسیار پیشرفته داشته باشند.</li>
+
+<li><strong>نوسازی سخت‌افزار:</strong> فناوری تراشه پیشرفت سریع دارد؛ اگر نسل جدیدی بیاید، باید بتوانند به روزرسانی کنند.</li>
+
+<li><strong>ادغام نرم‌افزار:</strong> مدل‌های OpenAI باید برای معماری AMD بهینه شوند — بعضی کدها یا کتابخانه‌ها ممکن است نیاز به بازنویسی داشته باشند.</li>
+
+<li><strong>مقررات و زنجیره تأمین جهانی:</strong> تحریم‌ها، قوانین صادرات تراشه، محدودیت دسترسی به فرآوریگری در برخی کشورها ممکن است محدودیت ایجاد کنند.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<blockquote>
+<p>این همکاری یک <strong>نقطه عطف استراتژیک</strong> است که نشان می‌دهد OpenAI در حال فراهم کردن زیرساخت نسل بعدی AI خود — با تنوع تأمین‌کننده، مقیاس عظیم و ترکیب سخت‌افزار/نرم‌افزار — است.</p>
+</blockquote>
+
+<p>اگر AMD بتواند وعده‌های خود را عملی کند، نه تنها جایگاه خود را ارتقا می‌دهد، بلکه بازار GPU AI را متحول می‌کند.<br>و برای شرکت‌هایی مثل ما که در اکوسیستم AI فعالیت می‌کنیم، این یعنی باید روی <strong>تنظیم دقیق مدل برای سخت‌افزارهای متعدد، مصرف انرژی بهینه و معماری مقیاس‌پذیری</strong> تمرکز کنیم.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تراشه"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-08T08:49:09.000Z","children":"October 8, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["4"," ","min read"]}],[["$","span","تراشه",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تراشه"}],["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"AMD و OpenAI از همکاری استراتژیک برای استقرار ۶ گیگاوات پردازنده گرافیکی AMD خبر دادند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"AMD⁠ و OpenAI امروز از توافقی ۶ گیگاواتی برای تأمین انرژی زیرساخت هوش مصنوعی نسل بعدی OpenAI در چندین نسل از پردازنده‌های گرافیکی AMD Instinct خبر دادند. قرار است اولین استقرار ۱ گیگاواتی پردازنده‌های گرافیکی AMD Instinct MI450 در نیمه دوم سال ۲۰۲۶ آغاز شود."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2f:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+30:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","amd",{"children":["$","bdi",null,{"children":["#","AMD"]}]}],["$","span","amd-instinct-mi450",{"children":["$","bdi",null,{"children":["#","AMD Instinct MI450"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-9532",{"href":"/en/news/openai-با-broadcom-وارد-همکاری-ساخت-چیپ-سفارشی-میش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-14T08:35:06.000Z","children":"October 14, 2025"}],["$","h3",null,{"children":"OpenAI با Broadcom وارد همکاری ساخت چیپ سفارشی می‌شود"}],["$","p",null,{"children":"OpenAI اعلام کرده است که با Broadcom همکاری خواهد کرد تا اولین چیپ هوش مصنوعی اختصاصی خود را طراحی کنند، با هدف استقرار در زیرساخت محاسباتی عظیم در بازه زمانی ۲۰۲۶ تا ۲۰۲۹."}]]}],["$","$L3","legacy-11820",{"href":"/en/news/مشکل-۴۰۰-میلیارد-دلاری-هوش-مصنوعی،-آیا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-11T08:01:01.000Z","children":"December 11, 2025"}],["$","h3",null,{"children":"مشکل ۴۰۰ میلیارد دلاری هوش مصنوعی، آیا چیپ‌ها خیلی سریع قدیمی می‌شوند؟"}],["$","p",null,{"children":"زنجیره تأمین AI را بازسازی می‌کند، ممکن است ۲۵٪ سرمایه‌گذاری‌ها را به چیپ‌های پایدار سوق دهد و رقابت با TSMC را شدیدتر سازد."}]]}],["$","$L3","legacy-12760",{"href":"/en/news/انویدیا-rtx-50-series-را-با-ai-boost-رونمایی-کرد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-09T08:18:24.000Z","children":"January 9, 2026"}],["$","h3",null,{"children":"انویدیا RTX 50 series را با AI Boost رونمایی کرد"}],["$","p",null,{"children":"گیمینگ را تحول می‌بخشد، ممکن است ۳۰٪ عملکرد کارت گرافیک افزایش یابد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/anthropic-و-deloitte-اعلام-کردند-که-claude-برای-بیش-از-۴۷۰۰۰","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Anthropic و Deloitte اعلام کردند که Claude برای بیش از ۴۷۰,۰۰۰ نفر در  سراسر شبکه جهانی Deloitte در دسترس خواهد بود."}]]}],["$","$L3",null,{"href":"/en/news/openai-کیت-عامل-agentkit-را-برای-کمک-به-توسعهدهند","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"OpenAI کیت عامل (AgentKit) را برای کمک به توسعه‌دهندگان در ساخت و عرضه عامل‌های هوش مصنوعی عرضه کرد."}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"AMD و OpenAI از همکاری استراتژیک برای استقرار ۶ گیگاوات پردازنده گرافیکی AMD خبر دادند | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"AMD⁠ و OpenAI امروز از توافقی ۶ گیگاواتی برای تأمین انرژی زیرساخت هوش مصنوعی نسل بعدی OpenAI در چندین نسل از پردازنده‌های گرافیکی AMD Instinct خبر دادند. قرار است اولین استقرار ۱ گیگاواتی پردازنده‌های گرافیکی AMD Instinct MI450 در نیمه دوم سال ۲۰۲۶ آغاز شود."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/amd-%D9%88-openai-%D8%A7%D8%B2-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%DA%98%DB%8C%DA%A9-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%DB%B6/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/amd-%D9%88-openai-%D8%A7%D8%B2-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%DA%98%DB%8C%DA%A9-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%DB%B6/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/amd-%D9%88-openai-%D8%A7%D8%B2-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%DA%98%DB%8C%DA%A9-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%DB%B6/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/amd-%D9%88-openai-%D8%A7%D8%B2-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%DA%98%DB%8C%DA%A9-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%DB%B6/"}],["$","meta","16",{"property":"og:title","content":"AMD و OpenAI از همکاری استراتژیک برای استقرار ۶ گیگاوات پردازنده گرافیکی AMD خبر دادند"}],["$","meta","17",{"property":"og:description","content":"AMD⁠ و OpenAI امروز از توافقی ۶ گیگاواتی برای تأمین انرژی زیرساخت هوش مصنوعی نسل بعدی OpenAI در چندین نسل از پردازنده‌های گرافیکی AMD Instinct خبر دادند. قرار است اولین استقرار ۱ گیگاواتی پردازنده‌های گرافیکی AMD Instinct MI450 در نیمه دوم سال ۲۰۲۶ آغاز شود."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/amd-%D9%88-openai-%D8%A7%D8%B2-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%DA%98%DB%8C%DA%A9-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%DB%B6/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}]}],"$L2e"]}]
+f:["$","$1","c",{"children":[null,["$","$L2f",null,{"parallelRouterKey":"children","template":["$","$L30",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2f",null,{"parallelRouterKey":"children","template":["$","$L30",null,{}]}]]}]
+15:true
+31:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","20",{"property":"og:locale","content":"en_US"}]
+1c:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1d:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1e:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1f:["$","meta","24",{"property":"og:image:alt","content":"AMD و OpenAI از همکاری استراتژیک برای استقرار ۶ گیگاوات پردازنده گرافیکی AMD خبر دادند"}]
+20:["$","meta","25",{"property":"og:type","content":"article"}]
+21:["$","meta","26",{"property":"article:published_time","content":"2025-10-08T08:49:09.000Z"}]
+22:["$","meta","27",{"property":"article:modified_time","content":"2025-10-08T08:52:10.000Z"}]
+23:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+24:["$","meta","29",{"name":"twitter:title","content":"AMD و OpenAI از همکاری استراتژیک برای استقرار ۶ گیگاوات پردازنده گرافیکی AMD خبر دادند"}]
+25:["$","meta","30",{"name":"twitter:description","content":"AMD⁠ و OpenAI امروز از توافقی ۶ گیگاواتی برای تأمین انرژی زیرساخت هوش مصنوعی نسل بعدی OpenAI در چندین نسل از پردازنده‌های گرافیکی AMD Instinct خبر دادند. قرار است اولین استقرار ۱ گیگاواتی پردازنده‌های گرافیکی AMD Instinct MI450 در نیمه دوم سال ۲۰۲۶ آغاز شود."}]
+26:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+27:["$","meta","32",{"name":"twitter:image:alt","content":"AMD و OpenAI از همکاری استراتژیک برای استقرار ۶ گیگاوات پردازنده گرافیکی AMD خبر دادند"}]
+28:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+29:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2a:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2b:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2c:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2d:["$","$L31","38",{}]
+2e:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

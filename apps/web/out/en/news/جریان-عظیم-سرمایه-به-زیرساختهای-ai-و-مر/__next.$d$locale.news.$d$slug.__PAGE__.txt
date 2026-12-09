@@ -1,0 +1,155 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7e4,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/جریان-عظیم-سرمایه-به-زیرساختهای-ai-و-مر#article","headline":"جریان عظیم سرمایه به زیرساخت‌های AI و مرکز داده‌ها","description":"گزارشی از رویترز می‌گوید شرکت‌ها میلیاردها دلار در زیرساخت‌های AI از جمله مراکز داده، تراشه‌ها، و انرژی سرمایه‌گذاری می‌کنند تا با افزایش تقاضا همراه شوند. در همین راستا، AMD با OpenAI قراردادی چندساله برای تأمین تراشه بسته است و Nvidia نیز قصد دارد تا ۱۰۰ میلیارد دلار در OpenAI سرمایه‌گذاری کند.","inLanguage":"en-US","datePublished":"2025-10-07T09:46:22.000Z","dateModified":"2025-10-07T09:48:11.000Z","articleSection":"مراکز داده","keywords":"AI, AMD, CoreWeave, Nvidia, OpenAI, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/جریان-عظیم-سرمایه-به-زیرساختهای-ai-و-مر"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/جریان-عظیم-سرمایه-به-زیرساختهای-ai-و-مر#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"مراکز داده","item":"https://amirmotefaker.ir/en/news/جریان-عظیم-سرمایه-به-زیرساختهای-ai-و-مر"}]}]}4:T265e,<p>گزارشی از رویترز می‌گوید شرکت‌ها میلیاردها دلار در <a href="https://www.reuters.com/business/autos-transportation/companies-pouring-billions-advance-ai-infrastructure-2025-10-06/" target="_blank">زیرساخت‌های AI</a> از جمله مراکز داده، تراشه‌ها، و انرژی سرمایه‌گذاری می‌کنند تا با افزایش تقاضا همراه شوند. <br>در همین راستا، AMD با OpenAI قراردادی چندساله برای تأمین تراشه بسته است و Nvidia نیز قصد دارد تا ۱۰۰ میلیارد دلار در OpenAI سرمایه‌گذاری کند.</p>
+
+<p><strong>تحلیل:</strong></p>
+
+<ul>
+<li>این روند تأکید می‌کند که چالش اصلی AI دیگر فقط مدل و الگوریتم نیست — بلکه <strong>توان عملیاتی، انرژی، انتقال داده و ذخیره‌سازی</strong> است.</li>
+
+<li>شرکت‌هایی که زیرساخت ارائه می‌دهند اکنون در جایگاه حیاتی قرار دارند: دیتاسنتر، برق پاک، خنک‌سازی و شبکه پرسرعت (backbone).</li>
+
+<li>ریسک‌های زیرساختی شامل هزینه اولیه بسیار بالا، مصرف انرژی زیاد و وابستگی به قطعات تخصصی (مانند GPU) است.</li>
+
+<li>اگر این سرمایه‌گذاری‌ها به‌درستی انجام شوند، شرکت‌های زیرساختی مثل CoreWeave یا شرکت‌های تأمین برق می‌توانند ستاره‌های آینده باشند.</li>
+</ul>
+
+<p>خبر رویترز نشان می‌دهد <strong>تحول سرمایه‌گذاری در اکوسیستم AI از مدل‌سازی به زیرساخت</strong> رسیده است.<br>دیگر تمرکز بازار فقط بر مدل‌های زبانی یا الگوریتم‌های جدید نیست، بلکه بر پایه‌هایی قرار گرفته که امکان اجرای این مدل‌ها را فراهم می‌کنند: <strong>مراکز داده، انرژی، تراشه‌ها، و سیستم‌های خنک‌سازی.</strong></p>
+<hr>
+<h3>۱. تغییر پارادایم سرمایه‌گذاری</h3>
+
+<p>در موج اول (۲۰۱۸–۲۰۲۳)، سرمایه‌ها عمدتاً به <strong>استارتاپ‌های مدل‌محور و نرم‌افزارهای هوش مصنوعی</strong> سرازیر شد: OpenAI، Anthropic، Cohere و غیره.<br>اما در موج دوم (از ۲۰۲۴ به بعد)، سرمایه به سمت <strong>“AI infrastructure layer”</strong> تغییر جهت داده است:</p>
+
+<ul>
+<li>شرکت‌های دیتاسنتر مانند <strong>CoreWeave، Equinix، Digital Realty</strong></li>
+
+<li>تأمین‌کنندگان GPU مانند <strong>Nvidia، AMD، TSMC</strong></li>
+
+<li>ارائه‌دهندگان انرژی و خنک‌سازی مانند <strong>NextEra Energy، Schneider Electric</strong></li>
+</ul>
+
+<p>📊 به عبارت دیگر، «هوش مصنوعی» از مرحله نرم‌افزار، وارد مرحله‌ی “سخت‌افزار به‌عنوان گلوگاه” شده است.</p>
+<hr>
+<h3>۲. اهمیت استراتژیک قرارداد AMD و OpenAI</h3>
+
+<p>قرارداد چندساله‌ی AMD با OpenAI نشانه‌ای از <strong>تلاش برای شکستن انحصار Nvidia</strong> است.<br>AMD با سری تراشه‌های MI300 تلاش می‌کند GPUهای رقابتی ارائه دهد تا:</p>
+
+<ul>
+<li>هزینه‌های پردازش برای مدل‌های بزرگ کاهش یابد</li>
+
+<li>زنجیره تأمین متنوع‌تر شود</li>
+
+<li>ریسک وابستگی به یک برند کاهش پیدا کند</li>
+</ul>
+
+<p>اگر AMD بتواند سهمی از قراردادهای inference و training به‌دست آورد، توازن قدرت در بازار تراشه AI تغییر خواهد کرد.</p>
+<hr>
+<h3>۳. سرمایه‌گذاری ۱۰۰ میلیارد دلاری Nvidia در OpenAI</h3>
+
+<p>اگر این عدد تأیید شود، نشانه‌ای از <strong>تغییر رابطه از “مشتری-تأمین‌کننده” به “شریک اکوسیستم”</strong> است.<br>Nvidia می‌خواهد از فروش تراشه فراتر برود و وارد سطح بالاتری از ارزش‌افزوده شود:</p>
+
+<ul>
+<li>سرمایه‌گذاری مستقیم در شرکت‌های مولد مدل‌ها</li>
+
+<li>حضور در لایه inference و cloud service</li>
+
+<li>ایجاد وابستگی اکوسیستمی میان سخت‌افزار و نرم‌افزار</li>
+</ul>
+
+<p>🔸 این حرکت مشابه استراتژی اپل در اکوسیستم iOS است: کنترل هم سخت‌افزار و هم نرم‌افزار.</p>
+<hr>
+<h3>۴. چالش انرژی و خنک‌سازی</h3>
+
+<p>هر مرکز داده بزرگ AI می‌تواند به‌اندازه‌ی یک شهر کوچک برق مصرف کند.<br>پیش‌بینی‌ها نشان می‌دهد تا سال ۲۰۳۰ مصرف برق دیتاسنترها ممکن است به <strong>۸٪ کل برق جهان</strong> برسد.<br>در نتیجه، شرکت‌هایی که بتوانند:</p>
+
+<ul>
+<li>انرژی پاک ارزان (مانند برق خورشیدی یا هسته‌ای کوچک) فراهم کنند</li>
+
+<li>سیستم‌های خنک‌سازی مایع یا غوطه‌وری (immersion cooling) بسازند</li>
+
+<li>یا مکان‌یابی هوشمند برای دیتاسنترها انجام دهند (نزدیک منابع انرژی)<br>می‌توانند تبدیل به بخش کلیدی زنجیره ارزش AI شوند.</li>
+</ul>
+<hr>
+<h3>🔍 ۵. پیامد کلان:</h3>
+
+<ul>
+<li><strong>اقتصادی:</strong> شکل‌گیری یک صنعت جدید چندتریلیون‌دلاری حول «AI Infrastructure»</li>
+
+<li><strong>سیاسی:</strong> تمرکز ژئوپلیتیکی روی انرژی و تراشه (درگیری‌های آمریکا–چین–تایوان)</li>
+
+<li><strong>زیست‌محیطی:</strong> فشار شدید بر سیاست‌های انرژی و تولید برق پاک</li>
+
+<li><strong>فناورانه:</strong> افزایش اهمیت edge computing و مدل‌های فشرده برای کاهش بار مراکز داده</li>
+</ul>
+<hr>
+<h3>جمع‌بندی تحلیلی:</h3>
+
+<blockquote>
+<p>هوش مصنوعی در سال ۲۰۲۵ دیگر نبرد مدل‌ها نیست، بلکه نبرد زیرساخت‌هاست.<br>شرکتی برنده خواهد بود که نه فقط بهترین الگوریتم، بلکه <strong>پایدارترین، سریع‌ترین و ارزان‌ترین ظرفیت پردازشی</strong> را داشته باشد.</p>
+</blockquote>
+
+<p>در یک جمله:<br><strong>“AI doesn’t run on code anymore — it runs on megawatts.”</strong></p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"مراکز داده"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-07T09:46:22.000Z","children":"October 7, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["4"," ","min read"]}],[["$","span","مراکز-داده",{"className":"NewsExperience-module__WTt2zq__catChip","children":"مراکز داده"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"جریان عظیم سرمایه به زیرساخت‌های AI و مرکز داده‌ها"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"گزارشی از رویترز می‌گوید شرکت‌ها میلیاردها دلار در زیرساخت‌های AI از جمله مراکز داده، تراشه‌ها، و انرژی سرمایه‌گذاری می‌کنند تا با افزایش تقاضا همراه شوند. در همین راستا، AMD با OpenAI قراردادی چندساله برای تأمین تراشه بسته است و Nvidia نیز قصد دارد تا ۱۰۰ میلیارد دلار در OpenAI سرمایه‌گذاری کند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2e:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2f:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","amd",{"children":["$","bdi",null,{"children":["#","AMD"]}]}],["$","span","coreweave",{"children":["$","bdi",null,{"children":["#","CoreWeave"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10412",{"href":"/en/news/رقابت-زیرساختی-ai؛-دادهسِنتَرها-و-ا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-05T08:16:36.000Z","children":"November 5, 2025"}],["$","h3",null,{"children":"«رقابت زیرساختی AI»؛ داده‌سِنتَرها و انرژی در خط مقدم"}],["$","p",null,{"children":"گزارش می‌گوید که رقابت جهانی برای تسلط در هوش مصنوعی اکنون کمتر در حوزه کد یا مدل است و بیشتر در اختیار کسانی است که زیرساخت فیزیکی شامل داده‌سِنتَرها، تراشه‌ها و انرژی را کنترل می‌کنند. مصرف برق مراکز داده در Амерکا حدود ۴.۴٪ از کل مصرف برق در ۲۰۲۳ بوده و پیش‌بینی می‌شود تا ۲۰۲۸ به ۱۲٪ برسد."}]]}],["$","$L3","legacy-9703",{"href":"/en/news/فناوری-برق-و-خنکسازی-مراکز-داده-به-عن","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-18T09:22:51.000Z","children":"October 18, 2025"}],["$","h3",null,{"children":"فناوری برق و خنک‌سازی مراکز داده به عنوان گلوگاه AI معرفی می‌شود"}],["$","p",null,{"children":"یک تحلیل سرمایه‌گذاری منتشر شده مدعی است که یکی از بزرگ‌ترین موانع پیشروی هوش مصنوعی در دهه آینده «انرژی و سیستم‌های خنک‌سازی مراکز داده» خواهد بود. در این گزارش، چند سهم مرتبط با برق و خنک‌سازی برای رصد پیشنهاد شده‌اند."}]]}],["$","$L3","legacy-11298",{"href":"/en/news/آمازون-۵۰-میلیارد-دلار-برای-گسترش-ابرر","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-30T08:22:37.000Z","children":"November 30, 2025"}],["$","h3",null,{"children":"آمازون ۵۰ میلیارد دلار برای گسترش ابررایانه‌های AI سرمایه‌گذاری می‌کند"}],["$","p",null,{"children":"آمازون اعلام کرد تا ۵۰ میلیارد دلار برای گسترش AWS AI و ابررایانه‌های دولتی سرمایه‌گذاری می‌کند. این شامل ۱۰۰,۰۰۰ GPU جدید Nvidia B300 و TPUهای سفارشی برای آموزش مدل‌های frontier است."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/معامله-۲۴-میلیارد-دلاری-برای-مرکز-داده-a","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"معامله ۲۴ میلیارد دلاری برای مرکز داده AirTrunk"}]]}],["$","$L3",null,{"href":"/en/news/جهش-بازار-سهام-بهواسطه-توافق-amd-openai","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"جهش بازار سهام به‌واسطه توافق AMD-OpenAI"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"جریان عظیم سرمایه به زیرساخت‌های AI و مرکز داده‌ها | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"گزارشی از رویترز می‌گوید شرکت‌ها میلیاردها دلار در زیرساخت‌های AI از جمله مراکز داده، تراشه‌ها، و انرژی سرمایه‌گذاری می‌کنند تا با افزایش تقاضا همراه شوند. در همین راستا، AMD با OpenAI قراردادی چندساله برای تأمین تراشه بسته است و Nvidia نیز قصد دارد تا ۱۰۰ میلیارد دلار در OpenAI سرمایه‌گذاری کند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%AC%D8%B1%DB%8C%D8%A7%D9%86-%D8%B9%D8%B8%DB%8C%D9%85-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%D8%A8%D9%87-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA%D9%87%D8%A7%DB%8C-ai-%D9%88-%D9%85%D8%B1/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AC%D8%B1%DB%8C%D8%A7%D9%86-%D8%B9%D8%B8%DB%8C%D9%85-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%D8%A8%D9%87-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA%D9%87%D8%A7%DB%8C-ai-%D9%88-%D9%85%D8%B1/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AC%D8%B1%DB%8C%D8%A7%D9%86-%D8%B9%D8%B8%DB%8C%D9%85-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%D8%A8%D9%87-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA%D9%87%D8%A7%DB%8C-ai-%D9%88-%D9%85%D8%B1/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AC%D8%B1%DB%8C%D8%A7%D9%86-%D8%B9%D8%B8%DB%8C%D9%85-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%D8%A8%D9%87-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA%D9%87%D8%A7%DB%8C-ai-%D9%88-%D9%85%D8%B1/"}],["$","meta","16",{"property":"og:title","content":"جریان عظیم سرمایه به زیرساخت‌های AI و مرکز داده‌ها"}],["$","meta","17",{"property":"og:description","content":"گزارشی از رویترز می‌گوید شرکت‌ها میلیاردها دلار در زیرساخت‌های AI از جمله مراکز داده، تراشه‌ها، و انرژی سرمایه‌گذاری می‌کنند تا با افزایش تقاضا همراه شوند. در همین راستا، AMD با OpenAI قراردادی چندساله برای تأمین تراشه بسته است و Nvidia نیز قصد دارد تا ۱۰۰ میلیارد دلار در OpenAI سرمایه‌گذاری کند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%AC%D8%B1%DB%8C%D8%A7%D9%86-%D8%B9%D8%B8%DB%8C%D9%85-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%D8%A8%D9%87-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA%D9%87%D8%A7%DB%8C-ai-%D9%88-%D9%85%D8%B1/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}]}],"$L2d"]}]
+f:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+15:true
+30:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1c:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1d:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1e:["$","meta","24",{"property":"og:image:alt","content":"جریان عظیم سرمایه به زیرساخت‌های AI و مرکز داده‌ها"}]
+1f:["$","meta","25",{"property":"og:type","content":"article"}]
+20:["$","meta","26",{"property":"article:published_time","content":"2025-10-07T09:46:22.000Z"}]
+21:["$","meta","27",{"property":"article:modified_time","content":"2025-10-07T09:48:11.000Z"}]
+22:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+23:["$","meta","29",{"name":"twitter:title","content":"جریان عظیم سرمایه به زیرساخت‌های AI و مرکز داده‌ها"}]
+24:["$","meta","30",{"name":"twitter:description","content":"گزارشی از رویترز می‌گوید شرکت‌ها میلیاردها دلار در زیرساخت‌های AI از جمله مراکز داده، تراشه‌ها، و انرژی سرمایه‌گذاری می‌کنند تا با افزایش تقاضا همراه شوند. در همین راستا، AMD با OpenAI قراردادی چندساله برای تأمین تراشه بسته است و Nvidia نیز قصد دارد تا ۱۰۰ میلیارد دلار در OpenAI سرمایه‌گذاری کند."}]
+25:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+26:["$","meta","32",{"name":"twitter:image:alt","content":"جریان عظیم سرمایه به زیرساخت‌های AI و مرکز داده‌ها"}]
+27:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+28:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+29:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2a:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2b:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2c:["$","$L30","38",{}]
+2d:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

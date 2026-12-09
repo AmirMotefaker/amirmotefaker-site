@@ -1,0 +1,400 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+3:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+4:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"LoadingBoundaryProvider"]
+7:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+8:"$Sreact.suspense"
+b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+d:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+10:I[68027,["/_next/static/chunks/3fntmmi971322.js"],"default",1]
+:HL["/_next/static/chunks/3cl9xq3hg508n.css","style"]
+:HL["/_next/static/chunks/0kh2lu9yhgwuu.css","style"]
+:HL["/_next/static/media/Estedad_VF-s.p.1-r_6sihtuk5o.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+a:X
+0:{"P":null,"c":["","en","news","%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-ai-gigafactories-%D8%AF%D8%B1-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7",""],"q":"","i":false,"f":[[["",{"children":[["locale","en","d",["api","d292034187738bc1bd6f36a8405bc819.txt","feed.xml","fonts","llms.txt","status"]],{"children":["news",{"children":[["slug","%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-ai-gigafactories-%D8%AF%D8%B1-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7","d",["page","search-index.json"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4612]},"$undefined","$undefined",4632],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3cl9xq3hg508n.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3fntmmi971322.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"fa","dir":"rtl","suppressHydrationWarning":true,"className":"estedad_e2c8ea79-module__iHMyOq__variable","style":{"--font-fa":"var(--font-estedad)"},"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){if(location.protocol==='http:'&&!/^(localhost|127\\.0\\.0\\.1|\\[::1\\])(:|$)/.test(location.hostname)){location.replace(location.href.replace(/^http:/,'https:'))}})();"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n    (function(){\n      try {\n        var key = \"am-theme\";\n        var stored = localStorage.getItem(key);\n        var theme = stored === \"light\" || stored === \"dark\"\n          ? stored\n          : (window.matchMedia && window.matchMedia(\"(prefers-color-scheme: dark)\").matches ? \"dark\" : \"light\");\n        document.documentElement.dataset.theme = theme;\n      } catch (e) {\n        document.documentElement.dataset.theme = \"dark\";\n      }\n    })();\n  "}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}],{"children":[["$","$L4",null,{"loading":[["$","div","l",{"children":"Loading..."}],[],null],"children":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0kh2lu9yhgwuu.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/37rzlwb27_o0z.js","async":true,"nonce":"$undefined"}]],"$L5"]}]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L6",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]]}],{},null,false,null]},null,false,"$a"]},null,false,"$a"]},null,false,null]},null,false,null],["$","$1","h",{"children":[null,["$","$Lb",null,{"children":"$Lc"}],["$","div",null,{"hidden":true,"children":["$","$Ld",null,{"children":["$","$8",null,{"name":"Next.Metadata","children":"$Le"}]}]}],"$Lf"]}],false]],"m":"$undefined","G":["$10",["$L11"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"CfYJzDVHjqHJiKpzmM_Ms"}
+a:C
+f:["$","meta",null,{"name":"next-size-adjust","content":""}]
+11:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3cl9xq3hg508n.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+12:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+13:I[5500,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"Image"]
+5:["$","div",null,{"className":"founder-site FounderShell-module__amgdVa__shell MobileFinal-module__z_6HnG__mobileFinal","lang":"en","dir":"ltr","children":[["$","header",null,{"className":"FounderShell-module__amgdVa__header","children":["$","nav",null,{"className":"wrap FounderShell-module__amgdVa__nav","children":[["$","$L12",null,{"href":"/en","className":"FounderShell-module__amgdVa__brand","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__avatar","children":["$","$L13",null,{"src":"/assets/profile/amir-motefaker.png","alt":"Amir Motefaker","width":40,"height":40,"priority":true}]}],["$","span",null,{"className":"FounderShell-module__amgdVa__brandCopy","children":[["$","strong",null,{"children":"Amir Motefaker"}],["$","small",null,{"children":"Entrepreneur & Tech Enthusiast"}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__links","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__productsMenu FounderMegaMenuFix-module__0fHEiW__menu","children":[["$","$L12",null,{"href":"/en/products","className":"FounderShell-module__amgdVa__productsTrigger","aria-haspopup":"true","children":["Products",["$","span",null,{"className":"FounderShell-module__amgdVa__chevron"}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__megaBridge","aria-hidden":"true"}],["$","div",null,{"className":"FounderShell-module__amgdVa__megaMenu","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__megaHead","children":[["$","div",null,{"children":[["$","strong",null,{"children":"Product Portfolio"}],["$","span",null,{"children":["11"," ","independent products"]}]]}],["$","$L12",null,{"href":"/en/products","className":"FounderShell-module__amgdVa__megaAll","children":["Explore all products",["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__megaGrid","children":[["$","$L12","restyar",{"href":"/en/products/restyar","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"01"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"RestYar"}],["$","small",null,{"dir":"rtl","children":"رستیار"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L12","primesys",{"href":"/en/products/primesys","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"02"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"PrimeSYS"}],["$","small",null,{"dir":"rtl","children":"پرایم‌سیستم"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L12","linkresan",{"href":"/en/products/linkresan","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"03"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"LinkResan"}],["$","small",null,{"dir":"rtl","children":"لینک‌رسان"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L12","farsio",{"href":"/en/products/farsio","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"04"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"Farsio"}],["$","small",null,{"dir":"rtl","children":"فارسیو"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L12","fahmio",{"href":"/en/products/fahmio","className":"FounderShell-module__amgdVa__megaProduct","children":["$L14","$L15","$L16"]}],"$L17","$L18","$L19","$L1a","$L1b","$L1c"]}]]}]]}],["$L1d","$L1e","$L1f","$L20","$L21","$L22"]]}],"$L23","$L24"]}]}],["$L25","$L26"],"$L27"]}]
+28:T69a,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/راهاندازی-ai-gigafactories-در-اروپا#article","headline":"راه‌اندازی AI Gigafactories در اروپا","description":"اتحادیه اروپا ۷۶ پیشنهاد از شرکت‌های داخل و خارج EU دریافت کرده تا در ۱۶ کشور و ۶۰ مکان برای ساخت ایستگاه‌های عظیم پردازش هوش مصنوعی مشارکت کنند.","inLanguage":"en-US","datePublished":"2025-07-06T12:42:29.000Z","dateModified":"2025-07-06T13:07:33.000Z","articleSection":"فناوری","keywords":"AI, AI Gigafactories, EU, European Union, GPU, Mistral AI, Nvidia, OpenAI, اتحادیه اروپا, فناوری, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/راهاندازی-ai-gigafactories-در-اروپا"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/راهاندازی-ai-gigafactories-در-اروپا#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"فناوری","item":"https://amirmotefaker.ir/en/news/راهاندازی-ai-gigafactories-در-اروپا"}]}]}29:T3cfd,<p>اتحادیه اروپا ۷۶ پیشنهاد از شرکت‌های داخل و خارج EU دریافت کرده تا در ۱۶ کشور و ۶۰ مکان برای ساخت <strong>ایستگاه‌های عظیم پردازش هوش مصنوعی</strong> مشارکت کنند. این پروژه با سرمایه‌گذاری اولیه ۲۰ میلیارد یورویی کلید خورده و قرار است حداقل <strong>۳ میلیون پردازنده نسل بعدی (GPU)</strong> را در خود جای دهد.</p>
+
+<h3>تحلیل:</h3>
+
+<ul>
+<li><strong>ساخت زیرساخت بومی AI</strong>: اروپا تلاش می‌کند تا وابستگی خود به آمریکا و چین را کاهش دهد.</li>
+
+<li><strong>فراهم شدن ظرفیت محاسباتی گسترده</strong>: این گیکافکتوری‌ها می‌توانند نیاز داخلی شرکت‌های تحقیقاتی و استارتاپ‌ها را پاسخگو باشند.</li>
+
+<li><strong>تقویت زنجیره تأمین و همکاری منطقه‌ای</strong>: مشارکت گسترده در سطح اروپایی نشانه تحول در اکوسیستم نوآوری این قاره است.</li>
+</ul>
+
+<h3>۱. پس‌زمینه و اهمیت طرح</h3>
+
+<ul>
+<li>این طرح بخشی از برنامه «AI Continent Action Plan» اتحادیه اروپا (InvestAI) است، که هدف آن تبدیل اروپا به <strong>قاره‌ای پیشرو در هوش مصنوعی</strong> است و شامل سرمایه‌گذاری کلان <strong>۲۰۰ میلیارد یورو</strong> می‌شود، از جمله اختصاص <strong>۲۰ میلیارد یورو</strong> صرف احداث <strong>۴ تا ۵ &#8220;<a href="https://www.forbes.com/sites/federicoguerrini/2025/04/09/europes-ai-continent-action-plan-gigafactories-data-labs-and-green-ai/" target="_blank">Gigafactories</a>&#8220;</strong> تا پایان ۲۰۲۵.</li>
+
+<li>این کارخانه‌ها، <strong>ابرمرکزهای محاسباتی بزرگ</strong> هستند که بیش از <strong>۱۰۰٬۰۰۰ تراشه AI سطح بالایی</strong> را جای می‌دهند؛ چهار برابر ظرفیت بزرگترین ابررایانه‌های موجود در اتحادیه .</li>
+</ul>
+<hr>
+<h3>۲. وضعیت فعلی و مرحله برنامه‌ریزی</h3>
+
+<ul>
+<li>در <strong>ژوئن ۲۰۲۵</strong>، اتحادیه اروپا فراخوان ابراز علاقه منتشر کرد و <strong>۷۶ پیشنهاد</strong> از ۱۶ کشور عضو و در <strong>۶۰ سایت مختلف</strong> دریافت کرد .</li>
+
+<li>این کارخانه‌ها پیش‌بینی شده حداقل <strong>۳ میلیون تراشه GPU نسل جدید</strong> را خریداری و نصب کنند.</li>
+
+<li>مرحله رسمی فراخوان (<a href="https://www.reuters.com/sustainability/boards-policy-regulation/europes-ai-gigafactory-push-attracts-76-bids-eu-tech-chief-says-2025-06-30/" target="_blank">Call for Proposal</a>) در <strong>۹۰ روز آینده</strong> توسط <a href="https://digital-strategy.ec.europa.eu/en/news/overwhelming-response-76-respondents-express-interest-european-ai-gigafactories-initiative" target="_blank">EuroHPC Joint Undertaking</a> انجام خواهد شد.</li>
+</ul>
+<hr>
+<h3>۳. تحلیل مزایا</h3>
+
+<ol>
+<li><a href="https://kelo.com/2025/03/11/analysis-if-europe-builds-the-gigafactories-will-an-ai-industry-come/" target="_blank"><strong>تقویت استقلال فناورانه اروپا</strong></a><br>کاهش وابستگی به آمریکا و چین در زمینه زیرساخت‌های AI با ایجاد ظرفیت‌های بومی.</li>
+
+<li><strong>تسهیل رشد استارتاپ‌ها و تحقیقات</strong><br>استارتاپ‌هایی مانند Mistral AI می‌توانند به منابع محاسباتی عظیم دسترسی داشته باشند و مدل‌هایی را در چارچوب قوانین اروپایی توسعه دهند .</li>
+
+<li><strong>سرمایه‌گذاری مشترک عمومی-خصوصی</strong><br>با مشارکت کشورهای عضو، بانک سرمایه‌گذاری اروپا و بخش خصوصی، ریسک پروژه قابل مدیریت‌تر خواهد بود .</li>
+
+<li><strong>تمرکز بر پایداری و ایمنی</strong><br>این زیرساخت‌ها به‌صورت پایدار طراحی می‌شوند و با قوانین سخت‌گیرانه AI اروپا هماهنگ خواهند بود .</li>
+</ol>
+<hr>
+<h3>۴. بررسی چالش‌ها</h3>
+
+<ol>
+<li><strong>مشکل تامین تراشه (GPU Bottleneck)</strong><br>کمبود تراشه‌های Nvidia در بازار جهانی، تهدیدی جدی برای اجرای سریع پروژه‌ها محسوب می‌شود .</li>
+
+<li><strong>مصرف انرژی و پایش محیطی</strong><br>ساخت و بهره‌برداری از چنین زیرساخت عظیمی نیازمند برق و آب زیادی است و ممکن است اهداف اقلیمی اروپا را تحت فشار قرار دهد .</li>
+
+<li><strong>ریسک تحقیق و توسعه</strong><br>نگرانی‌هایی وجود دارد که سرمایه‌گذاری عظیم ممکن است در فناوری‌هایی هزینه شود که عمر مفیدشان کمتر از زمان بازگشت سرمایه باشد .</li>
+
+<li><strong>محدودیت در وجود بازیگران بزرگ بومی</strong><br>نبود غول‌های کلود اروپایی مشابه AWS یا OpenAI برای استفاده گسترده وجود دارد و این مشکل می‌تواند استفاده بهینه از امکانات را کاهش دهد .</li>
+</ol>
+<hr>
+<h3>۵. پیامدها و چشم‌انداز آینده</h3>
+
+<ul>
+<li><strong>مدت‌زمان ساخت</strong>: فرضیه ساخت ۴ تا ۵ کارخانه تا پایان ۲۰۲۵؛ با مراحل کامل اجرا تا اواسط دهه جاری .</li>
+
+<li><strong>ایجاد خوشه‌های فناوری AI</strong>: مراکز تحقیقاتی، شرکت‌ها و دانشگاه‌ها در نزدیکی این کارخانه‌ها شکل خواهند گرفت.</li>
+
+<li><a href="https://www.reuters.com/technology/artificial-intelligence/if-europe-builds-gigafactories-will-an-ai-industry-come-2025-03-11/" target="_blank"><strong>رقابت جهانی</strong></a>: اروپا از امریکا و چین عقب است، اما گام‌ها نشان از سرعت رو به جلو دارد. پروژه‌های مستقل مانند Stargate آمریکا (۵۰۰ میلیارد دلار) و تآثیر مدل‌های چینی مانند Deepseek، این مقایسه را تایید می‌کند.</li>
+</ul>
+<hr>
+<h3>نتیجه‌گیری تحلیلی</h3>
+
+<ul>
+<li>این طرح <strong>نقطه عطفی برای اروپا</strong> است؛ بنای ساخت زیرساخت محاسباتی AI در سطح استراتژیک گذاشته شده است.</li>
+
+<li>اگر چالش‌هایی مانند تامین تراشه و تامین انرژی حل شود، ظرفیت‌های عظیمی برای <strong>تحقیق، توسعه استارتاپ‌ها، و تولید مدل‌های پیشرفته</strong> ایجاد خواهد شد.</li>
+
+<li>این پروژه نمایانگر ترکیب هوشمند سرمایه‌گذاری عمومی-خصوصی، استقلال فناوری و سیاست صنعتی همسو در قلب اتحادیه اروپا است.</li>
+</ul>
+<hr>
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <img src="/legacy/wp-content/uploads/2025/07/6fe1e33c-1d5e-4201-87d7-23df3aaf87c0-1024x510.png" alt="" loading="lazy" decoding="async"> 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <h4>این نمودار، روند پیشرفت پروژه &#8220;AI Gigafactories اروپا&#8221; را از سال ۲۰۲۴ تا ۲۰۲۹ نشان می‌دهد.<br><br>مراحل کلیدی:</h4>
+<ol>
+<li>
+<p><strong>۲۰۲۴ &#8211; طراحی و برنامه‌ریزی (10%)</strong></p>
+<ul>
+<li>
+<p>تنظیم اهداف، تدوین بودجه، شناسایی محل‌های احتمالی.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>۲۰۲۵ &#8211; اجرای پایلوت (35%)</strong></p>
+<ul>
+<li>
+<p>راه‌اندازی اولیه دو کارخانه در کشورهای مختلف.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>۲۰۲۶ &#8211; استقرار کامل (65%)</strong></p>
+<ul>
+<li>
+<p>احداث ۴ تا ۵ کارخانه و اتصال به زیرساخت‌های محاسباتی.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>۲۰۲۷ &#8211; بهینه‌سازی عملیاتی (80%)</strong></p>
+<ul>
+<li>
+<p>افزایش کارایی مصرف انرژی، سرمایش و بهره‌برداری از GPUها.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>۲۰۲۸ &#8211; توسعه اکوسیستم AI (90%)</strong></p>
+<ul>
+<li>
+<p>جذب استارتاپ‌ها، مراکز تحقیقاتی، دانشگاه‌ها و مدل‌سازها.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>۲۰۲۹ &#8211; ارزیابی نهایی و سیاست‌گذاری (100%)</strong></p>
+<ul>
+<li>
+<p>گزارش رسمی اتحادیه اروپا و تنظیم سیاست‌های پایدار.</p>
+</li>
+</ul>
+</li>
+</ol> 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <h3>کشورهای دارای <strong>AI Factory عملیاتی یا در حال استقرار</strong> (موج اول و دوم)</h3>
+<p>اطلاعات زیر از <strong>EuroHPC Joint Undertaking</strong> استخراج شده و شامل <a href="https://digital-strategy.ec.europa.eu/en/policies/ai-factories" target="_blank">۱۳ مرکز</a> در دو موج اجرا است:</p>
+<h3>موج اول (دسامبر ۲۰۲۴):</h3>
+<ul>
+<li>
+<p><strong>فنلاند</strong> – <strong>LUMI AIF</strong> در Kajaani (مجاور سوپرکامپیوتر LUMI)</p>
+</li>
+<li>
+<p><strong>آلمان</strong> – HammerHAI در دانشگاه اشتوتگارت</p>
+</li>
+<li>
+<p><strong>ایتالیا</strong> – IT4LIA در Bologna Tecnopolo</p>
+</li>
+<li>
+<p><strong>لوکزامبورگ</strong> – Meluxina‑AI در Bissen</p>
+</li>
+<li>
+<p><strong>اسپانیا</strong> – BSC AIF در Barcelona Supercomputing Centre (پروژه MareNostrum 5)</p>
+</li>
+<li>
+<p><strong>گریس</strong> – Pharos در GRNET، متصل به فوق‌کامپیوتر DAEDALUS</p>
+</li>
+<li>
+<p><strong>سوئد</strong> – MIMER در دانشگاه Linköping</p>
+</li>
+</ul>
+<h3>موج دوم (مارس ۲۰۲۵):</h3>
+<p>شش کشور جدید به جمع بالا پیوسته‌اند:</p>
+<ul>
+<li>
+<p><strong>اتریش</strong>, <strong>بلغارستان</strong>, <strong>فرانسه</strong>, <strong>آلمان</strong> (پروژه دوم), <strong>لهستان</strong>, <strong>اسلوانی</strong>.</p>
+</li>
+</ul>
+<hr>
+<h3>کشورهای در حال برنامه‌ریزی برای <strong>AI Gigafactory</strong> (سطح گیکافکتوری، سرمایه‌گذاری بزرگ‌تر)</h3>
+<h3>به‌روزرسانی‌ها و برنامه‌ریزی‌ها:</h3>
+<ul>
+<li>
+<p><strong>فرانسه، ایتالیا، اسپانیا، انگلستان</strong>، با همکاری نویدیا و اپراتورهای ابری (Domyn، Mistral AI، Nscale) در حال ساخت گیکافکتوری صنعتی هستند؛ مهم‌ترین نمونه:</p>
+<ul>
+<li>
+<p><strong>کارخانه 10,000 GPU</strong> در آلمان – توسط <a href="https://nvidianews.nvidia.com/news/europe-ai-infrastructure" target="_blank">Nvidia</a> برای طراحی/مهندسی صنعتی.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>دیگر کشورها در حال برنامه‌ریزی:</strong></p>
+<ul>
+<li>
+<p><strong>اتریش (وین)</strong> – درخواست رسمی برای اجرای پروژه با تمرکز بر انرژی پایدار و بازگردان حرارت .</p>
+</li>
+<li>
+<p><strong>بایرن (<a href="https://www.heise.de/en/news/Bavaria-and-Vienna-apply-as-locations-for-EU-funded-AI-gigafactories-10460089.html" target="_blank">آلمان</a>)</strong> – پروژه &#8220;Blue Swan&#8221; که شامل حضور قوی صنعت و زیرساخت‌های AI است.</p>
+</li>
+<li>
+<p><a href="https://www.datacenterdynamics.com/en/news/cities-across-europe-line-up-to-host-eus-ai-gigafactories/" target="_blank"><strong>چک</strong> </a>(پراگ) – پیشنهاد داده‌شده با مشارکت اپراتور Czech Radiocommunications.</p>
+</li>
+<li>
+<p><a href="https://www.datacenterdynamics.com/en/news/cities-across-europe-line-up-to-host-eus-ai-gigafactories/" target="_blank"><strong>هلند</strong> </a>– پروژه AI Gigafactory.NL در مراحل بررسی اولیه.</p>
+</li>
+<li>
+<p><strong>اسپانیا (Mora la Nova)</strong> – پیشنهاد توسط Telefónica و رهبران محلی.</p>
+</li>
+</ul>
+</li>
+</ul> 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <h3>جدول وضعیت کشورها و فاز پیشرفت</h3>
+<table>
+<thead>
+<tr>
+<th>کشور</th>
+<th>فاز</th>
+<th>وضعیت فعلی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>فنلاند</td>
+<td>مرحله ۱</td>
+<td>LUMI AIF مستقر، قبلاً اعلام‌شده</td>
+</tr>
+<tr>
+<td>آلمان</td>
+<td>مرحله ۱ و ۲</td>
+<td>HammerHAI + پروژه 10,000 GPU صنعتی در حال اجرا</td>
+</tr>
+<tr>
+<td>ایتالیا</td>
+<td>مرحله ۱</td>
+<td>IT4LIA فعال</td>
+</tr>
+<tr>
+<td>اسپانیا</td>
+<td>مرحله ۱</td>
+<td>BSC AIF + برنامه جایگزینی MareNostrum</td>
+</tr>
+<tr>
+<td>لوکزامبورگ</td>
+<td>مرحله ۱</td>
+<td>Meluxina-AI فعال</td>
+</tr>
+<tr>
+<td>سوئد</td>
+<td>مرحله ۱</td>
+<td>MIMER فعال</td>
+</tr>
+<tr>
+<td>یونان</td>
+<td>مرحله ۱</td>
+<td>Pharos فعال</td>
+</tr>
+<tr>
+<td>اتریش</td>
+<td>مرحله ۲</td>
+<td>در حال بررسی و برنامه</td>
+</tr>
+<tr>
+<td>بلغارستان</td>
+<td>مرحله ۲</td>
+<td>در مرحله برنامه‌ریزی</td>
+</tr>
+<tr>
+<td>فرانسه</td>
+<td>مرحله ۲</td>
+<td>برنامه‌ریزی و همکاری با Nvidia</td>
+</tr>
+<tr>
+<td>لهستان</td>
+<td>مرحله ۲</td>
+<td>در حال بررسی</td>
+</tr>
+<tr>
+<td>اسلوونی</td>
+<td>مرحله ۲</td>
+<td>در حال بررسی</td>
+</tr>
+<tr>
+<td>چک</td>
+<td>برنامه‌ریزی</td>
+<td>پیشنهاد اکوسیستم دیتا</td>
+</tr>
+<tr>
+<td>هلند</td>
+<td>برنامه‌ریزی</td>
+<td>AI Gigafactory.NL در مراحل اولیه</td>
+</tr>
+<tr>
+<td>اسپانیا (2)</td>
+<td>برنامه‌ریزی</td>
+<td>Mora la Nova برای گیکافکتوری</td>
+</tr>
+</tbody>
+</table>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <h3>تحلیل و اهمیت</h3>
+<ul>
+<li>
+<p><strong>فاز تثبیت</strong>: فنلاند، آلمان، ایتالیا، اسپانیا، سوئد، لوکزامبورگ و یونان در حال حاضر دارای AI Factory فعال هستند.</p>
+</li>
+<li>
+<p><strong>افق گیکافکتوری بزرگ</strong>: پهنه‌های جدید در اتریش، فرانسه، چک، هلند و اسپانیا در برنامه‌ریزی فاز بعدی قرار دارند که بخش گسترده‌تری از ظرفیت GPU اروپا را تشکیل خواهند داد.</p>
+</li>
+<li>
+<p><strong>اهداف بلندمدت</strong>: ایجاد ظرفیت 100k GPU در 3–5 گیکافکتوری، همراه با جوایز ملی، زیرساخت‌های پایدار و سرمایه‌گذاری صنعتی–آکادمیک.</p>
+</li>
+</ul>6:["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$28"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L12",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L12",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"فناوری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-06T12:42:29.000Z","children":"July 6, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["6"," ","min read"]}],[["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"راه‌اندازی AI Gigafactories در اروپا"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"اتحادیه اروپا ۷۶ پیشنهاد از شرکت‌های داخل و خارج EU دریافت کرده تا در ۱۶ کشور و ۶۰ مکان برای ساخت ایستگاه‌های عظیم پردازش هوش مصنوعی مشارکت کنند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$29"}}],"$L2a",null,"$L2b","$L2c","$L2d"]}]]}]
+2e:I[91684,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"default"]
+2f:I[25422,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"default"]
+30:I[35880,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"default"]
+14:["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"05"}]
+15:["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"Fahmio"}],["$","small",null,{"dir":"rtl","children":"فهمیو"}]]}]
+16:["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]
+17:["$","$L12","zobdino",{"href":"/en/products/zobdino","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"06"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"Zobdino"}],["$","small",null,{"dir":"rtl","children":"زبدینو"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+18:["$","$L12","idehjo",{"href":"/en/products/idehjo","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"07"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"IdehJo"}],["$","small",null,{"dir":"rtl","children":"ایده‌جو"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+19:["$","$L12","tasvia",{"href":"/en/products/tasvia","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"08"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"Tasvin"}],["$","small",null,{"dir":"rtl","children":"تسوین"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1a:["$","$L12","vayran",{"href":"/en/products/vayran","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"09"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"Vairan"}],["$","small",null,{"dir":"rtl","children":"وایران"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1b:["$","$L12","darmic",{"href":"/en/products/darmic","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"10"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"Darmic"}],["$","small",null,{"dir":"rtl","children":"دارمیک"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1c:["$","$L12","filmtrack",{"href":"/en/products/filmtrack","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"11"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"FilmTrack"}],["$","small",null,{"dir":"rtl","children":"فیلم‌ترک"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1d:["$","$L12","/en/news",{"href":"/en/news","children":"Technology News"}]
+1e:["$","$L12","/en/notes",{"href":"/en/notes","children":"Notes"}]
+1f:["$","$L12","/en/thesis",{"href":"/en/thesis","children":"Thesis"}]
+20:["$","$L12","/en/resume",{"href":"/en/resume","children":"Journey"}]
+21:["$","$L12","/en/about",{"href":"/en/about","children":"About"}]
+22:["$","$L12","/en/contact",{"href":"/en/contact","children":"Contact"}]
+23:["$","div",null,{"className":"FounderShell-module__amgdVa__actions","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__themeAction","children":["$","$L2e",null,{"locale":"en"}]}],["$","$L2f",null,{"locale":"en","className":"FounderShell-module__amgdVa__iconAction","ariaLabel":"Change language","children":["$","svg",null,{"viewBox":"0 0 24 24","children":[["$","circle",null,{"cx":"12","cy":"12","r":"9"}],["$","path",null,{"d":"M3.6 9h16.8M3.6 15h16.8M12 3c2.2 2.4 3.3 5.4 3.3 9S14.2 18.6 12 21c-2.2-2.4-3.3-5.4-3.3-9S9.8 5.4 12 3Z"}]]}]}],["$","$L12",null,{"href":"/en/contact","className":"FounderShell-module__amgdVa__iconAction","aria-label":"Contact","children":["$","svg",null,{"viewBox":"0 0 24 24","children":["$","path",null,{"d":"M4 5h16v14H4zM4 7l8 6 8-6"}]}]}],["$","$L30",null,{"locale":"en","className":"FounderShell-module__amgdVa__iconAction"}]]}]
+24:["$","details",null,{"className":"FounderShell-module__amgdVa__mobile","children":[["$","summary",null,{"aria-label":"Menu","children":["$","span",null,{"className":"FounderShell-module__amgdVa__menuIcon","children":[["$","i",null,{}],["$","i",null,{}],["$","i",null,{}]]}]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobilePanel","children":[["$","nav",null,{"children":[["$","$L12",null,{"href":"/en/products","children":"Products"}],[["$","$L12","/en/news",{"href":"/en/news","children":"Technology News"}],["$","$L12","/en/notes",{"href":"/en/notes","children":"Notes"}],["$","$L12","/en/thesis",{"href":"/en/thesis","children":"Thesis"}],["$","$L12","/en/resume",{"href":"/en/resume","children":"Journey"}],["$","$L12","/en/about",{"href":"/en/about","children":"About"}],["$","$L12","/en/contact",{"href":"/en/contact","children":"Contact"}]],["$","$L30",null,{"locale":"en","variant":"mobile"}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobileProducts","children":[["$","$L12","restyar",{"href":"/en/products/restyar","children":[["$","strong",null,{"children":"RestYar"}],["$","small",null,{"dir":"rtl","children":"رستیار"}]]}],["$","$L12","primesys",{"href":"/en/products/primesys","children":[["$","strong",null,{"children":"PrimeSYS"}],["$","small",null,{"dir":"rtl","children":"پرایم‌سیستم"}]]}],["$","$L12","linkresan",{"href":"/en/products/linkresan","children":[["$","strong",null,{"children":"LinkResan"}],["$","small",null,{"dir":"rtl","children":"لینک‌رسان"}]]}],["$","$L12","farsio",{"href":"/en/products/farsio","children":[["$","strong",null,{"children":"Farsio"}],["$","small",null,{"dir":"rtl","children":"فارسیو"}]]}],["$","$L12","fahmio",{"href":"/en/products/fahmio","children":[["$","strong",null,{"children":"Fahmio"}],["$","small",null,{"dir":"rtl","children":"فهمیو"}]]}],["$","$L12","zobdino",{"href":"/en/products/zobdino","children":[["$","strong",null,{"children":"Zobdino"}],["$","small",null,{"dir":"rtl","children":"زبدینو"}]]}],["$","$L12","idehjo",{"href":"/en/products/idehjo","children":[["$","strong",null,{"children":"IdehJo"}],["$","small",null,{"dir":"rtl","children":"ایده‌جو"}]]}],["$","$L12","tasvia",{"href":"/en/products/tasvia","children":[["$","strong",null,{"children":"Tasvin"}],["$","small",null,{"dir":"rtl","children":"تسوین"}]]}],["$","$L12","vayran",{"href":"/en/products/vayran","children":[["$","strong",null,{"children":"Vairan"}],["$","small",null,{"dir":"rtl","children":"وایران"}]]}],["$","$L12","darmic",{"href":"/en/products/darmic","children":[["$","strong",null,{"children":"Darmic"}],["$","small",null,{"dir":"rtl","children":"دارمیک"}]]}],["$","$L12","filmtrack",{"href":"/en/products/filmtrack","children":[["$","strong",null,{"children":"FilmTrack"}],["$","small",null,{"dir":"rtl","children":"فیلم‌ترک"}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobileTheme","children":["$","$L2e",null,{"locale":"en"}]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobileUtilities","children":["$","$L2f",null,{"locale":"en","ariaLabel":"Change language","children":"Change language"}]}]]}]]}]
+31:T1fb5,{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://amirmotefaker.ir/en/#person","name":"Amir Motefaker","alternateName":"امیر متفکر","url":"https://amirmotefaker.ir/en/about","mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/about#profile"},"image":{"@type":"ImageObject","url":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"},"description":"Amir Motefaker is an entrepreneur and builder of independent technology products across AI, FinTech, education, health, tourism, media and digital infrastructure.","jobTitle":"Entrepreneur and Technology Product Builder","sameAs":["https://github.com/AmirMotefaker","https://linkedin.com/in/amirmotefaker","https://x.com/AmirMotefaker","https://www.kaggle.com/amirmotefaker","https://www.instagram.com/amirmotefaker.ir","https://t.me/AmirMotefaker","https://wa.me/989127893644","https://ble.ir/amir_motefaker","https://rubika.ir/@AmirMotefaker","https://splus.ir/AmirMotefaker"],"knowsAbout":["Technology Entrepreneurship","Artificial Intelligence","Digital Product Development","FinTech","Education Technology","Health Technology","Travel Technology","Digital Media","Software Infrastructure","User Experience"],"owns":[{"@id":"https://amirmotefaker.ir/en/products/restyar#product"},{"@id":"https://amirmotefaker.ir/en/products/primesys#product"},{"@id":"https://amirmotefaker.ir/en/products/linkresan#product"},{"@id":"https://amirmotefaker.ir/en/products/farsio#product"},{"@id":"https://amirmotefaker.ir/en/products/fahmio#product"},{"@id":"https://amirmotefaker.ir/en/products/zobdino#product"},{"@id":"https://amirmotefaker.ir/en/products/idehjo#product"},{"@id":"https://amirmotefaker.ir/en/products/tasvia#product"},{"@id":"https://amirmotefaker.ir/en/products/vayran#product"},{"@id":"https://amirmotefaker.ir/en/products/darmic#product"},{"@id":"https://amirmotefaker.ir/en/products/filmtrack#product"}],"subjectOf":[{"@id":"https://amirmotefaker.ir/en/products/restyar#product"},{"@id":"https://amirmotefaker.ir/en/products/primesys#product"},{"@id":"https://amirmotefaker.ir/en/products/linkresan#product"},{"@id":"https://amirmotefaker.ir/en/products/farsio#product"},{"@id":"https://amirmotefaker.ir/en/products/fahmio#product"},{"@id":"https://amirmotefaker.ir/en/products/zobdino#product"},{"@id":"https://amirmotefaker.ir/en/products/idehjo#product"},{"@id":"https://amirmotefaker.ir/en/products/tasvia#product"},{"@id":"https://amirmotefaker.ir/en/products/vayran#product"},{"@id":"https://amirmotefaker.ir/en/products/darmic#product"},{"@id":"https://amirmotefaker.ir/en/products/filmtrack#product"}]},{"@type":"WebSite","@id":"https://amirmotefaker.ir/en/#website","name":"Official Website of Amir Motefaker","alternateName":"امیر متفکر","url":"https://amirmotefaker.ir/en","inLanguage":"en-US","publisher":{"@id":"https://amirmotefaker.ir/en/#person"},"about":{"@id":"https://amirmotefaker.ir/en/#person"},"hasPart":[{"@type":"CollectionPage","name":"Product Portfolio","url":"https://amirmotefaker.ir/en/products"},{"@type":"ProfilePage","name":"About Amir Motefaker","url":"https://amirmotefaker.ir/en/about"},{"@type":"CollectionPage","name":"Technology News","url":"https://amirmotefaker.ir/en/news"},{"@type":"CollectionPage","name":"Notes","url":"https://amirmotefaker.ir/en/notes"}]},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/restyar#product","name":"RestYar","url":"https://amirmotefaker.ir/en/products/restyar","description":"RestYar is an intelligent cafe and restaurant management platform that brings sales, inventory, customers, branches and daily operations together.","applicationCategory":"Cloud SaaS","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/primesys#product","name":"PrimeSYS","url":"https://amirmotefaker.ir/en/products/primesys","description":"PrimeSYS delivers technology solutions across software, AI and computer vision, hardware and business identification infrastructure.","applicationCategory":"Technology Company / Solutions","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/linkresan#product","name":"LinkResan","url":"https://amirmotefaker.ir/en/products/linkresan","description":"LinkResan is a link-management platform spanning smart shortening, click analytics, link-in-bio, QR, custom domains, teams and API workflows.","applicationCategory":"Link Management","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/farsio#product","name":"Farsio","url":"https://amirmotefaker.ir/en/products/farsio","description":"Farsio is a Persian-first AI toolkit for writing, understanding, correcting, translating, summarizing and consuming Persian content.","applicationCategory":"Persian AI Platform","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/fahmio#product","name":"Fahmio","url":"https://amirmotefaker.ir/en/products/fahmio","description":"Fahmio is an adaptive-learning platform with an intelligent tutor that aligns lessons, practice and learning paths with each learner.","applicationCategory":"Adaptive Learning System","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/zobdino#product","name":"Zobdino","url":"https://amirmotefaker.ir/en/products/zobdino","description":"Zobdino is a book-intelligence platform that turns reading files into Persian summaries, audio experiences and faster paths to understanding.","applicationCategory":"AI Book Intelligence","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/idehjo#product","name":"IdehJo","url":"https://amirmotefaker.ir/en/products/idehjo","description":"IdehJo is a startup-idea discovery platform for finding current product patterns, markets and opportunities worth exploring.","applicationCategory":"Innovation Intelligence","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/tasvia#product","name":"Tasvin","url":"https://amirmotefaker.ir/en/products/tasvia","description":"Tasvin is a financial-assistant platform for clearer business money flows, settlement and financial operations.","applicationCategory":"Business Settlement Platform","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/vayran#product","name":"Vairan","url":"https://amirmotefaker.ir/en/products/vayran","description":"Vairan is an AI-powered travel companion for destination discovery, trip planning and better access to authentic experiences across Iran.","applicationCategory":"AI Tourism Platform","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/darmic#product","name":"Darmic","url":"https://amirmotefaker.ir/en/products/darmic","description":"Darmic is a personal health intelligence platform for structured health information, analytical answers and clearer understanding of medical topics.","applicationCategory":"Personal Health Intelligence","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/en/products/filmtrack#product","name":"FilmTrack","url":"https://amirmotefaker.ir/en/products/filmtrack","description":"FilmTrack is an intelligent movie and series assistant for discovery, tracking and a more personalized viewing experience.","applicationCategory":"Movie & TV Platform","creator":{"@id":"https://amirmotefaker.ir/en/#person"},"inLanguage":"en-US"}]}25:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$31"}}]
+26:["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]
+32:T69f,M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z27:["$","footer",null,{"className":"FounderShell-module__amgdVa__footer","children":[["$","div",null,{"className":"wrap FounderShell-module__amgdVa__footerTop","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__footerIdentity","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__footerBrandTop","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__footerAvatar","children":["$","$L13",null,{"src":"/assets/profile/amir-motefaker.png","alt":"Amir Motefaker","width":52,"height":52}]}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerBrandCopy","children":[["$","strong",null,{"children":"Amir Motefaker"}],["$","small",null,{"children":"Entrepreneur & Tech Enthusiast"}]]}]]}],["$","p",null,{"children":"Building and developing digital products around real problems, user experience and practical technology."}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerSocials","aria-label":"Follow me","children":[["$","a","linkedin",{"href":"https://www.linkedin.com/in/amirmotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"LinkedIn","aria-label":"LinkedIn","children":["$","svg",null,{"role":"img","aria-label":"LinkedIn","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"}]}]}],["$","a","instagram",{"href":"https://www.instagram.com/amirmotefaker.ir","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"Instagram","aria-label":"Instagram","children":["$","svg",null,{"role":"img","aria-label":"Instagram","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"$32"}]}]}],"$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a"]}],"$L3b"]}],"$L3c","$L3d","$L3e"]}],"$L3f"]}]
+2a:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-gigafactories",{"children":["$","bdi",null,{"children":["#","AI Gigafactories"]}]}],["$","span","eu",{"children":["$","bdi",null,{"children":["#","EU"]}]}],["$","span","european-union",{"children":["$","bdi",null,{"children":["#","European Union"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","mistral-ai",{"children":["$","bdi",null,{"children":["#","Mistral AI"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}]]}]
+2b:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L12","legacy-9532",{"href":"/en/news/openai-با-broadcom-وارد-همکاری-ساخت-چیپ-سفارشی-میش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-14T08:35:06.000Z","children":"October 14, 2025"}],["$","h3",null,{"children":"OpenAI با Broadcom وارد همکاری ساخت چیپ سفارشی می‌شود"}],["$","p",null,{"children":"OpenAI اعلام کرده است که با Broadcom همکاری خواهد کرد تا اولین چیپ هوش مصنوعی اختصاصی خود را طراحی کنند، با هدف استقرار در زیرساخت محاسباتی عظیم در بازه زمانی ۲۰۲۶ تا ۲۰۲۹."}]]}],["$","$L12","legacy-9351",{"href":"/en/news/اتحادیه-اروپا-برنامه-۱٫۱-میلیارد-یورو","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-09T08:30:12.000Z","children":"October 9, 2025"}],["$","h3",null,{"children":"اتحادیه اروپا برنامه ۱٫۱ میلیارد یورویی را برای گسترش AI در صنایع کلیدی اعلام می‌کند"}],["$","p",null,{"children":"کمیسیون اروپا یک برنامه ۱٫۱ میلیارد یورویی (۱ میلیارد یورویی) با نام توسعه «Apply AI» را برای تقویت پیاده‌سازی هوش مصنوعی در بخش‌هایی مانند سلامت، انرژی، خودروسازی، داروسازی و تولید اعلام کرد تا وابستگی اروپا به فناوری‌های آمریکایی و چینی را کاهش دهد."}]]}],["$","$L12","legacy-9203",{"href":"/en/news/اتحادیه-اروپا-استراتژی-ai-جدیدی-برای-کاه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-05T09:41:19.000Z","children":"October 5, 2025"}],["$","h3",null,{"children":"اتحادیه اروپا استراتژی AI جدیدی برای کاهش وابستگی به فناوری‌های آمریکایی و چینی تدوین می‌کند"}],["$","p",null,{"children":"اتحادیه اروپا اعلام کرده در حال تدوین طرحی تحت عنوان «Apply AI Strategy» است؛ هدف آن ایجاد یک اکوسیستم مستقل و رقابت‌پذیر در حوزه‌ی هوش مصنوعی کاربردی است — یعنی تمرکز نه فقط بر تحقیق و مدل‌سازی، بلکه بر استفاده عملی از AI در صنایع و خدمات داخلی اروپا."}]]}]]}]]}]
+2c:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L12",null,{"href":"/en/news/ژاپن-قانون-هوش-مصنوعی-را-تصویب-کرد؛-پرچ","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"ژاپن قانون هوش مصنوعی را تصویب کرد؛ پرچمدار رگولاتوری AI در آسیا"}]]}],["$","$L12",null,{"href":"/en/news/تبلیغات-تولیدشده-توسط-ai-در-شبکه-بریتانی","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"تبلیغات تولیدشده توسط AI در شبکه بریتانیایی Channel 4"}]]}]]}]
+2d:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L12",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+33:["$","a","telegram",{"href":"https://t.me/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"Telegram","aria-label":"Telegram","children":["$","svg",null,{"role":"img","aria-label":"Telegram","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"}]}]}]
+40:T450,M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z34:["$","a","whatsapp",{"href":"https://wa.me/989127893644","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"WhatsApp","aria-label":"WhatsApp","children":["$","svg",null,{"role":"img","aria-label":"WhatsApp","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"$40"}]}]}]
+35:["$","a","github",{"href":"https://github.com/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"GitHub","aria-label":"GitHub","children":["$","svg",null,{"role":"img","aria-label":"GitHub","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"}]}]}]
+41:T511,M18.825 23.846c-.132.09-.264.09-.396.09-.198 0-.396-.03-.663-.03-.24 0-.462.015-.705.015-.132 0-.24-.075-.396-.255-2.286-3.313-4.981-7.489-6.574-10.244l-.001 7.124c0 .327.007.653.02.982.007.226.029.454.056.687.013.11-.036.177-.134.177l-.031.003s-.867.052-2.013.052c-1.036 0-1.733-.055-1.733-.055l-.03-.003c-.083 0-.137-.068-.129-.17.028-.234.044-.469.057-.705.013-.325.02-.654.02-.98l.001-.622c.001-3.164.003-5.81-.003-9.146 0-.414-.009-.828-.022-1.241a11.14 11.14 0 0 0-.064-.866c-.012-.087.037-.164.127-.164h.031s.959-.056 2.112-.056c1.014 0 1.634.056 1.634.056l.031.003c.083 0 .136.075.129.17a13.717 13.717 0 0 0-.062.817 30.08 30.08 0 0 0-.02 1.163v4.933h.004l6.443-6.524a5.55 5.55 0 0 0 .454-.508.7.7 0 0 1 .561-.279c.216 0 .435.014.651.014.135 0 .334-.023.671-.023.312 0 .615.008.922.008.08 0 .351-.014.528-.014.085 0 .144.052.144.124 0 .068-.029.142-.086.213a17.99 17.99 0 0 1-.768.896c-.44.48-1.031 1.034-1.67 1.681l-4.625 4.661-.011.017 5.654 7.635a.928.928 0 0 1 .164.325.215.215 0 0 1-.072.178zM7.272 3.417l-.887-.866c-.247-.241-.532-.513-.744-.754l-.03-.037c-.194-.227-.16-.39-.059-.529.265-.366.911-.776 1.791-.882a.727.727 0 0 1 .084-.005c.14 0 .27.056.372.167.161.172.47.788.616 1.084a.426.426 0 0 1 .042.177c0 .123-.064.235-.173.293a.597.597 0 0 1-.292.075.447.447 0 0 1-.256-.074z36:["$","a","kaggle",{"href":"https://www.kaggle.com/amirmotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"Kaggle","aria-label":"Kaggle","children":["$","svg",null,{"role":"img","aria-label":"Kaggle","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"$41"}]}]}]
+37:["$","a","x",{"href":"https://x.com/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"X","aria-label":"X","children":["$","svg",null,{"role":"img","aria-label":"X","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"}]}]}]
+38:["$","a","bale",{"href":"https://ble.ir/amir_motefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"Bale","aria-label":"Bale","children":["$","svg",null,{"role":"img","aria-label":"Bale","viewBox":"0 0 24 24","width":17,"height":17,"className":"$undefined","style":"$undefined","children":[["$","rect",null,{"x":"0","y":"0","width":"24","height":"24","rx":"7","fill":"#5FBE80"}],["$","text",null,{"x":"12","y":"16.6","textAnchor":"middle","fontSize":"12.5","fontWeight":"700","fill":"#ffffff","fontFamily":"inherit","children":"ب"}]]}]}]
+39:["$","a","rubika",{"href":"https://rubika.ir/@AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"Rubika","aria-label":"Rubika","children":["$","svg",null,{"role":"img","aria-label":"Rubika","viewBox":"0 0 24 24","width":17,"height":17,"className":"$undefined","style":"$undefined","children":[["$","rect",null,{"x":"0","y":"0","width":"24","height":"24","rx":"7","fill":"#5B54E8"}],["$","text",null,{"x":"12","y":"16.6","textAnchor":"middle","fontSize":"12.5","fontWeight":"700","fill":"#ffffff","fontFamily":"inherit","children":"ر"}]]}]}]
+3a:["$","a","soroush",{"href":"https://splus.ir/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"Soroush Plus","aria-label":"Soroush Plus","children":["$","svg",null,{"role":"img","aria-label":"Soroush Plus","viewBox":"0 0 24 24","width":17,"height":17,"className":"$undefined","style":"$undefined","children":[["$","rect",null,{"x":"0","y":"0","width":"24","height":"24","rx":"7","fill":"#F0823A"}],["$","text",null,{"x":"12","y":"16.6","textAnchor":"middle","fontSize":"12.5","fontWeight":"700","fill":"#ffffff","fontFamily":"inherit","children":"س"}]]}]}]
+3b:["$","div",null,{"className":"FounderShell-module__amgdVa__footerPortfolioBadge","children":[["$","strong",null,{"children":"11"}],["$","span",null,{"children":"independent products"}]]}]
+3c:["$","nav",null,{"className":"FounderShell-module__amgdVa__footerNavBlock","aria-label":"Quick Links","children":[["$","h3",null,{"children":"Quick Links"}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerNavLinks","children":[[["$","$L12","/en/news",{"href":"/en/news","children":["Technology News",["$","span",null,{"children":"↗"}]]}],["$","$L12","/en/notes",{"href":"/en/notes","children":["Notes",["$","span",null,{"children":"↗"}]]}],["$","$L12","/en/thesis",{"href":"/en/thesis","children":["Thesis",["$","span",null,{"children":"↗"}]]}],["$","$L12","/en/resume",{"href":"/en/resume","children":["Journey",["$","span",null,{"children":"↗"}]]}],["$","$L12","/en/about",{"href":"/en/about","children":["About",["$","span",null,{"children":"↗"}]]}],["$","$L12","/en/contact",{"href":"/en/contact","children":["Contact",["$","span",null,{"children":"↗"}]]}]],["$","$L12",null,{"href":"/en","children":["Home",["$","span",null,{"children":"↗"}]]}]]}]]}]
+3d:["$","div",null,{"className":"FounderShell-module__amgdVa__footerProductsBlock","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__footerProductsHead","children":[["$","h3",null,{"children":"Product Portfolio"}],["$","$L12",null,{"href":"/en/products","children":["Explore all products",["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerProductGrid","children":[["$","$L12","restyar",{"href":"/en/products/restyar","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"RestYar"}],["$","small",null,{"dir":"rtl","children":"رستیار"}]]}],["$","$L12","primesys",{"href":"/en/products/primesys","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"PrimeSYS"}],["$","small",null,{"dir":"rtl","children":"پرایم‌سیستم"}]]}],["$","$L12","linkresan",{"href":"/en/products/linkresan","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"LinkResan"}],["$","small",null,{"dir":"rtl","children":"لینک‌رسان"}]]}],["$","$L12","farsio",{"href":"/en/products/farsio","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"Farsio"}],["$","small",null,{"dir":"rtl","children":"فارسیو"}]]}],["$","$L12","fahmio",{"href":"/en/products/fahmio","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"Fahmio"}],["$","small",null,{"dir":"rtl","children":"فهمیو"}]]}],["$","$L12","zobdino",{"href":"/en/products/zobdino","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"Zobdino"}],["$","small",null,{"dir":"rtl","children":"زبدینو"}]]}]]}]]}]
+3e:["$","div",null,{"className":"FounderShell-module__amgdVa__footerContact","children":[["$","h3",null,{"children":"Contact"}],["$","a",null,{"href":"mailto:info@amirmotefaker.ir","dir":"ltr","children":"info@amirmotefaker.ir"}],["$","a",null,{"href":"tel:+989127893644","dir":"ltr","children":"09127893644"}],["$","span",null,{"children":"Qazvin, Iran"}],["$","$L12",null,{"href":"/en/contact","className":"FounderShell-module__amgdVa__footerContactCta","children":["Contact",["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]]}],["$","$L12",null,{"href":"/en/status","className":"FounderShell-module__amgdVa__footerStatusLink","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__statusDot","aria-hidden":"true"}],"Site Status"]}]]}]
+3f:["$","div",null,{"className":"wrap FounderShell-module__amgdVa__footerBottom","children":[["$","span",null,{"children":["© ","2026"," ","Amir Motefaker, Entrepreneur & Tech Enthusiast",". ","All rights reserved."]}],["$","nav",null,{"className":"FounderShell-module__amgdVa__footerLegal","aria-label":"Legal","children":[["$","$L12",null,{"href":"/en/privacy","children":"Privacy Policy"}],["$","$L12",null,{"href":"/en/terms","children":"Terms of Use"}],["$","$L12",null,{"href":"/en/cookies","children":"Cookie Policy"}],["$","$L12",null,{"href":"/en/press","children":"Press & Media"}],["$","a",null,{"href":"/sitemap.xml","children":"Sitemap"}],["$","a",null,{"href":"/feed.xml","children":"RSS Feed"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__footerDomain","children":"AmirMotefaker.ir"}]]}]
+c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+9:null
+e:[["$","title","0",{"children":"راه‌اندازی AI Gigafactories در اروپا | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"اتحادیه اروپا ۷۶ پیشنهاد از شرکت‌های داخل و خارج EU دریافت کرده تا در ۱۶ کشور و ۶۰ مکان برای ساخت ایستگاه‌های عظیم پردازش هوش مصنوعی مشارکت کنند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-ai-gigafactories-%D8%AF%D8%B1-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-ai-gigafactories-%D8%AF%D8%B1-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-ai-gigafactories-%D8%AF%D8%B1-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-ai-gigafactories-%D8%AF%D8%B1-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7/"}],["$","meta","16",{"property":"og:title","content":"راه‌اندازی AI Gigafactories در اروپا"}],["$","meta","17",{"property":"og:description","content":"اتحادیه اروپا ۷۶ پیشنهاد از شرکت‌های داخل و خارج EU دریافت کرده تا در ۱۶ کشور و ۶۰ مکان برای ساخت ایستگاه‌های عظیم پردازش هوش مصنوعی مشارکت کنند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%B1%D8%A7%D9%87%D8%A7%D9%86%D8%AF%D8%A7%D8%B2%DB%8C-ai-gigafactories-%D8%AF%D8%B1-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"راه‌اندازی AI Gigafactories در اروپا"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-07-06T12:42:29.000Z"}],["$","meta","27",{"property":"article:modified_time","content":"2025-07-06T13:07:33.000Z"}],["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","29",{"name":"twitter:title","content":"راه‌اندازی AI Gigafactories در اروپا"}],["$","meta","30",{"name":"twitter:description","content":"اتحادیه اروپا ۷۶ پیشنهاد از شرکت‌های داخل و خارج EU دریافت کرده تا در ۱۶ کشور و ۶۰ مکان برای ساخت ایستگاه‌های عظیم پردازش هوش مصنوعی مشارکت کنند."}],["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","32",{"name":"twitter:image:alt","content":"راه‌اندازی AI Gigafactories در اروپا"}],"$L42","$L43","$L44","$L45","$L46","$L47"]
+48:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+42:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+43:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+44:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+45:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+46:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+47:["$","$L48","38",{}]

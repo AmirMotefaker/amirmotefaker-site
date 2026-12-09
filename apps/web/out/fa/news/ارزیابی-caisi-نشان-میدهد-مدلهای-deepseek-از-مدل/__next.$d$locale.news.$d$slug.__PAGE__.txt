@@ -1,0 +1,145 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T827,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/ارزیابی-caisi-نشان-میدهد-مدلهای-deepseek-از-مدل#article","headline":"ارزیابی CAISI نشان می‌دهد مدل‌های DeepSeek از مدل‌های آمریکایی عقب مانده‌اند","description":"مرکز استانداردها و نوآوری هوش مصنوعی (CAISI) در مؤسسه NIST آمریکا ارزیابی‌ای از مدل‌های هوش مصنوعی شرکت چینی DeepSeek انجام داده است. نتایج نشان داده است که در معیارهای مختلف از جمله عملکرد، هزینه، امنیت و میزان پذیرش، مدل‌های DeepSeek پایین‌تر از مدل‌های مرجع آمریکایی قرار دارند.","inLanguage":"fa-IR","datePublished":"2025-10-02T11:10:07.000Z","dateModified":"2025-10-02T11:23:57.000Z","articleSection":"هوش مصنوعی","keywords":"AI, Alibaba, Anthropic, Baidu, DeepMind, DeepSeek, Google, jailbreaking, NIST, OpenAI, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/ارزیابی-caisi-نشان-میدهد-مدلهای-deepseek-از-مدل"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/ارزیابی-caisi-نشان-میدهد-مدلهای-deepseek-از-مدل#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/ارزیابی-caisi-نشان-میدهد-مدلهای-deepseek-از-مدل"}]}]}4:T22f6,<p>مرکز استانداردها و نوآوری هوش مصنوعی (CAISI) در مؤسسه <a href="https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks" target="_blank">NIST </a>آمریکا ارزیابی‌ای از مدل‌های هوش مصنوعی شرکت چینی <strong>DeepSeek</strong> انجام داده است. نتایج نشان داده است که در معیارهای مختلف از جمله عملکرد، هزینه، امنیت و میزان پذیرش، مدل‌های DeepSeek پایین‌تر از مدل‌های مرجع آمریکایی قرار دارند. <br>همچنین این ارزیابی به برخی نقاط ضعف امنیتی قابل توجه اشاره دارد: مدل‌های DeepSeek نسبت به تکنیک‌های هکِ عامل‌محور یا jailbreaking حساس‌تر هستند. <br>در گزارش گفته شده است که DeepSeek در چند مورد به گفتمان‌ها یا روایت‌های حزب کمونیست چین گرایش نشان داده است.</p>
+
+<p><strong>تحلیل:</strong></p>
+
+<ul>
+<li>این نتیجه، بازی ژئوپلیتیکی در حوزه هوش مصنوعی را روشن‌تر می‌کند: ارزیابی رسمی دولت آمریکا تأکید دارد که مدل‌های چینی در برخی جنبه‌ها هنوز نتوانسته‌اند به رقابت برآیند، به خصوص در امنیت و قابلیت اطمینان.</li>
+
+<li>با این حال، چنین ارزیابی‌هایی ممکن است منجر به محدودیت‌های بیشتر برای استفاده از مدل‌های چینی در پروژه‌های بین‌المللی، به خصوص در کشورهایی که با فشارهای امنیتی مواجه‌اند، شود.</li>
+
+<li>شرکت‌های چینی احتمالا تلاش بیشتری برای بهبود مدل‌ها، افزایش ایمنی و پیامدهای اخلاقی خواهند کرد تا در سبد انتخاب جهانی رقابت کنند.</li>
+
+<li>از منظر بازار، اگر کاربران و مشتریان بین‌المللی به ارزیابی‌های مستقل توجه کنند، برتری مدل‌های غربی ممکن است تقاضا را به سمت مدل‌های آمریکایی سوق دهد.</li>
+</ul>
+
+<h3>۱. <strong>ابعاد فنی و عملکردی</strong></h3>
+
+<ul>
+<li>گزارش CAISI/NIST نشان می‌دهد که مدل‌های <strong>DeepSeek</strong> (چین) از نظر:
+<ul>
+<li><strong>عملکرد (performance)</strong> → دقت پاسخ‌ها و توانایی در پردازش وظایف پیچیده پایین‌تر بوده‌اند.</li>
+
+<li><strong>هزینه (efficiency/cost)</strong> → احتمالاً بهینه‌سازی سخت‌افزاری و نرم‌افزاری آنها کمتر از مدل‌های آمریکایی مثل OpenAI، Anthropic یا Google DeepMind است.</li>
+
+<li><strong>امنیت (safety &amp; robustness)</strong> → نقطه ضعف جدی دارند؛ مخصوصاً در برابر <strong>jailbreaking و حملات عامل‌محور</strong>، که تهدیدهای مهم برای مدل‌های زبانی محسوب می‌شود.</li>
+
+<li><strong>پذیرش (adoption)</strong> → یعنی شرکت‌ها و توسعه‌دهندگان بین‌المللی کمتر حاضر به استفاده از این مدل‌ها هستند.</li>
+</ul>
+</li>
+</ul>
+
+<p>این ترکیب ضعف‌ها نشان می‌دهد که <strong>چین هنوز در فاز «catch-up» است</strong> و نتوانسته در تمام ابعاد هم‌سطح مدل‌های آمریکایی عمل کند.</p>
+<hr>
+<h3>۲. <strong>بُعد امنیتی</strong></h3>
+
+<ul>
+<li>آسیب‌پذیری در برابر <strong>jailbreak</strong> یعنی کاربران می‌توانند به راحتی محدودیت‌های ایمنی مدل را دور بزنند.</li>
+
+<li>در مقیاس کلان، این مسئله می‌تواند پیامدهای <strong>سایبری و اطلاعاتی</strong> داشته باشد؛ چرا که مدل‌های DeepSeek به‌عنوان یک «بک‌دور امنیتی» در نظر گرفته می‌شوند.</li>
+
+<li>این ضعف، خوراکی است برای دولت آمریکا تا استدلال کند: «مدل‌های چینی برای استفاده در پروژه‌های حساس یا زیرساختی امن نیستند.»</li>
+</ul>
+<hr>
+<h3>۳. <strong>بُعد سیاسی و ایدئولوژیک</strong></h3>
+
+<ul>
+<li>گزارش NIST اشاره می‌کند که در برخی خروجی‌ها، مدل‌های DeepSeek به <strong>روایت‌های حزب کمونیست چین (CCP narratives)</strong> گرایش نشان داده‌اند.</li>
+
+<li>این یعنی حتی در بعد محتوایی هم نوعی «سوگیری ایدئولوژیک» شناسایی شده است.</li>
+
+<li>چنین برچسبی عملاً مانعی خواهد بود برای پذیرش جهانی این مدل‌ها، مخصوصاً در کشورهایی که با نفوذ اطلاعاتی چین حساسیت دارند.</li>
+</ul>
+<hr>
+<h3>۴. <strong>پیامدهای ژئوپلیتیکی</strong></h3>
+
+<ul>
+<li>این گزارش بخشی از <strong>جنگ سرد فناوری</strong> بین آمریکا و چین است:
+<ul>
+<li>آمریکا با نشان دادن ضعف‌های DeepSeek، به متحدان خود (اروپا، آسیا، خاورمیانه) سیگنال می‌دهد که استفاده از مدل‌های چینی ریسک دارد.</li>
+
+<li>این رویکرد مشابه همان کاری است که در حوزه <strong>5G و هواوی</strong> انجام شد؛ ابتدا برچسب ناامن زدن، بعد محدودسازی استفاده در کشورهای هم‌پیمان.</li>
+</ul>
+</li>
+
+<li>در نتیجه، کشورهایی که بین فناوری غربی و چینی مردد هستند، بیشتر به سمت <strong>مدل‌های آمریکایی</strong> متمایل خواهند شد.</li>
+</ul>
+<hr>
+<h3>۵. <strong>پیامدهای بازار</strong></h3>
+
+<ul>
+<li><strong>برتری مدل‌های آمریکایی تقویت می‌شود</strong>؛ به ویژه OpenAI، Anthropic و Google DeepMind.</li>
+
+<li><strong>شرکت‌های چینی</strong> (مثل DeepSeek، Baidu و Alibaba Cloud) برای رقابت جهانی ناچار می‌شوند:
+<ul>
+<li>روی امنیت و مقاومت در برابر jailbreak سرمایه‌گذاری بیشتری کنند.</li>
+
+<li>استانداردهای اخلاقی و شفافیت خروجی‌ها را بهبود دهند تا اعتماد بین‌المللی جلب شود.</li>
+</ul>
+</li>
+
+<li>اما در کوتاه‌مدت، مشتریان بین‌المللی (به‌خصوص شرکت‌های غربی و چندملیتی) به سمت <strong>مدل‌های آمریکایی یا اروپایی</strong> خواهند رفت.</li>
+</ul>
+<hr>
+<h3>۶. <strong>جمع‌بندی</strong></h3>
+
+<p>این ارزیابی NIST صرفاً یک گزارش فنی نیست؛ بلکه بخشی از <strong>نبرد روایت‌ها و مشروعیت در عرصه هوش مصنوعی</strong> است.</p>
+
+<ul>
+<li>از نظر <strong>فنی</strong>: DeepSeek عقب‌تر است، مخصوصاً در امنیت.</li>
+
+<li>از نظر <strong>سیاسی</strong>: چین متهم به «ایدئولوژیک کردن» مدل‌هایش می‌شود.</li>
+
+<li>از نظر <strong>بازار</strong>: اعتماد جهانی به سمت مدل‌های آمریکایی تقویت می‌شود، و مدل‌های چینی بیشتر در بازار داخلی چین یا در کشورهای همسو با چین باقی خواهند ماند.<br><br>
+<p><strong>پرایم سیستم: راهکار هوشمند برای مدیریت رستوران‌ها</strong><br>پرایم سیستم، پلتفرم ابری پیشرو، با فناوری‌های ۲۰۲۵ مثل AI و IoT، تجربه مشتری را متحول کرده و فروش را ۳۰۰% افزایش می‌دهد. پرایم سیستم هزینه‌ها را ۳۰% کاهش داده و با منوی دیجیتال، سفارش‌گیری را هوشمند می‌سازد. پرایم سیستم، شریک مطمئن برای موفقیت است، پرایم سیستم، آینده F&amp;B را می‌سازد! پرایم سیستم، با پشتیبانی محلی در قزوین و زنجان، کسب‌وکارتان را به اوج می‌رساند.<br><br></p>
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>
+</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-02T11:10:07.000Z","children":"۱۰ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"ارزیابی CAISI نشان می‌دهد مدل‌های DeepSeek از مدل‌های آمریکایی عقب مانده‌اند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"مرکز استانداردها و نوآوری هوش مصنوعی (CAISI) در مؤسسه NIST آمریکا ارزیابی‌ای از مدل‌های هوش مصنوعی شرکت چینی DeepSeek انجام داده است. نتایج نشان داده است که در معیارهای مختلف از جمله عملکرد، هزینه، امنیت و میزان پذیرش، مدل‌های DeepSeek پایین‌تر از مدل‌های مرجع آمریکایی قرار دارند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","alibaba",{"children":["$","bdi",null,{"children":["#","Alibaba"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","baidu",{"children":["$","bdi",null,{"children":["#","Baidu"]}]}],["$","span","deepmind",{"children":["$","bdi",null,{"children":["#","DeepMind"]}]}],["$","span","deepseek",{"children":["$","bdi",null,{"children":["#","DeepSeek"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","jailbreaking",{"children":["$","bdi",null,{"children":["#","jailbreaking"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10589",{"href":"/fa/news/جنگ-سرد-ai-که-همهچیز-را-بازتعریف-میکن","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-11T08:32:02.000Z","children":"۲۰ آبان ۱۴۰۴"}],["$","h3",null,{"children":"جنگ سرد AI که همه‌چیز را بازتعریف می‌کند"}],["$","p",null,{"children":"این خبر نشان می‌دهد AI دیگر فقط تکنولوژی نیست بلکه میدان ژئوپلیتیکی است. برای کشورها، شرکت‌ها و سرمایه‌گذاران پیام روشن است: «تسخیر زنجیره تأمین AI و تراشه‌ها به‌مثابه قدرت ملی است»."}]]}],["$","$L3","legacy-10484",{"href":"/fa/news/jensen-huang-دوباره-تأکید-کرد-کسبوکار-هوش-مصنو","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-07T19:05:16.000Z","children":"۱۶ آبان ۱۴۰۴"}],["$","h3",null,{"children":"Jensen Huang دوباره تأکید کرد: کسب‌وکار هوش مصنوعی با حباب اینترنت متفاوت است"}],["$","p",null,{"children":"این دیدگاه از سمت یک بازیگر اصلی بازار (NVIDIA) بسیار اهمیت دارد. یعنی: نه صرفاً هیجان فناورانه بلکه تقاضای محاسباتی واقعی در حال تحقق است."}]]}],["$","$L3","legacy-10286",{"href":"/fa/news/پیشبینی-افزایش-چشمگیر-مدلهای-frontier-ai-با","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-01T08:56:05.000Z","children":"۱۰ آبان ۱۴۰۴"}],["$","h3",null,{"children":"پیش‌بینی افزایش چشمگیر مدل‌های frontier AI با آستانه محاسبه بالا"}],["$","p",null,{"children":"این پیش‌بینی نشان می‌دهد که رقابت بر سر قدرت محاسباتی بالا (Compute) در AI به سطح مقررات خواهد رسید، یعنی برخی مدل‌ها ممکن است به دلیل مصرف شدید محاسباتی تحت کنترل مقررات قرار گیرند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/قراردادهای-زیرساختی-میلیارد-دلاری-در","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"قراردادهای زیرساختی میلیارد دلاری در پس‌زمینه «رشد انفجاری AI»"}]]}],["$","$L3",null,{"href":"/fa/news/افزایش-چشمگیر-پیشبینی-سرمایهگذار","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"افزایش چشمگیر پیش‌بینی سرمایه‌گذاری زیرساخت AI توسط تحلیلگران Citi"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ارزیابی CAISI نشان می‌دهد مدل‌های DeepSeek از مدل‌های آمریکایی عقب مانده‌اند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"مرکز استانداردها و نوآوری هوش مصنوعی (CAISI) در مؤسسه NIST آمریکا ارزیابی‌ای از مدل‌های هوش مصنوعی شرکت چینی DeepSeek انجام داده است. نتایج نشان داده است که در معیارهای مختلف از جمله عملکرد، هزینه، امنیت و میزان پذیرش، مدل‌های DeepSeek پایین‌تر از مدل‌های مرجع آمریکایی قرار دارند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%B1%D8%B2%DB%8C%D8%A7%D8%A8%DB%8C-caisi-%D9%86%D8%B4%D8%A7%D9%86-%D9%85%DB%8C%D8%AF%D9%87%D8%AF-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-deepseek-%D8%A7%D8%B2-%D9%85%D8%AF%D9%84/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%B1%D8%B2%DB%8C%D8%A7%D8%A8%DB%8C-caisi-%D9%86%D8%B4%D8%A7%D9%86-%D9%85%DB%8C%D8%AF%D9%87%D8%AF-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-deepseek-%D8%A7%D8%B2-%D9%85%D8%AF%D9%84/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%B1%D8%B2%DB%8C%D8%A7%D8%A8%DB%8C-caisi-%D9%86%D8%B4%D8%A7%D9%86-%D9%85%DB%8C%D8%AF%D9%87%D8%AF-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-deepseek-%D8%A7%D8%B2-%D9%85%D8%AF%D9%84/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%B1%D8%B2%DB%8C%D8%A7%D8%A8%DB%8C-caisi-%D9%86%D8%B4%D8%A7%D9%86-%D9%85%DB%8C%D8%AF%D9%87%D8%AF-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-deepseek-%D8%A7%D8%B2-%D9%85%D8%AF%D9%84/"}],["$","meta","16",{"property":"og:title","content":"ارزیابی CAISI نشان می‌دهد مدل‌های DeepSeek از مدل‌های آمریکایی عقب مانده‌اند"}],["$","meta","17",{"property":"og:description","content":"مرکز استانداردها و نوآوری هوش مصنوعی (CAISI) در مؤسسه NIST آمریکا ارزیابی‌ای از مدل‌های هوش مصنوعی شرکت چینی DeepSeek انجام داده است. نتایج نشان داده است که در معیارهای مختلف از جمله عملکرد، هزینه، امنیت و میزان پذیرش، مدل‌های DeepSeek پایین‌تر از مدل‌های مرجع آمریکایی قرار دارند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%B1%D8%B2%DB%8C%D8%A7%D8%A8%DB%8C-caisi-%D9%86%D8%B4%D8%A7%D9%86-%D9%85%DB%8C%D8%AF%D9%87%D8%AF-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-deepseek-%D8%A7%D8%B2-%D9%85%D8%AF%D9%84/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}]
+f:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+15:true
+2f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1c:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1d:["$","meta","24",{"property":"og:image:alt","content":"ارزیابی CAISI نشان می‌دهد مدل‌های DeepSeek از مدل‌های آمریکایی عقب مانده‌اند"}]
+1e:["$","meta","25",{"property":"og:type","content":"article"}]
+1f:["$","meta","26",{"property":"article:published_time","content":"2025-10-02T11:10:07.000Z"}]
+20:["$","meta","27",{"property":"article:modified_time","content":"2025-10-02T11:23:57.000Z"}]
+21:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","29",{"name":"twitter:title","content":"ارزیابی CAISI نشان می‌دهد مدل‌های DeepSeek از مدل‌های آمریکایی عقب مانده‌اند"}]
+23:["$","meta","30",{"name":"twitter:description","content":"مرکز استانداردها و نوآوری هوش مصنوعی (CAISI) در مؤسسه NIST آمریکا ارزیابی‌ای از مدل‌های هوش مصنوعی شرکت چینی DeepSeek انجام داده است. نتایج نشان داده است که در معیارهای مختلف از جمله عملکرد، هزینه، امنیت و میزان پذیرش، مدل‌های DeepSeek پایین‌تر از مدل‌های مرجع آمریکایی قرار دارند."}]
+24:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+25:["$","meta","32",{"name":"twitter:image:alt","content":"ارزیابی CAISI نشان می‌دهد مدل‌های DeepSeek از مدل‌های آمریکایی عقب مانده‌اند"}]
+26:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+27:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+28:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+29:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2a:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2b:["$","$L2f","38",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

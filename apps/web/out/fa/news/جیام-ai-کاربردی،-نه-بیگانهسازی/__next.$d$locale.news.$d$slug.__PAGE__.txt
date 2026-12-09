@@ -1,0 +1,183 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6ba,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/جیام-ai-کاربردی،-نه-بیگانهسازی#article","headline":"جنرال موتورز: AI کاربردی، نه بیگانه‌سازی","description":"شرکت General Motors (GM) در مصاحبه با Axios تاکید کرد که به‌جای اتکا به ربات‌های با نمایشگرهای آینده‌گرا، از هوش مصنوعی برای بهبود کیفیت خودرو، افزایش ایمنی و ارتقای تولید استفاده می‌کند.","inLanguage":"fa-IR","datePublished":"2025-08-21T08:01:54.000Z","dateModified":"2025-08-21T08:04:47.000Z","articleSection":"خودرو","keywords":"AI, Automotive Industry, General Motors, Tesla, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/جیام-ai-کاربردی،-نه-بیگانهسازی"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/جیام-ai-کاربردی،-نه-بیگانهسازی#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"خودرو","item":"https://amirmotefaker.ir/fa/news/جیام-ai-کاربردی،-نه-بیگانهسازی"}]}]}4:T29a4,<p><strong>سیاست عملی گرایانه در خودروسازی</strong><br>شرکت <a href="https://www.axios.com/2025/08/20/artificial-intelligence-ai-gm" target="_blank"><strong>General Motors (GM)</strong></a> در مصاحبه با Axios تاکید کرد که به‌جای اتکا به ربات‌های با نمایشگرهای آینده‌گرا، <strong>از هوش مصنوعی برای بهبود کیفیت خودرو، افزایش ایمنی و ارتقای تولید</strong> استفاده می‌کند.</p>
+
+<ul>
+<li>AI در حال حاضر ۱۵٪ از کد نرم‌افزاری آن‌ها را می‌نویسد، خطاها را ده برابر بهتر شناسایی می‌کند.</li>
+
+<li>در مسابقات اتومبیل‌رانی نیز برای بهبود عملکرد استفاده می‌شود.</li>
+
+<li>تستی از کاربرد AI به‌صورت عملی و بهره‌ورانه در صنعت.</li>
+</ul>
+
+<h4>1. مقدمه: تغییر رویکرد در صنعت خودرو</h4>
+
+<p>شرکت <strong>جنرال موتورز (GM)</strong> در آگوست ۲۰۲۵ اعلام کرد که مسیر خود در توسعه و استفاده از هوش مصنوعی را بر پایه <strong>کاربردگرایی و همزیستی با نیروی انسانی</strong> بنا خواهد کرد. این استراتژی با شعار «AI کاربردی، نه بیگانه‌سازی» به‌طور مستقیم به نگرانی‌های عمومی درباره از دست رفتن شغل‌ها و «غیرانسانی شدن صنعت» پاسخ می‌دهد. GM تأکید می‌کند که آینده‌ی خودروهای هوشمند تنها در <em>اتوماتیک کردن همه‌چیز</em> خلاصه نمی‌شود، بلکه در <em>توانمندسازی کارکنان، بهبود تجربه‌ی مشتری و افزایش بهره‌وری</em> ریشه دارد.</p>
+<hr>
+<h4>2. اهداف کلیدی GM در استفاده از AI</h4>
+
+<ol>
+<li><strong>اتوماسیون همراه با انسان (Human-in-the-loop):</strong><br>به‌جای جایگزینی کامل نیروی انسانی، GM در بخش‌های طراحی، تولید و خدمات پس از فروش از مدل‌های هوش مصنوعی به‌عنوان <em>کمک‌کننده</em> استفاده می‌کند.</li>
+
+<li><strong>ایمنی و قابلیت اعتماد در خودروهای خودران:</strong><br>GM به‌جای مسابقه‌ی صرف برای «خودران کامل» (Full Autonomy)، به سمت <strong>هوش مصنوعی تقویتی (Assistive AI)</strong> حرکت می‌کند تا در کنار راننده کار کند، نه به جای او.</li>
+
+<li><strong>کاهش پیچیدگی فرایندها:</strong><br>از <strong>مدل‌های مولتی‌مودال AI</strong> برای تحلیل هم‌زمان داده‌های حسگرها، گزارش‌های خط تولید و بازخورد مشتری استفاده می‌شود تا تصمیم‌گیری سریع‌تر و دقیق‌تر باشد.</li>
+
+<li><strong>تمرکز بر رضایت مشتری:</strong><br>استفاده از AI در سیستم‌های خدمات مشتری، تعمیر و نگهداری پیش‌بینانه (Predictive Maintenance) و حتی <em>شخصی‌سازی تجربه رانندگی</em> از طریق تنظیم خودکار داشبورد یا هوش مصنوعی همراه در خودرو.</li>
+</ol>
+<hr>
+<h4>3. تفاوت استراتژی GM با رقبا</h4>
+
+<ul>
+<li><strong>تسلا (Tesla):</strong> تمرکز بیشتر بر خودران کامل و حذف نقش راننده.</li>
+
+<li><strong>فورد (Ford):</strong> استفاده محدودتر از AI در لجستیک و کارخانه‌ها.</li>
+
+<li><strong>GM:</strong> تأکید بر <em>کاربردپذیری تدریجی و همزیستی با انسان</em> → کاهش ریسک اجتماعی و ایجاد اعتماد عمومی.</li>
+</ul>
+
+<p>این تفاوت استراتژیک می‌تواند مزیت رقابتی GM باشد، زیرا نگرانی‌های اتحادیه‌های کارگری، قانون‌گذاران و مشتریان درباره‌ی «از دست رفتن کنترل» را برطرف می‌کند.</p>
+<hr>
+<h4>4. پیامدهای اقتصادی و صنعتی</h4>
+
+<ul>
+<li><strong>کاهش هزینه‌های تولید:</strong> استفاده از AI برای <em>تشخیص عیوب در لحظه</em> باعث کاهش خطا و افزایش کیفیت می‌شود.</li>
+
+<li><strong>رشد فروش خودروهای نیمه‌خودران:</strong> بازار هدف بزرگ‌تر، زیرا کاربران راحت‌تر به AI اعتماد می‌کنند وقتی بدانند «کنترل نهایی همچنان با انسان است».</li>
+
+<li><strong>حفظ اشتغال:</strong> GM با این رویکرد تصویر یک برند مسئولیت‌پذیر را در برابر افکار عمومی تقویت می‌کند.</li>
+</ul>
+<hr>
+<h4>5. تحلیل کلان</h4>
+
+<p>این استراتژی GM را در دسته‌ی «AI برای توانمندسازی» (Enablement AI) قرار می‌دهد، در مقابل استراتژی‌هایی که صرفاً به دنبال <strong>جایگزینی انسان با ماشین</strong> هستند. چنین رویکردی می‌تواند در آینده باعث شکل‌گیری یک استاندارد جدید در صنعت خودرو شود:</p>
+
+<blockquote>
+<p><strong>خودروی هوشمند، شریک راننده است؛ نه جایگزین او.</strong></p>
+</blockquote>
+<hr>
+<h4>6. جمع‌بندی</h4>
+
+<p>جنرال موتورز با رویکرد «AI کاربردی، نه بیگانه‌سازی» در حقیقت یک پیام دوگانه ارسال می‌کند:</p>
+
+<ol>
+<li><strong>به صنعت:</strong> تمرکز بر AI متوازن و ایمن می‌تواند پایداری بیشتری ایجاد کند.</li>
+
+<li><strong>به جامعه:</strong> هوش مصنوعی اگر درست استفاده شود، تهدیدی برای انسان نیست بلکه ابزاری برای ارتقا و همزیستی است.</li>
+</ol>
+
+<h3>جدول مقایسه‌ای استراتژی هوش مصنوعی در خودروسازان بزرگ</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>شاخص/شرکت</th>
+<th><strong>جنرال موتورز (GM)</strong></th>
+<th><strong>تسلا (Tesla)</strong></th>
+<th><strong>فورد (Ford)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>فلسفه استفاده از AI</strong></td>
+<td><strong>AI کاربردی و قابل اعتماد</strong> – تمرکز بر کمک به راننده، نه جایگزینی کامل انسان</td>
+<td><strong>AI رادیکال و خودران کامل</strong> – هدف، حذف نیاز به راننده در آینده</td>
+<td><strong>AI تدریجی و متوازن</strong> – ترکیب قابلیت‌های خودران با خدمات مشتری</td>
+</tr>
+<tr>
+<td><strong>کاربرد کلیدی</strong></td>
+<td>کمک‌راننده هوشمند (Super Cruise)، بهینه‌سازی زنجیره تأمین، مدیریت کیفیت تولید</td>
+<td>رانندگی خودکار (Autopilot, FSD)، شبکه یادگیری جمعی از داده‌های کاربران</td>
+<td>دستیار راننده BlueCruise، تحلیل داده‌های رانندگی، سرویس‌های ناوگان تجاری</td>
+</tr>
+<tr>
+<td><strong>سطح خودران (SAE)</strong></td>
+<td>سطح ۲–۳ (نیمه‌خودران با نیاز به نظارت انسان)</td>
+<td>سطح ۲+ (ادعا برای سطح ۴–۵ در آینده اما هنوز تأیید نشده)</td>
+<td>سطح ۲–۳</td>
+</tr>
+<tr>
+<td><strong>تمرکز بر کاربر نهایی</strong></td>
+<td>افزایش ایمنی، کاهش استرس رانندگی، طراحی کاربرپسند برای عموم</td>
+<td>ارائه تجربه تکنولوژیک پیشرفته برای مشتریان ماجراجو و Early Adopterها</td>
+<td>ارائه تجربه روان و پایدار برای بازار انبوه (مخصوصاً ناوگان‌های تجاری و حمل‌ونقل شهری)</td>
+</tr>
+<tr>
+<td><strong>سرمایه‌گذاری در AI</strong></td>
+<td>مشارکت با مایکروسافت Azure برای پردازش ابری + سرمایه‌گذاری در Cruise AI</td>
+<td>توسعه داخلی سخت‌افزار و نرم‌افزار AI (Dojo, FSD Chip)</td>
+<td>همکاری با Argo AI (پیش‌تر) و حالا سرمایه‌گذاری در پلتفرم‌های SaaS مبتنی بر AI</td>
+</tr>
+<tr>
+<td><strong>مزیت رقابتی</strong></td>
+<td>اعتماد و مقبولیت اجتماعی (AI غیر بیگانه‌ساز)</td>
+<td>نوآوری سریع، رهبری در داده‌های جاده‌ای و بازاریابی AI-first</td>
+<td>انعطاف در مقیاس‌پذیری و استفاده تجاری از ناوگان‌های AI محور</td>
+</tr>
+<tr>
+<td><strong>چالش‌ها</strong></td>
+<td>ریسک عقب‌ماندن در برابر تسلا از نظر سرعت نوآوری</td>
+<td>چالش‌های قانونی و ایمنی بالا، انتقاد از تست در جاده‌های عمومی</td>
+<td>نیاز به نوآوری سریع‌تر در رقابت با GM و تسلا</td>
+</tr>
+<tr>
+<td><strong>چشم‌انداز ۵ ساله (۲۰۳۰)</strong></td>
+<td>تبدیل به رهبر AI <strong>کاربردی و قابل اعتماد</strong> در خودروهای هوشمند</td>
+<td>تلاش برای تحقق خودران کامل (ولی با ریسک بالای شکست)</td>
+<td>تثبیت جایگاه در بازار <strong>ناوگان‌های تجاری AI محور</strong></td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<p>🔑 <strong>نتیجه تحلیلی:</strong></p>
+
+<ul>
+<li><strong>جنرال موتورز</strong> استراتژی <strong>“AI برای انسان‌ها”</strong> را انتخاب کرده که بیشتر بر اعتماد و پذیرش عمومی تکیه دارد.</li>
+
+<li><strong>تسلا</strong> مسیر پرریسک ولی پیشرو <strong>“AI به جای انسان”</strong> را دنبال می‌کند.</li>
+
+<li><strong>فورد</strong> با رویکرد <strong>میانه و تدریجی</strong>، در بازار ناوگان‌های تجاری می‌تواند یک مزیت پایدار بسازد.</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"خودرو"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-21T08:01:54.000Z","children":"۳۰ مرداد ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","خودرو",{"className":"NewsExperience-module__WTt2zq__catChip","children":"خودرو"}],["$","span","صنعت",{"className":"NewsExperience-module__WTt2zq__catChip","children":"صنعت"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"جنرال موتورز: AI کاربردی، نه بیگانه‌سازی"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"شرکت General Motors (GM) در مصاحبه با Axios تاکید کرد که به‌جای اتکا به ربات‌های با نمایشگرهای آینده‌گرا، از هوش مصنوعی برای بهبود کیفیت خودرو، افزایش ایمنی و ارتقای تولید استفاده می‌کند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+27:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+28:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","automotive-industry",{"children":["$","bdi",null,{"children":["#","Automotive Industry"]}]}],["$","span","general-motors",{"children":["$","bdi",null,{"children":["#","General Motors"]}]}],["$","span","tesla",{"children":["$","bdi",null,{"children":["#","Tesla"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12021",{"href":"/fa/news/ai-عامل-۳۴٪-رشد-بهرهوری-در-صنایع-تولیدی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-17T11:14:43.000Z","children":"۲۶ آذر ۱۴۰۴"}],["$","h3",null,{"children":"AI عامل ۳۴٪ رشد بهره‌وری در صنایع تولیدی تا ۲۰۳۰، تمرکز روی رباتیک"}],["$","p",null,{"children":"تولید را اتوماتیک می‌کند، ممکن است ۲۰٪ هزینه‌های تولیدی را کم کند و بحث‌های شغلی را افزایش دهد."}]]}],["$","$L3","legacy-11966",{"href":"/fa/news/ربوتاکسی-تسلا-cybercab-با-ai-کامل-خودران-رونمای","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-15T09:31:54.000Z","children":"۲۴ آذر ۱۴۰۴"}],["$","h3",null,{"children":"ربوتاکسی تسلا Cybercab با AI کامل خودران رونمایی شد، دقت ۹۸٪ در رانندگی شهری"}],["$","p",null,{"children":"حمل‌ونقل خودران را واقعی می‌کند، ممکن است ۲۵٪ بازار تاکسی را تغییر دهد و رقابت با Waymo را شدیدتر سازد."}]]}],["$","$L3","legacy-7420",{"href":"/fa/news/ایلان-ماسک-آینده-تسلا-را-روی-ابتکار-optimus-آ","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-07T11:12:35.000Z","children":"۱۶ شهریور ۱۴۰۴"}],["$","h3",null,{"children":"ایلان ماسک آینده تسلا را روی ابتکار Optimus آن شرط بندی می‌کند"}],["$","p",null,{"children":"این استراتژی، در حالی که فروش خودروهای الکتریکی (EV) تسلا در حال کاهش است، نشان‌دهنده شرط‌بندی جسورانه ماسک بر رباتیک است. این تحلیل بر اساس گزارش‌های Fortune، Investopedia و Gizmodo، به بررسی جزئیات بیانیه ماسک، برنامه Master Plan، چالش‌های تولید، رقابت در بازار، نظرات تحلیلگران، و تأثیرات بالقوه بر تسلا و صنعت می‌پرد"}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/رونمایی-گوگل-پیکسل-۱۰-با-ai-هوشمند","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"رونمایی گوگل پیکسل ۱۰ با AI هوشمند"}]]}],["$","$L3",null,{"href":"/fa/news/احتمال-بالای-جایگاه-۵۰۰-میلیارد-دلاری","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"احتمال بالای جایگاه ۵۰۰ میلیارد دلاری برای OpenAI"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"جنرال موتورز: AI کاربردی، نه بیگانه‌سازی | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"شرکت General Motors (GM) در مصاحبه با Axios تاکید کرد که به‌جای اتکا به ربات‌های با نمایشگرهای آینده‌گرا، از هوش مصنوعی برای بهبود کیفیت خودرو، افزایش ایمنی و ارتقای تولید استفاده می‌کند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%AC%DB%8C%D8%A7%D9%85-ai-%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%DB%8C%D8%8C-%D9%86%D9%87-%D8%A8%DB%8C%DA%AF%D8%A7%D9%86%D9%87%D8%B3%D8%A7%D8%B2%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AC%DB%8C%D8%A7%D9%85-ai-%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%DB%8C%D8%8C-%D9%86%D9%87-%D8%A8%DB%8C%DA%AF%D8%A7%D9%86%D9%87%D8%B3%D8%A7%D8%B2%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AC%DB%8C%D8%A7%D9%85-ai-%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%DB%8C%D8%8C-%D9%86%D9%87-%D8%A8%DB%8C%DA%AF%D8%A7%D9%86%D9%87%D8%B3%D8%A7%D8%B2%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AC%DB%8C%D8%A7%D9%85-ai-%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%DB%8C%D8%8C-%D9%86%D9%87-%D8%A8%DB%8C%DA%AF%D8%A7%D9%86%D9%87%D8%B3%D8%A7%D8%B2%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"جنرال موتورز: AI کاربردی، نه بیگانه‌سازی"}],["$","meta","17",{"property":"og:description","content":"شرکت General Motors (GM) در مصاحبه با Axios تاکید کرد که به‌جای اتکا به ربات‌های با نمایشگرهای آینده‌گرا، از هوش مصنوعی برای بهبود کیفیت خودرو، افزایش ایمنی و ارتقای تولید استفاده می‌کند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%AC%DB%8C%D8%A7%D9%85-ai-%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%DB%8C%D8%8C-%D9%86%D9%87-%D8%A8%DB%8C%DA%AF%D8%A7%D9%86%D9%87%D8%B3%D8%A7%D8%B2%DB%8C/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"جنرال موتورز: AI کاربردی، نه بیگانه‌سازی"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-08-21T08:01:54.000Z"}],["$","meta","27",{"property":"article:modified_time","content":"2025-08-21T08:04:47.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}]}],"$L26"]}]
+f:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+15:true
+29:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1c:["$","meta","29",{"name":"twitter:title","content":"جنرال موتورز: AI کاربردی، نه بیگانه‌سازی"}]
+1d:["$","meta","30",{"name":"twitter:description","content":"شرکت General Motors (GM) در مصاحبه با Axios تاکید کرد که به‌جای اتکا به ربات‌های با نمایشگرهای آینده‌گرا، از هوش مصنوعی برای بهبود کیفیت خودرو، افزایش ایمنی و ارتقای تولید استفاده می‌کند."}]
+1e:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1f:["$","meta","32",{"name":"twitter:image:alt","content":"جنرال موتورز: AI کاربردی، نه بیگانه‌سازی"}]
+20:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+21:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+22:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+23:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+24:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+25:["$","$L29","38",{}]
+26:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

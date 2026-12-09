@@ -1,0 +1,261 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7af,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/gemini-میتواند-بازگشت-بزرگ-siri-را-رقم-بزند#article","headline":"Gemini می‌تواند بازگشت بزرگ Siri را رقم بزند","description":"طبق گزارش‌ها، اپل در حال توسعه یک «موتور پاسخگویی» هوش مصنوعی است که سیری را به عنوان رقیبی برای ChatGPT قرار می‌دهد. این سیستم در حال آزمایش Gemini گوگل برای خلاصه‌سازی وب است، در حالی که مدل‌های خود اپل داده‌های شخصی را برای حفظ حریم خصوصی مدیریت می‌کنند.","inLanguage":"fa-IR","datePublished":"2025-09-05T16:53:04.000Z","dateModified":"2025-11-18T10:01:30.000Z","articleSection":"هوش مصنوعی","keywords":"AI, Anthropic, Apple, ChatGPT, Claude, Gemini, Google, Perplexity, Safari, Siri, هوش مصنوعی","wordCount":1600,"timeRequired":"PT8M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/gemini-میتواند-بازگشت-بزرگ-siri-را-رقم-بزند"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/gemini-میتواند-بازگشت-بزرگ-siri-را-رقم-بزند#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/gemini-میتواند-بازگشت-بزرگ-siri-را-رقم-بزند"}]}]}4:T4c68,<p>در تاریخ ۳ سپتامبر ۲۰۲۵، گزارش‌هایی از <strong>Bloomberg</strong> و <strong>The Verge</strong> منتشر شد که نشان می‌دهد اپل در حال مذاکره با گوگل برای استفاده از مدل هوش مصنوعی <strong>Google Gemini</strong> به‌منظور ارتقای دستیار صوتی <a href="https://techcrunch.com/2025/09/03/apples-siri-upgrade-could-reportedly-be-powered-by-google-gemini/#:~:text=Apple&#039;s%20Siri%20overhaul%20may%20include,awaited%20Siri%20update%20until%202026." target="_blank"><strong>Siri</strong> </a>است. این ابتکار بخشی از برنامه اپل برای بازسازی Siri و تقویت قابلیت‌های آن با ویژگی‌های پیشرفته هوش مصنوعی، از جمله یک ابزار <a href="https://www.theverge.com/news/770712/apple-ai-search-tool-siri-google-gemini" target="_blank">جستجوی مبتنی بر AI</a> به نام <strong>World Knowledge Answers</strong>، است. این ابزار امکان ارائه پاسخ‌های جامع و خلاصه‌شده از وب را با استفاده از ترکیبی از متن، تصاویر، ویدئوها، و نقاط محلی فراهم می‌کند. این پروژه پس از تأخیرهای مکرر در ارتقای Siri، که ابتدا برای iOS 18 برنامه‌ریزی شده بود و اکنون تا سال ۲۰۲۶ (احتمالاً با iOS 26.4 در مارس ۲۰۲۶) به تعویق افتاده، در حال پیگیری است.</p>
+
+<p>از دیدگاه فنی و تحلیلی، این همکاری احتمالی نشان‌دهنده تغییر استراتژی اپل از تکیه صرف بر مدل‌های هوش مصنوعی داخلی (مانند Apple Foundation Models) به استفاده از فناوری‌های خارجی برای رقابت با پیشگامان صنعت AI مانند <strong>OpenAI</strong>، <strong>Perplexity</strong>، و <strong>Google</strong> است. این تحلیل جزئیات فنی این پروژه، مزایا، چالش‌ها، تأثیرات اقتصادی و اجتماعی، و چشم‌انداز آینده را بررسی می‌کند.</p>
+<hr>
+<h3>جزئیات فنی و یافته‌های کلیدی</h3>
+
+<ul>
+<li><strong>ویژگی World Knowledge Answers</strong>:
+<ul>
+<li>این ویژگی یک ابزار جستجوی مبتنی بر هوش مصنوعی است که برای رقابت با موتورهای پاسخ‌گوی AI مانند ChatGPT و Perplexity طراحی شده است.</li>
+
+<li>قابلیت‌ها:
+<ul>
+<li><strong>جستجوی وب پیشرفته</strong>: ارائه پاسخ‌های خلاصه‌شده از منابع وب با استفاده از مدل‌های Gemini، با ترکیبی از متن، تصاویر، ویدئوها، و اطلاعات محلی.</li>
+
+<li><strong>تعامل شخصی‌سازی‌شده</strong>: توانایی دسترسی به داده‌های شخصی کاربر (مانند مکان، تقویم، یا یادداشت‌ها) برای ارائه پاسخ‌های مرتبط و زمینه‌محور.</li>
+
+<li><strong>رابط کاربری چندوجهی</strong>: ادغام با <strong>Safari</strong> و <strong>Spotlight Search</strong> برای ارائه تجربه‌ای یکپارچه در اکوسیستم اپل.</li>
+
+<li><strong>کنترل صوتی پیشرفته</strong>: امکان ناوبری کامل دستگاه از طریق دستورات صوتی، با استفاده از یک <strong>Planner</strong> برای تفسیر درخواست‌های صوتی یا متنی.</li>
+</ul>
+</li>
+
+<li>معماری:
+<ul>
+<li><strong>Planner</strong>: ماژولی برای پردازش و تفسیر دستورات کاربر (صوتی یا متنی).</li>
+
+<li><strong>Search System</strong>: برای اسکن داده‌های کاربر یا وب.</li>
+
+<li><strong>Summarizer</strong>: برای بسته‌بندی اطلاعات به‌صورت خلاصه و کاربرپسند.</li>
+</ul>
+</li>
+</ul>
+</li>
+
+<li><strong>ادغام Google Gemini</strong>:
+<ul>
+<li>طبق گزارش <strong>Bloomberg</strong>، اپل و گوگل در هفته منتهی به ۳ سپتامبر ۲۰۲۵ به یک توافق رسمی برای آزمایش مدل‌های Gemini در Siri دست یافته‌اند.</li>
+
+<li>مدل Gemini به‌صورت سفارشی برای اجرا روی سرورهای <strong>Private Cloud Compute</strong> اپل طراحی شده است، که از چیپ‌های مک برای پردازش AI ایمن و حفظ حریم خصوصی استفاده می‌کند.</li>
+
+<li>این ادغام برای ویژگی‌های جستجو و خلاصه‌سازی وب استفاده می‌شود، در حالی که اپل برای جستجوی داده‌های شخصی کاربر از مدل‌های داخلی خود بهره می‌برد.</li>
+</ul>
+</li>
+
+<li><strong>وضعیت پروژه</strong>:
+<ul>
+<li>اپل در حال ارزیابی مدل‌های Gemini در کنار <strong>Claude</strong> (Anthropic) و مدل‌های داخلی خود (کدنام <strong>Linwood</strong> برای مدل‌های داخلی و <strong>Glenwood</strong> برای مدل‌های خارجی) است.</li>
+
+<li>تصمیم نهایی درباره استفاده از فناوری خارجی یا داخلی طی چند هفته آینده (تا اکتبر ۲۰۲۵) اتخاذ خواهد شد.</li>
+
+<li>انتظار می‌رود نسخه ارتقایافته Siri در بهار ۲۰۲۶ (احتمالاً با iOS 26.4) عرضه شود.</li>
+</ul>
+</li>
+
+<li><strong>زمینه تاریخی</strong>:
+<ul>
+<li>اپل در ژوئن ۲۰۲۴ ارتقای Siri را به‌عنوان بخشی از <strong>Apple Intelligence</strong> اعلام کرد، اما به دلیل مشکلات مهندسی و بازسازی تیم تحت نظر <strong>کریگ فدریگی</strong> و <strong>مایک راک‌ول</strong>، این پروژه به تعویق افتاد.</li>
+
+<li>اپل پیش‌تر با <strong>OpenAI</strong> و <strong>Anthropic</strong> برای ادغام احتمالی <strong>ChatGPT</strong> و <strong>Claude</strong> مذاکره کرده بود، اما هزینه‌های بالای Anthropic باعث شد اپل به سمت گوگل متمایل شود.</li>
+</ul>
+</li>
+</ul>
+
+<p>از دیدگاه فنی، این پروژه نشان‌دهنده تلاش اپل برای تقویت قابلیت‌های Siri در برابر رقبای پیشرفته‌تر مانند Google Assistant و Alexa است، که در پردازش درخواست‌های پیچیده و چندمرحله‌ای عملکرد بهتری دارند.</p>
+<hr>
+<h3>مزایای کلیدی</h3>
+
+<ul>
+<li><strong>برای اپل</strong>:
+<ul>
+<li><strong>رقابت‌پذیری</strong>: ادغام Gemini می‌تواند Siri را به سطح رقبای پیشرو مانند ChatGPT و Perplexity برساند، که در حال حاضر پاسخ‌های جامع‌تری ارائه می‌دهند.</li>
+
+<li><strong>کاهش زمان توسعه</strong>: استفاده از مدل‌های آماده Gemini به اپل امکان می‌دهد تا از تأخیرهای بیشتر جلوگیری کند و سریع‌تر به بازار برسد.</li>
+
+<li><strong>تجربه کاربری پیشرفته</strong>: ویژگی‌هایی مانند جستجوی چندوجهی و کنترل صوتی پیشرفته، تجربه کاربری را در اکوسیستم iOS بهبود می‌بخشد.</li>
+</ul>
+</li>
+
+<li><strong>برای گوگل</strong>:
+<ul>
+<li><strong>گسترش بازار</strong>: ادغام Gemini در دستگاه‌های اپل، دسترسی گوگل به میلیاردها کاربر iOS را فراهم می‌کند.</li>
+
+<li><strong>درآمدزایی</strong>: قرارداد با اپل می‌تواند منبع درآمد جدیدی برای گوگل ایجاد کند، به‌ویژه در حالی که قرارداد جستجوی پیش‌فرض گوگل با اپل تحت نظارت ضد انحصار قرار دارد.</li>
+</ul>
+</li>
+
+<li><strong>برای کاربران</strong>:
+<ul>
+<li><strong>جستجوی پیشرفته</strong>: World Knowledge Answers پاسخ‌های سریع و چندوجهی (متن، تصویر، ویدئو) را ارائه می‌دهد.</li>
+
+<li><strong>شخصی‌سازی</strong>: دسترسی به داده‌های شخصی (مانند مکان یا تقویم) تجربه‌ای زمینه‌محور ایجاد می‌کند.</li>
+
+<li><strong>دسترسی‌پذیری</strong>: کنترل صوتی پیشرفته، استفاده از دستگاه را برای افراد با نیازهای خاص آسان‌تر می‌کند.</li>
+</ul>
+</li>
+
+<li><strong>برای صنعت</strong>:
+<ul>
+<li><strong>نوآوری مشارکتی</strong>: همکاری اپل و گوگل می‌تواند مدل جدیدی برای مشارکت‌های AI بین غول‌های فناوری ایجاد کند.</li>
+
+<li><strong>استانداردسازی</strong>: استفاده از سرورهای Private Cloud Compute اپل می‌تواند استانداردهای حریم خصوصی را در صنعت تقویت کند.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>چالش‌ها و ریسک‌های فنی و اخلاقی</h3>
+
+<ul>
+<li><strong>چالش‌های فنی</strong>:
+<ul>
+<li><strong>ادغام پیچیده</strong>: ترکیب مدل‌های Gemini با زیرساخت‌های اپل (مانند Private Cloud Compute) نیازمند مهندسی دقیق و هماهنگی است.</li>
+
+<li><strong>وابستگی به فناوری خارجی</strong>: تکیه بر گوگل می‌تواند اپل را در برابر تغییرات در سیاست‌های گوگل یا مشکلات فنی آسیب‌پذیر کند.</li>
+
+<li><strong>عملکرد مدل‌ها</strong>: مدل‌های Gemini باید با استانداردهای حریم خصوصی و عملکرد اپل (مانند پردازش سریع و پاسخ‌های دقیق) سازگار شوند.</li>
+</ul>
+</li>
+
+<li><strong>ریسک‌های اخلاقی</strong>:
+<ul>
+<li><strong>حریم خصوصی داده‌ها</strong>: استفاده از داده‌های شخصی کاربر برای جستجوهای زمینه‌محور می‌تواند نگرانی‌های حریم خصوصی ایجاد کند، به‌ویژه با توجه به مقرراتی مانند <strong>GDPR</strong> و <strong>CCPA</strong>.</li>
+
+<li><strong>سوگیری‌های الگوریتمی</strong>: مدل‌های Gemini ممکن است سوگیری‌های ذاتی داشته باشند که نیاز به نظارت دقیق اپل دارد.</li>
+
+<li><strong>انحصار بازار</strong>: همکاری اپل و گوگل می‌تواند رقابت در بازار AI را کاهش دهد و انتقادات ضد انحصاری را تشدید کند.</li>
+</ul>
+</li>
+
+<li><strong>اجتماعی</strong>:
+<ul>
+<li><strong>اعتماد کاربران</strong>: کاربران ممکن است به دلیل همکاری اپل با گوگل، که رقیب سنتی آن است، اعتماد کمتری به Siri داشته باشند.</li>
+
+<li><strong>انتظارات بالا</strong>: تأخیرهای مکرر در ارتقای Siri ممکن است انتظارات کاربران را افزایش داده و خطر ناامیدی را ایجاد کند.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>تأثیرات اقتصادی و اجتماعی</h3>
+
+<ul>
+<li><strong>اقتصادی</strong>:
+<ul>
+<li><strong>رشد بازار AI</strong>: بازار جهانی AI تا سال ۲۰۳۰ به ۱.۸ تریلیون دلار خواهد رسید، و همکاری‌های مانند اپل و گوگل می‌تواند این رشد را تسریع کند.</li>
+
+<li><strong>تأثیر بر سهام</strong>: پس از انتشار گزارش Bloomberg در ۲۲ اوت ۲۰۲۵، سهام گوگل ۳.۷٪ و سهام اپل ۱.۶٪ افزایش یافت، که نشان‌دهنده اعتماد سرمایه‌گذاران به این همکاری است.</li>
+
+<li><strong>هزینه‌های توسعه</strong>: ادغام Gemini ممکن است هزینه‌های کمتری نسبت به توسعه مدل‌های داخلی داشته باشد، اما هزینه‌های لایسنس و ادغام همچنان قابل‌توجه است.</li>
+</ul>
+</li>
+
+<li><strong>اجتماعی</strong>:
+<ul>
+<li><strong>تجربه کاربری بهبودیافته</strong>: ویژگی‌های جدید Siri می‌تواند تعاملات روزمره کاربران با دستگاه‌های iOS را بهبود بخشد.</li>
+
+<li><strong>بحث‌های عمومی</strong>: پست‌های X نشان‌دهنده هیجان درباره ارتقای Siri است، اما برخی کاربران نگرانی‌هایی درباره حریم خصوصی و وابستگی اپل به گوگل ابراز کرده‌اند.</li>
+
+<li><strong>دسترسی‌پذیری</strong>: کنترل صوتی پیشرفته می‌تواند فناوری را برای افراد با معلولیت یا محدودیت‌های زبانی قابل‌دسترس‌تر کند.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>چشم‌انداز آینده و پیشنهادها</h3>
+
+<p>تا سال ۲۰۳۰، انتظار می‌رود دستیارهای صوتی مبتنی بر AI، مانند Siri، به مرکز اکوسیستم‌های دیجیتال تبدیل شوند. همکاری احتمالی اپل و گوگل می‌تواند الگویی برای مشارکت‌های آینده در صنعت AI باشد.</p>
+
+<ul>
+<li><strong>برای اپل</strong>:
+<ul>
+<li>سرمایه‌گذاری در مدل‌های داخلی (مانند Linwood) برای کاهش وابستگی به فناوری‌های خارجی در بلندمدت.</li>
+
+<li>تقویت نظارت بر حریم خصوصی برای اطمینان از انطباق با مقررات جهانی.</li>
+
+<li>آزمایش گسترده ویژگی‌های جدید Siri برای جلوگیری از مشکلات عملکرد.</li>
+</ul>
+</li>
+
+<li><strong>برای گوگل</strong>:
+<ul>
+<li>بهینه‌سازی مدل‌های Gemini برای نیازهای خاص اپل، مانند مصرف انرژی پایین و پاسخ‌های سریع.</li>
+
+<li>توسعه مدل‌های چندزبانه و چندوجهی برای بازارهای جهانی.</li>
+</ul>
+</li>
+
+<li><strong>برای سیاست‌گذاران</strong>:
+<ul>
+<li>وضع مقررات برای نظارت بر همکاری‌های AI بین غول‌های فناوری به‌منظور جلوگیری از انحصار.</li>
+
+<li>تشویق استانداردهای حریم خصوصی و شفافیت در استفاده از داده‌های شخصی.</li>
+</ul>
+</li>
+
+<li><strong>برای صنعت</strong>:
+<ul>
+<li>ترویج همکاری‌های بین‌سازمانی برای توسعه فناوری‌های AI مسئولانه.</li>
+
+<li>سرمایه‌گذاری در زیرساخت‌های سبز برای پشتیبانی از بارهای AI.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>نتیجه‌گیری</h3>
+
+<p>ادغام احتمالی Google Gemini در ارتقای Siri نشان‌دهنده تلاش استراتژیک اپل برای جبران عقب‌ماندگی در رقابت AI است. ویژگی World Knowledge Answers، با قابلیت جستجوی چندوجهی و شخصی‌سازی‌شده، می‌تواند Siri را به رقیبی قدرتمند برای ChatGPT و Perplexity تبدیل کند. با این حال، چالش‌هایی مانند حریم خصوصی، وابستگی به فناوری خارجی، و سوگیری‌های الگوریتمی نیازمند مدیریت دقیق هستند. این همکاری نه تنها تجربه کاربری iOS را بهبود می‌بخشد، بلکه می‌تواند استانداردهای جدیدی برای مشارکت‌های AI در صنعت فناوری تعیین کند. موفقیت این پروژه به توانایی اپل در حفظ تعادل بین نوآوری، حریم خصوصی، و پایداری بستگی دارد.</p>
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+<p>۷-فاطر:<br>طراحی و تولید سخت افزار کامپیوتر<br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+<p>پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-05T16:53:04.000Z","children":"۱۴ شهریور ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۸"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Gemini می‌تواند بازگشت بزرگ Siri را رقم بزند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"طبق گزارش‌ها، اپل در حال توسعه یک «موتور پاسخگویی» هوش مصنوعی است که سیری را به عنوان رقیبی برای ChatGPT قرار می‌دهد. این سیستم در حال آزمایش Gemini گوگل برای خلاصه‌سازی وب است، در حالی که مدل‌های خود اپل داده‌های شخصی را برای حفظ حریم خصوصی مدیریت می‌کنند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2b:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2c:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","apple",{"children":["$","bdi",null,{"children":["#","Apple"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","claude",{"children":["$","bdi",null,{"children":["#","Claude"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","perplexity",{"children":["$","bdi",null,{"children":["#","Perplexity"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L3","zobdino",{"href":"/fa/products/zobdino","children":["زبدینو"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-9374",{"href":"/fa/news/حقوق-نشر-و-دعاوی-کپیرایت-علیه-ai-در-وضعی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-09T09:28:48.000Z","children":"۱۷ مهر ۱۴۰۴"}],["$","h3",null,{"children":"حقوق نشر و دعاوی کپی‌رایت علیه AI در وضعیت رکود، هیچ حکم جدیدی تا ۲۰۲۶"}],["$","p",null,{"children":"در گزارشی درباره وضعیت انواع دعاوی حقوقی ضد AI، گفته شده است که در سال ۲۰۲۵ هیچ رأی جدیدی درباره استفاده عادلانه (fair use) در آموزش AI صادر نخواهد شد و پرونده‌های مختلف بین شرکت‌ها در مرحله بررسی و تجدیدنظر باقی مانده‌اند."}]]}],["$","$L3","legacy-8834",{"href":"/fa/news/anthropic-مدل-جدید-هوش-مصنوعی-را-رونمایی-میکن","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-01T08:53:48.000Z","children":"۹ مهر ۱۴۰۴"}],["$","h3",null,{"children":"Anthropic مدل جدید هوش مصنوعی را رونمایی می‌کند"}],["$","p",null,{"children":"این مدل، آپگرید از Claude 3.5 Sonnet (ژوئن 2024)، بر کدینگ، استفاده از کامپیوتر، و نیازهای کسب‌وکاری (مانند cybersecurity، finance، و research) تمرکز دارد. Anthropic، با ارزش 183 میلیارد دلار و حمایت Amazon، Claude 3.5 Sonnet 4.5 را به‌عنوان &#8220;بهترین مدل کدینگ جهان&#8221; بر اساس بنچمارک SWE-bench Verified معرفی م"}]]}],["$","$L3","legacy-8732",{"href":"/fa/news/اپل-در-حال-آزمایش-یک-چتبات-به-سبک-chatgpt-است","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-30T11:35:24.000Z","children":"۸ مهر ۱۴۰۴"}],["$","h3",null,{"children":"اپل در حال آزمایش یک چت‌بات به سبک ChatGPT است."}],["$","p",null,{"children":"اپل، در تلاش برای تحقق وعده‌هایش در WWDC ۲۰۲۴، یک اپ داخلی به نام &#8220;Veritas&#8221; (به معنای &#8220;حقیقت&#8221; در لاتین) ساخته که شبیه به ChatGPT عمل می‌کند. این اپ برای تست سریع قابلیت‌های جدید Siri استفاده می‌شود، مانند جستجو در داده‌های شخصی (ایمیل‌ها، پیام‌ها، آهنگ‌ها) و انجام اقدامات در اپ‌ها (مانند ویرایش "}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/openai-ویژگیهای-جدیدی-به-chatgpt-اضافه-میکند","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"OpenAI ویژگی‌های جدیدی به ChatGPT اضافه می‌کند"}]]}],["$","$L3",null,{"href":"/fa/news/خنکسازی-سبز-برای-دیتاسنترهای-ai-در-کره","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"خنک‌سازی سبز برای دیتاسنترهای AI در کره جنوبی"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Gemini می‌تواند بازگشت بزرگ Siri را رقم بزند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"طبق گزارش‌ها، اپل در حال توسعه یک «موتور پاسخگویی» هوش مصنوعی است که سیری را به عنوان رقیبی برای ChatGPT قرار می‌دهد. این سیستم در حال آزمایش Gemini گوگل برای خلاصه‌سازی وب است، در حالی که مدل‌های خود اپل داده‌های شخصی را برای حفظ حریم خصوصی مدیریت می‌کنند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/gemini-%D9%85%DB%8C%D8%AA%D9%88%D8%A7%D9%86%D8%AF-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%A8%D8%B2%D8%B1%DA%AF-siri-%D8%B1%D8%A7-%D8%B1%D9%82%D9%85-%D8%A8%D8%B2%D9%86%D8%AF/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/gemini-%D9%85%DB%8C%D8%AA%D9%88%D8%A7%D9%86%D8%AF-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%A8%D8%B2%D8%B1%DA%AF-siri-%D8%B1%D8%A7-%D8%B1%D9%82%D9%85-%D8%A8%D8%B2%D9%86%D8%AF/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/gemini-%D9%85%DB%8C%D8%AA%D9%88%D8%A7%D9%86%D8%AF-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%A8%D8%B2%D8%B1%DA%AF-siri-%D8%B1%D8%A7-%D8%B1%D9%82%D9%85-%D8%A8%D8%B2%D9%86%D8%AF/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/gemini-%D9%85%DB%8C%D8%AA%D9%88%D8%A7%D9%86%D8%AF-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%A8%D8%B2%D8%B1%DA%AF-siri-%D8%B1%D8%A7-%D8%B1%D9%82%D9%85-%D8%A8%D8%B2%D9%86%D8%AF/"}],["$","meta","16",{"property":"og:title","content":"Gemini می‌تواند بازگشت بزرگ Siri را رقم بزند"}],["$","meta","17",{"property":"og:description","content":"طبق گزارش‌ها، اپل در حال توسعه یک «موتور پاسخگویی» هوش مصنوعی است که سیری را به عنوان رقیبی برای ChatGPT قرار می‌دهد. این سیستم در حال آزمایش Gemini گوگل برای خلاصه‌سازی وب است، در حالی که مدل‌های خود اپل داده‌های شخصی را برای حفظ حریم خصوصی مدیریت می‌کنند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/gemini-%D9%85%DB%8C%D8%AA%D9%88%D8%A7%D9%86%D8%AF-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%A8%D8%B2%D8%B1%DA%AF-siri-%D8%B1%D8%A7-%D8%B1%D9%82%D9%85-%D8%A8%D8%B2%D9%86%D8%AF/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"Gemini می‌تواند بازگشت بزرگ Siri را رقم بزند"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]}]}],"$L2a"]}]
+10:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+16:true
+2d:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","25",{"property":"og:type","content":"article"}]
+1d:["$","meta","26",{"property":"article:published_time","content":"2025-09-05T16:53:04.000Z"}]
+1e:["$","meta","27",{"property":"article:modified_time","content":"2025-11-18T10:01:30.000Z"}]
+1f:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+20:["$","meta","29",{"name":"twitter:title","content":"Gemini می‌تواند بازگشت بزرگ Siri را رقم بزند"}]
+21:["$","meta","30",{"name":"twitter:description","content":"طبق گزارش‌ها، اپل در حال توسعه یک «موتور پاسخگویی» هوش مصنوعی است که سیری را به عنوان رقیبی برای ChatGPT قرار می‌دهد. این سیستم در حال آزمایش Gemini گوگل برای خلاصه‌سازی وب است، در حالی که مدل‌های خود اپل داده‌های شخصی را برای حفظ حریم خصوصی مدیریت می‌کنند."}]
+22:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+23:["$","meta","32",{"name":"twitter:image:alt","content":"Gemini می‌تواند بازگشت بزرگ Siri را رقم بزند"}]
+24:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+25:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+26:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+27:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+28:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+29:["$","$L2d","38",{}]
+2a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

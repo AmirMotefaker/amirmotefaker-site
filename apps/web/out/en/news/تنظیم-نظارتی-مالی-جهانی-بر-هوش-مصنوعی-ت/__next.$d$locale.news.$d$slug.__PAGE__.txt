@@ -1,0 +1,114 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6fa,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/تنظیم-نظارتی-مالی-جهانی-بر-هوش-مصنوعی-ت#article","headline":"تنظیم نظارتی مالی جهانی بر هوش مصنوعی تشدید می‌شود","description":"شرکت‌های AI که بتوانند تضمین‌هایی مثل قابلیت ممیزی، توضیح‌پذیری، تضاد منافع مدیریت شده ارائه دهند، به مزیت رقابتی خواهند رسید.","inLanguage":"en-US","datePublished":"2025-10-12T10:01:02.000Z","dateModified":"2025-10-12T10:08:49.000Z","articleSection":"مالی","keywords":"AI, AI Audit, AI RegTech, Algorithmic Bias, Explainable AI, LLM, Model Governance Framework, Systemic Risk, پرایم سیستم, هوش مصنوعی","wordCount":600,"timeRequired":"PT3M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/تنظیم-نظارتی-مالی-جهانی-بر-هوش-مصنوعی-ت"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/تنظیم-نظارتی-مالی-جهانی-بر-هوش-مصنوعی-ت#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"مالی","item":"https://amirmotefaker.ir/en/news/تنظیم-نظارتی-مالی-جهانی-بر-هوش-مصنوعی-ت"}]}]}4:T20a1,<p>نهادهای نظارتی بین‌المللی اعلام کرده‌اند برنامه برای <a href="https://www.reuters.com/business/finance/global-financial-watchdogs-ramp-up-monitoring-ai-2025-10-10/" target="_blank">نظارت دقیق‌تر بر ریسک‌های AI</a> در بانک‌ها و دیگر بخش‌های مالی دارند.<br><strong>تحلیل:</strong></p>
+
+<ul>
+<li>این خبر یک «زنگ هشدار» برای شرکت‌های مالی است که بدون زیرساخت ریسک و کنترل مدل، AI را به کار گرفته‌اند.</li>
+
+<li>مدل‌هایی که شفاف نیستند یا به سختی قابل تبیین هستند، تحت فشار مقررات بیشتری قرار می‌گیرند.</li>
+
+<li>شرکت‌های AI که بتوانند تضمین‌هایی مثل <strong>قابلیت ممیزی، توضیح‌پذیری، تضاد منافع مدیریت شده</strong> ارائه دهند، به مزیت رقابتی خواهند رسید.</li>
+</ul>
+
+<p>تصمیم نهادهای <strong>نظارتی مالی بین‌المللی</strong> (از جمله هیئت ثبات مالی – FSB و بانک تسویه‌های بین‌المللی – BIS) برای تشدید نظارت بر <strong>کاربرد هوش مصنوعی در نظام مالی جهانی</strong>، پاسخی مستقیم به نگرانی‌های فزاینده درباره‌ی <strong>ریسک‌های الگوریتمی و سیستمی</strong> است.<br>بانک‌ها، شرکت‌های بیمه و صندوق‌های سرمایه‌گذاری طی دو سال گذشته از مدل‌های AI برای پیش‌بینی ریسک اعتباری، کشف تقلب، قیمت‌گذاری دارایی‌ها و مدیریت پرتفوی استفاده کرده‌اند. اما این استفاده سریع‌تر از آمادگی نظارتی رشد کرده است.</p>
+<hr>
+<h3><strong>چرا این خبر مهم است</strong></h3>
+
+<p>AI در بخش مالی با قدرت تصمیم‌گیری بالا وارد شده — یعنی نه فقط در نقش ابزار تحلیلی، بلکه در نقش تصمیم‌گیر.<br>در چنین شرایطی، سه خطر کلیدی ایجاد می‌شود:</p>
+
+<ol>
+<li><strong>سوگیری الگوریتمی (Algorithmic Bias):</strong> اگر داده‌های آموزشی ناقص یا جهت‌دار باشند، نتایج تصمیم‌گیری‌های اعتباری یا سرمایه‌گذاری نیز سوگیرانه می‌شوند.</li>
+
+<li><strong>عدم شفافیت مدل (Opacity):</strong> بسیاری از مدل‌های یادگیری عمیق مثل Transformerها و LLMها قابل توضیح برای نهاد ناظر نیستند، که این امر با اصول Basel III و مقررات شفافیت تضاد دارد.</li>
+
+<li><strong>ریسک سیستمی (Systemic Risk):</strong> اگر مؤسسات بزرگ از مدل‌های مشابه استفاده کنند، یک خطا می‌تواند به واکنش زنجیره‌ای در بازارها منجر شود (رفتار گله‌ای یا <em>herd behavior</em>).</li>
+</ol>
+<hr>
+<h3><strong>پیامدهای کوتاه‌مدت</strong></h3>
+
+<ul>
+<li>بانک‌ها و فین‌تک‌ها باید <strong>چارچوب کنترل مدل (Model Governance Framework)</strong> خود را به‌روز کنند؛ شامل ممیزی مدل، تست سوگیری، و ثبت متادیتاهای تصمیم‌گیری.</li>
+
+<li>نهادهای نظارتی احتمالاً <strong>گزارش‌دهی الزامی درباره استفاده از AI</strong> را مشابه با گزارش ریسک اعتباری یا نقدینگی وضع می‌کنند.</li>
+
+<li>سرمایه‌گذاری روی «توضیح‌پذیری مدل» (Explainable AI) به یک بازار مستقل تبدیل می‌شود.</li>
+</ul>
+<hr>
+<h3><strong>فرصت‌های جدید</strong></h3>
+
+<p>برای شرکت‌هایی که در حوزه‌ی <strong>AI RegTech</strong> (تکنولوژی تنظیم‌گری) یا <strong>AI Audit</strong> فعالیت دارند، این روند یک فرصت طلایی است.<br>سازمان‌هایی که می‌توانند محصولات AI با ویژگی‌های زیر عرضه کنند، از موج مقررات سود خواهند برد:</p>
+
+<ul>
+<li>قابلیت <strong>ممیزی و ردیابی تصمیمات</strong>،</li>
+
+<li>مدل‌های با <strong>توضیح‌پذیری بالا</strong>،</li>
+
+<li>کنترل تضاد منافع و ریسک مدل،</li>
+
+<li>و ابزارهای مدیریت «رفتار جمعی» مدل‌ها در بازار.</li>
+</ul>
+<hr>
+<h3><strong>جمع‌بندی استراتژیک</strong></h3>
+
+<p>نظارت مالی جهانی بر AI به‌معنای <strong>پایان عصر بی‌قانونی الگوریتمی</strong> است.<br>از این پس، بانک‌ها و مؤسسات مالی فقط با «کارایی الگوریتم» سنجیده نمی‌شوند، بلکه باید <strong>قابلیت پاسخ‌گویی، شفافیت و انطباق</strong> را نیز اثبات کنند.</p>
+
+<p>در واقع، <strong>هوش مصنوعی در مالی</strong> در حال ورود به مرحله‌ای است که مشابه دوران بعد از بحران ۲۰۰۸ برای بانک‌هاست —<br>دوره‌ای که «نوآوری بدون کنترل» دیگر قابل‌قبول نیست.</p>
+<hr>
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"مالی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-12T10:01:02.000Z","children":"October 12, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["3"," ","min read"]}],[["$","span","مالی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"مالی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"تنظیم نظارتی مالی جهانی بر هوش مصنوعی تشدید می‌شود"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"شرکت‌های AI که بتوانند تضمین‌هایی مثل قابلیت ممیزی، توضیح‌پذیری، تضاد منافع مدیریت شده ارائه دهند، به مزیت رقابتی خواهند رسید."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+29:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2a:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-audit",{"children":["$","bdi",null,{"children":["#","AI Audit"]}]}],["$","span","ai-regtech",{"children":["$","bdi",null,{"children":["#","AI RegTech"]}]}],["$","span","algorithmic-bias",{"children":["$","bdi",null,{"children":["#","Algorithmic Bias"]}]}],["$","span","explainable-ai",{"children":["$","bdi",null,{"children":["#","Explainable AI"]}]}],["$","span","llm",{"children":["$","bdi",null,{"children":["#","LLM"]}]}],["$","span","model-governance-framework",{"children":["$","bdi",null,{"children":["#","Model Governance Framework"]}]}],["$","span","systemic-risk",{"children":["$","bdi",null,{"children":["#","Systemic Risk"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-11258",{"href":"/en/news/افزایش-فروش-اوراق-بدهی-و-تأمین-مالی-برا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-28T15:57:25.000Z","children":"November 28, 2025"}],["$","h3",null,{"children":"افزایش فروش اوراق بدهی و تأمین مالی برای غول‌های AI"}],["$","p",null,{"children":"هرچند تامین این سرمایه عظیم نشانه اعتماد بازار است، اما این حجم بدهی، حساسیت بازار مالی را نسبت به وضعیت شرکت‌ها بالا می‌برد."}]]}],["$","$L3","legacy-10632",{"href":"/en/news/شرکت-ant-international-مدل-متنزمانی-متنباز-falcon-tst-ر","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-12T08:45:04.000Z","children":"November 12, 2025"}],["$","h3",null,{"children":"شرکت Ant International مدل متن‌زمانی متن‌باز «Falcon TST» را رونمایی کرد"}],["$","p",null,{"children":"این اقدام نشانه‌ای است از حرکت هوش مصنوعی به سمت کاربردهای تخصصی‌تر و صنعتی‌تر، به‌ویژه در حوزه‌های مالی و سری زمانی. انتشار متن‌باز مدل نشان می‌دهد که شرکت‌ها می‌خواهند اکوسیستم را توسعه دهند و نه فقط استفاده انحصاری کنند."}]]}],["$","$L3","legacy-12817",{"href":"/en/news/آیا-ai-میتواند-۱۰۰-هزار-دلار-را-به-۱-میلی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-11T08:08:58.000Z","children":"January 11, 2026"}],["$","h3",null,{"children":"آیا AI می‌تواند ۱۰۰ هزار دلار را به ۱ میلیون دلار تبدیل کند؟"}],["$","p",null,{"children":"بحث سرمایه‌گذاری AI را داغ می‌کند، ممکن است ۲۰٪ تمرکز روی AI مالی افزایش یابد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/رونمایی-معماری-و-تراشههای-panther-lake-از-سوی-intel","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"رونمایی معماری و تراشه‌های Panther Lake از سوی Intel"}]]}],["$","$L3",null,{"href":"/en/news/دیدار-نخستوزیر-هند-با-مدیر-qualcomm-در-راستا","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"دیدار نخست‌وزیر هند با مدیر Qualcomm در راستای همکاری AI و نیمه‌رسانا"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"تنظیم نظارتی مالی جهانی بر هوش مصنوعی تشدید می‌شود | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"شرکت‌های AI که بتوانند تضمین‌هایی مثل قابلیت ممیزی، توضیح‌پذیری، تضاد منافع مدیریت شده ارائه دهند، به مزیت رقابتی خواهند رسید."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%AA%D9%86%D8%B8%DB%8C%D9%85-%D9%86%D8%B8%D8%A7%D8%B1%D8%AA%DB%8C-%D9%85%D8%A7%D9%84%DB%8C-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A8%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AA/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D9%86%D8%B8%DB%8C%D9%85-%D9%86%D8%B8%D8%A7%D8%B1%D8%AA%DB%8C-%D9%85%D8%A7%D9%84%DB%8C-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A8%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AA/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AA%D9%86%D8%B8%DB%8C%D9%85-%D9%86%D8%B8%D8%A7%D8%B1%D8%AA%DB%8C-%D9%85%D8%A7%D9%84%DB%8C-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A8%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AA/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AA%D9%86%D8%B8%DB%8C%D9%85-%D9%86%D8%B8%D8%A7%D8%B1%D8%AA%DB%8C-%D9%85%D8%A7%D9%84%DB%8C-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A8%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AA/"}],["$","meta","16",{"property":"og:title","content":"تنظیم نظارتی مالی جهانی بر هوش مصنوعی تشدید می‌شود"}],["$","meta","17",{"property":"og:description","content":"شرکت‌های AI که بتوانند تضمین‌هایی مثل قابلیت ممیزی، توضیح‌پذیری، تضاد منافع مدیریت شده ارائه دهند، به مزیت رقابتی خواهند رسید."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%AA%D9%86%D8%B8%DB%8C%D9%85-%D9%86%D8%B8%D8%A7%D8%B1%D8%AA%DB%8C-%D9%85%D8%A7%D9%84%DB%8C-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A8%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AA/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"تنظیم نظارتی مالی جهانی بر هوش مصنوعی تشدید می‌شود"}],["$","meta","25",{"property":"og:type","content":"article"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}]}],"$L28"]}]
+f:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+15:true
+2b:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","26",{"property":"article:published_time","content":"2025-10-12T10:01:02.000Z"}]
+1c:["$","meta","27",{"property":"article:modified_time","content":"2025-10-12T10:08:49.000Z"}]
+1d:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1e:["$","meta","29",{"name":"twitter:title","content":"تنظیم نظارتی مالی جهانی بر هوش مصنوعی تشدید می‌شود"}]
+1f:["$","meta","30",{"name":"twitter:description","content":"شرکت‌های AI که بتوانند تضمین‌هایی مثل قابلیت ممیزی، توضیح‌پذیری، تضاد منافع مدیریت شده ارائه دهند، به مزیت رقابتی خواهند رسید."}]
+20:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+21:["$","meta","32",{"name":"twitter:image:alt","content":"تنظیم نظارتی مالی جهانی بر هوش مصنوعی تشدید می‌شود"}]
+22:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+23:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+24:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+25:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+26:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+27:["$","$L2b","38",{}]
+28:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

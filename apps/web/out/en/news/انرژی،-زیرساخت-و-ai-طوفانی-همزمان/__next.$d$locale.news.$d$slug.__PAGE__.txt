@@ -1,0 +1,169 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6e3,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/انرژی،-زیرساخت-و-ai-طوفانی-همزمان#article","headline":"انرژی، زیرساخت و AI: طوفانی هم‌زمان","description":"این خبر نشان می‌دهد که یکی از گلوگاه‌های فیزیکی رشد AI، مسأله برق و خنک‌سازی مراکز داده است. وجود مراکز محاسباتی بزرگ بدون تأمین انرژی کافی ممکن نیست.","inLanguage":"en-US","datePublished":"2025-11-03T10:34:03.000Z","dateModified":"2025-11-03T10:35:57.000Z","articleSection":"انرژی","keywords":"AI, amazon, Compute Power, Data Center, Energy, Generative AI, Google DeepMind, Green Data Centers, Microsoft, Nvidia, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/انرژی،-زیرساخت-و-ai-طوفانی-همزمان"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/انرژی،-زیرساخت-و-ai-طوفانی-همزمان#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"انرژی","item":"https://amirmotefaker.ir/en/news/انرژی،-زیرساخت-و-ai-طوفانی-همزمان"}]}]}4:T2f58,<p>در پنلی درباره انرژی، زیرساخت و نوآوری در نیوجرسی ایالات متحده (۳ نوامبر)، کارشناسان تأکید کردند که <a href="https://njbiz.com/new-jersey-energy-ai-innovation-trends-njbiz-panel/" target="_blank"><strong>افزایش تقاضای مراکز داده AI</strong> </a>و هزینه‌های انرژی، شبکه برق را با تنش مواجه کرده است. بحث شد که هوش مصنوعی نقشی کلیدی در بهینه‌سازی مصرف انرژی، پیش‌بینی نگهداری و مدیریت شبکه دارد. <br><strong>تحلیل:</strong></p>
+
+<ul>
+<li>این خبر نشان می‌دهد که یکی از <strong>گلوگاه‌های فیزیکی رشد AI</strong>، مسأله برق و خنک‌سازی مراکز داده است. وجود مراکز محاسباتی بزرگ بدون تأمین انرژی کافی ممکن نیست.</li>
+
+<li>شرکت‌های زیرساختی، برق، خنک‌سازی و مراکز داده با اهمیت بیشتری روبرو شده‌اند — نه فقط چیپ و مدل.</li>
+
+<li>برای کشورهای با زیرساخت ضعیف‌تر، این به معنای نیاز به برنامه‌ریزی بلندمدت برای سرمایه‌گذاری در انرژی و شبکه است.</li>
+</ul>
+
+<p>این خبر که از منبع <strong>NJBIZ</strong> در تاریخ <strong>۳ نوامبر ۲۰۲۵</strong> منتشر شده، یکی از <strong>مهم‌ترین و کمتر مورد توجه قرار گرفته‌ترین محورهای توسعه هوش مصنوعی</strong> را آشکار می‌کند: پیوند میان <strong>انرژی، زیرساخت و قدرت محاسباتی (Compute Power)</strong>. در این تحلیل، ابعاد مختلف فنی، اقتصادی و ژئوپلیتیکی این موضوع بررسی می‌شود.</p>
+<hr>
+<h3>۱. خلاصه اتفاق</h3>
+
+<p>در پنل تخصصی «Energy, Infrastructure &amp; Innovation» در ایالت نیوجرسی آمریکا، کارشناسان از جمله مدیران شرکت‌های انرژی، اپراتورهای مراکز داده و تحلیل‌گران زیرساخت دیجیتال هشدار دادند که:</p>
+
+<ul>
+<li>رشد انفجاری مدل‌های <strong>Generative AI</strong>، به‌ویژه مدل‌های Frontier (مثل GPT، Claude، Gemini و DeepSeek)، باعث افزایش بی‌سابقه مصرف برق شده است.</li>
+
+<li>مراکز داده (Data Centers) به مصرف‌کننده‌های عمده انرژی بدل شده‌اند.</li>
+
+<li>بسیاری از شبکه‌های برق فعلی برای تأمین بار این سطح از تقاضا طراحی نشده‌اند.</li>
+</ul>
+
+<p>در مقابل، همان فناوری AI که باعث این بحران شده، حالا <strong>به‌عنوان راه‌حل بالقوه برای مدیریت هوشمند شبکه انرژی</strong> معرفی می‌شود — یعنی «AI هم مشکل است و هم درمان.»</p>
+<hr>
+<h3>۲. ریشه بحران: شکاف بین رشد Compute و ظرفیت انرژی</h3>
+
+<p>بر اساس داده‌های مؤسسات آمریکایی مانند <em>Lawrence Berkeley National Lab</em>:</p>
+
+<ul>
+<li>هر مدل AI در مقیاس GPT-5 یا Claude 4، در فاز آموزش اولیه (Training) به <strong>۵ تا ۱۰ گیگاوات‌ساعت انرژی</strong> نیاز دارد.</li>
+
+<li>این معادل مصرف ماهانه برق بیش از <strong>۵٬۰۰۰ خانه مسکونی آمریکایی</strong> است.</li>
+
+<li>در سال ۲۰۲۵، مصرف برق مراکز داده در آمریکا حدود <strong>۴٪ از کل برق کشور</strong> را تشکیل می‌دهد — که تا ۲۰۳۰ می‌تواند به ۱۰٪ برسد.</li>
+</ul>
+
+<p>در نتیجه، <strong>زیرساخت انرژی در حال تبدیل به گلوگاه رشد AI است.</strong></p>
+<hr>
+<h3>۳. نقش AI در حل بحران انرژی</h3>
+
+<p>پنل نیوجرسی تأکید کرد که همان هوش مصنوعی می‌تواند با ترکیب مدل‌های پیش‌بینی و کنترل بلادرنگ، بهینه‌سازی شبکه را انجام دهد.<br>کاربردهای کلیدی شامل:</p>
+
+<h4>✅ الف. <strong>پیش‌بینی مصرف و بار شبکه (Load Forecasting)</strong></h4>
+
+<ul>
+<li>با تحلیل داده‌های لحظه‌ای از سنسورهای شبکه، AI می‌تواند افزایش بار ناشی از مراکز داده یا تقاضای صنعتی را پیش‌بینی و پخش بار را تنظیم کند.</li>
+</ul>
+
+<h4>✅ ب. <strong>بهینه‌سازی خنک‌سازی مراکز داده</strong></h4>
+
+<ul>
+<li>الگوریتم‌های AI دمای لحظه‌ای سرورها را پایش و تنظیم می‌کنند تا مصرف انرژی تهویه (Cooling) کاهش یابد.<br>🔹 <em>مثال: Google DeepMind توانست مصرف انرژی برای خنک‌سازی دیتاسنترها را تا ۴۰٪ کاهش دهد.</em></li>
+</ul>
+
+<h4>✅ ج. <strong>نگهداری پیش‌بینی‌محور (Predictive Maintenance)</strong></h4>
+
+<ul>
+<li>سیستم‌های مبتنی بر AI می‌توانند احتمال خرابی ترانسفورماتور یا ژنراتور را پیش از وقوع پیش‌بینی کرده و از خاموشی جلوگیری کنند.</li>
+</ul>
+
+<h4>✅ د. <strong>مدیریت انرژی‌های تجدیدپذیر</strong></h4>
+
+<ul>
+<li>چون خورشید و باد ناپایدارند، AI می‌تواند خروجی آنها را پیش‌بینی و تراز انرژی شبکه را بهبود دهد.</li>
+</ul>
+<hr>
+<h3>۴. چشم‌انداز اقتصادی و رقابتی</h3>
+
+<p>این رویداد نشان می‌دهد که آینده رقابت AI دیگر صرفاً در <strong>تراشه یا مدل زبانی</strong> خلاصه نمی‌شود؛ بلکه در <strong>زیرساخت انرژی و بهره‌وری شبکه</strong> است.<br>🔹 شرکت‌هایی مثل <strong>Nvidia، Microsoft و Amazon</strong> اکنون در پروژه‌های برق و خنک‌سازی نیز سرمایه‌گذاری می‌کنند.<br>🔹 کشورهایی که توان تولید انرژی پاک (مثل باد و خورشید) دارند، <strong>مزیت استراتژیک در AI</strong> پیدا خواهند کرد.</p>
+<hr>
+<h3>۵. تأثیر جهانی و منطقه‌ای (از جمله ایران)</h3>
+
+<p>در مقیاس بین‌المللی، این موضوع اهمیت حیاتی دارد:</p>
+
+<ul>
+<li><strong>آمریکا</strong> در حال بازطراحی مقررات انرژی برای مراکز داده است.</li>
+
+<li><strong>اروپا</strong> پروژه‌های مشترک انرژی تجدیدپذیر و مراکز داده سبز (Green Data Centers) را راه‌اندازی کرده است.</li>
+
+<li><strong>چین</strong> با انتقال دیتاسنترها به مناطق سردسیر و پرانرژی (مثل مغولستان داخلی) مشکل خنک‌سازی را کاهش داده است.</li>
+</ul>
+
+<p>برای <strong>ایران و کشورهای مشابه</strong>:</p>
+
+<ul>
+<li>وجود منابع گسترده گاز طبیعی و برق ارزان می‌تواند فرصت مهمی برای جذب سرمایه در مراکز داده و هوش مصنوعی باشد،<br>اما تنها در صورتی که زیرساخت پایداری، امنیت سایبری و مدیریت هوشمند انرژی ایجاد شود.</li>
+
+<li>همچنین توسعه <strong>مراکز داده سبز در مناطق سرد شمالی کشور</strong> می‌تواند مزیت رقابتی ایجاد کند.</li>
+</ul>
+<hr>
+<h3>۶. جمع‌بندی تحلیلی</h3>
+
+<p>این پنل در واقع نشان‌دهنده یک <strong>پارادوکس تاریخی در تحول هوش مصنوعی</strong> است:</p>
+
+<blockquote>
+<p>AI برای رشد، به انرژی عظیم نیاز دارد — اما تنها خود AI می‌تواند این مصرف را بهینه و پایدار کند.</p>
+</blockquote>
+
+<p>به زبان ساده‌تر:<br><strong>هوش مصنوعی بدون انرژی پایدار رشد نمی‌کند، و انرژی پایدار بدون هوش مصنوعی بهینه نمی‌شود.</strong></p>
+<hr>
+<h3>نتیجه راهبردی برای تصمیم‌گیران</h3>
+
+<ol>
+<li>سیاست‌گذاران باید از همین حالا <strong>مدیریت انرژی هوشمند برای مراکز داده</strong> را وارد برنامه توسعه کنند.</li>
+
+<li>شرکت‌های فناوری باید تیم‌های میان‌رشته‌ای شامل مهندسان برق، یادگیری ماشین و اقلیم‌شناسی تشکیل دهند.</li>
+
+<li>سرمایه‌گذاران باید به جای تمرکز صرف بر مدل‌های زبانی، به <strong>زیرساخت‌های فیزیکی هوش مصنوعی</strong> (انرژی، خنک‌سازی، مکان استقرار) توجه کنند.</li>
+</ol>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"انرژی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-03T10:34:03.000Z","children":"November 3, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","انرژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"انرژی"}],["$","span","زیرساخت",{"className":"NewsExperience-module__WTt2zq__catChip","children":"زیرساخت"}],["$","span","مراکز-داده",{"className":"NewsExperience-module__WTt2zq__catChip","children":"مراکز داده"}]]]}],["$","h1",null,{"children":"انرژی، زیرساخت و AI: طوفانی هم‌زمان"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این خبر نشان می‌دهد که یکی از گلوگاه‌های فیزیکی رشد AI، مسأله برق و خنک‌سازی مراکز داده است. وجود مراکز محاسباتی بزرگ بدون تأمین انرژی کافی ممکن نیست."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+26:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+27:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","amazon",{"children":["$","bdi",null,{"children":["#","amazon"]}]}],["$","span","compute-power",{"children":["$","bdi",null,{"children":["#","Compute Power"]}]}],["$","span","data-center",{"children":["$","bdi",null,{"children":["#","Data Center"]}]}],["$","span","energy",{"children":["$","bdi",null,{"children":["#","Energy"]}]}],["$","span","generative-ai",{"children":["$","bdi",null,{"children":["#","Generative AI"]}]}],["$","span","google-deepmind",{"children":["$","bdi",null,{"children":["#","Google DeepMind"]}]}],["$","span","green-data-centers",{"children":["$","bdi",null,{"children":["#","Green Data Centers"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10610",{"href":"/en/news/آینده-زیرساخت-انرژی-و-ai-مشکل-توانمحور","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-11T09:08:46.000Z","children":"November 11, 2025"}],["$","h3",null,{"children":"آینده زیرساخت انرژی و AI: مشکل توان‌محور شدن انقلاب AI"}],["$","p",null,{"children":"این خبر یادآوری می‌کند که AI فقط نرم‌افزار نیست؛ زیربناهای فیزیکی همچون برق، خنک‌سازی، تأمین تراشه و شبکه داده مهم‌تر شده‌اند."}]]}],["$","$L3","legacy-10115",{"href":"/en/news/رشد-تقاضا-برای-مراکز-داده-و-ai-در-حوزه-انر","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-25T10:58:10.000Z","children":"October 25, 2025"}],["$","h3",null,{"children":"رشد تقاضا برای مراکز داده و AI در حوزه انرژی در کنفرانسی در پنسیلوانیا"}],["$","p",null,{"children":"در کنفرانس انرژی ایالت پنسیلوانیا، از جمله موضوعات اصلی مورد بحث، نیاز رو به افزایش انرژی و زیرساخت برای مراکز داده و هوش مصنوعی بود. افزون بر این، نگرانی بیان شد که شبکه انتقال برق منطقه (PJM) ممکن است تا سال ۲۰۳۰ با تنش تامین انرژی مواجه شود."}]]}],["$","$L3","legacy-11063",{"href":"/en/news/شرکتهای-فناوری-برای-توسعه-زیرساخت-ai-و","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-25T10:39:53.000Z","children":"November 25, 2025"}],["$","h3",null,{"children":"شرکت‌های فناوری برای توسعه زیرساخت AI و سرویس‌های ابری وارد بازار بدهی می‌شوند"}],["$","p",null,{"children":"برآوردها نشان می‌دهد تا سال ۲۰۳۰ سرمایه‌گذاری جهانی در زمینه AI می‌تواند به حدود ۴ تریلیون دلار برسد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/shield-ai-و-hii-راهبرد-خودران-برای-ناوهای-بدون-سرن","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Shield AI و HII راهبرد خودران برای ناوهای بدون سرنشین را به کار گرفتند"}]]}],["$","$L3",null,{"href":"/en/news/گزارش-جهانی-خردهفروشی-ai-به-موتور-تحول","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"گزارش جهانی خرده‌فروشی: AI به موتور تحول صنعت تبدیل می‌شود"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"انرژی، زیرساخت و AI: طوفانی هم‌زمان | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"این خبر نشان می‌دهد که یکی از گلوگاه‌های فیزیکی رشد AI، مسأله برق و خنک‌سازی مراکز داده است. وجود مراکز محاسباتی بزرگ بدون تأمین انرژی کافی ممکن نیست."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%86%D8%B1%DA%98%DB%8C%D8%8C-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA-%D9%88-ai-%D8%B7%D9%88%D9%81%D8%A7%D9%86%DB%8C-%D9%87%D9%85%D8%B2%D9%85%D8%A7%D9%86/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D9%86%D8%B1%DA%98%DB%8C%D8%8C-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA-%D9%88-ai-%D8%B7%D9%88%D9%81%D8%A7%D9%86%DB%8C-%D9%87%D9%85%D8%B2%D9%85%D8%A7%D9%86/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%86%D8%B1%DA%98%DB%8C%D8%8C-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA-%D9%88-ai-%D8%B7%D9%88%D9%81%D8%A7%D9%86%DB%8C-%D9%87%D9%85%D8%B2%D9%85%D8%A7%D9%86/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%86%D8%B1%DA%98%DB%8C%D8%8C-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA-%D9%88-ai-%D8%B7%D9%88%D9%81%D8%A7%D9%86%DB%8C-%D9%87%D9%85%D8%B2%D9%85%D8%A7%D9%86/"}],["$","meta","16",{"property":"og:title","content":"انرژی، زیرساخت و AI: طوفانی هم‌زمان"}],["$","meta","17",{"property":"og:description","content":"این خبر نشان می‌دهد که یکی از گلوگاه‌های فیزیکی رشد AI، مسأله برق و خنک‌سازی مراکز داده است. وجود مراکز محاسباتی بزرگ بدون تأمین انرژی کافی ممکن نیست."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%A7%D9%86%D8%B1%DA%98%DB%8C%D8%8C-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA-%D9%88-ai-%D8%B7%D9%88%D9%81%D8%A7%D9%86%DB%8C-%D9%87%D9%85%D8%B2%D9%85%D8%A7%D9%86/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"انرژی، زیرساخت و AI: طوفانی هم‌زمان"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-11-03T10:34:03.000Z"}],["$","meta","27",{"property":"article:modified_time","content":"2025-11-03T10:35:57.000Z"}],["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24"]}]}]}],"$L25"]}]
+f:["$","$1","c",{"children":[null,["$","$L26",null,{"parallelRouterKey":"children","template":["$","$L27",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L26",null,{"parallelRouterKey":"children","template":["$","$L27",null,{}]}]]}]
+15:true
+28:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","29",{"name":"twitter:title","content":"انرژی، زیرساخت و AI: طوفانی هم‌زمان"}]
+1c:["$","meta","30",{"name":"twitter:description","content":"این خبر نشان می‌دهد که یکی از گلوگاه‌های فیزیکی رشد AI، مسأله برق و خنک‌سازی مراکز داده است. وجود مراکز محاسباتی بزرگ بدون تأمین انرژی کافی ممکن نیست."}]
+1d:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1e:["$","meta","32",{"name":"twitter:image:alt","content":"انرژی، زیرساخت و AI: طوفانی هم‌زمان"}]
+1f:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+20:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+21:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+22:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+23:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+24:["$","$L28","38",{}]
+25:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

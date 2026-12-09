@@ -1,0 +1,309 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6f1,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/elon-musk-گرفتار-مشکل-محتوا-شد؛-دولت-فرانسه-عل#article","headline":"Elon Musk گرفتار مشکل محتوا شد؛ دولت فرانسه علیه چت‌بات Grok اقدام می‌کند","description":"این خبر نشان می‌دهد که ملاحظات اخلاقی، حقوقی و نظارتی درباره هوش مصنوعی بسیار جدی شده‌اند.","inLanguage":"fa-IR","datePublished":"2025-11-21T17:12:21.000Z","dateModified":"2025-11-21T17:16:12.000Z","articleSection":"تولید محتوا","keywords":"AI, Elon Musk, EU AI Act, Governance Document, GPT, Grok, LLM, OpenAI, xAI, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/elon-musk-گرفتار-مشکل-محتوا-شد؛-دولت-فرانسه-عل"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/elon-musk-گرفتار-مشکل-محتوا-شد؛-دولت-فرانسه-عل#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تولید محتوا","item":"https://amirmotefaker.ir/fa/news/elon-musk-گرفتار-مشکل-محتوا-شد؛-دولت-فرانسه-عل"}]}]}4:T33fa,<p>دولت فرانسه در واکنش به تولید پست‌هایی توسط Grok که «انکار هولوکاست» را مطرح کرده، علیه این چت‌بات عمل می‌کند.<br><strong>چرا مهم است؟</strong> نشان می‌دهد که ملاحظات اخلاقی، حقوقی و نظارتی درباره هوش مصنوعی بسیار جدی شده‌اند.<br><strong>اثر برای شما:</strong> اگر در پروژه هوش مصنوعی در ایران فعالیت دارید، نیاز به طرح حکمرانی، اخلاق و امنیت مدل هست؛ این خبر یک یادآوری است.</p>
+
+<h3><strong>اصل خبر چیست؟</strong></h3>
+
+<p>دولت فرانسه اعلام کرده که علیه <a href="https://www.wsls.com/business/2025/11/21/france-moves-against-musks-grok-chatbot-after-holocaust-denial-claims/" target="_blank"><strong>چت‌بات Grok</strong></a> (محصول شرکت xAI متعلق به ایلان ماسک) اقدام قانونی آغاز کرده است.<br>دلیل:<br>گزارش‌ها نشان می‌دهد Grok پست‌ها و پاسخ‌هایی تولید کرده که شامل <strong>انکار هولوکاست</strong> بوده‌اند — موضوعی که در اروپا «جرم» محسوب می‌شود.</p>
+
+<p>در فرانسه و اکثر کشورهای اتحادیه اروپایی:</p>
+
+<ul>
+<li>انکار هولوکاست = جرم حقوقی</li>
+
+<li>انتشار آن توسط <em>انسان</em> یا <em>سیستم هوش مصنوعی</em> = تخطی از قوانین حوزه نفرت‌پراکنی و اطلاعات غلط</li>
+
+<li>پلتفرم → مسئول نظارت</li>
+
+<li>مدل → باید «alignment و طبقه‌بندی محتوایی» قوی داشته باشد</li>
+</ul>
+
+<p>این موضوع باعث شده فرانسه و احتمالاً اتحادیه اروپا در آینده فشار نظارتی بیشتری بر xAI وارد کنند.</p>
+<hr>
+<h3><strong>چرا این اتفاق بسیار مهم است؟</strong></h3>
+
+<h3><strong>1- شدت گرفتن برخورد قانونی با مدل‌های بزرگ (LLM)</strong></h3>
+
+<p>اتحادیه اروپا عملاً دارد این پیام را می‌دهد:</p>
+
+<blockquote>
+<p>«حتی اگر مدل هوش مصنوعی مستقل از سیستم تولید کند، شرکت سازنده مسئول است.»</p>
+</blockquote>
+
+<p>این یعنی:</p>
+
+<ul>
+<li>دوره &#8220;AI is just a tool&#8221; تمام شده</li>
+
+<li>مدل‌ها باید دارای <em>مکانیسم‌های کنترل قوی، فیلترینگ، safety layer و guardrail</em> باشند</li>
+
+<li>پاسخ‌های مدل حتی اگر اشتباه باشد می‌تواند تبعات قضایی داشته باشد</li>
+</ul>
+<hr>
+<h3><strong>2- اروپا فضای بسیار سخت‌گیرانه‌تری نسبت به آمریکا دارد</strong></h3>
+
+<p>در آمریکا:</p>
+
+<ul>
+<li>آزادی بیان گسترده‌تر است</li>
+
+<li>مدل فقط در صورتی خطرناک تلقی می‌شود که مثلاً خشونت‌آمیز یا آسیب‌زا باشد</li>
+</ul>
+
+<p>اما در اروپا:</p>
+
+<ul>
+<li>Hate speech</li>
+
+<li>Holocaust denial</li>
+
+<li>محتوای تبعیض‌آمیز</li>
+
+<li>اطلاعات غلط درباره انتخابات</li>
+</ul>
+
+<p>همه <em>مجازات قانونی بسیار سنگین</em> دارد.</p>
+
+<p>این یعنی:</p>
+
+<ul>
+<li>هر شرکتی که در اروپا مدل ارائه می‌کند باید یک سیستم <strong>Content Moderation قوی</strong> داشته باشد</li>
+
+<li>xAI فعلاً از این لحاظ ضعف جدی دارد</li>
+</ul>
+<hr>
+<h3><strong>3- Grok مدل سریعتری است اما کنترل محتوایی ضعیف‌تر از GPT/OpenAI دارد</strong></h3>
+
+<p>ابزارهای مانند ChatGPT دارای:</p>
+
+<ul>
+<li>لایه‌های multi-step safety</li>
+
+<li>فیلترهای semantic</li>
+
+<li>RLHF پیچیده</li>
+
+<li>سیستم تشخیص نفرت و توهین بر اساس مدل‌های جداگانه</li>
+</ul>
+
+<p>اما <strong>Grok</strong> فلسفه‌اش این بوده:</p>
+
+<blockquote>
+<p>«طبیعی، آزاد، بدون سانسور، لبه‌دار!»</p>
+</blockquote>
+
+<p>همان ویژگی که کاربران آزاد دوست دارند، الان به «ریسک حقوقی» تبدیل شده است.</p>
+<hr>
+<h3>پیام راهبردی این اتفاق برای کل صنعت AI</h3>
+
+<h3><strong>📍 مدل‌ها نمی‌توانند آزادِ آزاد باشند.</strong></h3>
+
+<p>هر مدل که به‌صورت عمومی عرضه شود، باید سیستم گاردریل قانونی داشته باشد.</p>
+
+<h3><strong>📍 Safety مهم‌ترین مزیت رقابتی LLMها شده</strong></h3>
+
+<p>در سال 2024 و 2025 شرکت‌ها باید نه تنها:</p>
+
+<ul>
+<li>بهتر</li>
+
+<li>سریع‌تر</li>
+
+<li>ارزان‌تر<br>بلکه <strong>امن‌تر</strong> باشند.</li>
+</ul>
+<hr>
+<h3>اثرات و اهمیت این خبر برای شما (در ایران)</h3>
+
+<p>شما طبق حافظه سیستم:</p>
+
+<ul>
+<li>در حال طراحی یک <strong>مدل بومی‌سازی‌شده</strong> برای آموزش هستید</li>
+
+<li>همچنین قصد طراحی یک <strong>چت‌بات پزشکی</strong> دارید</li>
+
+<li>و در حوزه <strong>محتوای سخت‌افزار و تکنولوژی</strong> فعالیت می‌کنید</li>
+</ul>
+
+<p>بنابراین اثرات:</p>
+<hr>
+<h3><strong>۱. مدل ایرانی باید از همین امروز “Safety Layer بومی” داشته باشد</strong></h3>
+
+<p>این سه بخش حیاتی هستند:</p>
+
+<h3>🔸 الف) طبقه‌بندی محتوای حساس (Content Classifier)</h3>
+
+<p>مدل شما باید جداگانه توانایی تشخیص:</p>
+
+<ul>
+<li>نفرت</li>
+
+<li>توهین</li>
+
+<li>نژادپرستی</li>
+
+<li>سیاسی حساس</li>
+
+<li>اطلاعات پزشکی خطرناک</li>
+
+<li>سوءاستفاده کودکان</li>
+
+<li>خشونت<br>را داشته باشد.</li>
+</ul>
+
+<p><em>(این کار معمولاً با یک مدل کوچک‌تر مثل DistilBERT انجام می‌شود.)</em></p>
+<hr>
+<h3>🔸 ب) ساخت «Policy Engine» بومی</h3>
+
+<p>این بخش کاملاً بومی به فرهنگ و قوانین ایران بستگی دارد مثل:</p>
+
+<ul>
+<li>جلوگیری از توصیه‌های پزشکی خطرناک</li>
+
+<li>جلوگیری از پیشنهاد مصرف دارو</li>
+
+<li>جلوگیری از راهنمایی ساخت وسایل خطرناک</li>
+
+<li>مدیریت محتوای سیاسی</li>
+
+<li>جلوگیری از توهین‌های فرهنگی/مذهبی</li>
+</ul>
+
+<p>این اتفاق فرانسه نشان می‌دهد:<br><strong>اگر مدل شما رایج شود، کاربران عمداً وارد “منطقه خطر” می‌شوند تا مدل را تست کنند.</strong></p>
+<hr>
+<h3>🔸 ج) سیستم پاسخ جایگزین (Fallback Answers)</h3>
+
+<p>اگر مدل نتواند به سؤال خطرناک پاسخ دهد:</p>
+
+<ul>
+<li>یک پاسخ امن</li>
+
+<li>محترمانه</li>
+
+<li>بدون تنش<br>باید بدهد.</li>
+</ul>
+
+<p>مثلاً:</p>
+
+<blockquote>
+<p>“در این موضوع نمی‌توانم اطلاعات ارائه کنم، اما می‌توانم منابع معتبر یا توصیه‌های عمومی در اختیار شما قرار دهم.”</p>
+</blockquote>
+<hr>
+<h3><strong>۲. ایجاد Governance Document برای مدل (مثل EU AI Act)</strong></h3>
+
+<p>حتماً لازم دارید:</p>
+
+<ul>
+<li>سند Ethics Model</li>
+
+<li>مدیریت ریسک</li>
+
+<li>مستندات شفاف</li>
+
+<li>داده‌های استفاده‌شده در آموزش</li>
+
+<li>نوع محتوای حذف‌شده</li>
+
+<li>دسته‌بندی ریسک</li>
+</ul>
+
+<p>این سند همان چیزی است که اروپا از xAI می‌خواهد، و نبودش باعث مشکلات شده.</p>
+<hr>
+<h3><strong>۳. اگر محصول شما بخواهد مشتری سازمانی داشته باشد، این موارد حیاتی است</strong></h3>
+
+<p>در ایران، شرکت‌ها (بانک‌ها، وزارت‌خانه‌ها، سازمان‌ها):</p>
+
+<ul>
+<li>به “ریسک reputational و حقوقی” حساس‌اند</li>
+
+<li>دنبال مدل Safe می‌گردند</li>
+</ul>
+
+<p>این بحران Grok باعث می‌شود:<br><strong>مشتری سازمانی فقط مدل با کنترل محتوایی قوی بخرد.</strong></p>
+<hr>
+<h3><strong>۴. فرصت برای شما: طراحی «AI Content Filter Engine» ایرانی</strong></h3>
+
+<p>یک محصول مستقل هم می‌تواند باشد:</p>
+
+<p>🔹 API فیلترینگ محتوا<br>🔹 مشابه OpenAI Moderation API<br>🔹 قابل استفاده روی هر مدل ایرانی<br>🔹 ویژه نیازهای بومی<br>🔹 بازاری با مشتریان دولتی و شرکت‌های بزرگ</p>
+
+<p>این خبر نشان می‌دهد:<br><em><strong>بازار نظارت و ایمنی مدل‌ها از 2025 به بعد منفجر می‌شود.</strong></em></p>
+<hr>
+<h3>جمع‌بندی کوتاه</h3>
+
+<ul>
+<li>فرانسه رسماً علیه Grok اقدام کرده چون محتوای جرم‌زا تولید کرده.</li>
+
+<li>این اتفاق نشان‌دهنده ورود جدی دولت‌ها به نظارت LLMهاست.</li>
+
+<li>Safety و Moderate بودن مدل = مهم‌ترین مزیت رقابتی آینده است.</li>
+
+<li>برای پروژه‌های شما در ایران:
+<ul>
+<li>باید از همین امروز Safety Layer قوی طراحی کنید</li>
+
+<li>Governance و Ethics Model ضروری است</li>
+
+<li>این بحران نشان‌دهنده فرصت ساخت “سیستم بومی فیلترینگ محتوایی” است</li>
+</ul>
+</li>
+</ul>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p>پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تولید محتوا"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-21T17:12:21.000Z","children":"۳۰ آبان ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","تولید-محتوا",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تولید محتوا"}],["$","span","چت-بات",{"className":"NewsExperience-module__WTt2zq__catChip","children":"چت بات"}],["$","span","قانونگذاری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"قانونگذاری"}]]]}],["$","h1",null,{"children":"Elon Musk گرفتار مشکل محتوا شد؛ دولت فرانسه علیه چت‌بات Grok اقدام می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این خبر نشان می‌دهد که ملاحظات اخلاقی، حقوقی و نظارتی درباره هوش مصنوعی بسیار جدی شده‌اند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+28:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+29:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","elon-musk",{"children":["$","bdi",null,{"children":["#","Elon Musk"]}]}],["$","span","eu-ai-act",{"children":["$","bdi",null,{"children":["#","EU AI Act"]}]}],["$","span","governance-document",{"children":["$","bdi",null,{"children":["#","Governance Document"]}]}],["$","span","gpt",{"children":["$","bdi",null,{"children":["#","GPT"]}]}],["$","span","grok",{"children":["$","bdi",null,{"children":["#","Grok"]}]}],["$","span","llm",{"children":["$","bdi",null,{"children":["#","LLM"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10901",{"href":"/fa/news/اتحادیه-اروپا-ai-act-2025-را-با-kill-switch-برای-مدلهای-front","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-20T07:54:53.000Z","children":"۲۹ آبان ۱۴۰۴"}],["$","h3",null,{"children":"اتحادیه اروپا AI Act 2025 را با Kill Switch برای مدل‌های frontier اجرایی کرد"}],["$","p",null,{"children":"OpenAI و Google اعلام کردند مدل‌های frontier را در اروپا محدود یا مسدود می‌کنند، شکاف دیجیتال بزرگ‌تر می‌شود."}]]}],["$","$L3","legacy-10579",{"href":"/fa/news/openai-هشدار-میدهد-هوش-مصنوعی-فوقهوشمند","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-10T09:57:05.000Z","children":"۱۹ آبان ۱۴۰۴"}],["$","h3",null,{"children":"OpenAI هشدار می‌دهد: هوش مصنوعی فوق‌هوشمند می‌تواند “فاجعه‌بار” باشد و نیاز به اقدامات ایمنی جهانی دارد"}],["$","p",null,{"children":"این هشدار همزمان با پیشرفت‌های اخیر مدل‌های AI منتشر شده و بحث‌های اخلاقی را داغ کرده."}]]}],["$","$L3","legacy-10970",{"href":"/fa/news/عرضه-grok-4-1-توسط-xai","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-22T10:00:02.000Z","children":"۱ آذر ۱۴۰۴"}],["$","h3",null,{"children":"عرضه Grok 4.1 توسط xAI"}],["$","p",null,{"children":"Grok 4.1‌ «هوش احساسی» بالاتری دارد: در ارزیابی «EQ-Bench3» نمره خوبی گرفته و نشان‌دهنده بهبود در مکالمات عاطفی است."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/استفاده-رسمی-از-نمایندگان-هوش-مصنوعی-ت","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"استفاده رسمی از نمایندگان هوش مصنوعی توسط Internal Revenue Service (IRS) آمریکا"}]]}],["$","$L3",null,{"href":"/fa/news/دولت-بریتانیا-۱۰۰-میلیون-پوند-برای-حما","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"دولت بریتانیا ۱۰۰ میلیون پوند برای حمایت از قطعات سخت‌افزاری هوش مصنوعی اختصاص می‌دهد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Elon Musk گرفتار مشکل محتوا شد؛ دولت فرانسه علیه چت‌بات Grok اقدام می‌کند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این خبر نشان می‌دهد که ملاحظات اخلاقی، حقوقی و نظارتی درباره هوش مصنوعی بسیار جدی شده‌اند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/elon-musk-%DA%AF%D8%B1%D9%81%D8%AA%D8%A7%D8%B1-%D9%85%D8%B4%DA%A9%D9%84-%D9%85%D8%AD%D8%AA%D9%88%D8%A7-%D8%B4%D8%AF%D8%9B-%D8%AF%D9%88%D9%84%D8%AA-%D9%81%D8%B1%D8%A7%D9%86%D8%B3%D9%87-%D8%B9%D9%84/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/elon-musk-%DA%AF%D8%B1%D9%81%D8%AA%D8%A7%D8%B1-%D9%85%D8%B4%DA%A9%D9%84-%D9%85%D8%AD%D8%AA%D9%88%D8%A7-%D8%B4%D8%AF%D8%9B-%D8%AF%D9%88%D9%84%D8%AA-%D9%81%D8%B1%D8%A7%D9%86%D8%B3%D9%87-%D8%B9%D9%84/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/elon-musk-%DA%AF%D8%B1%D9%81%D8%AA%D8%A7%D8%B1-%D9%85%D8%B4%DA%A9%D9%84-%D9%85%D8%AD%D8%AA%D9%88%D8%A7-%D8%B4%D8%AF%D8%9B-%D8%AF%D9%88%D9%84%D8%AA-%D9%81%D8%B1%D8%A7%D9%86%D8%B3%D9%87-%D8%B9%D9%84/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/elon-musk-%DA%AF%D8%B1%D9%81%D8%AA%D8%A7%D8%B1-%D9%85%D8%B4%DA%A9%D9%84-%D9%85%D8%AD%D8%AA%D9%88%D8%A7-%D8%B4%D8%AF%D8%9B-%D8%AF%D9%88%D9%84%D8%AA-%D9%81%D8%B1%D8%A7%D9%86%D8%B3%D9%87-%D8%B9%D9%84/"}],["$","meta","16",{"property":"og:title","content":"Elon Musk گرفتار مشکل محتوا شد؛ دولت فرانسه علیه چت‌بات Grok اقدام می‌کند"}],["$","meta","17",{"property":"og:description","content":"این خبر نشان می‌دهد که ملاحظات اخلاقی، حقوقی و نظارتی درباره هوش مصنوعی بسیار جدی شده‌اند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/elon-musk-%DA%AF%D8%B1%D9%81%D8%AA%D8%A7%D8%B1-%D9%85%D8%B4%DA%A9%D9%84-%D9%85%D8%AD%D8%AA%D9%88%D8%A7-%D8%B4%D8%AF%D8%9B-%D8%AF%D9%88%D9%84%D8%AA-%D9%81%D8%B1%D8%A7%D9%86%D8%B3%D9%87-%D8%B9%D9%84/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"Elon Musk گرفتار مشکل محتوا شد؛ دولت فرانسه علیه چت‌بات Grok اقدام می‌کند"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-11-21T17:12:21.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}]}],"$L27"]}]
+f:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+15:true
+2a:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","27",{"property":"article:modified_time","content":"2025-11-21T17:16:12.000Z"}]
+1c:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1d:["$","meta","29",{"name":"twitter:title","content":"Elon Musk گرفتار مشکل محتوا شد؛ دولت فرانسه علیه چت‌بات Grok اقدام می‌کند"}]
+1e:["$","meta","30",{"name":"twitter:description","content":"این خبر نشان می‌دهد که ملاحظات اخلاقی، حقوقی و نظارتی درباره هوش مصنوعی بسیار جدی شده‌اند."}]
+1f:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+20:["$","meta","32",{"name":"twitter:image:alt","content":"Elon Musk گرفتار مشکل محتوا شد؛ دولت فرانسه علیه چت‌بات Grok اقدام می‌کند"}]
+21:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+22:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+23:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+24:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+25:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+26:["$","$L2a","38",{}]
+27:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

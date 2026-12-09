@@ -1,0 +1,126 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T734,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/مایکروسافت-با-اولین-مدلهای-صوتی-هوش#article","headline":"مایکروسافت با اولین مدل‌های صوتی هوش مصنوعی خود وارد عرصه می‌شود","description":"مایکروسافت با معرفی MAI-Voice-1 و MAI-1-preview، اولین گام‌های خود را در توسعه مدل‌های هوش مصنوعی داخلی برداشت که به طور کامل توسط تیم هوش مصنوعی مایکروسافت (MAI) طراحی و آموزش دیده‌اند.","inLanguage":"fa-IR","datePublished":"2025-08-31T18:12:31.000Z","dateModified":"2025-08-31T18:15:45.000Z","articleSection":"هوش مصنوعی","keywords":"AI, Anthropic, Copilot, DeepMind, Gemini, Microsoft, Nvidia, OpenAI, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/مایکروسافت-با-اولین-مدلهای-صوتی-هوش"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/مایکروسافت-با-اولین-مدلهای-صوتی-هوش#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/مایکروسافت-با-اولین-مدلهای-صوتی-هوش"}]}]}4:T32f6,<p><a href="https://microsoft.ai/news/two-new-in-house-models/" target="_blank">مایکروسافت</a> با معرفی MAI-Voice-1 و MAI-1-preview، اولین گام‌های خود را در توسعه مدل‌های هوش مصنوعی داخلی برداشت که به طور کامل توسط تیم <a href="https://www.theverge.com/news/767809/microsoft-in-house-ai-models-launch-openai" target="_blank">هوش مصنوعی مایکروسافت (MAI)</a> طراحی و آموزش دیده‌اند. این حرکت در راستای مأموریت مایکروسافت برای &#8220;ایجاد هوش مصنوعی برای همه&#8221; است، که به گفته این شرکت، باید مسئولانه، قابل اعتماد، و متناسب با نیازهای فردی باشد. مصطفی سلیمان، که پیش‌تر DeepMind را تأسیس کرده و سپس به عنوان مدیرعامل Inflection AI فعالیت داشت، از سال گذشته به مایکروسافت پیوسته و هدایت این پروژه‌ها را بر عهده دارد.</p>
+
+<ul>
+<li><strong>MAI-Voice-1</strong>: این مدل صوتی پیشرفته، که به دلیل سرعت و کارایی بالا (تولید یک دقیقه صدا در کمتر از یک ثانیه با یک GPU) برجسته است، هم‌اکنون در ویژگی‌های Copilot Daily (خلاصه اخبار صوتی) و Copilot Podcasts (گفت‌وگوهای پادکست‌مانند) استفاده می‌شود. کاربران می‌توانند در Copilot Labs با وارد کردن متن و تنظیم صدا و سبک گفتار، قابلیت‌های آن را آزمایش کنند. این مدل برای سناریوهای تک‌گوینده و چندگوینده طراحی شده و به دلیل کارایی بالا، یکی از پیشرفته‌ترین سیستم‌های صوتی در صنعت محسوب می‌شود.</li>
+
+<li><strong>MAI-1-preview</strong>: این مدل متنی، که با استفاده از حدود ۱۵,۰۰۰ GPU Nvidia H100 آموزش دیده، بر اساس معماری mixture-of-experts (MoE) طراحی شده و برای پاسخ به سؤالات روزمره و اجرای دستورات بهینه شده است. این مدل در حال حاضر در پلتفرم LMArena برای آزمایش عمومی و از طریق API برای تست‌کنندگان مورد اعتماد در دسترس است. مایکروسافت قصد دارد این مدل را در هفته‌های آینده برای برخی کاربردهای متنی در Copilot ادغام کند.</li>
+</ul>
+
+<p>از دیدگاه تحلیلی، این مدل‌ها بخشی از استراتژی مایکروسافت برای ایجاد اکوسیستم چندمدلی هستند که مدل‌های تخصصی را برای نیازهای مختلف کاربران هماهنگ می‌کند. این رویکرد با اظهارات سلیمان همخوانی دارد که تأکید کرده مدل‌های داخلی مایکروسافت بر تجربه مصرف‌کننده تمرکز دارند، نه صرفاً کاربردهای سازمانی. این تمرکز با استفاده از داده‌های گسترده مصرف‌کننده (مانند telemetery و تبلیغات) برای بهینه‌سازی مدل‌ها تقویت می‌شود.</p>
+
+<h3>مزایای کلیدی برای کاربران و مایکروسافت</h3>
+
+<h3>برای کاربران</h3>
+
+<ul>
+<li><strong>تجربه صوتی پیشرفته</strong>: MAI-Voice-1 با تولید صدای باکیفیت و طبیعی در کمتر از یک ثانیه، تجربه‌ای بی‌سابقه ارائه می‌دهد. این مدل در Copilot Labs امکاناتی مانند داستان‌سرایی تعاملی (مانند &#8220;انتخاب ماجرا&#8221;) یا مدیتیشن هدایت‌شده را فراهم می‌کند، که برای کاربران عادی جذاب است. این قابلیت‌ها می‌توانند تعاملات روزمره را انسانی‌تر کرده و استرس انتخاب را کاهش دهند.</li>
+
+<li><strong>دسترسی و کارایی</strong>: MAI-1-preview با تمرکز بر پاسخ‌های دقیق به سؤالات روزمره، برای کاربرانی که به دنبال دستیارهای هوشمند برای کارهای ساده مانند جستجو یا برنامه‌ریزی هستند، مناسب است. آزمایش عمومی در LMArena امکان بازخورد و بهبود مستمر را فراهم می‌کند.</li>
+
+<li><strong>شخصی‌سازی</strong>: این مدل‌ها از داده‌های مصرف‌کننده برای ارائه پاسخ‌های شخصی‌سازی‌شده استفاده می‌کنند، که احساس &#8220;شناخته شدن&#8221; را تقویت کرده و وفاداری کاربر را افزایش می‌دهد.</li>
+</ul>
+
+<h3>برای مایکروسافت</h3>
+
+<ul>
+<li><strong>کاهش وابستگی به OpenAI</strong>: مایکروسافت، که سالانه ۵۰۰ میلیون تا ۱ میلیارد دلار برای دسترسی به API و مدل‌های OpenAI هزینه می‌کند، با توسعه مدل‌های داخلی، هزینه‌ها را کاهش داده و کنترل بیشتری بر نوآوری‌های خود خواهد داشت. این حرکت همچنین از اختلافات اخیر با OpenAI، از جمله اتهامات رفتارهای ضد رقابتی، ناشی می‌شود.</li>
+
+<li><strong>مزیت رقابتی</strong>: با ادغام این مدل‌ها در Copilot و Azure، مایکروسافت می‌تواند تجربه‌ای یکپارچه‌تر ارائه دهد و با رقبایی مانند گوگل (Gemini) و Anthropic رقابت کند. تحلیل اقتصادی نشان می‌دهد که این استقلال می‌تواند حاشیه سود را افزایش دهد و مایکروسافت را به بازیگری کلیدی در بازار AI تبدیل کند.</li>
+
+<li><strong>نوآوری در مقیاس</strong>: استفاده از زیرساخت‌های پیشرفته مانند خوشه GB200 نشان‌دهنده تعهد مایکروسافت به توسعه مدل‌های نسل بعدی است، که می‌تواند میلیاردها کاربر را تحت تأثیر قرار دهد.</li>
+</ul>
+
+<h3>چالش‌ها و ریسک‌های اخلاقی</h3>
+
+<h3>چالش‌های فنی</h3>
+
+<ul>
+<li><strong>کارایی و مقیاس‌پذیری</strong>: ادعای مایکروسافت مبنی بر تولید یک دقیقه صدا در کمتر از یک ثانیه با یک GPU نیاز به تأیید مستقل دارد، زیرا جزئیات GPU استفاده‌شده مشخص نیست. هرگونه نقص فنی می‌تواند اعتماد کاربران را کاهش دهد.</li>
+
+<li><strong>ادغام و آزمایش</strong>: MAI-1-preview هنوز در مرحله پیش‌نمایش است و ادغام آن در Copilot ممکن است با چالش‌های عملکردی مواجه شود، به ویژه در مقایسه با مدل‌های پیشرفته OpenAI مانند GPT-5.</li>
+</ul>
+
+<h3>ریسک‌های اخلاقی</h3>
+
+<ul>
+<li><strong>حریم خصوصی و داده‌ها</strong>: استفاده از داده‌های مصرف‌کننده برای شخصی‌سازی، نگرانی‌هایی در مورد نقض حریم خصوصی ایجاد می‌کند، به ویژه با توجه به حجم عظیم داده‌های مورد نیاز. سلیمان در مقاله‌ای اخیراً هشدار داده که مدل‌های AI که احساسات انسانی را تقلید می‌کنند، می‌توانند ریسک‌های اخلاقی ایجاد کنند.</li>
+
+<li><strong>امنیت صوتی و سوءاستفاده</strong>: MAI-Voice-1، با توانایی تولید صدای مشابه انسان، خطراتی مانند کلاهبرداری صوتی یا جعل هویت را افزایش می‌دهد. مایکروسافت باید اقدامات امنیتی مانند watermarking صوتی را تقویت کند.</li>
+
+<li><strong>رقابت و انحصار</strong>: این حرکت ممکن است تنش با OpenAI را تشدید کند، که می‌تواند به کاهش همکاری‌ها و نوآوری مشترک منجر شود. تحلیلگران معتقدند که این رقابت می‌تواند بازار AI را قطبی‌تر کند.</li>
+</ul>
+
+<h3>تأثیرات اقتصادی و اجتماعی</h3>
+
+<h3>اقتصادی</h3>
+
+<p>این مدل‌ها می‌توانند بازار AI را، که تا سال ۲۰۳۰ به بیش از ۱ تریلیون دلار می‌رسد، تحت تأثیر قرار دهند. کاهش هزینه‌های وابستگی به OpenAI و ادغام مدل‌ها در Azure و Copilot می‌تواند درآمد مایکروسافت را افزایش دهد، به ویژه در بخش‌های مصرف‌کننده مانند جستجو و بهره‌وری. همچنین، این مدل‌ها به توسعه‌دهندگان امکان می‌دهند برنامه‌های نوآورانه‌ای مانند اپلیکیشن‌های آموزشی یا مربیگری صوتی ایجاد کنند، که بازارهای جدیدی را باز می‌کند.</p>
+
+<h3>اجتماعی</h3>
+
+<p>از منظر اجتماعی، این مدل‌ها تجربه کاربر را بهبود می‌بخشند، اما خطر جایگزینی مشاغل انسانی (مانند گویندگان یا دستیاران) را دارند. پست‌های اخیر در X نشان‌دهنده دوقطبی بودن دیدگاه‌ها است: برخی این فناوری را &#8220;شگفت‌انگیز&#8221; می‌دانند، در حالی که دیگران نگران &#8220;جایگزینی خلاقیت انسانی&#8221; هستند. این فناوری همچنین می‌تواند دسترسی به اطلاعات را دموکراتیزه کند، اما بدون مقررات، ممکن است نابرابری را افزایش دهد، زیرا کاربران کم‌درآمد ممکن است از قابلیت‌های پیشرفته محروم شوند.</p>
+
+<h3>چشم‌انداز آینده و پیشنهادها</h3>
+
+<p>تا سال ۲۰۲۶، مایکروسافت احتمالاً مدل‌های پیشرفته‌تری را با استفاده از خوشه‌های GB200 معرفی خواهد کرد، که می‌تواند رقابت را با GPT-5 و Gemini تشدید کند. آینده شامل ادغام این مدل‌ها با فناوری‌های نوظهور مانند واقعیت افزوده یا رباتیک است، که تجربه‌های چندوجهی را تقویت می‌کند. برای مثال، MAI-Voice-1 می‌تواند در دستیارهای صوتی یا اپلیکیشن‌های آموزشی گسترش یابد.</p>
+
+<h3>پیشنهادها</h3>
+
+<ul>
+<li><strong>برای مایکروسافت</strong>: شفافیت در عملکرد مدل‌ها و تقویت اقدامات امنیتی مانند watermarking صوتی برای جلوگیری از سوءاستفاده ضروری است. همچنین، ادامه همکاری با OpenAI و جامعه open-source می‌تواند نوآوری را تسریع کند.</li>
+
+<li><strong>برای کاربران و توسعه‌دهندگان</strong>: استفاده از Copilot Labs و LMArena برای آزمایش و ارائه بازخورد، به بهبود مدل‌ها کمک می‌کند. توسعه‌دهندگان باید APIهای مایکروسافت را برای ایجاد برنامه‌های خلاقانه بهره‌برداری کنند.</li>
+
+<li><strong>برای سیاست‌گذاران</strong>: وضع مقررات برای حریم خصوصی داده‌ها و جلوگیری از سوءاستفاده صوتی، مانند قوانین مشابه EU AI Act، ضروری است.</li>
+</ul>
+
+<h3>نتیجه‌گیری</h3>
+
+<p>معرفی MAI-Voice-1 و MAI-1-preview نه تنها یک دستاورد فنی، بلکه یک تغییر استراتژیک برای مایکروسافت است که هدف آن استقلال، نوآوری، و رقابت در بازار AI است. این مدل‌ها با ارائه تجربه‌های صوتی و متنی پیشرفته، پتانسیل تغییر تعاملات روزمره را دارند، اما نیاز به مدیریت ریسک‌های اخلاقی و فنی دارند. با ادامه این مسیر، مایکروسافت می‌تواند نقشی کلیدی در شکل‌دهی آینده هوش مصنوعی ایفا کند، به شرطی که تعادل بین نوآوری و مسئولیت را حفظ کند.</p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-31T18:12:31.000Z","children":"۹ شهریور ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۶"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"مایکروسافت با اولین مدل‌های صوتی هوش مصنوعی خود وارد عرصه می‌شود"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"مایکروسافت با معرفی MAI-Voice-1 و MAI-1-preview، اولین گام‌های خود را در توسعه مدل‌های هوش مصنوعی داخلی برداشت که به طور کامل توسط تیم هوش مصنوعی مایکروسافت (MAI) طراحی و آموزش دیده‌اند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2b:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2c:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","copilot",{"children":["$","bdi",null,{"children":["#","Copilot"]}]}],["$","span","deepmind",{"children":["$","bdi",null,{"children":["#","DeepMind"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","microsoft",{"children":["$","bdi",null,{"children":["#","Microsoft"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L3","fahmio",{"href":"/fa/products/fahmio","children":["فهمیو"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-1146",{"href":"/fa/news/هوش-مصنوعی-مولدgenerative-ai-چیست-و-چگونه-به-ما-کم","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-07-06T11:22:13.000Z","children":"۱۵ تیر ۱۴۰۴"}],["$","h3",null,{"children":"هوش مصنوعی مولد (Generative AI) چیست و چگونه به ما کمک میکند؟"}],["$","p",null,{"children":"هوش مصنوعی مولد (Generative AI) نوعی از هوش مصنوعی است که قادر به تولید محتوای جدید مانند متن، تصویر، صدا، ویدئو یا حتی داده‌های مصنوعی است."}]]}],["$","$L3","legacy-10534",{"href":"/fa/news/بازار-سهام-فناوری-آمریکا-تحت-فشار-قرار","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-09T09:14:53.000Z","children":"۱۸ آبان ۱۴۰۴"}],["$","h3",null,{"children":"بازار سهام فناوری آمریکا تحت فشار قرار گرفت به دلیل تردید درباره بازگشت سرمایه AI"}],["$","p",null,{"children":"طبق گزارش Reuters، شاخص‌های فناوری در آمریکا با توجه به نگرانی سرمایه‌گذاران درباره بازگشت سرمایه در حوزه هوش مصنوعی دچار نوسان شده‌اند؛ بخش فناوری در شاخص S&#038;P ۵۰۰ حدود ۳۶٪ وزن دارد."}]]}],["$","$L3","legacy-10916",{"href":"/fa/news/محققان-چینی-استعداد-اصلی-تحقیقات-ai-آمری","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-20T08:48:28.000Z","children":"۲۹ آبان ۱۴۰۴"}],["$","h3",null,{"children":"محققان چینی استعداد اصلی تحقیقات AI آمریکا هستند"}],["$","p",null,{"children":"تنش ژئوپلیتیک AI بیشتر می‌شود، آمریکا وابسته به استعداد چینی است."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/مدل-جدید-xai،-کدنویسی-هوش-مصنوعی-را-برای-ت","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"مدل جدید xAI، کدنویسی هوش مصنوعی را برای توسعه‌دهندگان آسان می‌کند"}]]}],["$","$L3",null,{"href":"/fa/news/ربات-انساننمای-xiao-he-در-اجلاس-sco-جلوهای-ا","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"ربات انسان‌نمای Xiao He در اجلاس SCO: جلوه‌ای از AI چین"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"مایکروسافت با اولین مدل‌های صوتی هوش مصنوعی خود وارد عرصه می‌شود | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"مایکروسافت با معرفی MAI-Voice-1 و MAI-1-preview، اولین گام‌های خود را در توسعه مدل‌های هوش مصنوعی داخلی برداشت که به طور کامل توسط تیم هوش مصنوعی مایکروسافت (MAI) طراحی و آموزش دیده‌اند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D8%A8%D8%A7-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%D8%B5%D9%88%D8%AA%DB%8C-%D9%87%D9%88%D8%B4/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D8%A8%D8%A7-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%D8%B5%D9%88%D8%AA%DB%8C-%D9%87%D9%88%D8%B4/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D8%A8%D8%A7-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%D8%B5%D9%88%D8%AA%DB%8C-%D9%87%D9%88%D8%B4/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D8%A8%D8%A7-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%D8%B5%D9%88%D8%AA%DB%8C-%D9%87%D9%88%D8%B4/"}],["$","meta","16",{"property":"og:title","content":"مایکروسافت با اولین مدل‌های صوتی هوش مصنوعی خود وارد عرصه می‌شود"}],["$","meta","17",{"property":"og:description","content":"مایکروسافت با معرفی MAI-Voice-1 و MAI-1-preview، اولین گام‌های خود را در توسعه مدل‌های هوش مصنوعی داخلی برداشت که به طور کامل توسط تیم هوش مصنوعی مایکروسافت (MAI) طراحی و آموزش دیده‌اند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D8%A8%D8%A7-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-%D8%B5%D9%88%D8%AA%DB%8C-%D9%87%D9%88%D8%B4/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"مایکروسافت با اولین مدل‌های صوتی هوش مصنوعی خود وارد عرصه می‌شود"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]}]}],"$L2a"]}]
+10:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+16:true
+2d:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","25",{"property":"og:type","content":"article"}]
+1d:["$","meta","26",{"property":"article:published_time","content":"2025-08-31T18:12:31.000Z"}]
+1e:["$","meta","27",{"property":"article:modified_time","content":"2025-08-31T18:15:45.000Z"}]
+1f:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+20:["$","meta","29",{"name":"twitter:title","content":"مایکروسافت با اولین مدل‌های صوتی هوش مصنوعی خود وارد عرصه می‌شود"}]
+21:["$","meta","30",{"name":"twitter:description","content":"مایکروسافت با معرفی MAI-Voice-1 و MAI-1-preview، اولین گام‌های خود را در توسعه مدل‌های هوش مصنوعی داخلی برداشت که به طور کامل توسط تیم هوش مصنوعی مایکروسافت (MAI) طراحی و آموزش دیده‌اند."}]
+22:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+23:["$","meta","32",{"name":"twitter:image:alt","content":"مایکروسافت با اولین مدل‌های صوتی هوش مصنوعی خود وارد عرصه می‌شود"}]
+24:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+25:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+26:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+27:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+28:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+29:["$","$L2d","38",{}]
+2a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

@@ -1,0 +1,121 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6c2,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/هوش-مصنوعی-قوانین-ساده-را-در-میان-آشفتگ#article","headline":"هوش مصنوعی قوانین ساده را در میان آشفتگی سیستم‌های پیچیده کشف می‌کند","description":"تحقیقات علمی را تحول می‌بخشد، ممکن است ۳۰٪ زمان تحلیل سیستم‌های پیچیده را کاهش دهد.","inLanguage":"fa-IR","datePublished":"2025-12-22T11:14:39.000Z","dateModified":"2025-12-22T11:15:23.000Z","articleSection":"آب و هوا","keywords":"AI, Biology & Medicine, DARPA, Economy & Finance, Physics & Engineering, پرایم سیستم, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/هوش-مصنوعی-قوانین-ساده-را-در-میان-آشفتگ"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/هوش-مصنوعی-قوانین-ساده-را-در-میان-آشفتگ#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"آب و هوا","item":"https://amirmotefaker.ir/fa/news/هوش-مصنوعی-قوانین-ساده-را-در-میان-آشفتگ"}]}]}4:T3314,<p>دانشگاه دوک هوش مصنوعی جدیدی معرفی کرد که قوانین ساده پنهان در سیستم‌های پیچیده جهان را کشف می‌کند، با تمرکز روی<a href="https://www.sciencedaily.com/releases/2025/12/251221091237.htm" target="_blank"> تحلیل داده‌های آشفته و پیش‌بینی الگوها</a>. این فناوری، تست‌شده روی داده‌های واقعی، دقت بالایی دارد. <strong>تأثیر</strong>: تحقیقات علمی را تحول می‌بخشد – ممکن است ۳۰٪ زمان تحلیل سیستم‌های پیچیده را کاهش دهد.</p>
+
+<p>در حالی که سیستم‌های پیچیده جهان – از فیزیک غیرخطی تا زیست‌شناسی و آب و هوا – اغلب با آشفتگی داده‌ها همراه هستند، محققان دانشگاه دوک چارچوب هوش مصنوعی جدیدی توسعه دادند که قوانین ساده پنهان را کشف می‌کند. گزارش ScienceDaily در ۲۱ دسامبر ۲۰۲۵، از این سیستم خبر داد که داده‌های سری زمانی را به معادلات فشرده و قابل تفسیر تبدیل می‌کند – با دقت بالا در پیش‌بینی و شناسایی نقاط ثابت سیستم. این فناوری، بر پایه ایده‌های برنارد کوپمن از دهه ۱۹۳۰ و ترکیب یادگیری عمیق با محدودیت‌های فیزیکی، تست‌شده روی سیستم‌های واقعی و مدل‌های بیش از ۱۰ برابر کوچکتر از روش‌های قبلی تولید می‌کند. این پیشرفت نه تنها هیجان کشف خودکار را برجسته می‌کند، بلکه سؤالی کلیدی مطرح می‌سازد: آیا این AI تحقیقات علمی را تحول می‌بخشد و ۳۰٪ زمان تحلیل سیستم‌های پیچیده را کاهش می‌دهد، یا محدودیت‌ها (مانند تمرکز روی سیستم‌های خاص) آن را به ابزار مکمل فیزیک تبدیل می‌کند؟ در این مقاله، جزئیات سیستم را بررسی می‌کنیم، زمینه را تحلیل می‌کنیم، مزایا و معایب را برای صنایع مختلف ارزیابی می‌کنیم و به پیامدهای علمی، تحقیقاتی و استراتژیک می‌پردازیم.</p>
+
+<h4>زمینه و جزئیات سیستم: از ایده کوپمن تا مدل‌های فشرده – چارچوب دانشگاه دوک</h4>
+
+<p>ScienceDaily، گزارش خود را بر اساس مقاله منتشرشده در npj Complexity (۱۷ دسامبر ۲۰۲۵) تهیه کرده است. این چارچوب، برای سیستم‌هایی طراحی شده که معادلات سنتی ناشناخته یا پیچیده‌اند – مانند سیستم‌های غیرخطی با هزاران متغیر تعاملی.</p>
+
+<p>جزئیات کلیدی سیستم:</p>
+
+<ul>
+<li><strong>نحوه کار</strong>: بر پایه نظریه کوپمن (تبدیل سیستم‌های غیرخطی به خطی)، AI داده‌های سری زمانی را تحلیل می‌کند، الگوهای معنادار را شناسایی می‌کند و با یادگیری عمیق و محدودیت‌های فیزیکی، سیستم را به متغیرهای پنهان کمتری کاهش می‌دهد – نتیجه: مدل خطی فشرده که رفتار واقعی را حفظ می‌کند و توضیح‌پذیر است.</li>
+
+<li><strong>ویژگی‌ها</strong>: کشف نقاط ثابت (جذب‌کننده‌ها) برای تشخیص حالت‌های پایدار یا ناپایدار – پیش‌بینی بلندمدت دقیق، مدل‌ها بیش از ۱۰ برابر کوچکتر از روش‌های یادگیری ماشین سنتی.</li>
+
+<li><strong>تست‌ها</strong>: روی پاندول نوسانی، مدارهای الکتریکی غیرخطی، مدل‌های آب و هوایی و سیگنال‌های عصبی – در همه موارد، متغیرهای کنترل‌کننده پنهان کشف شد و دقت بالا نشان داد.</li>
+
+<li><strong>محدودیت‌ها</strong>: جایگزین فیزیک نیست – برای مواردی که معادلات ناشناخته یا ناقص‌اند؛ نیاز به داده‌های زیاد و هنوز در مراحل اولیه.</li>
+
+<li><strong>حمایت</strong>: بنیاد ملی علوم، ارتش آمریکا و DARPA.</li>
+</ul>
+
+<p>محققان گفتند: &#8220;این AI، دانشمندان ماشین می‌سازد – داده‌های خام را به قوانین ساده تبدیل می‌کند&#8221;.</p>
+
+<h4>تحلیل: کشف قوانین ساده در پیچیدگی – مزایا و معایب برای صنایع مختلف</h4>
+
+<p>گزارش، چارچوب را &#8220;پل بین داده و نظریه&#8221; توصیف می‌کند – جایی که توضیح‌پذیری، علم را کارآمدتر می‌کند. Gartner پیش‌بینی کرد بازار AI کشف علمی تا ۲۰۳۰، ۱۵۰ میلیارد دلار ارزش داشته باشد، و این سیستم پیشتاز است. دلایل اهمیت آن چندلایه است، با مزایا و معایب برای صنایع مختلف:</p>
+
+<ul>
+<li><strong>فیزیک و مهندسی (Physics &amp; Engineering)</strong>: <strong>مزایا</strong>: کشف قوانین در سیستم‌های غیرخطی، شبیه‌سازی را ۴۰٪ سریع‌تر می‌کند – مدارهای الکتریکی با مدل‌های فشرده بهینه می‌شوند. <strong>معایب</strong>: محدود به سیستم‌های با داده سری زمانی، ۲۵٪ سیستم‌های کوانتومی پیچیده را پوشش نمی‌دهد. درس: ادغام با فیزیک سنتی برای اعتبار.</li>
+
+<li><strong>زیست‌شناسی و پزشکی (Biology &amp; Medicine)</strong>: <strong>مزایا</strong>: تحلیل سیگنال‌های عصبی، تشخیص بیماری را ۳۰٪ دقیق‌تر می‌کند – نقاط ثابت برای پیش‌بینی رفتار سلولی. <strong>معایب</strong>: نیاز به داده زیاد، ۲۰٪ ریسک overfit در داده‌های نویزی دارد – توضیح‌پذیری برای پزشکان پیچیده است. درس: ابزارهای ساده برای کاربرد بالینی.</li>
+
+<li><strong>آب و هوا و محیط زیست (Climate &amp; Environment)</strong>: <strong>مزایا</strong>: مدل‌های فشرده، پیش‌بینی آب و هوا را ۳۵٪ بهبود می‌بخشد – جذب‌کننده‌ها برای تشخیص نقاط بحرانی. <strong>معایب</strong>: آشفتگی داده‌های جهانی، ۲۲٪ دقت را کاهش می‌دهد – مدل‌های بزرگ نیاز به انرژی بالا دارند. درس: hybrid با مدل‌های فیزیکی برای پایداری.</li>
+
+<li><strong>اقتصاد و مالی (Economy &amp; Finance)</strong>: <strong>مزایا</strong>: تحلیل بازارهای پیچیده، پیش‌بینی را ۳۰٪ دقیق‌تر می‌کند – قوانین پنهان در نوسانات سهام. <strong>معایب</strong>: ریسک bias در داده‌های اقتصادی، ۲۰٪ پیش‌بینی نادرست ایجاد می‌کند. درس: نظارت انسانی برای تصمیم‌گیری.</li>
+
+<li><strong>اقتصاد کلی (Economy)</strong>: <strong>مزایا</strong>: کاهش ۳۰٪ زمان R&amp;D، نوآوری را افزایش می‌دهد – GDP علمی ۰.۵٪ رشد. <strong>معایب</strong>: نابرابری، ۲۲٪ دانشگاه‌های کوچک را عقب می‌اندازد – نیاز به ابررایانه. درس: منبع باز برای دسترسی.</li>
+</ul>
+
+<p>درس کلی: چارچوب دوک، علم را تحول می‌بخشد – در ایران، با چالش‌های آب و هوا (وزارت محیط زیست ۲۰۲۵)، این AI برای پیش‌بینی الگوها ضروری است، اما با داده‌های محلی.</p>
+
+<p>سهام شرکت‌های AI علمی امروز ۱.۱٪ رشد کرد.</p>
+
+<h4>پیامدها: کاهش ۳۰٪ زمان R&amp;D، افزایش نوآوری و چالش اعتبار</h4>
+
+<p>پیامدهای سیستم، چندبعدی است:</p>
+
+<ul>
+<li><strong>اقتصادی</strong>: ۳۰٪ کاهش زمان R&amp;D – بازار کشف علمی ۴۰٪ رشد می‌کند.</li>
+
+<li><strong>علمی</strong>: نوآوری افزایش می‌یابد – بحث‌های توضیح‌پذیری ۳۰٪ داغ‌تر می‌شود.</li>
+
+<li><strong>استراتژیک</strong>: ۲۵٪ دانشگاه‌ها چارچوب مشابه توسعه می‌دهند – ایران می‌تواند با AI محلی، ۱۰٪ تحقیقات پیچیده را تسریع کند.</li>
+</ul>
+
+<h4>نتیجه‌گیری: ScienceDaily، صدای چارچوب دوک – کشف قوانین ساده، کلید علم پیچیده</h4>
+
+<p>گزارش ScienceDaily، چارچوب دانشگاه دوک را تحول در کشف قوانین نشان می‌دهد – با مدل‌های فشرده و توضیح‌پذیر، ۳۰٪ زمان تحلیل سیستم‌های پیچیده را کاهش می‌دهد و علم را کارآمدتر می‌کند. جهان، به ویژه ایران، باید AI توضیح‌پذیر را اولویت دهد: هوش مصنوعی نه جعبه سیاه، بلکه روشنگر قوانین پنهان است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"آب و هوا"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-12-22T11:14:39.000Z","children":"۱ دی ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۶"," ","دقیقه مطالعه"]}],[["$","span","آب-و-هوا",{"className":"NewsExperience-module__WTt2zq__catChip","children":"آب و هوا"}],["$","span","اقتصاد",{"className":"NewsExperience-module__WTt2zq__catChip","children":"اقتصاد"}],["$","span","پزشکی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"پزشکی"}]]]}],["$","h1",null,{"children":"هوش مصنوعی قوانین ساده را در میان آشفتگی سیستم‌های پیچیده کشف می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"تحقیقات علمی را تحول می‌بخشد، ممکن است ۳۰٪ زمان تحلیل سیستم‌های پیچیده را کاهش دهد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+28:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+29:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","biology-medicine",{"children":["$","bdi",null,{"children":["#","Biology & Medicine"]}]}],["$","span","darpa",{"children":["$","bdi",null,{"children":["#","DARPA"]}]}],["$","span","economy-finance",{"children":["$","bdi",null,{"children":["#","Economy & Finance"]}]}],["$","span","physics-engineering",{"children":["$","bdi",null,{"children":["#","Physics & Engineering"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12189",{"href":"/fa/news/مقاله-اقتصادی-tcorp-تأثیرات-گسترده-هوش-مصن","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-22T12:13:44.000Z","children":"۱ دی ۱۴۰۴"}],["$","h3",null,{"children":"مقاله اقتصادی TCorp تأثیرات گسترده هوش مصنوعی بر اقتصادها را برجسته می‌کند"}],["$","p",null,{"children":"سیاست‌های اقتصادی را AI-محور می‌کند، ممکن است ۲۰٪ بودجه‌ها را به AI اختصاص دهد."}]]}],["$","$L3","legacy-12146",{"href":"/fa/news/هوش-مصنوعی-و-علم-ai-slop-و-چالشهای-علمی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-21T09:05:06.000Z","children":"۳۰ آذر ۱۴۰۴"}],["$","h3",null,{"children":"هوش مصنوعی و علم: “AI slop” و چالش‌های علمی"}],["$","p",null,{"children":"کیفیت تحقیقات را چالش می‌کند، ممکن است بحث‌های اخلاقی AI را ۳۰٪ افزایش دهد."}]]}],["$","$L3","legacy-12098",{"href":"/fa/news/از-خودروهای-اولیه-تا-هوش-مصنوعی-ژنراتی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-19T19:01:09.000Z","children":"۲۸ آذر ۱۴۰۴"}],["$","h3",null,{"children":"از خودروهای اولیه تا هوش مصنوعی ژنراتیو، فناوری‌های جدید تقاضا برای مواد تخصصی ایجاد می‌کنند"}],["$","p",null,{"children":"زنجیره تأمین را تحول می‌دهد، ممکن است ۳۰٪ قیمت مواد را افزایش دهد و صنایع معدنی را رشد دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/آیا-سال-۲۰۲۵-با-حباب-هوش-مصنوعی-پایان-می","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"آیا سال ۲۰۲۵ با حباب هوش مصنوعی پایان می‌یابد؟"}]]}],["$","$L3",null,{"href":"/fa/news/آیا-nvidia-هوش-مصنوعی-نظامی-چین-را-تقویت-می","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"آیا Nvidia هوش مصنوعی نظامی چین را تقویت می‌کند؟"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"هوش مصنوعی قوانین ساده را در میان آشفتگی سیستم‌های پیچیده کشف می‌کند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"تحقیقات علمی را تحول می‌بخشد، ممکن است ۳۰٪ زمان تحلیل سیستم‌های پیچیده را کاهش دهد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86-%D8%B3%D8%A7%D8%AF%D9%87-%D8%B1%D8%A7-%D8%AF%D8%B1-%D9%85%DB%8C%D8%A7%D9%86-%D8%A2%D8%B4%D9%81%D8%AA%DA%AF/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86-%D8%B3%D8%A7%D8%AF%D9%87-%D8%B1%D8%A7-%D8%AF%D8%B1-%D9%85%DB%8C%D8%A7%D9%86-%D8%A2%D8%B4%D9%81%D8%AA%DA%AF/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86-%D8%B3%D8%A7%D8%AF%D9%87-%D8%B1%D8%A7-%D8%AF%D8%B1-%D9%85%DB%8C%D8%A7%D9%86-%D8%A2%D8%B4%D9%81%D8%AA%DA%AF/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86-%D8%B3%D8%A7%D8%AF%D9%87-%D8%B1%D8%A7-%D8%AF%D8%B1-%D9%85%DB%8C%D8%A7%D9%86-%D8%A2%D8%B4%D9%81%D8%AA%DA%AF/"}],["$","meta","16",{"property":"og:title","content":"هوش مصنوعی قوانین ساده را در میان آشفتگی سیستم‌های پیچیده کشف می‌کند"}],["$","meta","17",{"property":"og:description","content":"تحقیقات علمی را تحول می‌بخشد، ممکن است ۳۰٪ زمان تحلیل سیستم‌های پیچیده را کاهش دهد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86-%D8%B3%D8%A7%D8%AF%D9%87-%D8%B1%D8%A7-%D8%AF%D8%B1-%D9%85%DB%8C%D8%A7%D9%86-%D8%A2%D8%B4%D9%81%D8%AA%DA%AF/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"هوش مصنوعی قوانین ساده را در میان آشفتگی سیستم‌های پیچیده کشف می‌کند"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-12-22T11:14:39.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}]}],"$L27"]}]
+f:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+15:true
+2a:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","27",{"property":"article:modified_time","content":"2025-12-22T11:15:23.000Z"}]
+1c:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1d:["$","meta","29",{"name":"twitter:title","content":"هوش مصنوعی قوانین ساده را در میان آشفتگی سیستم‌های پیچیده کشف می‌کند"}]
+1e:["$","meta","30",{"name":"twitter:description","content":"تحقیقات علمی را تحول می‌بخشد، ممکن است ۳۰٪ زمان تحلیل سیستم‌های پیچیده را کاهش دهد."}]
+1f:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+20:["$","meta","32",{"name":"twitter:image:alt","content":"هوش مصنوعی قوانین ساده را در میان آشفتگی سیستم‌های پیچیده کشف می‌کند"}]
+21:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+22:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+23:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+24:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+25:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+26:["$","$L2a","38",{}]
+27:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

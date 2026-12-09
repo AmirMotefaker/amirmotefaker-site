@@ -1,0 +1,255 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T702,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/همکاری-۴۰-میلیارد-دلاری-برای-تسخیر-زیر#article","headline":"همکاری ۴۰ میلیارد دلاری برای تسخیر زیرساخت‌های AI","description":"گروهی به رهبری BlackRock به همراه NVIDIA، Microsoft و سایر بازیگران بزرگ قراردادی ۴۰ میلیارد دلاری برای تصاحب شرکت Aligned Data Centers امضا کرده‌اند.","inLanguage":"fa-IR","datePublished":"2025-10-16T09:07:59.000Z","dateModified":"2025-10-16T09:19:05.000Z","articleSection":"مراکز داده","keywords":"AI, Aligned Data Centers, BlackRock, Digital Realty, Equinix, GPU, Microsoft, Nvidia, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/همکاری-۴۰-میلیارد-دلاری-برای-تسخیر-زیر"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/همکاری-۴۰-میلیارد-دلاری-برای-تسخیر-زیر#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"مراکز داده","item":"https://amirmotefaker.ir/fa/news/همکاری-۴۰-میلیارد-دلاری-برای-تسخیر-زیر"}]}]}4:T3317,<p>گروهی به رهبری <a href="https://indianexpress.com/article/technology/artificial-intelligence/blackrock-nvidia-backed-group-strikes-40-billion-ai-data-center-deal-10309712/" target="_blank"><strong>BlackRock</strong></a> به همراه <strong>NVIDIA، Microsoft و سایر بازیگران بزرگ</strong> قراردادی ۴۰ میلیارد دلاری برای تصاحب شرکت Aligned Data Centers امضا کرده‌اند.<br>هدف این معامله تأمین ظرفیت زیرساختی قدرتمند برای AI است؛ Aligned بیش از ۷۰ مرکز داده دارد و این خرید به این کنسرسیوم امکان دسترسی مستقیم به زیرساخت‌ محاسباتی بالقوه عظیم را می‌دهد.<br>شرکت‌ها امیدوارند بتوانند برای استقرار سخت‌افزار GPU جدید خود موقعیت استراتژیک قدرت محاسباتی فراهم کنند.</p>
+
+<p><strong>تحلیل:</strong></p>
+
+<ul>
+<li>این معامله نمونه‌ای از این است که شرکت‌های فناوری بزرگ به‌جای تنها سرمایه‌گذاری بر روی مدل و چیپ، دارند <strong>مالک زیرساخت‌های فیزیکی محاسباتی</strong> می‌شوند.</li>
+
+<li>با کنترل مراکز داده کلیدی، اشخاصی مثل NVIDIA و Microsoft می‌توانند تضمین کنند که سخت‌افزارهایشان در فضاهایی با بهینه‌ترین برق، خنک‌کننده و شبکه مستقر هستند.</li>
+
+<li>این حرکت فشار رقابتی را بر شرکت‌های دیگر – به‌خصوص شرکت‌های GPU کوچک‌تر یا فروشندگان زیرساخت – افزایش می‌دهد.</li>
+
+<li>چالش: ادغام این مراکز داده، بهینه‌سازی مصرف انرژی و استقرار مقیاس‌پذیر سخت‌افزار بدون اتلاف منابع، کار آسانی نیست.</li>
+</ul>
+
+<p>این خبر یکی از <strong>بزرگ‌ترین معاملات زیرساختی تاریخ صنعت فناوری اطلاعات</strong> است.<br>در شرایطی که رقابت بر سر مدل‌های هوش مصنوعی و GPUها داغ است، بازیگران اصلی حالا به مرحله‌ای رسیده‌اند که می‌خواهند <strong>زیرساخت فیزیکی زمین بازی را هم در اختیار بگیرند</strong> — یعنی همان جایی که قدرت واقعی در دوران AI نهفته است: <strong>مراکز داده (Data Centers).</strong></p>
+<hr>
+<h2>🔸 ۱. چرا این معامله استراتژیک است؟</h2>
+
+<p>شرکت <strong>Aligned Data Centers</strong> یکی از سریع‌الرشدترین اپراتورهای دیتاسنتر در آمریکای شمالی است، با بیش از <strong>۷۰ مرکز فعال و ظرفیت توسعه در ایالات متحده، اروپا و خاورمیانه.</strong></p>
+
+<p>این خرید برای کنسرسیوم (BlackRock، NVIDIA، Microsoft و چند سرمایه‌گذار نهادی دیگر) به معنای <strong>کنترل مستقیم منابع حیاتی محاسباتی (Compute + Cooling + Power)</strong> است.<br>در دوران هوش مصنوعی، دسترسی به GPU به تنهایی کافی نیست — باید محیطی که GPUها در آن کار می‌کنند هم در اختیار باشد.</p>
+
+<p>💡 به زبان ساده:</p>
+
+<blockquote>
+<p>اگر GPU مغز هوش مصنوعی است، دیتاسنتر بدن آن است، و این معامله یعنی خرید کل بدن!</p>
+</blockquote>
+<hr>
+<h2>🔸 ۲. نقش هر بازیگر در این ائتلاف</h2>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>شرکت</th>
+<th>نقش کلیدی در معامله</th>
+<th>انگیزه اصلی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>BlackRock</strong></td>
+<td>سرمایه‌گذار و مدیر دارایی</td>
+<td>تبدیل دیتاسنترها به دارایی استراتژیک با بازده بالا</td>
+</tr>
+<tr>
+<td><strong>NVIDIA</strong></td>
+<td>تأمین‌کننده GPU و فناوری خنک‌سازی</td>
+<td>تضمین فضای استقرار GPUهای Hopper و Blackwell</td>
+</tr>
+<tr>
+<td><strong>Microsoft</strong></td>
+<td>مصرف‌کننده اصلی Compute برای Azure AI</td>
+<td>دسترسی به ظرفیت اختصاصی و کاهش وابستگی به تأمین‌کنندگان بیرونی</td>
+</tr>
+<tr>
+<td><strong>Aligned Data Centers</strong></td>
+<td>زیرساخت فیزیکی</td>
+<td>تجربه در بهره‌وری انرژی و مراکز داده سبز</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h2>🔸 ۳. منطق اقتصادی پشت این خرید</h2>
+
+<p>مراکز داده به‌سرعت در حال تبدیل شدن به <strong>طلای جدید اقتصاد دیجیتال</strong> هستند.<br>با رشد مدل‌های عظیم مانند GPT-5، Gemini Ultra و Claude 3، تقاضا برای توان محاسباتی سرسام‌آور شده است.</p>
+
+<p>در حال حاضر:</p>
+
+<ul>
+<li><strong>کمبود ظرفیت GPU و برق</strong> در آمریکا به یک مانع کلیدی تبدیل شده.</li>
+
+<li>شرکت‌ها مجبورند صف‌های طولانی برای اجاره GPU از ابرهای عمومی تحمل کنند.</li>
+</ul>
+
+<p>🎯 این معامله برای شرکت‌ها دو هدف دارد:</p>
+
+<ol>
+<li><strong>تضمین دسترسی انحصاری به ظرفیت محاسباتی.</strong></li>
+
+<li><strong>کاهش هزینه در بلندمدت با حذف واسطه‌ها (Cloud Resellers).</strong></li>
+</ol>
+
+<p>به بیان ساده‌تر، مایکروسافت و انویدیا با این خرید، به‌جای اجاره کردن فضا از دیگران، حالا صاحب “زمین بازی” شده‌اند.</p>
+<hr>
+<h2>🔸 ۴. تأثیر راهبردی بر صنعت</h2>
+
+<p>این معامله نقطه آغاز موج جدیدی از <strong>&#8220;vertical integration&#8221; در اکوسیستم AI</strong> است — یعنی شرکت‌ها کل زنجیره را از چیپ تا زیرساخت تا نرم‌افزار در کنترل می‌گیرند.</p>
+
+<p>📊 اثرات کلیدی:</p>
+
+<ul>
+<li><strong>فشار شدید بر اپراتورهای دیتاسنتر مستقل</strong> مثل Equinix و Digital Realty، چون حالا بزرگ‌ترین مشتریانشان (مایکروسافت و انویدیا) به رقیب آن‌ها تبدیل شده‌اند.</li>
+
+<li><strong>افزایش مانع ورود برای استارتاپ‌های AI</strong>، چون دسترسی به ظرفیت GPU دشوارتر و گران‌تر می‌شود.</li>
+
+<li><strong>تغییر قدرت در زنجیره ارزش</strong> از نرم‌افزار به سخت‌افزار و انرژی.</li>
+</ul>
+
+<p>💬 یک تحلیلگر وال‌استریت گفته:</p>
+
+<blockquote>
+<p>“AI دیگر فقط درباره مدل نیست؛ درباره مالکیت سیم، برق و زمین است.”</p>
+</blockquote>
+<hr>
+<h2>🔸 ۵. چالش‌های اصلی پس از خرید</h2>
+
+<p>ادغام چنین شبکه عظیمی از مراکز داده چالش‌های فنی و لجستیکی دارد:</p>
+
+<ul>
+<li><strong>هماهنگی در سیستم‌های خنک‌سازی (Cooling Infrastructure)</strong> برای GPUهای نسل جدید که گرمای بسیار بیشتری تولید می‌کنند.</li>
+
+<li><strong>تضمین پایداری انرژی سبز</strong> برای رعایت الزامات زیست‌محیطی و ESG.</li>
+
+<li><strong>مدیریت شبکه و تأخیر ارتباطی (Latency)</strong> در بین مراکز داده برای آموزش مدل‌های بزرگ.</li>
+
+<li><strong>امنیت سایبری</strong> در یک اکوسیستم چندشرکتی.</li>
+</ul>
+
+<p>این چالش‌ها اگر مدیریت نشوند، می‌توانند بخشی از صرفه‌جویی مورد انتظار را از بین ببرند.</p>
+<hr>
+<h2>🔸 ۶. پیامد برای بازار جهانی زیرساخت AI</h2>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>بخش</th>
+<th>اثر مستقیم</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>GPU Market</strong></td>
+<td>افزایش تقاضای بلندمدت برای سری Blackwell و Grace Hopper</td>
+</tr>
+<tr>
+<td><strong>Cloud Providers</strong></td>
+<td>شروع رقابت شدید بر سر ظرفیت اختصاصی</td>
+</tr>
+<tr>
+<td><strong>استارتاپ‌های AI</strong></td>
+<td>احتمال افزایش قیمت سرویس‌های اجاره GPU</td>
+</tr>
+<tr>
+<td><strong>سیاست‌گذاران</strong></td>
+<td>فشار برای وضع قوانین مالکیت زیرساخت حیاتی دیجیتال</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>📈 پیش‌بینی:</p>
+
+<blockquote>
+<p>تا پایان ۲۰۲۶، بیش از ۴۵٪ از ظرفیت دیتاسنترهای جدید در آمریکای شمالی توسط ائتلاف‌هایی مشابه این معامله کنترل خواهد شد.</p>
+</blockquote>
+<hr>
+<h2>🔹 جمع‌بندی تحلیلی</h2>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>بُعد</th>
+<th>پیام کلیدی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>استراتژیک</strong></td>
+<td>کنترل فیزیکی زیرساخت = قدرت واقعی در دوران AI</td>
+</tr>
+<tr>
+<td><strong>اقتصادی</strong></td>
+<td>کاهش وابستگی به اجاره و افزایش بازده سرمایه بلندمدت</td>
+</tr>
+<tr>
+<td><strong>فنی</strong></td>
+<td>نیاز به استانداردسازی خنک‌سازی و مدیریت انرژی برای GPUهای نسل جدید</td>
+</tr>
+<tr>
+<td><strong>رقابتی</strong></td>
+<td>آغاز موج تملک دیتاسنتر توسط غول‌های فناوری</td>
+</tr>
+<tr>
+<td><strong>سیاسی و انرژی</strong></td>
+<td>تبدیل دیتاسنترها به دارایی ژئوپلیتیکی در رقابت آمریکا و آسیا</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"مراکز داده"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-16T09:07:59.000Z","children":"۲۴ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","مراکز-داده",{"className":"NewsExperience-module__WTt2zq__catChip","children":"مراکز داده"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"همکاری ۴۰ میلیارد دلاری برای تسخیر زیرساخت‌های AI"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"گروهی به رهبری BlackRock به همراه NVIDIA، Microsoft و سایر بازیگران بزرگ قراردادی ۴۰ میلیارد دلاری برای تصاحب شرکت Aligned Data Centers امضا کرده‌اند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","aligned-data-centers",{"children":["$","bdi",null,{"children":["#","Aligned Data Centers"]}]}],["$","span","blackrock",{"children":["$","bdi",null,{"children":["#","BlackRock"]}]}],["$","span","digital-realty",{"children":["$","bdi",null,{"children":["#","Digital Realty"]}]}],["$","span","equinix",{"children":["$","bdi",null,{"children":["#","Equinix"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","microsoft",{"children":["$","bdi",null,{"children":["#","Microsoft"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10610",{"href":"/fa/news/آینده-زیرساخت-انرژی-و-ai-مشکل-توانمحور","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-11T09:08:46.000Z","children":"۲۰ آبان ۱۴۰۴"}],["$","h3",null,{"children":"آینده زیرساخت انرژی و AI: مشکل توان‌محور شدن انقلاب AI"}],["$","p",null,{"children":"این خبر یادآوری می‌کند که AI فقط نرم‌افزار نیست؛ زیربناهای فیزیکی همچون برق، خنک‌سازی، تأمین تراشه و شبکه داده مهم‌تر شده‌اند."}]]}],["$","$L3","legacy-10518",{"href":"/fa/news/تمرکز-بیشتر-بر-زیرساخت-متمرکز-ai-به-جای-ص","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-08T09:35:01.000Z","children":"۱۷ آبان ۱۴۰۴"}],["$","h3",null,{"children":"تمرکز بیشتر بر زیرساخت متمرکز AI به جای صرف مدل"}],["$","p",null,{"children":"این تحول معنایش این است که شرکت‌هایی که صرفاً مدل می‌سازند دیگر کافی نیست; کنترل «محل اجرا، زمین، خنک‌سازی، برق» به مزیت رقابتی تبدیل شده است."}]]}],["$","$L3","legacy-9606",{"href":"/fa/news/amd-رونمایی-از-پلتفرم-سختافزاری-helios-در-ocp","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-16T08:25:07.000Z","children":"۲۴ مهر ۱۴۰۴"}],["$","h3",null,{"children":"AMD رونمایی از پلتفرم سخت‌افزاری Helios در OCP"}],["$","p",null,{"children":"گره‌های Helios شامل ترکیبی از پردازنده‌های EPYC، شتاب‌دهنده‌های MI450، شبکه Pensando و استک نرم‌افزاری ROCm هستند. هر رک Helios می‌تواند تا ۷۲ واحد MI450 داشته باشد و مجموع حافظه آن به ۳۱ ترابایت HBM4 برسد، عملکردی معادل ۱.۴ اگزافلاپس در عدد FP8."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/چین-واردات-gpuهای-انویدیا-را-سختتر-می","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"چین واردات GPUهای انویدیا را سخت‌تر می‌کند"}]]}],["$","$L3",null,{"href":"/fa/news/meta-بهصورت-استراتژیک-با-arm-همکاری-میکند","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"Meta به‌صورت استراتژیک با Arm همکاری می‌کند تا سیستم توصیه‌گر AI خود را مبتنی بر معماری Arm بسازد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"همکاری ۴۰ میلیارد دلاری برای تسخیر زیرساخت‌های AI | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"گروهی به رهبری BlackRock به همراه NVIDIA، Microsoft و سایر بازیگران بزرگ قراردادی ۴۰ میلیارد دلاری برای تصاحب شرکت Aligned Data Centers امضا کرده‌اند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%DB%B4%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B3%D8%AE%DB%8C%D8%B1-%D8%B2%DB%8C%D8%B1/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%DB%B4%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B3%D8%AE%DB%8C%D8%B1-%D8%B2%DB%8C%D8%B1/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%DB%B4%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B3%D8%AE%DB%8C%D8%B1-%D8%B2%DB%8C%D8%B1/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%DB%B4%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B3%D8%AE%DB%8C%D8%B1-%D8%B2%DB%8C%D8%B1/"}],["$","meta","16",{"property":"og:title","content":"همکاری ۴۰ میلیارد دلاری برای تسخیر زیرساخت‌های AI"}],["$","meta","17",{"property":"og:description","content":"گروهی به رهبری BlackRock به همراه NVIDIA، Microsoft و سایر بازیگران بزرگ قراردادی ۴۰ میلیارد دلاری برای تصاحب شرکت Aligned Data Centers امضا کرده‌اند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%DB%B4%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B3%D8%AE%DB%8C%D8%B1-%D8%B2%DB%8C%D8%B1/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"همکاری ۴۰ میلیارد دلاری برای تسخیر زیرساخت‌های AI"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-10-16T09:07:59.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-10-16T09:19:05.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"همکاری ۴۰ میلیارد دلاری برای تسخیر زیرساخت‌های AI"}]
+20:["$","meta","30",{"name":"twitter:description","content":"گروهی به رهبری BlackRock به همراه NVIDIA، Microsoft و سایر بازیگران بزرگ قراردادی ۴۰ میلیارد دلاری برای تصاحب شرکت Aligned Data Centers امضا کرده‌اند."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"همکاری ۴۰ میلیارد دلاری برای تسخیر زیرساخت‌های AI"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

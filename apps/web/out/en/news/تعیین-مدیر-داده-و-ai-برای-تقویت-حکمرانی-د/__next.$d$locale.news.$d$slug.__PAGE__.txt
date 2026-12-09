@@ -1,0 +1,347 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T765,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/تعیین-مدیر-داده-و-ai-برای-تقویت-حکمرانی-د#article","headline":"تعیین مدیر داده و AI برای تقویت حکمرانی داده و Analytics در خدمات سلامت حرفه‌ای","description":"وقتی شرکت‌هایی خارج از حوزه‌های سنتی فناوری (مانند سلامت، خدمات حرفه‌ای، درمان) چنین مسئولیت و ساختار اجرایی برای AI تعیین می‌کنند، یعنی AI دارد وارد قلب عملیات روزمره و ساختار سازمانی می‌شود.","inLanguage":"en-US","datePublished":"2025-12-04T10:07:53.000Z","dateModified":"2025-12-04T10:08:35.000Z","articleSection":"پزشکی","keywords":"AI, Concentra, Data Governance, Medicine, USA, پرایم سیستم, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/تعیین-مدیر-داده-و-ai-برای-تقویت-حکمرانی-د"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/تعیین-مدیر-داده-و-ai-برای-تقویت-حکمرانی-د#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"پزشکی","item":"https://amirmotefaker.ir/en/news/تعیین-مدیر-داده-و-ai-برای-تقویت-حکمرانی-د"}]}]}4:T3592,<p>Concentra<a href="https://www.cdomagazine.tech/leadership-moves/concentra-welcomes-jason-cooper-as-chief-data-analytics-and-ai-officer" target="_blank"> (ارائه‌دهنده خدمات سلامت شغلی و درمانی در آمریکا)</a> اعلام کرد که <strong>جیسون کوپر</strong> را به‌عنوان <strong>Chief Data, Analytics &amp; AI Officer</strong> منصوب کرده است.<br>هدف: تقویت حکمرانی داده، توسعه سیستم‌های تحلیل‌پیشرفته، و ادغام هوش مصنوعی در عملیات سازمانی.<br>منبع: CDO Magazine</p>
+<hr>
+🧠 ۱. این خبر چه سیگنال مهمی برای صنعت دارد؟
+
+<p>این خبر در نگاه اول یک خبر سازمانی ساده است، اما در واقع <strong>یک سیگنال کلیدی تحول صنعت سلامت</strong> است:</p>
+
+<h3><strong>🔹 1) AI وارد ساختار مدیریتی سطح C (C-Suite) شده است</strong></h3>
+
+<p>تا همین ۳ سال پیش، نقش‌هایی مثل:</p>
+
+<ul>
+<li>Chief AI Officer</li>
+
+<li>Chief Data Officer</li>
+
+<li>Chief Analytics Officer</li>
+</ul>
+
+<p>در شرکت‌های غیرتکنولوژیک <strong>خیلی نادر</strong> بود.</p>
+
+<p>حالا Concentra همه این‌ها را <strong>در یک نقش واحد ادغام و رسمی کرده</strong>:<br><strong>CDAIO = Chief Data, Analytics &amp; AI Officer</strong></p>
+
+<p>یعنی AI دیگر یک ابزار کمکی نیست؛<br><strong>بخشی از استراتژی سازمان</strong> است.</p>
+<hr>
+<h3><strong>🔹 2) سلامت حرفه‌ای (Occupational Health) به سمت Predictive Health می‌رود</strong></h3>
+
+<p>Concentra یک بیمارستان عمومی نیست، بلکه کارش:</p>
+
+<ul>
+<li>سلامت کارکنان</li>
+
+<li>درمان آسیب‌های محیط‌کار</li>
+
+<li>ارزیابی ریسک</li>
+
+<li>مدیریت پرونده سلامت کارکنان شرکت‌ها</li>
+</ul>
+
+<p>هوش مصنوعی در این نوع سازمان، کاربردهایی دارد مثل:</p>
+
+<ul>
+<li><strong>پیش‌بینی آسیب‌های شغلی</strong></li>
+
+<li><strong>تشخیص سریع‌تر آسیب‌های ناشی از کار</strong></li>
+
+<li><strong>سنجش ریسک محیط کار</strong></li>
+
+<li><strong>سنجش کارایی درمان و بازگشت کارکنان به کار</strong></li>
+</ul>
+
+<p>این یعنی ورود AI به یک <strong>حوزه تخصصی‌تر</strong> و کاملاً عملیاتی از سلامت.</p>
+<hr>
+<h3><strong>🔹 3) ادغام AI در هسته عملیات → مرحله جدید تحول دیجیتال</strong></h3>
+
+<p>تا همین چند سال قبل، تحول دیجیتال =<br>پیاده‌سازی EHR / HIS / نرم‌افزارهای سلامت.</p>
+
+<p>امروز تحول دیجیتال =<br><strong>پیش‌بینی + تصمیم‌گیری خودکار + تحلیل هوشمند عملیاتی</strong></p>
+
+<p>انتصاب CDAIO یعنی:</p>
+
+<ul>
+<li>AI باید در <strong>فرآیندهای روزانه</strong> بنشیند</li>
+
+<li>نه فقط در R&amp;D یا یک واحد مجزا</li>
+</ul>
+<hr>
+🧩 ۲. چرا این خبر برای کل صنعت سلامت جهان مهم است؟
+
+<h3><strong>🔸 ۱) موج جدید: Chief AI Officer (CAIO) تبدیل به یک استاندارد سازمانی می‌شود</strong></h3>
+
+<p>اکنون شرکت‌های زیر نقش مشابه دارند:</p>
+
+<ul>
+<li>Mayo Clinic</li>
+
+<li>Kaiser Permanente</li>
+
+<li>Cleveland Clinic</li>
+
+<li>NHS UK (با نقش‌های مشابه)</li>
+
+<li>UnitedHealth Group</li>
+
+<li>Humana</li>
+</ul>
+
+<p>Concentra هم وارد این لیست شد.</p>
+
+<p>این یعنی:</p>
+
+<blockquote>
+<p><strong>AI تبدیل به ساختار رسمی حکمرانی سازمانی شده است.</strong></p>
+</blockquote>
+<hr>
+<h3><strong>🔸 ۲) سلامت یکی از پیچیده‌ترین صنایع برای AI است</strong></h3>
+
+<p>چالش‌های اصلی:</p>
+
+<ul>
+<li>استانداردهای سختگیرانه HIPAA و حریم خصوصی</li>
+
+<li>امنیت داده سلامت</li>
+
+<li>ریسک بالای خطا</li>
+
+<li>چالش در ادغام با سیستم‌های قدیمی (Legacy Systems)</li>
+
+<li>مقاومت کارکنان و پزشکان در تغییر فرایندها</li>
+</ul>
+
+<p>به همین دلیل یک سازمان سلامت بدون نقش اجرایی سطح بالا <strong>نمی‌تواند AI را درست پیاده‌سازی کند.</strong></p>
+
+<p>Concentra با این اقدام می‌گوید:</p>
+
+<blockquote>
+<p>ما آماده ورود به نسل جدید سیستم سلامت هستیم.</p>
+</blockquote>
+<hr>
+<h3><strong>🔸 ۳) AI در سلامت = میلیاردها دلار صرفه‌جویی</strong></h3>
+
+<p>طبق تحلیل McKinsey:</p>
+
+<ul>
+<li>AI می‌تواند سالانه <strong>۱۵۰ میلیارد دلار</strong> در سیستم سلامت آمریکا صرفه‌جویی ایجاد کند.</li>
+
+<li>۳۰ تا ۴۰ درصد از کارهای اداری سلامت قابل خودکارسازی است.</li>
+
+<li>تحلیل داده سلامت می‌تواند ۱۰–۱۵٪ هزینه‌های درمانی سازمان‌ها را کم کند.</li>
+</ul>
+
+<p>Concentra، که خدمات سلامت حرفه‌ای برای هزاران شرکت ارائه می‌دهد، از این موج عقب نمی‌ماند.</p>
+<hr>
+⚙️ ۳. تغییرات تکنیکی و عملیاتی که انتظار می‌رود Concentra انجام دهد
+
+<h3><strong>۱) استانداردسازی داده + حکمرانی داده (Data Governance)</strong></h3>
+
+<p>Concentra احتمالاً:</p>
+
+<ul>
+<li>Data Lake مرکزی ایجاد می‌کند</li>
+
+<li>سیستم‌های قدیمی را یکپارچه می‌کند</li>
+
+<li>دسترسی و کیفیت داده را تنظیم می‌کند</li>
+
+<li>سطوح دسترسی و امنیت را بازطراحی می‌کند</li>
+</ul>
+
+<p>بدون این کار، AI هیچ ارزشی ندارد.</p>
+<hr>
+<h3><strong>۲) ایجاد سیستم‌های تحلیل‌پیشرفته (Predictive Analytics)</strong></h3>
+
+<p>انتظار می‌رود:</p>
+
+<ul>
+<li>پیش‌بینی آسیب‌های شغلی</li>
+
+<li>مدل‌های ریسک محیط کار</li>
+
+<li>مدل‌های یادگیری رفتار بیماران برای بازگشت به کار</li>
+
+<li>تحلیل کارایی درمان</li>
+</ul>
+
+<p>همه با <strong>تحلیل بلادرنگ + ML</strong>.</p>
+<hr>
+<h3><strong>۳) سیستم توصیه‌گر (Recommendation Engine) برای پزشکان سلامت شغلی</strong></h3>
+
+<p>مثال:</p>
+
+<ul>
+<li>بهترین روش درمان برای نوع آسیب</li>
+
+<li>پیش‌بینی مدت استراحت</li>
+
+<li>پیشنهاد تست‌های لازم</li>
+
+<li>هشدار درباره الگوهای غیرعادی</li>
+</ul>
+
+<p>این شبیه <strong>Clinical Decision Support AI</strong> است.</p>
+<hr>
+<h3><strong>۴) اتوماسیون فرایندها (AI Automation)</strong></h3>
+
+<p>در Concentra:</p>
+
+<ul>
+<li>مدیریت پرونده</li>
+
+<li>ارسال گزارش به کارفرما</li>
+
+<li>مستندسازی</li>
+
+<li>گزارش‌دهی بیمه</li>
+
+<li>تحلیل روند بیمار</li>
+</ul>
+
+<p>همگی کاندیدای اتوماسیون هستند.</p>
+<hr>
+🧭 ۴. پیام و اهمیت این خبر برای ایران و شرکت‌های منطقه
+
+<h3><strong>🔸 پیامی بسیار مهم برای شرکت‌های ایرانی (سلامت، درمان، بیمه، کارآفرینی)</strong></h3>
+
+<ol>
+<li><strong>AI باید نقش سازمانی و ساختاری پیدا کند — نه یک پروژه جانبی</strong><br>داشتن یک نفر متخصص AI کافی نیست.<br>نیاز به <strong>Chief AI Officer</strong> یا <strong>Chief Data &amp; AI Officer</strong> در شرکت‌هاست.</li>
+
+<li><strong>بدون حکمرانی داده، AI = شکست ۱۰۰٪</strong><br>شرکت‌های ایرانی معمولاً:</li>
+</ol>
+
+<ul>
+<li>داده پراکنده</li>
+
+<li>فرمت‌های ناسازگار</li>
+
+<li>سیستم‌های سنتی</li>
+
+<li>عدم شفافیت دسترسی</li>
+</ul>
+
+<p>دارند؛ همین باعث عدم موفقیت پروژه‌های AI می‌شود.</p>
+
+<ol>
+<li><strong>سلامت و درمان ایران آمادگی کمی برای AI دارد</strong><br>طبق تجربه جهانی:</li>
+</ol>
+
+<ul>
+<li>اگر مدیران آماده نباشند،</li>
+
+<li>اگر ساختار مناسب نباشد،</li>
+
+<li>اگر داده‌های یکپارچه نباشد،</li>
+</ul>
+
+<p>سرمایه‌گذاری روی AI نتیجه نمی‌دهد.</p>
+
+<ol>
+<li><strong>فرصت برای شرکت‌های نرم‌افزاری ایرانی بسیار بزرگ است</strong><br>شرکت‌های کوچک می‌توانند:</li>
+</ol>
+
+<ul>
+<li>سیستم‌های اتوماسیون مبتنی بر AI</li>
+
+<li>ابزارهای تحلیل‌پیشرفته سلامت</li>
+
+<li>پلتفرم‌های Predictive Health</li>
+
+<li>محصولات کاهش هزینه درمان</li>
+</ul>
+
+<p>بسازند.</p>
+
+<ol>
+<li><strong>پزشکان و مراکز سلامت شغلی ایران بازار بکر برای AI هستند</strong><br>کمتر کسی به این حوزه توجه کرده، اما:</li>
+</ol>
+
+<ul>
+<li>داده داره</li>
+
+<li>حجم مراجعه زیاده</li>
+
+<li>درمان‌های پرتکرار داره</li>
+
+<li>نیاز به تحلیل و پیش‌بینی دارد</li>
+</ul>
+
+<p>یعنی <strong>فرصت عالی برای ورود AI</strong>.</p>
+<hr>
+📌 نتیجه نهایی
+
+<p>خبر Concentra خیلی ساده به‌نظر می‌رسد، اما واقعاً <strong>یک سیگنال بسیار مهم تحول سازمانی در صنعت سلامت</strong> است:</p>
+
+<h3>✔ AI از واحد تحقیقاتی خارج شده</h3>
+
+<h3>✔ وارد هسته عملیات سازمان شده</h3>
+
+<h3>✔ تبدیل به نقش اجرایی سطح C شده</h3>
+
+<h3>✔ سلامت حرفه‌ای در حال ورود به دوران پیش‌بینی‌محور است</h3>
+
+<h3>✔ و این روند در سال ۲۰۲۵ شتاب گرفته است</h3>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"پزشکی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-12-04T10:07:53.000Z","children":"December 4, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["6"," ","min read"]}],[["$","span","پزشکی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"پزشکی"}],["$","span","سلامت",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سلامت"}],["$","span","قانونگذاری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"قانونگذاری"}]]]}],["$","h1",null,{"children":"تعیین مدیر داده و AI برای تقویت حکمرانی داده و Analytics در خدمات سلامت حرفه‌ای"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"وقتی شرکت‌هایی خارج از حوزه‌های سنتی فناوری (مانند سلامت، خدمات حرفه‌ای، درمان) چنین مسئولیت و ساختار اجرایی برای AI تعیین می‌کنند، یعنی AI دارد وارد قلب عملیات روزمره و ساختار سازمانی می‌شود."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2c:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2d:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","concentra",{"children":["$","bdi",null,{"children":["#","Concentra"]}]}],["$","span","data-governance",{"children":["$","bdi",null,{"children":["#","Data Governance"]}]}],["$","span","medicine",{"children":["$","bdi",null,{"children":["#","Medicine"]}]}],["$","span","usa",{"children":["$","bdi",null,{"children":["#","USA"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-11053",{"href":"/en/news/gcwcn-2025-نمایش-نوآوریهای-پیشرفته-در-ai،-کوان","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-25T09:53:49.000Z","children":"November 25, 2025"}],["$","h3",null,{"children":"GCWCN 2025 نمایش نوآوری‎های پیشرفته در AI، کوانتوم، IoT و مهندسی سلامت"}],["$","p",null,{"children":"این نشانه‌ای است از اینکه حوزه‌های پیشرفته مانند کوانتوم و IoT در کنار AI در حال همگرایی هستند — یعنی فرصت‌هایی فراتر از صرفاً مدل‌های زبانی."}]]}],["$","$L3","legacy-12659",{"href":"/en/news/هشدار-در-مورد-خلاصههای-ai-گوگل-که-اطلاع","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-06T08:17:56.000Z","children":"January 6, 2026"}],["$","h3",null,{"children":"هشدار در مورد خلاصه‌های AI گوگل که اطلاعات پزشکی غلط ارائه می‌دهند"}],["$","p",null,{"children":"این موضوع یکی از مهم‌ترین چالش‌های AI در دنیای واقعی است، چرا که استفاده‌ی گسترده از خلاصه‌های خودکار می‌تواند باعث انتشار اطلاعات غلط به کاربران عادی شود."}]]}],["$","$L3","legacy-11468",{"href":"/en/news/مدیران-ارشد-بخش-سلامت-احساس-میکنند-ب","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-04T09:38:51.000Z","children":"December 4, 2025"}],["$","h3",null,{"children":"مدیران ارشد بخش سلامت احساس می‌کنند برای استقرار AI آماده نیستند"}],["$","p",null,{"children":"حتی در حوزه‌ای که AI می‌تواند ارزش واقعی ایجاد کند (تشخیص پزشکی، بهینه‌سازی درمان، مدیریت داده سلامت)، فقدان آمادگی راهبری و زیرساخت مانع بزرگ است."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/آمازون-trainium3-را-رونمایی-کرد،-چیپ-ai-با-۵۰٪-سرع","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"آمازون Trainium3 را رونمایی کرد، چیپ AI با ۵۰٪ سرعت بیشتر از Blackwell"}]]}],["$","$L3",null,{"href":"/en/news/در-آلمان-در-حال-مذاکره-برای-ساخت-گیگا","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"در آلمان در حال مذاکره برای ساخت “گیگافکتوری AI” هستند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"تعیین مدیر داده و AI برای تقویت حکمرانی داده و Analytics در خدمات سلامت حرفه‌ای | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"وقتی شرکت‌هایی خارج از حوزه‌های سنتی فناوری (مانند سلامت، خدمات حرفه‌ای، درمان) چنین مسئولیت و ساختار اجرایی برای AI تعیین می‌کنند، یعنی AI دارد وارد قلب عملیات روزمره و ساختار سازمانی می‌شود."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%D9%85%D8%AF%DB%8C%D8%B1-%D8%AF%D8%A7%D8%AF%D9%87-%D9%88-ai-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%AD%DA%A9%D9%85%D8%B1%D8%A7%D9%86%DB%8C-%D8%AF/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%D9%85%D8%AF%DB%8C%D8%B1-%D8%AF%D8%A7%D8%AF%D9%87-%D9%88-ai-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%AD%DA%A9%D9%85%D8%B1%D8%A7%D9%86%DB%8C-%D8%AF/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%D9%85%D8%AF%DB%8C%D8%B1-%D8%AF%D8%A7%D8%AF%D9%87-%D9%88-ai-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%AD%DA%A9%D9%85%D8%B1%D8%A7%D9%86%DB%8C-%D8%AF/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%D9%85%D8%AF%DB%8C%D8%B1-%D8%AF%D8%A7%D8%AF%D9%87-%D9%88-ai-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%AD%DA%A9%D9%85%D8%B1%D8%A7%D9%86%DB%8C-%D8%AF/"}],["$","meta","16",{"property":"og:title","content":"تعیین مدیر داده و AI برای تقویت حکمرانی داده و Analytics در خدمات سلامت حرفه‌ای"}],["$","meta","17",{"property":"og:description","content":"وقتی شرکت‌هایی خارج از حوزه‌های سنتی فناوری (مانند سلامت، خدمات حرفه‌ای، درمان) چنین مسئولیت و ساختار اجرایی برای AI تعیین می‌کنند، یعنی AI دارد وارد قلب عملیات روزمره و ساختار سازمانی می‌شود."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%D9%85%D8%AF%DB%8C%D8%B1-%D8%AF%D8%A7%D8%AF%D9%87-%D9%88-ai-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%AD%DA%A9%D9%85%D8%B1%D8%A7%D9%86%DB%8C-%D8%AF/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}]}],"$L2b"]}]
+f:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+15:true
+2e:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1c:["$","meta","24",{"property":"og:image:alt","content":"تعیین مدیر داده و AI برای تقویت حکمرانی داده و Analytics در خدمات سلامت حرفه‌ای"}]
+1d:["$","meta","25",{"property":"og:type","content":"article"}]
+1e:["$","meta","26",{"property":"article:published_time","content":"2025-12-04T10:07:53.000Z"}]
+1f:["$","meta","27",{"property":"article:modified_time","content":"2025-12-04T10:08:35.000Z"}]
+20:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+21:["$","meta","29",{"name":"twitter:title","content":"تعیین مدیر داده و AI برای تقویت حکمرانی داده و Analytics در خدمات سلامت حرفه‌ای"}]
+22:["$","meta","30",{"name":"twitter:description","content":"وقتی شرکت‌هایی خارج از حوزه‌های سنتی فناوری (مانند سلامت، خدمات حرفه‌ای، درمان) چنین مسئولیت و ساختار اجرایی برای AI تعیین می‌کنند، یعنی AI دارد وارد قلب عملیات روزمره و ساختار سازمانی می‌شود."}]
+23:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+24:["$","meta","32",{"name":"twitter:image:alt","content":"تعیین مدیر داده و AI برای تقویت حکمرانی داده و Analytics در خدمات سلامت حرفه‌ای"}]
+25:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+26:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+27:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+28:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+29:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2a:["$","$L2e","38",{}]
+2b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

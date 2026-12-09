@@ -1,0 +1,403 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6e0,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/حالت-مطالعه-study-mode-درک-مفاهیم-بهصورت-ساخ#article","headline":"حالت مطالعه (Study Mode) درک مفاهیم به‌صورت ساختارمند و گام‌به‌گام، ایده ناب OpenAI","description":"پاسخ‌های عمیق‌تر و دقیق‌تر، شما را با سوال‌های پیوسته و تفکربرانگیز درگیر می‌کند، توضیحات گام‌به‌گام ارائه می‌دهد.","inLanguage":"fa-IR","datePublished":"2025-07-31T13:45:48.000Z","dateModified":"2025-07-31T13:56:12.000Z","articleSection":"هوش مصنوعی","keywords":"AI, ChatGPT, OpenAI, Study Mode, هوش مصنوعی","wordCount":1400,"timeRequired":"PT7M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/حالت-مطالعه-study-mode-درک-مفاهیم-بهصورت-ساخ"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/حالت-مطالعه-study-mode-درک-مفاهیم-بهصورت-ساخ#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/حالت-مطالعه-study-mode-درک-مفاهیم-بهصورت-ساخ"}]}]}4:T442d,<blockquote>
+<p><strong>&#8220;Stop getting lazy answers from ChatGPT — use Study Mode instead&#8221;</strong><br><a href="https://www.theverge.com/news/715493/openai-chatgpt-ai-study-mode-answer" target="_blank">«از پاسخ‌های سطحی ChatGPT خسته شدی؟ از حالت مطالعه استفاده کن»</a></p>
+</blockquote>
+<hr>
+<h3>چرا حالت «مطالعه» معرفی شد؟</h3>
+
+<p>ChatGPT معمولاً پاسخ‌هایی عمومی و سطحی ارائه می‌دهد، به‌ویژه اگر سوال‌هایت کلی یا بدون زمینه باشد. OpenAI برای رفع این مشکل، <a href="https://www.axios.com/2025/07/29/openai-chatgpt-study-mode" target="_blank"><strong>حالت مطالعه (Study Mode)</strong> </a>را معرفی کرده که به‌ویژه برای دانشجویان، پژوهشگران، و کسانی که به دنبال درک عمیق‌تری از مفاهیم هستند طراحی شده است.</p>
+<hr>
+<h3>حالت مطالعه (Study Mode) چیست؟</h3>
+
+<p>Study Mode یکی از حالت‌های جدیدی است که در نسخه‌های پیشرفته‌تر ChatGPT (مثلاً در اشتراک Plus) قابل فعال‌سازی است.</p>
+
+<p>در این حالت، ChatGPT:</p>
+
+<ul>
+<li>پاسخ‌های عمیق‌تر و دقیق‌تری ارائه می‌دهد</li>
+
+<li>شما را با <a href="https://www.technologyreview.com/2025/07/29/1120801/openai-is-launching-a-version-of-chatgpt-for-college-students/" target="_blank"><strong>سوال‌های پیوسته و تفکربرانگیز</strong></a> درگیر می‌کند</li>
+
+<li>به‌جای «دادن پاسخ نهایی»، شما را راهنمایی می‌کند تا <a href="https://www.wired.com/story/chatgpt-study-mode/" target="_blank"><strong>خودتان فکر کنید و یاد بگیرید</strong></a></li>
+
+<li>توضیحات گام‌به‌گام ارائه می‌دهد، به‌ویژه در مسائل تحلیلی، ریاضی، برنامه‌نویسی یا تحلیل متون</li>
+</ul>
+
+<h3>چه تفاوتی با حالت پیش‌فرض دارد؟</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ویژگی</th>
+<th>حالت عادی</th>
+<th>حالت مطالعه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>عمق پاسخ</td>
+<td>سطحی یا عمومی</td>
+<td>عمیق و تحلیلی</td>
+</tr>
+<tr>
+<td>نوع تعامل</td>
+<td>پاسخ‌محور</td>
+<td>سوال‌محور و یادگیری تعاملی</td>
+</tr>
+<tr>
+<td>هدف</td>
+<td>رسیدن به جواب سریع</td>
+<td>درک فرایند یادگیری</td>
+</tr>
+<tr>
+<td>مناسب برای</td>
+<td>سوال‌های عمومی</td>
+<td>مطالعه، آموزش، آمادگی امتحان</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>یک مثال واقعی:</h3>
+
+<p>فرض کنید از ChatGPT می‌پرسید:<br><strong>&#8220;تفاوت بین DNA و RNA چیست؟&#8221;</strong></p>
+
+<ul>
+<li>در حالت معمول: پاسخ کوتاه و تعریفی ارائه می‌دهد.</li>
+
+<li>در حالت مطالعه:
+<ul>
+<li>از شما می‌پرسد: «چه چیزی درباره‌ی ساختار آن‌ها می‌دانید؟»</li>
+
+<li>شما را تشویق می‌کند تفاوت‌هایشان را خودتان بیابید</li>
+
+<li>نمودارها، جدول مقایسه‌ای و مثال‌های کاربردی اضافه می‌کند</li>
+
+<li>در پایان، یک خلاصه مفید ارائه می‌دهد</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>چگونه حالت مطالعه را فعال کنیم؟</h3>
+
+<ol>
+<li>اگر اشتراک <strong>ChatGPT Plus</strong> دارید:
+<ul>
+<li>وارد حساب کاربری‌ات در <a href="https://chat.openai.com" target="_blank">chat.openai.com</a> شو.</li>
+
+<li>روی نام خود کلیک کن (پایین سمت چپ).</li>
+
+<li>گزینه‌ی &#8220;Customize GPT&#8221; یا &#8220;Explore GPTs&#8221; را انتخاب کن.</li>
+
+<li>از لیست GPTهایی که OpenAI معرفی کرده، روی &#8220;Study Mode&#8221; کلیک کن.</li>
+
+<li>آن را به محیط چت خود اضافه کن و شروع به استفاده کن.</li>
+</ul>
+</li>
+
+<li>در GPT Store نیز می‌توانی آن را جستجو و فعال کنی.</li>
+</ol>
+<hr>
+<h3>برای چه کسانی مفید است؟</h3>
+
+<ul>
+<li>دانش‌آموزان و دانشجویان دانشگاه</li>
+
+<li>کسانی که در حال آمادگی برای آزمون‌ها هستند (مثل IELTS، GRE، یا SAT)</li>
+
+<li>مربیان، معلمان و پژوهشگران</li>
+
+<li>توسعه‌دهندگان و برنامه‌نویسانی که می‌خواهند مفاهیم را <strong>به‌صورت ساختاریافته</strong> درک کنند</li>
+</ul>
+<hr>
+<h3>چه کاری نمی‌کند؟</h3>
+
+<ul>
+<li>پاسخ‌های آنی و خلاصه (مثل حالت عادی)</li>
+
+<li>کمک در «تقلب» یا حل سوالات امتحانی به‌صورت مستقیم</li>
+
+<li>ارائه پاسخ نهایی بدون توضیح</li>
+</ul>
+<hr>
+<h3>تجربه کاربر: چرا بهتر است از این حالت استفاده کنیم؟</h3>
+
+<p>نویسنده مقاله تجربه خود را این‌گونه شرح می‌دهد:<br>«قبلاً وقتی از ChatGPT سوال می‌پرسیدم، سریع پاسخ می‌داد اما درک واقعی به‌دست نمی‌آوردم. با حالت مطالعه، احساس می‌کنم یک معلم خصوصی دارم که من را وادار می‌کند <strong>فعالانه فکر کنم</strong>، نه اینکه فقط جواب را بگیرم. این تجربه‌ی یادگیری واقعی است.»</p>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<ul>
+<li>حالت مطالعه، یک تغییر اساسی در نحوه تعامل با ChatGPT است.</li>
+
+<li>به‌جای پاسخ‌محوری، یادگیری‌محور است.</li>
+
+<li>اگر می‌خواهی چیزی را <strong>عمیق یاد بگیری، تحلیل کنی یا بفهمی چرا چیزی درست است</strong>، حتماً از Study Mode استفاده کن.</li>
+</ul>
+
+<h3>معرفی نسخه‌ی جدید: Study Mode برای دانشجویان</h3>
+
+<p>OpenAI در تاریخ <strong>۲۹ ژوئیه ۲۰۲۵</strong> قابلیت جدیدی به نام <strong>Study Mode</strong> معرفی کرده که عملاً نسخه‌ای از ChatGPT ویژه‌ی دانشجویان (و همه کاربران) است، با هدف تبدیل شدن به یک مربی دیجیتال همراه و تعاملی، نه فقط ابزاری برای دریافت پاسخ سریع.</p>
+<hr>
+<h3>ویژگی اصلی Study Mode</h3>
+
+<ul>
+<li>طراحی شده برای کمک به دانشجویان در درک مفاهیم به‌صورت ساختارمند و گام‌به‌گام، نه تنها ارائه جواب.</li>
+
+<li>از روش سقراطی استفاده می‌کند: با پرسیدن سوالات باز و تشویق به تفکر انتقادی، پاسخ را بر نمی‌تابد مگر اینکه دانشجو فعالانه در فرایند یادگیری مشارکت کند.</li>
+
+<li>امکان ارزیابی سطح دانش اولیه و تنظیم لحن توضیحات بر اساس آن وجود دارد؛ با استفاده از کوییزها، نکات بازتابی، و پیگیری پیشرفت کاربر.</li>
+</ul>
+<hr>
+<h3>جامعه هدف و همکاری با اساتید</h3>
+
+<ul>
+<li>این مود با تمرکز خاص روی <strong>دانشجویان دانشگاه</strong> طراحی شده و از بازخوردهای گروه تست اولیه استفاده کرده: <strong>نوآ کمپبل</strong> آن‌ را &#8220;دفترچه زمان‌بندی‌شده ۲۴/۷ و همه‌دروس‌دان&#8221; توصیف کرده، و <strong>مگی وانگ</strong> پس از سه ساعت تعامل، سرانجام به تسلط کامل روی موضوع رسیده است.</li>
+
+<li>مطالعه و توسعه‌اش با مشارکت بیش از <strong>۴۰ مؤسسه آموزشی</strong> انجام شده تا دقیقاً پاسخ‌گوی نیازهای آموزشی باشد.</li>
+</ul>
+<hr>
+<h3>نحوه دسترسی و فعال‌سازی</h3>
+
+<ul>
+<li>از <strong>۲۹ ژوئیه ۲۰۲۵</strong> در دسترس تمامی کاربران واردشده (Free, Plus, Pro, Team) قرار گرفته و نسخه‌ی Edu آن در هفته‌های پیش‌رو راه‌اندازی می‌شود.</li>
+
+<li>به محض فعال شدن، ابزار به‌صورت گزینه‌ای در بخش ابزارهای ChatGPT (یا با دستوراتی مانند “/study”) ظاهر می‌شود و می‌توان آن را در هر چت روشن یا خاموش کرد.</li>
+</ul>
+<hr>
+<h3>مزایا و محدودیت‌ها</h3>
+
+<h3>مزایا:</h3>
+
+<ul>
+<li>ارتقای مهارت <strong>تفکر انتقادی</strong> به‌جای تقلب و حل سریع مشکلات.</li>
+
+<li>تجربه‌ی یک مربی شخصی صبور و انعطاف‌پذیر که نیازهای آموزشی را درک و به آن‌ها پاسخ می‌دهد.</li>
+</ul>
+
+<h3>محدودیت‌ها:</h3>
+
+<ul>
+<li>به‌سادگی قابل غیرفعال‌سازی است؛ کاربران هنوز می‌توانند به حالت پاسخ فوری برگردند و نیازی به تعامل فعال نداشته باشند.</li>
+
+<li>برخی منتقدان هشدار داده‌اند که این قابلیت هنوز چالش‌های عمیق‌تری که AI در آموزش ایجاد می‌کند را حل نمی‌کند (مثل وابستگی یا کاهش تفکر مستقل).</li>
+</ul>
+<hr>
+<h3>دیدگاه کلی تحلیلی</h3>
+
+<ul>
+<li>این اقدام OpenAI تلاش واضح و مشخصی برای تغییر «دید» نسبت به ChatGPT از ابزار تقلب‌آمیز به ابزار آموزشی ارزشمند است.</li>
+
+<li>اگرچه پتانسیل کمک به درک مفهومی کمتر، اما برخی نگرانی‌ها درباره اثربخشی واقعی این حالت و تکیه‌ی بیش از حد کاربران به AI نیز وجود دارد.</li>
+</ul>
+
+<h3>جدول خلاصه</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>مورد</th>
+<th>جزئیات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>نام ویژگی</strong></td>
+<td>Study Mode</td>
+</tr>
+<tr>
+<td><strong>تاریخ معرفی</strong></td>
+<td>۲۹ ژوئیه ۲۰۲۵</td>
+</tr>
+<tr>
+<td><strong>هدف</strong></td>
+<td>افزایش تعامل و یادگیری فعال به‌جای ارائه پاسخ سریع</td>
+</tr>
+<tr>
+<td><strong>دسترس‌پذیری</strong></td>
+<td>برای تمامی کاربران واردشده؛ نسخه Edu در راه است</td>
+</tr>
+<tr>
+<td><strong>ویژگی‌های کلیدی</strong></td>
+<td>روش سقراطی، تنظیم سطح، کوییز، بازخورد تعاملی</td>
+</tr>
+<tr>
+<td><strong>محدودیت‌ها</strong></td>
+<td>قابل غیرفعال‌سازی ساده، مسائل عمیق‌تری حل نمی‌کند</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>آموزش فعال‌سازی Study Mode در ChatGPT</h3>
+<hr>
+<h4>۱. ورود به حساب کاربری ChatGPT</h4>
+
+<ul>
+<li>مرورگر خودت را باز کن و به آدرس <a href="https://chat.openai.com" target="_blank">chat.openai.com</a> برو.</li>
+
+<li>با نام کاربری و رمز عبور خودت وارد حساب ChatGPT شو.</li>
+
+<li>اگر هنوز حساب نداری، باید ابتدا ثبت‌نام کنی.</li>
+</ul>
+<hr>
+<h4>۲. رفتن به بخش تنظیمات یا &#8220;Customize GPT&#8221;</h4>
+
+<ul>
+<li>پس از ورود، صفحه اصلی چت ظاهر می‌شود.</li>
+
+<li>پایین سمت چپ صفحه، روی نام یا آیکون پروفایل خودت (مثلاً نام یا ایمیلت) کلیک کن.</li>
+
+<li>یک منوی کشویی باز می‌شود.</li>
+
+<li>در این منو گزینه‌ای به نام <strong>&#8220;Customize GPT&#8221;</strong> یا <strong>&#8220;Explore GPTs&#8221;</strong> را پیدا و انتخاب کن.</li>
+</ul>
+
+<p><em>تصور کن این گزینه مانند دکمه‌ای است که وارد فروشگاه یا بخش افزودنی‌های ChatGPT می‌شود.</em></p>
+<hr>
+<h4>۳. جستجوی حالت مطالعه (Study Mode)</h4>
+
+<ul>
+<li>در صفحه باز شده، یک نوار جستجو وجود دارد.</li>
+
+<li>داخل نوار جستجو بنویس: <strong>Study Mode</strong></li>
+
+<li>پس از جستجو، حالت مطالعه یا چند نسخه مرتبط با آن نمایش داده می‌شود.</li>
+</ul>
+<hr>
+<h4>۴. اضافه کردن Study Mode به محیط چت</h4>
+
+<ul>
+<li>روی حالت مطالعه (Study Mode) که ظاهر شد کلیک کن تا صفحه توضیحات باز شود.</li>
+
+<li>دکمه‌ای شبیه به <strong>&#8220;Add to chat&#8221;</strong> یا <strong>&#8220;Use this GPT&#8221;</strong> را پیدا کن و کلیک کن.</li>
+
+<li>این کار باعث می‌شود که Study Mode به محیط چت شما اضافه شود و بتوانی از آن استفاده کنی.</li>
+</ul>
+<hr>
+<h4>۵. شروع استفاده از Study Mode</h4>
+
+<ul>
+<li>حالا در صفحه اصلی چت، وقتی چت جدید می‌سازی، گزینه یا دکمه‌ای برای انتخاب حالت چت وجود دارد.</li>
+
+<li>حالت مطالعه (Study Mode) را از منوی حالت‌ها انتخاب کن.</li>
+
+<li>حالا می‌توانی سوال‌هایت را وارد کنی و پاسخ‌های عمیق و تعاملی دریافت کنی.</li>
+</ul>
+<hr>
+<h4>۶. نکات تکمیلی</h4>
+
+<ul>
+<li>در هر لحظه می‌توانی بین حالت عادی و Study Mode جابجا شوی.</li>
+
+<li>اگر خواستی Study Mode را غیرفعال کنی، کافی است به تنظیمات حالت چت بروی و حالت دیگری را انتخاب کنی.</li>
+
+<li>در Study Mode انتظار داشته باش که ChatGPT بیشتر سوال بپرسد، راهنمایی کند و به جای جواب کوتاه، تو را در فرایند یادگیری همراهی کند.</li>
+</ul>
+
+<h3>جمع‌بندی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>مرحله</th>
+<th>اقدام</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>۱</td>
+<td>ورود به <a href="https://chat.openai.com/" target="_blank">chat.openai.com</a> و ورود به حساب</td>
+</tr>
+<tr>
+<td>۲</td>
+<td>کلیک روی نام کاربری پایین سمت چپ و انتخاب &#8220;Customize GPT&#8221; یا &#8220;Explore GPTs&#8221;</td>
+</tr>
+<tr>
+<td>۳</td>
+<td>جستجوی &#8220;Study Mode&#8221; در نوار جستجو</td>
+</tr>
+<tr>
+<td>۴</td>
+<td>انتخاب حالت مطالعه و کلیک روی &#8220;Add to chat&#8221; یا &#8220;Use this GPT&#8221;</td>
+</tr>
+<tr>
+<td>۵</td>
+<td>انتخاب Study Mode هنگام شروع چت جدید و استفاده</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>چند نمونه واقعی از گفتگو با <strong>حالت مطالعه (Study Mode)</strong> در ChatGPT</h3>
+
+<h4>نمونه ۱: یادگیری ریاضی (مبحث مشتق)</h4>
+
+<p><strong>کاربر:</strong> می‌خواهم مفهوم مشتق را بهتر بفهمم. لطفا کمک کن.</p>
+
+<p><strong>ChatGPT (Study Mode):</strong><br>خیلی خوب! مشتق یک مفهوم بنیادی در حساب دیفرانسیل است. قبل از شروع، آیا با مفهوم «نرخ تغییر» یا «شیب خط مماس» آشنا هستی؟ اگر نه، می‌توانم از آن نقطه شروع کنیم.</p>
+
+<p>(کاربر پاسخ می‌دهد: آره، کمی با نرخ تغییر آشنا هستم.)</p>
+
+<p>پس اجازه بده یک مثال ساده بزنم: فرض کن تابعی داریم f(x)=x2f(x) = x^2f(x)=x2. می‌خواهی بدانیم نرخ تغییر تابع در نقطه x=3x=3x=3 چقدر است. به نظرت چطور می‌توانیم این را محاسبه کنیم؟</p>
+
+<p>(کاربر حدس می‌زند و ChatGPT راهنمایی می‌کند که باید از تعریف مشتق استفاده کنند و به گام‌های بعدی می‌رود.)</p>
+<hr>
+<h4>نمونه ۲: تحلیل ادبیات</h4>
+
+<p><strong>کاربر:</strong> می‌توانی به من در تحلیل یک بیت شعر حافظ کمک کنی؟</p>
+
+<p><strong>ChatGPT (Study Mode):</strong><br>البته! لطفا بیتی که مد نظر داری را بگو تا با هم شروع کنیم. همچنین دوست داری روی چه جنبه‌ای تمرکز کنیم؟ معنا، وزن، استعاره یا موضوع کلی؟</p>
+
+<p>(کاربر بیت را می‌دهد.)</p>
+
+<p>بسیار عالی، حالا بیایید هر کلمه را بررسی کنیم و ببینیم چه تصاویری و مفاهیمی را به ذهن می‌آورد. به نظرت «فلان کلمه» چه نمادی می‌تواند داشته باشد؟</p>
+
+<p>(کاربر پاسخ می‌دهد و چت ادامه دارد تا تحلیل کامل شود. </p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-31T13:45:48.000Z","children":"۹ مرداد ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۷"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"حالت مطالعه (Study Mode) درک مفاهیم به‌صورت ساختارمند و گام‌به‌گام، ایده ناب OpenAI"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"پاسخ‌های عمیق‌تر و دقیق‌تر، شما را با سوال‌های پیوسته و تفکربرانگیز درگیر می‌کند، توضیحات گام‌به‌گام ارائه می‌دهد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","study-mode",{"children":["$","bdi",null,{"children":["#","Study Mode"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L3","zobdino",{"href":"/fa/products/zobdino","children":["زبدینو"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12808",{"href":"/fa/news/شرکتهای-فناوری-چینی-به-رهبری-zhipu-ai-در-بور","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-11T08:00:01.000Z","children":"۲۱ دی ۱۴۰۴"}],["$","h3",null,{"children":"شرکت‌های فناوری چینی به رهبری Zhipu AI در بورس هنگ‌کنگ رشد کردند"}],["$","p",null,{"children":"بازار AI آسیا را تقویت می‌کند، ممکن است ۲۵٪ سرمایه‌گذاری در AI چینی افزایش یابد."}]]}],["$","$L3","legacy-12545",{"href":"/fa/news/بهترین-و-بدترین-ai-۲۰۲۵-درسهای-پایان-سا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-02T08:30:08.000Z","children":"۱۲ دی ۱۴۰۴"}],["$","h3",null,{"children":"بهترین و بدترین AI ۲۰۲۵: درس‌های پایان سال"}],["$","p",null,{"children":"نوآوری را محتاط‌تر می‌کند، ممکن است ۲۰٪ تمرکز روی ایمنی افزایش دهد."}]]}],["$","$L3","legacy-12352",{"href":"/fa/news/چین-قوانین-پیشنهادی-برای-تنظیم-هوش-مصن","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-28T08:00:09.000Z","children":"۷ دی ۱۴۰۴"}],["$","h3",null,{"children":"چین قوانین پیشنهادی برای تنظیم هوش مصنوعی با تعامل انسانی صادر کرد"}],["$","p",null,{"children":"مقررات AI را جهانی‌تر می‌کند، ممکن است ۲۰٪ استانداردهای بین‌المللی را تحت تأثیر قرار دهد."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/مارک-زاکربرگ-جزئیات-متا-برای-هوش-مصنوع","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"مارک زاکربرگ جزئیات متا برای هوش مصنوعی بهبودگر و فوق‌هوشمند را شرح داد"}]]}],["$","$L3",null,{"href":"/fa/news/meta-در-مصاحبههای-شغلی،-در-را-به-روی-دستی","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"META در مصاحبه‌های شغلی، در را به روی دستیاران هوش مصنوعی باز می‌کند."}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"حالت مطالعه (Study Mode) درک مفاهیم به‌صورت ساختارمند و گام‌به‌گام، ایده ناب OpenAI | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"پاسخ‌های عمیق‌تر و دقیق‌تر، شما را با سوال‌های پیوسته و تفکربرانگیز درگیر می‌کند، توضیحات گام‌به‌گام ارائه می‌دهد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%AD%D8%A7%D9%84%D8%AA-%D9%85%D8%B7%D8%A7%D9%84%D8%B9%D9%87-study-mode-%D8%AF%D8%B1%DA%A9-%D9%85%D9%81%D8%A7%D9%87%DB%8C%D9%85-%D8%A8%D9%87%D8%B5%D9%88%D8%B1%D8%AA-%D8%B3%D8%A7%D8%AE/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AD%D8%A7%D9%84%D8%AA-%D9%85%D8%B7%D8%A7%D9%84%D8%B9%D9%87-study-mode-%D8%AF%D8%B1%DA%A9-%D9%85%D9%81%D8%A7%D9%87%DB%8C%D9%85-%D8%A8%D9%87%D8%B5%D9%88%D8%B1%D8%AA-%D8%B3%D8%A7%D8%AE/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AD%D8%A7%D9%84%D8%AA-%D9%85%D8%B7%D8%A7%D9%84%D8%B9%D9%87-study-mode-%D8%AF%D8%B1%DA%A9-%D9%85%D9%81%D8%A7%D9%87%DB%8C%D9%85-%D8%A8%D9%87%D8%B5%D9%88%D8%B1%D8%AA-%D8%B3%D8%A7%D8%AE/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AD%D8%A7%D9%84%D8%AA-%D9%85%D8%B7%D8%A7%D9%84%D8%B9%D9%87-study-mode-%D8%AF%D8%B1%DA%A9-%D9%85%D9%81%D8%A7%D9%87%DB%8C%D9%85-%D8%A8%D9%87%D8%B5%D9%88%D8%B1%D8%AA-%D8%B3%D8%A7%D8%AE/"}],["$","meta","16",{"property":"og:title","content":"حالت مطالعه (Study Mode) درک مفاهیم به‌صورت ساختارمند و گام‌به‌گام، ایده ناب OpenAI"}],["$","meta","17",{"property":"og:description","content":"پاسخ‌های عمیق‌تر و دقیق‌تر، شما را با سوال‌های پیوسته و تفکربرانگیز درگیر می‌کند، توضیحات گام‌به‌گام ارائه می‌دهد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%AD%D8%A7%D9%84%D8%AA-%D9%85%D8%B7%D8%A7%D9%84%D8%B9%D9%87-study-mode-%D8%AF%D8%B1%DA%A9-%D9%85%D9%81%D8%A7%D9%87%DB%8C%D9%85-%D8%A8%D9%87%D8%B5%D9%88%D8%B1%D8%AA-%D8%B3%D8%A7%D8%AE/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"حالت مطالعه (Study Mode) درک مفاهیم به‌صورت ساختارمند و گام‌به‌گام، ایده ناب OpenAI"}],["$","meta","25",{"property":"og:type","content":"article"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+10:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+16:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-07-31T13:45:48.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-07-31T13:56:12.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"حالت مطالعه (Study Mode) درک مفاهیم به‌صورت ساختارمند و گام‌به‌گام، ایده ناب OpenAI"}]
+20:["$","meta","30",{"name":"twitter:description","content":"پاسخ‌های عمیق‌تر و دقیق‌تر، شما را با سوال‌های پیوسته و تفکربرانگیز درگیر می‌کند، توضیحات گام‌به‌گام ارائه می‌دهد."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"حالت مطالعه (Study Mode) درک مفاهیم به‌صورت ساختارمند و گام‌به‌گام، ایده ناب OpenAI"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

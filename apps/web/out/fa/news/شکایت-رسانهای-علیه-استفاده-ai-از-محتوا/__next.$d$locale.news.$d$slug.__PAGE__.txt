@@ -1,0 +1,519 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T795,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/شکایت-رسانهای-علیه-استفاده-ai-از-محتوا#article","headline":"شکایت رسانه‌ای علیه استفاده AI از محتوای کتاب Trump","description":"شرکت رسانه‌ای متعلق به Rupert Murdoch اعلام کرده که کتاب‌های ترامپ توسط موتورهای AI مصرف شده و درآمدزایی می‌کنند بی‌آنکه مجوزی داده شده باشد. این شرکت حقوق خود را “دزدیده‌شده” از طریق AI توصیف کرده و قصد دارد اقدامات قانونی علیه استفاده‌کنندگان AI اتخاذ کند.","inLanguage":"fa-IR","datePublished":"2025-08-06T16:23:55.000Z","dateModified":"2025-08-06T16:31:59.000Z","articleSection":"کتاب","keywords":"AI, Anthropic, LLaMA, Meta, News Corp, OpenAI, Rupert Murdoch, هوش مصنوعی","wordCount":2400,"timeRequired":"PT12M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/شکایت-رسانهای-علیه-استفاده-ai-از-محتوا"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/شکایت-رسانهای-علیه-استفاده-ai-از-محتوا#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"کتاب","item":"https://amirmotefaker.ir/fa/news/شکایت-رسانهای-علیه-استفاده-ai-از-محتوا"}]}]}4:T70bb,<ul>
+<li>شرکت رسانه‌ای متعلق به <a href="https://www.theguardian.com/us-news/2025/aug/05/news-corp-trump-ai-art-of-the-deal" target="_blank"><strong>Rupert Murdoch</strong></a> اعلام کرده که <a href="https://deadline.com/2025/08/robert-thomson-ceo-news-corp-rupert-murdoch-donald-trump-1236479266/" target="_blank">کتاب‌های ترامپ</a> توسط موتورهای AI مصرف شده و <a href="https://www.smh.com.au/business/companies/art-of-the-steal-rupert-murdoch-s-news-corp-reaches-out-to-trump-in-ai-plea-20250805-p5mkky.html" target="_blank">درآمدزایی می‌کنند بی‌آنکه مجوزی داده شده باشد</a>.</li>
+
+<li>این شرکت حقوق خود را <a href="https://nypost.com/2025/06/30/business/lawsuit-accusing-meta-of-stealing-from-trumps-art-of-the-deal-dismissed/" target="_blank">“دزدیده‌شده”</a> از طریق AI توصیف کرده و قصد دارد اقدامات قانونی علیه استفاده‌کنندگان AI اتخاذ کند.</li>
+
+<li><strong>تحلیل:</strong> این موضوع پرچم جدی‌تری درباره مالکیت معنوی محتوای تولیدشده توسط AI به اهتزاز درآورده است. آینده قانونی بسیاری از مدل‌هایی که روی داده‌های نمایش عمومی آموزش دیده‌اند در هاله‌ای از ابهام قرار گرفته.</li>
+</ul>
+<hr>
+<h3>جزئیات شکایت Media Corp علیه استفاده AI از کتاب‌های ترامپ</h3>
+
+<ul>
+<li><strong>شرکت رسانه‌ای News Corp</strong> (صاحب HarperCollins که منتشرکننده سه کتاب از دونالد ترامپ است) به‌شدت به استفاده AI از محتوای عنوان‌هایی مانند <em>The Art of the Deal</em> انتقاد کرده و اعلام کرده این کتاب‌ها بدون مجوز توسط مدل‌های هوش مصنوعی مصرف شده‌اند و سپس برای تولید درآمد استفاده شده‌اند. آن‌ها این اقدام را «هنر سرقت» (<em>The Art of the Deal has become The Art of the Steal</em>) توصیف کرده‌اند.</li>
+
+<li>مدیرعامل News Corp، <strong>رابرت تامسون</strong>، تأکید کرده در مذاکراتی پیشرفته با چند شرکت AI درباره حقوق تألیف مشغول هستند، اما در کنار همکاری، آماده‌اند حقوق معنوی محتواهای خود را نیز از طریق اقدام قانونی تأمین نمایند.</li>
+</ul>
+<hr>
+<h3>مبانی حقوقی و وضعیت پرونده‌ها</h3>
+
+<ul>
+<li>پرونده مشابهی علیه <strong>Meta</strong> در جریان بود: ادعا می‌شد برای آموزش مدل LLaMA از کتاب <em>The Art of the Deal</em> استفاده شده است. دادگاه این ادعا را رد کرد، قائل شد استدلال‌های مدعیان ضعیف بودند اما تصمیم‌گیری درباره مشروعیت کلی استفاده از آثار بدون مجوز هنوز باز است.</li>
+
+<li>در مورد OpenAI، شکایت‌های مشابهی از سوی نویسندگان مانند <strong>Sarah Silverman، Paul Tremblay، Mona Awad</strong> مطرح شده‌اند. بسیاری از ادعاها در مرحله ابتدایی رد شدند، اما برخی اتهامات مثل نقض ممنوع رقابت یا حقوق مستقیم کپی‌رایت ادامه دارد و هنوز تصمیم نهایی صادر نشده.</li>
+
+<li>پرونده علیه <strong>Anthropic</strong> هم مشابه بوده است؛ دادگاه در مورد استفاده از کتاب‌های قانونی دفاع کرد ولی از استفاده از میلیون‌ها نسخه دانلودشده غیرقانونی ایراد گرفت و بخش قضیه را به دادگاه برده است.</li>
+</ul>
+<hr>
+<h3>تحلیل فنی و پیامدهای راهبردی</h3>
+
+<h4>ناشران در مقابل مدل‌های AI</h4>
+
+<ul>
+<li>ناشران مانند News Corp و HarperCollins می‌گویند AI به‌صورت خودکار محتوای کتاب را بدون کسب مجوز استخراج کرده و از آن درآمد کسب کرده است—حتی اگر خروجی‌ها مستقیماً تکرار نشده باشند. این مسأله حقوقی پیچیده‌ای است که باید در دادگاه بررسی شود.</li>
+</ul>
+
+<h4>دفاع استدلال fair use</h4>
+
+<ul>
+<li>شرکت‌های AI مانند Meta و OpenAI مدعی هستند این آموزش‌ها تحت قاعده <strong>fair use</strong> قرار دارند، زیرا استفاده «transformative» بوده و خروجی‌ها شامل نسخه‌های دقیق کتاب نیستند. چنین دفاعی تاکنون در برخی پرونده‌ها موفقیت‌آمیز بوده است، اما هنوز در دادگاه‌های مختلف ادامه دارد.</li>
+</ul>
+
+<h4>ریسک کپی‌برداری (Memorization)</h4>
+
+<ul>
+<li>برخی شکایت‌ها مدعی هستند که مدل AI خلاصه‌هایی بسیار دقیق از کتاب‌های خاص ارائه داده‌اند که صرفاً با آموزش مستقیم روی آن کتاب‌ها ممکن است—موضوع memorization یا overfitting که نگرانی حقوقی معناداری ایجاد کرده است.</li>
+</ul>
+
+<h4>اثر حقوقی گسترده</h4>
+
+<ul>
+<li>این پرونده‌ها تعیین‌کننده‌اند برای اینکه آیا AI می‌تواند بدون مجوز قانونی از آثار محافظت‌شده استفاده کند یا باید با ناشران قراردادها و پرداخت داشته باشد. روند حقوقی فعلی نشانگر فشار فزاینده صنعت نشر برای کسب سهم بیشتر از ارزش محتوای تولیدشده توسط AI است.</li>
+</ul>
+<hr>
+<h3>خلاصه تحلیلی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>موضوع</th>
+<th>جزئیات تحلیل</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>موضوع شکایت</strong></td>
+<td>استفاده بدون مجوز از کتاب‌های ترامپ توسط AI</td>
+</tr>
+<tr>
+<td><strong>ادعای حقوقی</strong></td>
+<td>درآمدزایی بدون مجوز، زیر پا گذاشتن IP</td>
+</tr>
+<tr>
+<td><strong>دفاع AI</strong></td>
+<td>«fair use»، استفادۀ تحویلی و غیرقابل تکرار</td>
+</tr>
+<tr>
+<td><strong>وضعیت پرونده‌ها</strong></td>
+<td>برخی پرونده‌ها رد، برخی در جریان دادگاه</td>
+</tr>
+<tr>
+<td><strong>پیامد احتمالی نهایی</strong></td>
+<td>الزام به توافق با ناشران و چارچوب حقوقی جدید</td>
+</tr>
+<tr>
+<td><strong>ریسک‌های امنیتی/اخلاقی</strong></td>
+<td>خطر memorization، نقض اعتماد محتوا</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>جمع‌بندی و توصیه‌ها</h3>
+
+<p>نظارت اتحادیه‌نویسندگان و نویسندگان (مانند Authors Guild) در کنار اقدامات قانونی، تعیین‌کننده مسیر آینده سیاست‌های استفاده از داده برای مدل‌های هوش مصنوعی خواهد بود.</p>
+
+<p>موضوع شکایت رسانه‌ای علیه استفاده AI از محتوای کتاب ترامپ، نه تنها یک منازعه حقوقی ساده نیست بلکه <strong>نماد مشکلات ساختاری حقوق نشر در عصر AI</strong> است.</p>
+
+<p>در صورت شکست دفاع fair use و تصمیم به نفع ناشران، ممکن است شرکت‌های AI مجبور شوند مجوزهای گسترده‌ای به ناشرین بدهند یا حق تألیف را به‌طور مستقیم بپردازند.</p>
+
+<p>مدل‌ها و محصولات AI باید مسیرهای شفاف برای licensing داشته باشند تا از خطرات قانونی، کلایم‌های حقوقی و اختلال در اعتماد کاربران اجتناب شود.</p>
+
+<h4><strong>خلاصه و تحلیل مقاله: درخواست نیوز کورپ از ترامپ در مورد سرقت هوش مصنوعی</strong></h4>
+
+<p><strong>منبع</strong>: <a href="https://www.smh.com.au/business/companies/art-of-the-steal-rupert-murdoch-s-news-corp-reaches-out-to-trump-in-ai-plea-20250805-p5mkky.html" target="_blank">Sydney Morning Herald</a><br><strong>تاریخ انتشار</strong>: ۶ آگوست ۲۰۲۵<br><strong>نویسنده</strong>: کالوم جاسپن</p>
+<hr>
+<h3>خلاصه نکات کلیدی:</h3>
+
+<ol>
+<li><strong>درخواست از ترامپ در مورد سرقت محتوا توسط هوش مصنوعی</strong>:</li>
+</ol>
+
+<ul>
+<li>رابرت تامسون، مدیرعامل نیوز کورپ، در گزارش سالانه مالی شرکت به‌طور غیرمستقیم از دونالد ترامپ خواست تا علیه سرقت محتوای فکری توسط شرکت‌های هوش مصنوعی اقدام کند. او با اشاره به کتاب معروف ترامپ، «هنر معامله» (The Art of the Deal)، این وضعیت را «هنر سرقت» نامید و هشدار داد که هوش مصنوعی با استفاده غیرمجاز از آثار، فروش آینده کتاب‌ها را تضعیف می‌کند.</li>
+
+<li>تامسون خواستار جبران خسارت‌های چند ده میلیارد دلاری از سوی شرکت‌های هوش مصنوعی شد تا از ظهور یک «هوش مصنوعی مشتق‌شده و بیدار» جلوگیری شود.</li>
+</ul>
+
+<ol>
+<li><strong>نتایج مالی قوی نیوز کورپ</strong>:</li>
+</ol>
+
+<ul>
+<li>نیوز کورپ رشد درآمدی ۲٪ با مجموع ۸.۴۵ میلیارد دلار (۱۳.۱ میلیارد دلار استرالیا) گزارش کرد، که عمدتاً ناشی از عملکرد قوی گروه REA (پلتفرم realestate.com.au) و شرکت داو جونز (ناشر وال استریت ژورنال) بود.</li>
+
+<li>سود قبل از بهره، مالیات، استهلاک و Amortization (EBITDA) با ۱۴٪ افزایش به ۱.۴۲ میلیارد دلار رسید.</li>
+
+<li>با وجود کاهش ۴٪ درآمد در بخش روزنامه‌های استرالیایی (مانند The Australian، Herald Sun و Daily Telegraph)، افزایش ۲.۵٪ در اشتراک‌های دیجیتال این کاهش را جبران کرد.</li>
+
+<li>گروه REA با رشد ۱۵٪ درآمد (۱.۷ میلیارد دلار) و افزایش ۲۳٪ سود خالص پس از مالیات (۵۶۴ میلیون دلار) عملکرد برجسته‌ای داشت.</li>
+</ul>
+
+<ol>
+<li><strong>تنش‌های حقوقی با ترامپ</strong>:</li>
+</ol>
+
+<ul>
+<li>این درخواست در حالی مطرح شد که روابط بین نیوز کورپ و ترامپ به دلیل دعوی حقوقی ۱۰ میلیارد دلاری اخیر او علیه وال استریت ژورنال تیره شده است. این دعوی به دلیل گزارش ژورنال درباره نامه‌ای ادعایی از ترامپ به جفری اپستین در سال ۲۰۰۳ است.</li>
+
+<li>نیوز کورپ و وال استریت ژورنال قاطعانه از گزارش خود دفاع کرده و خواستار رد دعوی شده‌اند. توافق اخیر برای به تعویق انداختن شهادت روپرت مورداک در این پرونده، نشانه‌ای از تلاش برای کاهش تنش‌هاست.</li>
+</ul>
+
+<ol>
+<li><strong>تحرکات استراتژیک</strong>:</li>
+</ol>
+
+<ul>
+<li>نیوز کورپ پس از فروش Foxtel به DAZN، ساختار ساده‌تری پیدا کرده و روی دارایی‌های دیجیتال مانند REA و داو جونز تمرکز دارد.</li>
+
+<li>این شرکت اعلام کرد که یک روزنامه جدید به نام The California Post را در لس‌آنجلس راه‌اندازی خواهد کرد که رویکردی محافظه‌کارانه مشابه نیویورک پست خواهد داشت.</li>
+
+<li>کاهش درآمد در بخش‌های رسانه‌ای بریتانیا (۱۰٪) و استرالیا (۴٪) نشان‌دهنده چالش‌های صنعت چاپ است، اما رشد در بخش املاک دیجیتال این زیان‌ها را جبران می‌کند.</li>
+</ul>
+<hr>
+<h3>تحلیل:</h3>
+
+<ul>
+<li><strong>استراتژی سیاسی و تجاری</strong>: درخواست تامسون از ترامپ را می‌توان تلاشی برای جلب حمایت او در مبارزه با سرقت محتوای هوش مصنوعی دانست، به‌ویژه در زمانی که نیوز کورپ با دعوی حقوقی سنگین از سوی او مواجه است. این اقدام نشان‌دهنده رویکرد «هویج و چماق» مورداک برای مدیریت روابط با ترامپ است—تلاش برای همکاری در زمینه‌ای مشترک (مبارزه با هوش مصنوعی) در حالی که تنش‌های حقوقی ادامه دارد.</li>
+
+<li><strong>تمرکز بر دارایی‌های دیجیتال</strong>: عملکرد قوی REA و داو جونز نشان‌دهنده موفقیت نیوز کورپ در انتقال به مدل‌های درآمدی دیجیتال و اشتراکی است، در حالی که بخش‌های سنتی چاپ با کاهش درآمد مواجه‌اند. راه‌اندازی The California Post نیز تلاشی برای گسترش نفوذ سیاسی محافظه‌کارانه در مناطق دموکرات‌نشین مانند لس‌آنجلس است.</li>
+
+<li><strong>چالش‌های حقوقی و روابط با ترامپ</strong>: دعوی حقوقی علیه وال استریت ژورنال و تلاش برای به تعویق انداختن شهادت مورداک نشان‌دهنده پیچیدگی روابط مورداک و ترامپ است. مورداک، با وجود حمایت تاریخی از سیاست‌های محافظه‌کارانه، با انتشار گزارش‌های حساس درباره اپستین، استقلال journalistic وال استریت ژورنال را حفظ کرده، اما این امر روابط با پایگاه MAGA ترامپ را به خطر انداخته است.</li>
+
+<li><strong>تهدید هوش مصنوعی</strong>: اشاره به «هوش مصنوعی بیدار» و سرقت محتوا بخشی از استراتژی گسترده‌تر نیوز کورپ برای فشار بر شرکت‌های فناوری است. این شرکت قبلاً با OpenAI توافقی ۲۵۰ میلیون دلاری برای استفاده از محتوایش امضا کرده و علیه Perplexity AI نیز شکایت کرده است، که نشان‌دهنده رویکرد دوگانه «همکاری و诉讼» است.</li>
+</ul>
+<hr>
+<h3>نکات برجسته:</h3>
+
+<ul>
+<li><strong>اهمیت برای نیوز کورپ</strong>: این درخواست از ترامپ نه‌تنها تلاشی برای محافظت از حقوق مالکیت فکری است، بلکه نشانه‌ای از استراتژی مورداک برای حفظ نفوذ سیاسی و تجاری در عصر دیجیتال است.</li>
+
+<li><strong>چشم‌انداز آینده</strong>: موفقیت REA و رشد اشتراک‌های دیجیتال نشان می‌دهد که نیوز کورپ به‌خوبی در حال تطبیق با تغییرات بازار است، اما چالش‌های حقوقی و کاهش درآمد در بخش‌های سنتی همچنان تهدید هستند.</li>
+
+<li><strong>رابطه با ترامپ</strong>: تلاش برای جلب حمایت ترامپ در حالی که دعوی حقوقی ادامه دارد، نشان‌دهنده مهارت مورداک در مدیریت روابط پیچیده سیاسی و رسانه‌ای است.</li>
+</ul>
+
+<p>برای کاهش ریسک قانونی استفاده از داده‌های کتاب‌ها یا دیگر آثار دارای حق نشر در آموزش مدل‌های هوش مصنوعی، شرکت‌ها باید <strong>راه‌حل‌هایی مسئولانه، شفاف، و مطابق با قانون</strong> طراحی کنند. در ادامه به‌صورت مرحله‌ای و تحلیلی توضیح داده‌ام که چگونه این راهکارها قابل طراحی و پیاده‌سازی هستند:</p>
+<hr>
+<h3><strong>تدوین سیاست‌های داده‌محور شفاف و قابل دفاع حقوقی</strong></h3>
+
+<ul>
+<li><strong>چرا مهم است؟</strong> شکایات اخیر مانند دعوی علیه OpenAI به‌خاطر استفاده از محتوای کتاب ترامپ نشان می‌دهد نبود سیاست داده شفاف، ریسک‌پذیری قانونی را افزایش می‌دهد.</li>
+
+<li><strong>چه باید کرد؟</strong>
+<ul>
+<li>مستندسازی دقیق منابع داده (کتاب، مقاله، وب‌سایت).</li>
+
+<li>تفکیک داده‌های دارای مجوز، مالکیت عمومی، یا تحت استفاده منصفانه (Fair Use).</li>
+
+<li>شفاف‌سازی فرآیند جمع‌آوری و استفاده از داده در اسناد مدل.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3><strong>بستن قراردادهای مجوز محتوا (Content Licensing) با ناشران</strong></h3>
+
+<ul>
+<li><strong>چرا مهم است؟</strong> استفاده از محتوای دارای کپی‌رایت، بدون مجوز، منجر به دعاوی حقوقی می‌شود.</li>
+
+<li><strong>چه باید کرد؟</strong>
+<ul>
+<li>مذاکره با ناشران و پلتفرم‌های محتوا برای خرید یا لایسنس رسمی متون.</li>
+
+<li>مدل‌سازی اقتصادی روی هزینه لایسنس در مقابل جریمه‌های احتمالی حقوقی.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3><strong>استفاده از داده‌های Synthetic یا بازسازی‌شده</strong></h3>
+
+<ul>
+<li><strong>تعریف:</strong> ایجاد متون مشابه ولی متفاوت از متن اصلی به کمک مدل‌های زبان قبلی یا با بازنویسی.</li>
+
+<li><strong>مزیت:</strong> کاهش ریسک کپی‌رایت، حفظ ویژگی‌های آماری داده اصلی.</li>
+</ul>
+<hr>
+<h3><strong>جدا کردن فاز Pretraining و Fine-Tuning با سیاست داده متفاوت</strong></h3>
+
+<ul>
+<li><strong>در Pretraining:</strong> از داده‌های عمومی و کم‌ریسک استفاده شود.</li>
+
+<li><strong>در Fine-Tuning:</strong> از داده‌های تخصصی با مجوز مشخص برای کاربرد خاص سازمان.</li>
+</ul>
+<hr>
+<h3><strong>ابزارهای شناسایی داده‌های دارای ریسک کپی‌رایت</strong></h3>
+
+<ul>
+<li>توسعه یا استفاده از ابزارهای AI برای:
+<ul>
+<li>تشخیص خودکار شباهت متون به منابع دارای کپی‌رایت.</li>
+
+<li>فیلتر کردن محتواهای حساس پیش از ورود به پایگاه داده آموزشی.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3><strong>پیاده‌سازی «Right to Opt-Out» برای نویسندگان</strong></h3>
+
+<ul>
+<li>همان‌طور که برخی نویسندگان و ناشران مانند <em>New York Times</em> و <em>Authors Guild</em> مطالبه کرده‌اند، شرکت‌ها می‌توانند:
+<ul>
+<li>پورتال Opt-Out طراحی کنند.</li>
+
+<li>یا APIهایی برای ناشران ایجاد کنند تا آثار خود را از فرایند یادگیری AI حذف کنند.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3><strong>افزودن ممیزی قانونی در چرخه عمر مدل</strong></h3>
+
+<ul>
+<li>تعریف مراحل بررسی قانونی در:
+<ul>
+<li>انتخاب و پردازش داده.</li>
+
+<li>مستندسازی آموزش مدل.</li>
+
+<li>بررسی پاسخ‌های تولیدشده برای رعایت حقوق نشر.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3><strong>پیروی از چارچوب‌های مسئولیت‌پذیری بین‌المللی (مثلاً EU AI Act)</strong></h3>
+
+<ul>
+<li>استفاده از معیارهای مسئولانه‌بودن مدل:
+<ul>
+<li>Explainability</li>
+
+<li>Data Governance</li>
+
+<li>Transparency</li>
+
+<li>Fairness</li>
+</ul>
+</li>
+
+<li>ثبت مدل در پایگاه‌های نظارتی در صورت نیاز (مثل <em>EU AI Database</em>).</li>
+</ul>
+<hr>
+<h3>نمونه عملیاتی پیشنهادی برای سازمان‌ها:</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>مرحله</th>
+<th>راهکار پیشنهادی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. جمع‌آوری داده</td>
+<td>فقط از منابع دارای مجوز (Creative Commons، Public Domain)</td>
+</tr>
+<tr>
+<td>2. پردازش</td>
+<td>پاک‌سازی داده‌های پرریسک با ابزارهای NLP</td>
+</tr>
+<tr>
+<td>3. آموزش</td>
+<td>جداسازی مدل‌های پیش‌تربیت و مدل‌های کاربردی</td>
+</tr>
+<tr>
+<td>4. پیاده‌سازی</td>
+<td>اتصال API سیاست‌های استفاده مسئولانه و opt-out</td>
+</tr>
+<tr>
+<td>5. پایش مستمر</td>
+<td>استفاده از ابزار شناسایی ریسک پاسخ‌های تولیدشده</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>نتیجه‌گیری راهبردی:</h3>
+
+<p>برای آینده پایدار در آموزش مدل‌های AI، سازمان‌ها باید از <strong>الگوهای یادگیری اخلاق‌محور و قانونی‌محور</strong> استفاده کنند. این نه تنها ریسک حقوقی را کاهش می‌دهد، بلکه به ایجاد اعتماد عمومی و رقابت‌پذیری بلندمدت در بازار منجر می‌شود.</p>
+ 
+ 
+ 
+ 
+ <p>در ادامه یک <strong>چک‌لیست اجرایی</strong> و یک <strong>سند سیاست‌های داده برای استفاده از AI در سازمان‌ها</strong> آورده شده که به شرکت‌ها کمک می‌کند از داده‌ها به‌صورت مسئولانه استفاده کرده، ریسک قانونی را کاهش دهند و مطابق قوانین حریم خصوصی و کپی‌رایت عمل کنند:</p>
+<hr>
+<h3>چک‌لیست اجرایی استفاده مسئولانه از داده در پروژه‌های AI</h3>
+
+<table>
+<thead>
+<tr>
+<th>مرحله</th>
+<th>اقدام</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. شناسایی داده‌ها</td>
+<td>🔍 بررسی منابع داده</td>
+<td>مشخص‌کردن اینکه داده‌ها از کجا تهیه شده‌اند (عمومی، اختصاصی، دارای مجوز)</td>
+</tr>
+<tr>
+<td>2. طبقه‌بندی داده‌ها</td>
+<td>🔒 تعیین سطح حساسیت</td>
+<td>داده‌ها را به عمومی، خصوصی، محرمانه و دارای کپی‌رایت طبقه‌بندی کنید</td>
+</tr>
+<tr>
+<td>3. دریافت مجوز</td>
+<td>📄 بررسی مالکیت حقوقی</td>
+<td>برای استفاده از کتاب‌ها، مقالات، یا محتواهای دارای کپی‌رایت، مجوز دریافت شود</td>
+</tr>
+<tr>
+<td>4. مستندسازی</td>
+<td>📑 ثبت منبع و روش استفاده</td>
+<td>تمام منابع و نحوه استفاده از داده‌ها مستند شود (برای ممیزی و پاسخگویی)</td>
+</tr>
+<tr>
+<td>5. حذف داده‌های حساس</td>
+<td>🧹 پاک‌سازی داده‌ها</td>
+<td>حذف اطلاعات شخصی و حساس طبق اصول privacy-by-design</td>
+</tr>
+<tr>
+<td>6. استفاده از داده مصنوعی یا خلاصه‌شده</td>
+<td>🧠 جایگزینی داده‌ها</td>
+<td>در صورت حساس بودن داده، از نسخه‌های خلاصه یا synthetic استفاده شود</td>
+</tr>
+<tr>
+<td>7. کنترل دسترسی</td>
+<td>🛡️ اعمال محدودیت</td>
+<td>دسترسی به داده‌های آموزش باید محدود به افراد مجاز باشد</td>
+</tr>
+<tr>
+<td>8. تست قانونی</td>
+<td>⚖️ بازبینی حقوقی</td>
+<td>تیم حقوقی بررسی کند که آیا داده‌ها نقض قوانین کپی‌رایت یا GDPR نمی‌کنند</td>
+</tr>
+<tr>
+<td>9. تعیین سیاست نگهداری</td>
+<td>🗃️ مدت زمان نگهداری داده</td>
+<td>داده‌ها باید مدت مشخصی ذخیره شوند و سپس حذف یا آرشیو شوند</td>
+</tr>
+<tr>
+<td>10. مستندسازی خروجی مدل</td>
+<td>📤 ثبت خروجی‌ها</td>
+<td>بررسی شود که آیا خروجی مدل محتوای محافظت‌شده را بازتولید نمی‌کند</td>
+</tr>
+</tbody>
+</table>
+
+ 
+
+<hr>
+<h3>سند سیاست‌های داده برای پروژه‌های هوش مصنوعی</h3>
+<p><strong>عنوان:</strong> سیاست استفاده مسئولانه از داده در پروژه‌های هوش مصنوعی<br><strong>نسخه:</strong> 1.0<br><strong>تاریخ تصویب:</strong> 2025/08/06<br><strong>مرجع:</strong> تیم حقوقی + واحد تحقیق و توسعه</p>
+<h3>1. هدف</h3>
+<p>تعیین خط‌مشی رسمی شرکت در استفاده از داده‌ها برای توسعه، آموزش، fine-tune و استقرار مدل‌های هوش مصنوعی، با رعایت اصول اخلاقی و قوانین مرتبط.</p>
+<h3>2. دامنه</h3>
+<p>این سیاست شامل همه پروژه‌های AI، کارکنان، پیمانکاران، و ابزارهایی است که در آن‌ها از داده برای آموزش مدل یا inference استفاده می‌شود.</p>
+<h3>3. اصول کلیدی</h3>
+
+<table>
+<thead>
+<tr>
+<th>اصل</th>
+<th>شرح</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>شفافیت</td>
+<td>تمام داده‌های مورد استفاده باید دارای مستندات دقیق در مورد منبع، مجوز و هدف باشند.</td>
+</tr>
+<tr>
+<td>حداقل‌گرایی</td>
+<td>تنها از داده‌هایی استفاده شود که برای هدف آموزش ضروری هستند.</td>
+</tr>
+<tr>
+<td>حفاظت از حریم خصوصی</td>
+<td>استفاده از داده‌های شخصی تنها با رضایت و مطابق مقررات (مثل GDPR) مجاز است.</td>
+</tr>
+<tr>
+<td>احترام به مالکیت فکری</td>
+<td>هیچ داده‌ای که دارای کپی‌رایت است بدون مجوز معتبر استفاده نمی‌شود.</td>
+</tr>
+<tr>
+<td>مسئولیت خروجی مدل</td>
+<td>خروجی‌های مدل که محتوای تولیدشده را شامل می‌شوند، نباید ناقض حقوق نویسنده یا ناشر باشند.</td>
+</tr>
+</tbody>
+</table>
+
+ 
+
+<h3>4. مراحل ارزیابی پروژه</h3>
+<ol>
+<li>
+<p>بررسی منبع داده‌ها (open source, licensed, user data)</p>
+</li>
+<li>
+<p>ارزیابی ریسک قانونی توسط تیم حقوقی</p>
+</li>
+<li>
+<p>بررسی وجود اطلاعات حساس یا شخصی</p>
+</li>
+<li>
+<p>تست مدل برای جلوگیری از بازتولید مستقیم محتوای دارای حق نشر</p>
+</li>
+<li>
+<p>بازبینی سالانه سیاست‌ها و داده‌ها</p>
+</li>
+</ol>
+<h3>5. پیاده‌سازی</h3>
+<ul>
+<li>
+<p>هر پروژه AI باید دارای “مدیر مسئول داده” باشد.</p>
+</li>
+<li>
+<p>هر مدل باید قبل از استقرار توسط تیم اخلاق و حقوق مورد بررسی نهایی قرار گیرد.</p>
+</li>
+<li>
+<p>سیستم هشدار خودکار برای کشف موارد استفاده از محتوای محافظت‌شده در خروجی مدل فعال شود.</p>
+</li>
+</ul>
+<h3>6. ضمانت اجرا</h3>
+<ul>
+<li>
+<p>تخطی از این سیاست می‌تواند منجر به اقدامات انضباطی، شکایات قانونی یا ضرر مالی شود.</p>
+</li>
+<li>
+<p>همه اعضای سازمان باید دوره آموزشی سیاست داده AI را گذرانده و گواهی دریافت کنند.</p>
+</li>
+</ul>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"کتاب"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-06T16:23:55.000Z","children":"۱۵ مرداد ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۱۲"," ","دقیقه مطالعه"]}],[["$","span","کتاب",{"className":"NewsExperience-module__WTt2zq__catChip","children":"کتاب"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"شکایت رسانه‌ای علیه استفاده AI از محتوای کتاب Trump"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"شرکت رسانه‌ای متعلق به Rupert Murdoch اعلام کرده که کتاب‌های ترامپ توسط موتورهای AI مصرف شده و درآمدزایی می‌کنند بی‌آنکه مجوزی داده شده باشد. این شرکت حقوق خود را “دزدیده‌شده” از طریق AI توصیف کرده و قصد دارد اقدامات قانونی علیه استفاده‌کنندگان AI اتخاذ کند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","llama",{"children":["$","bdi",null,{"children":["#","LLaMA"]}]}],["$","span","meta",{"children":["$","bdi",null,{"children":["#","Meta"]}]}],["$","span","news-corp",{"children":["$","bdi",null,{"children":["#","News Corp"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","rupert-murdoch",{"children":["$","bdi",null,{"children":["#","Rupert Murdoch"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L3","zobdino",{"href":"/fa/products/zobdino","children":["زبدینو"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-9374",{"href":"/fa/news/حقوق-نشر-و-دعاوی-کپیرایت-علیه-ai-در-وضعی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-09T09:28:48.000Z","children":"۱۷ مهر ۱۴۰۴"}],["$","h3",null,{"children":"حقوق نشر و دعاوی کپی‌رایت علیه AI در وضعیت رکود، هیچ حکم جدیدی تا ۲۰۲۶"}],["$","p",null,{"children":"در گزارشی درباره وضعیت انواع دعاوی حقوقی ضد AI، گفته شده است که در سال ۲۰۲۵ هیچ رأی جدیدی درباره استفاده عادلانه (fair use) در آموزش AI صادر نخواهد شد و پرونده‌های مختلف بین شرکت‌ها در مرحله بررسی و تجدیدنظر باقی مانده‌اند."}]]}],["$","$L3","legacy-7439",{"href":"/fa/news/anthropic-در-پروندهی-مهم-کپیرایت،-به-توافق","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-07T12:38:27.000Z","children":"۱۶ شهریور ۱۴۰۴"}],["$","h3",null,{"children":"Anthropic در پرونده‌ی مهم کپی‌رایت، به توافق ۱.۵ میلیارد دلاری با نویسندگان رسید"}],["$","p",null,{"children":"این توافق، بزرگ‌ترین تسویه کپی‌رایت در تاریخ ایالات متحده توصیف شده و حدود ۳,۰۰۰ دلار به ازای هر اثر (برای حدود ۵۰۰,۰۰۰ کتاب) پرداخت می‌کند. Anthropic همچنین موظف به حذف فایل‌های دزدی دانلودشده از سایه‌کتابخانه‌هایی مانند Library Genesis و Pirate Library Mirror است."}]]}],["$","$L3","legacy-10901",{"href":"/fa/news/اتحادیه-اروپا-ai-act-2025-را-با-kill-switch-برای-مدلهای-front","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-20T07:54:53.000Z","children":"۲۹ آبان ۱۴۰۴"}],["$","h3",null,{"children":"اتحادیه اروپا AI Act 2025 را با Kill Switch برای مدل‌های frontier اجرایی کرد"}],["$","p",null,{"children":"OpenAI و Google اعلام کردند مدل‌های frontier را در اروپا محدود یا مسدود می‌کنند، شکاف دیجیتال بزرگ‌تر می‌شود."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/لو-رفتن-زودهنگام-gpt‑5-از-openai-با-۴-نسخه-متمای","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"لو رفتن زودهنگام GPT‑5 از OpenAI با ۴ نسخه متمایز در گیت‌هاب"}]]}],["$","$L3",null,{"href":"/fa/news/openai-دو-مدل-چتبات-را-بهصورت-رایگان-منتش","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"OpenAI دو مدل چت‌بات را به‌صورت رایگان منتشر کرد"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"شکایت رسانه‌ای علیه استفاده AI از محتوای کتاب Trump | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"شرکت رسانه‌ای متعلق به Rupert Murdoch اعلام کرده که کتاب‌های ترامپ توسط موتورهای AI مصرف شده و درآمدزایی می‌کنند بی‌آنکه مجوزی داده شده باشد. این شرکت حقوق خود را “دزدیده‌شده” از طریق AI توصیف کرده و قصد دارد اقدامات قانونی علیه استفاده‌کنندگان AI اتخاذ کند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-%D8%B1%D8%B3%D8%A7%D9%86%D9%87%D8%A7%DB%8C-%D8%B9%D9%84%DB%8C%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-ai-%D8%A7%D8%B2-%D9%85%D8%AD%D8%AA%D9%88%D8%A7/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-%D8%B1%D8%B3%D8%A7%D9%86%D9%87%D8%A7%DB%8C-%D8%B9%D9%84%DB%8C%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-ai-%D8%A7%D8%B2-%D9%85%D8%AD%D8%AA%D9%88%D8%A7/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-%D8%B1%D8%B3%D8%A7%D9%86%D9%87%D8%A7%DB%8C-%D8%B9%D9%84%DB%8C%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-ai-%D8%A7%D8%B2-%D9%85%D8%AD%D8%AA%D9%88%D8%A7/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-%D8%B1%D8%B3%D8%A7%D9%86%D9%87%D8%A7%DB%8C-%D8%B9%D9%84%DB%8C%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-ai-%D8%A7%D8%B2-%D9%85%D8%AD%D8%AA%D9%88%D8%A7/"}],["$","meta","16",{"property":"og:title","content":"شکایت رسانه‌ای علیه استفاده AI از محتوای کتاب Trump"}],["$","meta","17",{"property":"og:description","content":"شرکت رسانه‌ای متعلق به Rupert Murdoch اعلام کرده که کتاب‌های ترامپ توسط موتورهای AI مصرف شده و درآمدزایی می‌کنند بی‌آنکه مجوزی داده شده باشد. این شرکت حقوق خود را “دزدیده‌شده” از طریق AI توصیف کرده و قصد دارد اقدامات قانونی علیه استفاده‌کنندگان AI اتخاذ کند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-%D8%B1%D8%B3%D8%A7%D9%86%D9%87%D8%A7%DB%8C-%D8%B9%D9%84%DB%8C%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-ai-%D8%A7%D8%B2-%D9%85%D8%AD%D8%AA%D9%88%D8%A7/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}]
+10:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+16:true
+2f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1d:["$","meta","24",{"property":"og:image:alt","content":"شکایت رسانه‌ای علیه استفاده AI از محتوای کتاب Trump"}]
+1e:["$","meta","25",{"property":"og:type","content":"article"}]
+1f:["$","meta","26",{"property":"article:published_time","content":"2025-08-06T16:23:55.000Z"}]
+20:["$","meta","27",{"property":"article:modified_time","content":"2025-08-06T16:31:59.000Z"}]
+21:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","29",{"name":"twitter:title","content":"شکایت رسانه‌ای علیه استفاده AI از محتوای کتاب Trump"}]
+23:["$","meta","30",{"name":"twitter:description","content":"شرکت رسانه‌ای متعلق به Rupert Murdoch اعلام کرده که کتاب‌های ترامپ توسط موتورهای AI مصرف شده و درآمدزایی می‌کنند بی‌آنکه مجوزی داده شده باشد. این شرکت حقوق خود را “دزدیده‌شده” از طریق AI توصیف کرده و قصد دارد اقدامات قانونی علیه استفاده‌کنندگان AI اتخاذ کند."}]
+24:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+25:["$","meta","32",{"name":"twitter:image:alt","content":"شکایت رسانه‌ای علیه استفاده AI از محتوای کتاب Trump"}]
+26:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+27:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+28:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+29:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2a:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2b:["$","$L2f","38",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

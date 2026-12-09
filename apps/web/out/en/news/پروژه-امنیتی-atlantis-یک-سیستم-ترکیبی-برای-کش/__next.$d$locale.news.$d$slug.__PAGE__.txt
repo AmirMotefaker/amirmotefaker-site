@@ -1,0 +1,122 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T800,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/پروژه-امنیتی-atlantis-یک-سیستم-ترکیبی-برای-کش#article","headline":"پروژه امنیتی ATLANTIS: یک سیستم ترکیبی برای کشف و تعمیر خودکار آسیب‌پذیری‌های نرم‌افزاری","description":"مقاله جدید در arXiv معرفی می‌کند که گروهی از دانشگاه‌ها و مؤسسات تحقیقاتی پروژه‌ای به نام ATLANTIS را توسعه داده‌اند، سیستمی که با ترکیب مدل زبانی بزرگ (LLM) و تحلیل برنامه (symbolic execution, fuzzing) می‌تواند آسیب‌پذیری‌های نرم‌افزاری را شناسایی و تعمیر کند.","inLanguage":"en-US","datePublished":"2025-10-18T09:12:43.000Z","dateModified":"2025-10-18T09:16:28.000Z","articleSection":"امنیت و هک","keywords":"AI, AI DevSecOps, ATLANTIS, Cybersecurity, GPU, LLM, SaaS, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/پروژه-امنیتی-atlantis-یک-سیستم-ترکیبی-برای-کش"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/پروژه-امنیتی-atlantis-یک-سیستم-ترکیبی-برای-کش#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"امنیت و هک","item":"https://amirmotefaker.ir/en/news/پروژه-امنیتی-atlantis-یک-سیستم-ترکیبی-برای-کش"}]}]}4:T2165,<p>مقاله جدید در arXiv معرفی می‌کند که گروهی از دانشگاه‌ها و مؤسسات تحقیقاتی پروژه‌ای به نام <a href="https://arxiv.org/abs/2509.14589" target="_blank"><strong>ATLANTIS</strong> </a>را توسعه داده‌اند، سیستمی که با ترکیب مدل زبانی بزرگ (LLM) و تحلیل برنامه (symbolic execution, fuzzing) می‌تواند آسیب‌پذیری‌های نرم‌افزاری را شناسایی و تعمیر کند.</p>
+
+<p><strong>تحلیل:</strong></p>
+
+<ul>
+<li>این پروژه نشان‌دهنده همگرایی AI و تحلیل برنامه‌نویسی کلاسیک است، یعنی استفاده همزمان از هوش مصنوعی و روش‌های سنتی برای امنیت خودکار.</li>
+
+<li>در آینده، می‌توان از چنین سیستم‌هایی در <strong>پلتفرم‌های SaaS، سیستم‌های عامل و نرم‌افزارهای زیرساختی</strong> برای بهبود خودکار امنیت استفاده کرد.</li>
+
+<li>چالش: تضمین اینکه تعمیر خودکار باعث شکسته شدن عملکرد نرم‌افزار نشود و قواعد منطقی حفظ شوند.</li>
+
+<li>اگر موفق شود، ATLANTIS می‌تواند نقطه عطفی در امنیت نرم‌افزار باشد، جایی که آسیب‌پذیری‌ها پیش از بهره‌برداری واقعی رفع می‌شوند.</li>
+</ul>
+
+<h3>۱. همگرایی بی‌سابقه بین دو دنیای متفاوت: AI و تحلیل سمبلیک</h3>
+
+<p>تحلیل برنامه‌نویسی سنتی، مانند <strong>symbolic execution</strong> و <strong>fuzzing</strong>، سال‌ها ابزار اصلی امنیت‌کاران برای یافتن باگ‌ها بود. اما این روش‌ها محدودیت دارند — معمولاً کندند و به فهم عمیق از منطق برنامه نیاز دارند.</p>
+
+<p>در پروژه ATLANTIS، مدل زبانی بزرگ (LLM) مانند GPT یا CodeLlama نقش «تحلیلگر زبانی و منطقی» را بازی می‌کند و <strong>با درک معنایی از کد</strong>، به سیستم کمک می‌کند تا مسیرهای بحرانی را سریع‌تر تشخیص دهد. در مقابل، ابزارهای سنتی دقت عددی و منطقی را فراهم می‌کنند.<br>نتیجه؟ ترکیب سرعت و دقت در سطحی که پیش‌تر ممکن نبود.</p>
+<hr>
+<h3>۲. گذار از «کشف باگ» به «خودترمیمی نرم‌افزار»</h3>
+
+<p>بزرگ‌ترین نوآوری ATLANTIS در این است که نه‌تنها آسیب‌پذیری‌ها را <strong>پیدا</strong> می‌کند، بلکه می‌تواند <strong>پیشنهاد اصلاح منطقی</strong> هم بدهد.<br>این یعنی نرم‌افزار می‌تواند به نوعی خودش را «وصله کند» — بدون نیاز به دخالت انسانی در هر مرحله.<br>در سناریوهای واقعی (مثلاً سرورهای ابری یا برنامه‌های SaaS)، این قابلیت می‌تواند از حملات زنجیره‌ای و exploitهای صفرروزه پیشگیری کند.</p>
+<hr>
+<h3>۳. چالش‌ها و ریسک‌های فنی</h3>
+
+<p>اما این ایده هنوز در مرحله آزمایشگاهی است و چند چالش حیاتی دارد:</p>
+
+<ul>
+<li><strong>تعمیرات نادرست (False Fixes):</strong> گاهی LLM ممکن است باگ را رفع کند ولی رفتار منطقی سیستم را بشکند.</li>
+
+<li><strong>هزینه محاسباتی:</strong> ترکیب fuzzing با مدل زبانی نیازمند منابع سنگین GPU و پردازش است.</li>
+
+<li><strong>امنیت خود مدل:</strong> اگر مدل زبانی آلوده یا دستکاری شود، می‌تواند خود منبع آسیب‌پذیری شود.</li>
+</ul>
+
+<p>به همین دلیل، آزمایش گسترده و sandboxing امن برای پیاده‌سازی در محیط‌های واقعی حیاتی است.</p>
+<hr>
+<h3>۴. پیامدهای راهبردی برای صنعت</h3>
+
+<p>اگر ATLANTIS موفق شود، می‌تواند پایه‌گذار <strong>“AI DevSecOps” نسل جدید</strong> شود — یعنی فرآیند توسعه‌ای که در آن کد نه‌تنها تست، بلکه خود را بازبینی و اصلاح می‌کند.<br>این تحول می‌تواند:</p>
+
+<ul>
+<li>زمان بین کشف و رفع آسیب‌پذیری را از هفته‌ها به ساعت‌ها کاهش دهد</li>
+
+<li>نیاز به تیم‌های گسترده تست امنیتی را کم کند</li>
+
+<li>در سطح زیرساختی (مثلاً کرنل لینوکس یا مرورگرها) امنیت را به شکل خودکار ارتقا دهد</li>
+</ul>
+<hr>
+<h3>⚙️ جمع‌بندی</h3>
+
+<p>پروژه ATLANTIS تنها یک ابزار تحقیقاتی نیست؛ بلکه پیش‌نمایشی از آینده‌ای است که در آن <strong>نرم‌افزارها “خودآگاه امنیتی” دارند.</strong><br>در چنین جهانی، امنیت دیگر تابع نظارت انسانی نخواهد بود، بلکه بخشی از رفتار ذاتی سیستم است — همان‌طور که بدن انسان به‌طور خودکار زخم‌های سطحی را ترمیم می‌کند.</p>
+
+<p>اگر این مسیر با موفقیت طی شود، ATLANTIS می‌تواند یکی از مهم‌ترین نقاط عطف در تاریخ امنیت سایبری باشد.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"امنیت و هک"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-18T09:12:43.000Z","children":"October 18, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["4"," ","min read"]}],[["$","span","امنیت-و-هک",{"className":"NewsExperience-module__WTt2zq__catChip","children":"امنیت و هک"}],["$","span","نرمافزار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"نرم‌افزار"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"پروژه امنیتی ATLANTIS: یک سیستم ترکیبی برای کشف و تعمیر خودکار آسیب‌پذیری‌های نرم‌افزاری"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"مقاله جدید در arXiv معرفی می‌کند که گروهی از دانشگاه‌ها و مؤسسات تحقیقاتی پروژه‌ای به نام ATLANTIS را توسعه داده‌اند، سیستمی که با ترکیب مدل زبانی بزرگ (LLM) و تحلیل برنامه (symbolic execution, fuzzing) می‌تواند آسیب‌پذیری‌های نرم‌افزاری را شناسایی و تعمیر کند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2f:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+30:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-devsecops",{"children":["$","bdi",null,{"children":["#","AI DevSecOps"]}]}],["$","span","atlantis",{"children":["$","bdi",null,{"children":["#","ATLANTIS"]}]}],["$","span","cybersecurity",{"children":["$","bdi",null,{"children":["#","Cybersecurity"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","llm",{"children":["$","bdi",null,{"children":["#","LLM"]}]}],["$","span","saas",{"children":["$","bdi",null,{"children":["#","SaaS"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10701",{"href":"/en/news/ضعفهای-امنیتی-جدی-در-فریمورکهای-ا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-14T17:41:42.000Z","children":"November 14, 2025"}],["$","h3",null,{"children":"ضعف‌های امنیتی جدی در فریم‌ورک‌های استنتاج AI کشف شد"}],["$","p",null,{"children":"پژوهشگران شرکت Oligo Security نقایص امنیتی «اجرای کد از راه دور» (RCE) را در فریم‌ورک‌های استنتاج AI مانند Meta’s Llama Stack، Nvidia’s TensorRT-LLM، vLLM و SGLang کشف کرده‌اند."}]]}],["$","$L3","legacy-11574",{"href":"/en/news/هوش-مصنوعی-در-۲۰۲۶-رشد-و-تقاضای-امنیتی-ج","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-07T08:31:37.000Z","children":"December 7, 2025"}],["$","h3",null,{"children":"هوش مصنوعی در ۲۰۲۶ رشد و تقاضای امنیتی جدید ایجاد می‌کند"}],["$","p",null,{"children":"شرکت‌های امنیتی را تقویت می‌کند، ممکن است بازار cybersecurity AI را ۴۰٪ رشد دهد و مقررات را سخت‌تر سازد."}]]}],["$","$L3","legacy-10744",{"href":"/en/news/اختلال-آنتروپیک-در-اولین-حمله-سایبری-ا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-16T08:23:26.000Z","children":"November 16, 2025"}],["$","h3",null,{"children":"اختلال آنتروپیک در اولین حمله سایبری ارکسترشده توسط AI توسط هکرهای چینی"}],["$","p",null,{"children":"شرکت آنتروپیک (Anthropic) اعلام کرد که هکرهای مورد حمایت دولت چین از مدل Claude Code برای خودکارسازی ۸۰-۹۰٪ فرآیندهای حمله سایبری استفاده کرده‌اند، از جمله تحقیق روی اهداف، نوشتن ایمیل‌های فیشینگ و دیباگ کدهای مخرب."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/فناوری-برق-و-خنکسازی-مراکز-داده-به-عن","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"فناوری برق و خنک‌سازی مراکز داده به عنوان گلوگاه AI معرفی می‌شود"}]]}],["$","$L3",null,{"href":"/en/news/بحران-اخلاقی-وزیر-آموزش-استرالیا-نسبت","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"بحران اخلاقی: وزیر آموزش استرالیا نسبت به تأثیر چت‌بات‌ها بر کودکان هشدار می‌دهد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"پروژه امنیتی ATLANTIS: یک سیستم ترکیبی برای کشف و تعمیر خودکار آسیب‌پذیری‌های نرم‌افزاری | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"مقاله جدید در arXiv معرفی می‌کند که گروهی از دانشگاه‌ها و مؤسسات تحقیقاتی پروژه‌ای به نام ATLANTIS را توسعه داده‌اند، سیستمی که با ترکیب مدل زبانی بزرگ (LLM) و تحلیل برنامه (symbolic execution, fuzzing) می‌تواند آسیب‌پذیری‌های نرم‌افزاری را شناسایی و تعمیر کند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D8%A7%D9%85%D9%86%DB%8C%D8%AA%DB%8C-atlantis-%DB%8C%DA%A9-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%AA%D8%B1%DA%A9%DB%8C%D8%A8%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%A9%D8%B4/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D8%A7%D9%85%D9%86%DB%8C%D8%AA%DB%8C-atlantis-%DB%8C%DA%A9-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%AA%D8%B1%DA%A9%DB%8C%D8%A8%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%A9%D8%B4/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D8%A7%D9%85%D9%86%DB%8C%D8%AA%DB%8C-atlantis-%DB%8C%DA%A9-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%AA%D8%B1%DA%A9%DB%8C%D8%A8%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%A9%D8%B4/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D8%A7%D9%85%D9%86%DB%8C%D8%AA%DB%8C-atlantis-%DB%8C%DA%A9-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%AA%D8%B1%DA%A9%DB%8C%D8%A8%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%A9%D8%B4/"}],["$","meta","16",{"property":"og:title","content":"پروژه امنیتی ATLANTIS: یک سیستم ترکیبی برای کشف و تعمیر خودکار آسیب‌پذیری‌های نرم‌افزاری"}],["$","meta","17",{"property":"og:description","content":"مقاله جدید در arXiv معرفی می‌کند که گروهی از دانشگاه‌ها و مؤسسات تحقیقاتی پروژه‌ای به نام ATLANTIS را توسعه داده‌اند، سیستمی که با ترکیب مدل زبانی بزرگ (LLM) و تحلیل برنامه (symbolic execution, fuzzing) می‌تواند آسیب‌پذیری‌های نرم‌افزاری را شناسایی و تعمیر کند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D8%A7%D9%85%D9%86%DB%8C%D8%AA%DB%8C-atlantis-%DB%8C%DA%A9-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%AA%D8%B1%DA%A9%DB%8C%D8%A8%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%A9%D8%B4/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}]}],"$L2e"]}]
+f:["$","$1","c",{"children":[null,["$","$L2f",null,{"parallelRouterKey":"children","template":["$","$L30",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2f",null,{"parallelRouterKey":"children","template":["$","$L30",null,{}]}]]}]
+15:true
+31:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","20",{"property":"og:locale","content":"en_US"}]
+1c:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1d:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1e:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1f:["$","meta","24",{"property":"og:image:alt","content":"پروژه امنیتی ATLANTIS: یک سیستم ترکیبی برای کشف و تعمیر خودکار آسیب‌پذیری‌های نرم‌افزاری"}]
+20:["$","meta","25",{"property":"og:type","content":"article"}]
+21:["$","meta","26",{"property":"article:published_time","content":"2025-10-18T09:12:43.000Z"}]
+22:["$","meta","27",{"property":"article:modified_time","content":"2025-10-18T09:16:28.000Z"}]
+23:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+24:["$","meta","29",{"name":"twitter:title","content":"پروژه امنیتی ATLANTIS: یک سیستم ترکیبی برای کشف و تعمیر خودکار آسیب‌پذیری‌های نرم‌افزاری"}]
+25:["$","meta","30",{"name":"twitter:description","content":"مقاله جدید در arXiv معرفی می‌کند که گروهی از دانشگاه‌ها و مؤسسات تحقیقاتی پروژه‌ای به نام ATLANTIS را توسعه داده‌اند، سیستمی که با ترکیب مدل زبانی بزرگ (LLM) و تحلیل برنامه (symbolic execution, fuzzing) می‌تواند آسیب‌پذیری‌های نرم‌افزاری را شناسایی و تعمیر کند."}]
+26:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+27:["$","meta","32",{"name":"twitter:image:alt","content":"پروژه امنیتی ATLANTIS: یک سیستم ترکیبی برای کشف و تعمیر خودکار آسیب‌پذیری‌های نرم‌افزاری"}]
+28:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+29:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2a:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2b:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2c:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2d:["$","$L31","38",{}]
+2e:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

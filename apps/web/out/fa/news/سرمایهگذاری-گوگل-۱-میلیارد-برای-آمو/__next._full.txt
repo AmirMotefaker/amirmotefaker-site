@@ -1,0 +1,558 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+3:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+4:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"LoadingBoundaryProvider"]
+a:I[68027,["/_next/static/chunks/3fntmmi971322.js"],"default",1]
+:HL["/_next/static/chunks/3cl9xq3hg508n.css","style"]
+:HL["/_next/static/chunks/0kh2lu9yhgwuu.css","style"]
+:HL["/_next/static/media/Estedad_VF-s.p.1-r_6sihtuk5o.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+8:X
+0:{"P":null,"c":["","fa","news","%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DA%AF%D9%88%DA%AF%D9%84-%DB%B1-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D9%85%D9%88",""],"q":"","i":false,"f":[[["",{"children":[["locale","fa","d",["api","d292034187738bc1bd6f36a8405bc819.txt","feed.xml","fonts","llms.txt","status"]],{"children":["news",{"children":[["slug","%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DA%AF%D9%88%DA%AF%D9%84-%DB%B1-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D9%85%D9%88","d",["page","search-index.json"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4612]},"$undefined","$undefined",4632],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3cl9xq3hg508n.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3fntmmi971322.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"fa","dir":"rtl","suppressHydrationWarning":true,"className":"estedad_e2c8ea79-module__iHMyOq__variable","style":{"--font-fa":"var(--font-estedad)"},"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){if(location.protocol==='http:'&&!/^(localhost|127\\.0\\.0\\.1|\\[::1\\])(:|$)/.test(location.hostname)){location.replace(location.href.replace(/^http:/,'https:'))}})();"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n    (function(){\n      try {\n        var key = \"am-theme\";\n        var stored = localStorage.getItem(key);\n        var theme = stored === \"light\" || stored === \"dark\"\n          ? stored\n          : (window.matchMedia && window.matchMedia(\"(prefers-color-scheme: dark)\").matches ? \"dark\" : \"light\");\n        document.documentElement.dataset.theme = theme;\n      } catch (e) {\n        document.documentElement.dataset.theme = \"dark\";\n      }\n    })();\n  "}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}],{"children":[["$","$L4",null,{"loading":[["$","div","l",{"children":"Loading..."}],[],null],"children":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0kh2lu9yhgwuu.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/37rzlwb27_o0z.js","async":true,"nonce":"$undefined"}]],"$L5"]}]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L6",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"CfYJzDVHjqHJiKpzmM_Ms"}
+c:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+d:"$Sreact.suspense"
+f:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+11:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+7:["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]
+9:["$","$1","h",{"children":[null,["$","$Lf",null,{"children":"$L10"}],["$","div",null,{"hidden":true,"children":["$","$L11",null,{"children":["$","$d",null,{"name":"Next.Metadata","children":"$L12"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3cl9xq3hg508n.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+13:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+14:I[5500,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"Image"]
+8:C
+5:["$","div",null,{"className":"founder-site FounderShell-module__amgdVa__shell MobileFinal-module__z_6HnG__mobileFinal","lang":"fa","dir":"rtl","children":[["$","header",null,{"className":"FounderShell-module__amgdVa__header","children":["$","nav",null,{"className":"wrap FounderShell-module__amgdVa__nav","children":[["$","$L13",null,{"href":"/fa","className":"FounderShell-module__amgdVa__brand","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__avatar","children":["$","$L14",null,{"src":"/assets/profile/amir-motefaker.png","alt":"امیر متفکر","width":40,"height":40,"priority":true}]}],["$","span",null,{"className":"FounderShell-module__amgdVa__brandCopy","children":[["$","strong",null,{"children":"امیر متفکر"}],["$","small",null,{"children":"کارآفرین، علاقه‌مند به فناوری"}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__links","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__productsMenu FounderMegaMenuFix-module__0fHEiW__menu","children":[["$","$L13",null,{"href":"/fa/products","className":"FounderShell-module__amgdVa__productsTrigger","aria-haspopup":"true","children":["محصولات",["$","span",null,{"className":"FounderShell-module__amgdVa__chevron"}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__megaBridge","aria-hidden":"true"}],["$","div",null,{"className":"FounderShell-module__amgdVa__megaMenu","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__megaHead","children":[["$","div",null,{"children":[["$","strong",null,{"children":"پرتفوی محصولات"}],["$","span",null,{"children":["۱۱"," ","محصول مستقل"]}]]}],["$","$L13",null,{"href":"/fa/products","className":"FounderShell-module__amgdVa__megaAll","children":["مشاهده همه محصولات",["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__megaGrid","children":[["$","$L13","restyar",{"href":"/fa/products/restyar","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۱"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"رستیار"}],["$","small",null,{"dir":"ltr","children":"RestYar"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L13","primesys",{"href":"/fa/products/primesys","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۲"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"پرایم‌سیستم"}],["$","small",null,{"dir":"ltr","children":"PrimeSYS"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L13","linkresan",{"href":"/fa/products/linkresan","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۳"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"لینک‌رسان"}],["$","small",null,{"dir":"ltr","children":"LinkResan"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L13","farsio",{"href":"/fa/products/farsio","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۴"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"فارسیو"}],["$","small",null,{"dir":"ltr","children":"Farsio"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L13","fahmio",{"href":"/fa/products/fahmio","className":"FounderShell-module__amgdVa__megaProduct","children":["$L15","$L16","$L17"]}],"$L18","$L19","$L1a","$L1b","$L1c","$L1d"]}]]}]]}],["$L1e","$L1f","$L20","$L21","$L22","$L23"]]}],"$L24","$L25"]}]}],["$L26","$L27"],"$L28"]}]
+29:T6d6,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/سرمایهگذاری-گوگل-۱-میلیارد-برای-آمو#article","headline":"سرمایه‌گذاری گوگل $۱ میلیارد برای آموزش AI در دانشگاه‌ها","description":"گوگل اعلام کرد بودجه‌ای معادل ۱ میلیارد دلار را به برنامه‌های آموزش AI در مدارس و دانشگاه‌ها اختصاص می‌دهد. این شامل برنامه آموزش رایگان برای دانشجویان می‌شود.","inLanguage":"fa-IR","datePublished":"2025-08-07T14:51:27.000Z","dateModified":"2025-08-07T14:58:19.000Z","articleSection":"آموزش","keywords":"AI, Education, Gemini, Google, هوش مصنوعی","wordCount":2600,"timeRequired":"PT13M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/سرمایهگذاری-گوگل-۱-میلیارد-برای-آمو"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/سرمایهگذاری-گوگل-۱-میلیارد-برای-آمو#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"آموزش","item":"https://amirmotefaker.ir/fa/news/سرمایهگذاری-گوگل-۱-میلیارد-برای-آمو"}]}]}2a:T7d58,<p>گوگل اعلام کرد بودجه‌ای معادل <a href="https://www.insidehighered.com/news/quick-takes/2025/08/07/google-spend-1b-ai-training-higher-ed" target="_blank"><strong>۱ میلیارد دلار</strong></a> را به برنامه‌های <a href="https://content.techgig.com/technology/googles-1b-ai-education-push-what-it-means-for-global-learning/articleshow/123158745.cms" target="_blank">آموزش AI در مدارس و دانشگاه‌ها</a> اختصاص می‌دهد. این شامل برنامه آموزش رایگان برای دانشجویان می‌شود.</p>
+
+<p><strong>تحلیل:</strong> این اقدام نشان‌دهنده نحوه سرمایه‌گذاری بلندمدت صنعت برای تقویت <a href="https://www.foxbusiness.com/economy/google-commits-1b-train-us-college-students-artificial-intelligence-over-three-years" target="_blank">«AI literacy»</a> و تدارک نسل آینده‌ای است که آماده استفاده از AI به‌صورت مؤثر و مسؤول است.</p>
+
+<h3>چرا این سرمایه‌گذاری اهمیت دارد؟</h3>
+
+<h4>تحول بنیادی در تقاضای بازار:</h4>
+
+<ul>
+<li>تقاضا برای <a href="https://www.reuters.com/world/us/google-commits-1-billion-ai-training-us-universities-2025-08-06/" target="_blank"><strong>نیروی کار متخصص در هوش مصنوعی، یادگیری ماشین، و علوم داده</strong></a> به‌صورت انفجاری در حال رشد است.</li>
+
+<li><a href="https://cybernews.com/ai-news/google-1-billion-investment-free-ai-training-every-us-college-student/" target="_blank">بازار جهانی AI تا سال ۲۰۳۰ به <strong>۱.۸ تریلیون دلار</strong> می‌رسد</a> (پیش‌بینی PwC).</li>
+
+<li>دانشگاه‌ها نقش حیاتی در تأمین این نیروی انسانی دارند.</li>
+</ul>
+
+<h4>شکاف بزرگ بین آموزش سنتی و نیاز صنعت:</h4>
+
+<ul>
+<li>بسیاری از دانشگاه‌ها هنوز هم در حال آموزش مباحث سنتی هستند و از ابزارها یا مهارت‌های روز عقب مانده‌اند.</li>
+
+<li>گوگل با این سرمایه‌گذاری، این شکاف را پر می‌کند.</li>
+</ul>
+<hr>
+<h3>اهداف کلیدی گوگل از این سرمایه‌گذاری</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>هدف</th>
+<th>جزئیات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🎓 به‌روزرسانی برنامه‌های درسی</td>
+<td>تعریف کورس‌های مدرن مانند AI Ethics، Prompt Engineering، Data-Centric AI، Generative Models</td>
+</tr>
+<tr>
+<td>🧪 تجهیز زیرساخت‌ها</td>
+<td>ایجاد یا ارتقای لابراتوارهای AI در دانشگاه‌ها، با سرورهای قدرتمند، GPU و نرم‌افزارهای آموزشی</td>
+</tr>
+<tr>
+<td>👩‍🏫 تربیت استاد</td>
+<td>آموزش مربیان و استادان با همکاری گوگل و ارائه گواهی رسمی گوگل</td>
+</tr>
+<tr>
+<td>💰 بورسیه و دسترسی برابر</td>
+<td>تأمین بورسیه برای دانشجویان اقشار کم‌درآمد یا مناطق محروم برای ورود به مسیر AI</td>
+</tr>
+<tr>
+<td>🌍 تمرکز جهانی</td>
+<td>هدف گوگل فقط آمریکا نیست. دانشگاه‌های آفریقا، آسیا، خاورمیانه و آمریکای لاتین نیز در این طرح قرار دارند.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>مصادیق عملی این طرح</h3>
+
+<h4>🔸 همکاری با دانشگاه‌های برجسته:</h4>
+
+<ul>
+<li>دانشگاه‌هایی مانند Stanford، MIT، University of Toronto و ETH Zurich در لیست اولیه گوگل هستند.</li>
+
+<li>دانشگاه‌هایی در هند، آفریقا و آمریکای جنوبی برای توسعه بومی نیز تحت پوشش خواهند بود.</li>
+</ul>
+
+<h4>🔸 پروژه‌های کلیدی در طرح:</h4>
+
+<ul>
+<li>برنامه «<strong>Google AI Campus Connect</strong>»: فراهم‌کردن سرفصل‌های رایگان، محیط کدنویسی آنلاین، و ابزارهای عملیاتی برای کلاس‌های AI.</li>
+
+<li>«<strong>TensorFlow for Education</strong>»: نسخه آموزشی بهینه‌شده‌ی پلتفرم TensorFlow برای دانشجویان و اساتید.</li>
+
+<li>«<strong>Gemini Lab Access</strong>»: دسترسی رایگان دانشجویان به مدل‌های Gemini برای تحقیق و توسعه پروژه‌های AI.</li>
+</ul>
+<hr>
+<h3>تحلیل انگیزه‌های پنهان گوگل</h3>
+
+<h4>🎯 الف) شکل دادن به نسل آینده متخصصان AI با اکوسیستم گوگل</h4>
+
+<p>با تربیت دانشجویانی که از ابزارها و پلتفرم‌های گوگل استفاده می‌کنند (مثل TensorFlow, Vertex AI, Colab)، گوگل در حال تربیت نسل متخصصی است که در آینده مشتری یا کارمند خود گوگل خواهند بود.</p>
+
+<h4>🎯 ب) رقابت با مایکروسافت + OpenAI</h4>
+
+<p>مایکروسافت با سرمایه‌گذاری عظیم در Copilot و ادغام GPT در ابزارهای آموزشی و آکادمیک، فشار رقابتی سنگینی بر گوگل وارد کرده است. این حرکت گوگل، نوعی <strong>پاتک استراتژیک</strong> برای حفظ موقعیت.</p>
+
+<h4>🎯 ج) حل بحران جهانی &#8220;اعتماد به AI&#8221;</h4>
+
+<p>با آموزش اخلاق و قوانین استفاده صحیح از AI در دانشگاه‌ها، گوگل در حال <strong>مهندسی فرهنگی برای پذیرش هوش مصنوعی</strong> است. این کار به ایجاد اعتماد جهانی نسبت به AI کمک می‌کند.</p>
+<hr>
+<h3>مقایسه با اقدامات رقبا</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>شرکت</th>
+<th>اقدام مشابه</th>
+<th>مبلغ سرمایه‌گذاری</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>مایکروسافت + OpenAI</td>
+<td>برنامه آموزشی AI در Coursera، Azure for Students</td>
+<td>+$500 میلیون (۲۰۱۹ تا ۲۰۲۴)</td>
+</tr>
+<tr>
+<td>آمازون (AWS)</td>
+<td>برنامه &#8220;AI &amp; ML Scholarship&#8221;</td>
+<td>$200 میلیون</td>
+</tr>
+<tr>
+<td>انویدیا</td>
+<td>برنامه دانشگاهی Deep Learning Institute</td>
+<td>نامشخص، ولی در صدها دانشگاه اجرا می‌شود</td>
+</tr>
+<tr>
+<td>تسلا</td>
+<td>برنامه Dojo + AI Academy داخلی</td>
+<td>تمرکز بر نیروهای داخلی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>📌 گوگل با <strong>۱ میلیارد دلار</strong>، بلندپروازانه‌ترین برنامه آموزشی AI در سطح جهانی را در دست اجرا دارد.</p>
+<hr>
+<h3>پیامدها و آثار احتمالی</h3>
+
+<h4>🔹 بر آموزش:</h4>
+
+<ul>
+<li>کورس‌های سنتی مانند برنامه‌نویسی پایه، جای خود را به دوره‌های داده‌محور و مدل‌محور می‌دهند.</li>
+
+<li>دانشجویان در کشورهای در حال توسعه هم به ابزارهای روز دنیا دسترسی پیدا می‌کنند.</li>
+</ul>
+
+<h4>🔹 بر اشتغال:</h4>
+
+<ul>
+<li>آماده‌سازی میلیون‌ها دانشجوی تازه‌وارد برای مشاغل نوظهور در حوزه AI (مثلاً Prompt Engineer، AI Ethics Specialist، ML DevOps).</li>
+</ul>
+
+<h4>🔹 بر سیاست‌گذاری:</h4>
+
+<ul>
+<li>دولت‌ها نیز ناچار به اصلاح نظام آموزشی خود برای هم‌راستایی با این روند جهانی خواهند شد.</li>
+
+<li>احتمال همکاری میان شرکت‌های بزرگ فناوری و وزارت‌خانه‌های آموزش بیشتر می‌شود.</li>
+</ul>
+<hr>
+<h3>نگاه آینده: دانشگاه‌هایی با هسته هوش مصنوعی</h3>
+
+<p>در آینده نزدیک، دانشگاه‌ها دیگر صرفاً مؤسسه‌های سنتی آموزش نخواهند بود، بلکه به مراکزی برای <strong>توسعه مدل‌های AI بومی، خلق ابزارهای آموزشی هوشمند، و تربیت نخبگان AI-first</strong> تبدیل خواهند شد.</p>
+
+<p>📌 <strong>سناریوهای ممکن در ۳ سال آینده:</strong></p>
+
+<ul>
+<li>راه‌اندازی دوره‌های لیسانس/فوق‌لیسانس اختصاصی در زمینه Prompt Engineering</li>
+
+<li>ایجاد <strong>Google AI Incubators</strong> در دانشکده‌های مهندسی</li>
+
+<li>استفاده از Gemini به‌عنوان دستیار آموزشی شخصی در کلاس‌ها</li>
+</ul>
+<hr>
+<h3>جمع‌بندی نهایی</h3>
+
+<p>سرمایه‌گذاری ۱ میلیارد دلاری گوگل در آموزش AI در دانشگاه‌ها، فقط یک کمک هزینه تحصیلی نیست؛ بلکه <strong>حرکتی ژئوپلتیکی در جهت مهندسی آینده صنعت فناوری، نیروی کار و رقابت جهانی در AI</strong> است.</p>
+
+<p>🔹 گوگل با این اقدام:</p>
+
+<ul>
+<li>آموزش جهانی را بازطراحی می‌کند</li>
+
+<li>اکوسیستم خودش را گسترش می‌دهد</li>
+
+<li>نسل متخصصان فردا را با پلتفرم‌های خود پرورش می‌دهد</li>
+</ul>
+
+<h3><strong>چه مواردی در بازطراحی آموزش جهانی می‌تواند با AI متحول شود؟</strong></h3>
+
+<p>هوش مصنوعی به‌طور بنیادین در حال تغییر ساختار، ابزار و فلسفه آموزش جهانی است. مهم‌ترین تحول‌ها عبارتند از:</p>
+
+<h4>🎯 الف) <strong>آموزش شخصی‌سازی‌شده (Personalized Learning)</strong></h4>
+
+<ul>
+<li><strong>قبل</strong>: مدل کلاسیک آموزش برای همه یکسان بود (یک معلم، یک روش، یک برنامه درسی).</li>
+
+<li><strong>بعد از AI</strong>: سیستم‌های هوش مصنوعی مانند ChatGPT، Khanmigo، یا Google&#8217;s LearnLM می‌توانند محتوای آموزشی، تمرین‌ها و ریتم یادگیری را بر اساس نیاز، سبک یادگیری، و سرعت هر فرد تنظیم کنند.</li>
+
+<li><strong>مثال عملی</strong>: دانش‌آموزی با ضعف در ریاضی و قدرت در زبان، مسیر یادگیری اختصاصی خود را از الگوریتم دریافت می‌کند.</li>
+</ul>
+
+<h4>💬 ب) <strong>دستیاران آموزشی و معلمان مجازی</strong></h4>
+
+<ul>
+<li><strong>AI Agents</strong> می‌توانند نقش معلم، مشاور تحصیلی یا تمرین‌دهنده را ایفا کنند.</li>
+
+<li><strong>مثال عملی</strong>: ChatGPT با حالت Study Mode در نقش مدرس خصوصی برای آمادگی آزمون‌ها (مانند کنکور یا IELTS) عمل می‌کند.</li>
+</ul>
+
+<h4>🌍 ج) <strong>دسترسی جهانی و کاهش نابرابری</strong></h4>
+
+<ul>
+<li>AI قادر است با ترجمه بلادرنگ، تشخیص گفتار و خلاصه‌سازی، موانع زبانی و فرهنگی را بشکند.</li>
+
+<li><strong>مثال عملی</strong>: پلتفرم‌هایی مانند YouTube یا Coursera با زیرنویس‌های تولیدشده توسط AI، دوره‌های هاروارد را به زبان فارسی در دسترس نوجوان ایرانی قرار می‌دهند.</li>
+</ul>
+
+<h4>🔍 د) <strong>ارزیابی هوشمند و تحلیل رفتار آموزشی</strong></h4>
+
+<ul>
+<li>آزمون‌سازی، تصحیح خودکار، شناسایی نقاط ضعف و تحلیل احساسات دانش‌آموز از ویدئوها یا صدا.</li>
+
+<li><strong>مثال عملی</strong>: Google Classroom یا Canvas LMS با ابزارهای AI عملکرد دانش‌آموزان را به‌صورت گرافیکی تحلیل می‌کنند.</li>
+</ul>
+
+<h4>🔧 ه) <strong>ساخت محتوای تعاملی و چندرسانه‌ای</strong></h4>
+
+<ul>
+<li>با کمک AI، اساتید می‌توانند ویدیو، متن، آزمون، شبیه‌ساز و پادکست تولید کنند.</li>
+
+<li><strong>مثال عملی</strong>: استاد تاریخ می‌تواند با کمک D-ID یک آواتار سخنگو از ناپلئون بسازد که با دانش‌آموزان گفت‌وگو می‌کند.</li>
+</ul>
+<hr>
+<h3><strong>اکوسیستم آموزش گوگل چه سهمی از صنعت آموزش دنیا دارد؟</strong></h3>
+
+<p>گوگل در حال حاضر یکی از بازیگران کلیدی در تحول آموزش دیجیتال است. مهم‌ترین اجزای اکوسیستم آموزشی گوگل عبارتند از:</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>مؤلفه</th>
+<th>توضیح</th>
+<th>کاربران تخمینی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Google Classroom</strong></td>
+<td>پلتفرم مدیریت کلاس و وظایف در مدارس و دانشگاه‌ها</td>
+<td>بیش از 150 میلیون کاربر</td>
+</tr>
+<tr>
+<td><strong>Chromebook + G Suite for Education</strong></td>
+<td>ابزارهای سخت‌افزاری و نرم‌افزاری برای مدارس</td>
+<td>در بیش از 70 کشور</td>
+</tr>
+<tr>
+<td><strong>YouTube Learning</strong></td>
+<td>بزرگ‌ترین ویدئوپلتفرم آموزشی جهان</td>
+<td>میلیاردها بازدید در ماه</td>
+</tr>
+<tr>
+<td><strong>Google AI tools (LearnLM, Gemini AI)</strong></td>
+<td>ابزارهای مبتنی بر LLM برای معلمان، دانش‌آموزان و دانشگاه‌ها</td>
+<td>در حال گسترش جهانی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h4>سهم بازار:</h4>
+
+<ul>
+<li>گوگل به همراه مایکروسافت و کانوا، حدود <strong>۴۰٪ از ابزارهای دیجیتال مورداستفاده در مدارس آمریکا</strong> را تأمین می‌کند.</li>
+
+<li>در کشورهای در حال توسعه (مثل هند، آفریقا، ایران) حضور گوگل عمدتاً از طریق YouTube و Google Scholar مشهود است.</li>
+</ul>
+<hr>
+<h3><strong>کدام نسل‌ها بیشتر از پلتفرم‌های آموزشی گوگل استفاده می‌کنند؟</strong></h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>نسل</th>
+<th>سن</th>
+<th>استفاده از پلتفرم‌های گوگل</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>نسل Z (1997–2012)</strong></td>
+<td>نوجوانان و جوانان</td>
+<td>استفاده گسترده از Google Classroom، YouTube، Gemini و Search در مدارس و دانشگاه</td>
+</tr>
+<tr>
+<td><strong>نسل Alpha (بعد از ۲۰۱۲)</strong></td>
+<td>دانش‌آموزان دبستانی</td>
+<td>استفاده با Chromebook و اپلیکیشن‌های آموزشی ساده</td>
+</tr>
+<tr>
+<td><strong>نسل Y (1981–1996)</strong></td>
+<td>معلمان، دانشجویان ارشد، مربیان آنلاین</td>
+<td>استفاده در تدریس، تولید محتوا، پژوهش و مدیریت کلاس</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<blockquote>
+<p>✅ <strong>نکته مهم</strong>: رشد استفاده در نسل Alpha (دانش‌آموزان ابتدایی) بسیار سریع است و در برخی کشورها (مثلاً آمریکا یا هند) بیش از ۵۰٪ دانش‌آموزان ابتدایی با Chromebook و Google Docs کار می‌کنند.</p>
+</blockquote>
+<hr>
+<h3>جمع‌بندی:</h3>
+
+<p>سرمایه‌گذاری ۱ میلیارد دلاری گوگل برای آموزش AI در دانشگاه‌ها تنها یک قدم از یک تحول بزرگ‌تر است. این اقدام بخشی از بازطراحی جهانی آموزش با محوریت هوش مصنوعی است که:</p>
+
+<ul>
+<li>محتوا را شخصی‌سازی می‌کند،</li>
+
+<li>آموزش را دموکراتیک می‌سازد،</li>
+
+<li>و ابزارهای قدرتمند یادگیری را در دسترس همه نسل‌ها قرار می‌دهد.</li>
+</ul>
+
+<hr>
+<h3>تحولات هوش مصنوعی در صنعت آموزش</h3>
+
+<p>هوش مصنوعی در حال بازتعریف آموزش از طریق بهبود دسترسی، شخصی‌سازی، کارایی و تعامل است. در زیر، کاربردهای خاص AI در آموزش با جزئیات توضیح داده شده است:</p>
+
+<h4>الف) شخصی‌سازی یادگیری</h4>
+
+<ul>
+<li><strong>یادگیری تطبیقی (Adaptive Learning)</strong>: AI می‌تواند مسیرهای یادگیری شخصی‌سازی‌شده برای هر دانش‌آموز ایجاد کند. پلتفرم‌هایی مانند <em>DreamBox</em> یا <em>Smart Sparrow</em> از AI برای تجزیه‌وتحلیل عملکرد دانش‌آموزان استفاده می‌کنند و محتوای آموزشی را بر اساس نقاط قوت و ضعف آن‌ها تنظیم می‌کنند. برای مثال، اگر دانش‌آموزی در ریاضیات مشکل داشته باشد، AI تمرین‌های مناسب‌تر و توضیحات ساده‌تری ارائه می‌دهد.</li>
+
+<li><strong>توصیه‌های محتوا</strong>: مشابه الگوریتم‌های توصیه در نتفلیکس، AI می‌تواند منابع آموزشی (مانند ویدئوها، مقالات یا آزمون‌ها) را بر اساس علایق و نیازهای دانش‌آموز پیشنهاد دهد.</li>
+</ul>
+
+<h4>ب) دستیارهای آموزشی هوشمند</h4>
+
+<ul>
+<li><strong>دستیارهای مجازی</strong>: چت‌بات‌های مبتنی بر AI مانند <em>Duolingo</em> یا <em>Socratic</em> (متعلق به گوگل) به دانش‌آموزان کمک می‌کنند تا سؤالات خود را در هر زمان مطرح کنند و پاسخ‌های فوری دریافت کنند. این ابزارها می‌توانند مفاهیم پیچیده را توضیح دهند یا تکالیف را بررسی کنند.</li>
+
+<li><strong>دستیارهای معلمان</strong>: AI می‌تواند وظایف تکراری مانند تصحیح امتحانات، برنامه‌ریزی دروس یا مدیریت کلاس را خودکار کند. برای مثال، ابزارهایی مانند <em>GradeScope</em> از AI برای تصحیح سریع آزمون‌ها استفاده می‌کنند.</li>
+</ul>
+
+<h4>ج) شبیه‌سازی و واقعیت گسترده (XR)</h4>
+
+<ul>
+<li><strong>آموزش غوطه‌ور</strong>: AI با ترکیب واقعیت مجازی (VR) و واقعیت افزوده (AR) می‌تواند شبیه‌سازی‌های تعاملی ایجاد کند. برای مثال، دانش‌آموزان پزشکی می‌توانند جراحی‌های مجازی را با هدست‌های XR تمرین کنند، در حالی که AI بازخورد بلادرنگ ارائه می‌دهد.</li>
+
+<li><strong>جهان‌های مجازی پویا</strong>: AI می‌تواند محیط‌های آموزشی پویا ایجاد کند که بر اساس رفتار دانش‌آموز تغییر می‌کنند، مانند شبیه‌سازی‌های تاریخی که دانش‌آموزان را به گذشته می‌برند (مثلاً کاوش در روم باستان).</li>
+</ul>
+
+<h4>د) تحلیل داده‌ها و پیش‌بینی</h4>
+
+<ul>
+<li><strong>شناسایی نیازهای دانش‌آموزان</strong>: AI می‌تواند داده‌های عملکرد دانش‌آموزان را تحلیل کند تا خطر ترک تحصیل یا مشکلات یادگیری را پیش‌بینی کند. برای مثال، پلتفرم <em>Civitas Learning</em> از AI برای شناسایی دانش‌آموزانی که نیاز به حمایت دارند استفاده می‌کند.</li>
+
+<li><strong>بهبود برنامه‌های آموزشی</strong>: AI می‌تواند به مؤسسات آموزشی کمک کند تا برنامه‌های درسی را بر اساس داده‌های عملکرد دانش‌آموزان بهینه کنند.</li>
+</ul>
+
+<h4>ه) آموزش فراگیر و دسترسی‌پذیری</h4>
+
+<ul>
+<li><strong>آموزش برای نیازهای ویژه</strong>: AI ابزارهایی مانند تبدیل متن به گفتار یا گفتار به متن (مانند <em>Microsoft Translator</em>) ارائه می‌دهد که به دانش‌آموزان با معلولیت‌های شنوایی یا بینایی کمک می‌کند.</li>
+
+<li><strong>دسترسی جهانی</strong>: پلتفرم‌های مبتنی بر AI مانند <em>Coursera</em> یا <em>Khan Academy</em> محتوای آموزشی را به زبان‌های مختلف و در مناطق محروم ارائه می‌دهند.</li>
+</ul>
+
+<h4>و) گیمیفیکیشن (Gamification)</h4>
+
+<ul>
+<li>AI می‌تواند تجربه‌های آموزشی را با افزودن عناصر بازی‌گونه جذاب‌تر کند. برای مثال، اپلیکیشن‌هایی مانند <em>Kahoot</em> از AI برای ایجاد آزمون‌های تعاملی استفاده می‌کنند که یادگیری را سرگرم‌کننده می‌کنند.</li>
+</ul>
+
+<h4>ز) آموزش مهارت‌های آینده</h4>
+
+<ul>
+<li><strong>آموزش مهارت‌های دیجیتال</strong>: AI می‌تواند دوره‌های آموزشی برای مهارت‌های مرتبط با فناوری (مانند برنامه‌نویسی یا تحلیل داده) را به‌صورت خودکار به‌روزرسانی کند تا با نیازهای بازار کار همگام باشد.</li>
+
+<li><strong>آموزش مادام‌العمر</strong>: AI به بزرگسالان کمک می‌کند تا با پلتفرم‌های یادگیری مداوم (مانند <em>Udemy</em> یا <em>LinkedIn Learning</em>) مهارت‌های جدید را برای پیشرفت شغلی بیاموزند.</li>
+</ul>
+<hr>
+<h3>چشم‌انداز صنعت آموزش در ۵ سال آینده (تا سال ۲۰۳۰)</h3>
+
+<p>با توجه به پیشرفت‌های سریع در هوش مصنوعی، انتظار می‌رود صنعت آموزش در ۵ سال آینده به‌طور قابل‌توجهی متحول شود. در زیر، پیش‌بینی‌هایی درباره وضعیت این صنعت ارائه شده است:</p>
+
+<h4>الف) کلاس‌های درس هوشمند و ترکیبی</h4>
+
+<ul>
+<li><strong>کلاس‌های درس مبتنی بر AI</strong>: تا سال ۲۰۳۰، کلاس‌های درس به محیط‌های هوشمند تبدیل می‌شوند که از AI برای مدیریت محتوای آموزشی، تعامل با دانش‌آموزان و ارائه بازخورد استفاده می‌کنند. برای مثال، تخته‌های هوشمند مجهز به AI می‌توانند به‌صورت بلادرنگ مفاهیم را توضیح دهند یا به سؤالات پاسخ دهند.</li>
+
+<li><strong>یادگیری ترکیبی (Hybrid Learning)</strong>: ترکیبی از آموزش حضوری و آنلاین با کمک AI رایج‌تر خواهد شد. پلتفرم‌هایی مانند <em>Google Classroom</em> یا <em>Microsoft Teams</em> با ادغام AI، تجربه‌های یادگیری یکپارچه‌تری ارائه خواهند داد.</li>
+</ul>
+
+<h4>ب) شخصی‌سازی در مقیاس بزرگ</h4>
+
+<ul>
+<li><strong>یادگیری کاملاً شخصی‌سازی‌شده</strong>: AI به هر دانش‌آموز برنامه درسی منحصربه‌فردی ارائه خواهد داد که با سرعت یادگیری، سبک یادگیری و اهداف او همخوانی دارد. این امر می‌تواند شکاف‌های آموزشی (مانند تفاوت‌های عملکرد بین دانش‌آموزان) را کاهش دهد.</li>
+
+<li><strong>آموزش مبتنی بر داده</strong>: مؤسسات آموزشی از تحلیل‌های پیشرفته AI برای طراحی برنامه‌های درسی پویا استفاده خواهند کرد که با نیازهای بازار کار و پیشرفت‌های فناوری هماهنگ است.</li>
+</ul>
+
+<h4>ج) گسترش واقعیت گسترده (XR) در آموزش</h4>
+
+<ul>
+<li><strong>کلاس‌های مجازی فراگیر</strong>: با پیشرفت‌های AI و XR (همان‌طور که در مقاله XR Today ذکر شد)، دانش‌آموزان می‌توانند در محیط‌های مجازی مانند متاورس یاد بگیرند. برای مثال، یک کلاس تاریخ می‌تواند دانش‌آموزان را به یک شبیه‌سازی سه‌بعدی از مصر باستان ببرد.</li>
+
+<li><strong>آموزش حرفه‌ای پیشرفته</strong>: شبیه‌سازی‌های XR مبتنی بر AI برای آموزش مهارت‌های عملی (مانند جراحی، خلبانی یا مهندسی) به‌صورت گسترده‌تر استفاده خواهند شد.</li>
+</ul>
+
+<h4>د) اتوماسیون وظایف آموزشی</h4>
+
+<ul>
+<li><strong>خودکارسازی مدیریت آموزشی</strong>: AI وظایف اداری مانند زمان‌بندی کلاس‌ها، تصحیح امتحانات و مدیریت سوابق دانش‌آموزان را کاملاً خودکار خواهد کرد، که به معلمان امکان می‌دهد روی آموزش تمرکز کنند.</li>
+
+<li><strong>ارزیابی هوشمند</strong>: AI می‌تواند امتحانات و تکالیف را با دقت بیشتری ارزیابی کند و حتی بازخوردهای شخصی‌سازی‌شده ارائه دهد.</li>
+</ul>
+
+<h4>ه) دسترسی جهانی به آموزش</h4>
+
+<ul>
+<li><strong>آموزش در مناطق محروم</strong>: AI با ارائه محتوای آموزشی به زبان‌های محلی و از طریق دستگاه‌های ارزان‌قیمت (مانند گوشی‌های هوشمند)، دسترسی به آموزش را در مناطق محروم افزایش خواهد داد.</li>
+
+<li><strong>ترجمه بلادرنگ</strong>: ابزارهای ترجمه مبتنی بر AI (مانند <em>Google Translate</em> پیشرفته‌تر) امکان آموزش چندزبانه را فراهم می‌کنند.</li>
+</ul>
+
+<h4>و) متاورس و آموزش اجتماعی</h4>
+
+<ul>
+<li><strong>کلاس‌های متاورس</strong>: تا سال ۲۰۳۰، پلتفرم‌های متاورس (مانند Horizon Worlds متا) به فضاهای آموزشی تبدیل خواهند شد که دانش‌آموزان از سراسر جهان می‌توانند در آن‌ها با هم تعامل کنند.</li>
+
+<li><strong>یادگیری مبتنی بر همکاری</strong>: AI آواتارهای هوشمندی ایجاد خواهد کرد که به‌عنوان همکلاسی‌های مجازی یا مربیان عمل می‌کنند و تعاملات اجتماعی را تقویت می‌کنند.</li>
+</ul>
+
+<h4>ز) چالش‌ها و نگرانی‌ها</h4>
+
+<ul>
+<li><strong>حریم خصوصی داده‌ها</strong>: جمع‌آوری داده‌های دانش‌آموزان توسط سیستم‌های AI نگرانی‌هایی درباره حریم خصوصی ایجاد خواهد کرد. تا سال ۲۰۳۰، قوانین سختگیرانه‌تری برای حفاظت از داده‌ها وضع خواهد شد.</li>
+
+<li><strong>نابرابری دیجیتال</strong>: اگرچه AI دسترسی به آموزش را افزایش می‌دهد، اما شکاف دیجیتال (عدم دسترسی برخی مناطق به فناوری) همچنان چالش خواهد بود.</li>
+
+<li><strong>جایگزینی معلمان؟</strong>: AI جایگزین معلمان نخواهد شد، اما نقش آن‌ها را به مربیان و تسهیل‌گران تغییر خواهد داد که بر تعامل انسانی و خلاقیت تمرکز دارند.</li>
+</ul>
+
+<h4>ح) پیش‌بینی‌های بازار</h4>
+
+<ul>
+<li><strong>رشد بازار EdTech</strong>: بر اساس گزارش‌ها، بازار فناوری آموزشی (EdTech) تا سال ۲۰۳۰ به بیش از ۴۰۰ میلیارد دلار خواهد رسید، که بخش بزرگی از آن به لطف AI و XR است.</li>
+
+<li><strong>ادغام با فناوری‌های دیگر</strong>: AI با فناوری‌هایی مانند 5G، XR و بلاک‌چین (برای اعتبارسنجی مدارک تحصیلی) ادغام خواهد شد تا تجربه‌های آموزشی یکپارچه‌تری ایجاد کند.</li>
+</ul>
+<hr>
+<h3>نمونه‌های واقعی و پروژه‌های برجسته</h3>
+
+<ul>
+<li><strong>Duolingo</strong>: از AI برای آموزش زبان با درس‌های شخصی‌سازی‌شده و بازخورد فوری استفاده می‌کند.</li>
+
+<li><strong>Khan Academy</strong>: از AI برای ارائه ویدئوهای آموزشی و تمرین‌های تطبیقی بهره می‌برد.</li>
+
+<li><strong>Osso VR</strong>: پلتفرمی برای آموزش جراحی با استفاده از VR و AI.</li>
+
+<li><strong>Google Expeditions</strong>: اپلیکیشن AR/VR برای کاوش‌های آموزشی.</li>
+
+<li><strong>Coursera و Udemy</strong>: پلتفرم‌هایی که از AI برای توصیه دوره‌ها و مدیریت یادگیری استفاده می‌کنند.</li>
+</ul>
+<hr>
+<h3>ارتباط با واقعیت گسترده (XR)</h3>
+
+<p>همان‌طور که در مقاله XR Today ذکر شد، متا و سایر شرکت‌ها از AI برای بهبود تجربه‌های XR استفاده می‌کنند، که تأثیر مستقیمی بر آموزش دارد. در ۵ سال آینده:</p>
+
+<ul>
+<li><strong>شبیه‌سازی‌های آموزشی XR</strong>: AI محیط‌های آموزشی پویا ایجاد خواهد کرد که با رفتار دانش‌آموز سازگار می‌شوند.</li>
+
+<li><strong>متاورس آموزشی</strong>: پلتفرم‌های متاورس به کلاس‌های مجازی تبدیل خواهند شد که دانش‌آموزان می‌توانند در آن‌ها با آواتارهای هوشمند تعامل کنند.</li>
+
+<li><strong>دسترسی‌پذیری</strong>: هدست‌های XR ارزان‌تر و سبک‌تر (مانند نسل‌های بعدی Meta Quest) آموزش غوطه‌ور را در دسترس‌تر خواهند کرد.</li>
+</ul>
+<hr>
+<h3>نتیجه‌گیری</h3>
+
+<p>هوش مصنوعی در حال تغییر صنعت آموزش است و در ۵ سال آینده، این صنعت به سمت یادگیری شخصی‌سازی‌شده، غوطه‌ور و جهانی پیش خواهد رفت. AI با ترکیب فناوری‌هایی مانند XR، کلاس‌های درس را هوشمندتر، دسترسی به آموزش را گسترده‌تر و تجربه‌های یادگیری را جذاب‌تر خواهد کرد. با این حال، چالش‌هایی مانند حریم خصوصی و نابرابری دیجیتال باید مدیریت شوند تا همه از این تحولات بهره‌مند شوند.</p>6:["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$29"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L13",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L13",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"آموزش"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-07T14:51:27.000Z","children":"۱۶ مرداد ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۱۳"," ","دقیقه مطالعه"]}],[["$","span","آموزش",{"className":"NewsExperience-module__WTt2zq__catChip","children":"آموزش"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"سرمایه‌گذاری گوگل $۱ میلیارد برای آموزش AI در دانشگاه‌ها"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"گوگل اعلام کرد بودجه‌ای معادل ۱ میلیارد دلار را به برنامه‌های آموزش AI در مدارس و دانشگاه‌ها اختصاص می‌دهد. این شامل برنامه آموزش رایگان برای دانشجویان می‌شود."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$2a"}}],"$L2b","$L2c","$L2d","$L2e","$L2f"]}]]}]
+30:I[91684,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"default"]
+31:I[25422,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"default"]
+32:I[35880,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"default"]
+15:["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۵"}]
+16:["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"فهمیو"}],["$","small",null,{"dir":"ltr","children":"Fahmio"}]]}]
+17:["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]
+18:["$","$L13","zobdino",{"href":"/fa/products/zobdino","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۶"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"زبدینو"}],["$","small",null,{"dir":"ltr","children":"Zobdino"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+19:["$","$L13","idehjo",{"href":"/fa/products/idehjo","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۷"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"ایده‌جو"}],["$","small",null,{"dir":"ltr","children":"IdehJo"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1a:["$","$L13","tasvia",{"href":"/fa/products/tasvia","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۸"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"تسوین"}],["$","small",null,{"dir":"ltr","children":"Tasvin"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1b:["$","$L13","vayran",{"href":"/fa/products/vayran","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۹"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"وایران"}],["$","small",null,{"dir":"ltr","children":"Vairan"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1c:["$","$L13","darmic",{"href":"/fa/products/darmic","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۱۰"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"دارمیک"}],["$","small",null,{"dir":"ltr","children":"Darmic"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1d:["$","$L13","filmtrack",{"href":"/fa/products/filmtrack","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۱۱"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"فیلم‌ترک"}],["$","small",null,{"dir":"ltr","children":"FilmTrack"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1e:["$","$L13","/fa/news",{"href":"/fa/news","children":"اخبار فناوری"}]
+1f:["$","$L13","/fa/notes",{"href":"/fa/notes","children":"یادداشت‌ها"}]
+20:["$","$L13","/fa/thesis",{"href":"/fa/thesis","children":"نگاه من"}]
+21:["$","$L13","/fa/resume",{"href":"/fa/resume","children":"مسیر حرفه‌ای"}]
+22:["$","$L13","/fa/about",{"href":"/fa/about","children":"درباره"}]
+23:["$","$L13","/fa/contact",{"href":"/fa/contact","children":"تماس با ما"}]
+24:["$","div",null,{"className":"FounderShell-module__amgdVa__actions","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__themeAction","children":["$","$L30",null,{"locale":"fa"}]}],["$","$L31",null,{"locale":"fa","className":"FounderShell-module__amgdVa__iconAction","ariaLabel":"تغییر زبان","children":["$","svg",null,{"viewBox":"0 0 24 24","children":[["$","circle",null,{"cx":"12","cy":"12","r":"9"}],["$","path",null,{"d":"M3.6 9h16.8M3.6 15h16.8M12 3c2.2 2.4 3.3 5.4 3.3 9S14.2 18.6 12 21c-2.2-2.4-3.3-5.4-3.3-9S9.8 5.4 12 3Z"}]]}]}],["$","$L13",null,{"href":"/fa/contact","className":"FounderShell-module__amgdVa__iconAction","aria-label":"تماس با ما","children":["$","svg",null,{"viewBox":"0 0 24 24","children":["$","path",null,{"d":"M4 5h16v14H4zM4 7l8 6 8-6"}]}]}],["$","$L32",null,{"locale":"fa","className":"FounderShell-module__amgdVa__iconAction"}]]}]
+25:["$","details",null,{"className":"FounderShell-module__amgdVa__mobile","children":[["$","summary",null,{"aria-label":"منو","children":["$","span",null,{"className":"FounderShell-module__amgdVa__menuIcon","children":[["$","i",null,{}],["$","i",null,{}],["$","i",null,{}]]}]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobilePanel","children":[["$","nav",null,{"children":[["$","$L13",null,{"href":"/fa/products","children":"محصولات"}],[["$","$L13","/fa/news",{"href":"/fa/news","children":"اخبار فناوری"}],["$","$L13","/fa/notes",{"href":"/fa/notes","children":"یادداشت‌ها"}],["$","$L13","/fa/thesis",{"href":"/fa/thesis","children":"نگاه من"}],["$","$L13","/fa/resume",{"href":"/fa/resume","children":"مسیر حرفه‌ای"}],["$","$L13","/fa/about",{"href":"/fa/about","children":"درباره"}],["$","$L13","/fa/contact",{"href":"/fa/contact","children":"تماس با ما"}]],["$","$L32",null,{"locale":"fa","variant":"mobile"}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobileProducts","children":[["$","$L13","restyar",{"href":"/fa/products/restyar","children":[["$","strong",null,{"children":"رستیار"}],["$","small",null,{"dir":"ltr","children":"RestYar"}]]}],["$","$L13","primesys",{"href":"/fa/products/primesys","children":[["$","strong",null,{"children":"پرایم‌سیستم"}],["$","small",null,{"dir":"ltr","children":"PrimeSYS"}]]}],["$","$L13","linkresan",{"href":"/fa/products/linkresan","children":[["$","strong",null,{"children":"لینک‌رسان"}],["$","small",null,{"dir":"ltr","children":"LinkResan"}]]}],["$","$L13","farsio",{"href":"/fa/products/farsio","children":[["$","strong",null,{"children":"فارسیو"}],["$","small",null,{"dir":"ltr","children":"Farsio"}]]}],["$","$L13","fahmio",{"href":"/fa/products/fahmio","children":[["$","strong",null,{"children":"فهمیو"}],["$","small",null,{"dir":"ltr","children":"Fahmio"}]]}],["$","$L13","zobdino",{"href":"/fa/products/zobdino","children":[["$","strong",null,{"children":"زبدینو"}],["$","small",null,{"dir":"ltr","children":"Zobdino"}]]}],["$","$L13","idehjo",{"href":"/fa/products/idehjo","children":[["$","strong",null,{"children":"ایده‌جو"}],["$","small",null,{"dir":"ltr","children":"IdehJo"}]]}],["$","$L13","tasvia",{"href":"/fa/products/tasvia","children":[["$","strong",null,{"children":"تسوین"}],["$","small",null,{"dir":"ltr","children":"Tasvin"}]]}],["$","$L13","vayran",{"href":"/fa/products/vayran","children":[["$","strong",null,{"children":"وایران"}],["$","small",null,{"dir":"ltr","children":"Vairan"}]]}],["$","$L13","darmic",{"href":"/fa/products/darmic","children":[["$","strong",null,{"children":"دارمیک"}],["$","small",null,{"dir":"ltr","children":"Darmic"}]]}],["$","$L13","filmtrack",{"href":"/fa/products/filmtrack","children":[["$","strong",null,{"children":"فیلم‌ترک"}],["$","small",null,{"dir":"ltr","children":"FilmTrack"}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobileTheme","children":["$","$L30",null,{"locale":"fa"}]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobileUtilities","children":["$","$L31",null,{"locale":"fa","ariaLabel":"تغییر زبان","children":"تغییر زبان"}]}]]}]]}]
+33:T2442,{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://amirmotefaker.ir/fa/#person","name":"امیر متفکر","alternateName":"Amir Motefaker","url":"https://amirmotefaker.ir/fa/about","mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/about#profile"},"image":{"@type":"ImageObject","url":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"},"description":"امیر متفکر، کارآفرین و سازنده مجموعه‌ای از محصولات مستقل فناوری در حوزه‌های هوش مصنوعی، فناوری مالی، آموزش، سلامت، گردشگری، رسانه و زیرساخت دیجیتال است.","jobTitle":"کارآفرین و سازنده محصولات فناوری","sameAs":["https://github.com/AmirMotefaker","https://linkedin.com/in/amirmotefaker","https://x.com/AmirMotefaker","https://www.kaggle.com/amirmotefaker","https://www.instagram.com/amirmotefaker.ir","https://t.me/AmirMotefaker","https://wa.me/989127893644","https://ble.ir/amir_motefaker","https://rubika.ir/@AmirMotefaker","https://splus.ir/AmirMotefaker"],"knowsAbout":["کارآفرینی فناوری","هوش مصنوعی","طراحی و توسعه محصول دیجیتال","فناوری مالی","فناوری آموزشی","فناوری سلامت","فناوری گردشگری","رسانه دیجیتال","زیرساخت نرم‌افزار","تجربه کاربری"],"owns":[{"@id":"https://amirmotefaker.ir/fa/products/restyar#product"},{"@id":"https://amirmotefaker.ir/fa/products/primesys#product"},{"@id":"https://amirmotefaker.ir/fa/products/linkresan#product"},{"@id":"https://amirmotefaker.ir/fa/products/farsio#product"},{"@id":"https://amirmotefaker.ir/fa/products/fahmio#product"},{"@id":"https://amirmotefaker.ir/fa/products/zobdino#product"},{"@id":"https://amirmotefaker.ir/fa/products/idehjo#product"},{"@id":"https://amirmotefaker.ir/fa/products/tasvia#product"},{"@id":"https://amirmotefaker.ir/fa/products/vayran#product"},{"@id":"https://amirmotefaker.ir/fa/products/darmic#product"},{"@id":"https://amirmotefaker.ir/fa/products/filmtrack#product"}],"subjectOf":[{"@id":"https://amirmotefaker.ir/fa/products/restyar#product"},{"@id":"https://amirmotefaker.ir/fa/products/primesys#product"},{"@id":"https://amirmotefaker.ir/fa/products/linkresan#product"},{"@id":"https://amirmotefaker.ir/fa/products/farsio#product"},{"@id":"https://amirmotefaker.ir/fa/products/fahmio#product"},{"@id":"https://amirmotefaker.ir/fa/products/zobdino#product"},{"@id":"https://amirmotefaker.ir/fa/products/idehjo#product"},{"@id":"https://amirmotefaker.ir/fa/products/tasvia#product"},{"@id":"https://amirmotefaker.ir/fa/products/vayran#product"},{"@id":"https://amirmotefaker.ir/fa/products/darmic#product"},{"@id":"https://amirmotefaker.ir/fa/products/filmtrack#product"}]},{"@type":"WebSite","@id":"https://amirmotefaker.ir/fa/#website","name":"وب‌سایت رسمی امیر متفکر","alternateName":"Amir Motefaker","url":"https://amirmotefaker.ir/fa","inLanguage":"fa-IR","publisher":{"@id":"https://amirmotefaker.ir/fa/#person"},"about":{"@id":"https://amirmotefaker.ir/fa/#person"},"hasPart":[{"@type":"CollectionPage","name":"پرتفوی محصولات","url":"https://amirmotefaker.ir/fa/products"},{"@type":"ProfilePage","name":"درباره امیر متفکر","url":"https://amirmotefaker.ir/fa/about"},{"@type":"CollectionPage","name":"اخبار فناوری","url":"https://amirmotefaker.ir/fa/news"},{"@type":"CollectionPage","name":"یادداشت‌ها","url":"https://amirmotefaker.ir/fa/notes"}]},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/restyar#product","name":"رستیار","url":"https://amirmotefaker.ir/fa/products/restyar","description":"رستیار نرم‌افزار هوشمند مدیریت کافه و رستوران است که فروش، موجودی، مشتری، شعب و عملیات روزانه را در یک تجربه یکپارچه مدیریت می‌کند.","applicationCategory":"Cloud SaaS","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/primesys#product","name":"پرایم‌سیستم","url":"https://amirmotefaker.ir/fa/products/primesys","description":"پرایم‌سیستم مجموعه‌ای از راهکارهای فناوری برای نرم‌افزار، هوش مصنوعی و بینایی ماشین، سخت‌افزار و زیرساخت‌های شناسایی و عملیات کسب‌وکار است.","applicationCategory":"Technology Company / Solutions","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/linkresan#product","name":"لینک‌رسان","url":"https://amirmotefaker.ir/fa/products/linkresan","description":"لینک‌رسان پلتفرم مدیریت لینک است؛ از کوتاه‌سازی و تحلیل کلیک تا لینک‌در‌بیو، QR، دامنه اختصاصی، تیم و API.","applicationCategory":"Link Management","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/farsio#product","name":"فارسیو","url":"https://amirmotefaker.ir/fa/products/farsio","description":"فارسیو مجموعه ابزارهای هوش مصنوعی فارسی‌محور برای نوشتن، فهم، اصلاح، ترجمه، خلاصه‌سازی و مصرف محتوای فارسی است.","applicationCategory":"Persian AI Platform","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/fahmio#product","name":"فهمیو","url":"https://amirmotefaker.ir/fa/products/fahmio","description":"فهمیو پلتفرم یادگیری تطبیقی با معلم هوشمند است که آموزش، تمرین و مسیر یادگیری را با نیاز هر دانش‌آموز هماهنگ می‌کند.","applicationCategory":"Adaptive Learning System","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/zobdino#product","name":"زبدینو","url":"https://amirmotefaker.ir/fa/products/zobdino","description":"زبدینو پلتفرم هوش کتاب برای تبدیل کتاب و فایل‌های خواندنی به خلاصه فارسی، تجربه شنیداری و مسیر سریع‌تر فهم محتواست.","applicationCategory":"AI Book Intelligence","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/idehjo#product","name":"ایده‌جو","url":"https://amirmotefaker.ir/fa/products/idehjo","description":"ایده‌جو پلتفرم کشف ایده‌های به‌روز استارتاپی دنیاست؛ برای پیدا کردن الگوهای محصول، بازار و فرصت‌های قابل بررسی.","applicationCategory":"Innovation Intelligence","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/tasvia#product","name":"تسوین","url":"https://amirmotefaker.ir/fa/products/tasvia","description":"تسوین پلتفرم دستیار مالی برای شفاف‌ترکردن جریان‌های مالی، تسویه و عملیات مالی کسب‌وکارهاست.","applicationCategory":"Business Settlement Platform","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/vayran#product","name":"وایران","url":"https://amirmotefaker.ir/fa/products/vayran","description":"وایران همراه هوشمند سفر برای کشف مقصد، برنامه‌ریزی سفر و دسترسی بهتر به تجربه‌های واقعی ایران است.","applicationCategory":"AI Tourism Platform","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/darmic#product","name":"دارمیک","url":"https://amirmotefaker.ir/fa/products/darmic","description":"دارمیک هوش سلامت شخصی برای ارائه اطلاعات سلامت ساختاریافته، پاسخ‌های تحلیلی و کمک به درک بهتر موضوعات پزشکی است.","applicationCategory":"Personal Health Intelligence","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/filmtrack#product","name":"فیلم‌ترک","url":"https://amirmotefaker.ir/fa/products/filmtrack","description":"فیلم‌ترک دستیار هوشمند فیلم و سریال برای کشف، دنبال‌کردن و ساخت تجربه شخصی‌تر از تماشای محتواست.","applicationCategory":"Movie & TV Platform","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"}]}26:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$33"}}]
+27:["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]
+34:T69f,M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z28:["$","footer",null,{"className":"FounderShell-module__amgdVa__footer","children":[["$","div",null,{"className":"wrap FounderShell-module__amgdVa__footerTop","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__footerIdentity","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__footerBrandTop","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__footerAvatar","children":["$","$L14",null,{"src":"/assets/profile/amir-motefaker.png","alt":"امیر متفکر","width":52,"height":52}]}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerBrandCopy","children":[["$","strong",null,{"children":"امیر متفکر"}],["$","small",null,{"children":"کارآفرین، علاقه‌مند به فناوری"}]]}]]}],["$","p",null,{"children":"ساخت و توسعه محصولات دیجیتال با تمرکز بر مسئله واقعی، تجربه کاربر و استفاده عملی از فناوری."}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerSocials","aria-label":"همراه من در شبکه‌ها","children":[["$","a","linkedin",{"href":"https://www.linkedin.com/in/amirmotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"لینکدین","aria-label":"لینکدین","children":["$","svg",null,{"role":"img","aria-label":"LinkedIn","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"}]}]}],["$","a","instagram",{"href":"https://www.instagram.com/amirmotefaker.ir","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"اینستاگرام","aria-label":"اینستاگرام","children":["$","svg",null,{"role":"img","aria-label":"Instagram","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"$34"}]}]}],"$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c"]}],"$L3d"]}],"$L3e","$L3f","$L40"]}],"$L41"]}]
+2b:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","education",{"children":["$","bdi",null,{"children":["#","Education"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+2c:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L13","fahmio",{"href":"/fa/products/fahmio","children":["فهمیو"," ↗"]}]]}]]}]
+2d:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L13","legacy-10148",{"href":"/fa/news/google-llc-برنامه-۲۷۰-میلیارد-دلاری-برای-ai-در-جنو","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-26T09:48:36.000Z","children":"۴ آبان ۱۴۰۴"}],["$","h3",null,{"children":"Google LLC برنامه ۲۷۰ میلیارد دلاری برای AI در جنوب‌شرقی آسیا اعلام کرد"}],["$","p",null,{"children":"این اقدام نشان می‌دهد که غول‌های فناوری قصد دارند فراتر از بازارهای توسعه‌یافته حرکت کنند و اقتصادهای نوظهور را به‌عنوان کانون بعدی رشد AI ببینند."}]]}],["$","$L13","legacy-12110",{"href":"/fa/news/گوگل-۲۰٪-مهندسان-نرمافزار-ai-خود-را-از-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-20T08:08:20.000Z","children":"۲۹ آذر ۱۴۰۴"}],["$","h3",null,{"children":"گوگل ۲۰٪ مهندسان نرم‌افزار AI خود را از کارمندان سابق استخدام کرد"}],["$","p",null,{"children":"رقابت برای استعدادهای AI را شدیدتر می‌کند، ممکن است ۲۵٪ شرکت‌های فناوری را به استخدام مجدد وامی‌دارد."}]]}],["$","$L13","legacy-10738",{"href":"/fa/news/رونمایی-گوگل-دیپمایند-از-sima-2-عامل-هوش-م","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-16T08:11:01.000Z","children":"۲۵ آبان ۱۴۰۴"}],["$","h3",null,{"children":"رونمایی گوگل دیپ‌مایند از SIMA 2: عامل هوش مصنوعی برای فکر کردن، برنامه‌ریزی و یادگیری در جهان‌های مجازی"}],["$","p",null,{"children":"SIMA 2 می‌تواند از دستورات زبانی برای برنامه‌ریزی استراتژیک استفاده کند و برای کاربردهای واقعی مانند رباتیک و شبیه‌سازی‌های صنعتی طراحی شده."}]]}]]}]]}]
+2e:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L13",null,{"href":"/fa/news/anthropic-پیش-از-انتشار-رقیب-خود،-gpt-5،-از-مدل-هوش-م","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"Anthropic پیش از انتشار رقیب خود، GPT-5، از مدل هوش مصنوعی قدرتمندتری رونمایی کرد."}]]}],["$","$L13",null,{"href":"/fa/news/ai-صنعت-خلاقیت-را-به-سیستم-ساختنی-تبدیل-ک","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"AI صنعت خلاقیت را به سیستم ساختنی تبدیل کرده است"}]]}]]}]
+2f:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L13",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+35:["$","a","telegram",{"href":"https://t.me/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"تلگرام","aria-label":"تلگرام","children":["$","svg",null,{"role":"img","aria-label":"Telegram","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"}]}]}]
+42:T450,M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z36:["$","a","whatsapp",{"href":"https://wa.me/989127893644","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"واتس‌اپ","aria-label":"واتس‌اپ","children":["$","svg",null,{"role":"img","aria-label":"WhatsApp","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"$42"}]}]}]
+37:["$","a","github",{"href":"https://github.com/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"گیت‌هاب","aria-label":"گیت‌هاب","children":["$","svg",null,{"role":"img","aria-label":"GitHub","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"}]}]}]
+43:T511,M18.825 23.846c-.132.09-.264.09-.396.09-.198 0-.396-.03-.663-.03-.24 0-.462.015-.705.015-.132 0-.24-.075-.396-.255-2.286-3.313-4.981-7.489-6.574-10.244l-.001 7.124c0 .327.007.653.02.982.007.226.029.454.056.687.013.11-.036.177-.134.177l-.031.003s-.867.052-2.013.052c-1.036 0-1.733-.055-1.733-.055l-.03-.003c-.083 0-.137-.068-.129-.17.028-.234.044-.469.057-.705.013-.325.02-.654.02-.98l.001-.622c.001-3.164.003-5.81-.003-9.146 0-.414-.009-.828-.022-1.241a11.14 11.14 0 0 0-.064-.866c-.012-.087.037-.164.127-.164h.031s.959-.056 2.112-.056c1.014 0 1.634.056 1.634.056l.031.003c.083 0 .136.075.129.17a13.717 13.717 0 0 0-.062.817 30.08 30.08 0 0 0-.02 1.163v4.933h.004l6.443-6.524a5.55 5.55 0 0 0 .454-.508.7.7 0 0 1 .561-.279c.216 0 .435.014.651.014.135 0 .334-.023.671-.023.312 0 .615.008.922.008.08 0 .351-.014.528-.014.085 0 .144.052.144.124 0 .068-.029.142-.086.213a17.99 17.99 0 0 1-.768.896c-.44.48-1.031 1.034-1.67 1.681l-4.625 4.661-.011.017 5.654 7.635a.928.928 0 0 1 .164.325.215.215 0 0 1-.072.178zM7.272 3.417l-.887-.866c-.247-.241-.532-.513-.744-.754l-.03-.037c-.194-.227-.16-.39-.059-.529.265-.366.911-.776 1.791-.882a.727.727 0 0 1 .084-.005c.14 0 .27.056.372.167.161.172.47.788.616 1.084a.426.426 0 0 1 .042.177c0 .123-.064.235-.173.293a.597.597 0 0 1-.292.075.447.447 0 0 1-.256-.074z38:["$","a","kaggle",{"href":"https://www.kaggle.com/amirmotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"کگل","aria-label":"کگل","children":["$","svg",null,{"role":"img","aria-label":"Kaggle","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"$43"}]}]}]
+39:["$","a","x",{"href":"https://x.com/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"ایکس","aria-label":"ایکس","children":["$","svg",null,{"role":"img","aria-label":"X","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"}]}]}]
+3a:["$","a","bale",{"href":"https://ble.ir/amir_motefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"بله","aria-label":"بله","children":["$","svg",null,{"role":"img","aria-label":"Bale","viewBox":"0 0 24 24","width":17,"height":17,"className":"$undefined","style":"$undefined","children":[["$","rect",null,{"x":"0","y":"0","width":"24","height":"24","rx":"7","fill":"#5FBE80"}],["$","text",null,{"x":"12","y":"16.6","textAnchor":"middle","fontSize":"12.5","fontWeight":"700","fill":"#ffffff","fontFamily":"inherit","children":"ب"}]]}]}]
+3b:["$","a","rubika",{"href":"https://rubika.ir/@AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"روبیکا","aria-label":"روبیکا","children":["$","svg",null,{"role":"img","aria-label":"Rubika","viewBox":"0 0 24 24","width":17,"height":17,"className":"$undefined","style":"$undefined","children":[["$","rect",null,{"x":"0","y":"0","width":"24","height":"24","rx":"7","fill":"#5B54E8"}],["$","text",null,{"x":"12","y":"16.6","textAnchor":"middle","fontSize":"12.5","fontWeight":"700","fill":"#ffffff","fontFamily":"inherit","children":"ر"}]]}]}]
+3c:["$","a","soroush",{"href":"https://splus.ir/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"سروش پلاس","aria-label":"سروش پلاس","children":["$","svg",null,{"role":"img","aria-label":"Soroush Plus","viewBox":"0 0 24 24","width":17,"height":17,"className":"$undefined","style":"$undefined","children":[["$","rect",null,{"x":"0","y":"0","width":"24","height":"24","rx":"7","fill":"#F0823A"}],["$","text",null,{"x":"12","y":"16.6","textAnchor":"middle","fontSize":"12.5","fontWeight":"700","fill":"#ffffff","fontFamily":"inherit","children":"س"}]]}]}]
+3d:["$","div",null,{"className":"FounderShell-module__amgdVa__footerPortfolioBadge","children":[["$","strong",null,{"children":"۱۱"}],["$","span",null,{"children":"محصول مستقل"}]]}]
+3e:["$","nav",null,{"className":"FounderShell-module__amgdVa__footerNavBlock","aria-label":"دسترسی سریع","children":[["$","h3",null,{"children":"دسترسی سریع"}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerNavLinks","children":[[["$","$L13","/fa/news",{"href":"/fa/news","children":["اخبار فناوری",["$","span",null,{"children":"↗"}]]}],["$","$L13","/fa/notes",{"href":"/fa/notes","children":["یادداشت‌ها",["$","span",null,{"children":"↗"}]]}],["$","$L13","/fa/thesis",{"href":"/fa/thesis","children":["نگاه من",["$","span",null,{"children":"↗"}]]}],["$","$L13","/fa/resume",{"href":"/fa/resume","children":["مسیر حرفه‌ای",["$","span",null,{"children":"↗"}]]}],["$","$L13","/fa/about",{"href":"/fa/about","children":["درباره",["$","span",null,{"children":"↗"}]]}],["$","$L13","/fa/contact",{"href":"/fa/contact","children":["تماس با ما",["$","span",null,{"children":"↗"}]]}]],["$","$L13",null,{"href":"/fa","children":["خانه",["$","span",null,{"children":"↗"}]]}]]}]]}]
+3f:["$","div",null,{"className":"FounderShell-module__amgdVa__footerProductsBlock","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__footerProductsHead","children":[["$","h3",null,{"children":"پرتفوی محصولات"}],["$","$L13",null,{"href":"/fa/products","children":["مشاهده همه محصولات",["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerProductGrid","children":[["$","$L13","restyar",{"href":"/fa/products/restyar","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"رستیار"}],["$","small",null,{"dir":"ltr","children":"RestYar"}]]}],["$","$L13","primesys",{"href":"/fa/products/primesys","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"پرایم‌سیستم"}],["$","small",null,{"dir":"ltr","children":"PrimeSYS"}]]}],["$","$L13","linkresan",{"href":"/fa/products/linkresan","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"لینک‌رسان"}],["$","small",null,{"dir":"ltr","children":"LinkResan"}]]}],["$","$L13","farsio",{"href":"/fa/products/farsio","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"فارسیو"}],["$","small",null,{"dir":"ltr","children":"Farsio"}]]}],["$","$L13","fahmio",{"href":"/fa/products/fahmio","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"فهمیو"}],["$","small",null,{"dir":"ltr","children":"Fahmio"}]]}],["$","$L13","zobdino",{"href":"/fa/products/zobdino","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"زبدینو"}],["$","small",null,{"dir":"ltr","children":"Zobdino"}]]}]]}]]}]
+40:["$","div",null,{"className":"FounderShell-module__amgdVa__footerContact","children":[["$","h3",null,{"children":"ارتباط"}],["$","a",null,{"href":"mailto:info@amirmotefaker.ir","dir":"ltr","children":"info@amirmotefaker.ir"}],["$","a",null,{"href":"tel:+989127893644","dir":"ltr","children":"۰۹۱۲۷۸۹۳۶۴۴"}],["$","span",null,{"children":"قزوین، ایران"}],["$","$L13",null,{"href":"/fa/contact","className":"FounderShell-module__amgdVa__footerContactCta","children":["تماس با ما",["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]]}],["$","$L13",null,{"href":"/fa/status","className":"FounderShell-module__amgdVa__footerStatusLink","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__statusDot","aria-hidden":"true"}],"وضعیت سایت"]}]]}]
+41:["$","div",null,{"className":"wrap FounderShell-module__amgdVa__footerBottom","children":[["$","span",null,{"children":["© ","۱۴۰۵"," ","امیر متفکر، کارآفرین و علاقه‌مند به فناوری",". ","تمام حقوق محفوظ است."]}],["$","nav",null,{"className":"FounderShell-module__amgdVa__footerLegal","aria-label":"صفحات حقوقی","children":[["$","$L13",null,{"href":"/fa/privacy","children":"حریم خصوصی"}],["$","$L13",null,{"href":"/fa/terms","children":"شرایط استفاده"}],["$","$L13",null,{"href":"/fa/cookies","children":"خط‌مشی کوکی‌ها"}],["$","$L13",null,{"href":"/fa/press","children":"برای رسانه‌ها"}],["$","a",null,{"href":"/sitemap.xml","children":"نقشه سایت"}],["$","a",null,{"href":"/feed.xml","children":"خوراک RSS"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__footerDomain","children":"AmirMotefaker.ir"}]]}]
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+e:null
+12:[["$","title","0",{"children":"سرمایه‌گذاری گوگل $۱ میلیارد برای آموزش AI در دانشگاه‌ها | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"گوگل اعلام کرد بودجه‌ای معادل ۱ میلیارد دلار را به برنامه‌های آموزش AI در مدارس و دانشگاه‌ها اختصاص می‌دهد. این شامل برنامه آموزش رایگان برای دانشجویان می‌شود."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DA%AF%D9%88%DA%AF%D9%84-%DB%B1-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D9%85%D9%88/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DA%AF%D9%88%DA%AF%D9%84-%DB%B1-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D9%85%D9%88/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DA%AF%D9%88%DA%AF%D9%84-%DB%B1-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D9%85%D9%88/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DA%AF%D9%88%DA%AF%D9%84-%DB%B1-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D9%85%D9%88/"}],["$","meta","16",{"property":"og:title","content":"سرمایه‌گذاری گوگل $۱ میلیارد برای آموزش AI در دانشگاه‌ها"}],["$","meta","17",{"property":"og:description","content":"گوگل اعلام کرد بودجه‌ای معادل ۱ میلیارد دلار را به برنامه‌های آموزش AI در مدارس و دانشگاه‌ها اختصاص می‌دهد. این شامل برنامه آموزش رایگان برای دانشجویان می‌شود."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DA%AF%D9%88%DA%AF%D9%84-%DB%B1-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D9%85%D9%88/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"سرمایه‌گذاری گوگل $۱ میلیارد برای آموزش AI در دانشگاه‌ها"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-08-07T14:51:27.000Z"}],["$","meta","27",{"property":"article:modified_time","content":"2025-08-07T14:58:19.000Z"}],"$L44","$L45","$L46","$L47","$L48","$L49","$L4a","$L4b","$L4c","$L4d","$L4e"]
+4f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+44:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+45:["$","meta","29",{"name":"twitter:title","content":"سرمایه‌گذاری گوگل $۱ میلیارد برای آموزش AI در دانشگاه‌ها"}]
+46:["$","meta","30",{"name":"twitter:description","content":"گوگل اعلام کرد بودجه‌ای معادل ۱ میلیارد دلار را به برنامه‌های آموزش AI در مدارس و دانشگاه‌ها اختصاص می‌دهد. این شامل برنامه آموزش رایگان برای دانشجویان می‌شود."}]
+47:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+48:["$","meta","32",{"name":"twitter:image:alt","content":"سرمایه‌گذاری گوگل $۱ میلیارد برای آموزش AI در دانشگاه‌ها"}]
+49:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+4a:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+4b:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+4c:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+4d:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+4e:["$","$L4f","38",{}]

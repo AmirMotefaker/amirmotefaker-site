@@ -1,0 +1,162 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7ef,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/تولید-تراشه-هوش-مصنوعی-openai-با-همکاری-broadcom#article","headline":"تولید تراشه هوش مصنوعی OpenAI با همکاری Broadcom","description":"این تراشه قرار است در سال ۲۰۲۶ به تولید انبوه برسد و به‌صورت داخلی برای عملیات OpenAI مورد استفاده قرار گیرد، نه برای فروش تجاری. این حرکت بخشی از استراتژی گسترده‌تر OpenAI برای کاهش وابستگی به تأمین‌کنندگان خارجی مانند Nvidia و پاسخ به نیاز روزافزون به توان محاسباتی برای اجرای مدل‌های هوش مصنوعی است.","inLanguage":"en-US","datePublished":"2025-09-06T08:33:58.000Z","dateModified":"2025-09-06T08:36:51.000Z","articleSection":"هوش مصنوعی","keywords":"AI, Broadcom, ChatGPT, Chip, Nvidia, Stargate, TSMC, هوش مصنوعی","wordCount":1400,"timeRequired":"PT7M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/تولید-تراشه-هوش-مصنوعی-openai-با-همکاری-broadcom"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/تولید-تراشه-هوش-مصنوعی-openai-با-همکاری-broadcom#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/تولید-تراشه-هوش-مصنوعی-openai-با-همکاری-broadcom"}]}]}4:T3a9c,<p>طبق گزارش منتشرشده توسط فایننشال تایمز در تاریخ ۴ سپتامبر ۲۰۲۵، <a href="https://www.theverge.com/news/772433/openai-custom-chip-production-broadcom" target="_blank">OpenAI</a>، شرکت پیشرو در حوزه هوش مصنوعی و توسعه‌دهنده ChatGPT، در حال برنامه‌ریزی برای تولید اولین <a href="https://www.reuters.com/business/openai-launch-its-first-ai-chip-2026-with-broadcom-ft-reports-2025-09-05/" target="_blank">تراشه اختصاصی هوش مصنوعی</a> خود با همکاری شرکت نیمه‌هادی آمریکایی Broadcom است. این <a href="https://www.bloomberg.com/news/articles/2025-09-05/openai-to-design-its-own-ai-chip-with-broadcom-for-2026-ft-says" target="_blank">تراشه</a> قرار است در سال ۲۰۲۶ به تولید انبوه برسد و به‌صورت داخلی برای عملیات OpenAI مورد استفاده قرار گیرد، نه برای فروش تجاری. این حرکت بخشی از استراتژی گسترده‌تر OpenAI برای <a href="https://www.engadget.com/ai/openai-is-reportedly-producing-its-own-ai-chips-starting-next-year-113924707.html" target="_blank">کاهش وابستگی به تأمین‌کنندگان خارجی</a> مانند Nvidia و پاسخ به نیاز روزافزون به توان محاسباتی برای اجرای مدل‌های هوش مصنوعی است. این تحلیل به بررسی جزئیات این خبر، زمینه‌های آن، تأثیرات بالقوه بر صنعت، نقاط قوت و چالش‌ها، و همچنین نقش این حرکت در اکوسیستم فناوری می‌پردازد.</p>
+
+<h3>همکاری با Broadcom و TSMC</h3>
+
+<ul>
+<li><strong>طراحی و تولید تراشه</strong>: OpenAI با همکاری Broadcom، یک شرکت برجسته در طراحی نیمه‌هادی‌ها، در حال توسعه تراشه‌ای اختصاصی برای هوش مصنوعی است که به‌طور خاص برای عملیات استنتاج (inference) بهینه‌سازی شده است. این تراشه‌ها با استفاده از فناوری ۳ نانومتری شرکت تایوانی TSMC تولید خواهند شد، که یکی از پیشرفته‌ترین فناوری‌های تولید نیمه‌هادی در جهان است.</li>
+
+<li><strong>زمان‌بندی تولید</strong>: طبق گزارش‌ها، تولید انبوه این تراشه از سال ۲۰۲۶ آغاز خواهد شد، و انتظار می‌رود که در اواخر ۲۰۲۶ یا اوایل ۲۰۲۷ برای استفاده داخلی در زیرساخت‌های OpenAI مستقر شود.</li>
+
+<li><strong>سفارش بزرگ</strong>: Broadcom اعلام کرده است که با یک مشتری جدید (که طبق گزارش فایننشال تایمز، OpenAI است) قراردادی به ارزش بیش از ۱۰ میلیارد دلار برای تولید این تراشه‌ها امضا کرده است. این سفارش نشان‌دهنده مقیاس بزرگ پروژه و تعهد مالی قابل‌توجه OpenAI است.</li>
+</ul>
+
+<h3>هدف استراتژیک</h3>
+
+<ul>
+<li><strong>کاهش وابستگی به Nvidia</strong>: OpenAI در حال حاضر به شدت به پردازنده‌های گرافیکی (GPU) Nvidia وابسته است، که تنگناهای عرضه و هزینه‌های بالا را به همراه دارد. این تراشه جدید به OpenAI امکان می‌دهد تا وابستگی خود به Nvidia را کاهش دهد و هزینه‌های زیرساختی را بهینه کند.</li>
+
+<li><strong>تمرکز بر استنتاج</strong>: برخلاف تراشه‌های Nvidia که در آموزش مدل‌های هوش مصنوعی (training) بسیار قوی هستند، تراشه جدید OpenAI روی عملیات استنتاج متمرکز است، که فرآیند اجرای مدل‌های آموزش‌دیده برای تولید خروجی است. این تمرکز با نیازهای عملیاتی OpenAI برای اجرای مدل‌های پیشرفته مانند GPT-5 هم‌راستاست.</li>
+
+<li><strong>استفاده داخلی</strong>: OpenAI قصد ندارد این تراشه‌ها را به‌صورت تجاری عرضه کند، بلکه از آن‌ها برای زیرساخت‌های داخلی خود، به‌ویژه در پروژه‌هایی مانند Project Stargate (یک ابتکار ۵۰۰ میلیارد دلاری برای ساخت مراکز داده نسل بعدی)، استفاده خواهد کرد.</li>
+</ul>
+
+<h3>زمینه‌های صنعت</h3>
+
+<p>این حرکت OpenAI در راستای استراتژی‌های مشابه سایر غول‌های فناوری مانند Google، Amazon و Meta است که همگی تراشه‌های اختصاصی خود را برای اجرای حجم‌های کاری هوش مصنوعی طراحی کرده‌اند. این شرکت‌ها به دنبال کاهش وابستگی به Nvidia، که در حال حاضر تسلط قابل‌توجهی بر بازار تراشه‌های هوش مصنوعی دارد، و بهینه‌سازی عملکرد و هزینه‌ها هستند. برای مثال:</p>
+
+<ul>
+<li><strong>Google</strong>: تراشه‌های TPU (Tensor Processing Unit) را برای آموزش و استنتاج مدل‌های هوش مصنوعی توسعه داده است.</li>
+
+<li><strong>Amazon</strong>: تراشه‌های Trainium و Inferentia را برای زیرساخت‌های ابری AWS طراحی کرده است.</li>
+
+<li><strong>Meta</strong>: از تراشه‌های سفارشی برای اجرای مدل‌های هوش مصنوعی در پلتفرم‌های خود استفاده می‌کند.</li>
+</ul>
+
+<p>این روند نشان‌دهنده تغییر به سمت راه‌حل‌های سفارشی در صنعت هوش مصنوعی است، که ناشی از افزایش تقاضا برای توان محاسباتی و نیاز به کاهش هزینه‌ها و مخاطرات زنجیره تأمین است.</p>
+
+<h3>تحلیل نقاط قوت</h3>
+
+<h3>۱. بهینه‌سازی هزینه و عملکرد</h3>
+
+<p>توسعه تراشه‌های سفارشی به OpenAI امکان می‌دهد تا عملکرد زیرساخت‌های خود را برای نیازهای خاص خود بهینه کند، که می‌تواند هزینه‌های عملیاتی را به‌طور قابل‌توجهی کاهش دهد. این امر به‌ویژه با توجه به گزارش‌هایی مبنی بر ضرر ۵ میلیارد دلاری OpenAI در سال جاری به دلیل هزینه‌های بالای زیرساختی اهمیت دارد.</p>
+
+<h3>۲. کاهش وابستگی به Nvidia</h3>
+
+<p>Nvidia در حال حاضر بازار تراشه‌های هوش مصنوعی را تحت سلطه دارد، اما محدودیت‌های عرضه و هزینه‌های بالای GPUهای آن چالش‌هایی را برای شرکت‌هایی مانند OpenAI ایجاد کرده است. این همکاری با Broadcom و TSMC به OpenAI امکان می‌دهد تا زنجیره تأمین خود را متنوع کند و از تنگناهای عرضه بکاهد.</p>
+
+<h3>۳. تقویت موقعیت رقابتی Broadcom</h3>
+
+<p>این قرارداد برای Broadcom یک موفقیت بزرگ است، زیرا این شرکت را به‌عنوان یک بازیگر کلیدی در بازار تراشه‌های هوش مصنوعی معرفی می‌کند. سهام Broadcom پس از اعلام این خبر تا ۱۵ درصد افزایش یافت، که نشان‌دهنده اعتماد بازار به توانایی این شرکت برای رقابت با Nvidia است.</p>
+
+<h3>۴. هم‌راستایی با روندهای صنعت</h3>
+
+<p>OpenAI با پیوستن به Google، Amazon و Meta در توسعه تراشه‌های سفارشی، خود را در خط مقدم نوآوری‌های هوش مصنوعی قرار می‌دهد. این حرکت می‌تواند به OpenAI کمک کند تا در رقابت با سایر بازیگران بزرگ هوش مصنوعی، مانند Anthropic و xAI، مزیت رقابتی کسب کند.</p>
+
+<h3>چالش‌ها و نگرانی‌ها</h3>
+
+<h3>۱. پیچیدگی و ریسک‌های طراحی تراشه</h3>
+
+<p>طراحی تراشه‌های سفارشی فرآیندی پیچیده و پرهزینه است که با ریسک‌هایی مانند تأخیر در تولید یا عملکرد کمتر از حد انتظار همراه است. تجربه سایر شرکت‌ها نشان می‌دهد که حتی غول‌های فناوری نیز گاهی در این زمینه با مشکلاتی مواجه شده‌اند.</p>
+
+<h3>۲. وابستگی به TSMC</h3>
+
+<p>اگرچه همکاری با TSMC به OpenAI امکان دسترسی به فناوری پیشرفته ۳ نانومتری را می‌دهد، اما این شرکت در تایوان مستقر است و تحت تأثیر تنش‌های ژئوپلیتیکی، به‌ویژه بین چین و ایالات متحده، قرار دارد. این موضوع می‌تواند ریسک‌هایی را برای زنجیره تأمین ایجاد کند.</p>
+
+<h3>۳. مقیاس‌پذیری و هزینه‌ها</h3>
+
+<p>تعهد OpenAI به سرمایه‌گذاری‌های عظیم، مانند پروژه ۵۰۰ میلیارد دلاری Stargate، نشان‌دهنده چالش‌های مالی قابل‌توجهی است. اگرچه تراشه‌های سفارشی می‌توانند در بلندمدت هزینه‌ها را کاهش دهند، اما هزینه‌های اولیه طراحی و تولید ممکن است فشار مالی بیشتری بر OpenAI وارد کند.</p>
+
+<h3>۴. رقابت شدید</h3>
+
+<p>بازار تراشه‌های هوش مصنوعی به شدت رقابتی است، و Nvidia همچنان بازیگر غالب این حوزه است. علاوه بر این، شرکت‌هایی مانند AMD نیز در حال گسترش حضور خود در این بازار هستند. OpenAI باید اطمینان حاصل کند که تراشه‌های جدیدش از نظر عملکرد و کارایی می‌توانند با رقبا رقابت کنند.</p>
+
+<h3>تأثیرات بالقوه</h3>
+
+<h3>بر OpenAI</h3>
+
+<ul>
+<li><strong>استقلال بیشتر</strong>: این تراشه‌ها به OpenAI امکان می‌دهند تا کنترل بیشتری بر زیرساخت‌های خود داشته باشد و وابستگی به تأمین‌کنندگان خارجی را کاهش دهد.</li>
+
+<li><strong>نوآوری در مدل‌های هوش مصنوعی</strong>: تراشه‌های بهینه‌شده برای استنتاج می‌توانند عملکرد مدل‌های پیشرفته مانند GPT-5 را بهبود بخشند و تجربه کاربری بهتری ارائه دهند.</li>
+</ul>
+
+<h3>بر Broadcom</h3>
+
+<ul>
+<li><strong>رشد درآمد</strong>: قرارداد ۱۰ میلیارد دلاری با OpenAI و افزایش ۶۳ درصدی درآمد هوش مصنوعی Broadcom در سه‌ماهه سوم ۲۰۲۵ نشان‌دهنده پتانسیل رشد قابل‌توجه این شرکت در بازار هوش مصنوعی است.</li>
+
+<li><strong>موقعیت استراتژیک</strong>: همکاری با OpenAI، Broadcom را به‌عنوان یک شریک کلیدی برای شرکت‌های هوش مصنوعی معرفی می‌کند و می‌تواند منجر به قراردادهای مشابه با سایر بازیگران شود.</li>
+</ul>
+
+<h3>بر صنعت هوش مصنوعی</h3>
+
+<ul>
+<li><strong>تنوع در زنجیره تأمین</strong>: این حرکت به کاهش سلطه Nvidia در بازار تراشه‌های هوش مصنوعی کمک می‌کند و اکوسیستم متنوع‌تری را ترویج می‌دهد.</li>
+
+<li><strong>رقابت و نوآوری</strong>: فشار بر Nvidia برای نوآوری بیشتر می‌تواند منجر به پیشرفت‌های سریع‌تر در فناوری تراشه‌های هوش مصنوعی شود.</li>
+</ul>
+
+<h3>بر اقتصاد کلان</h3>
+
+<ul>
+<li><strong>ایجاد شغل</strong>: سرمایه‌گذاری در زیرساخت‌های هوش مصنوعی، مانند مراکز داده و تولید تراشه، می‌تواند به ایجاد مشاغل جدید در بخش فناوری منجر شود.</li>
+
+<li><strong>رشد بازار نیمه‌هادی‌ها</strong>: افزایش تقاضا برای تراشه‌های سفارشی می‌تواند به رشد شرکت‌هایی مانند Broadcom و TSMC و تقویت اقتصاد جهانی نیمه‌هادی‌ها کمک کند.</li>
+</ul>
+
+<h3>نقش در اکوسیستم فناوری</h3>
+
+<p>این همکاری بخشی از یک روند گسترده‌تر در صنعت فناوری است که در آن شرکت‌های هوش مصنوعی به دنبال کنترل بیشتر بر زنجیره تأمین و زیرساخت‌های خود هستند. OpenAI با استخدام مهندسان سابق Google TPU و ایجاد یک تیم اختصاصی برای طراحی تراشه، نشان داده است که این پروژه را با جدیت دنبال می‌کند. این حرکت همچنین نشان‌دهنده هم‌گرایی بین هوش مصنوعی و صنعت نیمه‌هادی‌ها است، که می‌تواند به نوآوری‌های بیشتری در هر دو حوزه منجر شود.</p>
+
+<h3>نتیجه‌گیری</h3>
+
+<p>توسعه تراشه اختصاصی هوش مصنوعی توسط OpenAI با همکاری Broadcom و TSMC یک گام استراتژیک برای کاهش وابستگی به Nvidia، بهینه‌سازی هزینه‌ها و تقویت زیرساخت‌های داخلی این شرکت است. این حرکت با روندهای صنعت هم‌راستاست و می‌تواند به تنوع بیشتر در بازار تراشه‌های هوش مصنوعی منجر شود. با این حال، چالش‌هایی مانند ریسک‌های طراحی، تنش‌های ژئوپلیتیکی، و هزینه‌های بالای اولیه باید به‌دقت مدیریت شوند. در صورت موفقیت، این پروژه نه‌تنها موقعیت OpenAI را در اکوسیستم هوش مصنوعی تقویت می‌کند، بلکه می‌تواند به‌عنوان یک کاتالیزور برای نوآوری‌های بیشتر در صنعت نیمه‌هادی‌ها عمل کند.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-06T08:33:58.000Z","children":"September 6, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["7"," ","min read"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"تولید تراشه هوش مصنوعی OpenAI با همکاری Broadcom"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این تراشه قرار است در سال ۲۰۲۶ به تولید انبوه برسد و به‌صورت داخلی برای عملیات OpenAI مورد استفاده قرار گیرد، نه برای فروش تجاری. این حرکت بخشی از استراتژی گسترده‌تر OpenAI برای کاهش وابستگی به تأمین‌کنندگان خارجی مانند Nvidia و پاسخ به نیاز روزافزون به توان محاسباتی برای اجرای مدل‌های هوش مصنوعی است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","broadcom",{"children":["$","bdi",null,{"children":["#","Broadcom"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","chip",{"children":["$","bdi",null,{"children":["#","Chip"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","stargate",{"children":["$","bdi",null,{"children":["#","Stargate"]}]}],["$","span","tsmc",{"children":["$","bdi",null,{"children":["#","TSMC"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-7460",{"href":"/en/news/طبق-گزارشها،-شرکت-openai-نرخ-هدررفت-نقدین","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-07T13:00:53.000Z","children":"September 7, 2025"}],["$","h3",null,{"children":"طبق گزارش‌ها، شرکت OpenAI نرخ هدررفت نقدینگی خود را ۸۰ میلیارد دلار اشتباه محاسبه کرده است."}],["$","p",null,{"children":"این افزایش به دلیل سرمایه‌گذاری عظیم در زیرساخت‌های محاسباتی برای تقویت هوش مصنوعی (AI) پشت ChatGPT است. OpenAI، که یکی از بزرگ‌ترین اجاره‌کنندگان سرورهای ابری جهان است، در سال ۲۰۲۵ بیش از ۸ میلیارد دلار هزینه خواهد کرد (۱.۵ میلیارد دلار بیشتر از پیش‌بینی قبلی) و این رقم تا سال ۲۰۲۸ به ۴۵ میلیارد دلار می‌رسد."}]]}],["$","$L3","legacy-7326",{"href":"/en/news/openai-در-مسیر-تولید-چیپ-اختصاصی-برای-۲۰۲۶","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-05T18:49:48.000Z","children":"September 5, 2025"}],["$","h3",null,{"children":"OpenAI در مسیر تولید چیپ اختصاصی برای ۲۰۲۶"}],["$","p",null,{"children":"گزارش تازه‌ای از Financial Times حکایت از آن دارد که OpenAI قصد دارد اولین چیپ AI اختصاصی خود را با همکاری Broadcom در سال ۲۰۲۶ عرضه کند. این چیپ صرفاً برای استفاده داخلی طراحی شده است تا از وابستگی به تراشه‌های NVIDIA کاسته شده و تأمین زیرساخت محاسباتی AI پایدارتر شود."}]]}],["$","$L3","legacy-7114",{"href":"/en/news/تب-طلای-هوش-مصنوعی-فراتر-از-تراشهها-م","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-02T17:22:28.000Z","children":"September 2, 2025"}],["$","h3",null,{"children":"تب طلای هوش مصنوعی فراتر از تراشه‌ها می‌رود"}],["$","p",null,{"children":"&#8220;هجوم طلای هوش مصنوعی&#8221; به افزایش سریع سرمایه‌گذاری، نوآوری و پذیرش فناوری‌های هوش مصنوعی (AI) اشاره دارد که فراتر از نیمه‌رساناها، زیرساخت‌ها، کاربردها و خدمات را در بر می‌گیرد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/deepseek-قصد-دارد-مدل-عاملگرای-جدیدی-را-در-سه","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"DeepSeek قصد دارد مدل عامل‌گرای جدیدی را در سه‌ماهه‌ی چهارم منتشر کند"}]]}],["$","$L3",null,{"href":"/en/news/شرکت-openai-قصد-دارد-سال-آینده-یک-پلتفرم-شغلی","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"شرکت OpenAI قصد دارد سال آینده یک پلتفرم شغلی جدید راه‌اندازی کند."}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"تولید تراشه هوش مصنوعی OpenAI با همکاری Broadcom | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"این تراشه قرار است در سال ۲۰۲۶ به تولید انبوه برسد و به‌صورت داخلی برای عملیات OpenAI مورد استفاده قرار گیرد، نه برای فروش تجاری. این حرکت بخشی از استراتژی گسترده‌تر OpenAI برای کاهش وابستگی به تأمین‌کنندگان خارجی مانند Nvidia و پاسخ به نیاز روزافزون به توان محاسباتی برای اجرای مدل‌های هوش مصنوعی است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-openai-%D8%A8%D8%A7-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-broadcom/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-openai-%D8%A8%D8%A7-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-broadcom/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-openai-%D8%A8%D8%A7-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-broadcom/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-openai-%D8%A8%D8%A7-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-broadcom/"}],["$","meta","16",{"property":"og:title","content":"تولید تراشه هوش مصنوعی OpenAI با همکاری Broadcom"}],["$","meta","17",{"property":"og:description","content":"این تراشه قرار است در سال ۲۰۲۶ به تولید انبوه برسد و به‌صورت داخلی برای عملیات OpenAI مورد استفاده قرار گیرد، نه برای فروش تجاری. این حرکت بخشی از استراتژی گسترده‌تر OpenAI برای کاهش وابستگی به تأمین‌کنندگان خارجی مانند Nvidia و پاسخ به نیاز روزافزون به توان محاسباتی برای اجرای مدل‌های هوش مصنوعی است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-openai-%D8%A8%D8%A7-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-broadcom/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}]
+f:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+15:true
+2f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1c:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1d:["$","meta","24",{"property":"og:image:alt","content":"تولید تراشه هوش مصنوعی OpenAI با همکاری Broadcom"}]
+1e:["$","meta","25",{"property":"og:type","content":"article"}]
+1f:["$","meta","26",{"property":"article:published_time","content":"2025-09-06T08:33:58.000Z"}]
+20:["$","meta","27",{"property":"article:modified_time","content":"2025-09-06T08:36:51.000Z"}]
+21:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","29",{"name":"twitter:title","content":"تولید تراشه هوش مصنوعی OpenAI با همکاری Broadcom"}]
+23:["$","meta","30",{"name":"twitter:description","content":"این تراشه قرار است در سال ۲۰۲۶ به تولید انبوه برسد و به‌صورت داخلی برای عملیات OpenAI مورد استفاده قرار گیرد، نه برای فروش تجاری. این حرکت بخشی از استراتژی گسترده‌تر OpenAI برای کاهش وابستگی به تأمین‌کنندگان خارجی مانند Nvidia و پاسخ به نیاز روزافزون به توان محاسباتی برای اجرای مدل‌های هوش مصنوعی است."}]
+24:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+25:["$","meta","32",{"name":"twitter:image:alt","content":"تولید تراشه هوش مصنوعی OpenAI با همکاری Broadcom"}]
+26:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+27:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+28:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+29:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2a:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2b:["$","$L2f","38",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

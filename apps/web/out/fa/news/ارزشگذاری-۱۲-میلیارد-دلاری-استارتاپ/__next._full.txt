@@ -1,0 +1,774 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+3:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+4:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"LoadingBoundaryProvider"]
+a:I[68027,["/_next/static/chunks/3fntmmi971322.js"],"default",1]
+:HL["/_next/static/chunks/3cl9xq3hg508n.css","style"]
+:HL["/_next/static/chunks/0kh2lu9yhgwuu.css","style"]
+:HL["/_next/static/media/Estedad_VF-s.p.1-r_6sihtuk5o.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+8:X
+0:{"P":null,"c":["","fa","news","%D8%A7%D8%B1%D8%B2%D8%B4%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DB%B1%DB%B2-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE",""],"q":"","i":false,"f":[[["",{"children":[["locale","fa","d",["api","d292034187738bc1bd6f36a8405bc819.txt","feed.xml","fonts","llms.txt","status"]],{"children":["news",{"children":[["slug","%D8%A7%D8%B1%D8%B2%D8%B4%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DB%B1%DB%B2-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE","d",["page","search-index.json"]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4612]},"$undefined","$undefined",4632],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3cl9xq3hg508n.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3fntmmi971322.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"fa","dir":"rtl","suppressHydrationWarning":true,"className":"estedad_e2c8ea79-module__iHMyOq__variable","style":{"--font-fa":"var(--font-estedad)"},"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){if(location.protocol==='http:'&&!/^(localhost|127\\.0\\.0\\.1|\\[::1\\])(:|$)/.test(location.hostname)){location.replace(location.href.replace(/^http:/,'https:'))}})();"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n    (function(){\n      try {\n        var key = \"am-theme\";\n        var stored = localStorage.getItem(key);\n        var theme = stored === \"light\" || stored === \"dark\"\n          ? stored\n          : (window.matchMedia && window.matchMedia(\"(prefers-color-scheme: dark)\").matches ? \"dark\" : \"light\");\n        document.documentElement.dataset.theme = theme;\n      } catch (e) {\n        document.documentElement.dataset.theme = \"dark\";\n      }\n    })();\n  "}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}],{"children":[["$","$L4",null,{"loading":[["$","div","l",{"children":"Loading..."}],[],null],"children":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0kh2lu9yhgwuu.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/37rzlwb27_o0z.js","async":true,"nonce":"$undefined"}]],"$L5"]}]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L6",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],{},null,false,null]},null,false,"$8"]},null,false,"$8"]},null,false,null]},null,false,null],"$L9",false]],"m":"$undefined","G":["$a",["$Lb"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"CfYJzDVHjqHJiKpzmM_Ms"}
+c:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+d:"$Sreact.suspense"
+f:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+11:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+7:["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]
+9:["$","$1","h",{"children":[null,["$","$Lf",null,{"children":"$L10"}],["$","div",null,{"hidden":true,"children":["$","$L11",null,{"children":["$","$d",null,{"name":"Next.Metadata","children":"$L12"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3cl9xq3hg508n.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+13:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+14:I[5500,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"Image"]
+8:C
+5:["$","div",null,{"className":"founder-site FounderShell-module__amgdVa__shell MobileFinal-module__z_6HnG__mobileFinal","lang":"fa","dir":"rtl","children":[["$","header",null,{"className":"FounderShell-module__amgdVa__header","children":["$","nav",null,{"className":"wrap FounderShell-module__amgdVa__nav","children":[["$","$L13",null,{"href":"/fa","className":"FounderShell-module__amgdVa__brand","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__avatar","children":["$","$L14",null,{"src":"/assets/profile/amir-motefaker.png","alt":"امیر متفکر","width":40,"height":40,"priority":true}]}],["$","span",null,{"className":"FounderShell-module__amgdVa__brandCopy","children":[["$","strong",null,{"children":"امیر متفکر"}],["$","small",null,{"children":"کارآفرین، علاقه‌مند به فناوری"}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__links","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__productsMenu FounderMegaMenuFix-module__0fHEiW__menu","children":[["$","$L13",null,{"href":"/fa/products","className":"FounderShell-module__amgdVa__productsTrigger","aria-haspopup":"true","children":["محصولات",["$","span",null,{"className":"FounderShell-module__amgdVa__chevron"}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__megaBridge","aria-hidden":"true"}],["$","div",null,{"className":"FounderShell-module__amgdVa__megaMenu","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__megaHead","children":[["$","div",null,{"children":[["$","strong",null,{"children":"پرتفوی محصولات"}],["$","span",null,{"children":["۱۱"," ","محصول مستقل"]}]]}],["$","$L13",null,{"href":"/fa/products","className":"FounderShell-module__amgdVa__megaAll","children":["مشاهده همه محصولات",["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__megaGrid","children":[["$","$L13","restyar",{"href":"/fa/products/restyar","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۱"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"رستیار"}],["$","small",null,{"dir":"ltr","children":"RestYar"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L13","primesys",{"href":"/fa/products/primesys","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۲"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"پرایم‌سیستم"}],["$","small",null,{"dir":"ltr","children":"PrimeSYS"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L13","linkresan",{"href":"/fa/products/linkresan","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۳"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"لینک‌رسان"}],["$","small",null,{"dir":"ltr","children":"LinkResan"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L13","farsio",{"href":"/fa/products/farsio","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۴"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"فارسیو"}],["$","small",null,{"dir":"ltr","children":"Farsio"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}],["$","$L13","fahmio",{"href":"/fa/products/fahmio","className":"FounderShell-module__amgdVa__megaProduct","children":["$L15","$L16","$L17"]}],"$L18","$L19","$L1a","$L1b","$L1c","$L1d"]}]]}]]}],["$L1e","$L1f","$L20","$L21","$L22","$L23"]]}],"$L24","$L25"]}]}],["$L26","$L27"],"$L28"]}]
+29:T7a8,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/ارزشگذاری-۱۲-میلیارد-دلاری-استارتاپ#article","headline":"ارزش‌گذاری ۱۲ میلیارد دلاری استارتاپ هوش مصنوعی  Thinking Machines Lab میرا موراتی","description":"میرا موراتی، که نقش کلیدی در توسعه ChatGPT و GPT-4 در OpenAI داشت، به‌عنوان مدیرعامل Thinking Machines Lab فعالیت می‌کند. تیم او شامل محققان سابق OpenAI، DeepMind، و گوگل است که تجربه‌ای گسترده در توسعه مدل‌های هوش مصنوعی دارند.","inLanguage":"fa-IR","datePublished":"2025-07-17T09:14:35.000Z","dateModified":"2025-07-19T11:50:31.000Z","articleSection":"هوش مصنوعی","keywords":"AI, AMD, Anthropic, Cisco, DeepMind, Google, Meta, Mira Murati, Mistral, Nvidia, OpenAI, Thinking Machines Lab, هوش مصنوعی","wordCount":2800,"timeRequired":"PT14M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/ارزشگذاری-۱۲-میلیارد-دلاری-استارتاپ"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/ارزشگذاری-۱۲-میلیارد-دلاری-استارتاپ#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/ارزشگذاری-۱۲-میلیارد-دلاری-استارتاپ"}]}]}2a:T87ab,<h3>Mira Murati کیست؟</h3>
+
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Mira_Murati" target="_blank"><strong>Ermira &#8220;Mira&#8221; Murati</strong></a>، متولد ۱۶ دسامبر ۱۹۸۸ در شهر ولورهٔ آلبانی، مدیر ارشد تکنولوژی محسوب می‌شود که تجربه‌های متعددی از جمله فعالیت در Tesla، Leap Motion و OpenAI را در کارنامه‌ دارد.</li>
+
+<li>در OpenAI از ۲۰۱۸ تا سپتامبر ۲۰۲۴ فعالیت داشت؛ ابتدا به عنوان معاون AI کاربردی و سپس CTO شد، و نقش کلیدی در توسعه محصولاتی مانند <strong>ChatGPT، DALL‑E و مدل صوتی Sora</strong> ایفا کرد.</li>
+
+<li>در نوامبر ۲۰۲۳ برای چند روز به‌عنوان سرپرست موقت مدیرعامل OpenAI منصوب شد به هنگام بحران مدیریتی آن شرکت.</li>
+
+<li>او برای موضع محتاطانه‌اش درباره قانون‌گذاری AI و تمایل به مسئولیت اجتماعی در توسعه فناوری شناخته می‌شود؛ به‌عنوان مثال تأکید دارد دولت‌ها نیز باید در تنظیم هوش مصنوعی نقش داشته باشند.</li>
+
+<li>در نهایت با راه‌اندازی Thinking Machines Lab در فوریه ۲۰۲۵، هدفش حرکت به سمت ساخت یک شرکت AI مستقل با ساختاری به‌عنوان public-benefit corporation با کنترل مدیریتی قابل توجه است.</li>
+</ul>
+<hr>
+<h3>بیزینس پلن Thinking Machines Lab چگونه است؟</h3>
+
+<ol>
+<li><strong>هدف بنیادین</strong><br>توسعه هوش مصنوعی چند‌وجهی (multimodal) که بتواند <a href="https://techcrunch.com/2025/07/15/mira-muratis-thinking-machines-lab-is-worth-12b-in-seed-round/" target="_blank"><strong>در تعامل طبیعی انسانی</strong></a> فعالیت کند — از طریق گفتار، تصویر و همکاری مستقیم انسان و ماشین .</li>
+
+<li><strong>ساختار محصول و تحقیق</strong>
+<ul>
+<li>پروژه‌ها شامل توسعه مدل‌هایی خواهد بود که <a href="https://www.reuters.com/technology/mira-muratis-ai-startup-thinking-machines-raises-2-billion-a16z-led-round-2025-07-15/" target="_blank"><strong>قابل تنظیم برای کاربردهای مختلف</strong></a> باشند؛ نه صرفاً مدل‌های تخصصی برای برنامه‌نویسی یا ریاضی.</li>
+
+<li>در کنار محصولات، برنامه باز شدن تحقیقات علمی و انتشار نتایج پیشرفته وجود دارد تا جامعه پژوهشی را درگیر کند .</li>
+</ul>
+</li>
+
+<li><strong>زیرساخت و قابلیت‌پذیری</strong><br>تاکید بر <a href="https://www.wired.com/story/thinking-machines-lab-mira-murati-funding/" target="_blank"><strong>زیرساخت با کیفیت بالا</strong></a> که بهره‌وری پژوهشی را افزایش دهد؛ هدف ساخت سیستمی قابل اعتماد، مؤثر و آسان برای استفاده طولانی‌مدت است .</li>
+
+<li><strong>رونمایی Open Source</strong><br>موراتی وعده یک نسخه یا پلتفرم با جزء open-source قابل توجه برای پژوهشگران و استارتاپ‌ها را داده است — این بخش برای توسعه مدل‌های سفارشی و همکاری پژوهشی تعیین‌کننده است .</li>
+
+<li><strong>مدل مدیریتی و ساختار مالکیتی</strong><br>شرکت یک Public Benefit Corporation است و موراتی دارای <a href="https://www.businessinsider.com/mira-murati-openai-startup-2025-4" target="_blank"><strong>حق رأی مدیریتی برتر و سهام مؤسسان با وزن ۱۰۰ برابر رای عادی</strong></a> است، تا کنترل بلندمدت بر جهت‌گیری و مأموریت شرکت حفظ شود .</li>
+
+<li><strong>منابع مالی گسترده بدون درآمد فعلی</strong><br>با جذب سرمایه اولیه ۲ میلیارد دلار (در seed round) از طریق Andreessen Horowitz و دیگر سرمایه‌گذاران شاخص، شرکت بدون داشتن محصول یا درآمد مشخص وارد فاز رشد شد — معمولاً چنین مدل مالی فقط در مراحل بعدی VC شکل می‌گیرد.</li>
+</ol>
+<hr>
+<h3>محصولات و خدمات Thinking Machines Lab</h3>
+
+<ul>
+<li><strong>هنوز هیچ محصول عمومی منتشر نشده</strong>؛ اما موراتی خبر داده که در «چند ماه آینده» محصول اول شرکت رونمایی خواهد شد که بخشی از آن به صورت متن‌باز عرضه می‌شود و برای پژوهشگران و استارتاپ‌ها قابل استفاده خواهد بود .</li>
+
+<li>تا کنون تنها برنامه‌ها و اعلام ماموریت در دسترس است، بدون نشر نسخه آزمایشی یا نقشه راه دقیق از ویژگی‌ها یا مشتریان احتمالی .</li>
+
+<li>محصولات در دست توسعه احتمالاً شامل:
+<ul>
+<li>مدل‌های AI چند‌وجهی برای تعامل طبیعی</li>
+
+<li>ابزارها و زیرساخت نرم‌افزاری برای توسعه یا سفارشی‌سازی مدل‌ها</li>
+
+<li>پلتفرم Open Source برای مدل‌سازی، پژوهش و استفاده سفارشی</li>
+</ul>
+</li>
+
+<li>خدمات احتمالی برای پژوهشگاه‌ها، استارتاپ‌ها و شرکت‌هایی که به دنبال <strong>مدل‌های قابل تنظیم</strong>، <strong>تحقیق علمی قابل تکرار</strong> و <strong>همکاری امن مبتنی بر AI</strong> هستند خواهد بود.</li>
+</ul>
+
+<h3>جمع‌بندی در یک نگاه</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>سؤال</th>
+<th>پاسخ خلاصه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Mira Murati کیست؟</strong></td>
+<td>مدیر تکنولوژی سابق OpenAI، بنیانگذار Thinking Machines Lab، شناخته‌شده برای توسعه ChatGPT و DALL‑E و تاکید بر AI مسئول</td>
+</tr>
+<tr>
+<td><strong>بیزینس‌پلن چیست؟</strong></td>
+<td>ساخت AI چند‌وجهی قابل تعامل طبیعی، با تمرکز بر قابل تنظیم بودن، پژوهش باز، زیرساخت با بهره‌وری بالا و کنترل مدیریتی متمرکز</td>
+</tr>
+<tr>
+<td><strong>محصولات و خدمات چیست؟</strong></td>
+<td>هنوز محصولی منتشر نشده؛ وعده محصولی متن‌باز برای پژوهشگران و استارتاپ‌ها، ابزارهای سفارشی‌سازی AI و زیرساخت تحقیقاتی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>زمینه و جزئیات خبر</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ویژگی</th>
+<th>توضیح</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>میزان سرمایه‌گذاری</strong></td>
+<td>جمعاً <strong>۲ میلیارد دلار</strong> در دور اولیه تأمین سرمایه (seed round)</td>
+</tr>
+<tr>
+<td><strong>ارزش‌گذاری شرکت</strong></td>
+<td><strong>۱۲ میلیارد دلار</strong> پس از این دور سرمایه‌گذاری</td>
+</tr>
+<tr>
+<td><strong>سرمایه‌گذاران اصلی</strong></td>
+<td>&#8211; Andreessen Horowitz (رهبران اپرا) &#8211; Nvidia، AMD، Jane Street، Accel، ServiceNow، Cisco</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>چرا این خبر مهم است؟</h3>
+
+<ol>
+<li><strong>دور seed بی‌سابقه</strong>
+<ul>
+<li>سرمایه‌گذاری اولیه ۲ میلیارد دلاری یکی از بزرگترین‌ها در حوزه تکنولوژی است — معمولاً چنین مبلغی تنها در مراحل بعدی منتشر می‌شود؛ نه در مرحله اولیه .</li>
+</ul>
+</li>
+
+<li><strong>قدرت شبکه + تجربه موراتی</strong>
+<ul>
+<li>مرا موراتی، که اخیراً به عنوان CTO در OpenAI خدمت کرده بود و حتی نقش موقت CEO را نیز داشت، اکنون با اعتبار حرفه‌ای بالا و توانایی جلب اعتماد سرمایه‌گذاران شناخته می‌شود.</li>
+</ul>
+</li>
+
+<li><strong>رقابت در صف اول هوش مصنوعی</strong>
+<ul>
+<li>ورود Thinking Machines Lab با چنین حمایت قدرتمندی اهمیت رقابت‌ها در عرصه AGI، یعنی هوش عمومی مصنوعی، را نشان می‌دهد؛ خصوصاً در برابر رقیبانی نظیر OpenAI، Anthropic و DeepMind.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h3>اهداف و رویکردهای شرکت</h3>
+
+<ul>
+<li><strong>هوش مصنوعی چند‌وجهی (Multimodal)</strong>: سامانه‌هایی که همزمان گفتار، دید و همکاری انسانی را در بر می‌گیرند؛ به‌جای مدل‌های صرفاً متنی .</li>
+
+<li><strong>روی‌کرد باز و مشارکتی</strong>: موراتی وعده انتشار محصول همراه با کامپوننت‌های متن‌باز داده است؛ هدف جلب حمایت جامعه علمی و استارتاپ‌هاست .</li>
+
+<li><strong>گزارش و شفافیت فنی</strong>: به اشتراک‌گذاری مقالات و نتایج پژوهشی درباره‌ لبه‌های پیشرفته AI در دستور کار قرار دارد .</li>
+</ul>
+<hr>
+<h3>تیم و نیروی انسانی</h3>
+
+<ul>
+<li>تقریباً دو‌سوم تیم موسس از کارمندان سابق OpenAI هستند؛ از جمله <strong>جان شولمن</strong>، <strong>بارت زوف</strong> و <strong>لیک متز</strong> .</li>
+
+<li>با بهره‌گیری از استعدادهای برتر مانند Meta، Google و Mistral، تیمی متکامل از پژوهش‌گران عالی و مهندسان خبره شکل گرفته‌است.</li>
+</ul>
+<hr>
+<h3>جوانب استراتژیک</h3>
+
+<ul>
+<li><strong>جذب سرمایه‌گذاران سخت‌افزاری</strong>: حضور Nvidia و AMD نشان می‌دهد که تجهیزات AI و اکوسیستم محاسباتی قسمت اصلی برنامه‌ها خواهد بود .</li>
+
+<li><strong>فرهنگ «pre-plan venture capital»</strong>: سرمایه‌گذاری کلان روی شرکت‌هایی که هنوز محصول یا درآمد ندارند، بخشی از تحول در فرهنگ VC است؛ این امر نشانگر تمرکز بر تیم، ایده و تیم مؤسس به‌جا محصول فعلی است .</li>
+
+<li><strong>مستقل در ساختار مدیریت</strong>: در ویکی‌پدیا ذکر شده موراتی با سهم و رأی‌دهی ویژه، کنترل مدیریتی خاصی دارد، که تضمین می‌کند راهبردهای بلند‌مدت لب‌به‌رونشری متمرکز باقی بمانند .</li>
+</ul>
+<hr>
+<h3>چالش‌ها و ریسک‌ها</h3>
+
+<ul>
+<li><strong>عده‌ای معتقدند رخدادی حباب‌وار است</strong>؛ زیرا بدون محصول و درآمد، این حجم سرمایه‌گذاری غیرمعمول تلقی می‌شود .</li>
+
+<li><strong>رقابت با غول‌های صنعت</strong>: شرکت‌هایی مانند OpenAI، Google DeepMind و Anthropic با میلیاردها دلار سرمایه و زیرساخت مستحکم، رقیبانی جدی خواهند بود .</li>
+</ul>
+<hr>
+<h3>آینده و تأثیرات</h3>
+
+<ul>
+<li><strong>افزایش ساختار سرمایه AI</strong>: نشانگر حرکت سرمایه‌گذاری‌ها به سمت بنیانگذاران ستاره‌دار و تیم‌های استثنایی است؛ حتی پیش از عرضه محصول .</li>
+
+<li><strong>پرورش اکوسیستم پژوهشی متن‌باز</strong>: تمرکز بر ابزار ویژه برای پژوهشگران و استارتاپ‌ها، می‌تواند در تعامل و توسعه شبکه علمی نوین AI مؤثر باشد .</li>
+</ul>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<p>دور نوآوری‌های برجسته در Thinking Machines Lab برمی‌گردد به:</p>
+
+<ul>
+<li>تیم: سوابق درخشان موراتی و هم‌قطارانش؛</li>
+
+<li>کالا: تمرکز بر هوش چندوجهی و همکاری انسان–ماشین؛</li>
+
+<li>فرهنگ: تکیه‌بر باز بودن و تأثیر فنی؛</li>
+
+<li>ساختار: استقلال بالا و حمایت سرمایه‌ای عظیم.</li>
+</ul>
+
+<p>با وجود ابهامات و نگرانی‌ها، این ابتکار می‌تواند روند جدید سرمایه‌گذاری AI را ترسیم کرده و مسیر دسترسی پژوهشگاه‌ها و نوآوران به فناوری‌های Frontier AI را هموار کند.</p>
+
+<h3><strong>تأثیرات بر بازار هوش مصنوعی</strong></h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>حوزه</th>
+<th>تحلیل تأثیر</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>سرمایه‌گذاری جسورانه (Venture Capital)</strong></td>
+<td>سرمایه‌گذاری ۲ میلیارد دلاری در مرحله seed برای شرکتی که هنوز محصولی عرضه نکرده، نقطه عطفی در فرهنگ سرمایه‌گذاری است. این موضوع، احتمال شکل‌گیری موج جدیدی از <strong>“Team-First, Product-Later”</strong> را در AI افزایش می‌دهد.</td>
+</tr>
+<tr>
+<td><strong>اعتماد به چهره‌های برند</strong></td>
+<td>تأکید بیش از حد سرمایه‌گذاران به شخصیت‌هایی مانند Mira Murati می‌تواند باعث <strong>بازارگرایی چهره‌محور</strong> (Founder-Driven Valuation) شود و مدل‌های سنتی ارزیابی (مانند Traction یا Product-Market Fit) را به چالش بکشد.</td>
+</tr>
+<tr>
+<td><strong>رقابت جذب استعداد</strong></td>
+<td>حضور تیمی متشکل از مهندسان سابق OpenAI، DeepMind و Meta باعث افزایش رقابت شرکت‌ها برای جذب استعدادهای AI شده و احتمالاً منجر به <strong>افزایش دستمزدها، بسته‌های سهامی و مهاجرت نخبگان</strong> خواهد شد.</td>
+</tr>
+<tr>
+<td><strong>شکل‌گیری نسل جدید محصولات AGI</strong></td>
+<td>وعده تمرکز Thinking Machines بر مدل‌های چندوجهی قابل تعامل (Multimodal + Collaborative AI) ممکن است مسیر جدیدی برای طراحی AGI باز کند، خارج از متن‌محوری صرف. این می‌تواند استانداردهای آینده را بازتعریف کند.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3><strong>رقبای اصلی Thinking Machines Lab</strong></h3>
+
+<p>در حال حاضر، بازار AI پیشرفته (frontier AI) در اختیار بازیگران زیر است:</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>شرکت</th>
+<th>تمرکز</th>
+<th>وضعیت فعلی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>OpenAI</strong></td>
+<td>GPT-4، ChatGPT، DALL·E، Sora</td>
+<td>با پشتیبانی Microsoft، تمرکز بر مدل‌های همه‌کاره با اپلیکیشن‌سازی قوی</td>
+</tr>
+<tr>
+<td><strong>Anthropic</strong></td>
+<td>Claude AI</td>
+<td>تمرکز شدید روی AI اخلاقی، مدل‌های متن‌محور + رویکرد constitutional AI</td>
+</tr>
+<tr>
+<td><strong>Google DeepMind</strong></td>
+<td>Gemini</td>
+<td>دسترسی به داده‌های عظیم Google، تمرکز بر مدل‌های multi-modal و بلندمدت AGI</td>
+</tr>
+<tr>
+<td><strong>Mistral AI (فرانسه)</strong></td>
+<td>مدل‌های open-source سبک‌وزن</td>
+<td>توسعه مدل‌های متن‌باز با عملکرد بالا، در حال رقابت با GPT-3.5</td>
+</tr>
+<tr>
+<td><strong>xAI (ایلان ماسک)</strong></td>
+<td>ادغام مستقیم با X (توییتر سابق)</td>
+<td>تمرکز بر ادغام هوش مصنوعی در شبکه‌های اجتماعی، امنیت و ایدئولوژی خاص</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>✅ <strong>وجه تمایز Thinking Machines</strong>:</p>
+
+<ul>
+<li>تمرکز شدید بر <strong>همکاری انسان–ماشین</strong> (نه فقط پاسخ‌گویی)</li>
+
+<li>وعده <strong>زیرساخت پژوهشی قابل توسعه</strong></li>
+
+<li>ساختار <strong>Public-Benefit Corporation</strong> که می‌خواهد &#8220;فناوری مسئول&#8221; بسازد، نه صرفاً سودمحور.</li>
+</ul>
+
+<h3><strong>تحلیل ارزیابی سرمایه‌گذاری (Valuation Analysis)</strong></h3>
+
+<h4>مقایسه ارزش‌گذاری با سایر شرکت‌های مشابه:</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>شرکت</th>
+<th>مرحله جذب سرمایه</th>
+<th>ارزش‌گذاری (valuation)</th>
+<th>فاصله زمانی تا عرضه محصول</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Thinking Machines Lab</strong></td>
+<td>Seed (اولیه)</td>
+<td><strong>$12B</strong></td>
+<td>هنوز بدون محصول نهایی</td>
+</tr>
+<tr>
+<td><strong>Anthropic</strong></td>
+<td>Series C</td>
+<td>$15B</td>
+<td>Claude 3 در بازار</td>
+</tr>
+<tr>
+<td><strong>xAI (ایلان ماسک)</strong></td>
+<td>Pre-Series A</td>
+<td>$24B</td>
+<td>فقط Grok منتشر شده</td>
+</tr>
+<tr>
+<td><strong>Mistral</strong></td>
+<td>Series A</td>
+<td>$6B</td>
+<td>مدل‌های open-source منتشر شده‌اند</td>
+</tr>
+<tr>
+<td><strong>OpenAI</strong></td>
+<td>Pre-profit stage</td>
+<td>$90B (Secondary)</td>
+<td>GPT-4 و محصولات عملیاتی فعال</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>📌 نتیجه:</p>
+
+<ul>
+<li>Thinking Machines با بالاترین ارزش‌گذاری در بین شرکت‌هایی قرار دارد که هنوز محصول عملیاتی ندارند.</li>
+
+<li>دلیل این ارزش بالا:
+<ul>
+<li>تیم مؤسس فوق‌العاده قوی</li>
+
+<li>اعتبار میراثی مرا موراتی از OpenAI</li>
+
+<li>پیش‌بینی جهش در بازار AI طی ۲ سال آینده</li>
+</ul>
+</li>
+</ul>
+
+<h4>ریسک‌های نهفته:</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>نوع ریسک</th>
+<th>شرح</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>فناوری</strong></td>
+<td>بدون محصول عملیاتی، مشخص نیست آیا وعده‌ها اجرایی می‌شوند یا خیر.</td>
+</tr>
+<tr>
+<td><strong>بازار</strong></td>
+<td>ورود سنگین رقبای دارای محصول، فرصت عرضه MVP را محدود می‌کند.</td>
+</tr>
+<tr>
+<td><strong>هزینه‌ها</strong></td>
+<td>هزینه نگهداری تیم‌های پژوهشی سطح بالا، بدون درآمد فعلی، فشار مالی بالایی خواهد داشت.</td>
+</tr>
+<tr>
+<td><strong>سرمایه‌گذاران ریسک‌گریز</strong></td>
+<td>چنانچه در سال آینده یک شکست فنی یا تأخیر رخ دهد، امکان سقوط ارزش‌گذاری (down round) وجود دارد.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>جمع‌بندی تحلیلی</h3>
+
+<p>Thinking Machines Lab مانند یک <strong>“شرکت پنهان در آستانه‌ی انقلابی”</strong> ظاهر شده است:</p>
+
+<ul>
+<li><strong>به بازار تلنگر می‌زند</strong> تا دوباره بر «آینده‌نگری فنی + اخلاق مسئولانه» تمرکز کند.</li>
+
+<li><strong>سرمایه‌گذاران را به سمت “آینده پیش از محصول” هدایت می‌کند.</strong></li>
+
+<li>اما در عین حال، <strong>مواجه با انتظارات بسیار سنگین، رقابت شدید و ریسک‌های اجرایی بالا</strong> است.</li>
+</ul>
+
+<p>اگر این شرکت بتواند در ۶ تا ۹ ماه آینده، یک محصول قانع‌کننده عرضه کند و جامعه علمی را همراه کند، ممکن است به مهم‌ترین رقیب OpenAI تبدیل شود — و حتی مسیر فناوری AGI را تغییر دهد.</p>
+
+<h3>تحلیل کامل SWOT: Thinking Machines Lab</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>نوع</th>
+<th>مورد</th>
+<th>توضیحات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>✅ <strong>نقاط قوت (Strengths)</strong></td>
+<td><strong>تیم مؤسس سطح بالا</strong></td>
+<td>حضور Mira Murati (CTO سابق OpenAI)، و استعدادهایی از OpenAI، DeepMind، Meta و Tesla</td>
+</tr>
+<tr>
+<td> </td>
+<td><strong>پشتیبانی سرمایه‌گذاران برجسته</strong></td>
+<td>جذب ۲ میلیارد دلار سرمایه از a16z، Nvidia، AMD، Jane Street و Accel حتی بدون محصول</td>
+</tr>
+<tr>
+<td> </td>
+<td><strong>تمرکز بر همکاری انسان–ماشین</strong></td>
+<td>برخلاف مدل‌های صرفاً متنی، بر تجربه انسانی طبیعی و تعاملی تمرکز دارد</td>
+</tr>
+<tr>
+<td> </td>
+<td><strong>ساختار Public Benefit Corporation</strong></td>
+<td>جلب اعتماد بلندمدت برای توسعه مسئولانه AGI</td>
+</tr>
+<tr>
+<td> </td>
+<td><strong>برنامه انتشار open-source</strong></td>
+<td>ایجاد اکوسیستم باز و توسعه پایدار توسط جامعه پژوهشی و استارتاپ‌ها</td>
+</tr>
+<tr>
+<td>⚠️ <strong>نقاط ضعف (Weaknesses)</strong></td>
+<td><strong>فاقد محصول یا MVP تا کنون</strong></td>
+<td>عدم عرضه حتی یک نمونه نمایشی، ابهام در کیفیت عملیاتی</td>
+</tr>
+<tr>
+<td> </td>
+<td><strong>هزینه بالای نگهداری تیم</strong></td>
+<td>حقوق بالا، تجهیزات خاص، و زیرساخت محاسباتی بسیار گران</td>
+</tr>
+<tr>
+<td> </td>
+<td><strong>وابستگی به شهرت مؤسس</strong></td>
+<td>اعتماد بیش از حد به برند Mira Murati بدون داده عملیاتی</td>
+</tr>
+<tr>
+<td>🚧 <strong>فرصت‌ها (Opportunities)</strong></td>
+<td><strong>نیاز جهانی به AGI امن و قابل تعامل</strong></td>
+<td>بازار به دنبال هوش مصنوعی انسانی‌تر و مشارکتی‌تر است</td>
+</tr>
+<tr>
+<td> </td>
+<td><strong>پتانسیل تبدیل به مدل استاندارد جدید AI</strong></td>
+<td>تمرکز بر چندوجهی بودن و تعامل ممکن است مسیر AI را تغییر دهد</td>
+</tr>
+<tr>
+<td> </td>
+<td><strong>همکاری با مراکز علمی و استارتاپ‌ها</strong></td>
+<td>ارائه API و ابزار open-source برای ورود جامعه توسعه‌دهنده</td>
+</tr>
+<tr>
+<td> </td>
+<td><strong>افزایش سرمایه‌گذاری جهانی در AI مسئول</strong></td>
+<td>تمرکز سرمایه‌گذاران بر ethics و AI امن در حال افزایش است</td>
+</tr>
+<tr>
+<td>❗ <strong>تهدیدها (Threats)</strong></td>
+<td><strong>رقابت بسیار سنگین با OpenAI و Anthropic</strong></td>
+<td>بازار در حال حاضر توسط غول‌های با محصول عملیاتی اشباع شده</td>
+</tr>
+<tr>
+<td> </td>
+<td><strong>هزینه فرصت بالا در تاخیر عرضه</strong></td>
+<td>اگر محصول تا ۶–۱۲ ماه آینده عرضه نشود، ممکن است سرمایه‌گذاران عقب‌نشینی کنند</td>
+</tr>
+<tr>
+<td> </td>
+<td><strong>فشارهای قانونی در حوزه AGI</strong></td>
+<td>قوانین اتحادیه اروپا، آمریکا و چین درباره رگولاسیون AGI در حال سخت‌تر شدن است</td>
+</tr>
+<tr>
+<td> </td>
+<td><strong>سیاست‌های سرمایه‌گذاری در حال تغییر</strong></td>
+<td>موج جدید کاهش هزینه‌ها در بازار VC می‌تواند موجب قطع تأمین مالی شود</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>مقایسه استراتژی Go-To-Market (ورود به بازار)</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ویژگی / شرکت</th>
+<th><strong>Thinking Machines Lab</strong></th>
+<th><strong>OpenAI</strong></th>
+<th><strong>Anthropic</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🎯 <strong>هدف اولیه</strong></td>
+<td>مدل AGI چندوجهی با همکاری انسانی</td>
+<td>مدل‌های قوی API محور (GPT)</td>
+<td>مدل‌های اخلاق‌محور و قابل کنترل</td>
+</tr>
+<tr>
+<td>🚀 <strong>روش ورود به بازار</strong></td>
+<td>عرضه پلتفرم open-source + ابزار تحقیقاتی</td>
+<td>ارائه API به توسعه‌دهندگان + اشتراک ChatGPT</td>
+<td>عرضه API به شرکت‌ها و ساخت مدل برای enterprise</td>
+</tr>
+<tr>
+<td>🧠 <strong>محصول اول</strong></td>
+<td>هنوز اعلام رسمی نشده؛ گفته شده بخشی open-source است</td>
+<td>GPT-3, سپس GPT-3.5 و GPT-4 + DALL·E و ChatGPT</td>
+<td>Claude 1 → 2 → 3 با تمرکز بر اخلاق و پاسخ‌گویی دقیق</td>
+</tr>
+<tr>
+<td>🧪 <strong>تمرکز بر کاربران هدف</strong></td>
+<td>پژوهشگران، استارتاپ‌های تحقیق‌محور، ابزارسازی متن‌باز</td>
+<td>توسعه‌دهندگان SaaS، محققان، کاربران عمومی</td>
+<td>سازمان‌ها، دانشگاه‌ها، شرکت‌های نگران اخلاق AI</td>
+</tr>
+<tr>
+<td>🏗️ <strong>مدل تجاری اولیه</strong></td>
+<td>احتمالاً رایگان برای استفاده تحقیقاتی و مدل اشتراک برای ابزارهای حرفه‌ای</td>
+<td>API + اشتراک ماهانه + B2B سفارشی</td>
+<td>B2B Enterprise + همکاری‌ سازمانی (مثلاً با Notion و Slack)</td>
+</tr>
+<tr>
+<td>🧰 <strong>زیرساخت اصلی</strong></td>
+<td>هنوز منتشر نشده، احتمالاً مولتی‌مودال + چندکامپوننتی</td>
+<td>Azure cloud + انحصار با Microsoft</td>
+<td>AWS cloud (Amazon سرمایه‌گذار کلیدی است)</td>
+</tr>
+<tr>
+<td>🤝 <strong>استراتژی همکاری</strong></td>
+<td>همکاری‌های open-source با محققان</td>
+<td>همکاری با Microsoft و OpenAI startup fund</td>
+<td>همکاری با Slack، Notion، Quora و Amazon</td>
+</tr>
+<tr>
+<td>🧱 <strong>ساختار سازمانی</strong></td>
+<td>Public Benefit Corporation (با رأی مؤسس قوی)</td>
+<td>Limited Profit Company + زیرمجموعه Microsoft</td>
+<td>For-profit Company + مدل محدود اخلاقی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>نتیجه‌گیری مقایسه</h3>
+
+<ul>
+<li><strong>Thinking Machines Lab</strong> در حال حرکت به سمت مدلی منحصربه‌فرد است: ترکیب <strong>پژوهش‌محور + open-source + اخلاق + تعامل انسانی</strong>.</li>
+
+<li>در حالی که <strong>OpenAI</strong> کاملاً محصول‌محور است و بازار را با پشتیبانی Microsoft قبضه کرده، <strong>Anthropic</strong> بیشتر در حوزه اخلاقی و پاسخ‌گویی تمرکز دارد.</li>
+
+<li>مزیت رقابتی Thinking Machines در <strong>زمان انتشار و سطح کیفیت اولیه محصول</strong> خواهد بود. اگر این شرکت بتواند در ۶ ماه آینده محصولی عملیاتی، قابل همکاری و کاربرپسند معرفی کند، احتمال دارد به سرعت بخشی از بازار enterprise و research را به دست آورد.</li>
+</ul>
+
+<h3>ماتریس رقابتی (Competitive Matrix)</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>معیار رقابتی</th>
+<th><strong>Thinking Machines Lab</strong></th>
+<th><strong>OpenAI</strong></th>
+<th><strong>Anthropic</strong></th>
+<th><strong>Mistral AI</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>✅ <strong>تجربه بنیان‌گذاران</strong></td>
+<td>بسیار بالا (Murati + تیم OpenAI)</td>
+<td>بسیار بالا (Altman, Brockman)</td>
+<td>بالا (کارمندان سابق OpenAI)</td>
+<td>بالا (DeepMind، Meta سابق)</td>
+</tr>
+<tr>
+<td>💰 <strong>میزان سرمایه جذب‌شده</strong></td>
+<td>✅ ۲B (Seed) / ارزش: $12B</td>
+<td>+$13B / ارزش: $90B+</td>
+<td>+$7B / ارزش: $15–20B</td>
+<td>~$0.5B / ارزش: $6B</td>
+</tr>
+<tr>
+<td>🛠️ <strong>محصول در دسترس</strong></td>
+<td>❌ هنوز عرضه نشده</td>
+<td>✅ GPT-4 / ChatGPT</td>
+<td>✅ Claude 3</td>
+<td>✅ Mistral 7B / Mixtral</td>
+</tr>
+<tr>
+<td>🔓 <strong>رویکرد Open-Source</strong></td>
+<td>✔️ در حال توسعه متن‌باز اولیه</td>
+<td>❌ غیرمتن‌باز</td>
+<td>❌ غیرمتن‌باز</td>
+<td>✅ کاملاً متن‌باز</td>
+</tr>
+<tr>
+<td>🌐 <strong>تمرکز چندوجهی (Multimodal)</strong></td>
+<td>✅ بله (تمرکز اصلی)</td>
+<td>✅ بله (Sora، DALL·E)</td>
+<td>❌ متن‌محور</td>
+<td>❌ متن‌محور</td>
+</tr>
+<tr>
+<td>🧠 <strong>تعامل انسان‌–‌ماشین</strong></td>
+<td>✅ همکاری فعال + سفارشی‌سازی</td>
+<td>⚠️ تعامل محدود در ChatGPT</td>
+<td>⚠️ تعامل کنترلی / اخلاقی</td>
+<td>❌ تعامل ساده و متنی</td>
+</tr>
+<tr>
+<td>⚙️ <strong>تمرکز بر زیرساخت و پژوهش</strong></td>
+<td>✅ بله (برای جامعه علمی)</td>
+<td>⚠️ بیشتر روی اپلیکیشن نهایی</td>
+<td>✅ بله، ولی محدودتر</td>
+<td>✅ برای اکوسیستم متن‌باز</td>
+</tr>
+<tr>
+<td>👥 <strong>کاربران هدف اولیه</strong></td>
+<td>پژوهشگران + استارتاپ‌ها</td>
+<td>مصرف‌کنندگان + توسعه‌دهندگان</td>
+<td>سازمان‌ها + شرکت‌های اخلاق‌گرا</td>
+<td>توسعه‌دهندگان متن‌باز</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p><strong>نتیجه</strong>:<br>Thinking Machines با تمرکز منحصربه‌فرد بر مدل‌های چندوجهی، تعامل انسان‌-ماشین، و ساختار متن‌باز پژوهش‌محور، در حال ایجاد تمایز جدی است — ولی عدم عرضه محصول تا کنون همچنان یک ضعف رقابتی محسوب می‌شود.</p>
+
+<h3>تحلیل مدل کسب‌وکار با <strong>Business Model Canvas</strong></h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>بخش</th>
+<th>تحلیل Thinking Machines Lab</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🧑‍💼 <strong>مشتریان هدف (Customer Segments)</strong></td>
+<td>پژوهشگران هوش مصنوعی، استارتاپ‌های AI، دانشگاه‌ها، توسعه‌دهندگان مدل، سازمان‌های دارای نیاز به AI سفارشی</td>
+</tr>
+<tr>
+<td>🎁 <strong>ارزش پیشنهادی (Value Proposition)</strong></td>
+<td>ارائه مدل‌های چندوجهی و قابل تعامل با انسان، ابزارهای متن‌باز پژوهشی، استقلال فنی، توسعه مسئولانه AGI</td>
+</tr>
+<tr>
+<td>🛠️ <strong>کانال‌ها (Channels)</strong></td>
+<td>پلتفرم‌های آنلاین، GitHub (برای ابزارهای متن‌باز)، وب‌سایت رسمی، مشارکت با جامعه علمی</td>
+</tr>
+<tr>
+<td>👥 <strong>روابط با مشتری (Customer Relationships)</strong></td>
+<td>رابطه تحقیقاتی و مشارکتی با پژوهشگران، مستندات و ابزارهای توسعه، جامعه متن‌باز (open community)</td>
+</tr>
+<tr>
+<td>💰 <strong>منابع درآمدی (Revenue Streams)</strong></td>
+<td>مدل Freemium برای API، فروش اشتراک برای خدمات حرفه‌ای، پروژه‌های سفارشی برای سازمان‌ها، همکاری‌های تحقیقاتی با سرمایه مشترک (JV)</td>
+</tr>
+<tr>
+<td>🔑 <strong>منابع کلیدی (Key Resources)</strong></td>
+<td>تیم تحقیقاتی پیشرفته، معماری اختصاصی مدل، سرمایه مالی عظیم، اعتبار برند Murati</td>
+</tr>
+<tr>
+<td>🔨 <strong>فعالیت‌های کلیدی (Key Activities)</strong></td>
+<td>توسعه مدل‌های چندوجهی، تولید ابزارهای open-source، ساخت زیرساخت ابری، مشارکت در کنفرانس‌ها و استانداردسازی AI</td>
+</tr>
+<tr>
+<td>🤝 <strong>شرکای کلیدی (Key Partners)</strong></td>
+<td>Nvidia، AMD، a16z، مراکز دانشگاهی، سازمان‌های اخلاق‌محور AI، VC‌های تخصصی</td>
+</tr>
+<tr>
+<td>💸 <strong>ساختار هزینه (Cost Structure)</strong></td>
+<td>حقوق بالا برای پژوهشگران، هزینه محاسبات ابری، هزینه توسعه و تست مدل‌ها، هزینه جذب و نگه‌داشت استعدادها</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>جمع‌بندی تحلیلی</h3>
+
+<ul>
+<li><strong>Thinking Machines Lab</strong> برخلاف بسیاری از رقبا، رویکرد <strong>پژوهش‌محور، چندوجهی و Open Innovation</strong> را به مرکز استراتژی خود تبدیل کرده است.</li>
+
+<li>اگرچه از نظر زمانی عقب‌تر از OpenAI و Anthropic است، اما از طریق انتخاب هوشمندانه‌ی مدل کسب‌وکار (freemium + open infra) و جذب استعدادهای ممتاز، می‌تواند به رقیبی جدی تبدیل شود.</li>
+
+<li>در صورت تاخیر در عرضه محصول یا کاهش شفافیت، ممکن است مزیت رقابتی از دست برود — اما اگر تا پایان ۲۰۲۵ محصولی با کیفیت و متن‌باز منتشر کند، می‌تواند بخشی از بازار enterprise و research را از آن خود کند.</li>
+</ul>6:["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$29"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L13",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L13",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-17T09:14:35.000Z","children":"۲۶ تیر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۱۴"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"ارزش‌گذاری ۱۲ میلیارد دلاری استارتاپ هوش مصنوعی  Thinking Machines Lab میرا موراتی"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"میرا موراتی، که نقش کلیدی در توسعه ChatGPT و GPT-4 در OpenAI داشت، به‌عنوان مدیرعامل Thinking Machines Lab فعالیت می‌کند. تیم او شامل محققان سابق OpenAI، DeepMind، و گوگل است که تجربه‌ای گسترده در توسعه مدل‌های هوش مصنوعی دارند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$2a"}}],"$L2b","$L2c","$L2d","$L2e","$L2f"]}]]}]
+30:I[91684,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"default"]
+31:I[25422,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"default"]
+32:I[35880,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],"default"]
+15:["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۵"}]
+16:["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"فهمیو"}],["$","small",null,{"dir":"ltr","children":"Fahmio"}]]}]
+17:["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]
+18:["$","$L13","zobdino",{"href":"/fa/products/zobdino","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۶"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"زبدینو"}],["$","small",null,{"dir":"ltr","children":"Zobdino"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+19:["$","$L13","idehjo",{"href":"/fa/products/idehjo","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۷"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"ایده‌جو"}],["$","small",null,{"dir":"ltr","children":"IdehJo"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1a:["$","$L13","tasvia",{"href":"/fa/products/tasvia","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۸"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"تسوین"}],["$","small",null,{"dir":"ltr","children":"Tasvin"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1b:["$","$L13","vayran",{"href":"/fa/products/vayran","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۰۹"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"وایران"}],["$","small",null,{"dir":"ltr","children":"Vairan"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1c:["$","$L13","darmic",{"href":"/fa/products/darmic","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۱۰"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"دارمیک"}],["$","small",null,{"dir":"ltr","children":"Darmic"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1d:["$","$L13","filmtrack",{"href":"/fa/products/filmtrack","className":"FounderShell-module__amgdVa__megaProduct","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__megaIndex","children":"۱۱"}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaProductCopy","children":[["$","strong",null,{"children":"فیلم‌ترک"}],["$","small",null,{"dir":"ltr","children":"FilmTrack"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__megaArrow","children":["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]}]]}]
+1e:["$","$L13","/fa/news",{"href":"/fa/news","children":"اخبار فناوری"}]
+1f:["$","$L13","/fa/notes",{"href":"/fa/notes","children":"یادداشت‌ها"}]
+20:["$","$L13","/fa/thesis",{"href":"/fa/thesis","children":"نگاه من"}]
+21:["$","$L13","/fa/resume",{"href":"/fa/resume","children":"مسیر حرفه‌ای"}]
+22:["$","$L13","/fa/about",{"href":"/fa/about","children":"درباره"}]
+23:["$","$L13","/fa/contact",{"href":"/fa/contact","children":"تماس با ما"}]
+24:["$","div",null,{"className":"FounderShell-module__amgdVa__actions","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__themeAction","children":["$","$L30",null,{"locale":"fa"}]}],["$","$L31",null,{"locale":"fa","className":"FounderShell-module__amgdVa__iconAction","ariaLabel":"تغییر زبان","children":["$","svg",null,{"viewBox":"0 0 24 24","children":[["$","circle",null,{"cx":"12","cy":"12","r":"9"}],["$","path",null,{"d":"M3.6 9h16.8M3.6 15h16.8M12 3c2.2 2.4 3.3 5.4 3.3 9S14.2 18.6 12 21c-2.2-2.4-3.3-5.4-3.3-9S9.8 5.4 12 3Z"}]]}]}],["$","$L13",null,{"href":"/fa/contact","className":"FounderShell-module__amgdVa__iconAction","aria-label":"تماس با ما","children":["$","svg",null,{"viewBox":"0 0 24 24","children":["$","path",null,{"d":"M4 5h16v14H4zM4 7l8 6 8-6"}]}]}],["$","$L32",null,{"locale":"fa","className":"FounderShell-module__amgdVa__iconAction"}]]}]
+25:["$","details",null,{"className":"FounderShell-module__amgdVa__mobile","children":[["$","summary",null,{"aria-label":"منو","children":["$","span",null,{"className":"FounderShell-module__amgdVa__menuIcon","children":[["$","i",null,{}],["$","i",null,{}],["$","i",null,{}]]}]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobilePanel","children":[["$","nav",null,{"children":[["$","$L13",null,{"href":"/fa/products","children":"محصولات"}],[["$","$L13","/fa/news",{"href":"/fa/news","children":"اخبار فناوری"}],["$","$L13","/fa/notes",{"href":"/fa/notes","children":"یادداشت‌ها"}],["$","$L13","/fa/thesis",{"href":"/fa/thesis","children":"نگاه من"}],["$","$L13","/fa/resume",{"href":"/fa/resume","children":"مسیر حرفه‌ای"}],["$","$L13","/fa/about",{"href":"/fa/about","children":"درباره"}],["$","$L13","/fa/contact",{"href":"/fa/contact","children":"تماس با ما"}]],["$","$L32",null,{"locale":"fa","variant":"mobile"}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobileProducts","children":[["$","$L13","restyar",{"href":"/fa/products/restyar","children":[["$","strong",null,{"children":"رستیار"}],["$","small",null,{"dir":"ltr","children":"RestYar"}]]}],["$","$L13","primesys",{"href":"/fa/products/primesys","children":[["$","strong",null,{"children":"پرایم‌سیستم"}],["$","small",null,{"dir":"ltr","children":"PrimeSYS"}]]}],["$","$L13","linkresan",{"href":"/fa/products/linkresan","children":[["$","strong",null,{"children":"لینک‌رسان"}],["$","small",null,{"dir":"ltr","children":"LinkResan"}]]}],["$","$L13","farsio",{"href":"/fa/products/farsio","children":[["$","strong",null,{"children":"فارسیو"}],["$","small",null,{"dir":"ltr","children":"Farsio"}]]}],["$","$L13","fahmio",{"href":"/fa/products/fahmio","children":[["$","strong",null,{"children":"فهمیو"}],["$","small",null,{"dir":"ltr","children":"Fahmio"}]]}],["$","$L13","zobdino",{"href":"/fa/products/zobdino","children":[["$","strong",null,{"children":"زبدینو"}],["$","small",null,{"dir":"ltr","children":"Zobdino"}]]}],["$","$L13","idehjo",{"href":"/fa/products/idehjo","children":[["$","strong",null,{"children":"ایده‌جو"}],["$","small",null,{"dir":"ltr","children":"IdehJo"}]]}],["$","$L13","tasvia",{"href":"/fa/products/tasvia","children":[["$","strong",null,{"children":"تسوین"}],["$","small",null,{"dir":"ltr","children":"Tasvin"}]]}],["$","$L13","vayran",{"href":"/fa/products/vayran","children":[["$","strong",null,{"children":"وایران"}],["$","small",null,{"dir":"ltr","children":"Vairan"}]]}],["$","$L13","darmic",{"href":"/fa/products/darmic","children":[["$","strong",null,{"children":"دارمیک"}],["$","small",null,{"dir":"ltr","children":"Darmic"}]]}],["$","$L13","filmtrack",{"href":"/fa/products/filmtrack","children":[["$","strong",null,{"children":"فیلم‌ترک"}],["$","small",null,{"dir":"ltr","children":"FilmTrack"}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobileTheme","children":["$","$L30",null,{"locale":"fa"}]}],["$","div",null,{"className":"FounderShell-module__amgdVa__mobileUtilities","children":["$","$L31",null,{"locale":"fa","ariaLabel":"تغییر زبان","children":"تغییر زبان"}]}]]}]]}]
+33:T2442,{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://amirmotefaker.ir/fa/#person","name":"امیر متفکر","alternateName":"Amir Motefaker","url":"https://amirmotefaker.ir/fa/about","mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/about#profile"},"image":{"@type":"ImageObject","url":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"},"description":"امیر متفکر، کارآفرین و سازنده مجموعه‌ای از محصولات مستقل فناوری در حوزه‌های هوش مصنوعی، فناوری مالی، آموزش، سلامت، گردشگری، رسانه و زیرساخت دیجیتال است.","jobTitle":"کارآفرین و سازنده محصولات فناوری","sameAs":["https://github.com/AmirMotefaker","https://linkedin.com/in/amirmotefaker","https://x.com/AmirMotefaker","https://www.kaggle.com/amirmotefaker","https://www.instagram.com/amirmotefaker.ir","https://t.me/AmirMotefaker","https://wa.me/989127893644","https://ble.ir/amir_motefaker","https://rubika.ir/@AmirMotefaker","https://splus.ir/AmirMotefaker"],"knowsAbout":["کارآفرینی فناوری","هوش مصنوعی","طراحی و توسعه محصول دیجیتال","فناوری مالی","فناوری آموزشی","فناوری سلامت","فناوری گردشگری","رسانه دیجیتال","زیرساخت نرم‌افزار","تجربه کاربری"],"owns":[{"@id":"https://amirmotefaker.ir/fa/products/restyar#product"},{"@id":"https://amirmotefaker.ir/fa/products/primesys#product"},{"@id":"https://amirmotefaker.ir/fa/products/linkresan#product"},{"@id":"https://amirmotefaker.ir/fa/products/farsio#product"},{"@id":"https://amirmotefaker.ir/fa/products/fahmio#product"},{"@id":"https://amirmotefaker.ir/fa/products/zobdino#product"},{"@id":"https://amirmotefaker.ir/fa/products/idehjo#product"},{"@id":"https://amirmotefaker.ir/fa/products/tasvia#product"},{"@id":"https://amirmotefaker.ir/fa/products/vayran#product"},{"@id":"https://amirmotefaker.ir/fa/products/darmic#product"},{"@id":"https://amirmotefaker.ir/fa/products/filmtrack#product"}],"subjectOf":[{"@id":"https://amirmotefaker.ir/fa/products/restyar#product"},{"@id":"https://amirmotefaker.ir/fa/products/primesys#product"},{"@id":"https://amirmotefaker.ir/fa/products/linkresan#product"},{"@id":"https://amirmotefaker.ir/fa/products/farsio#product"},{"@id":"https://amirmotefaker.ir/fa/products/fahmio#product"},{"@id":"https://amirmotefaker.ir/fa/products/zobdino#product"},{"@id":"https://amirmotefaker.ir/fa/products/idehjo#product"},{"@id":"https://amirmotefaker.ir/fa/products/tasvia#product"},{"@id":"https://amirmotefaker.ir/fa/products/vayran#product"},{"@id":"https://amirmotefaker.ir/fa/products/darmic#product"},{"@id":"https://amirmotefaker.ir/fa/products/filmtrack#product"}]},{"@type":"WebSite","@id":"https://amirmotefaker.ir/fa/#website","name":"وب‌سایت رسمی امیر متفکر","alternateName":"Amir Motefaker","url":"https://amirmotefaker.ir/fa","inLanguage":"fa-IR","publisher":{"@id":"https://amirmotefaker.ir/fa/#person"},"about":{"@id":"https://amirmotefaker.ir/fa/#person"},"hasPart":[{"@type":"CollectionPage","name":"پرتفوی محصولات","url":"https://amirmotefaker.ir/fa/products"},{"@type":"ProfilePage","name":"درباره امیر متفکر","url":"https://amirmotefaker.ir/fa/about"},{"@type":"CollectionPage","name":"اخبار فناوری","url":"https://amirmotefaker.ir/fa/news"},{"@type":"CollectionPage","name":"یادداشت‌ها","url":"https://amirmotefaker.ir/fa/notes"}]},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/restyar#product","name":"رستیار","url":"https://amirmotefaker.ir/fa/products/restyar","description":"رستیار نرم‌افزار هوشمند مدیریت کافه و رستوران است که فروش، موجودی، مشتری، شعب و عملیات روزانه را در یک تجربه یکپارچه مدیریت می‌کند.","applicationCategory":"Cloud SaaS","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/primesys#product","name":"پرایم‌سیستم","url":"https://amirmotefaker.ir/fa/products/primesys","description":"پرایم‌سیستم مجموعه‌ای از راهکارهای فناوری برای نرم‌افزار، هوش مصنوعی و بینایی ماشین، سخت‌افزار و زیرساخت‌های شناسایی و عملیات کسب‌وکار است.","applicationCategory":"Technology Company / Solutions","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/linkresan#product","name":"لینک‌رسان","url":"https://amirmotefaker.ir/fa/products/linkresan","description":"لینک‌رسان پلتفرم مدیریت لینک است؛ از کوتاه‌سازی و تحلیل کلیک تا لینک‌در‌بیو، QR، دامنه اختصاصی، تیم و API.","applicationCategory":"Link Management","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/farsio#product","name":"فارسیو","url":"https://amirmotefaker.ir/fa/products/farsio","description":"فارسیو مجموعه ابزارهای هوش مصنوعی فارسی‌محور برای نوشتن، فهم، اصلاح، ترجمه، خلاصه‌سازی و مصرف محتوای فارسی است.","applicationCategory":"Persian AI Platform","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/fahmio#product","name":"فهمیو","url":"https://amirmotefaker.ir/fa/products/fahmio","description":"فهمیو پلتفرم یادگیری تطبیقی با معلم هوشمند است که آموزش، تمرین و مسیر یادگیری را با نیاز هر دانش‌آموز هماهنگ می‌کند.","applicationCategory":"Adaptive Learning System","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/zobdino#product","name":"زبدینو","url":"https://amirmotefaker.ir/fa/products/zobdino","description":"زبدینو پلتفرم هوش کتاب برای تبدیل کتاب و فایل‌های خواندنی به خلاصه فارسی، تجربه شنیداری و مسیر سریع‌تر فهم محتواست.","applicationCategory":"AI Book Intelligence","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/idehjo#product","name":"ایده‌جو","url":"https://amirmotefaker.ir/fa/products/idehjo","description":"ایده‌جو پلتفرم کشف ایده‌های به‌روز استارتاپی دنیاست؛ برای پیدا کردن الگوهای محصول، بازار و فرصت‌های قابل بررسی.","applicationCategory":"Innovation Intelligence","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/tasvia#product","name":"تسوین","url":"https://amirmotefaker.ir/fa/products/tasvia","description":"تسوین پلتفرم دستیار مالی برای شفاف‌ترکردن جریان‌های مالی، تسویه و عملیات مالی کسب‌وکارهاست.","applicationCategory":"Business Settlement Platform","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/vayran#product","name":"وایران","url":"https://amirmotefaker.ir/fa/products/vayran","description":"وایران همراه هوشمند سفر برای کشف مقصد، برنامه‌ریزی سفر و دسترسی بهتر به تجربه‌های واقعی ایران است.","applicationCategory":"AI Tourism Platform","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/darmic#product","name":"دارمیک","url":"https://amirmotefaker.ir/fa/products/darmic","description":"دارمیک هوش سلامت شخصی برای ارائه اطلاعات سلامت ساختاریافته، پاسخ‌های تحلیلی و کمک به درک بهتر موضوعات پزشکی است.","applicationCategory":"Personal Health Intelligence","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"},{"@type":"SoftwareApplication","@id":"https://amirmotefaker.ir/fa/products/filmtrack#product","name":"فیلم‌ترک","url":"https://amirmotefaker.ir/fa/products/filmtrack","description":"فیلم‌ترک دستیار هوشمند فیلم و سریال برای کشف، دنبال‌کردن و ساخت تجربه شخصی‌تر از تماشای محتواست.","applicationCategory":"Movie & TV Platform","creator":{"@id":"https://amirmotefaker.ir/fa/#person"},"inLanguage":"fa-IR"}]}26:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$33"}}]
+27:["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]
+34:T69f,M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z28:["$","footer",null,{"className":"FounderShell-module__amgdVa__footer","children":[["$","div",null,{"className":"wrap FounderShell-module__amgdVa__footerTop","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__footerIdentity","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__footerBrandTop","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__footerAvatar","children":["$","$L14",null,{"src":"/assets/profile/amir-motefaker.png","alt":"امیر متفکر","width":52,"height":52}]}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerBrandCopy","children":[["$","strong",null,{"children":"امیر متفکر"}],["$","small",null,{"children":"کارآفرین، علاقه‌مند به فناوری"}]]}]]}],["$","p",null,{"children":"ساخت و توسعه محصولات دیجیتال با تمرکز بر مسئله واقعی، تجربه کاربر و استفاده عملی از فناوری."}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerSocials","aria-label":"همراه من در شبکه‌ها","children":[["$","a","linkedin",{"href":"https://www.linkedin.com/in/amirmotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"لینکدین","aria-label":"لینکدین","children":["$","svg",null,{"role":"img","aria-label":"LinkedIn","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"}]}]}],["$","a","instagram",{"href":"https://www.instagram.com/amirmotefaker.ir","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"اینستاگرام","aria-label":"اینستاگرام","children":["$","svg",null,{"role":"img","aria-label":"Instagram","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"$34"}]}]}],"$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c"]}],"$L3d"]}],"$L3e","$L3f","$L40"]}],"$L41"]}]
+2b:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","amd",{"children":["$","bdi",null,{"children":["#","AMD"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","cisco",{"children":["$","bdi",null,{"children":["#","Cisco"]}]}],["$","span","deepmind",{"children":["$","bdi",null,{"children":["#","DeepMind"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","meta",{"children":["$","bdi",null,{"children":["#","Meta"]}]}],["$","span","mira-murati",{"children":["$","bdi",null,{"children":["#","Mira Murati"]}]}]]}]
+2c:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L13","idehjo",{"href":"/fa/products/idehjo","children":["ایده‌جو"," ↗"]}]]}]]}]
+2d:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L13","legacy-10238",{"href":"/fa/news/بازار-سرمایه-هوش-مصنوعی-به-اوجهای-جد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-29T09:08:52.000Z","children":"۷ آبان ۱۴۰۴"}],["$","h3",null,{"children":"بازار سرمایه هوش مصنوعی به اوج‌های جدید رسید؛ اپل به ارزش ۴ تریلیون دلار نزدیک شد"}],["$","p",null,{"children":"بازار AI و سهام شرکت‌های فن‌آوری در روز جاری رشد چشمگیری داشتند؛ اپل به آستانه ارزش بازار ۴ تریلیون دلار رسید و سهام Nvidia حدود ۵٪ افزایش یافت."}]]}],["$","$L13","legacy-12116",{"href":"/fa/news/وزارت-انرژی-آمریکا-قراردادهای-همکاری-ai","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-20T09:06:38.000Z","children":"۲۹ آذر ۱۴۰۴"}],["$","h3",null,{"children":"وزارت انرژی آمریکا قراردادهای همکاری AI با شرکت‌های بزرگ فناوری امضا کرد"}],["$","p",null,{"children":"تحقیق AI را دولتی‌تر می‌کند، ممکن است ۲۰٪ بودجه انرژی را به AI اختصاص دهد و نوآوری سبز را افزایش دهد."}]]}],["$","$L13","legacy-10916",{"href":"/fa/news/محققان-چینی-استعداد-اصلی-تحقیقات-ai-آمری","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-20T08:48:28.000Z","children":"۲۹ آبان ۱۴۰۴"}],["$","h3",null,{"children":"محققان چینی استعداد اصلی تحقیقات AI آمریکا هستند"}],["$","p",null,{"children":"تنش ژئوپلیتیک AI بیشتر می‌شود، آمریکا وابسته به استعداد چینی است."}]]}]]}]]}]
+2e:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L13",null,{"href":"/fa/news/voxtral-اولین-مدل-صوتی-هوش-مصنوعی-متنباز-شر","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"Voxtral اولین مدل صوتی هوش مصنوعی متن‌باز شرکت Mistral منتشر شد"}]]}],["$","$L13",null,{"href":"/fa/news/openai-در-حال-پیادهسازی-سیستم-پرداخت-درون","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"OpenAI در حال پیاده‌سازی سیستم پرداخت درون‌برنامه‌ای در ChatGPT"}]]}]]}]
+2f:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L13",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+35:["$","a","telegram",{"href":"https://t.me/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"تلگرام","aria-label":"تلگرام","children":["$","svg",null,{"role":"img","aria-label":"Telegram","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"}]}]}]
+42:T450,M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z36:["$","a","whatsapp",{"href":"https://wa.me/989127893644","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"واتس‌اپ","aria-label":"واتس‌اپ","children":["$","svg",null,{"role":"img","aria-label":"WhatsApp","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"$42"}]}]}]
+37:["$","a","github",{"href":"https://github.com/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"گیت‌هاب","aria-label":"گیت‌هاب","children":["$","svg",null,{"role":"img","aria-label":"GitHub","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"}]}]}]
+43:T511,M18.825 23.846c-.132.09-.264.09-.396.09-.198 0-.396-.03-.663-.03-.24 0-.462.015-.705.015-.132 0-.24-.075-.396-.255-2.286-3.313-4.981-7.489-6.574-10.244l-.001 7.124c0 .327.007.653.02.982.007.226.029.454.056.687.013.11-.036.177-.134.177l-.031.003s-.867.052-2.013.052c-1.036 0-1.733-.055-1.733-.055l-.03-.003c-.083 0-.137-.068-.129-.17.028-.234.044-.469.057-.705.013-.325.02-.654.02-.98l.001-.622c.001-3.164.003-5.81-.003-9.146 0-.414-.009-.828-.022-1.241a11.14 11.14 0 0 0-.064-.866c-.012-.087.037-.164.127-.164h.031s.959-.056 2.112-.056c1.014 0 1.634.056 1.634.056l.031.003c.083 0 .136.075.129.17a13.717 13.717 0 0 0-.062.817 30.08 30.08 0 0 0-.02 1.163v4.933h.004l6.443-6.524a5.55 5.55 0 0 0 .454-.508.7.7 0 0 1 .561-.279c.216 0 .435.014.651.014.135 0 .334-.023.671-.023.312 0 .615.008.922.008.08 0 .351-.014.528-.014.085 0 .144.052.144.124 0 .068-.029.142-.086.213a17.99 17.99 0 0 1-.768.896c-.44.48-1.031 1.034-1.67 1.681l-4.625 4.661-.011.017 5.654 7.635a.928.928 0 0 1 .164.325.215.215 0 0 1-.072.178zM7.272 3.417l-.887-.866c-.247-.241-.532-.513-.744-.754l-.03-.037c-.194-.227-.16-.39-.059-.529.265-.366.911-.776 1.791-.882a.727.727 0 0 1 .084-.005c.14 0 .27.056.372.167.161.172.47.788.616 1.084a.426.426 0 0 1 .042.177c0 .123-.064.235-.173.293a.597.597 0 0 1-.292.075.447.447 0 0 1-.256-.074z38:["$","a","kaggle",{"href":"https://www.kaggle.com/amirmotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"کگل","aria-label":"کگل","children":["$","svg",null,{"role":"img","aria-label":"Kaggle","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"$43"}]}]}]
+39:["$","a","x",{"href":"https://x.com/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"ایکس","aria-label":"ایکس","children":["$","svg",null,{"role":"img","aria-label":"X","viewBox":"0 0 24 24","width":17,"height":17,"fill":"currentColor","className":"$undefined","style":"$undefined","children":["$","path",null,{"d":"M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"}]}]}]
+3a:["$","a","bale",{"href":"https://ble.ir/amir_motefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"بله","aria-label":"بله","children":["$","svg",null,{"role":"img","aria-label":"Bale","viewBox":"0 0 24 24","width":17,"height":17,"className":"$undefined","style":"$undefined","children":[["$","rect",null,{"x":"0","y":"0","width":"24","height":"24","rx":"7","fill":"#5FBE80"}],["$","text",null,{"x":"12","y":"16.6","textAnchor":"middle","fontSize":"12.5","fontWeight":"700","fill":"#ffffff","fontFamily":"inherit","children":"ب"}]]}]}]
+3b:["$","a","rubika",{"href":"https://rubika.ir/@AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"روبیکا","aria-label":"روبیکا","children":["$","svg",null,{"role":"img","aria-label":"Rubika","viewBox":"0 0 24 24","width":17,"height":17,"className":"$undefined","style":"$undefined","children":[["$","rect",null,{"x":"0","y":"0","width":"24","height":"24","rx":"7","fill":"#5B54E8"}],["$","text",null,{"x":"12","y":"16.6","textAnchor":"middle","fontSize":"12.5","fontWeight":"700","fill":"#ffffff","fontFamily":"inherit","children":"ر"}]]}]}]
+3c:["$","a","soroush",{"href":"https://splus.ir/AmirMotefaker","target":"_blank","rel":"noopener noreferrer","className":"FounderShell-module__amgdVa__footerSocial","title":"سروش پلاس","aria-label":"سروش پلاس","children":["$","svg",null,{"role":"img","aria-label":"Soroush Plus","viewBox":"0 0 24 24","width":17,"height":17,"className":"$undefined","style":"$undefined","children":[["$","rect",null,{"x":"0","y":"0","width":"24","height":"24","rx":"7","fill":"#F0823A"}],["$","text",null,{"x":"12","y":"16.6","textAnchor":"middle","fontSize":"12.5","fontWeight":"700","fill":"#ffffff","fontFamily":"inherit","children":"س"}]]}]}]
+3d:["$","div",null,{"className":"FounderShell-module__amgdVa__footerPortfolioBadge","children":[["$","strong",null,{"children":"۱۱"}],["$","span",null,{"children":"محصول مستقل"}]]}]
+3e:["$","nav",null,{"className":"FounderShell-module__amgdVa__footerNavBlock","aria-label":"دسترسی سریع","children":[["$","h3",null,{"children":"دسترسی سریع"}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerNavLinks","children":[[["$","$L13","/fa/news",{"href":"/fa/news","children":["اخبار فناوری",["$","span",null,{"children":"↗"}]]}],["$","$L13","/fa/notes",{"href":"/fa/notes","children":["یادداشت‌ها",["$","span",null,{"children":"↗"}]]}],["$","$L13","/fa/thesis",{"href":"/fa/thesis","children":["نگاه من",["$","span",null,{"children":"↗"}]]}],["$","$L13","/fa/resume",{"href":"/fa/resume","children":["مسیر حرفه‌ای",["$","span",null,{"children":"↗"}]]}],["$","$L13","/fa/about",{"href":"/fa/about","children":["درباره",["$","span",null,{"children":"↗"}]]}],["$","$L13","/fa/contact",{"href":"/fa/contact","children":["تماس با ما",["$","span",null,{"children":"↗"}]]}]],["$","$L13",null,{"href":"/fa","children":["خانه",["$","span",null,{"children":"↗"}]]}]]}]]}]
+3f:["$","div",null,{"className":"FounderShell-module__amgdVa__footerProductsBlock","children":[["$","div",null,{"className":"FounderShell-module__amgdVa__footerProductsHead","children":[["$","h3",null,{"children":"پرتفوی محصولات"}],["$","$L13",null,{"href":"/fa/products","children":["مشاهده همه محصولات",["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]]}]]}],["$","div",null,{"className":"FounderShell-module__amgdVa__footerProductGrid","children":[["$","$L13","restyar",{"href":"/fa/products/restyar","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"رستیار"}],["$","small",null,{"dir":"ltr","children":"RestYar"}]]}],["$","$L13","primesys",{"href":"/fa/products/primesys","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"پرایم‌سیستم"}],["$","small",null,{"dir":"ltr","children":"PrimeSYS"}]]}],["$","$L13","linkresan",{"href":"/fa/products/linkresan","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"لینک‌رسان"}],["$","small",null,{"dir":"ltr","children":"LinkResan"}]]}],["$","$L13","farsio",{"href":"/fa/products/farsio","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"فارسیو"}],["$","small",null,{"dir":"ltr","children":"Farsio"}]]}],["$","$L13","fahmio",{"href":"/fa/products/fahmio","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"فهمیو"}],["$","small",null,{"dir":"ltr","children":"Fahmio"}]]}],["$","$L13","zobdino",{"href":"/fa/products/zobdino","className":"FounderShell-module__amgdVa__footerProductLink","children":[["$","strong",null,{"children":"زبدینو"}],["$","small",null,{"dir":"ltr","children":"Zobdino"}]]}]]}]]}]
+40:["$","div",null,{"className":"FounderShell-module__amgdVa__footerContact","children":[["$","h3",null,{"children":"ارتباط"}],["$","a",null,{"href":"mailto:info@amirmotefaker.ir","dir":"ltr","children":"info@amirmotefaker.ir"}],["$","a",null,{"href":"tel:+989127893644","dir":"ltr","children":"۰۹۱۲۷۸۹۳۶۴۴"}],["$","span",null,{"children":"قزوین، ایران"}],["$","$L13",null,{"href":"/fa/contact","className":"FounderShell-module__amgdVa__footerContactCta","children":["تماس با ما",["$","svg",null,{"viewBox":"0 0 20 20","aria-hidden":"true","children":["$","path",null,{"d":"M5 10h10M11 6l4 4-4 4"}]}]]}],["$","$L13",null,{"href":"/fa/status","className":"FounderShell-module__amgdVa__footerStatusLink","children":[["$","span",null,{"className":"FounderShell-module__amgdVa__statusDot","aria-hidden":"true"}],"وضعیت سایت"]}]]}]
+41:["$","div",null,{"className":"wrap FounderShell-module__amgdVa__footerBottom","children":[["$","span",null,{"children":["© ","۱۴۰۵"," ","امیر متفکر، کارآفرین و علاقه‌مند به فناوری",". ","تمام حقوق محفوظ است."]}],["$","nav",null,{"className":"FounderShell-module__amgdVa__footerLegal","aria-label":"صفحات حقوقی","children":[["$","$L13",null,{"href":"/fa/privacy","children":"حریم خصوصی"}],["$","$L13",null,{"href":"/fa/terms","children":"شرایط استفاده"}],["$","$L13",null,{"href":"/fa/cookies","children":"خط‌مشی کوکی‌ها"}],["$","$L13",null,{"href":"/fa/press","children":"برای رسانه‌ها"}],["$","a",null,{"href":"/sitemap.xml","children":"نقشه سایت"}],["$","a",null,{"href":"/feed.xml","children":"خوراک RSS"}]]}],["$","span",null,{"className":"FounderShell-module__amgdVa__footerDomain","children":"AmirMotefaker.ir"}]]}]
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+e:null
+12:[["$","title","0",{"children":"ارزش‌گذاری ۱۲ میلیارد دلاری استارتاپ هوش مصنوعی  Thinking Machines Lab میرا موراتی | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"میرا موراتی، که نقش کلیدی در توسعه ChatGPT و GPT-4 در OpenAI داشت، به‌عنوان مدیرعامل Thinking Machines Lab فعالیت می‌کند. تیم او شامل محققان سابق OpenAI، DeepMind، و گوگل است که تجربه‌ای گسترده در توسعه مدل‌های هوش مصنوعی دارند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%B1%D8%B2%D8%B4%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DB%B1%DB%B2-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%B1%D8%B2%D8%B4%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DB%B1%DB%B2-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%B1%D8%B2%D8%B4%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DB%B1%DB%B2-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%B1%D8%B2%D8%B4%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DB%B1%DB%B2-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE/"}],["$","meta","16",{"property":"og:title","content":"ارزش‌گذاری ۱۲ میلیارد دلاری استارتاپ هوش مصنوعی  Thinking Machines Lab میرا موراتی"}],["$","meta","17",{"property":"og:description","content":"میرا موراتی، که نقش کلیدی در توسعه ChatGPT و GPT-4 در OpenAI داشت، به‌عنوان مدیرعامل Thinking Machines Lab فعالیت می‌کند. تیم او شامل محققان سابق OpenAI، DeepMind، و گوگل است که تجربه‌ای گسترده در توسعه مدل‌های هوش مصنوعی دارند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%B1%D8%B2%D8%B4%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%DB%B1%DB%B2-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"ارزش‌گذاری ۱۲ میلیارد دلاری استارتاپ هوش مصنوعی  Thinking Machines Lab میرا موراتی"}],"$L44","$L45","$L46","$L47","$L48","$L49","$L4a","$L4b","$L4c","$L4d","$L4e","$L4f","$L50","$L51"]
+52:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+44:["$","meta","25",{"property":"og:type","content":"article"}]
+45:["$","meta","26",{"property":"article:published_time","content":"2025-07-17T09:14:35.000Z"}]
+46:["$","meta","27",{"property":"article:modified_time","content":"2025-07-19T11:50:31.000Z"}]
+47:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+48:["$","meta","29",{"name":"twitter:title","content":"ارزش‌گذاری ۱۲ میلیارد دلاری استارتاپ هوش مصنوعی  Thinking Machines Lab میرا موراتی"}]
+49:["$","meta","30",{"name":"twitter:description","content":"میرا موراتی، که نقش کلیدی در توسعه ChatGPT و GPT-4 در OpenAI داشت، به‌عنوان مدیرعامل Thinking Machines Lab فعالیت می‌کند. تیم او شامل محققان سابق OpenAI، DeepMind، و گوگل است که تجربه‌ای گسترده در توسعه مدل‌های هوش مصنوعی دارند."}]
+4a:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+4b:["$","meta","32",{"name":"twitter:image:alt","content":"ارزش‌گذاری ۱۲ میلیارد دلاری استارتاپ هوش مصنوعی  Thinking Machines Lab میرا موراتی"}]
+4c:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+4d:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+4e:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+4f:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+50:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+51:["$","$L52","38",{}]

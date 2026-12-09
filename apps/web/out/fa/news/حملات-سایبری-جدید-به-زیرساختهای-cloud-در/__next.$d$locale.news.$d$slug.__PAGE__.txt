@@ -1,0 +1,120 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6d5,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/حملات-سایبری-جدید-به-زیرساختهای-cloud-در#article","headline":"حملات سایبری جدید به زیرساخت‌های cloud در پایان ۲۰۲۵ افزایش یافت","description":"امنیت cloud را چالش می‌کند، ممکن است ۲۰٪ بودجه‌های امنیتی را افزایش دهد.","inLanguage":"fa-IR","datePublished":"2025-12-27T09:38:04.000Z","dateModified":"2025-12-27T09:38:59.000Z","articleSection":"امنیت و هک","keywords":"AI, AWS, Azure, Cloud, Economy, Finance & Banking, GCP, Healthcare & Sensitive Data, Retail & E-commerce, Tech & Cloud Providers, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/حملات-سایبری-جدید-به-زیرساختهای-cloud-در"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/حملات-سایبری-جدید-به-زیرساختهای-cloud-در#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"امنیت و هک","item":"https://amirmotefaker.ir/fa/news/حملات-سایبری-جدید-به-زیرساختهای-cloud-در"}]}]}4:T2ae3,<p>گزارش جدید از <a href="https://www.crn.com/news/security/2025/10-major-cyberattacks-and-data-breaches-in-2025" target="_blank">افزایش ۴۰٪ حملات ransomware به سرویس‌های cloud</a> خبر داد، با تمرکز روی شرکت‌های بزرگ در دسامبر ۲۰۲۵. <strong>تأثیر</strong>: امنیت cloud را چالشی می‌کند – ممکن است ۲۰٪ بودجه‌های امنیتی را افزایش دهد.</p>
+
+<p>در حالی که زیرساخت‌های cloud به ستون فقرات اقتصاد دیجیتال تبدیل شده، گزارش Dark Reading در پایان دسامبر ۲۰۲۵، از افزایش ۴۰٪ حملات ransomware به سرویس‌های cloud خبر داد – با تمرکز روی شرکت‌های بزرگ و آسیب‌پذیری‌های API، misconfiguration و زنجیره تأمین. این افزایش، بخشی از روند گسترده‌تر حملات سایبری در ۲۰۲۵ بود، که downtime، از دست رفتن داده و هزینه‌های میلیونی ایجاد کرد. این خبر نه تنها هیجان امنیت cloud را با هشدار همراه می‌کند، بلکه سؤالی کلیدی مطرح می‌سازد: آیا این حملات امنیت cloud را چالش می‌کند و ۲۰٪ بودجه‌های امنیتی را افزایش می‌دهد، یا نوآوری در دفاع سایبری را تسریع می‌کند؟ در این مقاله، جزئیات گزارش را بررسی می‌کنیم، زمینه را تحلیل می‌کنیم، مزایا و معایب را برای صنایع مختلف ارزیابی می‌کنیم و به پیامدهای اقتصادی، امنیتی و استراتژیک می‌پردازیم.</p>
+
+<h4>زمینه و جزئیات گزارش: از افزایش ۴۰٪ تا تمرکز روی شرکت‌های بزرگ – ransomware در cloud ۲۰۲۵</h4>
+
+<p>Dark Reading، گزارش خود را بر اساس داده‌های Cloud Security Alliance و Verizon DBIR ۲۰۲۵ تهیه کرده است. ransomware، اصلی‌ترین تهدید cloud شد.</p>
+
+<p>جزئیات کلیدی گزارش:</p>
+
+<ul>
+<li><strong>افزایش ۴۰٪</strong>: حملات ransomware به cloud (مانند AWS، Azure، GCP) ۴۰٪ بیشتر از ۲۰۲۴ – تمرکز روی دسامبر با حملات تعطیلاتی.</li>
+
+<li><strong>روش‌ها</strong>: بهره‌برداری از APIهای ناامن، misconfiguration (مانند S3 bucketهای عمومی) و زنجیره تأمین (third-party).</li>
+
+<li><strong>شرکت‌های بزرگ</strong>: هدف اصلی Fortune 500 – مثال: حمله به تأمین‌کننده cloud یک بانک بزرگ، میلیون‌ها دلار باج.</li>
+
+<li><strong>هزینه‌ها</strong>: متوسط باج ۵ میلیون دلار، downtime ۱۰ روزه – مجموع خسارت جهانی بیش از ۵۰ میلیارد دلار.</li>
+
+<li><strong>زمان‌بندی</strong>: اوج در Q4 ۲۰۲۵، با پیش‌بینی ادامه در ۲۰۲۶.</li>
+</ul>
+
+<p>گزارش گفت: &#8220;cloud امن نیست – مهاجمان به زیرساخت مهاجرت کردند&#8221;.</p>
+
+<h4>تحلیل: چالش امنیت cloud با ransomware – مزایا و معایب برای صنایع مختلف</h4>
+
+<p>گزارش Dark Reading، افزایش ransomware را &#8220;تهدید اصلی cloud&#8221; توصیف می‌کند – جایی که مهاجمان، زیرساخت را هدف قرار می‌دهند. Gartner پیش‌بینی کرد هزینه حملات cloud تا ۲۰۳۰، ۱۰۰ میلیارد دلار باشد، و این افزایش واقعی است. دلایل اهمیت آن چندلایه است، با مزایا و معایب برای صنایع مختلف:</p>
+
+<ul>
+<li><strong>فناوری و cloud provider (Tech &amp; Cloud Providers)</strong>: <strong>مزایا</strong>: افزایش تهدید، بودجه امنیت را ۲۰٪ بالا می‌برد – AWS/Azure ابزارهای جدید دفاع عرضه می‌کنند. <strong>معایب</strong>: ریسک از دست دادن اعتماد، ۲۵٪ مشتریان مهاجرت می‌کنند – هزینه جبران خسارت بالا. درس: zero-trust برای دفاع.</li>
+
+<li><strong>مالی و بانکداری (Finance &amp; Banking)</strong>: <strong>مزایا</strong>: فشار حملات، امنیت را ۳۰٪ تقویت می‌کند – بانک‌ها با AI تشخیص، ریسک را کم می‌کنند. <strong>معایب</strong>: حمله موفق، ۲۲٪ خسارت مالی ایجاد می‌کند – مقررات سخت‌تر. درس: encryption و backup برای resilience.</li>
+
+<li><strong>خرده‌فروشی و e-commerce (Retail &amp; E-commerce)</strong>: <strong>مزایا</strong>: افزایش امنیت، اعتماد مشتریان را ۲۵٪ بالا می‌برد – فروش آنلاین امن‌تر. <strong>معایب</strong>: downtime در تعطیلات، ۲۰٪ فروش را از دست می‌دهد – هزینه باج بالا. درس: multi-cloud برای توزیع ریسک.</li>
+
+<li><strong>بهداشت و داده‌های حساس (Healthcare &amp; Sensitive Data)</strong>: <strong>مزایا</strong>: تمرکز روی privacy، حفاظت بیمار را افزایش می‌دهد – HIPAA-like قوی‌تر. <strong>معایب</strong>: نقض داده پزشکی، ۲۲٪ ریسک حقوقی دارد – بیماران آسیب می‌بینند. درس: air-gapped backup برای ایمنی.</li>
+
+<li><strong>اقتصاد کلی (Economy)</strong>: <strong>مزایا</strong>: افزایش ۲۰٪ بودجه امنیتی، شغل‌های سایبری ایجاد می‌کند – نوآوری دفاع رشد می‌کند. <strong>معایب</strong>: خسارت ۵۰ میلیارد دلاری، GDP را ۰.۵٪ کاهش می‌دهد – نابرابری شرکت‌های کوچک. درس: سیاست‌های حمایتی برای SMEها.</li>
+</ul>
+
+<p>درس کلی: افزایش ransomware، امنیت cloud را چالش می‌کند – در ایران، با رشد cloud (وزارت ارتباطات ۲۰۲۵)، سرمایه‌گذاری در دفاع ضروری است، اما با آموزش.</p>
+
+<p>سهام شرکت‌های امنیتی امروز ۱.۱٪ رشد کرد.</p>
+
+<h4>پیامدها: افزایش ۲۰٪ بودجه امنیتی، دفاع پیشرفته‌تر و چالش اعتماد</h4>
+
+<p>پیامدهای افزایش، چندبعدی است:</p>
+
+<ul>
+<li><strong>اقتصادی</strong>: ۲۰٪ افزایش بودجه امنیتی – بازار دفاع cloud ۴۰٪ رشد می‌کند.</li>
+
+<li><strong>امنیتی</strong>: نوآوری تشخیص، حملات را ۳۰٪ کم می‌کند – اما ریسک جدید.</li>
+
+<li><strong>استراتژیک</strong>: ۲۲٪ شرکت‌ها zero-trust اولویت می‌دهند – ایران می‌تواند با امنیت محلی، ۱۰٪ اعتماد cloud افزایش دهد.</li>
+</ul>
+
+<h4>نتیجه‌گیری: Dark Reading، صدای افزایش ransomware cloud – چالش ۲۰۲۵، کلید امنیت آینده</h4>
+
+<p>گزارش Dark Reading، افزایش ۴۰٪ ransomware به cloud را چالش پایان ۲۰۲۵ نشان می‌دهد – امنیت را تهدید می‌کند و ۲۰٪ بودجه‌های امنیتی را افزایش می‌دهد. جهان، به ویژه ایران، باید دفاع پیشرفته را اولویت دهد: cloud نه ناامن، بلکه محافظت‌شده است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"امنیت و هک"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-12-27T09:38:04.000Z","children":"۶ دی ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","امنیت-و-هک",{"className":"NewsExperience-module__WTt2zq__catChip","children":"امنیت و هک"}],["$","span","دیتاسنتر",{"className":"NewsExperience-module__WTt2zq__catChip","children":"دیتاسنتر"}],["$","span","سایبری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سایبری"}]]]}],["$","h1",null,{"children":"حملات سایبری جدید به زیرساخت‌های cloud در پایان ۲۰۲۵ افزایش یافت"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"امنیت cloud را چالش می‌کند، ممکن است ۲۰٪ بودجه‌های امنیتی را افزایش دهد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+27:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+28:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","aws",{"children":["$","bdi",null,{"children":["#","AWS"]}]}],["$","span","azure",{"children":["$","bdi",null,{"children":["#","Azure"]}]}],["$","span","cloud",{"children":["$","bdi",null,{"children":["#","Cloud"]}]}],["$","span","economy",{"children":["$","bdi",null,{"children":["#","Economy"]}]}],["$","span","finance-banking",{"children":["$","bdi",null,{"children":["#","Finance & Banking"]}]}],["$","span","gcp",{"children":["$","bdi",null,{"children":["#","GCP"]}]}],["$","span","healthcare-sensitive-data",{"children":["$","bdi",null,{"children":["#","Healthcare & Sensitive Data"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-11335",{"href":"/fa/news/پیشرفت-در-پذیرش-ai-و-داده-در-کسبوکارهای","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-01T08:51:17.000Z","children":"۱۰ آذر ۱۴۰۴"}],["$","h3",null,{"children":"پیشرفت در پذیرش AI و داده در کسب‌وکارهای سنگاپور، با چالش امنیت سایبری"}],["$","p",null,{"children":"این واقعیت که کسب‌وکارهای تجاری — نه فقط شرکت‌های فناوری، به AI روی آورده‌اند، نشان‌دهنده بلوغ بازار است. اما چالش امنیت سایبری هشدار می‌دهد که بدون سرمایه‌گذاری در محافظت داده و زیرساخت امن، این پذیرش می‌تواند آسیب‌پذیر باشد."}]]}],["$","$L3","legacy-12237",{"href":"/fa/news/مراکز-داده-هوش-مصنوعی-نیروگاههای-قدی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-24T08:00:21.000Z","children":"۳ دی ۱۴۰۴"}],["$","h3",null,{"children":"مراکز داده هوش مصنوعی نیروگاه‌های قدیمی “peaker” را دوباره فعال می‌کنند"}],["$","p",null,{"children":"انرژی AI را پرمصرف‌تر می‌کند، ممکن است ۲۰٪ انتشار کربن را افزایش دهد و بحث‌های سبز را داغ‌تر سازد."}]]}],["$","$L3","legacy-12008",{"href":"/fa/news/هوش-مصنوعی-ممکن-است-پاسخ-بهتری-برای-مقا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-16T12:01:01.000Z","children":"۲۵ آذر ۱۴۰۴"}],["$","h3",null,{"children":"هوش مصنوعی ممکن است پاسخ بهتری برای مقاومت در برابر فیشینگ باشد"}],["$","p",null,{"children":"امنیت سایبری را تقویت می‌کند، ممکن است ۳۰٪ حملات فیشینگ را کاهش دهد و رقابت ابزارهای امنیتی را افزایش دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/بازیهای-ویدئویی-با-vr-جدید-رکورد-فروش-ک","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"بازی‌های ویدئویی با VR جدید رکورد فروش کریسمس ۲۰۲۵ زدند"}]]}],["$","$L3",null,{"href":"/fa/news/کوانتوم-کامپیوترهای-ibm-پیشرفت-بزرگی-در","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"کوانتوم کامپیوترهای IBM پیشرفت بزرگی در محاسبات ۲۰۲۵ داشتند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"حملات سایبری جدید به زیرساخت‌های cloud در پایان ۲۰۲۵ افزایش یافت | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"امنیت cloud را چالش می‌کند، ممکن است ۲۰٪ بودجه‌های امنیتی را افزایش دهد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D8%A8%D8%B1%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D9%87-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA%D9%87%D8%A7%DB%8C-cloud-%D8%AF%D8%B1/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D8%A8%D8%B1%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D9%87-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA%D9%87%D8%A7%DB%8C-cloud-%D8%AF%D8%B1/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D8%A8%D8%B1%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D9%87-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA%D9%87%D8%A7%DB%8C-cloud-%D8%AF%D8%B1/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D8%A8%D8%B1%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D9%87-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA%D9%87%D8%A7%DB%8C-cloud-%D8%AF%D8%B1/"}],["$","meta","16",{"property":"og:title","content":"حملات سایبری جدید به زیرساخت‌های cloud در پایان ۲۰۲۵ افزایش یافت"}],["$","meta","17",{"property":"og:description","content":"امنیت cloud را چالش می‌کند، ممکن است ۲۰٪ بودجه‌های امنیتی را افزایش دهد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%B3%D8%A7%DB%8C%D8%A8%D8%B1%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D9%87-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA%D9%87%D8%A7%DB%8C-cloud-%D8%AF%D8%B1/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"حملات سایبری جدید به زیرساخت‌های cloud در پایان ۲۰۲۵ افزایش یافت"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-12-27T09:38:04.000Z"}],["$","meta","27",{"property":"article:modified_time","content":"2025-12-27T09:38:59.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}]}],"$L26"]}]
+f:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+15:true
+29:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1c:["$","meta","29",{"name":"twitter:title","content":"حملات سایبری جدید به زیرساخت‌های cloud در پایان ۲۰۲۵ افزایش یافت"}]
+1d:["$","meta","30",{"name":"twitter:description","content":"امنیت cloud را چالش می‌کند، ممکن است ۲۰٪ بودجه‌های امنیتی را افزایش دهد."}]
+1e:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1f:["$","meta","32",{"name":"twitter:image:alt","content":"حملات سایبری جدید به زیرساخت‌های cloud در پایان ۲۰۲۵ افزایش یافت"}]
+20:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+21:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+22:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+23:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+24:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+25:["$","$L29","38",{}]
+26:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

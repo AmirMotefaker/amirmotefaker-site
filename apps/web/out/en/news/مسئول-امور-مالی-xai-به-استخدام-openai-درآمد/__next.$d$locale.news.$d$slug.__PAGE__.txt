@@ -1,0 +1,116 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T755,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/مسئول-امور-مالی-xai-به-استخدام-openai-درآمد#article","headline":"مسئول امور مالی xAI به استخدام OpenAI درآمد.","description":"OpenAI اعلام کرده Mike Liberatore، که اخیراً CFO در xAI بود، به تیمش پیوسته و مسئول امور مالی کسب‌وکاری (business finance) شده است. او مستقیماً به CFO اصلی گزارش خواهد داد و با تیمی کار خواهد کرد که مسئول گسترش دسترسی به محاسبات برای OpenAI است.","inLanguage":"en-US","datePublished":"2025-09-16T10:26:13.000Z","dateModified":"2025-09-16T10:27:03.000Z","articleSection":"مالی","keywords":"AI, Anthropic, CFO, Compute, CoreWeave, Google, GPU, Meta, Mike Liberatore, OpenAI, xAI, هوش مصنوعی","wordCount":600,"timeRequired":"PT3M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/مسئول-امور-مالی-xai-به-استخدام-openai-درآمد"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/مسئول-امور-مالی-xai-به-استخدام-openai-درآمد#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"مالی","item":"https://amirmotefaker.ir/en/news/مسئول-امور-مالی-xai-به-استخدام-openai-درآمد"}]}]}4:T1823,<p>OpenAI اعلام کرده <a href="https://www.reuters.com/business/openai-hires-former-xai-cfo-mike-liberatore-business-finance-officer-2025-09-16/" target="_blank">Mike Liberatore</a>، که اخیراً CFO در xAI بود، به تیمش پیوسته و مسئول امور مالی کسب‌وکاری (business finance) شده است. او مستقیماً به CFO اصلی گزارش خواهد داد و با تیمی کار خواهد کرد که مسئول <strong>گسترش دسترسی به محاسبات</strong> برای OpenAI است (Compute infrastructure).</p>
+
+<p>این استخدام نشان می‌دهد که OpenAI در مرحله تثبیت و رشد زیرساختی است و اهمیت مدیریت مالی و هزینه‌های سنگین زیرساختی را درک کرده است. رقابت در زمینه تأمین کامپیوتر (Compute) برای آموزش و اجرا AI بسیار شدت گرفته و کسانی که می‌توانند هزینه‌ها را کنترل کنند، مزیت خواهند داشت. همچنین ممکن است تأثیر بر قیمت اشتراک‌ها یا مدل‌های درآمدی شرکت داشته باشد.</p>
+
+<p>🔹 <strong>جزئیات کلیدی</strong></p>
+
+<ul>
+<li><strong>Mike Liberatore</strong>، مدیر مالی سابق <strong>xAI (شرکت ایلان ماسک)</strong>، به OpenAI پیوسته است.</li>
+
+<li>او به‌عنوان <strong>Business Finance Officer</strong> منصوب شده و مستقیماً به <strong>CFO اصلی OpenAI</strong> گزارش می‌دهد.</li>
+
+<li>تمرکز نقش او: <strong>مدیریت مالی مرتبط با زیرساخت محاسباتی (Compute Infrastructure)</strong> – جایی که بیشترین هزینه‌های OpenAI صرف می‌شود (GPU، دیتاسنتر، قراردادهای ابری با مایکروسافت و سایر تأمین‌کنندگان).</li>
+</ul>
+<hr>
+<p>🔹 <strong>چرا این مهم است؟</strong></p>
+
+<ol>
+<li><strong>هزینه‌های سرسام‌آور Compute</strong>
+<ul>
+<li>آموزش مدل‌های Frontier AI مثل GPT-5 میلیاردها دلار هزینه دارد (GPUهای Nvidia، برق، خنک‌سازی، دیتاسنتر).</li>
+
+<li>استخدام یک مدیر مالی متخصص در کنترل هزینه، نشان می‌دهد OpenAI می‌خواهد <strong>پایداری اقتصادی و شفافیت مالی</strong> بیشتری ایجاد کند.</li>
+</ul>
+</li>
+
+<li><strong>رقابت شدید بر سر منابع محاسباتی</strong>
+<ul>
+<li>شرکت‌هایی مثل <strong>xAI، Anthropic، Meta، Google DeepMind</strong> در حال رقابت برای دسترسی به GPUها و ابرکامپیوترها هستند.</li>
+
+<li>مدیریت مالی دقیق می‌تواند OpenAI را در مذاکرات با شرکا (مثلاً مایکروسافت یا حتی تأمین‌کنندگان جدید مثل CoreWeave) در موقعیت قوی‌تری قرار دهد.</li>
+</ul>
+</li>
+
+<li><strong>حرکت به‌سمت بلوغ سازمانی</strong>
+<ul>
+<li>OpenAI از یک استارتاپ پژوهشی به یک شرکت با <strong>ساختار مالی پیچیده و چندین منبع درآمد</strong> (ChatGPT Plus، API، همکاری با مایکروسافت) تبدیل شده است.</li>
+
+<li>این انتصاب نشان می‌دهد OpenAI در حال تثبیت فرآیندهای مالی و حرفه‌ای‌تر شدن در مدیریت <strong>ROI پروژه‌های پرهزینه AI</strong> است.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<p>🔹 <strong>فرصت‌ها و اثرات مثبت</strong></p>
+
+<ul>
+<li><strong>کاهش ریسک هزینه‌های بی‌رویه:</strong> می‌تواند بودجه پروژه‌های سنگین را بهینه‌تر تخصیص دهد.</li>
+
+<li><strong>تقویت رابطه با سرمایه‌گذاران:</strong> حضور مدیر باسابقه، اعتماد سرمایه‌گذاران و شرکا را بالا می‌برد.</li>
+
+<li><strong>رقابت‌پذیری بیشتر:</strong> اگر هزینه Compute بهتر مدیریت شود، قیمت اشتراک‌ها یا سرویس‌های API ممکن است <strong>رقابتی‌تر</strong> شوند.</li>
+</ul>
+<hr>
+<p>🔹 <strong>چالش‌ها و تهدیدها</strong></p>
+
+<ul>
+<li><strong>تضاد با سرعت نوآوری:</strong> مدیریت مالی سخت‌گیرانه می‌تواند باعث کندشدن پروژه‌های تحقیقاتی شود.</li>
+
+<li><strong>فشار بازار:</strong> اگر OpenAI نتواند هزینه‌ها را به‌شدت کاهش دهد، ممکن است در رقابت با Google یا Anthropic عقب بماند.</li>
+
+<li><strong>مسائل استراتژیک با مایکروسافت:</strong> چون مایکروسافت تأمین‌کننده اصلی Compute است، مدیریت مالی OpenAI ممکن است به مذاکره‌های حساس درباره قیمت‌ها و وابستگی‌ها برسد.</li>
+</ul>
+<hr>
+<p>🔹 <strong>جمع‌بندی تحلیلی</strong><br>استخدام <strong>Mike Liberatore</strong> نشان‌دهنده ورود OpenAI به فاز <strong>مدیریت پایدار هزینه‌ها و سرمایه‌گذاری‌های بلندمدت</strong> است. در واقع، بعد از موج اول نوآوری و رشد سریع، حالا تمرکز بر این است که <strong>مدل اقتصادی OpenAI دوام‌پذیر بماند</strong>. این می‌تواند پیامدهایی برای کاربران هم داشته باشد:</p>
+
+<ul>
+<li>احتمال <strong>تثبیت یا کاهش هزینه اشتراک‌ها</strong> در بلندمدت اگر مدیریت مالی موفق باشد.</li>
+
+<li>یا بالعکس، اگر هزینه‌ها کنترل نشوند، ممکن است OpenAI مدل‌های درآمدی جدیدی معرفی کند (بسته‌های پریمیوم بیشتر، قیمت‌گذاری مبتنی بر سطح دسترسی).</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"مالی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-16T10:26:13.000Z","children":"September 16, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["3"," ","min read"]}],[["$","span","مالی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"مالی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"مسئول امور مالی xAI به استخدام OpenAI درآمد."}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"OpenAI اعلام کرده Mike Liberatore، که اخیراً CFO در xAI بود، به تیمش پیوسته و مسئول امور مالی کسب‌وکاری (business finance) شده است. او مستقیماً به CFO اصلی گزارش خواهد داد و با تیمی کار خواهد کرد که مسئول گسترش دسترسی به محاسبات برای OpenAI است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2b:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2c:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","cfo",{"children":["$","bdi",null,{"children":["#","CFO"]}]}],["$","span","compute",{"children":["$","bdi",null,{"children":["#","Compute"]}]}],["$","span","coreweave",{"children":["$","bdi",null,{"children":["#","CoreWeave"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","meta",{"children":["$","bdi",null,{"children":["#","Meta"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10901",{"href":"/en/news/اتحادیه-اروپا-ai-act-2025-را-با-kill-switch-برای-مدلهای-front","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-20T07:54:53.000Z","children":"November 20, 2025"}],["$","h3",null,{"children":"اتحادیه اروپا AI Act 2025 را با Kill Switch برای مدل‌های frontier اجرایی کرد"}],["$","p",null,{"children":"OpenAI و Google اعلام کردند مدل‌های frontier را در اروپا محدود یا مسدود می‌کنند، شکاف دیجیتال بزرگ‌تر می‌شود."}]]}],["$","$L3","legacy-11292",{"href":"/en/news/ظرفیت-و-توان-محاسباتی-مدلهای-هوش-مصن","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-29T21:21:35.000Z","children":"November 30, 2025"}],["$","h3",null,{"children":"ظرفیت و توان محاسباتی مدل‌های هوش مصنوعی هر ۷ ماه دو برابر می‌شود"}],["$","p",null,{"children":"این یعنی ما در وسط یک شتاب انفجاری در AI هستیم، از تولید محتوا و ابزارهای عمومی تا کاربردهای تخصصی و زیرساختی."}]]}],["$","$L3","legacy-11258",{"href":"/en/news/افزایش-فروش-اوراق-بدهی-و-تأمین-مالی-برا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-28T15:57:25.000Z","children":"November 28, 2025"}],["$","h3",null,{"children":"افزایش فروش اوراق بدهی و تأمین مالی برای غول‌های AI"}],["$","p",null,{"children":"هرچند تامین این سرمایه عظیم نشانه اعتماد بازار است، اما این حجم بدهی، حساسیت بازار مالی را نسبت به وضعیت شرکت‌ها بالا می‌برد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/هشدار-مدیرعامل-google-deepmind-درباره-تکرار-اشتباه","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"هشدار مدیرعامل Google DeepMind درباره تکرار اشتباهات شبکه‌های اجتماعی"}]]}],["$","$L3",null,{"href":"/en/news/پژوهشی-جدید-در-google-deepmind-کمبود-دادههای-آموز","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"پژوهشی جدید در Google DeepMind: کمبود داده‌های آموزش AI قابل استفاده"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"مسئول امور مالی xAI به استخدام OpenAI درآمد. | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"OpenAI اعلام کرده Mike Liberatore، که اخیراً CFO در xAI بود، به تیمش پیوسته و مسئول امور مالی کسب‌وکاری (business finance) شده است. او مستقیماً به CFO اصلی گزارش خواهد داد و با تیمی کار خواهد کرد که مسئول گسترش دسترسی به محاسبات برای OpenAI است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%B3%D8%A6%D9%88%D9%84-%D8%A7%D9%85%D9%88%D8%B1-%D9%85%D8%A7%D9%84%DB%8C-xai-%D8%A8%D9%87-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-openai-%D8%AF%D8%B1%D8%A2%D9%85%D8%AF/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%85%D8%B3%D8%A6%D9%88%D9%84-%D8%A7%D9%85%D9%88%D8%B1-%D9%85%D8%A7%D9%84%DB%8C-xai-%D8%A8%D9%87-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-openai-%D8%AF%D8%B1%D8%A2%D9%85%D8%AF/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%B3%D8%A6%D9%88%D9%84-%D8%A7%D9%85%D9%88%D8%B1-%D9%85%D8%A7%D9%84%DB%8C-xai-%D8%A8%D9%87-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-openai-%D8%AF%D8%B1%D8%A2%D9%85%D8%AF/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%B3%D8%A6%D9%88%D9%84-%D8%A7%D9%85%D9%88%D8%B1-%D9%85%D8%A7%D9%84%DB%8C-xai-%D8%A8%D9%87-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-openai-%D8%AF%D8%B1%D8%A2%D9%85%D8%AF/"}],["$","meta","16",{"property":"og:title","content":"مسئول امور مالی xAI به استخدام OpenAI درآمد."}],["$","meta","17",{"property":"og:description","content":"OpenAI اعلام کرده Mike Liberatore، که اخیراً CFO در xAI بود، به تیمش پیوسته و مسئول امور مالی کسب‌وکاری (business finance) شده است. او مستقیماً به CFO اصلی گزارش خواهد داد و با تیمی کار خواهد کرد که مسئول گسترش دسترسی به محاسبات برای OpenAI است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D9%85%D8%B3%D8%A6%D9%88%D9%84-%D8%A7%D9%85%D9%88%D8%B1-%D9%85%D8%A7%D9%84%DB%8C-xai-%D8%A8%D9%87-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-openai-%D8%AF%D8%B1%D8%A2%D9%85%D8%AF/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]}]}],"$L2a"]}]
+f:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+15:true
+2d:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","24",{"property":"og:image:alt","content":"مسئول امور مالی xAI به استخدام OpenAI درآمد."}]
+1c:["$","meta","25",{"property":"og:type","content":"article"}]
+1d:["$","meta","26",{"property":"article:published_time","content":"2025-09-16T10:26:13.000Z"}]
+1e:["$","meta","27",{"property":"article:modified_time","content":"2025-09-16T10:27:03.000Z"}]
+1f:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+20:["$","meta","29",{"name":"twitter:title","content":"مسئول امور مالی xAI به استخدام OpenAI درآمد."}]
+21:["$","meta","30",{"name":"twitter:description","content":"OpenAI اعلام کرده Mike Liberatore، که اخیراً CFO در xAI بود، به تیمش پیوسته و مسئول امور مالی کسب‌وکاری (business finance) شده است. او مستقیماً به CFO اصلی گزارش خواهد داد و با تیمی کار خواهد کرد که مسئول گسترش دسترسی به محاسبات برای OpenAI است."}]
+22:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+23:["$","meta","32",{"name":"twitter:image:alt","content":"مسئول امور مالی xAI به استخدام OpenAI درآمد."}]
+24:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+25:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+26:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+27:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+28:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+29:["$","$L2d","38",{}]
+2a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

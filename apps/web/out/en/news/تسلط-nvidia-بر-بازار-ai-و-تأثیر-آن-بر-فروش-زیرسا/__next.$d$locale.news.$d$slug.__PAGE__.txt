@@ -1,0 +1,228 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T773,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/تسلط-nvidia-بر-بازار-ai-و-تأثیر-آن-بر-فروش-زیرسا#article","headline":"تسلط NVIDIA بر بازار AI و تأثیر آن بر فروش زیرساخت و مصرف GPU","description":"تحلیلگران در Barron’s گزارش کرده‌اند که حتی با افت ۲.۶٪ ارزش سهام Nvidia، تحلیلگران دید مثبت نسبت به روند بلندمدت AI دارند. انتظار می‌رود درآمد Nvidia در سال ۲۰۲۶ حدود ۷٪ بالاتر از انتظارات باشد و بازار GPU همچنان محوری در رشد زیرساخت باشد.","inLanguage":"en-US","datePublished":"2025-07-27T18:15:24.000Z","dateModified":"2025-09-18T16:08:13.000Z","articleSection":"هوش مصنوعی","keywords":"AI, GPU, Nvidia, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/تسلط-nvidia-بر-بازار-ai-و-تأثیر-آن-بر-فروش-زیرسا"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/تسلط-nvidia-بر-بازار-ai-و-تأثیر-آن-بر-فروش-زیرسا#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/تسلط-nvidia-بر-بازار-ai-و-تأثیر-آن-بر-فروش-زیرسا"}]}]}4:T278b,<ul>
+<li>طبق آخرین گزارش <a href="https://www.ainvest.com/news/nvidia-ai-dominance-unstoppable-growth-engine-overvalued-hype-2507-25/" target="_blank">AInvest</a>، تسلط NVIDIA در سامانه‌های AI و GPU باعث ایجاد چرخه «تقاضای ابری → فروش GPU → رشد AI» شده است. کلان‌مقیاس‌ترین شرکت‌ها مثل AWS، Microsoft و Google از تراشه‌های GB200 و Blackwell استفاده کرده‌اند که تمرکز روی پردازش AI را بیشتر کرده است.</li>
+
+<li>تحلیلگران در Barron’s گزارش کرده‌اند که حتی با افت ۲.۶٪ ارزش سهام Nvidia، تحلیلگران دید مثبت نسبت به روند بلندمدت AI دارند. انتظار می‌رود درآمد Nvidia در سال ۲۰۲۶ حدود ۷٪ بالاتر از انتظارات باشد و بازار GPU همچنان محوری در رشد زیرساخت باشد.</li>
+</ul>
+
+<h4>تحلیل اختصاصی:</h4>
+
+<ul>
+<li>Nvidia به‌عنوان تولیدکننده اصلی تراشه‌های AI، یک ستون محوری در زیرساخت AI جهانی محسوب می‌شود و توسعه ابری AI مستقیماً به فروش GPU و رشد این شرکت متصل است.</li>
+
+<li>شرکت‌های ابری بزرگ باید برای تأمین تقاضای AI، سرمایه‌گذاری بیشتری روی تراشه‌ها انجام دهند؛ این موضوع فرصت و چالش هم‌زمان برای اکوسیستم تولید تراشه فراهم می‌کند.</li>
+
+<li>کشورها و شرکت‌های منطقه‌ای باید مدل خودکفایی یا تنوع تأمین تراشه را در سیاست AI لحاظ کنند.</li>
+</ul>
+
+<h3>NVIDIA؛ سلطان بلامنازع بازار AI</h3>
+
+<ul>
+<li><strong>سهم بازار AI accelerators</strong>: حدود <strong>۸۰٪</strong> بازار جهانی پردازنده‌های شتاب‌دهنده‌ی AI را در اختیار دارد.</li>
+
+<li><strong>حاکمیت از طریق اکوسیستم CUDA</strong>: بیش از <strong>۵۰ هزار توسعه‌دهنده</strong> و بیش از <strong>۹۰٪ مراکز تحقیقاتی AI</strong> از CUDA استفاده می‌کنند و این یک اثر شبکه‌ای قدرتمند ایجاد کرده است.</li>
+</ul>
+<hr>
+<h3>درآمد و رشد انفجاری در فروش زیرساخت (Cloud / Data Center)</h3>
+
+<ul>
+<li>در <strong>سه‌ماهه چهارم سال مالی ۲۰۲۵</strong>، بخش دیتا سنتر NVIDIA درآمدی معادل <strong>۳۵.۶ میلیارد دلار</strong> کسب کرد؛ رشد سالانه حدود <strong>۹۳٪</strong> و رشد سه‌ماهه حدود <strong>۱۶٪</strong>.</li>
+
+<li>این بخش حدود <strong>۸۸٪</strong> از کل درآمد NVIDIA را تشکیل می‌دهد و به تنهایی شرکت را تبدیل به ستون فقرات زیرساخت AI کرده است.</li>
+</ul>
+<hr>
+<h3>نوآوری در معماری GPU و تقاضای فزاینده</h3>
+
+<ul>
+<li>چیپ‌های <strong>معماری Blackwell</strong> مانند <strong>B100 / B200</strong> با حافظه HBM3e و کارایی چندبرابری نسبت به نسل قبل (Hopper) عرضه شدند.</li>
+
+<li>تمام تولیدات ۲۰۲۵ این تراشه‌ها قبل از عرضه فروخته شد و صف سفارشات تا ۱۲ ماه آینده پر است.</li>
+</ul>
+<hr>
+<h3>تاثیر بر مصرف GPU و تقاضای زیرساخت</h3>
+
+<ul>
+<li>هیولای محاسباتی <strong>Colossus</strong> از xAI شامل <strong>۱۵۰ هزار H100، ۵۰ هزار H200 و ۳۰ هزار GB200</strong> است و قرار است به یک میلیون GPU برسد؛ این نمونه نشان‌دهنده تقاضای عظیم است که از عرضه نیز پیشی گرفته است.</li>
+
+<li>شرکت‌هایی مانند AWS، Google و Microsoft با استفاده از سامانه‌های <strong>DGX GB200 / SuperPod</strong> زیرساخت داده‌ای خود را مبتنی بر GPUهای NVIDIA شکل می‌دهند.</li>
+</ul>
+<hr>
+<h3>فشار بر زیرساخت انرژی و برق</h3>
+
+<ul>
+<li>مصرف برق توسط داده‌سنترها در آمریکا به‌خصوص مراکز AI افزایش شدیدی یافته است؛ در سال ۲۰۲۳، حدود <strong>۴.۴٪</strong> برق مصرفی کل کشور مربوط به مراکز داده بود.</li>
+
+<li>طبق گزارش IEA، مصرف برق جهانی مراکز داده تا سال ۲۰۳۰ بیش از دو برابر شده و به حدود <strong>۹۴۵ TWh</strong> خواهد رسید؛ بخش زیادی از آن ناشی از AI است.</li>
+</ul>
+<hr>
+<h3>ریسک‌ها و چالش‌های پایداری</h3>
+
+<ul>
+<li><strong>زیرساخت برق و پایداری شبکه</strong> با سرعت رشد غیرمنتظره مصرف، پشت سر نمی‌ماند؛ اپراتور PJM هشدار داده که کمبود ظرفیت می‌تواند با توسعه مراکز داده هماهنگ نباشد.</li>
+
+<li><strong>هزینه‌های زیست‌محیطی</strong>: انتشار کربن، مصرف آب و مالیات سلامت عمومی برای مراکزی که عمدتاً وابسته به سوخت‌های فسیلی هستند، در حال افزایش است.</li>
+
+<li><strong>سیاست‌های انرژی</strong>: طرح دولت ترامپ برای تسهیل پروژه‌‌های عظیم AI با کاهش مقررات زیست‌محیطی و به تاخیر انداختن بررسی‌های عمومی با اعتراض گروه‌های محیط‌زیستی مواجه شده است.</li>
+</ul>
+
+<h3>جمع‌بندی تحلیلی نهایی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>موضوع</th>
+<th>وضعیت NVIDIA و بازار AI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>سهم بازار</td>
+<td>~80-90٪ تسلط در GPUهای AI</td>
+</tr>
+<tr>
+<td>رشد مالی</td>
+<td>بخش دیتاسنتر درآمد ۳۵.۶ میلیارد دلار در Q4 2025</td>
+</tr>
+<tr>
+<td>فشار انرژی</td>
+<td>نرخ مصرف برق مراکز دیتا ~۴٪ کل مصرف آمریکا در 2023</td>
+</tr>
+<tr>
+<td>زیرساخت و شبکه</td>
+<td>عدم توازن بین رشد مراکز داده و زیرساخت برق</td>
+</tr>
+<tr>
+<td>تهدیدهای محیطی</td>
+<td>افزایش انتشار کربن، مصرف آب و تأثیرات اجتماعی</td>
+</tr>
+<tr>
+<td>خطر رقابتی</td>
+<td>AMD (5٪)، Intel و رقبای دیگر، اما اکوسیستم CUDA همچنان قوی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>توصیه‌های راهبردی برای بازیگران اقتصادی و فناورانه</h3>
+
+<ul>
+<li><strong>تنوع در اکوسیستم محاسبات</strong>: استفاده از تراشه‌های جایگزین (مثلاً AMD یا معماری‌های جدید) برای کاهش ریسک وابستگی.</li>
+
+<li><strong>سیاست انرژی پایدار</strong>: سرمایه‌گذاری در انرژی‌های تجدیدپذیر، ساخت نیروگاه‌های برقی اختصاصی توسط شرکت‌های فناوری.</li>
+
+<li><strong>افزایش راندمان مصرف انرژی</strong>: استفاده از معماری‌های مدل قابل مقیاس، ابری شدن بهینه، استفاده از تکنیک‌هایی مانند mixture-of-experts برای کاهش مصرف.</li>
+
+<li><strong>ملاحظات زیست‌محیطی و اجتماعی</strong>: نظارت بر ساخت مراکز داده در مناطق کم‌آب یا کم‌توان، با حقوق بومی و مشارکت جوامع محلی.</li>
+</ul>
+<hr>
+<h3>منابع کلیدی</h3>
+
+<ul>
+<li>گزارش CBS News درباره مصرف برق مراکز داده در آمریکا</li>
+
+<li>پیش‌بینی IEA برای افزایش برق مصرفی مراکز داده جهانی تا ۲۰۳۰</li>
+
+<li>توصیه EIA درباره رشد مصرف برق در آمریکا تا سال ۲۰۲۶</li>
+
+<li>جزئیات بازار GPU و سلطه NVIDIA با داده‌های مالی Q4 FY2025</li>
+
+<li>توسعه ابَرکامپیوتر Colossus و مصرف عظیم GPU</li>
+</ul>
+ 
+ 
+ 
+ 
+ <h3>  تسلط NVIDIA بر بازار AI: عددها و سهم واقعی</h3>
+<ul>
+<li>
+<p>در سال مالی منتهی به <strong>۲۰۲۵</strong>، بخش دیتاسنتر NVIDIA <strong>۳۵.۶ میلیارد دلار</strong> درآمد داشته که <strong>۸۸٪ از درآمد کلی شرکت</strong> را تشکیل می‌دهد؛ رشدی سالانه <strong>۹۳٪</strong> و ماه به ماه <strong>۱۶٪</strong>.</p>
+</li>
+<li>
+<p>مدل‌های <strong>Blackwell / GB200</strong> با حافظه ۱۹۲ GB HBM3 شناخته‌شده‌ترین شتاب‌دهنده‌های AI هستند و توسط شرکت‌هایی چون <strong>AWS، Microsoft و Google</strong> برای آموزش LLMها استفاده می‌شوند.</p>
+</li>
+<li>
+<p>با تسریع استفاده AI، مصرف محاسباتی <strong>ده برابر</strong> نسبت به سال گذشته افزایش یافته است؛ تأثیر مستقیم بر فروش GPUهای NVIDIA دارد.<br><br></p>
+<h3>شاخص‌های عملکرد اقتصادی و مالی NVIDIA</h3>
+
+<table>
+<thead>
+<tr>
+<th>شاخص</th>
+<th>مقدار / تفصیل</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>درآمد منابع داده‌ مرکز</td>
+<td>۳۵.۶ میلیارد دلار در Q4 FY2025</td>
+</tr>
+<tr>
+<td>سهم از درآمد کلی</td>
+<td>۸۸٪</td>
+</tr>
+<tr>
+<td>رشد سالانه</td>
+<td>۹۳٪</td>
+</tr>
+<tr>
+<td>پیش‌بینی رشد سال‌های آتی</td>
+<td>~۲۰٪ CAGR</td>
+</tr>
+<tr>
+<td>ارزش بازار</td>
+<td>بیش از ۴ تریلیون دلار تا ژوئیه ۲۰۲۵</td>
+</tr>
+</tbody>
+</table>
+
+</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-27T18:15:24.000Z","children":"July 27, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["4"," ","min read"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"تسلط NVIDIA بر بازار AI و تأثیر آن بر فروش زیرساخت و مصرف GPU"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"تحلیلگران در Barron’s گزارش کرده‌اند که حتی با افت ۲.۶٪ ارزش سهام Nvidia، تحلیلگران دید مثبت نسبت به روند بلندمدت AI دارند. انتظار می‌رود درآمد Nvidia در سال ۲۰۲۶ حدود ۷٪ بالاتر از انتظارات باشد و بازار GPU همچنان محوری در رشد زیرساخت باشد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-12778",{"href":"/en/news/انویدیا-پلتفرم-rubin-را-برای-ai-نسل-بعدی-معرف","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-10T08:00:10.000Z","children":"January 10, 2026"}],["$","h3",null,{"children":"انویدیا پلتفرم Rubin را برای AI نسل بعدی معرفی کرد"}],["$","p",null,{"children":"AI enterprise را تحول می‌بخشد، ممکن است ۳۰٪ سرعت training افزایش یابد."}]]}],["$","$L3","legacy-12760",{"href":"/en/news/انویدیا-rtx-50-series-را-با-ai-boost-رونمایی-کرد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-09T08:18:24.000Z","children":"January 9, 2026"}],["$","h3",null,{"children":"انویدیا RTX 50 series را با AI Boost رونمایی کرد"}],["$","p",null,{"children":"گیمینگ را تحول می‌بخشد، ممکن است ۳۰٪ عملکرد کارت گرافیک افزایش یابد."}]]}],["$","$L3","legacy-11785",{"href":"/en/news/وزارت-دادگستری-آمریکا-تعطیل-شبکه-قاچا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-10T08:36:14.000Z","children":"December 10, 2025"}],["$","h3",null,{"children":"وزارت دادگستری آمریکا: تعطیل شبکه قاچاق فناوری AI مرتبط با چین، توقیف ۵۰ میلیون دلار GPU پیشرفته"}],["$","p",null,{"children":"امنیت فناوری را تقویت می‌کند، ممکن است ۲۰٪ قاچاق AI را کاهش دهد و تنش ژئوپلیتیک آمریکا-چین را افزایش دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/چین-ایجاد-ائتلافهای-صنعتی-برای-توسعه","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"چین ایجاد ائتلاف‌های صنعتی برای توسعه اکوسیستم داخلی AI"}]]}],["$","$L3",null,{"href":"/en/news/مصرف-برق-در-آمریکا-بالا-رفت؛-بهخاطر-ت","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"مصرف برق در آمریکا بالا رفت؛ به‌خاطر تقاضا برای مراکز داده AI"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"تسلط NVIDIA بر بازار AI و تأثیر آن بر فروش زیرساخت و مصرف GPU | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"تحلیلگران در Barron’s گزارش کرده‌اند که حتی با افت ۲.۶٪ ارزش سهام Nvidia، تحلیلگران دید مثبت نسبت به روند بلندمدت AI دارند. انتظار می‌رود درآمد Nvidia در سال ۲۰۲۶ حدود ۷٪ بالاتر از انتظارات باشد و بازار GPU همچنان محوری در رشد زیرساخت باشد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%B3%D9%84%D8%B7-nvidia-%D8%A8%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-ai-%D9%88-%D8%AA%D8%A3%D8%AB%DB%8C%D8%B1-%D8%A2%D9%86-%D8%A8%D8%B1-%D9%81%D8%B1%D9%88%D8%B4-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D8%B3%D9%84%D8%B7-nvidia-%D8%A8%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-ai-%D9%88-%D8%AA%D8%A3%D8%AB%DB%8C%D8%B1-%D8%A2%D9%86-%D8%A8%D8%B1-%D9%81%D8%B1%D9%88%D8%B4-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%B3%D9%84%D8%B7-nvidia-%D8%A8%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-ai-%D9%88-%D8%AA%D8%A3%D8%AB%DB%8C%D8%B1-%D8%A2%D9%86-%D8%A8%D8%B1-%D9%81%D8%B1%D9%88%D8%B4-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%B3%D9%84%D8%B7-nvidia-%D8%A8%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-ai-%D9%88-%D8%AA%D8%A3%D8%AB%DB%8C%D8%B1-%D8%A2%D9%86-%D8%A8%D8%B1-%D9%81%D8%B1%D9%88%D8%B4-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7/"}],["$","meta","16",{"property":"og:title","content":"تسلط NVIDIA بر بازار AI و تأثیر آن بر فروش زیرساخت و مصرف GPU"}],["$","meta","17",{"property":"og:description","content":"تحلیلگران در Barron’s گزارش کرده‌اند که حتی با افت ۲.۶٪ ارزش سهام Nvidia، تحلیلگران دید مثبت نسبت به روند بلندمدت AI دارند. انتظار می‌رود درآمد Nvidia در سال ۲۰۲۶ حدود ۷٪ بالاتر از انتظارات باشد و بازار GPU همچنان محوری در رشد زیرساخت باشد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%AA%D8%B3%D9%84%D8%B7-nvidia-%D8%A8%D8%B1-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-ai-%D9%88-%D8%AA%D8%A3%D8%AB%DB%8C%D8%B1-%D8%A2%D9%86-%D8%A8%D8%B1-%D9%81%D8%B1%D9%88%D8%B4-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}]
+f:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+15:true
+2f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1c:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1d:["$","meta","24",{"property":"og:image:alt","content":"تسلط NVIDIA بر بازار AI و تأثیر آن بر فروش زیرساخت و مصرف GPU"}]
+1e:["$","meta","25",{"property":"og:type","content":"article"}]
+1f:["$","meta","26",{"property":"article:published_time","content":"2025-07-27T18:15:24.000Z"}]
+20:["$","meta","27",{"property":"article:modified_time","content":"2025-09-18T16:08:13.000Z"}]
+21:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","29",{"name":"twitter:title","content":"تسلط NVIDIA بر بازار AI و تأثیر آن بر فروش زیرساخت و مصرف GPU"}]
+23:["$","meta","30",{"name":"twitter:description","content":"تحلیلگران در Barron’s گزارش کرده‌اند که حتی با افت ۲.۶٪ ارزش سهام Nvidia، تحلیلگران دید مثبت نسبت به روند بلندمدت AI دارند. انتظار می‌رود درآمد Nvidia در سال ۲۰۲۶ حدود ۷٪ بالاتر از انتظارات باشد و بازار GPU همچنان محوری در رشد زیرساخت باشد."}]
+24:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+25:["$","meta","32",{"name":"twitter:image:alt","content":"تسلط NVIDIA بر بازار AI و تأثیر آن بر فروش زیرساخت و مصرف GPU"}]
+26:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+27:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+28:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+29:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2a:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2b:["$","$L2f","38",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

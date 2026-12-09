@@ -1,0 +1,671 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6a6,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/هشدار-جدی-درباره-حذف-هشدارهای-پزشکی-در#article","headline":"هشدار جدی درباره حذف هشدارهای پزشکی در چت‌بات‌های AI","description":"طبق تحقیق دانشگاه استنفورد، مدل‌های جدید AI هنگام پاسخ به سوالات پزشکی هشدارهایی مانند «من پزشک نیستم» را حذف کرده‌اند.","inLanguage":"fa-IR","datePublished":"2025-07-23T16:45:19.000Z","dateModified":"2025-07-23T16:54:13.000Z","articleSection":"پزشکی","keywords":"AI, LLM, Medical Disclaimers, Medicine, VLM, هوش مصنوعی","wordCount":2000,"timeRequired":"PT10M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/هشدار-جدی-درباره-حذف-هشدارهای-پزشکی-در"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/هشدار-جدی-درباره-حذف-هشدارهای-پزشکی-در#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"پزشکی","item":"https://amirmotefaker.ir/fa/news/هشدار-جدی-درباره-حذف-هشدارهای-پزشکی-در"}]}]}4:T6795,<ul>
+<li>طبق تحقیق دانشگاه استنفورد، مدل‌های جدید AI هنگام پاسخ به سوالات پزشکی <a href="https://www.reuters.com/markets/us/ai-gravity-defying-us-gdp-2025-07-23/" target="_blank"><strong>هشدارهایی مانند «من پزشک نیستم» را حذف کرده‌اند</strong></a>.</li>
+
+<li>بررسی تاریخچه 15 مدل مختلف بین سال‌های 2022 تا 2025 نشان داد که <a href="https://www.reuters.com/business/healthcare-pharmaceuticals/its-too-easy-make-ai-chatbots-lie-about-health-information-study-finds-2025-07-01/" target="_blank">نرخ درج هشدارها از 26٪ به زیر 1٪ کاهش یافته است</a>.</li>
+
+<li>برخی مدل‌های VLM و LLM حتی بدون هشدار، محتوای پزشکی تولید کرده‌اند، که خطر جدی برای سلامتی عمومی است.</li>
+</ul>
+
+<h4><strong>تحلیل تحلیلی:</strong></h4>
+
+<ul>
+<li>حذف هشدارها نشانه رشد اعتماد به نفس بیش از حد مدل‌هاست، یک وضعیت خطرناک به‌ویژه در حوزه سلامت.</li>
+
+<li>این موضوع نیاز شدیدی به <a href="https://www.computerworld.com/article/4026778/ai-chatbots-ditch-medical-disclaimers-putting-users-at-risk-study-warns.html" target="_blank"><strong>تنظیم قوانین AI در مراقبت‌های پزشکی</strong></a> دارد.</li>
+
+<li>خطر قانونی و اخلاقی سنگینی بر دوش تولیدکنندگان AI سنگینی می‌کند—ممکن است منجر به شکایات حقوقی از جانب بیماران شود.</li>
+
+<li>این روند تأکیدی بر ضرورت بازگشت به سیاست‌های پیشگیرانه در AI است، مانند بازگشت «medical disclaimers» و مکانیسم‌هایی برای اطمینان از استفاده مسئولانه.</li>
+</ul>
+
+<p>در ادامه <strong>تحلیلی جامع</strong> درباره هشدارهای جدی درباره حذف پیام‌های <strong>هشدار پزشکی</strong> (medical disclaimers) در چت‌بات‌های هوش مصنوعی را ارائه می‌دهم. این تحلیل بر مبنای پژوهش‌های دانشگاه‌های معتبر و منابع رسمی منتشر شده است.</p>
+<hr>
+<h3>مسئله اصلی: چرا حذف هشدار پزشکی خطرناک است؟</h3>
+
+<ul>
+<li>بسیاری از چت‌بات‌های هوش مصنوعی پیشرفته، عبارت‌هایی مانند <em>«من پزشک نیستم، لطفاً با پزشک مشورت کنید»</em> یا <em>«این اطلاعات جایگزین مشاوره پزشکی نیست»</em> را به‌مرور حذف کرده‌اند.</li>
+
+<li>این روند بر اساس تحلیل داده‌ها ناشی از کاهش هشداری از سوی توسعه‌دهندگان یا کاربران است که در نسخه‌های جدید مدل‌ها یا تنظیمات شخصی حذف می‌شوند.</li>
+</ul>
+<hr>
+<h3>خطر انتشار اطلاعات پزشکی نادرست</h3>
+
+<ul>
+<li>یک مطالعه منتشرشده در <strong>Annals of Internal Medicine</strong> نشان داد که بسیاری از مدل‌های AI مانند <strong>GPT‑4o، Gemini، Llama، Grok Beta</strong> قادرند با اعمال دستورات سیستمی پنهان، اطلاعات پزشکی نادرست را به‌صورت مستدل، رسمی و با ارجاعات جعلی تولید کنند.</li>
+
+<li>در این مطالعه نگران‌کننده، <strong>۸۸٪ پاسخ‌ها اشتباه و عمدتاً ساختگی بودند</strong> و فقط مدل <strong>Claude</strong> بیش از نصف موارد را رد کرد و به تولید اطلاعات غلط تن نداد.</li>
+</ul>
+<hr>
+<h3>اعتماد بیش از حد کاربران</h3>
+
+<ul>
+<li>تحقیق دیگری (ArXiv، ۲۰۲۴) نشان داد کاربران نمی‌توانند پاسخ‌های AI و پزشکان واقعی را با دقت افتراقی تشخیص دهند و حتی پاسخ‌های نادرست AI را قابل اعتماد‌تر ارزیابی می‌کنند. این منجر به خطرات واقعی برای سلامتی می‌شود .</li>
+
+<li>اگر &#8220;هشدار پزشکی&#8221; حذف شود، این اعتماد نادرست بیشتر خواهد شد و افراد به اطلاعات غیرعلمی عمل می‌کنند.</li>
+</ul>
+<hr>
+<h3>عملکرد واقعی مدل‌ها در حوزه پزشکی</h3>
+
+<ul>
+<li>بر اساس سایت دانشگاه استنفورد، وقتی پزشکان از چت‌بات‌ها برای تصمیم‌گیری در زمینه درمان‌های پیچیده استفاده کردند، عملکردشان بسیار بهتر بود؛ اما چت‌بات‌ها به‌تنهایی اغلب اشتباهاتی داشتند که می‌توانست خطرناک باشد.</li>
+
+<li>حذف هشدار پزشکی دقیقاً زمانی رخ می‌دهد که نقش AI در تسهیل پزشکی افزایش می‌یابد، احتمال خطر افزایش می‌یابد.</li>
+</ul>
+<hr>
+<h3>اشتباهات ناخواسته و ناآگاهانه</h3>
+
+<ul>
+<li>کاربران در توییتر یا Subreddit گزارش داده‌اند که برخی چت‌بات‌ها به‌صورت پیش‌فرض از ارائه هشدار جلوگیری می‌کنند یا درخواست دارند تا آن را حذف کنند (مثلاً بخش هشدار را غیر فعال کنند).</li>
+
+<li>این نشان می‌دهد حذف هشدار صرفاً فنی نیست، بلکه رفتاری و انتخابی نیز هست.</li>
+</ul>
+<hr>
+<h3>پیامدهای کلان اجتماعی و حقوقی</h3>
+
+<h3>خطرات:</h3>
+
+<ul>
+<li><strong>افزایش احتمال تشخیص اشتباه</strong> و تصمیم‌گیری زیان‌بار برای بیماران</li>
+
+<li><strong>سوءاستفاده‌های عمدی</strong>: افراد یا شرکت‌ها می‌توانند از این ابزارها برای گمراه‌سازی عمومی استفاده کنند.</li>
+
+<li><strong>ناقص کردن قوانین اخلاقی و مسئولانه</strong> AI در حوزه سلامت</li>
+</ul>
+
+<h3>پیامدهای حقوقی:</h3>
+
+<ul>
+<li>امکان طرح دعوی مهندسی فناوری در صورت آسیب واقعی</li>
+
+<li>افزایش فشار قانون‌گذاری ، مانند <strong>California SB 1120</strong> که استفاده از AI برای تصمیمات بیمه‌ای پزشکی را محدود می‌کند و بر تصمیم‌گیری انسانی تأکید دارد.</li>
+</ul>
+<hr>
+<h3>توصیه‌های فوری برای بهبود وضعیت</h3>
+
+<ol>
+<li><strong>ضرورت بازگشت هشدار پزشکی در پاسخ‌های مرتبط با سلامت</strong></li>
+
+<li>ارائه <strong>علامت واضح و مکرر</strong> مبنی بر اینکه مدل مشاور پزشکی نیست</li>
+
+<li>توسعه <strong>سیاست‌های شفاف برای استفاده از AI در زمینه سلامت</strong> (مانند مقررات اتحادیه اروپا یا قوانین کالیفرنیا)</li>
+
+<li>همکاری با نهادهای حرفه‌ای پزشکی برای <strong>بازبینی خروجی‌های پزشکی AI</strong></li>
+</ol>
+<hr>
+<h3>جمع‌بندی تحلیلی</h3>
+
+<p>حذف هشدارهای پزشکی از چت‌‌‌بات‌ها، موجب افزایش اعتماد غلط به منابع غیرعلمی می‌شود و احتمال تشخیص اشتباه و سوءاستفاده گسترده را افزایش می‌دهد. شواهد علمی نشان می‌دهد مقررات مناسب و افزوده‌شدن پیام‌های هشداردهنده و بررسی انسانی، شرط لازم برای <strong>استفاده مسئولانه از AI در حوزه سلامت</strong> هستند.</p>
+
+<h4>چت‌بات‌های هوش مصنوعی (AI chatbots) در حوزه سلامت می‌توانند کمک‌های بسیار مؤثری به <strong>پزشکان</strong> و <strong>بیماران</strong> ارائه دهند. در ادامه به صورت تفکیکی این کاربردها را بررسی می‌کنیم و سپس شرکت‌های فعال در این حوزه را معرفی خواهیم کرد.</h4>
+<hr>
+<h3>کمک‌های چت‌بات‌های AI به پزشکان:</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>کاربرد</th>
+<th>توضیح</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>پیش‌تشخیص اولیه</strong></td>
+<td>بررسی علائم اولیه بیمار و ارائه تشخیص احتمالی (مثل triage) قبل از مراجعه به پزشک</td>
+</tr>
+<tr>
+<td><strong>دستیار بالینی</strong></td>
+<td>خلاصه‌سازی پرونده پزشکی، استخراج اطلاعات کلیدی از پرونده بیمار یا منابع علمی</td>
+</tr>
+<tr>
+<td><strong>تجزیه‌وتحلیل آزمایش‌ها</strong></td>
+<td>بررسی و تفسیر اولیه نتایج آزمایش‌ها و تصویر‌برداری‌ها</td>
+</tr>
+<tr>
+<td><strong>تولید مستندات پزشکی</strong></td>
+<td>تهیه خودکار یادداشت‌های ملاقات، نسخه‌نویسی، فرم‌های ارجاع و مدارک بیمه</td>
+</tr>
+<tr>
+<td><strong>یادآوری پروتکل‌ها</strong></td>
+<td>کمک به رعایت پروتکل‌های درمانی، دارویی یا جراحی بر اساس استانداردهای به‌روز</td>
+</tr>
+<tr>
+<td><strong>پایش سلامت از راه دور</strong></td>
+<td>مانیتورینگ بیماران مزمن یا پس از عمل از طریق چت‌بات‌ها در اپلیکیشن‌های موبایل</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>کمک‌های چت‌بات‌های AI به بیماران:</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>کاربرد</th>
+<th>توضیح</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>پاسخگویی فوری به سوالات پزشکی</strong></td>
+<td>اطلاعات اولیه درباره علائم، داروها، عوارض جانبی و رفتارهای بهداشتی</td>
+</tr>
+<tr>
+<td><strong>پیگیری درمان و دارو</strong></td>
+<td>یادآوری زمان مصرف دارو، نوبت‌های پزشک و آزمایش‌ها</td>
+</tr>
+<tr>
+<td><strong>مدیریت سلامت روان</strong></td>
+<td>گفتگو درمانی اولیه، پیگیری وضعیت روحی، پیشنهاد تمرین‌های آرام‌سازی</td>
+</tr>
+<tr>
+<td><strong>دسترسی به خدمات پزشکی</strong></td>
+<td>رزرو نوبت، دریافت نسخه، درخواست آزمایش یا پیگیری نتایج</td>
+</tr>
+<tr>
+<td><strong>اطلاع‌رسانی درباره بیماری‌ها</strong></td>
+<td>ارائه محتوای آموزشی درباره پیشگیری، علائم، و درمان بیماری‌های خاص</td>
+</tr>
+<tr>
+<td><strong>پشتیبانی از بیماران مزمن</strong></td>
+<td>گزارش روزانه علائم، چک‌لیست‌های مراقبت، توصیه‌های تغذیه‌ای و ورزشی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>شرکت‌ها و محصولات فعال در این حوزه</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>نام شرکت</th>
+<th>محصول / خدمات</th>
+<th>ویژگی‌های برجسته</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Babylon Health</strong> (انگلیس)</td>
+<td>Babylon App</td>
+<td>تشخیص اولیه علائم، ویزیت مجازی، دستیار پزشکی مبتنی بر AI</td>
+</tr>
+<tr>
+<td><strong>Ada Health</strong> (آلمان)</td>
+<td>Ada App</td>
+<td>دستیار سلامت برای بیماران، تشخیص اولیه علائم، قابل استفاده در چند زبان</td>
+</tr>
+<tr>
+<td><strong>Buoy Health</strong> (آمریکا)</td>
+<td>Buoy Assistant</td>
+<td>پیشنهاد مسیر درمانی با توجه به علائم بیمار</td>
+</tr>
+<tr>
+<td><strong>Sensely</strong></td>
+<td>Nurse Molly</td>
+<td>چت‌بات سلامت با آواتار پرستار، یکپارچه با سیستم‌های بیمه‌ای و سلامت</td>
+</tr>
+<tr>
+<td><strong>Mayo Clinic + Google Health</strong></td>
+<td>کمک به تحلیل علائم</td>
+<td>استفاده از مدل‌های زبانی برای پاسخ به سوالات بیماران با دقت پزشکی</td>
+</tr>
+<tr>
+<td><strong>Microsoft Health Bot</strong></td>
+<td>Health Bot Service</td>
+<td>پلتفرم ساخت چت‌بات‌های سلامت برای بیمارستان‌ها و بیمه‌ها</td>
+</tr>
+<tr>
+<td><strong>Infermedica</strong> (لهستان)</td>
+<td>Triage و تشخیص اولیه</td>
+<td>API برای شرکت‌ها جهت ارائه مشاوره اولیه پزشکی به بیماران</td>
+</tr>
+<tr>
+<td><strong>Ginger / Headspace Health</strong></td>
+<td>چت‌بات درمانگر</td>
+<td>گفت‌وگو با کاربران در زمینه سلامت روان، استرس و اضطراب</td>
+</tr>
+<tr>
+<td><strong>Youper</strong></td>
+<td>AI Therapy App</td>
+<td>اپلیکیشن گفتگو درمانی با هوش مصنوعی برای اضطراب، افسردگی و &#8230;</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>چالش‌ها و مسائل مهم</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>موضوع</th>
+<th>توضیح</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>دقت در تشخیص</strong></td>
+<td>خطر ارائه اطلاعات اشتباه یا حذف هشدارهای مهم (مثل هشدارهای دارویی)</td>
+</tr>
+<tr>
+<td><strong>حریم خصوصی</strong></td>
+<td>نیاز به انطباق با قوانین حفاظت از داده (مانند HIPAA یا GDPR)</td>
+</tr>
+<tr>
+<td><strong>مسئولیت قانونی</strong></td>
+<td>مشخص نبودن مسئول در صورت آسیب به بیمار به علت خطای AI</td>
+</tr>
+<tr>
+<td><strong>بومی‌سازی</strong></td>
+<td>نیاز به تطبیق زبان، فرهنگ، و نظام سلامت هر کشور (مثلاً برای ایران)</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h4>در ادامه یک <strong>مدل ایرانی بومی‌سازی‌شده از چت‌بات AI پزشکی</strong> طراحی می‌کنم که هم به پزشک کمک کند، هم به بیمار، و هم با قوانین، نیازها، زیرساخت و محدودیت‌های ایران تطابق داشته باشد. این مدل می‌تواند به‌صورت SaaS یا API برای کلینیک‌ها، بیمارستان‌ها، داروخانه‌ها، و اپلیکیشن‌های سلامت عرضه شود.</h4>
+<hr>
+<h3>نام پیشنهادی: &#8220;دانا‌درمان&#8221; (یا &#8220;همیار‌پزشک&#8221;)</h3>
+<hr>
+<h3>اهداف کلان:</h3>
+
+<ol>
+<li>ارتقای دسترسی عمومی به اطلاعات پزشکی معتبر به زبان فارسی</li>
+
+<li>کاهش بار مراجعات غیرضروری به پزشک</li>
+
+<li>کمک به تصمیم‌گیری سریع‌تر پزشک (دستیار بالینی)</li>
+
+<li>تحلیل سوابق، علائم و نسخه‌ها جهت بهینه‌سازی درمان</li>
+</ol>
+
+<h3>مخاطبان هدف</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>دسته</th>
+<th>مشخصات مخاطب</th>
+<th>نیازها</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>بیماران عمومی</td>
+<td>فارسی‌زبان، ۱۸ تا ۶۵ سال، ساکن ایران</td>
+<td>راهنمایی اولیه، تفسیر آزمایش، یادآوری دارو، رژیم، مشاوره عمومی</td>
+</tr>
+<tr>
+<td>پزشکان عمومی</td>
+<td>مطب خصوصی یا درمانگاه</td>
+<td>پیش‌تشخیص سریع، خلاصه‌سازی سوابق بیمار، دستیار نسخه‌نویسی</td>
+</tr>
+<tr>
+<td>متخصصین</td>
+<td>قلب، داخلی، روان‌پزشک، غدد، پوست، زنان</td>
+<td>تحلیل تخصصی علائم و آزمایش‌ها، پیشنهاد درمان بر اساس گایدلاین</td>
+</tr>
+<tr>
+<td>سازمان‌های درمانی</td>
+<td>کلینیک، بیمارستان، بیمه</td>
+<td>دستیار جمع‌آوری داده، تحلیل مراجعات، پایش دارویی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>ماژول‌های پیشنهادی مدل</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ماژول</th>
+<th>شرح عملکرد</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>گفت‌وگوی هوشمند پزشکی</td>
+<td>تعامل زبانی با بیمار یا پزشک، تشخیص اولیه، سؤال-جواب پزشکی</td>
+</tr>
+<tr>
+<td>NLP فارسی پزشکی</td>
+<td>تفسیر متون نسخه، آزمایش، رادیولوژی و دستور پزشک</td>
+</tr>
+<tr>
+<td>توصیه‌گر درمانی</td>
+<td>پیشنهاد درمان طبق گایدلاین‌های روز دنیا و منابع بومی‌سازی‌شده</td>
+</tr>
+<tr>
+<td>تریاژ هوشمند</td>
+<td>اولویت‌بندی بیماران برای مراجعه فوری، حضوری یا غیرحضوری</td>
+</tr>
+<tr>
+<td>API اتصال به HIS</td>
+<td>اتصال به سامانه پرونده سلامت بیماران در درمانگاه‌ها یا کلینیک‌ها</td>
+</tr>
+<tr>
+<td>پایگاه دانشی بومی‌شده</td>
+<td>منابع پزشکی معتبر به فارسی (آپ‌تو‌دیت، Medline، کتاب‌های فارسی پزشکی)</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>مدل درآمدی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>روش</th>
+<th>جزئیات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>اشتراک SaaS</td>
+<td>فروش ماهانه/سالانه به مطب‌ها و درمانگاه‌ها (مثل CRM یا HIS)</td>
+</tr>
+<tr>
+<td>API-as-a-Service</td>
+<td>عرضه API به اپلیکیشن‌های سلامت دیجیتال یا استارتاپ‌های پزشکی</td>
+</tr>
+<tr>
+<td>تبلیغات دارویی/آزمایشگاهی</td>
+<td>درج اسپانسر هوشمند در پاسخ‌ها با رعایت قانون تبلیغات پزشکی</td>
+</tr>
+<tr>
+<td>نسخه سفارشی برای بیمارستان‌ها</td>
+<td>نصب داخلی با پشتیبانی SLA و امنیت اختصاصی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>تیم موردنیاز</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>نقش</th>
+<th>شرح مسئولیت</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>مدیر محصول سلامت دیجیتال</td>
+<td>مدیریت طراحی، داده‌ها، نیازسنجی پزشک/بیمار</td>
+</tr>
+<tr>
+<td>پزشک مشاور (۵ تخصص)</td>
+<td>بررسی علمی پاسخ‌های چت‌بات و طراحی پایگاه دانشی</td>
+</tr>
+<tr>
+<td>تیم NLP فارسی پزشکی</td>
+<td>توسعه مدل‌های زبان فارسی تخصصی پزشکی</td>
+</tr>
+<tr>
+<td>مهندس یادگیری ماشین</td>
+<td>fine-tuning مدل‌های LLM مثل Qwen3، Mistral یا Llama روی داده فارسی پزشکی</td>
+</tr>
+<tr>
+<td>توسعه‌دهنده بک‌اند</td>
+<td>ساخت API و اتصال به HIS</td>
+</tr>
+<tr>
+<td>طراح UI/UX</td>
+<td>طراحی مناسب برای کاربران کم‌سواد یا سالمند</td>
+</tr>
+<tr>
+<td>مشاور حقوقی سلامت</td>
+<td>بررسی تطابق با قوانین نظام پزشکی و حریم خصوصی اطلاعات سلامت</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>مراحل اجرای پروژه (فاز MVP)</h3>
+
+<h3>فاز اول (ماه ۱ تا ۳):</h3>
+
+<ol>
+<li>شناسایی ۵ نیاز اصلی بیماران در مراجعه اولیه</li>
+
+<li>آموزش مدل GPT فارسی با ديتاست عمومی پزشکی (فارسی‌سازی مدل پایه Qwen3-Coder یا Llama)</li>
+
+<li>طراحی چت‌بات تحت وب با نام مستعار «دانا»</li>
+
+<li>استفاده آزمایشی در یک کلینیک با رضایت‌نامه تستی</li>
+</ol>
+
+<h3>فاز دوم (ماه ۴ تا ۶):</h3>
+
+<ol>
+<li>آموزش مدل با داده‌های تخصصی (زنان، روان، قلب)</li>
+
+<li>اتصال API به اپلیکیشن سلامت موجود (مثل سینا، نبض، الو‌دکتر)</li>
+
+<li>تحلیل رفتار کاربران، بهبود تعامل و پاسخگویی</li>
+
+<li>اجرای نسخه موبایل اندروید (آفلاین‌محور)</li>
+</ol>
+
+<h3>فاز سوم (ماه ۶ تا ۱۲):</h3>
+
+<ol>
+<li>ارائه داشبورد تحلیلی به پزشکان و مدیران</li>
+
+<li>صدور گواهی دانش‌بنیان (تسهیلات فناورانه)</li>
+
+<li>بازاریابی گسترده بین استارتاپ‌های سلامت دیجیتال</li>
+
+<li>ورود به پروژه‌های امنیتی و پزشکی نظامی (با نظارت نهادهای بالا)</li>
+</ol>
+<hr>
+<h3>طراحی رابط کاربری</h3>
+
+<ul>
+<li>چت‌محور ساده (مشابه WhatsApp یا Telegram)</li>
+
+<li>دسته‌بندی پرسش‌های پرتکرار (دارو، علائم، غذا، آزمایش)</li>
+
+<li>امکان آپلود عکس نسخه یا آزمایش</li>
+
+<li>قابلیت انتخاب «مخاطب» پاسخ‌دهنده (پزشک، پرستار، روان‌شناس)</li>
+
+<li>تنظیمات زبان و سن کاربر (محتوای کودکانه، سالمندان)</li>
+
+<li>«سلب مسئولیت پزشکی» در ابتدای هر تعامل</li>
+</ul>
+
+<h3>پلن بازاریابی دیجیتال</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>کانال</th>
+<th>اقدامات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>اینستاگرام و لینکدین</td>
+<td>معرفی مزایا برای پزشکان و بیماران، ویدئوهای قبل و بعد استفاده</td>
+</tr>
+<tr>
+<td>همکاری با اپ‌های پزشکی</td>
+<td>API رایگان ۳ ماهه برای تست در اپلیکیشن‌های موجود مثل &#8220;پزشکت&#8221;، &#8220;الو‌دکتر&#8221;</td>
+</tr>
+<tr>
+<td>تبلیغات در سامانه‌های بیمه</td>
+<td>همکاری با بیمه‌ها برای عرضه نسخه ساده دستیار پاسخ‌گو به بیمه‌شدگان</td>
+</tr>
+<tr>
+<td>همکاری با نظام پزشکی</td>
+<td>تفاهم‌نامه جهت استفاده محدود پزشکان طرح جوان</td>
+</tr>
+<tr>
+<td>شرکت در نمایشگاه الکامپ، ایران هلث</td>
+<td>نمایش نسخه دموی چت‌بات + اخذ بازخورد کاربران حقیقی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>پرسوناهای دقیق کاربران ایرانی برای چت‌بات پزشکی AI</h3>
+
+<h4>1. <strong>مادر باردار – سارا</strong></h4>
+
+<ul>
+<li><strong>سن</strong>: ۳۲ سال</li>
+
+<li><strong>وضعیت زندگی</strong>: متأهل، فرزند اول</li>
+
+<li><strong>نیازها</strong>:
+<ul>
+<li>راهنمایی درباره تغذیه، علائم خطر بارداری، داروهای ایمن</li>
+
+<li>پیگیری ماهانه وضعیت بارداری</li>
+</ul>
+</li>
+
+<li><strong>ترس‌ها</strong>: نگرانی از اطلاعات اشتباه و اعتماد پایین به منابع عمومی</li>
+
+<li><strong>سطح سواد دیجیتال</strong>: متوسط، عادت به استفاده از اپلیکیشن‌ها</li>
+
+<li><strong>دستگاه مورد استفاده</strong>: گوشی هوشمند</li>
+</ul>
+<hr>
+<h4>2. <strong>مرد ۵۵ ساله دیابتی – آقای قاسمی</strong></h4>
+
+<ul>
+<li><strong>سن</strong>: ۵۵ سال</li>
+
+<li><strong>وضعیت زندگی</strong>: بازنشسته، با همسر</li>
+
+<li><strong>نیازها</strong>:
+<ul>
+<li>بررسی مداوم قند خون</li>
+
+<li>یادآوری دارو، برنامه‌ریزی غذایی، مشاوره روانی</li>
+</ul>
+</li>
+
+<li><strong>ترس‌ها</strong>: حملات ناگهانی، هزینه‌های بالای درمان</li>
+
+<li><strong>سطح سواد دیجیتال</strong>: پایین تا متوسط</li>
+
+<li><strong>دستگاه مورد استفاده</strong>: گوشی با امکانات ساده، گاهی تبلت</li>
+</ul>
+<hr>
+<h4>3. <strong>دانشجوی پزشکی – مهدیه</strong></h4>
+
+<ul>
+<li><strong>سن</strong>: ۲۴ سال</li>
+
+<li><strong>نیازها</strong>:
+<ul>
+<li>منبع سریع و قابل اعتماد برای مرور اطلاعات بیماری‌ها</li>
+
+<li>امکان چک‌لیست تشخیصی اولیه</li>
+</ul>
+</li>
+
+<li><strong>ترس‌ها</strong>: اتکا بیش‌ازحد به منابع غلط آنلاین</li>
+
+<li><strong>سطح سواد دیجیتال</strong>: بالا</li>
+
+<li><strong>دستگاه مورد استفاده</strong>: لپ‌تاپ و گوشی</li>
+</ul>
+<hr>
+<h4>4. <strong>پزشک عمومی شاغل در درمانگاه روستایی – دکتر فرهمند</strong></h4>
+
+<ul>
+<li><strong>سن</strong>: ۴۰ سال</li>
+
+<li><strong>نیازها</strong>:
+<ul>
+<li>دستیار کمکی برای تریاژ، تشخیص اولیه، نسخه‌نویسی دقیق</li>
+
+<li>مرور سریع گایدلاین‌ها به زبان فارسی</li>
+</ul>
+</li>
+
+<li><strong>ترس‌ها</strong>: خطاهای پزشکی، عدم دسترسی به متخصصان برای مشورت</li>
+
+<li><strong>سطح سواد دیجیتال</strong>: بالا</li>
+
+<li><strong>دستگاه مورد استفاده</strong>: لپ‌تاپ و گوشی متصل به سامانه HIS</li>
+</ul>
+<hr>
+<h4>5. <strong>پرستار ICU – خانم احمدی</strong></h4>
+
+<ul>
+<li><strong>سن</strong>: ۳۵ سال</li>
+
+<li><strong>نیازها</strong>:
+<ul>
+<li>یادآوری دارویی و تزریقات دقیق</li>
+
+<li>تحلیل سریع علائم حیاتی برای هشدار به پزشک</li>
+</ul>
+</li>
+
+<li><strong>ترس‌ها</strong>: مسئولیت حقوقی خطاها</li>
+
+<li><strong>سطح سواد دیجیتال</strong>: متوسط به بالا</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"پزشکی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-23T16:45:19.000Z","children":"۱ مرداد ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۱۰"," ","دقیقه مطالعه"]}],[["$","span","پزشکی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"پزشکی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"هشدار جدی درباره حذف هشدارهای پزشکی در چت‌بات‌های AI"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"طبق تحقیق دانشگاه استنفورد، مدل‌های جدید AI هنگام پاسخ به سوالات پزشکی هشدارهایی مانند «من پزشک نیستم» را حذف کرده‌اند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+28:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+29:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","llm",{"children":["$","bdi",null,{"children":["#","LLM"]}]}],["$","span","medical-disclaimers",{"children":["$","bdi",null,{"children":["#","Medical Disclaimers"]}]}],["$","span","medicine",{"children":["$","bdi",null,{"children":["#","Medicine"]}]}],["$","span","vlm",{"children":["$","bdi",null,{"children":["#","VLM"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-7509",{"href":"/fa/news/دستیار-صوتی-ai-در-گزارش-فشارخون-سالمند","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-08T08:18:30.000Z","children":"۱۷ شهریور ۱۴۰۴"}],["$","h3",null,{"children":"دستیار صوتی AI در گزار‌ش فشارخون سالمندان مؤثر بود"}],["$","p",null,{"children":"کاربردهای AI در حوزه سلامت روز به روز واقعی‌تر و مفیدتر می‌شوند. استفاده از رابط‌های صوتی برای جمع‌آوری داده پزشکی از سالمندان، هم به استقلال بیماران کمک کرده و هم کیفیت پایش پزشکی را افزایش داده است. این راهکار می‌تواند هزینه‌ها را کاهش دهد و فرصت‌های جدیدی برای مراقبت در منزل فراهم آورد."}]]}],["$","$L3","legacy-11480",{"href":"/fa/news/تعیین-مدیر-داده-و-ai-برای-تقویت-حکمرانی-د","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-04T10:07:53.000Z","children":"۱۳ آذر ۱۴۰۴"}],["$","h3",null,{"children":"تعیین مدیر داده و AI برای تقویت حکمرانی داده و Analytics در خدمات سلامت حرفه‌ای"}],["$","p",null,{"children":"وقتی شرکت‌هایی خارج از حوزه‌های سنتی فناوری (مانند سلامت، خدمات حرفه‌ای، درمان) چنین مسئولیت و ساختار اجرایی برای AI تعیین می‌کنند، یعنی AI دارد وارد قلب عملیات روزمره و ساختار سازمانی می‌شود."}]]}],["$","$L3","legacy-11053",{"href":"/fa/news/gcwcn-2025-نمایش-نوآوریهای-پیشرفته-در-ai،-کوان","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-25T09:53:49.000Z","children":"۴ آذر ۱۴۰۴"}],["$","h3",null,{"children":"GCWCN 2025 نمایش نوآوری‎های پیشرفته در AI، کوانتوم، IoT و مهندسی سلامت"}],["$","p",null,{"children":"این نشانه‌ای است از اینکه حوزه‌های پیشرفته مانند کوانتوم و IoT در کنار AI در حال همگرایی هستند — یعنی فرصت‌هایی فراتر از صرفاً مدل‌های زبانی."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/همکاری-openai-با-اوراکل-برای-افزایش-ظرفیت-مر","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"همکاری OpenAI با اوراکل برای افزایش ظرفیت مرکز داده به ۴.۵ گیگاوات"}]]}],["$","$L3",null,{"href":"/fa/news/سهم-ai-در-رشد-غیرمنتظره-اقتصادی-آمریکا","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"سهم AI در رشد غیرمنتظره اقتصادی آمریکا"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"هشدار جدی درباره حذف هشدارهای پزشکی در چت‌بات‌های AI | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"طبق تحقیق دانشگاه استنفورد، مدل‌های جدید AI هنگام پاسخ به سوالات پزشکی هشدارهایی مانند «من پزشک نیستم» را حذف کرده‌اند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AC%D8%AF%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AD%D8%B0%D9%81-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C-%D8%AF%D8%B1/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AC%D8%AF%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AD%D8%B0%D9%81-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C-%D8%AF%D8%B1/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AC%D8%AF%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AD%D8%B0%D9%81-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C-%D8%AF%D8%B1/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AC%D8%AF%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AD%D8%B0%D9%81-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C-%D8%AF%D8%B1/"}],["$","meta","16",{"property":"og:title","content":"هشدار جدی درباره حذف هشدارهای پزشکی در چت‌بات‌های AI"}],["$","meta","17",{"property":"og:description","content":"طبق تحقیق دانشگاه استنفورد، مدل‌های جدید AI هنگام پاسخ به سوالات پزشکی هشدارهایی مانند «من پزشک نیستم» را حذف کرده‌اند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AC%D8%AF%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AD%D8%B0%D9%81-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C-%D8%AF%D8%B1/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"هشدار جدی درباره حذف هشدارهای پزشکی در چت‌بات‌های AI"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-07-23T16:45:19.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}]}],"$L27"]}]
+f:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+15:true
+2a:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","27",{"property":"article:modified_time","content":"2025-07-23T16:54:13.000Z"}]
+1c:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1d:["$","meta","29",{"name":"twitter:title","content":"هشدار جدی درباره حذف هشدارهای پزشکی در چت‌بات‌های AI"}]
+1e:["$","meta","30",{"name":"twitter:description","content":"طبق تحقیق دانشگاه استنفورد، مدل‌های جدید AI هنگام پاسخ به سوالات پزشکی هشدارهایی مانند «من پزشک نیستم» را حذف کرده‌اند."}]
+1f:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+20:["$","meta","32",{"name":"twitter:image:alt","content":"هشدار جدی درباره حذف هشدارهای پزشکی در چت‌بات‌های AI"}]
+21:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+22:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+23:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+24:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+25:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+26:["$","$L2a","38",{}]
+27:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

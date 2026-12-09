@@ -1,0 +1,249 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T84d,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/استارتاپ-هوش-مصنوعی-چینی-zhipu-مدل-قدرتمند#article","headline":"استارتاپ هوش مصنوعی چینی Zhipu مدل قدرتمند متن‌باز GLM-4.5 را منتشر کرد.","description":"شرکت چینی Z.ai (یا Zhipu AI سابق)، نسخه جدیدی از مدل بنیادین خود به نام GLM‑4.5 را به‌صورت کاملاً اوپن‌سورس معرفی کرد. این مدل قدرتمند با ساختاری شامل ۳۵۵ میلیارد پارامتر و نسخه سبک‌تر ۱۰۶ میلیاردی، قابلیت‌هایی مانند استدلال پیچیده، تولید کد و اجرای خودکار ابزارها (agentic) را بدون اتکا به API انحصاری فراهم می‌کند.","inLanguage":"fa-IR","datePublished":"2025-07-29T20:11:16.000Z","dateModified":"2025-07-29T20:19:07.000Z","articleSection":"هوش مصنوعی","keywords":"AI, Baichuan, DeepSeek, GLM-4.5, Google, Microsoft, MiniMax, Moonshot AI, Zhipu, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/استارتاپ-هوش-مصنوعی-چینی-zhipu-مدل-قدرتمند"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/استارتاپ-هوش-مصنوعی-چینی-zhipu-مدل-قدرتمند#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/استارتاپ-هوش-مصنوعی-چینی-zhipu-مدل-قدرتمند"}]}]}4:T30fe,<h3>انتشار GLM‑4.5 توسط Z.ai (چین)؛ چالش جدی برای OpenAI و Google</h3>
+
+<p><strong>خلاصه خبر:</strong><br>شرکت چینی <a href="https://chat.z.ai/" target="_blank">Z.ai</a> (یا Zhipu AI سابق)، نسخه جدیدی از مدل بنیادین خود به نام <a href="https://venturebeat.com/ai/chinese-startup-z-ai-launches-powerful-open-source-glm-4-5-model-family-with-powerpoint-creation/" target="_blank"><strong>GLM‑4.5</strong></a> را به‌صورت <a href="https://www.reuters.com/technology/chinas-ai-startup-zhipu-releases-open-source-model-glm-45-2025-07-28/" target="_blank"><strong>کاملاً اوپن‌سورس</strong></a> معرفی کرد. این مدل قدرتمند با ساختاری شامل ۳۵۵ میلیارد پارامتر و نسخه سبک‌تر ۱۰۶ میلیاردی، قابلیت‌هایی مانند استدلال پیچیده، تولید کد و اجرای خودکار ابزارها (agentic) را بدون اتکا به API انحصاری فراهم می‌کند.</p>
+
+<p><strong>تحلیل و پیامدها:</strong></p>
+
+<ul>
+<li><a href="https://www.bloomberg.com/news/articles/2025-07-28/chinese-openai-challenger-zhipu-to-unveil-new-open-source-model" target="_blank"><strong>هزینه قابل مقایسه</strong></a> با مدل‌های بزرگ غربی را با قیمت $0.11 برای هر میلیون توکن ورودی و $0.28 برای خروجی، ارائه می‌دهد—‌که تقریباً ده برابر ارزان‌تر از مدل‌هایی مانند DeepSeek یا Claude است.</li>
+
+<li>امتیاز ۲۶.۴٪ در بنچمارک BrowseComp و عملکرد رتبه سوم جهانی در ۱۲ رقابت سخت AI نشان از <a href="https://www.cnbc.com/2025/07/28/chinas-latest-ai-model-claims-to-be-even-cheaper-to-use-than-deepseek.html" target="_blank"><strong>عملکرد استثنایی اقتصادی</strong></a> دارد .</li>
+
+<li><a href="https://pandaily.com/zhipu-ai-launches-glm-4-5-an-open-source-355-b-ai-model-aimed-at-ai-agents" target="_blank"><strong>استراتژی open-source چین</strong></a> (با انتشار بیش از ۱۵۰۹ مدل در سال ۲۰۲۵)، تمایز کلیدی نسبت به رویکرد محافظه‌کارانه غرب است؛ اقدامی که می‌تواند <a href="https://siliconangle.com/2025/07/28/chinese-startup-z-ai-releases-cost-efficient-glm-4-5-reasoning-model/" target="_blank"><strong>دوره اوج رقابت AI جهانی</strong></a> را رقم بزند.</li>
+</ul>
+<hr>
+<h3>تشکیل ائتلاف صنعتی در چین برای توسعه اکوسیستم AI بومی</h3>
+
+<p><strong>خلاصه خبر:</strong><br>چین در حال توسعه ائتلاف‌های صنعتی گسترده شامل شرکت‌های فناوری، دانشگاه‌ها، تولیدکنندگان سخت‌افزار و دولت است تا <strong>زنجیره بومی تولید هوش مصنوعی</strong> را شکل دهد. هدف، کاهش وابستگی به فناوری غربی و استقلال اقتصادی در این حوزه است.</p>
+
+<p><strong>تحلیل و پیامدها:</strong></p>
+
+<ul>
+<li>با تشکیل اتحادیه‌هایی در سطح ملی، چین به دنبال ایجاد زنجیره کامل، (تراشه تا کاربرد هوش مصنوعی)است.</li>
+
+<li>این استراتژی ضمن کاهش ریسک تحریم، زمینه را برای صادرات فناوری محیا کرده و <a href="https://github.com/zai-org/GLM-4.5" target="_blank"><strong>توان رقابتی جهانی چین را افزایش می‌دهد</strong></a>.</li>
+</ul>
+<hr>
+<h3>تقاضای بالا برای زیرساخت AI؛ عامل رشد فروش ابری</h3>
+
+<p><strong>خلاصه خبر:</strong><br>رشد سریع تقاضا برای هوش مصنوعی و نیاز به محاسبات گرافیکی سنگین، باعث شده شرکت‌هایی مانند Amazon Web Services (AWS)، Microsoft Azure و Google Cloud <strong>با رشد فروش زیرساخت ابری مواجه شوند</strong>.</p>
+
+<p><strong>تحلیل و پیامدها:</strong></p>
+
+<ul>
+<li>شرکت‌های بزرگ cloud، افزایش میلیون‌ها درخواست GPU را تجربه می‌کنند که در افزایش درآمد سال ۲۰۲۵ تأثیر مستقیم داشته است.</li>
+
+<li>این روند <strong>تقاضای زیرساخت متمرکز</strong> را تحکیم کرده و نشانه رشد پایدار بازار زیرساخت AI است.</li>
+
+<li>همچنین شرایط برای راه‌اندازی بازار منابع محاسباتی غیرمتمرکز نیز فراهم شده تا رقابت بیشتری شکل بگیرد.</li>
+</ul>
+<hr>
+<h3>اهمیت و جمع‌بندی</h3>
+
+<ul>
+<li>خبر اول (GLM‑4.5) نشان‌دهنده تحولی بنیادین در <strong>رقابت جهانی AI</strong> و افزایش سهم مدل‌های چین در بازار آزاد است.</li>
+
+<li>خبر دوم (ائتلاف صنعتی چین) بیانگر تصمیم استراتژیک چین برای تکیه بر خودکفایی در فناوری است.</li>
+
+<li>خبر سوم (فروش زیرساخت AI) تأمین‌کننده مالی رشد شرکت‌های بزرگ cloud و زیرساخت‌سازهای AI در سطح جهانی است.</li>
+</ul>
+
+<h3>چه معنایی برای کشورهای در حال توسعه مانند ایران دارد؟</h3>
+
+<ul>
+<li>رقابت مستقیم در حوزه مدل‌ باز (Open Source) و کاهش وابستگی.</li>
+
+<li>فرصت همکاری یا رقابت با شرکت‌های چین در پروژه‌های صنعتی یا آموزشی.</li>
+
+<li>ضرورت سرمایه‌گذاری در زیرساخت داخلی ابری AI برای جلوگیری از وابستگی به پلتفرم‌های آمریکایی.</li>
+</ul>
+
+<p>در ادامه تحلیلی دقیق و جامع از <strong>رقبای مهم شرکت Zhipu AI</strong> در چین ارائه می‌شود. تمرکز بر تحلیل عملکرد، مدل‌ها، بازار هدف و چشم‌انداز رقابتی است و از منابع رسمی از خبرگزاری‌ها و پایگاه‌های معتبر استفاده شده است.</p>
+<hr>
+<h3>Zhipu AI: پیش‌تاز صنعت AI چین</h3>
+
+<ul>
+<li><strong>تأسیس:</strong> ۲۰۱۹ از دل دانشگاه Tsinghua</li>
+
+<li><strong>محصولات:</strong> ChatGLM (GLM‑4, GLM‑4‑Plus)، ویدیو با مدل Ying، Agent هوشمند AutoGLM</li>
+
+<li><strong>سهم بازار داخلی:</strong> سومین بازیگر بزرگ LLM در چین بر اساس گزارش IDC</li>
+
+<li><strong>منابع مالی:</strong> سرمایه‌گذاری ۲٫۵ میلیارد یوان در ۲۰۲۳ و تأمین مالی ۴۰۰ میلیون دلاری از شرکت سعودی Prosperity7 در ۲۰۲۴</li>
+
+<li><strong>گسترش جهانی:</strong> دفاتر در خاورمیانه، اروپا و آسيا، همکاری با دولت‌ها و تمرکز بر “AI مستقل ملی” در کشورهای نوظهور</li>
+</ul>
+<hr>
+<h3>رقبا کلیدی Zhipu AI</h3>
+
+<h3>1. <strong>MiniMax</strong></h3>
+
+<ul>
+<li><strong>معرفی:</strong> شرکت تأسیس‌شده در ۲۰۲۱ با سرمایه‌گذاری Alibaba بالغ بر $۲٫۵B </li>
+
+<li><strong>مدل‌ها:</strong> Hailuo AI Video‑01 (text-to-video)، Speech‑02، MiniMax‑M1 باcontext طولانی تا ۱ میلیون توکن</li>
+
+<li><strong>نقاط قوت:</strong> تولید ویدیوی AI واقعی‌گرا، مدل‌سازی چندرسانه‌ای و عملکرد بالا در کنترل هزینه محاسباتی</li>
+</ul>
+
+<h3>2. <strong>Moonshot AI</strong></h3>
+
+<ul>
+<li><strong>مدل:</strong> Kimi AI (پردازش context تا ۲ میلیون نویسه در زبان چینی)</li>
+
+<li><strong>مزیت:</strong> توان پاسخ‌دهی طولانی، محبوب در چین، بخشی از گروه &#8220;Shenzhen Six Tigers&#8221;</li>
+</ul>
+
+<h3>3. <strong>Baichuan Intelligence</strong></h3>
+
+<ul>
+<li><strong>مدل‌ها:</strong> Baichuan‑1 تا Baichuan‑4، با window بیش از ۳۵۰ هزار نویسه در هر context</li>
+
+<li><strong>تمرکز:</strong> مدل‌های متن‌محور طولانی‌مدت، توسعه بومی در چین</li>
+</ul>
+
+<h3>4. <strong>DeepSeek</strong></h3>
+
+<ul>
+<li><strong>مزیت رقابتی:</strong> مدل open-source با هزینه بسیار پایین برای اجرای AI، ارزان‌ترین گزینه در چین در سال ۲۰۲۵</li>
+
+<li><strong>اثر:</strong> کاهش ۵۰۰ میلیارد دلار ارزش بازار Nvidia، ایجاد شوک در صنعت AI جهانی</li>
+</ul>
+
+<h3>5. <strong>01.ai</strong></h3>
+
+<ul>
+<li>مبتنی بر فناوری DeepSeek، متوقف کردن pretrain عمومی و تمرکز بر ارائه راه‌حل‌های AI سفارشی برای کسب‌وکارها</li>
+</ul>
+<hr>
+<h3>جدول مقایسه رقابتی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>شرکت</th>
+<th>مدل اصلی</th>
+<th>نقاط قوت</th>
+<th>بازار هدف</th>
+<th>مزیت رقابتی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Zhipu AI</strong></td>
+<td>ChatGLM‑4, AutoGLM, Ying</td>
+<td>بومی‌سازی، قراردادهای دولتی، Agent هوشمند</td>
+<td>دولت‌ها، سازمان‌های بین‌المللی</td>
+<td>همراه با استراتژی «AI مستقل ملی»</td>
+</tr>
+<tr>
+<td><strong>MiniMax</strong></td>
+<td>MiniMax‑M1، Hailuo AI</td>
+<td>تولید محتوای صوتی/تصویری پیشرفته</td>
+<td>تولیدکنندگان محتوا، کسب‌و‌کارهای AI</td>
+<td>مدل چندرسانه‌ای پیشرفته با کارایی محاسبات بالا</td>
+</tr>
+<tr>
+<td><strong>Moonshot AI</strong></td>
+<td>Kimi AI</td>
+<td>پشتیبانی prompt طولانی، محبوبیت عمومی</td>
+<td>کاربران روزمره و پرسش‌وجواب</td>
+<td>تجربه کاربری قدرتمند برای context بلند</td>
+</tr>
+<tr>
+<td><strong>Baichuan</strong></td>
+<td>Baichuan‑4</td>
+<td>تحلیل متن طولانی</td>
+<td>پژوهش‌ها، نوشتار علمی</td>
+<td>توان پردازش محتوای طولانی با دقت بالا</td>
+</tr>
+<tr>
+<td><strong>DeepSeek / 01.ai</strong></td>
+<td>DeepSeek V3 / AutoGLM Rumination</td>
+<td>رایگان، open-source، Agent هوشمند</td>
+<td>توسعه‌دهندگان، استارتاپ‌ها</td>
+<td>مقرون‌به‌صرفه‌ترین گزینه، تمرکز بر agent سفارشی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>چشم‌انداز رقابتی</h3>
+
+<ul>
+<li>چین در سال ۲۰۲۵ بیش از <strong>۱٬۵۰۹ مدل LLM منتشر کرده</strong>—بیشترین در جهان (~۳٬۷۵۵ مدل جهانی)</li>
+
+<li>شرکت‌ها در رقابت تنگاتنگ هستند: Zhipu برای آمادگی IPO، MiniMax و Baichuan محتوا و نمونه‌های AI را تجاری می‌کنند، Moonshot برای کاربران خرد توسعه می‌دهد.</li>
+</ul>
+<hr>
+<h3>توصیه‌های استراتژیک برای ایران</h3>
+
+<ul>
+<li>اگر ایران قصد بهره‌گیری یا همکاری با Zhipu AI یا رقبایش را دارد، باید:
+<ul>
+<li>بر «AI دارای مالکیت ملی» تمرکز کند</li>
+
+<li>ماژول‌های agent محدود با قابلیت explainability و کنترل انسانی داشته باشد</li>
+
+<li>مدل‌های همکاری در تشکیل اکوسیستم را طراحی کند (مثلاً توسعه نسخه بومی ChatGLM فارسی)</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>جمع بندی نهایی</h3>
+
+<p>Zhipu AI در کنار MiniMax، Moonshot، Baichuan و DeepSeek عضوی از پنج شرکت پیشرو AI چین هستند که با مدل‌های جدید، سرمایه‌گذاری‌های دولتی و حضور جهانی، رقابت جدی با OpenAI و دیگر بازیگران غربی دارند. هر کدام در نوع مدل، بازار هدف و استراتژی متمایز هستند و در مجموع نشان‌دهنده‌ی بلوغ و تکانه سریع صنعت AI چین هستند.</p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-29T20:11:16.000Z","children":"۷ مرداد ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"استارتاپ هوش مصنوعی چینی Zhipu مدل قدرتمند متن‌باز GLM-4.5 را منتشر کرد."}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"شرکت چینی Z.ai (یا Zhipu AI سابق)، نسخه جدیدی از مدل بنیادین خود به نام GLM‑4.5 را به‌صورت کاملاً اوپن‌سورس معرفی کرد. این مدل قدرتمند با ساختاری شامل ۳۵۵ میلیارد پارامتر و نسخه سبک‌تر ۱۰۶ میلیاردی، قابلیت‌هایی مانند استدلال پیچیده، تولید کد و اجرای خودکار ابزارها (agentic) را بدون اتکا به API انحصاری فراهم می‌کند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+31:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+32:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","baichuan",{"children":["$","bdi",null,{"children":["#","Baichuan"]}]}],["$","span","deepseek",{"children":["$","bdi",null,{"children":["#","DeepSeek"]}]}],["$","span","glm-4-5",{"children":["$","bdi",null,{"children":["#","GLM-4.5"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","microsoft",{"children":["$","bdi",null,{"children":["#","Microsoft"]}]}],["$","span","minimax",{"children":["$","bdi",null,{"children":["#","MiniMax"]}]}],["$","span","moonshot-ai",{"children":["$","bdi",null,{"children":["#","Moonshot AI"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L3","idehjo",{"href":"/fa/products/idehjo","children":["ایده‌جو"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12526",{"href":"/fa/news/کمبود-انرژی-مراکز-داده-ai-چالش-پایان-سال","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-02T08:08:20.000Z","children":"۱۲ دی ۱۴۰۴"}],["$","h3",null,{"children":"کمبود انرژی مراکز داده AI چالش پایان سال شد"}],["$","p",null,{"children":"هزینه AI را بالا می‌برد، ممکن است ۲۰٪ پروژه‌ها را کند کند."}]]}],["$","$L3","legacy-12231",{"href":"/fa/news/گوگل-سال-را-با-عقبماندگی-در-رقابت-هوش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-24T08:00:11.000Z","children":"۳ دی ۱۴۰۴"}],["$","h3",null,{"children":"گوگل سال را با عقب‌ماندگی در رقابت هوش مصنوعی شروع کرد اما در پایان ۲۰۲۵ پیشتاز شد"}],["$","p",null,{"children":"رقابت AI را داغ‌تر می‌کند، ممکن است ۲۵٪ سهم بازار cloud AI را به گوگل منتقل کند."}]]}],["$","$L3","legacy-12116",{"href":"/fa/news/وزارت-انرژی-آمریکا-قراردادهای-همکاری-ai","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-20T09:06:38.000Z","children":"۲۹ آذر ۱۴۰۴"}],["$","h3",null,{"children":"وزارت انرژی آمریکا قراردادهای همکاری AI با شرکت‌های بزرگ فناوری امضا کرد"}],["$","p",null,{"children":"تحقیق AI را دولتی‌تر می‌کند، ممکن است ۲۰٪ بودجه انرژی را به AI اختصاص دهد و نوآوری سبز را افزایش دهد."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/چین-به-دنبال-خودکفایی-کامل-در-ai؛-ساخت-اک","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"چین به دنبال خودکفایی کامل در AI؛ ساخت اکوسیستم مستقل"}]]}],["$","$L3",null,{"href":"/fa/news/راهاندازی-حالت-copilot-در-مرورگر-edge","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"راه‌اندازی حالت Copilot در مرورگر Edge"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"استارتاپ هوش مصنوعی چینی Zhipu مدل قدرتمند متن‌باز GLM-4.5 را منتشر کرد. | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"شرکت چینی Z.ai (یا Zhipu AI سابق)، نسخه جدیدی از مدل بنیادین خود به نام GLM‑4.5 را به‌صورت کاملاً اوپن‌سورس معرفی کرد. این مدل قدرتمند با ساختاری شامل ۳۵۵ میلیارد پارامتر و نسخه سبک‌تر ۱۰۶ میلیاردی، قابلیت‌هایی مانند استدلال پیچیده، تولید کد و اجرای خودکار ابزارها (agentic) را بدون اتکا به API انحصاری فراهم می‌کند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%DA%86%DB%8C%D9%86%DB%8C-zhipu-%D9%85%D8%AF%D9%84-%D9%82%D8%AF%D8%B1%D8%AA%D9%85%D9%86%D8%AF/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%DA%86%DB%8C%D9%86%DB%8C-zhipu-%D9%85%D8%AF%D9%84-%D9%82%D8%AF%D8%B1%D8%AA%D9%85%D9%86%D8%AF/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%DA%86%DB%8C%D9%86%DB%8C-zhipu-%D9%85%D8%AF%D9%84-%D9%82%D8%AF%D8%B1%D8%AA%D9%85%D9%86%D8%AF/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%DA%86%DB%8C%D9%86%DB%8C-zhipu-%D9%85%D8%AF%D9%84-%D9%82%D8%AF%D8%B1%D8%AA%D9%85%D9%86%D8%AF/"}],["$","meta","16",{"property":"og:title","content":"استارتاپ هوش مصنوعی چینی Zhipu مدل قدرتمند متن‌باز GLM-4.5 را منتشر کرد."}],["$","meta","17",{"property":"og:description","content":"شرکت چینی Z.ai (یا Zhipu AI سابق)، نسخه جدیدی از مدل بنیادین خود به نام GLM‑4.5 را به‌صورت کاملاً اوپن‌سورس معرفی کرد. این مدل قدرتمند با ساختاری شامل ۳۵۵ میلیارد پارامتر و نسخه سبک‌تر ۱۰۶ میلیاردی، قابلیت‌هایی مانند استدلال پیچیده، تولید کد و اجرای خودکار ابزارها (agentic) را بدون اتکا به API انحصاری فراهم می‌کند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D9%BE-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%DA%86%DB%8C%D9%86%DB%8C-zhipu-%D9%85%D8%AF%D9%84-%D9%82%D8%AF%D8%B1%D8%AA%D9%85%D9%86%D8%AF/"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}]}],"$L30"]}]
+10:["$","$1","c",{"children":[null,["$","$L31",null,{"parallelRouterKey":"children","template":["$","$L32",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L31",null,{"parallelRouterKey":"children","template":["$","$L32",null,{}]}]]}]
+16:true
+33:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}]
+1d:["$","meta","20",{"property":"og:locale","content":"fa_IR"}]
+1e:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1f:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+20:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+21:["$","meta","24",{"property":"og:image:alt","content":"استارتاپ هوش مصنوعی چینی Zhipu مدل قدرتمند متن‌باز GLM-4.5 را منتشر کرد."}]
+22:["$","meta","25",{"property":"og:type","content":"article"}]
+23:["$","meta","26",{"property":"article:published_time","content":"2025-07-29T20:11:16.000Z"}]
+24:["$","meta","27",{"property":"article:modified_time","content":"2025-07-29T20:19:07.000Z"}]
+25:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+26:["$","meta","29",{"name":"twitter:title","content":"استارتاپ هوش مصنوعی چینی Zhipu مدل قدرتمند متن‌باز GLM-4.5 را منتشر کرد."}]
+27:["$","meta","30",{"name":"twitter:description","content":"شرکت چینی Z.ai (یا Zhipu AI سابق)، نسخه جدیدی از مدل بنیادین خود به نام GLM‑4.5 را به‌صورت کاملاً اوپن‌سورس معرفی کرد. این مدل قدرتمند با ساختاری شامل ۳۵۵ میلیارد پارامتر و نسخه سبک‌تر ۱۰۶ میلیاردی، قابلیت‌هایی مانند استدلال پیچیده، تولید کد و اجرای خودکار ابزارها (agentic) را بدون اتکا به API انحصاری فراهم می‌کند."}]
+28:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+29:["$","meta","32",{"name":"twitter:image:alt","content":"استارتاپ هوش مصنوعی چینی Zhipu مدل قدرتمند متن‌باز GLM-4.5 را منتشر کرد."}]
+2a:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+2b:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2c:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2d:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2e:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2f:["$","$L33","38",{}]
+30:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

@@ -1,0 +1,160 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T70f,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/افزایش-حضور-ai-در-پرداختها-و-خدمات-مالی#article","headline":"افزایش حضور AI در پرداخت‌ها و خدمات مالی در رویداد Money20/20","description":"نفوذ AI در زیرساخت‌های بانکی: شامل تصمیمات اعتبارسنجی فوری، تشخیص تقلب لحظه‌ای و شخصی‌سازی خدمات مالی.","inLanguage":"fa-IR","datePublished":"2025-10-25T09:34:28.000Z","dateModified":"2025-10-25T09:40:56.000Z","articleSection":"اقتصاد","keywords":"AI, Citibank, Cognitive Banking, FinTech, HSBC, Instant Credit Scoring, Money20/20, Personalized Offers, Real-time Fraud Detection, Revolut, Stripe, USA, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/افزایش-حضور-ai-در-پرداختها-و-خدمات-مالی"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/افزایش-حضور-ai-در-پرداختها-و-خدمات-مالی#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"اقتصاد","item":"https://amirmotefaker.ir/fa/news/افزایش-حضور-ai-در-پرداختها-و-خدمات-مالی"}]}]}4:T2975,<p>در جریان رویداد <a href="https://www.money2020.com/" target="_blank"><em>Money20/20</em></a>، محور توجه این بوده که هوش مصنوعی چگونه روند <a href="https://finance.yahoo.com/news/ai-takes-center-stage-payments-040000314.html" target="_blank">پرداخت‌ها، ارزیابی ریسک، کشف تقلب و تجربه کاربر</a> را در بخش مالی متحول می‌کند.</p>
+
+<p><strong>تحلیل:</strong></p>
+
+<ul>
+<li><strong>نفوذ AI در زیرساخت‌های بانکی:</strong> شامل تصمیمات اعتبارسنجی فوری، تشخیص تقلب لحظه‌ای و شخصی‌سازی خدمات مالی.</li>
+
+<li><strong>رقابت میان فین‌تک‌ها و بانک‌های سنتی:</strong> شرکت‌های فناوری مالی که AI را زودتر بپذیرند، در رقابت برای جذب مشتریان پیشتاز می‌شوند.</li>
+
+<li><strong>نیاز به مقررات مالی هوشمند:</strong> استفاده از AI در حوزه مالی باید با شفافیت، ممیزی و کنترل ریسک همراه شود.</li>
+</ul>
+
+<h4>1. <strong>نفوذ عمیق AI در زیرساخت‌های بانکی</strong></h4>
+
+<p>در گذشته، بانک‌ها از هوش مصنوعی فقط برای <strong>چت‌بات‌ها یا تحلیل داده‌های ساده</strong> استفاده می‌کردند. اما امروز، AI وارد <strong>هسته زیرساخت بانکی</strong> شده است:</p>
+
+<ul>
+<li><strong>اعتبارسنجی فوری مشتریان (Instant Credit Scoring):</strong> با تحلیل ده‌ها منبع داده در چند ثانیه، سیستم می‌تواند تصمیم بگیرد آیا وام باید اعطا شود یا خیر.</li>
+
+<li><strong>تشخیص تقلب در لحظه (Real-time Fraud Detection):</strong> مدل‌های یادگیری ماشین قادرند الگوهای تراکنش غیرعادی را پیش از وقوع زیان شناسایی کنند.</li>
+
+<li><strong>شخصی‌سازی پیشنهادها (Personalized Offers):</strong> هر مشتری تجربه منحصربه‌فردی دریافت می‌کند؛ از نرخ بهره تا پیشنهاد سرمایه‌گذاری.</li>
+</ul>
+
+<p>این تحولات باعث می‌شود که بانک‌ها به سمت <strong>بانکداری شناختی (Cognitive Banking)</strong> حرکت کنند — یعنی سامانه‌هایی که نه‌تنها داده را تحلیل می‌کنند، بلکه «درک» و «پیش‌بینی» هم دارند.</p>
+<hr>
+<h4>2. <strong>رقابت فین‌تک‌ها با بانک‌های سنتی</strong></h4>
+
+<p>در Money20/20 امسال، یکی از بحث‌های کلیدی همین بود که <strong>فین‌تک‌ها چگونه با تکیه بر AI سرعت نوآوری را چندبرابر کرده‌اند.</strong></p>
+
+<p>🔸 فین‌تک‌ها مانند Revolut، Stripe یا Wise با معماری‌های ابری و مدل‌های زبانی توانسته‌اند:</p>
+
+<ul>
+<li>سرویس‌های وام‌دهی و پرداخت را بدون نیاز به بانک سنتی ارائه دهند.</li>
+
+<li>هزینه عملیات را تا ۴۰٪ کاهش دهند.</li>
+
+<li>تجربه کاربر را به‌صورت <strong>چت‌محور و هوشمند</strong> طراحی کنند.</li>
+</ul>
+
+<p>🔸 در مقابل، بانک‌های سنتی مثل HSBC یا Citi مجبور شده‌اند ساختار فناوری خود را بازطراحی کنند تا از رقابت جا نمانند.<br>اما تفاوت اصلی در <strong>چابکی تصمیم‌گیری و آزادی ریسک‌پذیری</strong> است: فین‌تک‌ها زودتر آزمایش می‌کنند، بانک‌ها محافظه‌کارترند.</p>
+<hr>
+<h4>3. <strong>هوش مصنوعی و کنترل ریسک در سیستم‌های مالی</strong></h4>
+
+<p>یکی از نگرانی‌های مطرح‌شده در این رویداد، <strong>وابستگی بیش از حد به مدل‌های AI</strong> بود.<br>چون اگر مدل‌ها دچار خطا شوند — مثلاً در تشخیص اعتبار یک کاربر یا پرچم‌گذاری تراکنش — نتیجه می‌تواند میلیون‌ها دلار خسارت یا حتی تبعیض الگوریتمی باشد.</p>
+
+<p>به همین دلیل، مؤسسات مالی در حال پیاده‌سازی مفهومی به نام:</p>
+
+<blockquote>
+<p><strong>“Responsible AI in Finance”</strong><br>یعنی هوش مصنوعی با کنترل، شفافیت و قابلیت ممیزی انسانی.</p>
+</blockquote>
+
+<p>این شامل موارد زیر است:</p>
+
+<ul>
+<li>ثبت تاریخچه تصمیمات الگوریتمی (Audit Trails)</li>
+
+<li>شفاف‌سازی نحوه عملکرد مدل در برابر نهادهای نظارتی</li>
+
+<li>آموزش مدل‌ها با داده‌های بی‌طرف برای جلوگیری از تبعیض اقتصادی یا نژادی</li>
+</ul>
+<hr>
+<h4>4. <strong>آینده تجربه پرداخت‌ها</strong></h4>
+
+<p>AI در پرداخت‌ها فقط به امنیت محدود نمی‌شود — بلکه <strong>تجربه کاربر را نیز بازتعریف می‌کند.</strong><br>نمونه‌های جدید شامل:</p>
+
+<ul>
+<li>پرداخت با چهره یا اثر صوتی (Voice Biometrics)</li>
+
+<li>تحلیل رفتار کاربر برای پیش‌بینی نوع پرداخت بعدی</li>
+
+<li>سیستم‌های پرداخت خودکار (Autonomous Checkout) مثل Amazon Go</li>
+</ul>
+
+<p>در آینده نزدیک، ممکن است کیف‌پول دیجیتال شما با کمک مدل‌های AI تصمیم بگیرد که از کدام حساب یا ارز دیجیتال برای خرید استفاده شود — بدون اینکه شما حتی وارد اپلیکیشن شوید.</p>
+<hr>
+<h4>5. <strong>لزوم تنظیم‌گری مالی هوشمند</strong></h4>
+
+<p>ورود AI به خدمات مالی بدون <strong>چارچوب قانونی دقیق</strong>، ریسک جدی دارد.<br>نهادهای اروپایی و آمریکایی اکنون در حال تدوین قوانینی برای اطمینان از موارد زیر هستند:</p>
+
+<ul>
+<li>الگوریتم‌ها شفاف باشند و قابل بازرسی توسط دولت‌ها.</li>
+
+<li>حقوق کاربران در برابر تصمیمات خودکار حفظ شود.</li>
+
+<li>شرکت‌ها مسئول خطاهای AI باشند، نه اینکه خطا را به «مدل» نسبت دهند.</li>
+</ul>
+
+<p>به همین دلیل، مفهوم جدیدی به نام <strong>RegTech (Regulatory Technology)</strong> نیز در این رویداد برجسته شد — فناوری‌هایی که با هوش مصنوعی خود به تطبیق مقررات کمک می‌کنند.</p>
+<hr>
+<h3>✅ جمع‌بندی</h3>
+
+<p>رویداد Money20/20 امسال نقطه عطفی در تاریخ بانکداری دیجیتال بود.<br>جهت حرکت صنعت به‌وضوح مشخص است:</p>
+
+<blockquote>
+<p>«هوش مصنوعی به هسته تصمیم‌گیری، امنیت، و تجربه مالی تبدیل می‌شود.»</p>
+</blockquote>
+
+<p>بانک‌ها و فین‌تک‌هایی که زودتر به <strong>AI + Compliance + Trust</strong> توجه کنند، برنده این دهه خواهند بود.<br>اما آن‌هایی که فقط به کارایی توجه کنند و از شفافیت و ایمنی غافل شوند، در اولین بحران مالی مبتنی بر AI ضربه خواهند خورد.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"اقتصاد"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-25T09:34:28.000Z","children":"۳ آبان ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","اقتصاد",{"className":"NewsExperience-module__WTt2zq__catChip","children":"اقتصاد"}],["$","span","بورس",{"className":"NewsExperience-module__WTt2zq__catChip","children":"بورس"}],["$","span","فناوری-مالیفینتک",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری مالی(فین‌تک)"}]]]}],["$","h1",null,{"children":"افزایش حضور AI در پرداخت‌ها و خدمات مالی در رویداد Money20/20"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"نفوذ AI در زیرساخت‌های بانکی: شامل تصمیمات اعتبارسنجی فوری، تشخیص تقلب لحظه‌ای و شخصی‌سازی خدمات مالی."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+29:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2a:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","citibank",{"children":["$","bdi",null,{"children":["#","Citibank"]}]}],["$","span","cognitive-banking",{"children":["$","bdi",null,{"children":["#","Cognitive Banking"]}]}],["$","span","fintech",{"children":["$","bdi",null,{"children":["#","FinTech"]}]}],["$","span","hsbc",{"children":["$","bdi",null,{"children":["#","HSBC"]}]}],["$","span","instant-credit-scoring",{"children":["$","bdi",null,{"children":["#","Instant Credit Scoring"]}]}],["$","span","money20-20",{"children":["$","bdi",null,{"children":["#","Money20/20"]}]}],["$","span","personalized-offers",{"children":["$","bdi",null,{"children":["#","Personalized Offers"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L3","tasvia",{"href":"/fa/products/tasvia","children":["تسوین"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10657",{"href":"/fa/news/همکاری-راهبردی-monetary-authority-of-singapore-و-financial-conduct-authority-بریتانیا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-13T08:22:56.000Z","children":"۲۲ آبان ۱۴۰۴"}],["$","h3",null,{"children":"همکاری راهبردی Monetary Authority of Singapore و Financial Conduct Authority بریتانیا در حوزه FinTech و AI"}],["$","p",null,{"children":"تسهیل نوآوری مسئولانه در حوزه مالی، ایجاد فرصت‌های مقیاس منطقه‌ای و حرکت مشترک میان بازار سنگاپور و بریتانیا."}]]}],["$","$L3","legacy-10632",{"href":"/fa/news/شرکت-ant-international-مدل-متنزمانی-متنباز-falcon-tst-ر","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-12T08:45:04.000Z","children":"۲۱ آبان ۱۴۰۴"}],["$","h3",null,{"children":"شرکت Ant International مدل متن‌زمانی متن‌باز «Falcon TST» را رونمایی کرد"}],["$","p",null,{"children":"این اقدام نشانه‌ای است از حرکت هوش مصنوعی به سمت کاربردهای تخصصی‌تر و صنعتی‌تر، به‌ویژه در حوزه‌های مالی و سری زمانی. انتشار متن‌باز مدل نشان می‌دهد که شرکت‌ها می‌خواهند اکوسیستم را توسعه دهند و نه فقط استفاده انحصاری کنند."}]]}],["$","$L3","legacy-12817",{"href":"/fa/news/آیا-ai-میتواند-۱۰۰-هزار-دلار-را-به-۱-میلی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-11T08:08:58.000Z","children":"۲۱ دی ۱۴۰۴"}],["$","h3",null,{"children":"آیا AI می‌تواند ۱۰۰ هزار دلار را به ۱ میلیون دلار تبدیل کند؟"}],["$","p",null,{"children":"بحث سرمایه‌گذاری AI را داغ می‌کند، ممکن است ۲۰٪ تمرکز روی AI مالی افزایش یابد."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/قابلیت-agentic-ai-وارد-محصولات-سازمانی-میش","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"قابلیت «Agentic AI» وارد محصولات سازمانی می‌شود"}]]}],["$","$L3",null,{"href":"/fa/news/گوگل-ai-نرمافزار-علمی-را-پیشرفتهتر-می","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"گوگل AI نرم‌افزار علمی را پیشرفته‌تر می‌کند"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"افزایش حضور AI در پرداخت‌ها و خدمات مالی در رویداد Money20/20 | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"نفوذ AI در زیرساخت‌های بانکی: شامل تصمیمات اعتبارسنجی فوری، تشخیص تقلب لحظه‌ای و شخصی‌سازی خدمات مالی."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%AD%D8%B6%D9%88%D8%B1-ai-%D8%AF%D8%B1-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA%D9%87%D8%A7-%D9%88-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%85%D8%A7%D9%84%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%AD%D8%B6%D9%88%D8%B1-ai-%D8%AF%D8%B1-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA%D9%87%D8%A7-%D9%88-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%85%D8%A7%D9%84%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%AD%D8%B6%D9%88%D8%B1-ai-%D8%AF%D8%B1-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA%D9%87%D8%A7-%D9%88-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%85%D8%A7%D9%84%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%AD%D8%B6%D9%88%D8%B1-ai-%D8%AF%D8%B1-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA%D9%87%D8%A7-%D9%88-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%85%D8%A7%D9%84%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"افزایش حضور AI در پرداخت‌ها و خدمات مالی در رویداد Money20/20"}],["$","meta","17",{"property":"og:description","content":"نفوذ AI در زیرساخت‌های بانکی: شامل تصمیمات اعتبارسنجی فوری، تشخیص تقلب لحظه‌ای و شخصی‌سازی خدمات مالی."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%AD%D8%B6%D9%88%D8%B1-ai-%D8%AF%D8%B1-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA%D9%87%D8%A7-%D9%88-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%85%D8%A7%D9%84%DB%8C/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"افزایش حضور AI در پرداخت‌ها و خدمات مالی در رویداد Money20/20"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-10-25T09:34:28.000Z"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}]}],"$L28"]}]
+10:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+16:true
+2b:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","27",{"property":"article:modified_time","content":"2025-10-25T09:40:56.000Z"}]
+1d:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1e:["$","meta","29",{"name":"twitter:title","content":"افزایش حضور AI در پرداخت‌ها و خدمات مالی در رویداد Money20/20"}]
+1f:["$","meta","30",{"name":"twitter:description","content":"نفوذ AI در زیرساخت‌های بانکی: شامل تصمیمات اعتبارسنجی فوری، تشخیص تقلب لحظه‌ای و شخصی‌سازی خدمات مالی."}]
+20:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+21:["$","meta","32",{"name":"twitter:image:alt","content":"افزایش حضور AI در پرداخت‌ها و خدمات مالی در رویداد Money20/20"}]
+22:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+23:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+24:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+25:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+26:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+27:["$","$L2b","38",{}]
+28:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

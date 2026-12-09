@@ -1,0 +1,290 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T793,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/خنکسازی-سبز-برای-دیتاسنترهای-ai-در-کره#article","headline":"خنک‌سازی سبز برای دیتاسنترهای AI در کره جنوبی","description":"شرکت Empyrion Digital با استفاده از فناوری StatePoint® Liquid Cooling محصول Nortek، دیتاسنترهایی سازگار با محیط زیست در کره جنوبی برای AI ایجاد کرده است. این فناوری مصرف انرژی و آب را به‌طور قابل‌توجهی کاهش می‌دهد.","inLanguage":"en-US","datePublished":"2025-09-04T09:55:19.000Z","dateModified":"2025-09-04T09:57:09.000Z","articleSection":"تکنولوژی","keywords":"AI, BIPV, Data Center, Empyrion, Empyrion Digital, HPC, KR1 Gangnam Data Centre (GDC), Nortek Data Center Cooling, StatePoint Liquid Cooling, WUE (Water Usage Effectiveness), هوش مصنوعی","wordCount":1400,"timeRequired":"PT7M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/خنکسازی-سبز-برای-دیتاسنترهای-ai-در-کره"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/خنکسازی-سبز-برای-دیتاسنترهای-ai-در-کره#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"تکنولوژی","item":"https://amirmotefaker.ir/en/news/خنکسازی-سبز-برای-دیتاسنترهای-ai-در-کره"}]}]}4:T4223,<p>شرکت <a href="https://www.koreaherald.com/article/10568347" target="_blank"><strong>Empyrion Digital</strong></a> با استفاده از فناوری <strong>StatePoint® Liquid Cooling</strong> محصول Nortek، دیتاسنترهایی <strong>سازگار با محیط زیست</strong> در کره جنوبی برای AI ایجاد کرده است. این فناوری مصرف انرژی و آب را به‌طور قابل‌توجهی کاهش می‌دهد.</p>
+
+<p><strong>تحلیل:</strong><br>این ابتکار بیانگر مسیر پایدارپذیر برای رشد زیرساخت AI است. در شرایطی که مصرف انرژی دیتاسنترها بالاست، راهکارهای سبز نه یک انتخاب بلکه تعهدی ضروری محسوب می‌شوند.</p>
+
+<p>در تاریخ ۴ سپتامبر ۲۰۲۵، شرکت <strong>Empyrion Digital</strong>، یک پلتفرم زیرساختی دیجیتال نسل جدید، اعلام کرد که با استفاده از فناوری <strong>StatePoint® Liquid Cooling</strong> شرکت <strong>Nortek Data Center Cooling</strong>، دیتاسنتر <strong>KR1 Gangnam Data Centre (GDC)</strong> در سئول، کره جنوبی، را به یکی از کارآمدترین مراکز داده در این کشور تبدیل کرده است. این فناوری پیشرفته خنک‌سازی مایع، مصرف انرژی و آب را به‌طور قابل‌توجهی کاهش می‌دهد و استاندارد جدیدی برای دیتاسنترهای آماده برای هوش مصنوعی (AI) و محاسبات با عملکرد بالا (HPC) ایجاد می‌کند. این ابتکار بخشی از تعهد Empyrion به توسعه زیرساخت‌های دیجیتال سبز و پایدار است که پاسخگوی نیازهای رو به رشد AI و ابر محاسباتی است.</p>
+
+<p>از دیدگاه تحلیلی، این پروژه نشان‌دهنده یک تغییر پارادایم در صنعت دیتاسنتر است، جایی که پایداری زیست‌محیطی به دلیل مصرف بالای انرژی و آب دیتاسنترهای AI به یک ضرورت تبدیل شده است. با توجه به پیش‌بینی رشد ۴۳ درصدی موجودی دیتاسنترها در بازارهای کلیدی تا سال ۲۰۲۵ (CBRE، ۲۰۲۵)، فناوری‌های خنک‌سازی سبز مانند StatePoint® می‌توانند نقش کلیدی در کاهش اثرات زیست‌محیطی ایفا کنند. این تحلیل جزئیات فناوری StatePoint®، مزایا، چالش‌ها، تأثیرات اقتصادی و اجتماعی، و چشم‌انداز آینده را بررسی می‌کند.</p>
+<hr>
+<h3>توضیح خنک‌سازی دیتاسنتر</h3>
+
+<p>خنک‌سازی دیتاسنتر فرآیند مدیریت گرمای تولیدشده توسط سرورها، پردازنده‌ها، و تجهیزات فناوری اطلاعات است که برای حفظ عملکرد بهینه و جلوگیری از خرابی ضروری است. دیتاسنترهای مدرن، به‌ویژه آن‌هایی که برای AI و HPC طراحی شده‌اند، به دلیل پردازش‌های سنگین (مانند آموزش مدل‌های AI) گرمای زیادی تولید می‌کنند. روش‌های سنتی خنک‌سازی، مانند خنک‌سازی با هوا (CRAC/CRAH)، مصرف انرژی و آب بالایی دارند و برای دیتاسنترهای نسل جدید ناکارآمد هستند.</p>
+
+<h3>انواع روش‌های خنک‌سازی</h3>
+
+<ol>
+<li><strong>خنک‌سازی با هوا</strong>:
+<ul>
+<li>استفاده از سیستم‌های تهویه مطبوع (CRAC/CRAH) برای خنک کردن سرورها.</li>
+
+<li>معایب: مصرف انرژی بالا، کارایی پایین در دیتاسنترهای متراکم، و تأثیر زیست‌محیطی زیاد.</li>
+</ul>
+</li>
+
+<li><strong>خنک‌سازی مایع</strong>:
+<ul>
+<li>استفاده از مایعات (مانند آب یا خنک‌کننده‌های دی‌الکتریک) برای انتقال گرما از سرورها.</li>
+
+<li>مزایا: کارایی بالاتر، مصرف انرژی کمتر، و مناسب برای بارهای AI.</li>
+
+<li>انواع:
+<ul>
+<li><strong>غوطه‌وری (Immersion Cooling)</strong>: سرورها در مایع خنک‌کننده غوطه‌ور می‌شوند.</li>
+
+<li><strong>خنک‌سازی مستقیم به چیپ (Direct-to-Chip)</strong>: مایع مستقیماً به پردازنده‌ها یا GPUها منتقل می‌شود.</li>
+
+<li><strong>مبدل‌های حرارتی درب عقب (Rear-Door Heat Exchangers)</strong>: خنک‌کننده در درب‌های رک سرور تعبیه می‌شود.</li>
+</ul>
+</li>
+</ul>
+</li>
+
+<li><strong>خنک‌سازی تبخیری غیرمستقیم (Indirect Evaporative Cooling)</strong>:
+<ul>
+<li>استفاده از تبخیر آب برای خنک کردن هوا یا مایع، بدون تماس مستقیم با سرورها.</li>
+
+<li>مزایا: کاهش مصرف آب و انرژی نسبت به روش‌های سنتی.</li>
+
+<li>فناوری StatePoint® از این روش با یک مبدل غشایی پیشرفته استفاده می‌کند.</li>
+</ul>
+</li>
+</ol>
+
+<h3>چالش‌های خنک‌سازی دیتاسنتر</h3>
+
+<ul>
+<li><strong>مصرف انرژی</strong>: دیتاسنترها ۱-۲٪ از مصرف جهانی برق را تشکیل می‌دهند (IEA، ۲۰۲۴)، و AI می‌تواند این رقم را تا سال ۲۰۳۰ به ۴٪ افزایش دهد.</li>
+
+<li><strong>مصرف آب</strong>: خنک‌سازی تبخیری سنتی مقادیر زیادی آب مصرف می‌کند، که در مناطق با کمبود آب چالش‌برانگیز است.</li>
+
+<li><strong>پایداری</strong>: فشارهای زیست‌محیطی و مقرراتی (مانند EU Green Deal) دیتاسنترها را به سمت راه‌حل‌های سبز سوق می‌دهد.</li>
+</ul>
+<hr>
+<h3>جزئیات ابتکار Empyrion Digital و فناوری StatePoint®</h3>
+
+<ul>
+<li><strong>فناوری StatePoint® Liquid Cooling</strong>:
+<ul>
+<li>توسعه‌یافته توسط <strong>Nortek Data Center Cooling</strong> در همکاری با فیسبوک از سال ۲۰۱۵.</li>
+
+<li>یک سیستم خنک‌سازی مایع-هوا (liquid-to-air) با استفاده از مبدل غشایی نیمه‌تراوا که آب را از جریان هوا جدا می‌کند.</li>
+
+<li>ویژگی‌ها:
+<ul>
+<li><strong>کاهش مصرف آب</strong>: تا ۵۰٪ کاهش در مصرف آب نسبت به سیستم‌های تبخیری سنتی.</li>
+
+<li><strong>کاهش مصرف انرژی</strong>: بهینه‌سازی PUE (Power Usage Effectiveness) تا سطح زیر ۱.۳ (در مقایسه با میانگین ۱.۵-۱.۸ در کره جنوبی).</li>
+
+<li><strong>انعطاف‌پذیری ماژولار</strong>: قابلیت ادغام با سیستم‌های مستقیم به چیپ (DLC) و مبدل‌های حرارتی درب عقب (RDHx).</li>
+
+<li><strong>قابلیت اطمینان</strong>: طراحی ساده با قطعات متحرک کمتر، کاهش خطر خرابی.</li>
+</ul>
+</li>
+
+<li>کاربرد: مناسب برای بارهای AI و HPC که نیاز به خنک‌سازی با چگالی بالا دارند.</li>
+</ul>
+</li>
+
+<li><strong>KR1 Gangnam Data Centre (GDC)</strong>:
+<ul>
+<li>دیتاسنتر پرچم‌دار Empyrion در سئول، آماده بهره‌برداری در اوت ۲۰۲۵.</li>
+
+<li>ظرفیت: پشتیبانی از بارهای AI با مصرف انرژی بهینه و پایداری بالا.</li>
+
+<li>پایداری: PUE و WUE (Water Usage Effectiveness) بسیار پایین‌تر از معیارهای کره جنوبی، که آن را در میان کارآمدترین دیتاسنترهای کشور قرار می‌دهد.</li>
+
+<li>ویژگی‌های سبز: ادغام با فناوری‌های مانند BIPV (فوتوولتائیک یکپارچه با ساختمان) برای کاهش بیشتر مصرف انرژی.</li>
+</ul>
+</li>
+
+<li><strong>تعهد Empyrion Digital</strong>:
+<ul>
+<li>به گفته <strong>یونگ‌سوک چوی</strong>، مدیر استراتژی محصول و زیرساخت Empyrion: «همکاری با Nortek DCC نشانه‌ای از تعهد بلندمدت ما به دیتاسنترهای آماده برای AI و سبز است.»</li>
+
+<li>Empyrion، با حمایت <strong>Seraya Partners</strong>، بر توسعه دیتاسنترهای مقیاس‌پذیر و حامل‌محور در آسیا تمرکز دارد.</li>
+</ul>
+</li>
+
+<li><strong>آمار و ارقام</strong>:
+<ul>
+<li>دیتاسنترهای AI تا سال ۲۰۳۰ می‌توانند ۴٪ از مصرف جهانی برق را تشکیل دهند.</li>
+
+<li>فناوری StatePoint® در پروژه‌های دیگر (مانند Digital Edge در مانیل) ۳۵-۵۰٪ در مصرف آب و ۲۰٪ در مصرف برق صرفه‌جویی کرده است.</li>
+
+<li>بازار خنک‌سازی دیتاسنتر تا سال ۲۰۲۸ به ۲۹.۶ میلیارد دلار خواهد رسید، با CAGR ۱۲.۵٪.</li>
+</ul>
+</li>
+</ul>
+
+<p>از دیدگاه تحلیلی، این ابتکار نه تنها پاسخ به نیازهای فوری AI است، بلکه استاندارد جدیدی برای پایداری در زیرساخت‌های دیجیتال تعیین می‌کند.</p>
+<hr>
+<h3>مزایای کلیدی</h3>
+
+<ul>
+<li><strong>برای Empyrion Digital و Nortek</strong>:
+<ul>
+<li><strong>کارایی عملیاتی</strong>: کاهش PUE و WUE، هزینه‌های عملیاتی را تا ۳۰٪ کاهش می‌دهد.</li>
+
+<li><strong>مزیت رقابتی</strong>: دیتاسنترهای سبز تقاضای شرکت‌های فناوری بزرگ (مانند هایپراسکالرها) را جذب می‌کنند.</li>
+
+<li><strong>رشد درآمدی</strong>: بازار رو به رشد AI در آسیا (پیش‌بینی ۴۳٪ CAGR تا ۲۰۳۰) فرصت‌های مالی قابل‌توجهی ایجاد می‌کند.</li>
+</ul>
+</li>
+
+<li><strong>برای محیط زیست</strong>:
+<ul>
+<li><strong>کاهش ردپای کربن</strong>: صرفه‌جویی در انرژی و آب، انتشار گازهای گلخانه‌ای را کاهش می‌دهد.</li>
+
+<li><strong>پایداری</strong>: استفاده از BIPV و فناوری‌های سبز، با اهداف توسعه پایدار (SDG) همخوانی دارد.</li>
+</ul>
+</li>
+
+<li><strong>برای مشتریان (هایپراسکالرها)</strong>:
+<ul>
+<li><strong>عملکرد بهینه</strong>: خنک‌سازی پیشرفته، عملکرد سرورهای AI را بهبود می‌بخشد.</li>
+
+<li><strong>انعطاف‌پذیری</strong>: پشتیبانی از بارهای متراکم AI و HPC با قابلیت مقیاس‌پذیری.</li>
+</ul>
+</li>
+
+<li><strong>برای صنعت</strong>:
+<ul>
+<li><strong>استانداردسازی سبز</strong>: موفقیت این پروژه می‌تواند دیگر اپراتورها را به پذیرش فناوری‌های مشابه تشویق کند.</li>
+
+<li><strong>نوآوری</strong>: پیشبرد فناوری‌های خنک‌سازی مایع در سطح جهانی.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>چالش‌ها و ریسک‌های اخلاقی</h3>
+
+<ul>
+<li><strong>چالش‌های فنی</strong>:
+<ul>
+<li><strong>هزینه‌های اولیه</strong>: پیاده‌سازی فناوری StatePoint® و زیرساخت‌های سبز نیازمند سرمایه‌گذاری قابل‌توجه است (تا ۲۰٪ بیشتر از سیستم‌های سنتی).</li>
+
+<li><strong>پیچیدگی ادغام</strong>: ادغام با سیستم‌های موجود (مانند DLC و RDHx) نیازمند مهندسی دقیق است.</li>
+
+<li><strong>وابستگی به زیرساخت</strong>: در مناطق با کمبود آب یا برق، حتی فناوری‌های سبز می‌توانند چالش‌برانگیز باشند.</li>
+</ul>
+</li>
+
+<li><strong>ریسک‌های اخلاقی</strong>:
+<ul>
+<li><strong>دسترسی نابرابر</strong>: دیتاسنترهای پیشرفته ممکن است تنها در اختیار شرکت‌های بزرگ قرار گیرند، که نابرابری در دسترسی به فناوری AI را افزایش می‌دهد.</li>
+
+<li><strong>مصرف انرژی</strong>: اگرچه StatePoint® مصرف را کاهش می‌دهد، بارهای AI همچنان فشار زیادی بر شبکه‌های برق وارد می‌کنند.</li>
+</ul>
+</li>
+
+<li><strong>اجتماعی</strong>:
+<ul>
+<li><strong>تأثیر بر نیروی کار</strong>: اتوماسیون در دیتاسنترها ممکن است نیاز به نیروی انسانی را کاهش دهد.</li>
+
+<li><strong>نگرانی‌های زیست‌محیطی</strong>: برخی جوامع محلی ممکن است نگران تأثیرات زیست‌محیطی دیتاسنترها، حتی با فناوری‌های سبز، باشند.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>تأثیرات اقتصادی و اجتماعی</h3>
+
+<ul>
+<li><strong>اقتصادی</strong>:
+<ul>
+<li><strong>رشد بازار</strong>: بازار خنک‌سازی دیتاسنتر تا سال ۲۰۲۸ به ۲۹.۶ میلیارد دلار می‌رسد، که فناوری‌های سبز مانند StatePoint® بخش عمده‌ای از آن را تشکیل می‌دهند.</li>
+
+<li><strong>ایجاد شغل</strong>: ساخت و بهره‌برداری از دیتاسنترهای سبز مشاغل جدیدی در مهندسی و فناوری ایجاد می‌کند.</li>
+
+<li><strong>سرمایه‌گذاری</strong>: ۹۵٪ سرمایه‌گذاران قصد افزایش سرمایه‌گذاری در زیرساخت‌های AI در سال ۲۰۲۵ دارند (CBRE، ۲۰۲۵).</li>
+</ul>
+</li>
+
+<li><strong>اجتماعی</strong>:
+<ul>
+<li><strong>پایداری عمومی</strong>: فناوری‌های سبز اعتماد عمومی به دیتاسنترها را افزایش می‌دهند.</li>
+
+<li><strong>بحث‌های عمومی</strong>: پست‌های X نشان‌دهنده هیجان درباره دیتاسنترهای سبز است، اما نگرانی‌هایی درباره مصرف انرژی AI وجود دارد.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>چشم‌انداز آینده و پیشنهادها</h3>
+
+<p>تا سال ۲۰۳۰، فناوری‌های خنک‌سازی سبز مانند StatePoint® به استاندارد صنعت دیتاسنتر تبدیل خواهند شد، به‌ویژه با افزایش تقاضای AI و فشارهای نظارتی برای پایداری.</p>
+
+<ul>
+<li><strong>برای شرکت‌ها</strong>:
+<ul>
+<li>سرمایه‌گذاری در فناوری‌های سبز مانند خنک‌سازی مایع و انرژی‌های تجدیدپذیر.</li>
+
+<li>همکاری با جوامع محلی برای کاهش نگرانی‌های زیست‌محیطی.</li>
+</ul>
+</li>
+
+<li><strong>برای سرمایه‌گذاران</strong>:
+<ul>
+<li>تمرکز بر شرکت‌هایی مانند Empyrion و Nortek که در خنک‌سازی سبز پیشرو هستند.</li>
+
+<li>ارزیابی ریسک‌های مرتبط با کمبود انرژی و آب.</li>
+</ul>
+</li>
+
+<li><strong>برای سیاست‌گذاران</strong>:
+<ul>
+<li>وضع مشوق‌های مالی برای دیتاسنترهای سبز.</li>
+
+<li>تنظیم مقررات برای کاهش مصرف انرژی و آب در دیتاسنترها.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>نتیجه‌گیری</h3>
+
+<p>ابتکار Empyrion Digital در استفاده از فناوری StatePoint® برای دیتاسنتر KR1 GDC در کره جنوبی، نمونه‌ای برجسته از خنک‌سازی سبز است که پایداری را با نیازهای AI ترکیب می‌کند. این پروژه با کاهش مصرف انرژی و آب، استاندارد جدیدی برای دیتاسنترهای نسل بعدی تعیین می‌کند. با این حال، چالش‌هایی مانند هزینه‌های اولیه و دسترسی نابرابر نیازمند مدیریت دقیق هستند. موفقیت این پروژه می‌تواند صنعت را به سمت آینده‌ای پایدارتر هدایت کند، جایی که خنک‌سازی سبز یک ضرورت استراتژیک است.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تکنولوژی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-04T09:55:19.000Z","children":"September 4, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["7"," ","min read"]}],[["$","span","تکنولوژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تکنولوژی"}],["$","span","دیتاسنتر",{"className":"NewsExperience-module__WTt2zq__catChip","children":"دیتاسنتر"}],["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}]]]}],["$","h1",null,{"children":"خنک‌سازی سبز برای دیتاسنترهای AI در کره جنوبی"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"شرکت Empyrion Digital با استفاده از فناوری StatePoint® Liquid Cooling محصول Nortek، دیتاسنترهایی سازگار با محیط زیست در کره جنوبی برای AI ایجاد کرده است. این فناوری مصرف انرژی و آب را به‌طور قابل‌توجهی کاهش می‌دهد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2b:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2c:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","bipv",{"children":["$","bdi",null,{"children":["#","BIPV"]}]}],["$","span","data-center",{"children":["$","bdi",null,{"children":["#","Data Center"]}]}],["$","span","empyrion",{"children":["$","bdi",null,{"children":["#","Empyrion"]}]}],["$","span","empyrion-digital",{"children":["$","bdi",null,{"children":["#","Empyrion Digital"]}]}],["$","span","hpc",{"children":["$","bdi",null,{"children":["#","HPC"]}]}],["$","span","kr1-gangnam-data-centre-gdc",{"children":["$","bdi",null,{"children":["#","KR1 Gangnam Data Centre (GDC)"]}]}],["$","span","nortek-data-center-cooling",{"children":["$","bdi",null,{"children":["#","Nortek Data Center Cooling"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-9736",{"href":"/en/news/فناوری-برق-و-خنکسازی-مراکز-داده-به-عن-2","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-19T09:35:43.000Z","children":"October 19, 2025"}],["$","h3",null,{"children":"فناوری برق و خنک‌سازی مراکز داده به عنوان گلوگاه AI معرفی می‌شود"}],["$","p",null,{"children":"یک تحلیل سرمایه‌گذاری منتشر شده مدعی است که یکی از بزرگ‌ترین موانع پیشروی هوش مصنوعی در دهه آینده «انرژی و سیستم‌های خنک‌سازی مراکز داده» خواهد بود. در این گزارش، چند سهم مرتبط با برق و خنک‌سازی برای رصد پیشنهاد شده‌اند."}]]}],["$","$L3","legacy-10729",{"href":"/en/news/برنامهریزی-مشترک-کربنزدایی-برای-م","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-15T10:26:31.000Z","children":"November 15, 2025"}],["$","h3",null,{"children":"برنامه‌ریزی مشترک کربن‌زدایی برای مراکز داده و سیستم‌های برق در بلندمدت"}],["$","p",null,{"children":"این خبر علمی نشان‌دهنده آگاهی فزاینده در میان رشته‌های انرژی و AI است: اگر زیرساخت AI رشد کند اما با مصرف انرژی بالا، انتشار کربن نیز زیاد شود، پایداری فناوری به چالش خواهد افتاد."}]]}],["$","$L3","legacy-10584",{"href":"/en/news/رونق-ai،-شهرهای-کوچک-آمریکا-را-به-پایتخت","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-10T10:10:57.000Z","children":"November 10, 2025"}],["$","h3",null,{"children":"رونق AI، شهرهای کوچک آمریکا را به “پایتخت‌های دیتاسنتر” تبدیل کرده – اما موقتی است"}],["$","p",null,{"children":"این تحول، نابرابری‌های جغرافیایی را کاهش داده اما ریسک‌های زیست‌محیطی را افزایش می‌دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/gemini-میتواند-بازگشت-بزرگ-siri-را-رقم-بزند","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Gemini می‌تواند بازگشت بزرگ Siri را رقم بزند"}]]}],["$","$L3",null,{"href":"/en/news/موج-نو-در-ai-فراگیر-ظهور-ai-فراگیر-بهعن","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"موج نو در AI فراگیر: ظهور «AI فراگیر» به‌عنوان روند رشد کلیدی آینده"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"خنک‌سازی سبز برای دیتاسنترهای AI در کره جنوبی | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"شرکت Empyrion Digital با استفاده از فناوری StatePoint® Liquid Cooling محصول Nortek، دیتاسنترهایی سازگار با محیط زیست در کره جنوبی برای AI ایجاد کرده است. این فناوری مصرف انرژی و آب را به‌طور قابل‌توجهی کاهش می‌دهد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%AE%D9%86%DA%A9%D8%B3%D8%A7%D8%B2%DB%8C-%D8%B3%D8%A8%D8%B2-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%DB%8C%D8%AA%D8%A7%D8%B3%D9%86%D8%AA%D8%B1%D9%87%D8%A7%DB%8C-ai-%D8%AF%D8%B1-%DA%A9%D8%B1%D9%87/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AE%D9%86%DA%A9%D8%B3%D8%A7%D8%B2%DB%8C-%D8%B3%D8%A8%D8%B2-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%DB%8C%D8%AA%D8%A7%D8%B3%D9%86%D8%AA%D8%B1%D9%87%D8%A7%DB%8C-ai-%D8%AF%D8%B1-%DA%A9%D8%B1%D9%87/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AE%D9%86%DA%A9%D8%B3%D8%A7%D8%B2%DB%8C-%D8%B3%D8%A8%D8%B2-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%DB%8C%D8%AA%D8%A7%D8%B3%D9%86%D8%AA%D8%B1%D9%87%D8%A7%DB%8C-ai-%D8%AF%D8%B1-%DA%A9%D8%B1%D9%87/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AE%D9%86%DA%A9%D8%B3%D8%A7%D8%B2%DB%8C-%D8%B3%D8%A8%D8%B2-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%DB%8C%D8%AA%D8%A7%D8%B3%D9%86%D8%AA%D8%B1%D9%87%D8%A7%DB%8C-ai-%D8%AF%D8%B1-%DA%A9%D8%B1%D9%87/"}],["$","meta","16",{"property":"og:title","content":"خنک‌سازی سبز برای دیتاسنترهای AI در کره جنوبی"}],["$","meta","17",{"property":"og:description","content":"شرکت Empyrion Digital با استفاده از فناوری StatePoint® Liquid Cooling محصول Nortek، دیتاسنترهایی سازگار با محیط زیست در کره جنوبی برای AI ایجاد کرده است. این فناوری مصرف انرژی و آب را به‌طور قابل‌توجهی کاهش می‌دهد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%AE%D9%86%DA%A9%D8%B3%D8%A7%D8%B2%DB%8C-%D8%B3%D8%A8%D8%B2-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%DB%8C%D8%AA%D8%A7%D8%B3%D9%86%D8%AA%D8%B1%D9%87%D8%A7%DB%8C-ai-%D8%AF%D8%B1-%DA%A9%D8%B1%D9%87/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]}]}],"$L2a"]}]
+f:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+15:true
+2d:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","24",{"property":"og:image:alt","content":"خنک‌سازی سبز برای دیتاسنترهای AI در کره جنوبی"}]
+1c:["$","meta","25",{"property":"og:type","content":"article"}]
+1d:["$","meta","26",{"property":"article:published_time","content":"2025-09-04T09:55:19.000Z"}]
+1e:["$","meta","27",{"property":"article:modified_time","content":"2025-09-04T09:57:09.000Z"}]
+1f:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+20:["$","meta","29",{"name":"twitter:title","content":"خنک‌سازی سبز برای دیتاسنترهای AI در کره جنوبی"}]
+21:["$","meta","30",{"name":"twitter:description","content":"شرکت Empyrion Digital با استفاده از فناوری StatePoint® Liquid Cooling محصول Nortek، دیتاسنترهایی سازگار با محیط زیست در کره جنوبی برای AI ایجاد کرده است. این فناوری مصرف انرژی و آب را به‌طور قابل‌توجهی کاهش می‌دهد."}]
+22:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+23:["$","meta","32",{"name":"twitter:image:alt","content":"خنک‌سازی سبز برای دیتاسنترهای AI در کره جنوبی"}]
+24:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+25:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+26:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+27:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+28:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+29:["$","$L2d","38",{}]
+2a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

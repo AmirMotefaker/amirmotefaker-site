@@ -1,0 +1,269 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7e0,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/anthropic-سرمایهگذاری-عظیم-۵۰-میلیارد-دلاری#article","headline":"Anthropic سرمایه‌گذاری عظیم ۵۰ میلیارد دلاری در دیتاسنترهای AI در آمریکا اعلام کرد","description":"این خبر یکی از واضح‌ترین نشانه‌های افزایش سرمایه‌گذاری زیرساختی توسط شرکت‌های AI است. Anthropic که مدل‌های پیشرفته دارد، نیاز دارد خود زیرساخت‌اش را کنترل کند تا برای مقیاس‌پذیری و کارایی آماده باشد.","inLanguage":"en-US","datePublished":"2025-11-15T09:19:53.000Z","dateModified":"2025-11-15T09:22:47.000Z","articleSection":"سرمایه‌گذاری","keywords":"Agentic AI, AI, AI Compute Provider, Anthropic, AWS, Claude, Data Center, Fluidstack, Google Cloud, Microsoft Azure, USA, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/anthropic-سرمایهگذاری-عظیم-۵۰-میلیارد-دلاری"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/anthropic-سرمایهگذاری-عظیم-۵۰-میلیارد-دلاری#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"سرمایه‌گذاری","item":"https://amirmotefaker.ir/en/news/anthropic-سرمایهگذاری-عظیم-۵۰-میلیارد-دلاری"}]}]}4:T2d29,<p>Anthropic با Fluidstack قرارداد داده تا دیتاسنترهایی در تگزاس و نیویورک بسازد که<a href="https://www.theverge.com/news/819072/anthropic-50-billion-infrastructure-ai-data-center-investment" target="_blank"> ظرفیت محاسباتی بسیار بالا</a> دارد؛ این پروژه قرار است از سال ۲۰۲۶ فعال شود.</p>
+
+<p><strong>تحلیل:</strong> این خبر یکی از واضح‌ترین نشانه‌های افزایش سرمایه‌گذاری زیرساختی توسط شرکت‌های AI است. Anthropic که مدل‌های پیشرفته دارد، نیاز دارد خود زیرساخت‌اش را کنترل کند تا برای مقیاس‌پذیری و کارایی آماده باشد. همچنین، این سرمایه‌گذاری نشان‌دهنده رقابت شدید در سطح زیرساخت بین شرکت‌های بزرگ AI است.</p>
+
+<h3>۱. جزئیات کلیدی خبر</h3>
+
+<p>بر اساس گزارش The Verge و AP News:</p>
+
+<ul>
+<li><strong>Anthropic</strong> (سازنده مدل‌های Claude)<br>با شرکت <strong>Fluidstack</strong> برای ساخت دیتاسنترهای غول‌پیکر در <strong>تگزاس</strong> و <strong>نیویورک</strong> قرارداد بسته است.</li>
+
+<li>اندازه سرمایه‌گذاری:<br><strong>۵۰ میلیارد دلار</strong> → یکی از بزرگ‌ترین سرمایه‌گذاری‌های زیرساختی تاریخ در حوزه AI.</li>
+
+<li>زمان بهره‌برداری: <strong>از ۲۰۲۶</strong></li>
+
+<li>تمرکز اصلی:
+<ul>
+<li>افزایش ظرفیت <strong>컴پیوتر آموزش مدل‌های کلود</strong></li>
+
+<li>ایجاد زیرساخت مستقل و کاهش وابستگی به دیتاسنترهای عمومی</li>
+
+<li>تضمین انرژی، پایداری، و سرعت توسعه نسل‌های بعدی Claude</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>۲. چرا این خبر بسیار مهم است؟</h3>
+
+<h3>الف) AI به یک <strong>صنعت زیرساختی</strong> تبدیل شده، نه فقط مدل‌سازی</h3>
+
+<p>در ۲۰۲۳–۲۰۲۴ تمرکز روی مدل‌ها بود.<br>اما در ۲۰۲۵–۲۰۳۰ <strong>تمرکز روی Compute، دیتاسنتر، انرژی و سخت‌افزار</strong> است.</p>
+
+<p>۵۰ میلیارد دلار یعنی Anthropic در حال تبدیل شدن به:</p>
+
+<h3><strong>یک شرکت مدل + یک شرکت زیرساخت محاسباتی (AI Compute Provider)</strong></h3>
+
+<p>مثل اینکه یک شرکت خود هم هواپیما می‌سازد و هم فرودگاه.</p>
+<hr>
+<h3>ب) جنگ واقعی آینده AI جنگ “Compute” است، نه مدل</h3>
+
+<p>این رقابت دیگر فقط بین مدل‌ها نیست؛<br>رقابت اصلی در این‌هاست:</p>
+
+<ul>
+<li>چه کسی ارزان‌تر آموزش می‌دهد</li>
+
+<li>چه کسی انرژی پایدارتر دارد</li>
+
+<li>چه کسی تراشه و دیتاسنتر اختصاصی دارد</li>
+
+<li>چه کسی به ۱۰۰۰+ exaFLOP دسترسی دارد</li>
+</ul>
+
+<p>Anthropic با این پروژه خودش را وارد همان سطحی می‌کند که:</p>
+
+<ul>
+<li>OpenAI پشت آن Microsoft Azure است</li>
+
+<li>Google DeepMind پشت آن Google Cloud است</li>
+
+<li>Meta از دیتاسنترهای داخلی LLaMA استفاده می‌کند</li>
+
+<li>Amazon AWS زیرساخت خاص Trainium و Inferentia دارد</li>
+</ul>
+
+<p>Anthropic حتی بدون داشتن یک غول ابررایانه‌ای سنتی، به این بازی وارد شده.</p>
+<hr>
+<h3>ج) نیاز واقعی مدل‌های آینده به Compute چند برابر می‌شود</h3>
+
+<p>Claude 3.7 و Claude Agentic Generation<br>→ مدل‌های آینده Anthropic به قدرت پردازش <strong>۱۰ تا ۳۰ برابر</strong> بیشتر نیاز دارند.</p>
+
+<p>این دیتاسنترها پاسخ مستقیم به این نیازند.</p>
+<hr>
+<h3>۳. اهداف پنهان Anthropic</h3>
+
+<h3><strong>۱. استقلال استراتژیک از AWS و Google Cloud</strong></h3>
+
+<p>Anthropic وابسته به AWS و GCP بود؛<br>اما ساخت دیتاسنتر اختصاصی یعنی:</p>
+
+<ul>
+<li>کنترل کامل بر هزینه‌ها</li>
+
+<li>کنترل کامل بر زمان‌بندی پروژه‌ها</li>
+
+<li>بهینه‌سازی مستقیم برای آموزش Multimodal + Agentic AI</li>
+
+<li>حفاظت بهتر از مدل‌ها و داده‌ها (sovereignty)</li>
+</ul>
+
+<p>این حرکتی مشابه Meta و OpenAI است.</p>
+<hr>
+<h3><strong>۲. کاهش هزینه آموزش مدل‌های عظیم</strong></h3>
+
+<p>آموزش یک مدل SOTA در ۲۰۲۵:</p>
+
+<ul>
+<li>هزینه: ۲۵۰ میلیون تا ۱ میلیارد دلار</li>
+
+<li>مصرف انرژی: بسیار بالا</li>
+
+<li>فشار GPU: شدید</li>
+</ul>
+
+<p>Anthropic با دیتاسنتر اختصاصی هزینه آموزش را <strong>۳۰٪ تا ۵۰٪</strong> کاهش می‌دهد.</p>
+<hr>
+<h3><strong>۳. تبدیل شدن به یک ابررایانه ملی/جهانی</strong></h3>
+
+<p>در این مقیاس، Anthropic فقط برای خودش نمی‌سازد:</p>
+
+<ul>
+<li>دسترسی پردازشی را به شرکت‌ها، دانشگاه‌ها، مؤسسات می‌فروشد</li>
+
+<li>تبدیل به “AWS مخصوص AI” می‌شود</li>
+
+<li>بازار چند میلیارد دلاری Compute-as-a-Service را هدف قرار می‌دهد</li>
+</ul>
+<hr>
+<h3>۴. نقش Fluidstack چیست؟</h3>
+
+<p>Fluidstack متخصص ساخت دیتاسنترهای:</p>
+
+<ul>
+<li>با چگالی انرژی بسیار بالا</li>
+
+<li>با سیستم‌های خنک‌سازی مایع</li>
+
+<li>مخصوص GPU و شتاب‌دهنده‌های مدل‌های عظیم</li>
+</ul>
+
+<p>به همین دلیل Anthropic به سراغ آن رفته.</p>
+<hr>
+<h3>۵. تحلیل ژئوپلیتیکی و صنعتی</h3>
+
+<h3>الف) آمریکا می‌خواهد رهبری Compute را حفظ کند</h3>
+
+<p>این پروژه در دو ایالت انتخاب شده:</p>
+
+<ul>
+<li><strong>تگزاس</strong> → انرژی ارزان + فضا + قوانین تسهیل‌گر</li>
+
+<li><strong>نیویورک</strong> → دسترسی به شبکه برق و اتصال جهانی</li>
+</ul>
+
+<p>این یعنی:</p>
+
+<ol>
+<li>رقابت با مراکز AI چین</li>
+
+<li>جلوگیری از وابستگی به دیتاسنترهای خارج</li>
+
+<li>ایجاد ظرفیت داخلی برای مدل‌های ۲۰۲۷–۲۰۳۰</li>
+</ol>
+<hr>
+<h3>۶. پیام مهم برای جهان و منطقه ما</h3>
+
+<h3>AI به مرحله‌ای رسیده که <strong>کشورها و شرکت‌ها باید زیرساخت AI بسازند، نه فقط مدل.</strong></h3>
+
+<p>برای ایران، این سه پیام کلیدی دارد:</p>
+
+<h3><strong>۱. زیرساخت مهم‌تر از مدل شده</strong></h3>
+
+<p>کشوری که Compute داشته باشد → مدل، سرویس، اقتصاد AI را کنترل می‌کند.</p>
+
+<h3><strong>۲. سرمایه‌گذاری در دیتاسنترهای AI باید استراتژی ملی باشد</strong></h3>
+
+<p>با انرژی ارزان ایران، فرصت تاریخی وجود دارد.</p>
+
+<h3><strong>۳. وابستگی به دیتاسنترهای خارجی آینده را خطرناک می‌کند</strong></h3>
+
+<p>آینده AI یعنی:</p>
+
+<ul>
+<li>دیتاسنتر</li>
+
+<li>انرژی</li>
+
+<li>GPU / ASIC</li>
+
+<li>کابل‌های فیبر</li>
+
+<li>خنک‌سازی</li>
+
+<li>و حاکمیت داده</li>
+</ul>
+
+<p>شرکت‌هایی که تنها “AI مدل” می‌سازند ولی زیرساخت ندارند → عقب می‌مانند.</p>
+<hr>
+<h3>۷. جمع‌بندی تحلیلی</h3>
+
+<p>این خبر پیامش بسیار روشن است:</p>
+
+<blockquote>
+<p><strong>AI وارد عصر سرمایه‌گذاری‌های میلیارد دلاری زیرساختی شده است.<br>مدل بدون زیرساخت هیچ آینده‌ای ندارد.</strong></p>
+</blockquote>
+
+<p>Anthropic با ۵۰ میلیارد دلار:</p>
+
+<ul>
+<li>تبدیل به یک “ابرقدرت Compute” می‌شود</li>
+
+<li>جنگ زیرساخت AI را از دست غول‌های ابری خارج می‌کند</li>
+
+<li>ظرفیت آموزش مدل‌های نسل بعدی را در آمریکا تقویت می‌کند</li>
+
+<li>و نشان می‌دهد که مرحله بعدی AI → جنگ انرژی و دیتاسنتر است</li>
+</ul>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"سرمایه‌گذاری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-15T09:19:53.000Z","children":"November 15, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","سرمایهگذاری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سرمایه‌گذاری"}],["$","span","مراکز-داده",{"className":"NewsExperience-module__WTt2zq__catChip","children":"مراکز داده"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Anthropic سرمایه‌گذاری عظیم ۵۰ میلیارد دلاری در دیتاسنترهای AI در آمریکا اعلام کرد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این خبر یکی از واضح‌ترین نشانه‌های افزایش سرمایه‌گذاری زیرساختی توسط شرکت‌های AI است. Anthropic که مدل‌های پیشرفته دارد، نیاز دارد خود زیرساخت‌اش را کنترل کند تا برای مقیاس‌پذیری و کارایی آماده باشد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2c:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2d:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agentic-ai",{"children":["$","bdi",null,{"children":["#","Agentic AI"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-compute-provider",{"children":["$","bdi",null,{"children":["#","AI Compute Provider"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","aws",{"children":["$","bdi",null,{"children":["#","AWS"]}]}],["$","span","claude",{"children":["$","bdi",null,{"children":["#","Claude"]}]}],["$","span","data-center",{"children":["$","bdi",null,{"children":["#","Data Center"]}]}],["$","span","fluidstack",{"children":["$","bdi",null,{"children":["#","Fluidstack"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10749",{"href":"/en/news/سرمایهگذاری-۴۰-میلیارد-دلاری-گوگل-در","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-16T08:33:07.000Z","children":"November 16, 2025"}],["$","h3",null,{"children":"سرمایه‌گذاری ۴۰ میلیارد دلاری گوگل در مراکز داده تگزاس برای گسترش AI"}],["$","p",null,{"children":"این مراکز از انرژی تجدیدپذیر استفاده خواهند کرد و بر پایه مدل‌های Gemini طراحی شده‌اند تا تقاضای رو به رشد برای آموزش مدل‌های بزرگ AI را پاسخ دهند."}]]}],["$","$L3","legacy-9590",{"href":"/en/news/سرمایهگذاری-۱۵-میلیارد-دلاری-گوگل-در","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-15T09:21:18.000Z","children":"October 15, 2025"}],["$","h3",null,{"children":"سرمایه‌گذاری ۱۵ میلیارد دلاری گوگل در مراکز داده AI هندوستان"}],["$","p",null,{"children":"گوگل اعلام کرده است قصد دارد طی چند سال آینده ۱۵ میلیارد دلار برای ساخت یک هاب بزرگ داده AI در ایالت آندرا پرادش هند هزینه کند. این مرکز داده قرار است ۱ گیگاوات ظرفیت داشته باشد و بزرگ‌ترین مرکز داده AI گوگل خارج از آمریکا باشد."}]]}],["$","$L3","legacy-11911",{"href":"/en/news/گوگل-۲۰-میلیارد-دلار-برای-ai-پایدار-سرما","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-14T08:21:49.000Z","children":"December 14, 2025"}],["$","h3",null,{"children":"گوگل ۲۰ میلیارد دلار برای AI پایدار سرمایه‌گذاری می‌کند، تمرکز روی مراکز داده سبز"}],["$","p",null,{"children":"AI را زیست‌محیطی‌تر می‌کند، ممکن است ۲۵٪ شرکت‌ها را به مدل‌های سبز سوق دهد و رقابت با Microsoft Azure را در پایداری داغ‌تر سازد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/رشد-کُنش-سرمایهگذارها-در-زیرساخت-ai","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"رشد کُنش سرمایه‌گذارها در «زیرساخت AI» از طریق سرمایه‌گذاری در مراکز داده"}]]}],["$","$L3",null,{"href":"/en/news/گویانا-میزبان-مرکز-داده-ai-تا-ظرفیت-۱۰۰-م","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"گویانا میزبان مرکز داده AI تا ظرفیت ۱۰۰ مگاوات شد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Anthropic سرمایه‌گذاری عظیم ۵۰ میلیارد دلاری در دیتاسنترهای AI در آمریکا اعلام کرد | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"این خبر یکی از واضح‌ترین نشانه‌های افزایش سرمایه‌گذاری زیرساختی توسط شرکت‌های AI است. Anthropic که مدل‌های پیشرفته دارد، نیاز دارد خود زیرساخت‌اش را کنترل کند تا برای مقیاس‌پذیری و کارایی آماده باشد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/anthropic-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%B9%D8%B8%DB%8C%D9%85-%DB%B5%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/anthropic-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%B9%D8%B8%DB%8C%D9%85-%DB%B5%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/anthropic-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%B9%D8%B8%DB%8C%D9%85-%DB%B5%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/anthropic-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%B9%D8%B8%DB%8C%D9%85-%DB%B5%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"Anthropic سرمایه‌گذاری عظیم ۵۰ میلیارد دلاری در دیتاسنترهای AI در آمریکا اعلام کرد"}],["$","meta","17",{"property":"og:description","content":"این خبر یکی از واضح‌ترین نشانه‌های افزایش سرمایه‌گذاری زیرساختی توسط شرکت‌های AI است. Anthropic که مدل‌های پیشرفته دارد، نیاز دارد خود زیرساخت‌اش را کنترل کند تا برای مقیاس‌پذیری و کارایی آماده باشد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/anthropic-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%B9%D8%B8%DB%8C%D9%85-%DB%B5%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}]}],"$L2b"]}]
+f:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+15:true
+2e:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1c:["$","meta","24",{"property":"og:image:alt","content":"Anthropic سرمایه‌گذاری عظیم ۵۰ میلیارد دلاری در دیتاسنترهای AI در آمریکا اعلام کرد"}]
+1d:["$","meta","25",{"property":"og:type","content":"article"}]
+1e:["$","meta","26",{"property":"article:published_time","content":"2025-11-15T09:19:53.000Z"}]
+1f:["$","meta","27",{"property":"article:modified_time","content":"2025-11-15T09:22:47.000Z"}]
+20:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+21:["$","meta","29",{"name":"twitter:title","content":"Anthropic سرمایه‌گذاری عظیم ۵۰ میلیارد دلاری در دیتاسنترهای AI در آمریکا اعلام کرد"}]
+22:["$","meta","30",{"name":"twitter:description","content":"این خبر یکی از واضح‌ترین نشانه‌های افزایش سرمایه‌گذاری زیرساختی توسط شرکت‌های AI است. Anthropic که مدل‌های پیشرفته دارد، نیاز دارد خود زیرساخت‌اش را کنترل کند تا برای مقیاس‌پذیری و کارایی آماده باشد."}]
+23:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+24:["$","meta","32",{"name":"twitter:image:alt","content":"Anthropic سرمایه‌گذاری عظیم ۵۰ میلیارد دلاری در دیتاسنترهای AI در آمریکا اعلام کرد"}]
+25:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+26:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+27:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+28:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+29:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2a:["$","$L2e","38",{}]
+2b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

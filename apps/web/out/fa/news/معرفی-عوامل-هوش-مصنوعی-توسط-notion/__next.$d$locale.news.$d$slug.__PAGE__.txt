@@ -1,0 +1,139 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T794,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/معرفی-عوامل-هوش-مصنوعی-توسط-notion#article","headline":"معرفی عوامل هوش مصنوعی توسط Notion","description":"معرفی AI Agents در Notion 3.0، Notion را از یک ابزار یادداشت‌برداری به یک &#8220;همکار هوشمند&#8221; تبدیل می‌کند که وظایف را خودکار و شخصی‌سازی می‌کند. با ویژگی‌هایی مانند عمل مستقل و حافظه، این محصول بهره‌وری را تحول می‌دهد، اما موفقیت به rollout آینده (عامل‌های کاملاً سفارشی) و مدیریت محدودیت‌ها بستگی دارد. در بحبوح","inLanguage":"fa-IR","datePublished":"2025-09-21T09:22:24.000Z","dateModified":"2025-09-21T09:24:33.000Z","articleSection":"هوش مصنوعی","keywords":"AI, AI Agent, Notion 3.0, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/معرفی-عوامل-هوش-مصنوعی-توسط-notion"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/معرفی-عوامل-هوش-مصنوعی-توسط-notion#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/معرفی-عوامل-هوش-مصنوعی-توسط-notion"}]}]}4:T2dfe,<p>خبر معرفی AI Agents توسط Notion، که بخشی از به‌روزرسانی <a href="https://www.theverge.com/news/781293/notion-ai-agent-do-your-job" target="_blank">Notion 3.0</a> است، نشان‌دهنده ورود این پلتفرم به عصر &#8220;عامل‌های هوش مصنوعی&#8221; (AI Agents) است. این محصول جدید، که در روز پنج‌شنبه (احتمالاً ۱۸ یا ۱۹ سپتامبر ۲۰۲۵) اعلام شد، به عنوان یک &#8220;هم‌تیمی و سوپرکاربر Notion&#8221; توصیف می‌شود که قادر است <a href="https://www.codeintegrity.ai/blog/notion" target="_blank">&#8220;هر کاری که یک انسان در Notion می‌تواند انجام دهد&#8221;</a> را به طور خودکار مدیریت کند. بر اساس محتوای مقاله The Verge و لینک‌های مرتبط، این خبر فراتر از یک ویژگی ساده است و پتانسیل تحول بهره‌وری در ابزارهای مدیریت دانش را دارد. در ادامه، این خبر را با جزئیات و به‌صورت ساختاریافته تحلیل می‌کنم، با تمرکز بر ویژگی‌ها، کاربردها، rollout، و پیامدهای گسترده.</p>
+<hr>
+<h3>۱. <strong>خلاصه خبر</strong></h3>
+
+<ul>
+<li><strong>موضوع اصلی</strong>: Notion AI Agents را به عنوان هسته Notion 3.0 راه‌اندازی کرده، که به کاربران اجازه می‌دهد وظایف پیچیده را به AI بسپارند. این عامل‌ها نه تنها داخل Notion عمل می‌کنند، بلکه با ابزارهای خارجی مانند Slack و اینترنت ادغام می‌شوند و می‌توانند برنامه‌ریزی کرده و به طور مستقل عمل کنند.</li>
+
+<li><strong>زمان‌بندی</strong>: اعلام در پنج‌شنبه، با دسترسی فوری برای همه کاربران Notion 3.0. پیش‌نمایش توسط <a href="https://www.linkedin.com/in/akothari/" target="_blank">Akshay Kothari</a> (هم‌بنیان‌گذار) در اوت و سپتامبر ۲۰۲۵ از طریق ویدیوهای تیزری (مانند ایجاد تراکر کافه‌ها یا دیتابیس فیلم‌ها بر اساس Rotten Tomatoes).</li>
+
+<li><strong>نقل قول کلیدی از Notion</strong> (از بیانیه مطبوعاتی): «عامل‌ها می‌توانند تا ۲۰ دقیقه کار مستقل در هر بار، روی صدها صفحه همزمان، انجام دهند.» این به‌روزرسانی همه کاربران را هدف قرار می‌دهد و Notion را از ابزار ساده یادداشت‌برداری به پلتفرمی &#8220;عامل‌محور&#8221; تبدیل می‌کند.</li>
+</ul>
+<hr>
+<h3>۲. <strong>جزئیات فنی و ویژگی‌ها</strong></h3>
+
+<p>AI Agents Notion بر پایه مدل‌های هوش مصنوعی پیشرفته ساخته شده‌اند و تمرکز بر خودکارسازی کامل وظایف دارند. در جدول زیر، ویژگی‌های کلیدی را بر اساس مقاله خلاصه کرده‌ام:</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ویژگی</th>
+<th>توضیح</th>
+<th>جزئیات فنی/مزایا</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ساخت صفحات و دیتابیس‌ها</strong></td>
+<td>عامل‌ها به جای کاربر، صفحات و دیتابیس‌ها را می‌سازند.</td>
+<td>جایگزین ساخت دستی؛ مثال: ایجاد دیتابیس فیلم‌ها بر اساس امتیازات Rotten Tomatoes از اینترنت.</td>
+</tr>
+<tr>
+<td><strong>جستجو در ابزارهای خارجی</strong></td>
+<td>جستجو فراتر از Notion، شامل Slack و اینترنت.</td>
+<td>ادغام با ابزارهای متصل؛ دسترسی به اطلاعات واقعی‌زمان برای غنی‌سازی محتوا.</td>
+</tr>
+<tr>
+<td><strong>برنامه‌ریزی و عمل مستقل</strong></td>
+<td>عامل‌ها برنامه‌ای تشکیل می‌دهند و اجرا می‌کنند.</td>
+<td>تا ۲۰ دقیقه کار خودکار در هر بار؛ عمل روی صدها صفحه همزمان؛ قابل توقف/ویرایش توسط کاربر.</td>
+</tr>
+<tr>
+<td><strong>حافظه و شخصی‌سازی</strong></td>
+<td>&#8220;یادآوری&#8221; سبک کاری کاربر (مانند ارجاع به محتوا و مکان ذخیره).</td>
+<td>ذخیره در پروفایل‌های کاربر (قابل ویرایش)؛ پشتیبانی از چندین پروفایل با رفتارهای متفاوت؛ عامل‌های کاملاً خودکار در آینده.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<ul>
+<li><strong>تحلیل فنی</strong>: این ویژگی‌ها Notion را به یک &#8220;عامل عامل&#8221; (agentic AI) واقعی تبدیل می‌کنند، جایی که AI نه تنها پاسخ می‌دهد، بلکه عمل می‌کند (مانند chain-of-thought reasoning اما با اجرای عملی). ادغام با Slack و اینترنت، Notion را به هاب مرکزی تبدیل می‌کند، اما ممکن است چالش‌های حریم خصوصی (اشتراک داده‌ها) ایجاد کند. اسکرین‌شات‌های مقاله نشان‌دهنده رابط کاربری ساده است، با پرامپت‌هایی مانند &#8220;یک تراکر کافه بساز&#8221; که عامل را فعال می‌کند.</li>
+</ul>
+<hr>
+<h3>۳. <strong>کاربردها و استفاده‌ها</strong></h3>
+
+<p>Notion AI Agents برای سناریوهای واقعی طراحی شده‌اند و بهره‌وری را در محیط‌های کاری افزایش می‌دهند. مثال‌های کلیدی از مقاله:</p>
+
+<ul>
+<li><strong>کمپین‌های ایمیل</strong>: تولید و ویرایش کمپین‌ها بر اساس داده‌های Notion.</li>
+
+<li><strong>جمع‌آوری و تحلیل بازخورد</strong>: گردآوری فیدبک از پلتفرم‌های متعدد (مانند Slack و نظرسنجی‌ها) و تبدیل به گزارش واحد.</li>
+
+<li><strong>تبدیل نت‌های جلسات</strong>: تبدیل نت‌های جلسات به ایمیل‌ها یا پروپوزال‌ها.</li>
+
+<li><strong>تحلیل</strong>: این کاربردها Notion را برای تیم‌های بازاریابی، HR و مدیریت پروژه ایده‌آل می‌کنند. مثلاً، در یک تیم ۱۰ نفره، عامل می‌تواند گزارش‌های هفتگی را خودکار کند و زمان صرفه‌جویی‌شده را به خلاقیت اختصاص دهد. ویدیوهای تیزری Kothari (لینک‌های X: <a href="https://x.com/akothari/status/1956495325109293071">اینجا</a> برای تراکر کافه، <a href="https://x.com/akothari/status/1963458211320905825">اینجا</a> برای دیتابیس فیلم) نشان‌دهنده کاربردهای شخصی (مانند مدیریت زندگی روزمره) هستند، که Notion را از ابزار شرکتی به شخصی گسترش می‌دهد.</li>
+</ul>
+<hr>
+<h3>۴. <strong>Rollout، قیمت‌گذاری و محدودیت‌ها</strong></h3>
+
+<ul>
+<li><strong>Rollout</strong>: فوری برای همه کاربران Notion 3.0 (رایگان برای کاربران پایه، اما ویژگی‌های AI ممکن است نیاز به اشتراک Notion AI داشته باشد – جزئیات دقیق در مقاله ذکر نشده). آینده: عامل‌های کاملاً خودکار و سفارشی (بدون timeline مشخص).</li>
+
+<li><strong>قیمت‌گذاری</strong>: مقاله به جزئیات قیمت اشاره نکرده، اما Notion AI معمولاً بخشی از پلن‌های پریمیوم (از ۱۰ دلار/ماه) است. احتمالاً Agents در پلن‌های بالاتر گنجانده می‌شود.</li>
+
+<li><strong>محدودیت‌ها</strong>: مقاله محدودیت خاصی ذکر نکرده، اما بر اساس دانش کلی، ممکن است شامل محدودیت زمانی (۲۰ دقیقه در هر بار)، وابستگی به اتصال اینترنت برای جستجوهای خارجی، و نیاز به ویرایش دستی برای دقت بالا باشد. همچنین، &#8220;حافظه&#8221; قابل ویرایش است، اما ریسک خطاهای AI (hallucinations) در برنامه‌ریزی وجود دارد.</li>
+
+<li><strong>تحلیل</strong>: rollout فوری برای همه کاربران، پذیرش سریع را تضمین می‌کند، اما عدم جزئیات قیمت ممکن است کاربران را مردد کند. در مقایسه با رقبا (مانند Microsoft Copilot در Teams)، Notion بر &#8220;یادآوری شخصی&#8221; تمرکز دارد، که مزیت رقابتی است.</li>
+</ul>
+<hr>
+<h3>۵. <strong>ابعاد گسترده: پیامدها و رقابت</strong></h3>
+
+<ul>
+<li><strong>بهره‌وری و AI در فضاهای کاری</strong>: این Agents مرز بین انسان و AI را محو می‌کنند، مقاله می‌گوید &#8220;کار شما را انجام می‌دهند&#8221;، که می‌تواند بهره‌وری را ۲-۳ برابر کند (بر اساس مطالعات مشابه در ابزارهای AI). اما نگرانی‌هایی مانند از دست دادن مشاغل (automation) یا وابستگی بیش از حد به AI وجود دارد.</li>
+
+<li><strong>رقابت</strong>: Notion با غول‌هایی مانند Microsoft (Copilot) و Google (Gemini در Workspace) رقابت می‌کند. Agents Notion منحصربه‌فرد است زیرا &#8220;داخل Notion&#8221; عمل می‌کند، اما ممکن است در مقیاس‌پذیری (صدها صفحه) از رقبا عقب بماند.</li>
+
+<li><strong>تحلیل</strong>: این launch بخشی از روند ۲۰۲۵ برای &#8220;عامل‌های AI&#8221; است (مانند Gemini Agents در Chrome). برای Notion، که ۳۰ میلیون کاربر دارد، این می‌تواند درآمد AI را افزایش دهد، اما نیاز به تمرکز بر امنیت داده (GDPR-compliant) دارد. Elissa Welle (نویسنده، خبرنگار AI) این را &#8220;دستیار شغلی&#8221; می‌نامد، که نشان‌دهنده شیفت به AI عامل‌محور است.</li>
+</ul>
+<hr>
+<h3>۶. <strong>نتیجه‌گیری</strong></h3>
+
+<p>معرفی AI Agents در Notion 3.0، Notion را از یک ابزار یادداشت‌برداری به یک &#8220;همکار هوشمند&#8221; تبدیل می‌کند که وظایف را خودکار و شخصی‌سازی می‌کند. با ویژگی‌هایی مانند عمل مستقل و حافظه، این محصول بهره‌وری را تحول می‌دهد، اما موفقیت به rollout آینده (عامل‌های کاملاً سفارشی) و مدیریت محدودیت‌ها بستگی دارد. در بحبوحه رقابت AI، Notion موقعیت خود را تقویت می‌کند، اما کاربران باید تعادل بین اتوماسیون و خلاقیت انسانی را حفظ کنند. برای جزئیات بیشتر، بیانیه Notion را بخوانید (<a href="https://www.notion.com/blog/introducing-notion-3-0" target="_blank">اینجا</a>) یا ویدیوهای تیزری را ببینید.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-21T09:22:24.000Z","children":"۳۰ شهریور ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"معرفی عوامل هوش مصنوعی توسط Notion"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"معرفی AI Agents در Notion 3.0، Notion را از یک ابزار یادداشت‌برداری به یک &#8220;همکار هوشمند&#8221; تبدیل می‌کند که وظایف را خودکار و شخصی‌سازی می‌کند. با ویژگی‌هایی مانند عمل مستقل و حافظه، این محصول بهره‌وری را تحول می‌دهد، اما موفقیت به rollout آینده (عامل‌های کاملاً سفارشی) و مدیریت محدودیت‌ها بستگی دارد. در بحبوح"}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-agent",{"children":["$","bdi",null,{"children":["#","AI Agent"]}]}],["$","span","notion-3-0",{"children":["$","bdi",null,{"children":["#","Notion 3.0"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10960",{"href":"/fa/news/عرضه-رسمی-gemini-3-توسط-گوگل","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-22T09:14:04.000Z","children":"۱ آذر ۱۴۰۴"}],["$","h3",null,{"children":"عرضه رسمی Gemini 3 توسط گوگل"}],["$","p",null,{"children":"این یک جهش بزرگ برای گوگل است، چون به جای نگه‌داشتن مدل LLM در اپلیکیشن‌های محدود، آن را به هسته‌ی تجربه‌ی جستجو وارد کرده است. یعنی هوش مصنوعی نقش “هم‌فکر” (thought partner) را در جستجو و کارهای روزمره کاربران بازی می‌کند."}]]}],["$","$L3","legacy-10952",{"href":"/fa/news/استفاده-رسمی-از-نمایندگان-هوش-مصنوعی-ت","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-21T17:29:49.000Z","children":"۳۰ آبان ۱۴۰۴"}],["$","h3",null,{"children":"استفاده رسمی از نمایندگان هوش مصنوعی توسط Internal Revenue Service (IRS) آمریکا"}],["$","p",null,{"children":"این نشان می‌دهد که نهادهای دولتی بزرگ نیز در حال عملیاتی‌سازی هوش مصنوعی هستند."}]]}],["$","$L3","legacy-10875",{"href":"/fa/news/گزارش-mckinsey-هزینه-جهانی-ai-در-۲۰۲۵-به-۵۰۰-میلی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-19T10:11:42.000Z","children":"۲۸ آبان ۱۴۰۴"}],["$","h3",null,{"children":"گزارش McKinsey: هزینه جهانی AI در ۲۰۲۵ به ۵۰۰ میلیارد دلار رسید"}],["$","p",null,{"children":"گزارش McKinsey نشان می‌دهد شرکت‌ها در ۲۰۲۵ بیش از ۵۰۰ میلیارد دلار در AI هزینه کرده‌اند (۳ برابر ۲۰۲۳). ۶۸٪ مدیران می‌گویند AI هنوز ROI مثبت نداده اما ۸۹٪ قصد افزایش بودجه دارند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/گزارش-شاخص-اقتصادی-anthropic-پذیرش-ناهمگون-هو","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"گزارش شاخص اقتصادی Anthropic: پذیرش ناهمگون هوش مصنوعی در مناطق جغرافیایی و سازمانی"}]]}],["$","$L3",null,{"href":"/fa/news/انویدیا-۵-میلیارد-دلار-در-اینتل-سرمایه","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"انویدیا ۵ میلیارد دلار در اینتل سرمایه‌گذاری می‌کند و رقیب خود را به شریک خود تبدیل می‌کند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"معرفی عوامل هوش مصنوعی توسط Notion | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"معرفی AI Agents در Notion 3.0، Notion را از یک ابزار یادداشت‌برداری به یک &#8220;همکار هوشمند&#8221; تبدیل می‌کند که وظایف را خودکار و شخصی‌سازی می‌کند. با ویژگی‌هایی مانند عمل مستقل و حافظه، این محصول بهره‌وری را تحول می‌دهد، اما موفقیت به rollout آینده (عامل‌های کاملاً سفارشی) و مدیریت محدودیت‌ها بستگی دارد. در بحبوح"}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B9%D9%88%D8%A7%D9%85%D9%84-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AA%D9%88%D8%B3%D8%B7-notion/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B9%D9%88%D8%A7%D9%85%D9%84-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AA%D9%88%D8%B3%D8%B7-notion/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B9%D9%88%D8%A7%D9%85%D9%84-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AA%D9%88%D8%B3%D8%B7-notion/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B9%D9%88%D8%A7%D9%85%D9%84-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AA%D9%88%D8%B3%D8%B7-notion/"}],["$","meta","16",{"property":"og:title","content":"معرفی عوامل هوش مصنوعی توسط Notion"}],["$","meta","17",{"property":"og:description","content":"معرفی AI Agents در Notion 3.0، Notion را از یک ابزار یادداشت‌برداری به یک &#8220;همکار هوشمند&#8221; تبدیل می‌کند که وظایف را خودکار و شخصی‌سازی می‌کند. با ویژگی‌هایی مانند عمل مستقل و حافظه، این محصول بهره‌وری را تحول می‌دهد، اما موفقیت به rollout آینده (عامل‌های کاملاً سفارشی) و مدیریت محدودیت‌ها بستگی دارد. در بحبوح"}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%B9%D9%88%D8%A7%D9%85%D9%84-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AA%D9%88%D8%B3%D8%B7-notion/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"معرفی عوامل هوش مصنوعی توسط Notion"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-09-21T09:22:24.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-09-21T09:24:33.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"معرفی عوامل هوش مصنوعی توسط Notion"}]
+20:["$","meta","30",{"name":"twitter:description","content":"معرفی AI Agents در Notion 3.0، Notion را از یک ابزار یادداشت‌برداری به یک &#8220;همکار هوشمند&#8221; تبدیل می‌کند که وظایف را خودکار و شخصی‌سازی می‌کند. با ویژگی‌هایی مانند عمل مستقل و حافظه، این محصول بهره‌وری را تحول می‌دهد، اما موفقیت به rollout آینده (عامل‌های کاملاً سفارشی) و مدیریت محدودیت‌ها بستگی دارد. در بحبوح"}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"معرفی عوامل هوش مصنوعی توسط Notion"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

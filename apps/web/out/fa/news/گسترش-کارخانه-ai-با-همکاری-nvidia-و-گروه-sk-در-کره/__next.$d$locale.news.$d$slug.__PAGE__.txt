@@ -1,0 +1,109 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T755,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/گسترش-کارخانه-ai-با-همکاری-nvidia-و-گروه-sk-در-کره#article","headline":"گسترش کارخانه AI با همکاری Nvidia و گروه SK در کره جنوبی اعلام شد","description":"این پروژه نشان‌دهنده حرکت فراتر از تولید تراشه صرف است: مفهوم «کارخانه AI» یعنی ترکیب طراحی، تولید، شبیه‌سازی و عامل‌های هوشمند در یک اکوسیستم یکپارچه.","inLanguage":"fa-IR","datePublished":"2025-11-01T09:31:07.000Z","dateModified":"2025-11-01T09:32:15.000Z","articleSection":"صنعت","keywords":"AI, AI Factory, AI Supercomputing Hub, Blackwell, GPU, Hopper, Nvidia, Sk Hynix, SK Telecom, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/گسترش-کارخانه-ai-با-همکاری-nvidia-و-گروه-sk-در-کره"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/گسترش-کارخانه-ai-با-همکاری-nvidia-و-گروه-sk-در-کره#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"صنعت","item":"https://amirmotefaker.ir/fa/news/گسترش-کارخانه-ai-با-همکاری-nvidia-و-گروه-sk-در-کره"}]}]}4:T2378,<p>Nvidia و شرکت هلدینگ SK کره جنوبی اعلام کرده‌اند که در حال ساخت یک <a href="https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-and-SK-Group-Build-AI-Factory-to-Drive-Koreas-Manufacturing-and-Digital-Transformation/default.aspx" target="_blank">«کارخانه AI»</a> هستند که شامل بیش از ۵۰,۰۰۰ واحد GPU خواهد بود. هدف آن بهبود تحقیق و تولید نیمه‌رسانا، زیرساخت محاسباتی، دیجیتال دوقلو (digital twin) و عامل‌های هوشمند است.</p>
+
+<h3>تحلیل</h3>
+
+<p>این پروژه نشان‌دهنده حرکت فراتر از تولید تراشه صرف است: مفهوم «کارخانه AI» یعنی ترکیب طراحی، تولید، شبیه‌سازی و عامل‌های هوشمند در یک اکوسیستم یکپارچه.<br>پیام‌ها:</p>
+
+<ul>
+<li>کره می‌خواهد یکی از قطب‌های زیرساخت AI باشد و نه صرفاً مصرف‌کننده.</li>
+
+<li>مشارکت با Nvidia تضمین می‌کند که فناوری برتر و پشتیبانی نرم‌افزاری در دسترس خواهد بود.</li>
+
+<li>رقابت منطقه‌ای بین کره، چین، ژاپن و تایوان برای جذب سرمایه AI شدت خواهد گرفت.</li>
+
+<li>کشورهایی مانند ایران باید به فکر سرمایه‌گذاری در زیرساخت تولید و همکاری علمی بین‌المللی باشند تا در این رقابت عقب نمانند.</li>
+</ul>
+
+<p>این خبر یکی از <strong>مهم‌ترین تحولات ژئو‌تکنولوژیک در اکوسیستم جهانی هوش مصنوعی</strong> محسوب می‌شود، زیرا برای نخستین بار مفهوم «کارخانه AI» به‌عنوان یک ساختار صنعتی و نه صرفاً محاسباتی معرفی می‌شود — جایی که GPU، داده، شبیه‌سازی و هوش مصنوعی در یک چرخه بسته هم‌افزایی می‌کنند.</p>
+<hr>
+<h3>🔹 جزئیات پروژه:</h3>
+
+<p>Nvidia و گروه کره‌ای SK (مالک SK hynix و SK Telecom) با همکاری مشترک، ساخت یک «AI Factory» را در کره جنوبی آغاز کرده‌اند.<br>ویژگی‌های کلیدی:</p>
+
+<ul>
+<li>بیش از <strong>۵۰,۰۰۰ GPU از نسل Hopper و Blackwell</strong> برای پردازش مدل‌های بزرگ و آموزش عامل‌های هوشمند.</li>
+
+<li>تمرکز بر <strong>digital twin صنعتی</strong> — یعنی شبیه‌سازی کامل کارخانه‌ها و زنجیره تأمین به‌صورت مجازی برای کاهش خطا، هزینه و زمان توسعه.</li>
+
+<li>به‌کارگیری برای <strong>تحقیقات نیمه‌رسانا و تولید تراشه‌های نسل بعدی</strong> با کمک شبیه‌سازی‌های مبتنی بر AI.</li>
+
+<li>هدف نهایی: ایجاد یک هاب ملی برای <strong>محاسبات AI در مقیاس صنعتی (AI Supercomputing Hub)</strong> در آسیا.</li>
+</ul>
+<hr>
+<h3>🔸 تحلیل استراتژیک:</h3>
+
+<ol>
+<li><strong>تعریف جدید از “کارخانه”:</strong><br>در این مدل، کارخانه فقط محل تولید فیزیکی نیست بلکه یک <strong>زیرساخت داده‌محور و هوشمند</strong> است که طراحی، شبیه‌سازی، کنترل کیفیت و حتی تصمیم‌گیری توسط عامل‌های AI انجام می‌شود.<br>این یعنی «کارخانه خودبهینه‌شونده» در حال تولد است.</li>
+
+<li><strong>مزیت ملی برای کره جنوبی:</strong><br>کره با ترکیب تخصص SK در حافظه و نیمه‌رسانا و قدرت GPUهای Nvidia، درصدد است موقعیت خود را از “تولیدکننده سخت‌افزار” به “پلتفرم هوش مصنوعی صنعتی” ارتقا دهد.<br>این برای کشورهایی مانند چین و ژاپن یک هشدار است، زیرا رقابت منطقه‌ای بر سر «قدرت محاسباتی» وارد مرحله جدید می‌شود.</li>
+
+<li><strong>هم‌افزایی با سیاست صنعتی آمریکا:</strong><br>Nvidia با ساخت بخشی از ظرفیت خود در آسیا و با مشارکت متحدان راهبردی (کره جنوبی) عملاً تعادلی میان سیاست‌های صنعتی آمریکا و دسترسی به منابع آسیایی برقرار می‌کند.<br>این تصمیم همچنین فشار وابستگی به چین را کاهش می‌دهد.</li>
+
+<li><strong>پیام برای سایر کشورها:</strong><br>مفهوم «کارخانه AI» در آینده نزدیک به استانداردی در صنایع خواهد تبدیل شد — از خودروسازی و انرژی گرفته تا داروسازی و فناوری مواد.<br>برای کشورهایی مانند <strong>ایران</strong>، این الگو می‌تواند مسیر جدیدی برای <strong>هوشمندسازی صنعتی، توسعه زیرساخت محاسباتی ملی و همکاری دانشگاه–صنعت</strong> باشد.<br>شرط موفقیت، ایجاد مراکز داده محلی، دسترسی به GPU و تربیت نیروی متخصص در ML Ops و شبیه‌سازی صنعتی است.</li>
+</ol>
+<hr>
+<h3>🔹 جمع‌بندی:</h3>
+
+<p>این پروژه صرفاً یک سرمایه‌گذاری فناورانه نیست؛ بلکه نشانه‌ی ظهور <strong>نسل جدید کارخانه‌های هوشمند مبتنی بر محاسبات عظیم و عامل‌های خودکار AI</strong> است.<br>در این مسیر، کشوری که بتواند «زیرساخت محاسباتی»، «اکوسیستم داده» و «نیروی انسانی بین‌رشته‌ای» را هم‌زمان توسعه دهد، صاحب قدرت صنعتی قرن بیست‌ویکم خواهد بود — و کره جنوبی با حمایت Nvidia دقیقاً در همین مسیر گام برداشته است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"صنعت"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-01T09:31:07.000Z","children":"۱۰ آبان ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","صنعت",{"className":"NewsExperience-module__WTt2zq__catChip","children":"صنعت"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"گسترش کارخانه AI با همکاری Nvidia و گروه SK در کره جنوبی اعلام شد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این پروژه نشان‌دهنده حرکت فراتر از تولید تراشه صرف است: مفهوم «کارخانه AI» یعنی ترکیب طراحی، تولید، شبیه‌سازی و عامل‌های هوشمند در یک اکوسیستم یکپارچه."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-factory",{"children":["$","bdi",null,{"children":["#","AI Factory"]}]}],["$","span","ai-supercomputing-hub",{"children":["$","bdi",null,{"children":["#","AI Supercomputing Hub"]}]}],["$","span","blackwell",{"children":["$","bdi",null,{"children":["#","Blackwell"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","hopper",{"children":["$","bdi",null,{"children":["#","Hopper"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","sk-hynix",{"children":["$","bdi",null,{"children":["#","Sk Hynix"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10250",{"href":"/fa/news/samsung-electronics-گزارش-سود-عملیاتی-۳۲٪-را-اعلام-کرد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-30T09:34:15.000Z","children":"۸ آبان ۱۴۰۴"}],["$","h3",null,{"children":"Samsung Electronics گزارش سود عملیاتی ۳۲٪ را اعلام کرد و رشد مرتبط با AI را پیش‌بینی کرد"}],["$","p",null,{"children":"سامسونگ در سه‌ماهه سوم سال ۲۰۲۵ اعلام کرد که سود عملیاتیش ۳۲٫۵٪ رشد داشته و این رشد عمدتاً به‌واسطه تقاضای شدید برای تراشه‌های حافظه است که بخش مهمی از زیرساخت‌های محاسبات AI می‌باشد."}]]}],["$","$L3","legacy-11322",{"href":"/fa/news/اتحادیه-اروپا-با-تأخیر-در-پذیرش-ai-آینده","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-30T09:58:54.000Z","children":"۹ آذر ۱۴۰۴"}],["$","h3",null,{"children":"اتحادیه اروپا با تأخیر در پذیرش AI آینده‌اش را به خطر می‌اندازد"}],["$","p",null,{"children":"طی سخنرانی اخیر، رئیس ECB هشدار داد که اگر اتحادیه اروپا در سرمایه‌گذاری و توسعه زیرساخت AI عقب بماند، ممکن است فرصت بزرگ تحول تکنولوژیک را از دست بدهد."}]]}],["$","$L3","legacy-10347",{"href":"/fa/news/عربستان-سعودی-با-شرکت-humain-وارد-نبرد-ai-میش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-03T10:10:21.000Z","children":"۱۲ آبان ۱۴۰۴"}],["$","h3",null,{"children":"عربستان سعودی با شرکت Humain وارد نبرد AI می‌شود"}],["$","p",null,{"children":"این خبر به معنای ظهور خاورمیانه به‌عنوان بازیگر جدید در حوزه AI است، نه صرفاً مصرف‌کننده فناوری."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/ark-investment-management-افزایش-قیمت-سهام-ai-حباب-نیست","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"ARK Investment Management: «افزایش قیمت سهام AI حباب نیست»"}]]}],["$","$L3",null,{"href":"/fa/news/نیروی-ai-در-صنعت-نفت-تشخیص-و-پیشگیری-هیدر","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"نیروی AI در صنعت نفت: تشخیص و پیشگیری هیدرات در شمال کویت با ترکیب یادگیری ماشین و مدل فیزیکی"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"گسترش کارخانه AI با همکاری Nvidia و گروه SK در کره جنوبی اعلام شد | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این پروژه نشان‌دهنده حرکت فراتر از تولید تراشه صرف است: مفهوم «کارخانه AI» یعنی ترکیب طراحی، تولید، شبیه‌سازی و عامل‌های هوشمند در یک اکوسیستم یکپارچه."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%DA%AF%D8%B3%D8%AA%D8%B1%D8%B4-%DA%A9%D8%A7%D8%B1%D8%AE%D8%A7%D9%86%D9%87-ai-%D8%A8%D8%A7-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-nvidia-%D9%88-%DA%AF%D8%B1%D9%88%D9%87-sk-%D8%AF%D8%B1-%DA%A9%D8%B1%D9%87/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%DA%AF%D8%B3%D8%AA%D8%B1%D8%B4-%DA%A9%D8%A7%D8%B1%D8%AE%D8%A7%D9%86%D9%87-ai-%D8%A8%D8%A7-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-nvidia-%D9%88-%DA%AF%D8%B1%D9%88%D9%87-sk-%D8%AF%D8%B1-%DA%A9%D8%B1%D9%87/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%DA%AF%D8%B3%D8%AA%D8%B1%D8%B4-%DA%A9%D8%A7%D8%B1%D8%AE%D8%A7%D9%86%D9%87-ai-%D8%A8%D8%A7-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-nvidia-%D9%88-%DA%AF%D8%B1%D9%88%D9%87-sk-%D8%AF%D8%B1-%DA%A9%D8%B1%D9%87/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%DA%AF%D8%B3%D8%AA%D8%B1%D8%B4-%DA%A9%D8%A7%D8%B1%D8%AE%D8%A7%D9%86%D9%87-ai-%D8%A8%D8%A7-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-nvidia-%D9%88-%DA%AF%D8%B1%D9%88%D9%87-sk-%D8%AF%D8%B1-%DA%A9%D8%B1%D9%87/"}],["$","meta","16",{"property":"og:title","content":"گسترش کارخانه AI با همکاری Nvidia و گروه SK در کره جنوبی اعلام شد"}],["$","meta","17",{"property":"og:description","content":"این پروژه نشان‌دهنده حرکت فراتر از تولید تراشه صرف است: مفهوم «کارخانه AI» یعنی ترکیب طراحی، تولید، شبیه‌سازی و عامل‌های هوشمند در یک اکوسیستم یکپارچه."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%DA%AF%D8%B3%D8%AA%D8%B1%D8%B4-%DA%A9%D8%A7%D8%B1%D8%AE%D8%A7%D9%86%D9%87-ai-%D8%A8%D8%A7-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-nvidia-%D9%88-%DA%AF%D8%B1%D9%88%D9%87-sk-%D8%AF%D8%B1-%DA%A9%D8%B1%D9%87/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"گسترش کارخانه AI با همکاری Nvidia و گروه SK در کره جنوبی اعلام شد"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-11-01T09:31:07.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-11-01T09:32:15.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"گسترش کارخانه AI با همکاری Nvidia و گروه SK در کره جنوبی اعلام شد"}]
+20:["$","meta","30",{"name":"twitter:description","content":"این پروژه نشان‌دهنده حرکت فراتر از تولید تراشه صرف است: مفهوم «کارخانه AI» یعنی ترکیب طراحی، تولید، شبیه‌سازی و عامل‌های هوشمند در یک اکوسیستم یکپارچه."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"گسترش کارخانه AI با همکاری Nvidia و گروه SK در کره جنوبی اعلام شد"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

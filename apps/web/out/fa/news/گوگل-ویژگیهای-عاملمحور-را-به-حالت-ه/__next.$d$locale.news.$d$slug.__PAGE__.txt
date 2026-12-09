@@ -1,0 +1,153 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T788,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/گوگل-ویژگیهای-عاملمحور-را-به-حالت-ه#article","headline":"گوگل ویژگی‌های عامل‌محور را به حالت هوش مصنوعی اضافه می‌کند","description":"این غول جستجو ویژگی‌های جدید «عاملی» را به حالت هوش مصنوعی اضافه می‌کند و به آن امکان می‌دهد بر اساس تنظیمات برگزیده شما در پلتفرم‌های مختلف، شام رزرو کند &#8211; هرچند برای دسترسی به آن باید ماهانه ۲۵۰ دلار برای اشتراک Ultra پرداخت کنید.","inLanguage":"fa-IR","datePublished":"2025-08-30T08:45:17.000Z","dateModified":"2025-08-30T08:47:31.000Z","articleSection":"هوش مصنوعی","keywords":"Agentic AI, AI, AI Mode, ChatGPT, Google, Grok, OpenAI, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/گوگل-ویژگیهای-عاملمحور-را-به-حالت-ه"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/گوگل-ویژگیهای-عاملمحور-را-به-حالت-ه#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/گوگل-ویژگیهای-عاملمحور-را-به-حالت-ه"}]}]}4:T29a7,<p>خبر اضافه کردن ویژگی‌های <a href="https://techcrunch.com/2025/08/21/googles-ai-mode-expands-globally-adds-new-agentic-features/" target="_blank">agentic</a> به AI Mode گوگل، که در ۲۱ اوت ۲۰۲۵ اعلام شد، نشان‌دهنده تلاش این شرکت برای ارتقای ابزار جستجوی AI-powered خود به سطحی <a href="https://www.theverge.com/news/763367/google-search-ai-mode-agentic-restaurant-bookings" target="_blank">هوشمندتر و عملی‌تر</a> است. AI Mode، که از اوایل ۲۰۲۵ در کشورهای محدودی مانند آمریکا، بریتانیا و هند در دسترس بود، حالا به ۱۸۰ کشور جدید با زبان انگلیسی گسترش یافته و قابلیت‌هایی مانند رزرو رستوران، شخصی‌سازی نتایج و اشتراک‌گذاری پاسخ‌ها را اضافه کرده است. این ویژگی‌ها بخشی از استراتژی گوگل برای رقابت با مدل‌های agentic مانند ChatGPT Advanced Voice Mode و Microsoft Copilot است، جایی که بازار جهانی AI جستجو تا ۲۰۳۰ به <a href="https://www.pcmag.com/news/google-ai-mode-gets-agents-that-can-help-you-find-restaurants-make-reservations" target="_blank">۵۰۰ میلیارد دلار</a> می‌رسد. در ادامه، این خبر را از جنبه‌های فنی، اقتصادی، اجتماعی و چشم‌انداز آینده بررسی می‌کنم.</p>
+
+<h3>زمینه تاریخی و اهمیت</h3>
+
+<p>AI Mode گوگل، که در اوایل ۲۰۲۵ معرفی شد، ابزاری برای جستجوی پیچیده و چندمرحله‌ای است که کاربران را قادر می‌سازد سؤالات چندبخشی بپرسند و follow-up کنند. پیش از این، AI Mode تنها در آمریکا، بریتانیا و هند در دسترس بود، اما حالا به ۱۸۰ کشور جدید با زبان انگلیسی گسترش یافته، با برنامه‌هایی برای زبان‌های بیشتر در آینده. اهمیت این گسترش در رقابت ژئوپلیتیکی AI است: گوگل با این حرکت، دسترسی جهانی را افزایش می‌دهد تا با رقبایی مانند Bing AI مایکروسافت (که در ۱۴۰ کشور در دسترس است) رقابت کند. ویژگی‌های agentic، که AI را به یک &#8220;عامل&#8221; هوشمند تبدیل می‌کند (قادر به انجام وظایف مانند رزرو)، پاسخ به تقاضای کاربران برای AI عملی‌تر است، به ویژه پس از بازخوردهای مثبت اما انتقادات به عدم کارایی عملی در نسخه‌های اولیه.</p>
+
+<h3>جزئیات ویژگی‌های جدید</h3>
+
+<p>گوگل ویژگی‌های agentic را از طریق آزمایش &#8220;Agentic capabilities in AI Mode&#8221; در Labs (بخش آزمایشی گوگل) برای subscribers Google AI Ultra (قیمت ۲۴۹.۹۹ دلار ماهانه) در آمریکا عرضه کرده است. جزئیات کلیدی:</p>
+
+<ul>
+<li><strong>رزرو رستوران</strong>: AI Mode پلتفرم‌های رزرو را اسکن می‌کند و بر اساس اندازه گروه، تاریخ، زمان، مکان و نوع غذا گزینه‌های real-time پیشنهاد می‌دهد. این قابلیت در آینده به رزرو خدمات محلی (مانند تعمیرکار) و بلیت رویدادها گسترش می‌یابد.</li>
+
+<li><strong>شخصی‌سازی نتایج</strong>: در آمریکا، نتایج بر اساس تاریخچه جستجو و کلیک‌ها در Search و Maps شخصی‌سازی می‌شود. مثلاً برای &#8220;ناهار سریع با یک ساعت زمان&#8221;، رستوران‌های ایتالیایی با فضای باز پیشنهاد می‌دهد اگر کاربر قبلاً چنین علاقه‌ای نشان داده باشد. کاربران می‌توانند تنظیمات را در Google Account تغییر دهند.</li>
+
+<li><strong>دکمه Share</strong>: کاربران می‌توانند پاسخ‌های AI Mode را برای همکاری (مانند برنامه‌ریزی سفر یا جشن تولد) به اشتراک بگذارند و دیگران به conversation بپیوندند.</li>
+
+<li><strong>ترجمه محتوا</strong>: برای زبان‌های هندی، AI Mode از voice cloning و lip-syncing برای ترجمه ویدیوها استفاده می‌کند، که دسترسی را برای کاربران غیرانگلیسی افزایش می‌دهد.</li>
+</ul>
+
+<p>این ویژگی‌ها AI Mode را از یک ابزار جستجوی ساده به یک assistant agentic تبدیل می‌کند، مشابه Grok xAI یا Siri جدید اپل.</p>
+
+<h3>تحلیل فنی</h3>
+
+<ul>
+<li><strong>چگونگی کار</strong>: AI Mode از مدل‌های Gemini (مانند 2.5 Flash) برای پردازش سؤالات چندمرحله‌ای استفاده می‌کند. ویژگی agentic با ادغام APIهای خارجی (مانند پلتفرم‌های رزرو) کار می‌کند، که privacy را با تنظیمات کاربر حفظ می‌کند. سرعت پاسخ‌دهی بالا (کمتر از ۵ ثانیه) و ادغام با اکوسیستم گوگل (Search، Maps) مزیت فنی است.</li>
+
+<li><strong>مقایسه با رقبا</strong>: در مقابل ChatGPT، AI Mode در جستجوی real-time قوی‌تر است، اما ChatGPT در مکالمات خلاقانه برتر. Microsoft Copilot agentic features مانند رزرو را از قبل دارد، اما گوگل با ۱۸۰ کشور پوشش گسترده‌تری ارائه می‌دهد. مدل‌های چینی مانند DeepSeek-V3.1 در بازار محلی رقابتی هستند، اما گوگل در personalization پیشتاز است.</li>
+
+<li><strong>محدودیت‌ها</strong>: ویژگی‌های agentic هنوز آزمایشی و محدود به Ultra subscribers است. نگرانی‌های privacy (با استفاده از تاریخچه کاربر) و دقت در رزروها (مانند خطاهای real-time) وجود دارد.</li>
+</ul>
+
+<h3>تحلیل اقتصادی</h3>
+
+<ul>
+<li><strong>مدل درآمدی</strong>: ویژگی‌های premium مانند agentic بخشی از Google AI Ultra است، که درآمد subscription گوگل را افزایش می‌دهد (مشابه ChatGPT Plus با ۱۰۰ میلیون کاربر). بازار AI assistant تا ۲۰۲۸ به ۴۷ میلیارد دلار می‌رسد، و گوگل با گسترش جهانی می‌تواند سهم ۲۵٪ را تصاحب کند.</li>
+
+<li><strong>تأثیر بر کسب‌وکارها</strong>: رزرو رستوران می‌تواند ترافیک را به پلتفرم‌های شریک افزایش دهد، اما رقابت با اپ‌هایی مانند OpenTable را تشدید می‌کند. برای گوگل، این ویژگی درآمد تبلیغات را از طریق پیشنهادهای شخصی‌سازی‌شده بالا می‌برد.</li>
+
+<li><strong>ریسک‌ها</strong>: وابستگی به subscription ممکن است کاربران رایگان را از دست دهد، به ویژه در بازارهای نوظهور مانند هند که ترجمه هندی اضافه شده است.</li>
+</ul>
+
+<h3>تحلیل اجتماعی و اخلاقی</h3>
+
+<ul>
+<li><strong>مزایا</strong>: گسترش به ۱۸۰ کشور دسترسی AI را دموکراتیک می‌کند، به ویژه برای کاربران غیرانگلیسی با ترجمه ویدیو. personalization زندگی روزمره را آسان‌تر می‌کند (مانند برنامه‌ریزی).</li>
+
+<li><strong>چالش‌ها</strong>: personalization حریم خصوصی را تهدید می‌کند، و گوگل باید شفافیت را افزایش دهد. ویژگی‌های agentic ممکن است به نابرابری دیجیتال منجر شود، زیرا premium است. همچنین، نگرانی‌های deepfake با lip-syncing وجود دارد.</li>
+
+<li><strong>احساسات عمومی</strong>: پست‌های X هیجان برای گسترش را نشان می‌دهد، اما برخی نگران سلطه گوگل هستند.</li>
+</ul>
+
+<h3>جدول مقایسه با رقبا</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ویژگی</th>
+<th>Google AI Mode (با Agentic)</th>
+<th>ChatGPT Advanced</th>
+<th>Microsoft Copilot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>گسترش جهانی</td>
+<td>۱۸۰+ کشور (انگلیسی)</td>
+<td>۱۵۰+ کشور</td>
+<td>۱۴۰+ کشور</td>
+</tr>
+<tr>
+<td>Agentic capabilities</td>
+<td>رزرو رستوران، خدمات محلی (آزمایشی)</td>
+<td>رزرو، برنامه‌ریزی</td>
+<td>رزرو، ادغام با Outlook</td>
+</tr>
+<tr>
+<td>شخصی‌سازی</td>
+<td>بر اساس تاریخچه Search/Maps</td>
+<td>بر اساس چت‌ها</td>
+<td>بر اساس Microsoft Graph</td>
+</tr>
+<tr>
+<td>قیمت</td>
+<td>۲۴۹.۹۹ دلار/ماه (Ultra)</td>
+<td>۲۰ دلار/ماه (Plus)</td>
+<td>رایگان/پولی (Enterprise)</td>
+</tr>
+<tr>
+<td>نقاط قوت</td>
+<td>ادغام با گوگل اکوسیستم</td>
+<td>مکالمات طبیعی</td>
+<td>ادغام با ویندوز</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>چشم‌انداز آینده</h3>
+
+<p>این ویژگی‌ها AI Mode را به یک super-assistant تبدیل می‌کند و گوگل را در رقابت agentic پیش می‌اندازد. تا ۲۰۲۶، انتظار گسترش به زبان‌های بیشتر و ویژگی‌هایی مانند رزرو بلیت را داریم. با این حال، رقابت با مدل‌های open-source مانند Llama 3.1 و مقررات privacy (مانند GDPR) چالش‌هایی هستند. گوگل باید بر ethics تمرکز کند تا اعتماد کاربران را حفظ کند.</p>
+
+<h3>نتیجه‌گیری</h3>
+
+<p>اضافه کردن agentic features به AI Mode گوگل نوآوری مهمی است که جستجو را عملی‌تر می‌کند و رقابت را تشدید می‌کند. با گسترش جهانی و personalization، گوگل موقعیت خود را تقویت می‌کند، اما حریم خصوصی و دسترسی premium چالش‌هایی هستند.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-30T08:45:17.000Z","children":"۸ شهریور ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"گوگل ویژگی‌های عامل‌محور را به حالت هوش مصنوعی اضافه می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این غول جستجو ویژگی‌های جدید «عاملی» را به حالت هوش مصنوعی اضافه می‌کند و به آن امکان می‌دهد بر اساس تنظیمات برگزیده شما در پلتفرم‌های مختلف، شام رزرو کند &#8211; هرچند برای دسترسی به آن باید ماهانه ۲۵۰ دلار برای اشتراک Ultra پرداخت کنید."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2b:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2c:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agentic-ai",{"children":["$","bdi",null,{"children":["#","Agentic AI"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-mode",{"children":["$","bdi",null,{"children":["#","AI Mode"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","grok",{"children":["$","bdi",null,{"children":["#","Grok"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-11826",{"href":"/fa/news/متا-مدل-ai-جدیدی-برای-رقابت-با-chatgpt-و-gemini-برنامه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-11T08:11:49.000Z","children":"۲۰ آذر ۱۴۰۴"}],["$","h3",null,{"children":"متا مدل AI جدیدی برای رقابت با ChatGPT و Gemini برنامه‌ریزی می‌کند"}],["$","p",null,{"children":"مدل‌های باز AI را رقابتی‌تر می‌کند، ممکن است ۲۲٪ توسعه‌دهندگان را از OpenAI دور کند و رقابت با Google را داغ‌تر سازد."}]]}],["$","$L3","legacy-5640",{"href":"/fa/news/gpt-5-بهعنوان-پیشرفتهترین-مدل-openai-معرفی-ش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-08-09T11:15:51.000Z","children":"۱۸ مرداد ۱۴۰۴"}],["$","h3",null,{"children":"GPT-5 به‌عنوان پیشرفته‌ترین مدل OpenAI معرفی شد"}],["$","p",null,{"children":"یک سیستم یکپارچه است که بسته به نیاز، بین پاسخ سریع و «تفکر عمیق» (reasoning) سوئیچ می‌کند. این کنترل توسط یک روتر بلادرنگ انجام می‌شود که به‌طور خودکار مدل مناسب را انتخاب می‌نماید — بنابراین کاربران خودشان نیازی به انتخاب مدل ندارند و همه‌چیز خودکار اتفاق می‌افتد."}]]}],["$","$L3","legacy-1146",{"href":"/fa/news/هوش-مصنوعی-مولدgenerative-ai-چیست-و-چگونه-به-ما-کم","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-07-06T11:22:13.000Z","children":"۱۵ تیر ۱۴۰۴"}],["$","h3",null,{"children":"هوش مصنوعی مولد (Generative AI) چیست و چگونه به ما کمک میکند؟"}],["$","p",null,{"children":"هوش مصنوعی مولد (Generative AI) نوعی از هوش مصنوعی است که قادر به تولید محتوای جدید مانند متن، تصویر، صدا، ویدئو یا حتی داده‌های مصنوعی است."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/waymo-چراغ-سبز-آزمایش-روبوتاکسیها-را-در-ن","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"Waymo چراغ سبز آزمایش روبوتاکسی‌ها را در نیویورک دریافت کرد"}]]}],["$","$L3",null,{"href":"/fa/news/تحلیل-جامع-معرفی-gemini-nano-banana-توسط-google","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"تحلیل جامع معرفی Gemini Nano Banana توسط Google"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"گوگل ویژگی‌های عامل‌محور را به حالت هوش مصنوعی اضافه می‌کند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این غول جستجو ویژگی‌های جدید «عاملی» را به حالت هوش مصنوعی اضافه می‌کند و به آن امکان می‌دهد بر اساس تنظیمات برگزیده شما در پلتفرم‌های مختلف، شام رزرو کند &#8211; هرچند برای دسترسی به آن باید ماهانه ۲۵۰ دلار برای اشتراک Ultra پرداخت کنید."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%DA%AF%D9%88%DA%AF%D9%84-%D9%88%DB%8C%DA%98%DA%AF%DB%8C%D9%87%D8%A7%DB%8C-%D8%B9%D8%A7%D9%85%D9%84%D9%85%D8%AD%D9%88%D8%B1-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%AD%D8%A7%D9%84%D8%AA-%D9%87/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%DA%AF%D9%88%DA%AF%D9%84-%D9%88%DB%8C%DA%98%DA%AF%DB%8C%D9%87%D8%A7%DB%8C-%D8%B9%D8%A7%D9%85%D9%84%D9%85%D8%AD%D9%88%D8%B1-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%AD%D8%A7%D9%84%D8%AA-%D9%87/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%DA%AF%D9%88%DA%AF%D9%84-%D9%88%DB%8C%DA%98%DA%AF%DB%8C%D9%87%D8%A7%DB%8C-%D8%B9%D8%A7%D9%85%D9%84%D9%85%D8%AD%D9%88%D8%B1-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%AD%D8%A7%D9%84%D8%AA-%D9%87/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%DA%AF%D9%88%DA%AF%D9%84-%D9%88%DB%8C%DA%98%DA%AF%DB%8C%D9%87%D8%A7%DB%8C-%D8%B9%D8%A7%D9%85%D9%84%D9%85%D8%AD%D9%88%D8%B1-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%AD%D8%A7%D9%84%D8%AA-%D9%87/"}],["$","meta","16",{"property":"og:title","content":"گوگل ویژگی‌های عامل‌محور را به حالت هوش مصنوعی اضافه می‌کند"}],["$","meta","17",{"property":"og:description","content":"این غول جستجو ویژگی‌های جدید «عاملی» را به حالت هوش مصنوعی اضافه می‌کند و به آن امکان می‌دهد بر اساس تنظیمات برگزیده شما در پلتفرم‌های مختلف، شام رزرو کند &#8211; هرچند برای دسترسی به آن باید ماهانه ۲۵۰ دلار برای اشتراک Ultra پرداخت کنید."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%DA%AF%D9%88%DA%AF%D9%84-%D9%88%DB%8C%DA%98%DA%AF%DB%8C%D9%87%D8%A7%DB%8C-%D8%B9%D8%A7%D9%85%D9%84%D9%85%D8%AD%D9%88%D8%B1-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%AD%D8%A7%D9%84%D8%AA-%D9%87/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]}]}],"$L2a"]}]
+f:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+15:true
+2d:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","24",{"property":"og:image:alt","content":"گوگل ویژگی‌های عامل‌محور را به حالت هوش مصنوعی اضافه می‌کند"}]
+1c:["$","meta","25",{"property":"og:type","content":"article"}]
+1d:["$","meta","26",{"property":"article:published_time","content":"2025-08-30T08:45:17.000Z"}]
+1e:["$","meta","27",{"property":"article:modified_time","content":"2025-08-30T08:47:31.000Z"}]
+1f:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+20:["$","meta","29",{"name":"twitter:title","content":"گوگل ویژگی‌های عامل‌محور را به حالت هوش مصنوعی اضافه می‌کند"}]
+21:["$","meta","30",{"name":"twitter:description","content":"این غول جستجو ویژگی‌های جدید «عاملی» را به حالت هوش مصنوعی اضافه می‌کند و به آن امکان می‌دهد بر اساس تنظیمات برگزیده شما در پلتفرم‌های مختلف، شام رزرو کند &#8211; هرچند برای دسترسی به آن باید ماهانه ۲۵۰ دلار برای اشتراک Ultra پرداخت کنید."}]
+22:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+23:["$","meta","32",{"name":"twitter:image:alt","content":"گوگل ویژگی‌های عامل‌محور را به حالت هوش مصنوعی اضافه می‌کند"}]
+24:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+25:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+26:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+27:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+28:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+29:["$","$L2d","38",{}]
+2a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

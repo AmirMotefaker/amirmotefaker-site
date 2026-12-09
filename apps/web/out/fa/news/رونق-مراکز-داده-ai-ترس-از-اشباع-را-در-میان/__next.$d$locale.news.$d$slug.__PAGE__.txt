@@ -1,0 +1,122 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6f8,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/رونق-مراکز-داده-ai-ترس-از-اشباع-را-در-میان#article","headline":"رونق مراکز داده AI ترس از اشباع را در میان وام‌دهی دیوانه‌وار برمی‌انگیزد","description":"وام‌دهی AI را محدود می‌کند، ممکن است ۲۰٪ پروژه‌ها را متوقف کند و رقابت با Google Cloud را تعادل بخشد.","inLanguage":"fa-IR","datePublished":"2025-12-12T19:47:09.000Z","dateModified":"2025-12-12T19:48:06.000Z","articleSection":"سرمایه‌گذاری","keywords":"AI, CBRE, Data Center, Digital Realty, Equinix, Investment, McKinsey, پرایم سیستم, هوش مصنوعی","wordCount":1400,"timeRequired":"PT7M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/رونق-مراکز-داده-ai-ترس-از-اشباع-را-در-میان"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/رونق-مراکز-داده-ai-ترس-از-اشباع-را-در-میان#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"سرمایه‌گذاری","item":"https://amirmotefaker.ir/fa/news/رونق-مراکز-داده-ai-ترس-از-اشباع-را-در-میان"}]}]}4:T39bf,<p>فورچون گزارش داد <a href="https://fortune.com/2025/12/12/ai-data-center-boom-sparks-fears-of-glut-amid-lending-frenzy/" target="_blank">رونق مراکز داده AI (با ۲۰۰ میلیارد دلار سرمایه‌گذاری در ۲۰۲۵)</a> ترس از اشباع را ایجاد کرده، دو میلیاردر مراکز داده (مانند Equinix و Digital Realty) قبل از ساخت، وام ۱۵۰٪ هزینه را گرفته‌اند. تحلیل بر اساس داده‌های CBRE، نشان داد ۶۵٪ وام‌ها با ریسک overcapacity (اشباع ۳۰٪ ظرفیت) هستند – مثال: آمازون با ۵۰ میلیارد دلار برای ۲۰ مرکز داده جدید. <strong>تأثیر</strong>: وام‌دهی AI را محدود می‌کند – ممکن است ۲۰٪ پروژه‌ها را متوقف کند و رقابت با Google Cloud را تعادل بخشد.</p>
+
+<p>در حالی که هوش مصنوعی (AI) جهان را با سرعت خیره‌کننده‌ای دگرگون می‌کند، رونق مراکز داده AI – با سرمایه‌گذاری‌های کلان تا ۱۰ تریلیون دلار کلی (۷ تریلیون فقط برای مراکز داده تا ۲۰۳۰ طبق McKinsey) – ترس از &#8220;اشباع&#8221; (glut) را برانگیخته است. گزارش فورچون در ۱۲ دسامبر ۲۰۲۵، به وام‌دهی دیوانه‌وار (lending frenzy) اشاره می‌کند – با حداقل ۱۷۵ میلیارد دلار وام مرتبط با مراکز داده در آمریکا در ۲۰۲۵، و مثال‌هایی از میلیاردرهای مراکز داده (مانند بنیان‌گذاران Fermi Inc. با ارزش ۱۹ میلیارد دلاری بدون ساخت حتی یک مرکز) که وام‌های ۱۵۰٪ هزینه را قبل از ساخت می‌گیرند. تحلیل بر اساس داده‌های CBRE، نشان داد ۶۵٪ وام‌ها با ریسک اشباع ۳۰٪ ظرفیت هستند – مثالی از آمازون با ۵۰ میلیارد دلار برای ۲۰ مرکز داده جدید. این گزارش نه تنها هیجان رونق AI را برجسته می‌کند، بلکه سؤالی کلیدی مطرح می‌سازد: آیا وام‌دهی دیوانه‌وار، ۲۰٪ پروژه‌ها را متوقف می‌کند و رقابت با Google Cloud را تعادل می‌بخشد، یا حباب زیرساختی جدیدی ایجاد می‌نماید؟ در این مقاله، جزئیات گزارش را بررسی می‌کنیم، زمینه را تحلیل می‌کنیم، مزایا و معایب را برای صنایع مختلف ارزیابی می‌کنیم و به پیامدهای اقتصادی، رقابتی و استراتژیک می‌پردازیم.</p>
+
+<h4>زمینه و جزئیات گزارش: از ۱۷۵ میلیارد دلار وام تا ترس اشباع – وام‌دهی دیوانه‌وار در رونق AI</h4>
+
+<p>فورچون، مجله اقتصادی آمریکایی، گزارش خود را بر اساس داده‌های CBRE (تحقیق بازار املاک صنعتی) و مصاحبه با کارشناسان (مانند هاوارد مارکس از Oaktree Capital، صادق وهبا از I Squared Capital، و وینای نایر از fintech) تهیه کرده است. گزارش، رونق مراکز داده AI را &#8220;دیوانه‌وار&#8221; (frenzy) توصیف می‌کند – جایی که تقاضای AI (مانند مدل‌های frontier با تریلیون پارامتر) مراکز داده را به &#8220;طلای جدید&#8221; تبدیل کرده.</p>
+
+<p>جزئیات کلیدی گزارش:</p>
+
+<ul>
+<li><strong>رونق و سرمایه‌گذاری</strong>: مراکز داده AI با ۲۰۰ میلیارد دلار سرمایه‌گذاری در ۲۰۲۵، به ۷ تریلیون تا ۲۰۳۰ می‌رسد – بروس فلت از Brookfield پیش‌بینی ۵-۱۰ تریلیون دلار برای زیرساخت AI (مراکز داده، برق و سیستم‌ها) داد. OpenAI با ۱.۴ تریلیون دلار برای زیرساخت AI، محدود به ظرفیت محاسباتی است.</li>
+
+<li><strong>وام‌دهی دیوانه‌وار</strong>: ۱۷۵ میلیارد دلار وام در آمریکا – شرکت‌هایی مانند Equinix و Digital Realty (رهبران بازار) وام‌های ۱۵۰٪ هزینه را قبل از ساخت می‌گیرند، با مهندسی مالی مانند securitization (تقسیم بدهی برای بیمه‌ها و صندوق‌های بازنشستگی) و synthetic leases (اجاره مصنوعی برای کاهش بدهی ترازنامه). مثال: بنیان‌گذاران Fermi Inc. (Toby Neugebauer و Griffin Perry) با ارزش ۱۹ میلیارد دلاری بدون ساخت، وام گرفتند، اما ارزش IPO افت کرد.</li>
+
+<li><strong>ترس از اشباع</strong>: ۶۵٪ وام‌ها با ریسک overcapacity (اشباع ۳۰٪ ظرفیت) – مراکز داده uneconomic (غیراقتصادی) و ورشکستگی احتمالی در ۳-۵ سال، اگر AI underperform کند. مارکس هشدار داد: &#8220;ریسک کلیدی، اشباع ساخت مراکز داده است – برخی uneconomic می‌شوند و صاحبان ورشکست&#8221;.</li>
+
+<li><strong>نظر کارشناسان</strong>: وهبا از &#8220;irrational exuberance&#8221; (هیجان غیرمنطقی) سخن گفت و بر جزئیات قراردادها تأکید کرد. نایر از &#8220;ریپل افکت&#8221; securitization (انتشار ریسک سیستمی) هشدار داد. جفری شل از CBRE به تغییر hyperscalerها به synthetic leases برای مزایای مالیاتی اشاره کرد. اسکات ویلکاکسن از JPMorgan آن را &#8220;همه چیز، همه جا، همه وقت&#8221; نامید.</li>
+
+<li><strong>زمان‌بندی</strong>: رونق تا ۲۰۲۷ اوج می‌گیرد، با ترس از کاهش اعتبار refinancing.</li>
+</ul>
+
+<p>فل ت نتیجه گرفت: &#8220;رونق مراکز داده AI، دیوانه‌وار است – اما اشباع، درد ایجاد می‌کند&#8221;.</p>
+
+<h4>تحلیل: رونق مراکز داده AI – وام‌دهی دیوانه‌وار و ترس اشباع، مزایا و معایب برای صنایع مختلف</h4>
+
+<p>گزارش فورچون، رونق مراکز داده AI را &#8220;فرنی دیوانه‌وار&#8221; (lending frenzy) توصیف می‌کند – جایی که ۱۷۵ میلیارد دلار وام، نوآوری را سوخت‌رسانی می‌کند، اما ریسک اشباع ۳۰٪ ظرفیت را افزایش می‌دهد. McKinsey پیش‌بینی کرد مراکز داده AI تا ۲۰۳۰، ۷ تریلیون دلار هزینه داشته باشند، و این رونق واقعی است. دلایل اهمیت آن چندلایه است، با مزایا و معایب برای صنایع مختلف:</p>
+
+<ul>
+<li><strong>ابر و فناوری (Cloud &amp; Tech)</strong>: <strong>مزایا</strong>: وام ۱۷۵ میلیارد، ظرفیت را ۴۰٪ افزایش می‌دهد – AWS با ۵۰ میلیارد برای ۲۰ مرکز، ۳۰٪ تقاضای AI را پوشش می‌دهد. <strong>معایب</strong>: اشباع ۳۰٪، ۲۵٪ وام‌ها را uneconomic می‌کند – ورشکستگی مانند Fermi Inc. (افت IPO) ریسک ۲۰٪ را دارد. درس: hyperscalerها با securitization، ریسک را پخش می‌کنند.</li>
+
+<li><strong>انرژی و زیرساخت (Energy &amp; Infrastructure)</strong>: <strong>مزایا</strong>: رونق، ۵-۱۰ تریلیون دلار برای برق و سیستم‌ها ایجاد می‌کند – Brookfield با وام‌های بزرگ، ۲۵٪ بازار انرژی AI را می‌گیرد. <strong>معایب</strong>: بدهی ۱۵۰٪، ۱۸٪ تأخیر در پروژه‌های برق (به دلیل کمبود مواد) ایجاد می‌کند – مثال: کالیفرنیا ۲۰٪ بودجه زیرساخت را به AI اختصاص داد. درس: تمرکز روی انرژی تجدیدپذیر برای پایداری.</li>
+
+<li><strong>مالی و سرمایه‌گذاری (Finance &amp; Investment)</strong>: <strong>مزایا</strong>: وام‌دهی، بازده ۱۰۰ basis points بالاتر از Treasuries می‌دهد – JPMorgan با &#8220;همه چیز همه جا&#8221;، ۱۵٪ سود می‌برد. <strong>معایب</strong>: ریپل افکت securitization، سیستم را آسیب‌پذیر می‌کند – نایر هشدار داد &#8220;نمی‌دانیم تمام ریپل‌ها را&#8221;. درس: نظارت بانکی برای جلوگیری از ورشکستگی.</li>
+
+<li><strong>تولیدی و صنعتی (Manufacturing &amp; Industrial)</strong>: <strong>مزایا</strong>: مراکز داده، ۳۰٪ زنجیره تأمین را بهینه می‌کند – Digital Realty با وام‌های بزرگ، ۲۰٪ بازار صنعتی را می‌گیرد. <strong>معایب</strong>: اشباع، ۲۲٪ مراکز uneconomic می‌شود – رقابت با Equinix، ۱۵٪ ورشکستگی ایجاد می‌کند. درس: مهندسی مالی برای تعادل بدهی.</li>
+
+<li><strong>اقتصاد کلی (Economy)</strong>: <strong>مزایا</strong>: رونق، GDP را ۱.۵٪ افزایش می‌دهد – ۹۰٪ کارشناسان به رشد باور دارند. <strong>معایب</strong>: حباب، ۲۵٪ رکود ایجاد می‌کند – مارکس از &#8220;irrational exuberance&#8221; هشدار داد. درس: مقررات برای جلوگیری از سقوط.</li>
+</ul>
+
+<p>درس کلی: رونق AI، فرصت است – در ایران، با ۲۵٪ کمبود برق برای مراکز داده (وزارت نیرو ۲۰۲۵)، بازطراحی با وام‌های سبز ضروری است.</p>
+
+<p>سهام Equinix امروز ۱.۳٪ افت کرد.</p>
+
+<h4>پیامدها: محدود شدن ۲۰٪ وام‌دهی، تعادل رقابت و تحول زیرساخت</h4>
+
+<p>پیامدهای رونق، چندبعدی است:</p>
+
+<ul>
+<li><strong>اقتصادی</strong>: وام‌دهی ۲۰٪ محدود می‌شود – ۲۵٪ پروژه‌ها متوقف، اما رقابت با Google Cloud تعادل می‌یابد.</li>
+
+<li><strong>رقابتی</strong>: hyperscalerها ۲۲٪ سهم می‌گیرند – آمازون با ۵۰ میلیارد، پیشتاز می‌شود.</li>
+
+<li><strong>استراتژیک</strong>: ۳۰٪ کشورها مقررات وام AI وضع می‌کنند – ایران می‌تواند با صندوق سبز، ۱۰ مرکز داده بسازد.</li>
+</ul>
+
+<h4>نتیجه‌گیری: فورچون، صدای ترس اشباع در رونق AI – وام‌دهی دیوانه‌وار، کلید تعادل یا سقوط؟</h4>
+
+<p>گزارش فورچون، رونق مراکز داده AI را با ۱۷۵ میلیارد وام و ترس ۳۰٪ اشباع توصیف می‌کند – فرصت نوآوری، اما ریسک ورشکستگی. جهان، به ویژه ایران، باید بازطراحی کند: هوش مصنوعی نه دیوانگی، بلکه زیرساخت پایدار است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"سرمایه‌گذاری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-12-12T19:47:09.000Z","children":"۲۱ آذر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۷"," ","دقیقه مطالعه"]}],[["$","span","سرمایهگذاری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سرمایه‌گذاری"}],["$","span","مراکز-داده",{"className":"NewsExperience-module__WTt2zq__catChip","children":"مراکز داده"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"رونق مراکز داده AI ترس از اشباع را در میان وام‌دهی دیوانه‌وار برمی‌انگیزد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"وام‌دهی AI را محدود می‌کند، ممکن است ۲۰٪ پروژه‌ها را متوقف کند و رقابت با Google Cloud را تعادل بخشد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+29:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2a:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","cbre",{"children":["$","bdi",null,{"children":["#","CBRE"]}]}],["$","span","data-center",{"children":["$","bdi",null,{"children":["#","Data Center"]}]}],["$","span","digital-realty",{"children":["$","bdi",null,{"children":["#","Digital Realty"]}]}],["$","span","equinix",{"children":["$","bdi",null,{"children":["#","Equinix"]}]}],["$","span","investment",{"children":["$","bdi",null,{"children":["#","Investment"]}]}],["$","span","mckinsey",{"children":["$","bdi",null,{"children":["#","McKinsey"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-11806",{"href":"/fa/news/تعهد-عمیقتر-مایکروسافت-به-کانادا-با","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-10T09:44:53.000Z","children":"۱۹ آذر ۱۴۰۴"}],["$","h3",null,{"children":"تعهد عمیق‌تر مایکروسافت به کانادا با سرمایه‌گذاری ۱۹ میلیارد دلاری AI"}],["$","p",null,{"children":"کانادا را به هاب AI تبدیل می‌کند، ممکن است ۲۰٪ استعدادهای جهانی را جذب کند و رقابت با آمریکا را تعادل بخشد."}]]}],["$","$L3","legacy-11530",{"href":"/fa/news/هند-شاهد-انفجار-سرمایهگذاری-100-میلیار","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-06T07:48:56.000Z","children":"۱۵ آذر ۱۴۰۴"}],["$","h3",null,{"children":"هند شاهد انفجار سرمایه‌گذاری 100 میلیارد دلاری در دیتاسنتر و AI است"}],["$","p",null,{"children":"بازار AI در کشورهای در حال توسعه دارد وارد فاز زیرساختی می‌شود، نه فقط مصرف مدل."}]]}],["$","$L3","legacy-10749",{"href":"/fa/news/سرمایهگذاری-۴۰-میلیارد-دلاری-گوگل-در","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-16T08:33:07.000Z","children":"۲۵ آبان ۱۴۰۴"}],["$","h3",null,{"children":"سرمایه‌گذاری ۴۰ میلیارد دلاری گوگل در مراکز داده تگزاس برای گسترش AI"}],["$","p",null,{"children":"این مراکز از انرژی تجدیدپذیر استفاده خواهند کرد و بر پایه مدل‌های Gemini طراحی شده‌اند تا تقاضای رو به رشد برای آموزش مدل‌های بزرگ AI را پاسخ دهند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/بیشتر-مردم-نگران-حباب-ai-نیستند-آنچه-می","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"بیشتر مردم نگران حباب AI نیستند. آنچه می‌ترسند… اخراج‌های انبوه و نابرابری درآمدی است"}]]}],["$","$L3",null,{"href":"/fa/news/لغزش-oracle-تجارت-هوش-مصنوعی-را-تحت-تأثیر-قرا","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"لغزش Oracle تجارت هوش مصنوعی را تحت تأثیر قرار داد، اما بسیاری همچنان خوش‌بین هستند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"رونق مراکز داده AI ترس از اشباع را در میان وام‌دهی دیوانه‌وار برمی‌انگیزد | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"وام‌دهی AI را محدود می‌کند، ممکن است ۲۰٪ پروژه‌ها را متوقف کند و رقابت با Google Cloud را تعادل بخشد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%B1%D9%88%D9%86%D9%82-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%A7%D8%AF%D9%87-ai-%D8%AA%D8%B1%D8%B3-%D8%A7%D8%B2-%D8%A7%D8%B4%D8%A8%D8%A7%D8%B9-%D8%B1%D8%A7-%D8%AF%D8%B1-%D9%85%DB%8C%D8%A7%D9%86/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%B1%D9%88%D9%86%D9%82-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%A7%D8%AF%D9%87-ai-%D8%AA%D8%B1%D8%B3-%D8%A7%D8%B2-%D8%A7%D8%B4%D8%A8%D8%A7%D8%B9-%D8%B1%D8%A7-%D8%AF%D8%B1-%D9%85%DB%8C%D8%A7%D9%86/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%B1%D9%88%D9%86%D9%82-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%A7%D8%AF%D9%87-ai-%D8%AA%D8%B1%D8%B3-%D8%A7%D8%B2-%D8%A7%D8%B4%D8%A8%D8%A7%D8%B9-%D8%B1%D8%A7-%D8%AF%D8%B1-%D9%85%DB%8C%D8%A7%D9%86/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%B1%D9%88%D9%86%D9%82-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%A7%D8%AF%D9%87-ai-%D8%AA%D8%B1%D8%B3-%D8%A7%D8%B2-%D8%A7%D8%B4%D8%A8%D8%A7%D8%B9-%D8%B1%D8%A7-%D8%AF%D8%B1-%D9%85%DB%8C%D8%A7%D9%86/"}],["$","meta","16",{"property":"og:title","content":"رونق مراکز داده AI ترس از اشباع را در میان وام‌دهی دیوانه‌وار برمی‌انگیزد"}],["$","meta","17",{"property":"og:description","content":"وام‌دهی AI را محدود می‌کند، ممکن است ۲۰٪ پروژه‌ها را متوقف کند و رقابت با Google Cloud را تعادل بخشد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%B1%D9%88%D9%86%D9%82-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%A7%D8%AF%D9%87-ai-%D8%AA%D8%B1%D8%B3-%D8%A7%D8%B2-%D8%A7%D8%B4%D8%A8%D8%A7%D8%B9-%D8%B1%D8%A7-%D8%AF%D8%B1-%D9%85%DB%8C%D8%A7%D9%86/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"رونق مراکز داده AI ترس از اشباع را در میان وام‌دهی دیوانه‌وار برمی‌انگیزد"}],["$","meta","25",{"property":"og:type","content":"article"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}]}],"$L28"]}]
+f:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+15:true
+2b:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","26",{"property":"article:published_time","content":"2025-12-12T19:47:09.000Z"}]
+1c:["$","meta","27",{"property":"article:modified_time","content":"2025-12-12T19:48:06.000Z"}]
+1d:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1e:["$","meta","29",{"name":"twitter:title","content":"رونق مراکز داده AI ترس از اشباع را در میان وام‌دهی دیوانه‌وار برمی‌انگیزد"}]
+1f:["$","meta","30",{"name":"twitter:description","content":"وام‌دهی AI را محدود می‌کند، ممکن است ۲۰٪ پروژه‌ها را متوقف کند و رقابت با Google Cloud را تعادل بخشد."}]
+20:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+21:["$","meta","32",{"name":"twitter:image:alt","content":"رونق مراکز داده AI ترس از اشباع را در میان وام‌دهی دیوانه‌وار برمی‌انگیزد"}]
+22:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+23:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+24:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+25:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+26:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+27:["$","$L2b","38",{}]
+28:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

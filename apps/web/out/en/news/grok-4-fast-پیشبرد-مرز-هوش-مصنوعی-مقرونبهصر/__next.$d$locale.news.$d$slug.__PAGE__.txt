@@ -1,0 +1,235 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7b6,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/grok-4-fast-پیشبرد-مرز-هوش-مصنوعی-مقرونبهصر#article","headline":"Grok 4 Fast: پیشبرد مرز هوش مصنوعی مقرون‌به‌صرفه","description":"مدل Grok 4 Fast، که بر پایه تجربیات Grok 4 ساخته شده، با عنوان &#8220;Pushing the Frontier of Cost-Efficient Intelligence&#8221; معرفی شده و تمرکز اصلی آن بر افزایش &#8220;چگالی هوش&#8221; (intelligence density) است – یعنی دستیابی به عملکرد بالا با حداقل هزینه و منابع. طبق محتوای صفحه رسمی xAI (https://x.ai/news/grok-4","inLanguage":"en-US","datePublished":"2025-09-23T11:02:51.000Z","dateModified":"2025-09-23T11:04:19.000Z","articleSection":"هوش مصنوعی","keywords":"Agentic AI, AI, Anthropic, Artificial Analysis, Claude, Gemini, Grok, Grok 4, OpenAI, xAI, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/grok-4-fast-پیشبرد-مرز-هوش-مصنوعی-مقرونبهصر"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/grok-4-fast-پیشبرد-مرز-هوش-مصنوعی-مقرونبهصر#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/grok-4-fast-پیشبرد-مرز-هوش-مصنوعی-مقرونبهصر"}]}]}4:T2eef,<p>انتشار <a href="https://x.ai/news/grok-4-fast" target="_blank">Grok 4 Fast</a> در تاریخ ۱۹ سپتامبر ۲۰۲۵ توسط xAI، شرکت هوش مصنوعی متعلق به ایلان ماسک، یک گام مهم در جهت دموکراتیزه کردن هوش مصنوعی پیشرفته است. این مدل، که بر پایه تجربیات Grok 4 ساخته شده، با عنوان <a href="https://www.engadget.com/ai/xai-debuts-a-faster-and-more-cost-effective-version-of-grok-4-192815570.html" target="_blank">&#8220;Pushing the Frontier of Cost-Efficient Intelligence&#8221;</a> معرفی شده و تمرکز اصلی آن بر افزایش <a href="https://www.techloy.com/xai-releases-grok-4-fast-with-free-access-and-api-pricing-details/" target="_blank">&#8220;چگالی هوش&#8221; (intelligence density)</a> است – یعنی دستیابی به عملکرد بالا با حداقل هزینه و منابع. طبق محتوای صفحه رسمی xAI (https://x.ai/news/grok-4-fast)، این مدل نه تنها عملکرد مرزی (frontier-level) را در حوزه‌های استدلال، جستجو و کاربردهای عمومی ارائه می‌دهد، بلکه با کاهش چشمگیر هزینه‌ها، AI را برای کاربران عادی، توسعه‌دهندگان و کسب‌وکارها قابل دسترس‌تر می‌کند.</p>
+
+<p>این انتشار در حالی رخ می‌دهد که رقابت در صنعت AI شدت گرفته است. مدل‌هایی مانند GPT-5 از OpenAI، Claude 4 از Anthropic و Gemini 2.5 از Google بر قدرت محاسباتی عظیم تمرکز دارند، اما xAI با رویکرد &#8220;کارآمد&#8221; (efficient) وارد میدان شده و نشان می‌دهد که پیشرفت AI لزوماً به مدل‌های غول‌پیکر وابسته نیست. بررسی مستقل Artificial Analysis تأیید می‌کند که Grok 4 Fast نسبت قیمت به هوش (price-to-intelligence ratio) را به سطح SOTA (state-of-the-art) رسانده، که این می‌تواند الگویی برای آینده AI باشد. در ادامه، به جزئیات فنی، عملکرد، واکنش‌ها و تأثیرات این مدل می‌پردازیم.</p>
+
+<h4>ویژگی‌های فنی کلیدی</h4>
+
+<p>Grok 4 Fast یک مدل استدلالی چندوجهی (multimodal reasoning model) با پنجره زمینه ۲ میلیون توکنی است، که امکان پردازش اسناد طولانی، کدها و داده‌های پیچیده را فراهم می‌کند. معماری یکپارچه آن (unified architecture) نوآوری اصلی است: حالت‌های &#8220;استدلال طولانی&#8221; (reasoning با chain-of-thought برای مسائل پیچیده) و &#8220;پاسخ سریع&#8221; (non-reasoning برای سؤالات ساده) در یک مجموعه وزنی واحد ادغام شده‌اند. این ادغام از طریق پرامپت‌های سیستمی هدایت می‌شود و تأخیر کلی (latency) را کاهش می‌دهد، که برای اپلیکیشن‌های واقعی‌زمان مانند چت‌بات‌ها یا جستجوگرها ایده‌آل است.</p>
+
+<p>آموزش مدل با reinforcement learning (RL) ابزارمحور انجام شده، که مدل را قادر می‌سازد به طور خودکار تصمیم بگیرد کی از ابزارها (مانند اجرای کد، جستجوی وب یا مرور X) استفاده کند. قابلیت‌های جستجوی agentic آن برجسته است: مدل می‌تواند لینک‌ها را دنبال کند، رسانه‌ها (تصاویر و ویدیوهای X) را جذب کند و اطلاعات را به سرعت سنتز نماید. مثال ارائه‌شده در صفحه xAI – محاسبه حداکثر XP در بازی Path of Exile 2 – نشان‌دهنده این است: مدل ۲۴ ثانیه فکر می‌کند، وب‌سایت‌هایی مانند PoE Wiki را مرور می‌کند، داده‌ها را استخراج و جمع‌بندی می‌کند تا به عدد ۴,۲۵۰,۳۳۴,۴۴۴ XP برسد، همراه با توضیح گام‌به‌گام محاسبات.</p>
+
+<p>از نظر کارایی، مدل ۴۰٪ توکن‌های فکری کمتری نسبت به Grok 4 مصرف می‌کند، که منجر به ۹۸٪ کاهش هزینه برای عملکرد مشابه می‌شود. در نمودارهای Intelligence vs. Price (از Artificial Analysis) قابل مشاهده است: Grok 4 Fast در محور log-scale هزینه، هوشی همتراز با مدل‌های بزرگ‌تر ارائه می‌دهد، در حالی که ۴۷ برابر ارزان‌تر است (نسبت به رقبا مانند Claude 4 با Extended Thinking).</p>
+
+<h4>عملکرد و بنچمارک‌ها: تحلیل دقیق</h4>
+
+<p>Grok 4 Fast در بنچمارک‌های استدلال (بدون ابزار) عملکردی نزدیک به Grok 4 و GPT-5 نشان می‌دهد، اما Grok 3 Mini را به طور قاطع شکست می‌دهد. جدول زیر از صفحه xAI استخراج شده:</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>بنچمارک (pass@1)</th>
+<th>Grok 4 Fast</th>
+<th>Grok 4</th>
+<th>Grok 3 Mini (High)</th>
+<th>GPT-5 (High)</th>
+<th>GPT-5 Mini (High)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GPQA Diamond</td>
+<td>۸۵.۷٪</td>
+<td>۸۷.۵٪</td>
+<td>۷۹.۰٪</td>
+<td>۸۵.۷٪</td>
+<td>۸۲.۳٪</td>
+</tr>
+<tr>
+<td>AIME 2025 (no tools)</td>
+<td>۹۲.۰٪</td>
+<td>۹۱.۷٪</td>
+<td>۸۳.۰٪</td>
+<td>۹۴.۶٪</td>
+<td>۹۱.۱٪</td>
+</tr>
+<tr>
+<td>HMMT 2025 (no tools)</td>
+<td>۹۳.۳٪</td>
+<td>۹۰.۰٪</td>
+<td>۷۴.۰٪</td>
+<td>۹۳.۳٪</td>
+<td>۸۷.۸٪</td>
+</tr>
+<tr>
+<td>HLE (no tools)</td>
+<td>۲۰.۰٪</td>
+<td>۲۵.۴٪</td>
+<td>۱۱.۰٪</td>
+<td>۲۴.۸٪</td>
+<td>۱۶.۷٪</td>
+</tr>
+<tr>
+<td>LiveCodeBench (Jan-May)</td>
+<td>۸۰.۰٪</td>
+<td>۷۹.۰٪</td>
+<td>۷۰.۰٪</td>
+<td>۸۶.۸٪</td>
+<td>۷۷.۴٪</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>در بنچمارک‌های ابزارمحور (مانند جستجو):</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>بنچمارک (pass@1)</th>
+<th>Grok 4 Fast</th>
+<th>Grok 4</th>
+<th>Grok 3 (No Reasoning)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BrowseComp</td>
+<td>۴۴.۹٪</td>
+<td>۴۳.۰٪</td>
+<td>—</td>
+</tr>
+<tr>
+<td>SimpleQA</td>
+<td>۹۵.۰٪</td>
+<td>۹۴.۰٪</td>
+<td>۸۲.۰٪</td>
+</tr>
+<tr>
+<td>Reka Research Eval</td>
+<td>۶۶.۰٪</td>
+<td>۵۸.۰٪</td>
+<td>۳۷.۰٪</td>
+</tr>
+<tr>
+<td>BrowseComp (zh)</td>
+<td>۵۱.۲٪</td>
+<td>۴۵.۰٪</td>
+<td>۱۰.۸٪</td>
+</tr>
+<tr>
+<td>X Bench Deepsearch (zh)</td>
+<td>۷۴.۰٪</td>
+<td>۶۶.۰٪</td>
+<td>۲۷.۰٪</td>
+</tr>
+<tr>
+<td>X Browse*</td>
+<td>۵۸.۰٪</td>
+<td>۵۳.۲٪</td>
+<td>۲۰.۸٪</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>در LMArena، Grok 4 Fast (کد Menlo) رتبه ۱ در Search Arena با ۱۱۶۳ Elo (۱۷ امتیاز جلوتر از o3-search) و رتبه ۸ در Text Arena (کد Tahoe) را کسب کرده، که نشان‌دهنده برتری در وظایف جستجو-محور و همترازی با مدل‌های بزرگ‌تر در متن است. این عملکردها حاکی از آن است که xAI بر RL تمرکز کرده تا مدل را برای &#8220;استدلال کارآمد&#8221; بهینه کند، نه فقط افزایش اندازه.</p>
+
+<h4>دسترسی، قیمت‌گذاری و ادغام‌ها</h4>
+
+<p>Grok 4 Fast فوری در grok.com، اپ‌های iOS/Android (حالت‌های Fast و Auto) و API xAI در دسترس است. کاربران رایگان بدون محدودیت دسترسی دارند – اولین بار برای یک مدل پیشرفته xAI. در API، دو نسخه reasoning و non-reasoning با قیمت‌گذاری زیر ارائه می‌شود:</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>نوع توکن</th>
+<th>&lt;۱۲۸k توکن</th>
+<th>≥۱۲۸k توکن</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ورودی</td>
+<td>۰.۲۰ دلار / ۱M</td>
+<td>۰.۴۰ دلار / ۱M</td>
+</tr>
+<tr>
+<td>خروجی</td>
+<td>۰.۵۰ دلار / ۱M</td>
+<td>۱.۰۰ دلار / ۱M</td>
+</tr>
+<tr>
+<td>کش‌شده</td>
+<td>۰.۰۵ دلار / ۱M</td>
+<td>&#8211;</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>برای مدت محدود، رایگان در OpenRouter و Vercel AI Gateway. این استراتژی دسترسی را افزایش می‌دهد و xAI را به عنوان رقیبی برای APIهای گران مانند OpenAI قرار می‌دهد.</p>
+
+<h4>واکنش‌ها و بحث‌ها در وب و X: تحلیل جامعه</h4>
+
+<p>واکنش‌ها به انتشار عموماً مثبت است، با تمرکز روی سرعت، هزینه کم و عملکرد. در وب:</p>
+
+<ul>
+<li>Reddit (r/ChatGPTCoding): برخی کاربران Grok را &#8220;verbose و costly&#8221; توصیف کرده‌اند، اما دیگران از بهبود سرعت استقبال می‌کنند.</li>
+
+<li>YouTube: ویدیوهایی مانند &#8220;These might be my new favorite models&#8221; از Matthew Berman، Grok 4 Fast را &#8220;بهتر از Grok 4&#8221; می‌دانند و روی کارایی تأکید دارند. ویدیو دیگری از Natural 20 می‌گوید &#8220;Grok 4 Fast doesn’t make any sense&#8221; اما به معنای مثبت، به عنوان &#8220;غیرممکن اما واقعی&#8221;.</li>
+
+<li>مقالات: Engadget آن را &#8220;faster and more cost-effective&#8221; توصیف می‌کند. BDTechTalks بر ۴۰٪ کاهش توکن‌های فکری تأکید دارد. Seeking Alpha آن را &#8220;turbocharging xAI’s intelligence stack&#8221; می‌نامد. NotebookCheck روی صرفه‌جویی برای کسب‌وکارها تمرکز دارد.</li>
+</ul>
+
+<p>واکنش‌ها نشان‌دهنده هیجان جامعه AI است، اما برخی انتقادها به verbose بودن یا ریسک hallucinations اشاره دارند، که xAI می‌تواند با به‌روزرسانی‌ها رفع کند.</p>
+
+<h4>تأثیر بر صنعت AI و تحلیل استراتژیک</h4>
+
+<p>Grok 4 Fast رقابت را تغییر می‌دهد: OpenAI و Google باید روی کارایی تمرکز کنند، نه فقط مقیاس. با هزینه کم، xAI می‌تواند سهم بازار API را بگیرد، به ویژه برای استارت‌آپ‌ها. ادغام با X (جستجوی واقعی‌زمان) مزیت منحصربه‌فردی است، که می‌تواند AI را به سمت &#8220;agentic&#8221; (خودکار) ببرد. در بلندمدت، این مدل به سمت AI پایدار (کم‌مصرف) حرکت می‌کند و دموکراتیزاسیون می‌بخشد – کاربران رایگان اکنون به frontier AI دسترسی دارند.</p>
+
+<p>نقاط ضعف: در بنچمارک‌هایی مانند HLE کمی ضعیف‌تر است، که نشان‌دهنده trade-off سرعت vs. عمق است. وابستگی به ابزارها ممکن است در محیط‌های آفلاین مشکل‌ساز باشد.</p>
+
+<h4>آینده و پیشنهادها</h4>
+
+<p>xAI وعده بهبود مداوم بر اساس فیدبک X، قابلیت‌های multimodal بیشتر و ویژگی‌های agentic را می‌دهد. مدل کارت Grok 4 Fast جزئیات فنی بیشتری دارد. پیشنهاد: توسعه‌دهندگان API را برای وظایف جستجو تست کنند؛ کاربران grok.com را برای سؤالات پیچیده امتحان نمایند. در نهایت، Grok 4 Fast نه تنها یک مدل، بلکه نمادی از آینده AI کارآمد است، جایی که هوش فراوان و ارزان می‌شود.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-23T11:02:51.000Z","children":"September 23, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["6"," ","min read"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Grok 4 Fast: پیشبرد مرز هوش مصنوعی مقرون‌به‌صرفه"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"مدل Grok 4 Fast، که بر پایه تجربیات Grok 4 ساخته شده، با عنوان &#8220;Pushing the Frontier of Cost-Efficient Intelligence&#8221; معرفی شده و تمرکز اصلی آن بر افزایش &#8220;چگالی هوش&#8221; (intelligence density) است – یعنی دستیابی به عملکرد بالا با حداقل هزینه و منابع. طبق محتوای صفحه رسمی xAI (https://x.ai/news/grok-4"}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agentic-ai",{"children":["$","bdi",null,{"children":["#","Agentic AI"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","artificial-analysis",{"children":["$","bdi",null,{"children":["#","Artificial Analysis"]}]}],["$","span","claude",{"children":["$","bdi",null,{"children":["#","Claude"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","grok",{"children":["$","bdi",null,{"children":["#","Grok"]}]}],["$","span","grok-4",{"children":["$","bdi",null,{"children":["#","Grok 4"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10901",{"href":"/en/news/اتحادیه-اروپا-ai-act-2025-را-با-kill-switch-برای-مدلهای-front","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-20T07:54:53.000Z","children":"November 20, 2025"}],["$","h3",null,{"children":"اتحادیه اروپا AI Act 2025 را با Kill Switch برای مدل‌های frontier اجرایی کرد"}],["$","p",null,{"children":"OpenAI و Google اعلام کردند مدل‌های frontier را در اروپا محدود یا مسدود می‌کنند، شکاف دیجیتال بزرگ‌تر می‌شود."}]]}],["$","$L3","legacy-5640",{"href":"/en/news/gpt-5-بهعنوان-پیشرفتهترین-مدل-openai-معرفی-ش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-08-09T11:15:51.000Z","children":"August 9, 2025"}],["$","h3",null,{"children":"GPT-5 به‌عنوان پیشرفته‌ترین مدل OpenAI معرفی شد"}],["$","p",null,{"children":"یک سیستم یکپارچه است که بسته به نیاز، بین پاسخ سریع و «تفکر عمیق» (reasoning) سوئیچ می‌کند. این کنترل توسط یک روتر بلادرنگ انجام می‌شود که به‌طور خودکار مدل مناسب را انتخاب می‌نماید — بنابراین کاربران خودشان نیازی به انتخاب مدل ندارند و همه‌چیز خودکار اتفاق می‌افتد."}]]}],["$","$L3","legacy-10125",{"href":"/en/news/anthropic-با-گوگل-توافقی-چندمیلیارد-دلاری-برا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-26T08:49:01.000Z","children":"October 26, 2025"}],["$","h3",null,{"children":"Anthropic با گوگل توافقی چندمیلیارد دلاری برای استفاده از تراشه‌های TPU امضا کرد"}],["$","p",null,{"children":"این قرارداد نشان‌دهنده رقابت شدید در بازار سخت‌افزار AI است؛ Anthropic می‌خواهد وابستگی به انویدیا را کاهش دهد و تنوع تأمین‌کنندگان را افزایش دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/openai-در-حال-ساخت-دستگاههای-هوش-مصنوعی-جی","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"OpenAI در حال ساخت دستگاه‌های هوش مصنوعی جیبی است."}]]}],["$","$L3",null,{"href":"/en/news/شرکت-رباتیک-هوش-مصنوعی-figure-ai-رقم-سرمایهگ","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"شرکت رباتیک هوش مصنوعی Figure AI: رقم سرمایه‌گذاری سری C یک میلیارد دلار و ارزش‌گذاری پس از جذب سرمایه ۳۹ میلیارد دلار"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Grok 4 Fast: پیشبرد مرز هوش مصنوعی مقرون‌به‌صرفه | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"مدل Grok 4 Fast، که بر پایه تجربیات Grok 4 ساخته شده، با عنوان &#8220;Pushing the Frontier of Cost-Efficient Intelligence&#8221; معرفی شده و تمرکز اصلی آن بر افزایش &#8220;چگالی هوش&#8221; (intelligence density) است – یعنی دستیابی به عملکرد بالا با حداقل هزینه و منابع. طبق محتوای صفحه رسمی xAI (https://x.ai/news/grok-4"}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/grok-4-fast-%D9%BE%DB%8C%D8%B4%D8%A8%D8%B1%D8%AF-%D9%85%D8%B1%D8%B2-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%85%D9%82%D8%B1%D9%88%D9%86%D8%A8%D9%87%D8%B5%D8%B1/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/grok-4-fast-%D9%BE%DB%8C%D8%B4%D8%A8%D8%B1%D8%AF-%D9%85%D8%B1%D8%B2-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%85%D9%82%D8%B1%D9%88%D9%86%D8%A8%D9%87%D8%B5%D8%B1/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/grok-4-fast-%D9%BE%DB%8C%D8%B4%D8%A8%D8%B1%D8%AF-%D9%85%D8%B1%D8%B2-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%85%D9%82%D8%B1%D9%88%D9%86%D8%A8%D9%87%D8%B5%D8%B1/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/grok-4-fast-%D9%BE%DB%8C%D8%B4%D8%A8%D8%B1%D8%AF-%D9%85%D8%B1%D8%B2-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%85%D9%82%D8%B1%D9%88%D9%86%D8%A8%D9%87%D8%B5%D8%B1/"}],["$","meta","16",{"property":"og:title","content":"Grok 4 Fast: پیشبرد مرز هوش مصنوعی مقرون‌به‌صرفه"}],["$","meta","17",{"property":"og:description","content":"مدل Grok 4 Fast، که بر پایه تجربیات Grok 4 ساخته شده، با عنوان &#8220;Pushing the Frontier of Cost-Efficient Intelligence&#8221; معرفی شده و تمرکز اصلی آن بر افزایش &#8220;چگالی هوش&#8221; (intelligence density) است – یعنی دستیابی به عملکرد بالا با حداقل هزینه و منابع. طبق محتوای صفحه رسمی xAI (https://x.ai/news/grok-4"}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/grok-4-fast-%D9%BE%DB%8C%D8%B4%D8%A8%D8%B1%D8%AF-%D9%85%D8%B1%D8%B2-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%85%D9%82%D8%B1%D9%88%D9%86%D8%A8%D9%87%D8%B5%D8%B1/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}]
+f:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+15:true
+2f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1c:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1d:["$","meta","24",{"property":"og:image:alt","content":"Grok 4 Fast: پیشبرد مرز هوش مصنوعی مقرون‌به‌صرفه"}]
+1e:["$","meta","25",{"property":"og:type","content":"article"}]
+1f:["$","meta","26",{"property":"article:published_time","content":"2025-09-23T11:02:51.000Z"}]
+20:["$","meta","27",{"property":"article:modified_time","content":"2025-09-23T11:04:19.000Z"}]
+21:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","29",{"name":"twitter:title","content":"Grok 4 Fast: پیشبرد مرز هوش مصنوعی مقرون‌به‌صرفه"}]
+23:["$","meta","30",{"name":"twitter:description","content":"مدل Grok 4 Fast، که بر پایه تجربیات Grok 4 ساخته شده، با عنوان &#8220;Pushing the Frontier of Cost-Efficient Intelligence&#8221; معرفی شده و تمرکز اصلی آن بر افزایش &#8220;چگالی هوش&#8221; (intelligence density) است – یعنی دستیابی به عملکرد بالا با حداقل هزینه و منابع. طبق محتوای صفحه رسمی xAI (https://x.ai/news/grok-4"}]
+24:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+25:["$","meta","32",{"name":"twitter:image:alt","content":"Grok 4 Fast: پیشبرد مرز هوش مصنوعی مقرون‌به‌صرفه"}]
+26:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+27:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+28:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+29:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2a:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2b:["$","$L2f","38",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

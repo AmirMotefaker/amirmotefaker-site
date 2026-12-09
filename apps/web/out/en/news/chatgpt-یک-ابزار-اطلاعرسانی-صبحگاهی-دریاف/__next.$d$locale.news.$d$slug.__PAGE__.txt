@@ -1,0 +1,250 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T810,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/chatgpt-یک-ابزار-اطلاعرسانی-صبحگاهی-دریاف#article","headline":"ChatGPT یک ابزار اطلاع‌رسانی صبحگاهی دریافت می‌کند","description":"یک ویژگی پیش‌نمایش (preview) هست که OpenAI اون رو برای کاربران Pro روی اپ موبایل منتشر کرده. ایده اصلی اینه که ChatGPT دیگه منتظر سؤال شما نمونه؛ بلکه خودش تحقیق ناهمزمان (asynchronous) انجام می‌ده و هر شب بر اساس چت‌های گذشته، بازخوردتون و اپ‌های متصل، خلاصه‌های شخصی رو آماده می‌کنه و صبح به صورت کارت‌های بصری تحویل م","inLanguage":"en-US","datePublished":"2025-09-29T08:58:49.000Z","dateModified":"2025-09-30T19:00:12.000Z","articleSection":"هوش مصنوعی","keywords":"Agentic AI, AI, AI Agent, Apple, Apple News, ChatGPT, ChatGPT Pulse, OpenAI, هوش مصنوعی","wordCount":1800,"timeRequired":"PT9M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/chatgpt-یک-ابزار-اطلاعرسانی-صبحگاهی-دریاف"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/chatgpt-یک-ابزار-اطلاعرسانی-صبحگاهی-دریاف#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/chatgpt-یک-ابزار-اطلاعرسانی-صبحگاهی-دریاف"}]}]}4:T4e4c,<p>سلام! خبر معرفی <a href="https://openai.com/index/introducing-chatgpt-pulse/" target="_blank"><strong>ChatGPT Pulse</strong></a> توسط OpenAI، که در ۲۵ سپتامبر ۲۰۲۵ منتشر شده، یکی از تحولات جالب در حوزه هوش مصنوعی است. این ویژگی جدید، ChatGPT رو از یک چت‌بات ساده به یک دستیار <a href="https://techcrunch.com/2025/09/25/openai-launches-chatgpt-pulse-to-proactively-write-you-morning-briefs/" target="_blank"><strong>پیش‌فعال (proactive)</strong></a> تبدیل می‌کنه که خودش تحقیق می‌کنه و خلاصه‌های شخصی‌سازی‌شده رو هر صبح براتون می‌فرسته. من بر اساس محتوای رسمی OpenAI و مقاله TechCrunch (که لینک‌هاشون رو دادید) این خبر رو با جزئیات تحلیل می‌کنم. تحلیل رو به بخش‌های مختلف تقسیم کردم تا راحت‌تر بفهمید: <strong>معرفی و هدف</strong>، <strong>ویژگی‌های کلیدی</strong>، <strong>مثال‌های عملی</strong>، <strong>محدودیت‌ها و چالش‌ها</strong>، <strong>استراتژی OpenAI</strong> و <strong>تأثیرات آینده</strong>. اگر جزئیات بیشتری بخواید، بگید!</p>
+
+<h4>۱. معرفی و هدف اصلی</h4>
+
+<p>ChatGPT Pulse یک <strong>ویژگی پیش‌نمایش (preview)</strong> هست که OpenAI اون رو برای کاربران <strong>Pro</strong> (اشتراک ۲۰۰ دلاری ماهانه) روی اپ موبایل منتشر کرده. ایده اصلی اینه که ChatGPT دیگه منتظر سؤال شما نمونه؛ بلکه خودش <strong>تحقیق ناهمزمان (asynchronous)</strong> انجام می‌ده و هر شب بر اساس چت‌های گذشته، بازخوردتون و اپ‌های متصل (مثل تقویم)، خلاصه‌های شخصی رو آماده می‌کنه و صبح به صورت <strong>کارت‌های بصری (visual cards)</strong> تحویل می‌ده.</p>
+
+<ul>
+<li><strong>هدف</strong>: کمک به کاربران برای <strong>پیشرفت سریع‌تر</strong> در اهداف روزانه بدون اینکه مجبور باشن خودشون جستجو کنن. OpenAI می‌گه این اولین قدم به سمت یک AI هست که &#8220;کارها رو براتون انجام می‌ده&#8221;، نه فقط پاسخ می‌ده. مثلاً، به جای اینکه شما بگید &#8220;نکات سفر به لندن&#8221;، Pulse خودش این رو بر اساس چت‌های قبلی‌تون پیشنهاد می‌کنه.</li>
+
+<li><strong>زمان‌بندی</strong>: هر روز صبح، ۵ تا ۱۰ کارت خلاصه (briefs) می‌فرسته. هر کارت فقط برای اون روز معتبره، مگر اینکه ذخیره‌ش کنید یا سؤال بعدی بپرسید.</li>
+
+<li><strong>تفاوت با ویژگی‌های قبلی</strong>: بر خلاف ChatGPT معمولی که <strong>همزمان (synchronous)</strong> کار می‌کنه، Pulse <strong>ناهمزمان</strong> عمل می‌کنه و مثل یک &#8220;خبرنامه شخصی&#8221; عمل می‌کنه، اما بدون اعتیادآور بودن (engagement-optimized) مثل شبکه‌های اجتماعی.</li>
+</ul>
+
+<p>از منبع OpenAI: این ویژگی &#8220;بار رو از دوش شما برمی‌داره&#8221; و به شما اجازه می‌ده &#8220;به زندگی‌تون برگردید&#8221;. TechCrunch هم تأکید می‌کنه که هدف، رقابت با اپ‌های خبری مثل Apple News هست، اما با شخصی‌سازی بیشتر.</p>
+
+<h4>۲. ویژگی‌های کلیدی</h4>
+
+<p>Pulse بر پایه <strong>یادگیری از زمینه (context)</strong> ساخته شده. بیاید جزئیات رو در یک جدول خلاصه کنیم:</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ویژگی</th>
+<th>توضیح</th>
+<th>مثال از منابع</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>شخصی‌سازی بر اساس تاریخچه</strong></td>
+<td>از چت‌های گذشته، حافظه (memory) و بازخورد (thumbs up/down) استفاده می‌کنه.</td>
+<td>اگر در مورد دویدن حرف زدید، Pulse مسیرهای دویدن در سفر بعدی‌تون رو پیشنهاد می‌ده.</td>
+</tr>
+<tr>
+<td><strong>اتصال به اپ‌ها (Connectors)</strong></td>
+<td>ادغام با Gmail و Google Calendar (پیش‌فرض خاموشه).</td>
+<td>از تقویم برای پیشنهاد رستوران بر اساس سفر، یا از ایمیل برای اولویت‌بندی پیام‌ها.</td>
+</tr>
+<tr>
+<td><strong>کنترل کاربر (Curate)</strong></td>
+<td>می‌تونید بگید چی تحقیق کنه (مثل &#8220;به‌روزرسانی تنیس حرفه‌ای فردا&#8221;).</td>
+<td>دکمه &#8220;Curate for tomorrow&#8221; برای درخواست موضوعات جدید، مثل رویدادهای محلی جمعه‌ها.</td>
+</tr>
+<tr>
+<td><strong>طراحی بصری و محدود</strong></td>
+<td>کارت‌ها با تصاویر AI-تولیدشده، متن کوتاه و لینک منابع. فقط چند کارت، بعد پیام &#8220;That&#8217;s all for today&#8221;.</td>
+<td>جلوگیری از اسکرول بی‌پایان؛ هر کارت رو می‌تونید باز کنید و سؤال بعدی بپرسید.</td>
+</tr>
+<tr>
+<td><strong>ایمنی و حفظ حریم خصوصی</strong></td>
+<td>چک‌های ایمنی برای جلوگیری از محتوای مضر؛ بازخوردها رو می‌تونید حذف کنید.</td>
+<td>منابع رو لینک می‌ده، مثل ChatGPT Search.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>این ویژگی‌ها Pulse رو به یک &#8220;دستیار صبحگاهی&#8221; تبدیل می‌کنن که مثل یک newsletter شخصی عمل می‌کنه، اما هوشمندتر.</p>
+
+<h4>۳. مثال‌های عملی و استفاده‌ real-world</h4>
+
+<p>هر دو منبع مثال‌های جالبی دادن:</p>
+
+<ul>
+<li><strong>از OpenAI</strong>: یک دانشجو (Isaac Seiler) در مورد مدیریت تقویم برای سفر به تایوان، Pulse رو دریافت کرد که &#8220;گام‌های منطقی بعدی&#8221; مثل زمان‌بندی بلیط قطار رو پیشنهاد داد. این نشون می‌ده Pulse می‌تونه &#8220;اطلاعاتی که خودتون جستجو نمی‌کنید&#8221; رو پیدا کنه.</li>
+
+<li><strong>از TechCrunch</strong>: دمو برای Adam Fry (مدیر محصول OpenAI):</li>
+
+<li>خلاصه اخبار تیم فوتبال آرسنال.</li>
+
+<li>ایده لباس هالووین برای خانواده.</li>
+
+<li>برنامه سفر خانوادگی به Sedona با تمرکز روی بچه‌ها.<br>Christina Wadsworth Kaplan (مدیر شخصی‌سازی): Pulse بر اساس علاقه‌اش به دویدن، مسیرهای لندن رو پیشنهاد داد و برای رژیم pescatarian، منوهای مناسب پیدا کرد.</li>
+</ul>
+
+<p>در ChatGPT Lab (همکاری با دانشجویان)، فهمیدن که کاربران وقتی &#8220;راهنمایی بدن&#8221; (مثل انتخاب ترجیحات سفر: هتل خانوادگی یا تجربیات منحصربه‌فرد)، Pulse مفیدتر می‌شه. این بازخورد ساده (مثل thumbs up) کلید بهبودشه.</p>
+
+<h4>۴. محدودیت‌ها و چالش‌ها</h4>
+
+<p>هرچند هیجان‌انگیزه، اما OpenAI خودش محدودیت‌ها رو اذعان می‌کنه:</p>
+
+<ul>
+<li><strong>اشتباهات احتمالی</strong>: ممکنه پیشنهادهایی بده که دیگه مرتبط نیستن (مثل نکات پروژه تموم‌شده). راه‌حل: بازخورد مستقیم بدید تا یاد بگیره.</li>
+
+<li><strong>محدود به Pro</strong>: فعلاً فقط برای کاربران Pro (۲۰۰ دلار/ماه)، چون &#8220;compute-intensive&#8221; هست و سرورهای OpenAI محدودن. بعداً به Plus (۲۰ دلار) و رایگان می‌رسه، اما نیاز به بهینه‌سازی داره.</li>
+
+<li><strong>حریم خصوصی و اعتماد</strong>: اتصال به ایمیل/تقویم اختیاریه، اما کاربران ممکنه نگران پردازش داده‌ها باشن. TechCrunch اشاره می‌کنه که ویژگی‌های agentic آینده (مثل رزرو رستوران) نیاز به اعتماد بیشتر داره.</li>
+
+<li><strong>مصرف منابع</strong>: بسته به وظیفه، ممکنه وب‌سرچ و سنتز اسناد سنگینی کنه، که OpenAI با شرکای مثل Oracle و SoftBank داره حل می‌کنه.</li>
+</ul>
+
+<h4>۵. استراتژی OpenAI و زمینه بزرگ‌تر</h4>
+
+<ul>
+<li><strong>تغییر پارادایم</strong>: Fidji Simo (CEO جدید Applications در OpenAI) می‌گه Pulse &#8220;سطح پشتیبانی ثروتمندان رو برای همه&#8221; میاره. Sam Altman هم اشاره کرده به محدودیت سرورها و تمرکز روی محصولات &#8220;compute-intensive&#8221;. این بخشی از شیفت به سمت <strong>AI agentic</strong> مثل ChatGPT Agent یا Codex هست – از پاسخ‌دهی به اقدام خودکار.</li>
+
+<li><strong>رقابت</strong>: با اپ‌های خبری (Apple News، newsletters) رقابت می‌کنه، اما با لینک‌دهی به منابع، سعی می‌کنه &#8220;جایگزین&#8221; نباشه، بلکه مکمل باشه. TechCrunch می‌گه این می‌تونه کاربران رو صبح اول به ChatGPT بکشونه، مثل چک کردن اینستاگرام.</li>
+
+<li><strong>بازخورد اولیه</strong>: از دانشجویان نشون داد که سادگی (feedback آسان) کلیده، و OpenAI داره روی اتصال به اپ‌های بیشتر (مثل رزروها) کار می‌کنه.</li>
+</ul>
+
+<h4>۶. تأثیرات آینده و نظر من</h4>
+
+<p>Pulse می‌تونه ChatGPT رو به یک <strong>دستیار واقعی</strong> تبدیل کنه که &#8220;پیشرفت رو حتی وقتی نمی‌پرسید، ایجاد می‌کنه&#8221;. تصور کنید: صبح بیدار شید و خلاصه اهداف کاری، نکات سلامتی یا به‌روزرسانی‌های شخصی رو ببینید – بدون تلاش. اما چالش اصلی، تعادل بین مفید بودن و حفظ حریم خصوصی/دقت هست. اگر OpenAI بتونه مصرف منابع رو کم کنه، این ویژگی می‌تونه برای همه (حتی کاربران رایگان) در دسترس بشه و صنعت AI رو به سمت &#8220;پیش‌فعالی&#8221; ببره.</p>
+
+<h3>مقایسه ChatGPT Pulse با ابزارهای مشابه (مثل Google Assistant)</h3>
+
+<p>سلام! بر اساس اطلاعات به‌روز (تا ۲۹ سپتامبر ۲۰۲۵)، ChatGPT Pulse رو با ابزارهای proactive مشابه مثل <strong>Google Assistant</strong>، <strong>Siri</strong> و <strong>Alexa</strong> مقایسه می‌کنم. Pulse یک قدم جلوتره چون <strong>تحقیق ناهمزمان و شخصی‌سازی عمیق</strong> رو اضافه کرده، در حالی که رقبا بیشتر روی خلاصه‌های ساده (مثل آب‌وهوا یا تقویم) تمرکز دارن. من مقایسه رو در یک جدول خلاصه کردم، بعد جزئیات رو توضیح می‌دم. منابع رو هم با citation inline نشون دادم.</p>
+
+<h4>جدول مقایسه کلیدی</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ویژگی</th>
+<th>ChatGPT Pulse (OpenAI)</th>
+<th>Google Assistant (Google)</th>
+<th>Siri (Apple)</th>
+<th>Alexa Daily Brief (Amazon)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>نوع proactive</strong></td>
+<td>تحقیق overnight بر اساس چت‌ها، memory و اپ‌ها (Gmail/Calendar)؛ ۵-۱۰ کارت بصری روزانه.</td>
+<td>خلاصه صبحگاهی (Daily Briefing): اخبار، آب‌وهوا، تقویم، reminders؛ کمتر تحقیق می‌کنه.</td>
+<td>Daily Focus: خلاصه رویدادها و پیشنهادها بر اساس تقویم/iCloud؛ محدود به اکوسیستم Apple.</td>
+<td>خلاصه روزانه: اخبار، ترافیک، فلش‌بریف‌ها؛ ادغام با smart home.</td>
+</tr>
+<tr>
+<td><strong>شخصی‌سازی</strong></td>
+<td>بالا: از بازخورد (thumbs up/down)، curate و context گذشته استفاده می‌کنه؛ AI-generated images.</td>
+<td>متوسط: بر اساس جستجوهای گذشته و Google services؛ کمتر عمیق.</td>
+<td>متوسط: بر اساس Apple ID و habits؛ کمتر agentic.</td>
+<td>متوسط: بر اساس Amazon history؛ تمرکز روی خرید/خانه.</td>
+</tr>
+<tr>
+<td><strong>زمان‌بندی</strong></td>
+<td>هر شب تحقیق، صبح تحویل؛ محدود به ۵-۱۰ مورد برای جلوگیری از اسکرول.</td>
+<td>صوتی/نمایشگر صبحگاهی؛ همیشه در دسترس.</td>
+<td>صوتی در HomePod/iPhone؛ زمان‌بندی‌شده.</td>
+<td>صوتی در Echo؛ روزانه.</td>
+</tr>
+<tr>
+<td><strong>قیمت/دسترسی</strong></td>
+<td>Pro ($۲۰۰/ماه)، موبایل؛ rollout به Plus/رایگان در آینده.</td>
+<td>رایگان در Android/iOS؛ بخشی از Google ecosystem.</td>
+<td>رایگان در Apple devices.</td>
+<td>رایگان با Echo؛ Prime برای ویژگی‌های بیشتر.</td>
+</tr>
+<tr>
+<td><strong>مزایا</strong></td>
+<td>تحقیق عمیق (مثل ایده‌های سفر شخصی)؛ agentic آینده (رزروها).</td>
+<td>ادغام گسترده با Google (Maps، YouTube).</td>
+<td>حریم خصوصی بالا در اکوسیستم بسته.</td>
+<td>کنترل خانه هوشمند.</td>
+</tr>
+<tr>
+<td><strong>معایب</strong></td>
+<td>محدود به Pro، compute-intensive؛ ممکنه اشتباه کنه.</td>
+<td>کمتر خلاقانه؛ وابسته به داده‌های Google.</td>
+<td>محدود به Apple؛ کمتر تحقیق.</td>
+<td>کمتر شخصی برای غیر-خرید.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p><strong>توضیحات بیشتر</strong>:</p>
+
+<ul>
+<li><strong>Pulse vs. Google Assistant</strong>: Pulse مستقیماً به عنوان &#8220;رقیب Google Assistant&#8221; دیده می‌شه، چون هر دو proactive هستن، اما Pulse &#8220;تحقیق واقعی&#8221; انجام می‌ده (مثل سنتز اخبار برای یک تیم ورزشی یا itinerary سفر خانوادگی)، در حالی که Assistant بیشتر &#8220;خلاصه آماده&#8221; (pre-packaged) مثل اخبار CNN یا weather از AccuWeather می‌گه. مثلاً، اگر در مورد دویدن حرف زدید، Pulse مسیرهای جدید پیشنهاد می‌ده، اما Assistant ممکنه فقط یادآوری کنه &#8220;امروز هوا خوبه برای دویدن&#8221;. OpenAI Pulse رو &#8220;اولین دستیار proactive واقعی&#8221; می‌دونه که شب‌ها کار می‌کنه، و این می‌تونه کاربران رو از چک کردن Google صبحگاهی به ChatGPT بکشونه.</li>
+
+<li><strong>با Siri و Alexa</strong>: Siri بیشتر &#8220;اکوسیستم‌محور&#8221; هست و کمتر تحقیق می‌کنه (مثل پیشنهاد پادکست بر اساس Apple Music)، در حالی که Alexa روی smart home تمرکز داره (مثل &#8220;چراغ‌ها رو خاموش کن&#8221; با خلاصه). Pulse همه‌جانبه‌تره و می‌تونه به سمت &#8220;اقدامات خودکار&#8221; (مثل draft ایمیل) بره، که رقبا هنوز کامل ندارن.</li>
+
+<li><strong>نتیجه کلی</strong>: Pulse نوآورانه‌تره برای کاربران حرفه‌ای (مثل دانشجویان یا مدیران که نیاز به تحقیق دارن)، اما Google Assistant هنوز &#8220;روزمره‌تر&#8221; و رایگان‌تره. اگر به دنبال خلاقیت AI هستید، Pulse برنده‌ست؛ برای سادگی، Assistant.</li>
+</ul>
+
+<h3>پیش‌بینی rollout به ایران/فارسی</h3>
+
+<p>Pulse هنوز در مرحله preview هست و فقط برای کاربران Pro روی موبایل (iOS/Android) در دسترسه، بدون اشاره مستقیم به زبان‌ها یا مناطق خاص در اعلامیه OpenAI. اما بر اساس روندهای اخیر:</p>
+
+<ul>
+<li><strong>پشتیبانی فارسی در ChatGPT</strong>: ChatGPT از فارسی پشتیبانی می‌کنه (برای یادگیری زبان، ترجمه و چت)، اما کیفیتش متوسط ارزیابی شده – مثلاً accent صوتی ضعیفه و bias علیه فارسی وجود داره (پاسخ‌ها گاهی ناقص یا کمتر دقیق نسبت به انگلیسی). ابزارهای یادگیری فارسی مثل GPTهای سفارشی (custom GPTs) وجود دارن، اما برای Pulse، هنوز تست نشده.</li>
+
+<li><strong>دسترسی در ایران</strong>: از می ۲۰۲۵، OpenAI محدودیت‌ها رو برای ایران برداشته و دسترسی بدون VPN ممکن شده (حداقل برای ChatGPT پایه). اما حساب‌های مرتبط با &#8220;عملیات نفوذ ایرانی&#8221; (مثل election influence در ۲۰۲۴) مسدود شدن، پس اگر حساب‌تون مشکوک نباشه، مشکلی نیست. Pulse به عنوان ویژگی Pro، ممکنه از طریق VPN یا پرداخت بین‌المللی (مثل کارت‌های مجازی) در دسترس باشه، اما rollout رسمی به &#8220;همه&#8221; (شامل ایران) هدف OpenAI هست – احتمالاً در ۳-۶ ماه آینده، بعد از بهینه‌سازی compute.</li>
+
+<li><strong>پیش‌بینی rollout به فارسی/ایران</strong>:</li>
+
+<li><strong>کوتاه‌مدت (تا پایان ۲۰۲۵)</strong>: بعیده مستقیم به فارسی rollout بشه، چون preview انگلیسی‌محوره. اما اگر چت‌هاتون فارسی باشه، Pulse می‌تونه context رو بفهمه و پیشنهادهای فارسی بده (مثل &#8220;نکات سفر به تهران&#8221;). دسترسی Pro در ایران: حدود ۵۰% کاربران فعلی از VPN استفاده می‌کنن، اما بدون VPN هم کار می‌کنه.</li>
+
+<li><strong>میان‌مدت (۲۰۲۶)</strong>: با rollout به Plus (۲۰ دلار/ماه) و رایگان، فارسی اضافه می‌شه – OpenAI داره روی multilingual agents کار می‌کنه. اگر bias حل بشه، Pulse می‌تونه برای کاربران ایرانی عالی باشه (مثل خلاصه اخبار فارسی یا تقویم شمسی).</li>
+
+<li><strong>چالش‌ها</strong>: تحریم‌های بانکی برای پرداخت Pro، و مسائل حریم خصوصی (اتصال به Gmail ممکنه حساس باشه). هیچ بحثی در X در مورد Pulse و فارسی/ایران از زمان انتشار (۲۵ سپتامبر) نیست، که نشون می‌ده هنوز زودرس هست.<br><br>
+<p><a href="https://primesys.ir/" target="_blank"><strong>پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</strong></a></p>
+</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-29T08:58:49.000Z","children":"September 29, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["9"," ","min read"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"ChatGPT یک ابزار اطلاع‌رسانی صبحگاهی دریافت می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"یک ویژگی پیش‌نمایش (preview) هست که OpenAI اون رو برای کاربران Pro روی اپ موبایل منتشر کرده. ایده اصلی اینه که ChatGPT دیگه منتظر سؤال شما نمونه؛ بلکه خودش تحقیق ناهمزمان (asynchronous) انجام می‌ده و هر شب بر اساس چت‌های گذشته، بازخوردتون و اپ‌های متصل، خلاصه‌های شخصی رو آماده می‌کنه و صبح به صورت کارت‌های بصری تحویل م"}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2e:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2f:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agentic-ai",{"children":["$","bdi",null,{"children":["#","Agentic AI"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-agent",{"children":["$","bdi",null,{"children":["#","AI Agent"]}]}],["$","span","apple",{"children":["$","bdi",null,{"children":["#","Apple"]}]}],["$","span","apple-news",{"children":["$","bdi",null,{"children":["#","Apple News"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","chatgpt-pulse",{"children":["$","bdi",null,{"children":["#","ChatGPT Pulse"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10090",{"href":"/en/news/پلتفرم-عاملمحور-ai-وارد-محیط-مکنتریک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-24T16:48:44.000Z","children":"October 24, 2025"}],["$","h3",null,{"children":"پلتفرم عامل‌محور AI وارد محیط مک‌نتریکی می‌شود"}],["$","p",null,{"children":"شرکت OpenAI قصد دارد امکانات هوش مصنوعی مبتنی بر «عامل‌ها» (agentic AI) را برای کاربران Mac در محیط سازمانی معرفی کند و نرم‌افزاری به نام Sky را برای macOS به‌کار گیرد."}]]}],["$","$L3","legacy-11826",{"href":"/en/news/متا-مدل-ai-جدیدی-برای-رقابت-با-chatgpt-و-gemini-برنامه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-11T08:11:49.000Z","children":"December 11, 2025"}],["$","h3",null,{"children":"متا مدل AI جدیدی برای رقابت با ChatGPT و Gemini برنامه‌ریزی می‌کند"}],["$","p",null,{"children":"مدل‌های باز AI را رقابتی‌تر می‌کند، ممکن است ۲۲٪ توسعه‌دهندگان را از OpenAI دور کند و رقابت با Google را داغ‌تر سازد."}]]}],["$","$L3","legacy-11580",{"href":"/en/news/مدیرعامل-openai-کد-قرمز-برای-بهبود-chatgpt-اعلام-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-07T08:41:43.000Z","children":"December 7, 2025"}],["$","h3",null,{"children":"مدیرعامل OpenAI “کد قرمز” برای بهبود ChatGPT اعلام کرد"}],["$","p",null,{"children":"OpenAI را به رقابت شدیدتر می‌کشاند، ممکن است دقت مدل‌ها را ۲۰٪ افزایش دهد و VCها را به سمت آن سوق دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/meta-فید-ویدیویی-هوش-مصنوعی-را-معرفی-میکن","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"META فید ویدیویی هوش مصنوعی را معرفی می‌کند"}]]}],["$","$L3",null,{"href":"/en/news/neon-mobile-به-مردم-اجازه-میدهد-دادههای-خود-ر","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"Neon Mobile به مردم اجازه می‌دهد داده‌های خود را به شرکت‌های هوش مصنوعی بفروشند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ChatGPT یک ابزار اطلاع‌رسانی صبحگاهی دریافت می‌کند | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"یک ویژگی پیش‌نمایش (preview) هست که OpenAI اون رو برای کاربران Pro روی اپ موبایل منتشر کرده. ایده اصلی اینه که ChatGPT دیگه منتظر سؤال شما نمونه؛ بلکه خودش تحقیق ناهمزمان (asynchronous) انجام می‌ده و هر شب بر اساس چت‌های گذشته، بازخوردتون و اپ‌های متصل، خلاصه‌های شخصی رو آماده می‌کنه و صبح به صورت کارت‌های بصری تحویل م"}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/chatgpt-%DB%8C%DA%A9-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%B5%D8%A8%D8%AD%DA%AF%D8%A7%D9%87%DB%8C-%D8%AF%D8%B1%DB%8C%D8%A7%D9%81/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/chatgpt-%DB%8C%DA%A9-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%B5%D8%A8%D8%AD%DA%AF%D8%A7%D9%87%DB%8C-%D8%AF%D8%B1%DB%8C%D8%A7%D9%81/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/chatgpt-%DB%8C%DA%A9-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%B5%D8%A8%D8%AD%DA%AF%D8%A7%D9%87%DB%8C-%D8%AF%D8%B1%DB%8C%D8%A7%D9%81/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/chatgpt-%DB%8C%DA%A9-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%B5%D8%A8%D8%AD%DA%AF%D8%A7%D9%87%DB%8C-%D8%AF%D8%B1%DB%8C%D8%A7%D9%81/"}],["$","meta","16",{"property":"og:title","content":"ChatGPT یک ابزار اطلاع‌رسانی صبحگاهی دریافت می‌کند"}],["$","meta","17",{"property":"og:description","content":"یک ویژگی پیش‌نمایش (preview) هست که OpenAI اون رو برای کاربران Pro روی اپ موبایل منتشر کرده. ایده اصلی اینه که ChatGPT دیگه منتظر سؤال شما نمونه؛ بلکه خودش تحقیق ناهمزمان (asynchronous) انجام می‌ده و هر شب بر اساس چت‌های گذشته، بازخوردتون و اپ‌های متصل، خلاصه‌های شخصی رو آماده می‌کنه و صبح به صورت کارت‌های بصری تحویل م"}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/chatgpt-%DB%8C%DA%A9-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%B5%D8%A8%D8%AD%DA%AF%D8%A7%D9%87%DB%8C-%D8%AF%D8%B1%DB%8C%D8%A7%D9%81/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}]}],"$L2d"]}]
+f:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+15:true
+30:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1c:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1d:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1e:["$","meta","24",{"property":"og:image:alt","content":"ChatGPT یک ابزار اطلاع‌رسانی صبحگاهی دریافت می‌کند"}]
+1f:["$","meta","25",{"property":"og:type","content":"article"}]
+20:["$","meta","26",{"property":"article:published_time","content":"2025-09-29T08:58:49.000Z"}]
+21:["$","meta","27",{"property":"article:modified_time","content":"2025-09-30T19:00:12.000Z"}]
+22:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+23:["$","meta","29",{"name":"twitter:title","content":"ChatGPT یک ابزار اطلاع‌رسانی صبحگاهی دریافت می‌کند"}]
+24:["$","meta","30",{"name":"twitter:description","content":"یک ویژگی پیش‌نمایش (preview) هست که OpenAI اون رو برای کاربران Pro روی اپ موبایل منتشر کرده. ایده اصلی اینه که ChatGPT دیگه منتظر سؤال شما نمونه؛ بلکه خودش تحقیق ناهمزمان (asynchronous) انجام می‌ده و هر شب بر اساس چت‌های گذشته، بازخوردتون و اپ‌های متصل، خلاصه‌های شخصی رو آماده می‌کنه و صبح به صورت کارت‌های بصری تحویل م"}]
+25:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+26:["$","meta","32",{"name":"twitter:image:alt","content":"ChatGPT یک ابزار اطلاع‌رسانی صبحگاهی دریافت می‌کند"}]
+27:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+28:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+29:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2a:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2b:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2c:["$","$L30","38",{}]
+2d:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

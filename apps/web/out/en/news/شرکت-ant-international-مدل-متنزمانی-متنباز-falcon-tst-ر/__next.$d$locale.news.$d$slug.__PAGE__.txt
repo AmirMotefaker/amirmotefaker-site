@@ -1,0 +1,136 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T816,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/شرکت-ant-international-مدل-متنزمانی-متنباز-falcon-tst-ر#article","headline":"شرکت Ant International مدل متن‌زمانی متن‌باز «Falcon TST» را رونمایی کرد","description":"این اقدام نشانه‌ای است از حرکت هوش مصنوعی به سمت کاربردهای تخصصی‌تر و صنعتی‌تر، به‌ویژه در حوزه‌های مالی و سری زمانی. انتشار متن‌باز مدل نشان می‌دهد که شرکت‌ها می‌خواهند اکوسیستم را توسعه دهند و نه فقط استفاده انحصاری کنند.","inLanguage":"en-US","datePublished":"2025-11-12T08:45:04.000Z","dateModified":"2025-11-12T08:46:45.000Z","articleSection":"فناوری مالی(فین‌تک)","keywords":"AI, Alibaba Group, Ant International, Claude, Falcon TST, FinTech, Gemini, GPT, LLM, Mixture of Experts (MoE), پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/شرکت-ant-international-مدل-متنزمانی-متنباز-falcon-tst-ر"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/شرکت-ant-international-مدل-متنزمانی-متنباز-falcon-tst-ر#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"فناوری مالی(فین‌تک)","item":"https://amirmotefaker.ir/en/news/شرکت-ant-international-مدل-متنزمانی-متنباز-falcon-tst-ر"}]}]}4:T2c6f,<p>Ant International مدل بزرگ <a href="https://technode.com/2025/11/12/ant-international-open-sources-ai-forecasting-model/" target="_blank">Falcon TST (Time-Series Transformer)</a> را منتشر کرده که از معماری Mixture of Experts بهره‌ می‌برد، دارای تا ۲.۵ میلیارد پارامتر است و برای تحلیل داده‌های سری زمانی (مثل جریان مالی، نرخ ارز، داده‌های حمل‌ونقل) استفاده شده است. این مدل با دقت بالای بیش از ۹۰٪ در کاربردهای مالی و کاهش هزینه ارز خارجی تا ۶۰٪ گزارش شده است. مدل برای استفاده عمومی روی GitHub و Hugging Face منتشر شده است.<br><strong>تحلیل:</strong><br>این اقدام نشانه‌ای است از حرکت هوش مصنوعی به سمت <strong>کاربردهای تخصصی‌تر</strong> و صنعتی‌تر، به‌ویژه در حوزه‌های مالی و سری زمانی. انتشار متن‌باز مدل نشان می‌دهد که شرکت‌ها می‌خواهند اکوسیستم را توسعه دهند و نه فقط استفاده انحصاری کنند. برای شرکت‌های منطقه‌ای، این فرصتی است تا با استفاده از مدل‌های متن‌باز، راهکارهای محلی بسازند. همزمان، باید به چالش‌هایی مانند صحت داده، مقیاس‌پذیری و تطبیق با محیط بومی توجه کنند.</p>
+
+<h2>۱. لایه فنی – تخصصی‌سازی در داده‌های سری زمانی (Time-Series AI)</h2>
+
+<p>مدل <strong>Falcon TST (Time-Series Transformer)</strong> برای تحلیل داده‌های سری زمانی طراحی شده است، یعنی داده‌هایی که بر اساس زمان مرتب شده‌اند (مثل قیمت ارز، جریان نقدی، داده‌های ترافیکی، یا مصرف انرژی).</p>
+
+<p>🔹 <strong>ویژگی‌های کلیدی فنی مدل:</strong></p>
+
+<ul>
+<li><strong>معماری Mixture of Experts (MoE):</strong> به‌جای استفاده از یک شبکه‌ی واحد، چند شبکه‌ی کوچک‌تر (experts) به‌طور هوشمند برای هر نوع ورودی فعال می‌شوند. این ساختار موجب کاهش مصرف محاسباتی و افزایش دقت می‌شود.</li>
+
+<li><strong>۲.۵ میلیارد پارامتر:</strong> یعنی در مقیاس متوسط نسبت به مدل‌های زبانی بزرگ (LLMها)، اما بهینه برای وظایف پیش‌بینی عددی و تحلیلی.</li>
+
+<li><strong>دقت بالای ۹۰٪ در پیش‌بینی‌های مالی:</strong> این عدد در دنیای مدل‌های سری زمانی، بسیار قابل توجه است — چرا که داده‌های مالی معمولاً پر از نوسان و نویز هستند.</li>
+
+<li><strong>کاهش هزینه‌های ارزی تا ۶۰٪:</strong> احتمالاً به دلیل بهینه‌سازی نرخ‌های تبدیل لحظه‌ای یا کاهش خطای تصمیم‌گیری در الگوریتم‌های پرداخت بین‌المللی.</li>
+</ul>
+
+<p>🔹 <strong>نوآوری مهم:</strong> برخلاف مدل‌های زبانی که با متن سروکار دارند، این مدل یاد می‌گیرد <strong>الگوهای زمانی</strong> را در داده‌های عددی و سنسوری درک کند — یعنی به‌نوعی مغز اقتصادی و تحلیلی هوش مصنوعی است.</p>
+<hr>
+<h2>۲. لایه اقتصادی – AI به‌عنوان مزیت رقابتی در مالی جهانی</h2>
+
+<p>Ant International (بازوی بین‌المللی Alibaba Group) در حوزه پرداخت جهانی و فناوری مالی (FinTech) فعال است.<br>انتشار <strong>Falcon TST</strong> چند پیام مهم اقتصادی دارد:</p>
+
+<ol>
+<li><strong>تحلیل سری زمانی، ستون فقرات فین‌تک است.</strong><br>تمام پیش‌بینی‌های مربوط به قیمت، ریسک، تقاضا، و نقدینگی بر پایه سری زمانی انجام می‌شود. داشتن مدلی با دقت ۹۰٪ یعنی مزیت رقابتی بزرگ در تصمیم‌گیری لحظه‌ای.</li>
+
+<li><strong>هوش مصنوعی به‌عنوان ابزار صرفه‌جویی ارزی.</strong><br>کاهش ۶۰٪ هزینه‌ی ارزی یعنی بهینه‌سازی نرخ تبدیل، زمان انتقال و شناسایی تقلب. این می‌تواند میلیاردها دلار صرفه‌جویی برای مؤسسات مالی به‌همراه داشته باشد.</li>
+
+<li><strong>متن‌باز بودن مدل، استراتژی هوشمند رشد اکوسیستم است.</strong><br>Ant با متن‌باز کردن مدل در <strong>GitHub</strong> و <strong>Hugging Face</strong> عملاً محققان و استارتاپ‌ها را وارد بازی می‌کند. این کار هزینه تحقیق و توسعه را به جامعه منتقل می‌کند و در عوض Ant به‌عنوان مرکز اعتماد و مرجع فنی مطرح می‌شود.</li>
+</ol>
+<hr>
+<h2>۳. لایه استراتژیک – رقابت ژئو‌فناورانه در شرق آسیا</h2>
+
+<p>این اقدام چند پیام استراتژیک دارد:</p>
+
+<ul>
+<li><strong>چین و متحدان اقتصادی‌اش در حال ساخت اکوسیستم AI باز و مستقل از غرب هستند.</strong><br>مدل Falcon TST در واقع پاسخ به سلطه مدل‌های آمریکایی مانند Prophet (Meta) و TimeGPT است.</li>
+
+<li><strong>بازارهای نوظهور جنوب شرق آسیا، خاورمیانه و آفریقا</strong> به این نوع مدل‌ها نیاز دارند چون داده‌های مالی و اقتصادی‌شان بومی و غیرانگلیسی است.</li>
+
+<li>برای کشورهایی مانند <strong>ایران</strong>، این اتفاق فرصت بزرگی است:
+<ul>
+<li>می‌توان مدل Falcon TST را با داده‌های محلی (مثلاً نرخ ارز، قیمت انرژی، مصرف سوخت، یا داده‌های بورس تهران) بازآموزی کرد.</li>
+
+<li>از آن می‌توان در <strong>پیش‌بینی تقاضا، کنترل نوسان قیمت کالا، بهینه‌سازی حمل‌ونقل، یا پیش‌بینی مصرف انرژی</strong> استفاده کرد.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2>چالش‌ها و ریسک‌ها</h2>
+
+<p>با وجود مزایا، سه چالش کلیدی وجود دارد:</p>
+
+<ol>
+<li><strong>کیفیت داده:</strong> داده‌های سری زمانی در کشورهای در حال توسعه معمولاً ناقص یا ناپیوسته‌اند.</li>
+
+<li><strong>مقیاس‌پذیری:</strong> مدل‌های MoE نیاز به زیرساخت GPU قوی دارند تا انتخاب متخصص بهینه انجام شود.</li>
+
+<li><strong>تطبیق بومی:</strong> رفتار بازارهای مالی محلی با مدل‌های آموزش‌دیده بر داده‌های آسیای شرقی متفاوت است و نیاز به تنظیم مجدد (fine-tuning) دارد.</li>
+</ol>
+<hr>
+<h2>جمع‌بندی تحلیلی</h2>
+
+<p>رونمایی از <strong>Falcon TST</strong> را می‌توان نقطه آغاز نسل دوم مدل‌های AI دانست — <strong>مدل‌هایی تخصصی، داده‌محور و صنعتی.</strong><br>اگر نسل اول (GPTها، Gemini، Claude) «عمومی و چندمنظوره» بودند، نسل دوم مانند Falcon TST، مستقیماً به سمت کاربردهای واقعی اقتصاد، انرژی و زنجیره تأمین حرکت می‌کند.</p>
+
+<p>برای شرکت‌های ایرانی، این یعنی زمان آن رسیده تا:</p>
+
+<ul>
+<li>از مدل‌های باز جهانی (مثل Falcon TST) برای ساخت سرویس‌های <strong>تحلیل بازار، انرژی یا حمل‌ونقل</strong> استفاده کنند؛</li>
+
+<li>و در کنار آن، <strong>داده‌های بومی دقیق‌تر و پایگاه‌های سری زمانی ملی</strong> ایجاد نمایند — که کلید قدرت واقعی در آینده‌ی AI خواهد بود.</li>
+</ul>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"فناوری مالی(فین‌تک)"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-12T08:45:04.000Z","children":"November 12, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","فناوری-مالیفینتک",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری مالی(فین‌تک)"}],["$","span","مالی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"مالی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"شرکت Ant International مدل متن‌زمانی متن‌باز «Falcon TST» را رونمایی کرد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این اقدام نشانه‌ای است از حرکت هوش مصنوعی به سمت کاربردهای تخصصی‌تر و صنعتی‌تر، به‌ویژه در حوزه‌های مالی و سری زمانی. انتشار متن‌باز مدل نشان می‌دهد که شرکت‌ها می‌خواهند اکوسیستم را توسعه دهند و نه فقط استفاده انحصاری کنند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2b:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2c:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","alibaba-group",{"children":["$","bdi",null,{"children":["#","Alibaba Group"]}]}],["$","span","ant-international",{"children":["$","bdi",null,{"children":["#","Ant International"]}]}],["$","span","claude",{"children":["$","bdi",null,{"children":["#","Claude"]}]}],["$","span","falcon-tst",{"children":["$","bdi",null,{"children":["#","Falcon TST"]}]}],["$","span","fintech",{"children":["$","bdi",null,{"children":["#","FinTech"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","gpt",{"children":["$","bdi",null,{"children":["#","GPT"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"Linked portfolio products"}],["$","div",null,{"children":[["$","$L3","tasvia",{"href":"/en/products/tasvia","children":["Tasvin"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10657",{"href":"/en/news/همکاری-راهبردی-monetary-authority-of-singapore-و-financial-conduct-authority-بریتانیا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-13T08:22:56.000Z","children":"November 13, 2025"}],["$","h3",null,{"children":"همکاری راهبردی Monetary Authority of Singapore و Financial Conduct Authority بریتانیا در حوزه FinTech و AI"}],["$","p",null,{"children":"تسهیل نوآوری مسئولانه در حوزه مالی، ایجاد فرصت‌های مقیاس منطقه‌ای و حرکت مشترک میان بازار سنگاپور و بریتانیا."}]]}],["$","$L3","legacy-10100",{"href":"/en/news/افزایش-حضور-ai-در-پرداختها-و-خدمات-مالی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-25T09:34:28.000Z","children":"October 25, 2025"}],["$","h3",null,{"children":"افزایش حضور AI در پرداخت‌ها و خدمات مالی در رویداد Money20/20"}],["$","p",null,{"children":"نفوذ AI در زیرساخت‌های بانکی: شامل تصمیمات اعتبارسنجی فوری، تشخیص تقلب لحظه‌ای و شخصی‌سازی خدمات مالی."}]]}],["$","$L3","legacy-11280",{"href":"/en/news/افزایش-علاقه-به-عاملهای-مستقل-هوش-مص","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-29T20:00:29.000Z","children":"November 29, 2025"}],["$","h3",null,{"children":"افزایش علاقه به عامل‌های مستقل هوش مصنوعی (Autonomous Agents) در فضای Web3"}],["$","p",null,{"children":"این روند نشان می‌دهد که موج بعدی AI فقط «کمک به تصمیم» نیست، بلکه «اتوماسیون هوشمند» است، عامل‌هایی که خودشان تصمیم می‌گیرند و عمل می‌کنند."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/ntt-data-در-گزارش-peak-matrix-2025-به-عنوان-رهبر-۵g-و-ai-انتخا","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"NTT DATA در گزارش «PEAK Matrix 2025» به عنوان رهبر ۵G و AI انتخاب شد"}]]}],["$","$L3",null,{"href":"/en/news/دولت-بریتانیا-ابزارهای-ai-را-برای-تولید","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"دولت بریتانیا ابزارهای AI را برای تولید تصاویر سوءاستفاده از کودکان تحت آزمایش می‌گذارد"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"شرکت Ant International مدل متن‌زمانی متن‌باز «Falcon TST» را رونمایی کرد | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"این اقدام نشانه‌ای است از حرکت هوش مصنوعی به سمت کاربردهای تخصصی‌تر و صنعتی‌تر، به‌ویژه در حوزه‌های مالی و سری زمانی. انتشار متن‌باز مدل نشان می‌دهد که شرکت‌ها می‌خواهند اکوسیستم را توسعه دهند و نه فقط استفاده انحصاری کنند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%B4%D8%B1%DA%A9%D8%AA-ant-international-%D9%85%D8%AF%D9%84-%D9%85%D8%AA%D9%86%D8%B2%D9%85%D8%A7%D9%86%DB%8C-%D9%85%D8%AA%D9%86%D8%A8%D8%A7%D8%B2-falcon-tst-%D8%B1/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%B4%D8%B1%DA%A9%D8%AA-ant-international-%D9%85%D8%AF%D9%84-%D9%85%D8%AA%D9%86%D8%B2%D9%85%D8%A7%D9%86%DB%8C-%D9%85%D8%AA%D9%86%D8%A8%D8%A7%D8%B2-falcon-tst-%D8%B1/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%B4%D8%B1%DA%A9%D8%AA-ant-international-%D9%85%D8%AF%D9%84-%D9%85%D8%AA%D9%86%D8%B2%D9%85%D8%A7%D9%86%DB%8C-%D9%85%D8%AA%D9%86%D8%A8%D8%A7%D8%B2-falcon-tst-%D8%B1/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%B4%D8%B1%DA%A9%D8%AA-ant-international-%D9%85%D8%AF%D9%84-%D9%85%D8%AA%D9%86%D8%B2%D9%85%D8%A7%D9%86%DB%8C-%D9%85%D8%AA%D9%86%D8%A8%D8%A7%D8%B2-falcon-tst-%D8%B1/"}],["$","meta","16",{"property":"og:title","content":"شرکت Ant International مدل متن‌زمانی متن‌باز «Falcon TST» را رونمایی کرد"}],["$","meta","17",{"property":"og:description","content":"این اقدام نشانه‌ای است از حرکت هوش مصنوعی به سمت کاربردهای تخصصی‌تر و صنعتی‌تر، به‌ویژه در حوزه‌های مالی و سری زمانی. انتشار متن‌باز مدل نشان می‌دهد که شرکت‌ها می‌خواهند اکوسیستم را توسعه دهند و نه فقط استفاده انحصاری کنند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%B4%D8%B1%DA%A9%D8%AA-ant-international-%D9%85%D8%AF%D9%84-%D9%85%D8%AA%D9%86%D8%B2%D9%85%D8%A7%D9%86%DB%8C-%D9%85%D8%AA%D9%86%D8%A8%D8%A7%D8%B2-falcon-tst-%D8%B1/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"شرکت Ant International مدل متن‌زمانی متن‌باز «Falcon TST» را رونمایی کرد"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]}]}],"$L2a"]}]
+10:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+16:true
+2d:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","25",{"property":"og:type","content":"article"}]
+1d:["$","meta","26",{"property":"article:published_time","content":"2025-11-12T08:45:04.000Z"}]
+1e:["$","meta","27",{"property":"article:modified_time","content":"2025-11-12T08:46:45.000Z"}]
+1f:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+20:["$","meta","29",{"name":"twitter:title","content":"شرکت Ant International مدل متن‌زمانی متن‌باز «Falcon TST» را رونمایی کرد"}]
+21:["$","meta","30",{"name":"twitter:description","content":"این اقدام نشانه‌ای است از حرکت هوش مصنوعی به سمت کاربردهای تخصصی‌تر و صنعتی‌تر، به‌ویژه در حوزه‌های مالی و سری زمانی. انتشار متن‌باز مدل نشان می‌دهد که شرکت‌ها می‌خواهند اکوسیستم را توسعه دهند و نه فقط استفاده انحصاری کنند."}]
+22:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+23:["$","meta","32",{"name":"twitter:image:alt","content":"شرکت Ant International مدل متن‌زمانی متن‌باز «Falcon TST» را رونمایی کرد"}]
+24:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+25:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+26:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+27:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+28:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+29:["$","$L2d","38",{}]
+2a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

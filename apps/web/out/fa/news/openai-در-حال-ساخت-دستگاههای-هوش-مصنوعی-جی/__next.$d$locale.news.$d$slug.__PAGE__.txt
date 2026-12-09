@@ -1,0 +1,127 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T812,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/openai-در-حال-ساخت-دستگاههای-هوش-مصنوعی-جی#article","headline":"OpenAI در حال ساخت دستگاه‌های هوش مصنوعی جیبی است.","description":"وعده &#8220;خانواده دستگاه‌ها&#8221; با multimodal (صوت+AR) داده؛ رویدادهای ۲۰۲۶ را نظارت کنید. در نهایت، این شایعه‌ها نشانه عصر جدید است: AI از صفحه خارج شده و به همراه ما می‌شود. اگر Ive و Altman موفق شوند، انقلابی مانند iPhone رخ می‌دهد؛ شکست، OpenAI را به عقب می‌اندازد. Verge درست می‌گوید: &#8220;آینده AI شخصی می‌ش","inLanguage":"fa-IR","datePublished":"2025-09-23T11:28:54.000Z","dateModified":"2025-09-23T11:31:28.000Z","articleSection":"تکنولوژی","keywords":"AI, ChatGPT, Digital Voice Recorder, Jony Ive, OpenAI, Smart Glasses, Smart Speaker, Wearable Pin, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/openai-در-حال-ساخت-دستگاههای-هوش-مصنوعی-جی"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/openai-در-حال-ساخت-دستگاههای-هوش-مصنوعی-جی#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تکنولوژی","item":"https://amirmotefaker.ir/fa/news/openai-در-حال-ساخت-دستگاههای-هوش-مصنوعی-جی"}]}]}4:T2d8e,<p>خبر <a href="https://www.reuters.com/world/china/openai-taps-apple-supplier-make-ai-device-information-reports-2025-09-19/" target="_blank">&#8220;OpenAI is reportedly building pocket-sized AI devices&#8221;</a> که توسط The Verge منتشر شد، بر اساس گزارش The Information، جزئیات جدیدی از برنامه‌های <a href="https://www.theverge.com/news/781854/openai-chatgpt-hardware-rumors-smart-speaker-glasses-pin" target="_blank">OpenAI</a> برای ورود به بازار سخت‌افزار AI فاش می‌کند. این مقاله، که محتوای غنی از شایعات، کوته‌ها و زمینه‌های مرتبط ارائه می‌دهد، بخشی از موج رو به رشد پوشش رسانه‌ای است که از همکاری OpenAI با Jony Ive (طراح سابق اپل) آغاز شده. منابع &#8220;افراد با دانش مستقیم&#8221; به The Information گزارش داده‌اند که OpenAI در حال بررسی &#8220;خانواده‌ای از دستگاه‌ها&#8221; (family of devices) است، با تمرکز بر تعامل AI بدون صفحه‌نمایش و آگاه از زمینه (contextually aware).</p>
+
+<p>این خبر در تاریخ ۲۳ سپتامبر ۲۰۲۵ همچنان داغ است و با جستجوهای وب و X، تأیید می‌شود که OpenAI از مدل‌های نرم‌افزاری مانند ChatGPT به سمت سخت‌افزار فیزیکی حرکت می‌کند – گامی استراتژیک برای رقابت با اپل، گوگل و استارت‌آپ‌های شکست‌خورده مانند Humane. ارزش‌گذاری OpenAI به ۳۰۰ میلیارد دلار (پس از سرمایه‌گذاری SoftBank) این جاه‌طلبی را تأمین می‌کند، و خرید استارت‌آپ io (توسط Ive) به ارزش ۶.۵ میلیارد دلار در می ۲۰۲۵، نقطه عطف آن است. هدف: بازتعریف &#8220;کامپیوتر&#8221; به عنوان دستگاه‌های AI-native که AI را از اپلیکیشن‌ها خارج کرده و به ابزارهای روزمره تبدیل می‌کنند.</p>
+
+<h4>ویژگی‌های کلیدی دستگاه‌های شایعه‌شده</h4>
+
+<p>گزارش Verge و منابع مرتبط، چهار نوع دستگاه را برجسته می‌کند، با انتشار اولیه در اواخر ۲۰۲۶ یا اوایل ۲۰۲۷. این دستگاه‌ها بر پایه AI generative OpenAI (مانند GPT-5) ساخته می‌شوند و بر تعامل صوتی/حسی تمرکز دارند:</p>
+
+<ol>
+<li><strong>اسپیکر هوشمند بدون نمایشگر (Smart Speaker without Display)</strong>: اولین محصول، جیبی و شبیه به اسپیکر هوشمند، اما بدون صفحه. Sam Altman در می ۲۰۲۵ آن را &#8220;جیبی، بدون صفحه، آگاه از محیط&#8221; توصیف کرد – ایده‌آل برای تعامل صوتی مداوم با ChatGPT، مانند دستیار شخصی که محیط را حس می‌کند (e.g., مکان، زمان، صدا). این دستگاه می‌تواند &#8220;همیشه روشن&#8221; (always-on) باشد و از multimodal AI برای پردازش صوت/تصویر استفاده کند.</li>
+
+<li><strong>عینک‌های هوشمند (Smart Glasses)</strong>: علی‌رغم انکار Altman (&#8220;اولین محصول عینک نیست&#8221;)، این دستگاه دومین اولویت است. ممکن است AR برای تعامل AI با جهان واقعی (e.g., ترجمه واقعی‌زمان، هدایت) ارائه دهد، مشابه Ray-Ban Meta اما با تمرکز OpenAI بر generative AI. Ive قبلاً به wearables علاقه نشان نداده، اما شایعات نشان‌دهنده تغییر است.</li>
+
+<li><strong>ضبط‌کننده صوتی دیجیتال (Digital Voice Recorder)</strong>: دستگاهی برای ضبط و تحلیل صوتی با AI، مفید برای یادداشت‌برداری هوشمند، خلاصه‌سازی جلسات یا ترجمه. این می‌تواند پلی بین ضبط سنتی و AI agentic باشد.</li>
+
+<li><strong>پین پوشیدنی (Wearable Pin)</strong>: سورپرایزکننده، زیرا Ive Humane AI Pin را &#8220;نامناسب&#8221; خوانده بود. این پین (شبیه به Humane) ممکن است صوتی و بدون صفحه باشد، اما با طراحی Ive و AI پیشرفته، از مشکلات Humane (دقت پایین، باتری ضعیف) اجتناب کند.</li>
+</ol>
+
+<p>سایر شایعات از جستجوها: در آوریل ۲۰۲۵، MacRumors از &#8220;AI Phone بدون صفحه&#8221; خبر داد، و TechCrunch در ژوئن از in-ear devices (هدفون‌های هوشمند) گفت – هرچند در لیست فعلی غایب است. Altman هدف ۱۰۰ میلیون واحد تا پایان ۲۰۲۶ را ذکر کرده، که نشان‌دهنده جاه‌طلبی عظیم است.</p>
+
+<h4>همکاری با Jony Ive و ساختار معامله</h4>
+
+<p>همکاری از ۲۰۲۳ آغاز شد، زمانی که Ive و LoveFrom با Altman مشورت کردند. در می ۲۰۲۵، OpenAI io Products را (تأسیس‌شده توسط Ive با Scott Cannon, Evans Hankey و Tang Tan – همه سابق اپل) به ارزش ۶.۵ میلیارد دلار (all-equity) خریداری کرد. این acquihire، ۵۵ کارمند io را به OpenAI آورد، بدون تعهد کامل Ive (او LoveFrom را مستقل نگه داشته).</p>
+
+<ul>
+<li><strong>نقش‌ها</strong>: OpenAI AI/نرم‌افزار، io سخت‌افزار/مهندسی، LoveFrom طراحی. Ive در نامه انتشار io نوشت: &#8220;این پروتوتایپ‌ها تخیل ما را تسخیر کرده‌اند&#8221;، و Altman آن را &#8220;خنک‌ترین فناوری جهان&#8221; نامید. در جولای ۲۰۲۵، io کاملاً ادغام شد.</li>
+
+<li><strong>تأثیر</strong>: OpenAI حالا &#8220;reimagine what it means to use a computer&#8221; را هدف دارد، طبق MacRumors. اما دادگاه商标 (iyO vs. OpenAI) در ۲۰۲۵، پروتوتایپ‌ها را فاش کرد و تأخیر ایجاد کرد.</li>
+</ul>
+
+<h4>درگیر شدن زنجیره تأمین و شکار استعدادها از اپل</h4>
+
+<p>OpenAI زنجیره تأمین اپل را هدف گرفته، که نشان‌دهنده استراتژی &#8220;Apple playbook&#8221; است:</p>
+
+<ul>
+<li><strong>تأمین‌کنندگان</strong>: قرارداد با Luxshare (مونتاژ iPhone/AirPods) و مذاکره با Goertek (AirPods/HomePod/Apple Watch) برای ماژول‌های صوتی. این دسترسی به شبکه چینی اپل را فراهم می‌کند – کلیدی برای تولید ارزان و انبوه. Reuters گزارش داد OpenAI از این تأمین‌کنندگان برای &#8220;AI device&#8221; استفاده می‌کند.</li>
+
+<li><strong>شکار استعدادها</strong>: بیش از ۲۴ کارمند سابق اپل (از تیم‌های مصرفی) پیوسته‌اند، از جمله Tang Tan (Chief Hardware Officer OpenAI، ۲۵ سال سابقه اپل). Tan وعده &#8220;کمتر بوروکراسی، بیشتر همکاری&#8221; داده. 9to5Mac گزارش داد OpenAI با پیشنهادهای ۱ میلیون دلاری، طراحان اپل را شکار می‌کند. اپل جلسه‌ای در چین را در اوت ۲۰۲۵ لغو کرد تا مدیران را حفظ کند.</li>
+</ul>
+
+<p>این حرکت، OpenAI را از صفر به تولیدکننده تبدیل می‌کند، اما ریسک‌هایی مانند وابستگی به چین (تحریم‌ها) و دعاوی حقوقی دارد.</p>
+
+<h4>واکنش‌ها و بحث‌ها در وب و X</h4>
+
+<p>جستجوهای اخیر (از ۲۰-۲۳ سپتامبر ۲۰۲۵) نشان‌دهنده هیجان و نگرانی است:</p>
+
+<ul>
+<li><strong>وب</strong>: NYT و CNBC خرید io را &#8220;گام جسورانه به سخت‌افزار&#8221; نامیدند، با تمرکز بر رقابت با اپل. PCMag آن را &#8220;پیروی از playbook اپل&#8221; توصیف کرد، با هدف ۲۰۲۶-۲۰۲۷. Quartz بر &#8220;شباهت به محصولات اپل&#8221; تأکید کرد، و WIRED آن را &#8220;شرط‌بندی بزرگ بر Ive&#8221; خواند. 9to5Mac هشدار داد: &#8220;آیا خروج طراحان اپل نگران‌کننده است؟&#8221; Reddit (r/apple) با ۶۸۱ رأی: برخی آن را &#8220;خرج پول برای خرج پول&#8221; نامیدند، دیگران نگران &#8220;ضعیف شدن اپل&#8221; هستند.</li>
+</ul>
+
+<h4>تأثیر بر صنعت AI و تحلیل استراتژیک</h4>
+
+<p><strong>نقاط قوت OpenAI</strong>:</p>
+
+<ul>
+<li><strong>طراحی و AI برتر</strong>: Ive + استعدادهای اپل، دستگاه‌هایی &#8220;الهام‌بخش&#8221; می‌سازد؛ ادغام ChatGPT تعامل طبیعی (صوتی، contextual) ایجاد می‌کند.</li>
+
+<li><strong>سرعت و بودجه</strong>: از ایده به پروتوتایپ در یک سال، با ۱۰۰ میلیون واحد هدف.</li>
+
+<li><strong>استراتژی</strong>: &#8220;AI-native hardware&#8221;، فراتر از اپ‌ها – رقابت با Vision Pro اپل و Gemini گوگل.</li>
+</ul>
+
+<p><strong>نقاط ضعف و ریسک‌ها</strong>:</p>
+
+<ul>
+<li><strong>رقابت شدید</strong>: اپل (Siri AI، شراکت ChatGPT) و Meta (Ray-Ban) جلوترند؛ Humane شکست نشان داد سخت‌افزار AI چالش‌برانگیز است (حریم خصوصی، باتری، دقت).</li>
+
+<li><strong>شکار استعداد</strong>: اپل را ضعیف می‌کند، اما دعاوی (مانند iyO) و نگرانی‌های فرهنگی (بوروکراسی vs. همکاری) ممکن است مشکل‌ساز باشد.</li>
+
+<li><strong>زمان‌بندی</strong>: ۲۰۲۷ دور است؛ بازار AI (e.g., xAI با Grok hardware) سریع تغییر می‌کند. وابستگی به چین ریسک ژئوپلیتیک دارد.</li>
+</ul>
+
+<p><strong>تأثیر کلی</strong>: OpenAI را به &#8220;پلتفرم کامل&#8221; (نرم+سخت) تبدیل می‌کند و صنعت را به &#8220;AI interfaces بدون صفحه&#8221; سوق می‌دهد. اپل ممکن است با Apple Intelligence پاسخ دهد، اما از دست دادن Ive ضربه است. Quartz نوشت: &#8220;شباهت به اپل واضح است – iPhone بعدی؟&#8221; در بلندمدت، موفقیت بستگی به حل مسائل Humane و multimodal AI دارد – می‌تواند ۱۰۰ میلیارد بازار wearables را تسخیر کند.</p>
+
+<h4>آینده و جمع‌بندی</h4>
+
+<p>OpenAI وعده &#8220;خانواده دستگاه‌ها&#8221; با multimodal (صوت+AR) داده؛ رویدادهای ۲۰۲۶ را نظارت کنید. در نهایت، این شایعه‌ها نشانه عصر جدید است: AI از صفحه خارج شده و به همراه ما می‌شود. اگر Ive و Altman موفق شوند، انقلابی مانند iPhone رخ می‌دهد؛ شکست، OpenAI را به عقب می‌اندازد. Verge درست می‌گوید: &#8220;آینده AI شخصی می‌شود&#8221;.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تکنولوژی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-23T11:28:54.000Z","children":"۱ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۶"," ","دقیقه مطالعه"]}],[["$","span","تکنولوژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تکنولوژی"}],["$","span","صنعت",{"className":"NewsExperience-module__WTt2zq__catChip","children":"صنعت"}],["$","span","طراحی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"طراحی"}]]]}],["$","h1",null,{"children":"OpenAI در حال ساخت دستگاه‌های هوش مصنوعی جیبی است."}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"وعده &#8220;خانواده دستگاه‌ها&#8221; با multimodal (صوت+AR) داده؛ رویدادهای ۲۰۲۶ را نظارت کنید. در نهایت، این شایعه‌ها نشانه عصر جدید است: AI از صفحه خارج شده و به همراه ما می‌شود. اگر Ive و Altman موفق شوند، انقلابی مانند iPhone رخ می‌دهد؛ شکست، OpenAI را به عقب می‌اندازد. Verge درست می‌گوید: &#8220;آینده AI شخصی می‌ش"}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2e:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2f:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","digital-voice-recorder",{"children":["$","bdi",null,{"children":["#","Digital Voice Recorder"]}]}],["$","span","jony-ive",{"children":["$","bdi",null,{"children":["#","Jony Ive"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","smart-glasses",{"children":["$","bdi",null,{"children":["#","Smart Glasses"]}]}],["$","span","smart-speaker",{"children":["$","bdi",null,{"children":["#","Smart Speaker"]}]}],["$","span","wearable-pin",{"children":["$","bdi",null,{"children":["#","Wearable Pin"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-11043",{"href":"/fa/news/خلاصهای-از-تحولات-هفته-در-فناوری-و-هو","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-24T08:09:28.000Z","children":"۳ آذر ۱۴۰۴"}],["$","h3",null,{"children":"خلاصه‌ای از تحولات هفته در فناوری و هوش مصنوعی توسط ‎Aviation Week"}],["$","p",null,{"children":"این خبر نشان می‌دهد که هوش مصنوعی تنها در بخش نرم‌افزار مصرفی یا محتوا نیست، بلکه وارد حوزه‌های بسیار فنی و صنعتی شده است."}]]}],["$","$L3","legacy-10064",{"href":"/fa/news/رویداد-ai-factory-austria-فرصتی-برای-همکاری-دانشگا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-23T08:58:32.000Z","children":"۱ آبان ۱۴۰۴"}],["$","h3",null,{"children":"رویداد «AI Factory Austria» فرصتی برای همکاری دانشگاه–صنعت"}],["$","p",null,{"children":"رویداد AI Factory Austria در وین برگزار می‌شود و تمرکزش بر وضعیت هوش مصنوعی در اتریش، رشته‌های دانشگاهی، فرصت‌های نوآوری و پیوند با راهبردهای اتحادیه اروپا است."}]]}],["$","$L3","legacy-2549",{"href":"/fa/news/گزارش-جامع-و-تحلیلی-از-ai-for-good-global-summit-2025","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-07-12T18:06:43.000Z","children":"۲۱ تیر ۱۴۰۴"}],["$","h3",null,{"children":"گزارش جامع و تحلیلی از AI for Good Global Summit 2025"}],["$","p",null,{"children":"معرفی اجلاس"}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/توافق-تیک-تاک-با-آمریکا-به-مراحل-پایانی","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"توافق تیک تاک با آمریکا به مراحل پایانی خود نزدیک می‌شود"}]]}],["$","$L3",null,{"href":"/fa/news/grok-4-fast-پیشبرد-مرز-هوش-مصنوعی-مقرونبهصر","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"Grok 4 Fast: پیشبرد مرز هوش مصنوعی مقرون‌به‌صرفه"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"OpenAI در حال ساخت دستگاه‌های هوش مصنوعی جیبی است. | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"وعده &#8220;خانواده دستگاه‌ها&#8221; با multimodal (صوت+AR) داده؛ رویدادهای ۲۰۲۶ را نظارت کنید. در نهایت، این شایعه‌ها نشانه عصر جدید است: AI از صفحه خارج شده و به همراه ما می‌شود. اگر Ive و Altman موفق شوند، انقلابی مانند iPhone رخ می‌دهد؛ شکست، OpenAI را به عقب می‌اندازد. Verge درست می‌گوید: &#8220;آینده AI شخصی می‌ش"}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/openai-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AC%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/openai-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AC%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/openai-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AC%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/openai-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AC%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"OpenAI در حال ساخت دستگاه‌های هوش مصنوعی جیبی است."}],["$","meta","17",{"property":"og:description","content":"وعده &#8220;خانواده دستگاه‌ها&#8221; با multimodal (صوت+AR) داده؛ رویدادهای ۲۰۲۶ را نظارت کنید. در نهایت، این شایعه‌ها نشانه عصر جدید است: AI از صفحه خارج شده و به همراه ما می‌شود. اگر Ive و Altman موفق شوند، انقلابی مانند iPhone رخ می‌دهد؛ شکست، OpenAI را به عقب می‌اندازد. Verge درست می‌گوید: &#8220;آینده AI شخصی می‌ش"}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/openai-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87%D9%87%D8%A7%DB%8C-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AC%DB%8C/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}]}],"$L2d"]}]
+f:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+15:true
+30:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1c:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1d:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1e:["$","meta","24",{"property":"og:image:alt","content":"OpenAI در حال ساخت دستگاه‌های هوش مصنوعی جیبی است."}]
+1f:["$","meta","25",{"property":"og:type","content":"article"}]
+20:["$","meta","26",{"property":"article:published_time","content":"2025-09-23T11:28:54.000Z"}]
+21:["$","meta","27",{"property":"article:modified_time","content":"2025-09-23T11:31:28.000Z"}]
+22:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+23:["$","meta","29",{"name":"twitter:title","content":"OpenAI در حال ساخت دستگاه‌های هوش مصنوعی جیبی است."}]
+24:["$","meta","30",{"name":"twitter:description","content":"وعده &#8220;خانواده دستگاه‌ها&#8221; با multimodal (صوت+AR) داده؛ رویدادهای ۲۰۲۶ را نظارت کنید. در نهایت، این شایعه‌ها نشانه عصر جدید است: AI از صفحه خارج شده و به همراه ما می‌شود. اگر Ive و Altman موفق شوند، انقلابی مانند iPhone رخ می‌دهد؛ شکست، OpenAI را به عقب می‌اندازد. Verge درست می‌گوید: &#8220;آینده AI شخصی می‌ش"}]
+25:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+26:["$","meta","32",{"name":"twitter:image:alt","content":"OpenAI در حال ساخت دستگاه‌های هوش مصنوعی جیبی است."}]
+27:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+28:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+29:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2a:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2b:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2c:["$","$L30","38",{}]
+2d:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

@@ -1,0 +1,141 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T77e,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/ibm-گزارش-جهانی-از-شکاف-میان-جاهطلبی-ai-و-آ#article","headline":"IBM: گزارش جهانی از شکاف میان جاه‌طلبی AI و آمادگی داده‌ای","description":"مطالعه جدید از سوی IBM که بر پاسخِ بیش از ۱,۷۰۰ مقام ارشد داده‌محور (Chief Data Officers) انجام شده است، نشان می‌دهد ۸۱٪ از آن‌ها سرمایه‌گذاری در توانمندی‌های AI را اولویت قرار داده‌اند.","inLanguage":"fa-IR","datePublished":"2025-11-13T08:47:52.000Z","dateModified":"2025-11-13T08:50:40.000Z","articleSection":"سرمایه‌گذاری","keywords":"AI, AI Data Governance Platforms, Chief Data Officers, Claude, Data Fabric, Gemini, GPT, IBM, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/ibm-گزارش-جهانی-از-شکاف-میان-جاهطلبی-ai-و-آ"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/ibm-گزارش-جهانی-از-شکاف-میان-جاهطلبی-ai-و-آ#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"سرمایه‌گذاری","item":"https://amirmotefaker.ir/fa/news/ibm-گزارش-جهانی-از-شکاف-میان-جاهطلبی-ai-و-آ"}]}]}4:T223c,<p>مطالعه جدید از سوی IBM که بر پاسخِ بیش از ۱,۷۰۰ مقام ارشد داده‌محور (Chief Data Officers) انجام شده است، نشان می‌دهد <a href="https://newsroom.ibm.com/2025-11-13-ibm-study-chief-data-officers-redefine-strategies-as-ai-ambitions-outpace-readiness" target="_blank">۸۱٪ از آن‌ها سرمایه‌گذاری در توانمندی‌های AI را اولویت قرار داده‌اند.</a></p>
+
+<p>با این حال تنها ۲۶٪ گفته‌اند که اطمینان دارند داده‌هایشان برای ایجاد درآمد مبتنی بر AI کافی است.</p>
+
+<p>همچنین ۷۸٪ گفته‌اند که بهره‌گیری از داده‌های اختصاصی (proprietary data) یکی از اهداف استراتژیک مهم سازمان‌شان است.<br><strong>تحلیل:</strong><br>این خبر روشن می‌سازد که در کسب‌وکارها «خواست گسترش AI» وجود دارد، اما «زیرساخت داده‌ای و قابلیت آماده‌سازی برای AI در مقیاس» هنوز عقب است. سازمان‌ها باید فقط به مدل‌ها فکر نکنند بلکه به کیفیت داده، معماری داده و حاکمیت داده نیز توجه کنند. این وضعیت در بازار ایران و خاورمیانه نیز دیده می‌شود—شرکت‌ها باید از همین حالا روی داده، ذخیره‌سازی، مدیریت داده و تیم داده سرمایه‌گذاری کنند، نه صرفاً خرید مدل.</p>
+
+<h3>۱. تضاد میان <strong>اشتیاق سازمانی برای AI</strong> و <strong>آمادگی داده‌ای</strong></h3>
+
+<p>در این گزارش IBM، عدد ۸۱٪ نشان می‌دهد تقریباً همه شرکت‌ها AI را در اولویت قرار داده‌اند — اما تنها یک‌چهارم (۲۶٪) از آن‌ها واقعاً زیرساخت لازم را دارند.<br>این شکاف به اصطلاح <strong>AI Readiness Gap</strong> است: شرکت‌ها مدل می‌خواهند، اما داده‌ی تمیز، برچسب‌خورده و یکپارچه ندارند.</p>
+
+<blockquote>
+<p>در واقع، بدون معماری داده مدرن (Data Lakehouse، Governance، Quality Layer)، حتی بهترین مدل‌ها کارایی ندارند.</p>
+</blockquote>
+<hr>
+<h3>۲. اهمیت <strong>داده‌های اختصاصی (Proprietary Data)</strong></h3>
+
+<p>۷۸٪ از مدیران بر اهمیت داده‌های انحصاری تأکید کرده‌اند.<br>در عصر مدل‌های عمومی (مثل GPT، Claude، Gemini و غیره)، تمایز واقعی سازمان‌ها نه در مدل، بلکه در <strong>داده‌های منحصربه‌فرد</strong> آن‌هاست.<br>مثلاً یک بانک با داده‌های اعتباری داخلی، یا یک خرده‌فروشی با داده‌های وفاداری مشتری، می‌تواند با همان مدل عمومی نتایج بسیار متفاوتی بگیرد.</p>
+
+<p>🔹 بنابراین تمرکز آینده شرکت‌ها از «ساخت مدل» به «تملک و حاکمیت داده» تغییر کرده است.</p>
+<hr>
+<h3>۳. چالش‌های فنی و سازمانی</h3>
+
+<p>IBM در گزارش خود تأکید می‌کند که سه مانع اصلی برای آمادگی داده‌ای عبارت‌اند از:</p>
+
+<ul>
+<li>پراکندگی داده‌ها بین سیستم‌های مختلف (Siloed Data)</li>
+
+<li>نبود استانداردسازی و متادیتا</li>
+
+<li>کمبود نیروی متخصص در مهندسی داده و حاکمیت داده</li>
+</ul>
+
+<p>راه‌حل‌ها در جهان به سمت <strong>Data Fabric</strong> و <strong>AI Data Governance Platforms</strong> رفته‌اند — سیستم‌هایی که داده را به‌صورت هوشمند، تمیز و آماده برای مدل‌سازی نگه می‌دارند.</p>
+<hr>
+<h3>۴. پیام برای ایران و منطقه خاورمیانه</h3>
+
+<p>در ایران نیز بسیاری از سازمان‌ها در حال ورود به فاز «آزمایش مدل‌های AI» هستند، اما هنوز <strong>پایه داده‌ای و فرآیند تمیزکاری داده‌ها</strong> ضعیف است.<br>اگر شرکت‌ها می‌خواهند از هوش مصنوعی درآمد واقعی کسب کنند، باید:</p>
+
+<ol>
+<li>تیم داده (Data Team) ایجاد کنند.</li>
+
+<li>فرآیند جمع‌آوری، صحت‌سنجی و یکپارچه‌سازی داده را نهادینه کنند.</li>
+
+<li>از داده‌های بومی و فارسی استفاده کنند تا مدل‌ها دقیق‌تر شوند.</li>
+</ol>
+<hr>
+<h3>جمع‌بندی تحلیلی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>محور</th>
+<th>وضعیت جهانی</th>
+<th>پیام برای ایران</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>آمادگی داده‌ای</td>
+<td>پایین (۲۶٪ آماده)</td>
+<td>نیاز فوری به زیرساخت داده</td>
+</tr>
+<tr>
+<td>استراتژی AI</td>
+<td>در اولویت بالا (۸۱٪)</td>
+<td>تمایل زیاد اما با کمبود فنی</td>
+</tr>
+<tr>
+<td>تمرکز آینده</td>
+<td>داده اختصاصی و حاکمیت</td>
+<td>فرصت برای داده‌های بومی و محلی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<p>🔍 <strong>نتیجه نهایی:</strong><br>هوش مصنوعی بدون داده‌ی باکیفیت مثل موتور بدون سوخت است.<br>در سال ۲۰۲۵ و بعد از آن، سازمان‌هایی برنده‌اند که زودتر از دیگران «زیرساخت داده‌ای هوشمند» خود را بسازند و بعد سراغ مدل بروند — نه برعکس.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>d:X
+12:X
+12:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"سرمایه‌گذاری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-13T08:47:52.000Z","children":"۲۲ آبان ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","سرمایهگذاری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سرمایه‌گذاری"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"IBM: گزارش جهانی از شکاف میان جاه‌طلبی AI و آمادگی داده‌ای"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"مطالعه جدید از سوی IBM که بر پاسخِ بیش از ۱,۷۰۰ مقام ارشد داده‌محور (Chief Data Officers) انجام شده است، نشان می‌دهد ۸۱٪ از آن‌ها سرمایه‌گذاری در توانمندی‌های AI را اولویت قرار داده‌اند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5","$L6","$L7","$L8","$L9"]}]]}],["$La"],"$Lb"]}],"isPartial":"$@c","staleTime":"$d","varyParams":null},{"rsc":"$Le","isPartial":"$@f","staleTime":"$d","varyParams":null},{"rsc":"$L10","isPartial":"$@11","staleTime":"$d","varyParams":"$12"},{"rsc":"$L13","isPartial":"$@14","staleTime":"$d","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@15","rootVaryParams":null,"needsRuntimeRequest":"$@16"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2b:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2c:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-data-governance-platforms",{"children":["$","bdi",null,{"children":["#","AI Data Governance Platforms"]}]}],["$","span","chief-data-officers",{"children":["$","bdi",null,{"children":["#","Chief Data Officers"]}]}],["$","span","claude",{"children":["$","bdi",null,{"children":["#","Claude"]}]}],["$","span","data-fabric",{"children":["$","bdi",null,{"children":["#","Data Fabric"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","gpt",{"children":["$","bdi",null,{"children":["#","GPT"]}]}],["$","span","ibm",{"children":["$","bdi",null,{"children":["#","IBM"]}]}]]}]
+6:["$","aside",null,{"className":"NewsExperience-module__WTt2zq__relatedProducts","children":[["$","span",null,{"children":"پیوند با پرتفوی محصولات"}],["$","div",null,{"children":[["$","$L3","zobdino",{"href":"/fa/products/zobdino","children":["زبدینو"," ↗"]}]]}]]}]
+7:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10764",{"href":"/fa/news/سرمایهگذاریهای-ai-غولهای-فناوری-ر","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-17T07:33:13.000Z","children":"۲۶ آبان ۱۴۰۴"}],["$","h3",null,{"children":"سرمایه‌گذاری‌های AI غول‌های فناوری را ضعیف‌تر می‌کند"}],["$","p",null,{"children":"سرمایه‌گذاران را وادار به بازنگری در ارزش‌گذاری شرکت‌های tech می‌کند و ممکن است به تمرکز بیشتر بر AI سودآور (مانند ابزارهای کاربردی) منجر شود، در حالی که استارت‌آپ‌های کوچک‌تر فرصت رشد پیدا می‌کنند."}]]}],["$","$L3","legacy-10584",{"href":"/fa/news/رونق-ai،-شهرهای-کوچک-آمریکا-را-به-پایتخت","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-10T10:10:57.000Z","children":"۱۹ آبان ۱۴۰۴"}],["$","h3",null,{"children":"رونق AI، شهرهای کوچک آمریکا را به “پایتخت‌های دیتاسنتر” تبدیل کرده – اما موقتی است"}],["$","p",null,{"children":"این تحول، نابرابری‌های جغرافیایی را کاهش داده اما ریسک‌های زیست‌محیطی را افزایش می‌دهد."}]]}],["$","$L3","legacy-10534",{"href":"/fa/news/بازار-سهام-فناوری-آمریکا-تحت-فشار-قرار","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-09T09:14:53.000Z","children":"۱۸ آبان ۱۴۰۴"}],["$","h3",null,{"children":"بازار سهام فناوری آمریکا تحت فشار قرار گرفت به دلیل تردید درباره بازگشت سرمایه AI"}],["$","p",null,{"children":"طبق گزارش Reuters، شاخص‌های فناوری در آمریکا با توجه به نگرانی سرمایه‌گذاران درباره بازگشت سرمایه در حوزه هوش مصنوعی دچار نوسان شده‌اند؛ بخش فناوری در شاخص S&#038;P ۵۰۰ حدود ۳۶٪ وزن دارد."}]]}]]}]]}]
+8:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/microsoft-research-asia-برنامه-startrack-scholars-را-برای-پژوهش-ai-در-۲۰۲","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"Microsoft Research Asia برنامه «StarTrack Scholars» را برای پژوهش AI در ۲۰۲۶ راه‌اندازی کرد"}]]}],["$","$L3",null,{"href":"/fa/news/ورود-مدلهای-هوش-مصنوعی-چینی-به-سیلیک","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"ورود مدل‌های هوش مصنوعی چینی به سیلیکون ولی: رقابت نرمی در عرصه فناوری"}]]}]]}]
+9:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+b:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+e:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"IBM: گزارش جهانی از شکاف میان جاه‌طلبی AI و آمادگی داده‌ای | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"مطالعه جدید از سوی IBM که بر پاسخِ بیش از ۱,۷۰۰ مقام ارشد داده‌محور (Chief Data Officers) انجام شده است، نشان می‌دهد ۸۱٪ از آن‌ها سرمایه‌گذاری در توانمندی‌های AI را اولویت قرار داده‌اند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/ibm-%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A7%D8%B2-%D8%B4%DA%A9%D8%A7%D9%81-%D9%85%DB%8C%D8%A7%D9%86-%D8%AC%D8%A7%D9%87%D8%B7%D9%84%D8%A8%DB%8C-ai-%D9%88-%D8%A2/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/ibm-%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A7%D8%B2-%D8%B4%DA%A9%D8%A7%D9%81-%D9%85%DB%8C%D8%A7%D9%86-%D8%AC%D8%A7%D9%87%D8%B7%D9%84%D8%A8%DB%8C-ai-%D9%88-%D8%A2/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/ibm-%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A7%D8%B2-%D8%B4%DA%A9%D8%A7%D9%81-%D9%85%DB%8C%D8%A7%D9%86-%D8%AC%D8%A7%D9%87%D8%B7%D9%84%D8%A8%DB%8C-ai-%D9%88-%D8%A2/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/ibm-%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A7%D8%B2-%D8%B4%DA%A9%D8%A7%D9%81-%D9%85%DB%8C%D8%A7%D9%86-%D8%AC%D8%A7%D9%87%D8%B7%D9%84%D8%A8%DB%8C-ai-%D9%88-%D8%A2/"}],["$","meta","16",{"property":"og:title","content":"IBM: گزارش جهانی از شکاف میان جاه‌طلبی AI و آمادگی داده‌ای"}],["$","meta","17",{"property":"og:description","content":"مطالعه جدید از سوی IBM که بر پاسخِ بیش از ۱,۷۰۰ مقام ارشد داده‌محور (Chief Data Officers) انجام شده است، نشان می‌دهد ۸۱٪ از آن‌ها سرمایه‌گذاری در توانمندی‌های AI را اولویت قرار داده‌اند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/ibm-%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A7%D8%B2-%D8%B4%DA%A9%D8%A7%D9%81-%D9%85%DB%8C%D8%A7%D9%86-%D8%AC%D8%A7%D9%87%D8%B7%D9%84%D8%A8%DB%8C-ai-%D9%88-%D8%A2/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"IBM: گزارش جهانی از شکاف میان جاه‌طلبی AI و آمادگی داده‌ای"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]}]}],"$L2a"]}]
+10:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+13:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+16:true
+2d:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","25",{"property":"og:type","content":"article"}]
+1d:["$","meta","26",{"property":"article:published_time","content":"2025-11-13T08:47:52.000Z"}]
+1e:["$","meta","27",{"property":"article:modified_time","content":"2025-11-13T08:50:40.000Z"}]
+1f:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+20:["$","meta","29",{"name":"twitter:title","content":"IBM: گزارش جهانی از شکاف میان جاه‌طلبی AI و آمادگی داده‌ای"}]
+21:["$","meta","30",{"name":"twitter:description","content":"مطالعه جدید از سوی IBM که بر پاسخِ بیش از ۱,۷۰۰ مقام ارشد داده‌محور (Chief Data Officers) انجام شده است، نشان می‌دهد ۸۱٪ از آن‌ها سرمایه‌گذاری در توانمندی‌های AI را اولویت قرار داده‌اند."}]
+22:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+23:["$","meta","32",{"name":"twitter:image:alt","content":"IBM: گزارش جهانی از شکاف میان جاه‌طلبی AI و آمادگی داده‌ای"}]
+24:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+25:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+26:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+27:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+28:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+29:["$","$L2d","38",{}]
+2a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+d:C
+15:0
+11:"$undefined"
+14:"$undefined"
+f:"$undefined"
+c:"$undefined"

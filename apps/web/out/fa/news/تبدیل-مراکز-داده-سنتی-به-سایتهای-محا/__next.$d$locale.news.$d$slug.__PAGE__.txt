@@ -1,0 +1,145 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T80d,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/تبدیل-مراکز-داده-سنتی-به-سایتهای-محا#article","headline":"تبدیل مراکز داده سنتی به سایت‌های محاسباتی AI در اروپا","description":"شرکت HIVE Digital Technologies اعلام کرده است ظرفیت خود را از حوزه استخراج رمزارز به توسعه مراکز داده ‌HPC و AI Cloud در سوئد افزایش می‌دهد و یکی از مراکز داده‌های Tier-1 را به سطح Tier-3 ارتقا می‌دهد، با هدف پشتیبانی از GPUهای سنگین در خدمات ابری AI.","inLanguage":"fa-IR","datePublished":"2025-10-27T09:16:25.000Z","dateModified":"2025-10-27T09:18:31.000Z","articleSection":"محاسبات کوانتومی","keywords":"AI, AI Cloud, AMD, Applied Digital, AWS, Azure, Core Scientific, Crypto Mining, Data Center, Google, Green AI, HIVE Digital Technologies, HPC, LLM, Tier-1, Tier-3, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/تبدیل-مراکز-داده-سنتی-به-سایتهای-محا"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/تبدیل-مراکز-داده-سنتی-به-سایتهای-محا#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"محاسبات کوانتومی","item":"https://amirmotefaker.ir/fa/news/تبدیل-مراکز-داده-سنتی-به-سایتهای-محا"}]}]}4:T2c3a,<p>شرکت <a href="https://www.newsfilecorp.com/release/271906/HIVE-Digital-Technologies-Surpasses-22-EHs-and-Accelerates-Conversion-from-Tier1-to-Tier3-Data-Centers-for-AI-Cloud-Expansion-in-Sweden" target="_blank"><strong>HIVE Digital Technologies</strong></a> اعلام کرده است ظرفیت خود را از حوزه استخراج رمزارز به <strong>توسعه مراکز داده ‌HPC و AI Cloud</strong> در سوئد افزایش می‌دهد و یکی از مراکز داده‌های Tier-1 را به سطح Tier-3 ارتقا می‌دهد، با هدف پشتیبانی از GPUهای سنگین در خدمات ابری AI.</p>
+
+<p><strong>جزئیات بیشتر:</strong></p>
+
+<ul>
+<li>HIVE اعلام کرده است که ظرفیت استخراج بیت‌کوین خود را به بیش از ۲۲ اِزاهش (Exahash per second) رسانده است و به موازات آن مشغول تبدیل مراکز داده به مراکز محاسباتی با راندمان بالا است.</li>
+
+<li>در پروژه اروپایی، آن‌ها قصد دارند مرکز Tier-1 کنونی در Boden سوئد را به مرکز Tier-3 تبدیل کنند تا بتوانند بارهای سنگین GPU برای آموزش و استنتاج مدل‌های بزرگ را میزبانی کنند.</li>
+
+<li>مرکز جدید قرار است از سیستم خنک‌سازی مایع بهره ببرد و میزبان هزاران کارت گرافیک باشد تا خدمات AI Cloud در منطقه اروپا ارائه دهد.</li>
+</ul>
+
+<p><strong>تحلیل:</strong></p>
+
+<ul>
+<li>این انتقال نشان‌دهنده‌ی همگرایی بین صنعت مبتنی بر رمزارز و اکوسیستم AI است — شرکت‌هایی که زیرساخت برق و سرمایه در استخراج داشتند، اکنون از آن مزیت برای ورود به فضای محاسبات AI استفاده می‌کنند.</li>
+
+<li>برای اروپا، داشتن مراکز داده محلی با تأخیر کم (low-latency) و مقرون به صرفه یکی از ضرورت‌های رقابت در عصر AI است.</li>
+
+<li>چالش اصلی برای HIVE و شرکت‌های مشابه، مدیریت مصرف برق، خنک‌سازی، و تضمین عملکرد ثابت در بارهای سنگین است.</li>
+
+<li>اگر موفق شوند، ممکن است شاهد مدل ترکیبی باشیم که استخراج رمزارز را به عنوان فاز اولیه و AI را به عنوان فاز اصلی در عملیات جدی بپذیرند.</li>
+</ul>
+
+<p>تحلیل دقیق این خبر نشان می‌دهد که حرکت <strong>HIVE Digital Technologies</strong> از استخراج رمزارز به سمت محاسبات هوش مصنوعی، در واقع بخشی از یک روند ساختاری جهانی است — <strong>تبدیل زیرساخت‌های انرژی‌بر و بلااستفاده استخراج کریپتو به مراکز داده‌ی پرکاربرد برای AI و HPC (High-Performance Computing)</strong>.<br>در ادامه، تحلیل را در چهار محور اصلی توضیح می‌دهم:</p>
+<hr>
+<h3>۱. <strong>زمینه تحول: از Mining به AI Computing</strong></h3>
+
+<p>شرکت HIVE Digital یکی از قدیمی‌ترین استخراج‌کنندگان بیت‌کوین در اروپا بود که در دوران پساکاهش قیمت رمزارزها با مسئله‌ی سودآوری پایین روبه‌رو شد.<br>اما مزیت بزرگ آن‌ها، <strong>زیرساخت انرژی و سرمایش گسترده</strong> در کشورهای سردسیر مثل سوئد و ایسلند بود — همان زیرساختی که اکنون برای مراکز داده‌ی هوش مصنوعی بسیار ارزشمند است.</p>
+
+<p>تبدیل مرکز <strong>Tier-1</strong> (سطح پایه) به <strong>Tier-3</strong> (سطح با قابلیت تحمل خطای بالا) نشان می‌دهد که شرکت به دنبال ورود به بازاری کاملاً حرفه‌ای است؛ Tier-3 یعنی مراکز داده‌ای با <strong>آپ‌تایم بیش از ۹۹.۹۸٪</strong> و قابلیت نگهداری هم‌زمان (concurrent maintainability).</p>
+<hr>
+<h3>۲. <strong>انگیزه استراتژیک: هم‌گرایی اقتصاد دیجیتال و AI Cloud</strong></h3>
+
+<p>بازار جهانی در حال تجربه‌ی یک موج جدید است:</p>
+
+<ul>
+<li>استخراج رمزارزها (Crypto Mining) به دلیل سخت‌گیری‌های نظارتی و کاهش سود، دیگر جذاب نیست.</li>
+
+<li>در مقابل، <strong>درآمد حاصل از اجاره GPU برای آموزش مدل‌های AI یا سرویس استنتاج (Inference)</strong> چندین برابر بیشتر است.</li>
+</ul>
+
+<p>بنابراین شرکت‌هایی مثل HIVE، <strong>قدرت برق ارزان، زمین و سرمایش</strong> خود را به دارایی‌های استراتژیک جدید تبدیل می‌کنند.<br>به‌جای استخراج بیت‌کوین، اکنون GPUهایی مثل NVIDIA H100 یا AMD MI300 را برای شرکت‌های توسعه‌دهنده مدل‌های زبانی (LLM) و محاسبات ابری اجاره می‌دهند.</p>
+
+<p>این تغییر شبیه همان چیزی است که در ایالات متحده توسط <strong>Core Scientific</strong> و <strong>Applied Digital</strong> نیز رخ داده است.</p>
+<hr>
+<h3>۳. <strong>مزیت جغرافیایی و ژئوپلیتیکی</strong></h3>
+
+<p>سوئد و منطقه اسکاندیناوی برای این پروژه انتخابی هوشمندانه است:</p>
+
+<ul>
+<li>دسترسی به انرژی برق‌آبی پایدار و ارزان.</li>
+
+<li>دمای طبیعی پایین که <strong>هزینه خنک‌سازی را تا ۳۰٪ کاهش می‌دهد</strong>.</li>
+
+<li>قوانین زیست‌محیطی سخت‌گیرانه که می‌تواند برند HIVE را به‌عنوان ارائه‌دهنده‌ی <strong>AI سبز (Green AI)</strong> مطرح کند.</li>
+</ul>
+
+<p>در نتیجه، اروپا که به شدت وابسته به مراکز داده آمریکایی (AWS, Google Cloud, Azure) بود، اکنون با HIVE می‌تواند یک گزینه‌ی بومی‌تر برای <strong>محاسبات AI با تأخیر کم (Low-latency AI Cloud)</strong> در اختیار داشته باشد.</p>
+<hr>
+<h3>۴. <strong>چالش‌های فنی و اقتصادی</strong></h3>
+
+<p>اما مسیر آسانی نیست:</p>
+
+<ul>
+<li><strong>مصرف انرژی:</strong> اجرای هزاران GPU با بار آموزشی سنگین نیاز به چندصد مگاوات برق دارد.</li>
+
+<li><strong>خنک‌سازی مایع (Liquid Cooling):</strong> فناوری گران ولی ضروری است تا از داغ شدن تراشه‌ها جلوگیری شود.</li>
+
+<li><strong>تأمین سخت‌افزار:</strong> GPUهای پرقدرت مثل H100 یا B200 کمیاب هستند و با محدودیت صادرات به برخی کشورها مواجه‌اند.</li>
+
+<li><strong>بازگشت سرمایه (ROI):</strong> تبدیل مراکز داده از Tier-1 به Tier-3 میلیون‌ها دلار هزینه دارد، و بازدهی آن تنها در صورت تقاضای بالا در بازار AI Cloud قابل تحقق است.</li>
+</ul>
+<hr>
+<h3>🧭 جمع‌بندی تحلیلی</h3>
+
+<p>حرکت HIVE در واقع <strong>نماد چرخش ساختاری در زیرساخت دیجیتال جهانی</strong> است.<br>در عصر جدید، مراکز داده دیگر فقط محل ذخیره یا استخراج نیستند، بلکه به موتورهای اصلی اقتصاد داده تبدیل شده‌اند.</p>
+
+<p>✅ <strong>اگر موفق شود:</strong><br>HIVE می‌تواند به یکی از بازیگران اصلی <strong>AI Cloud اروپا</strong> تبدیل شود و الگویی برای سایر شرکت‌های رمزارز در مسیر «هوشمندسازی زیرساخت» باشد.</p>
+
+<p>⚠️ <strong>اما اگر شکست بخورد:</strong><br>احتمال دارد این مدل ترکیبی (Crypto + AI Compute) نشان دهد که هنوز از نظر فنی و اقتصادی پایداری لازم را ندارد.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"محاسبات کوانتومی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-27T09:16:25.000Z","children":"۵ آبان ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","محاسبات-کوانتومی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"محاسبات کوانتومی"}],["$","span","مراکز-داده",{"className":"NewsExperience-module__WTt2zq__catChip","children":"مراکز داده"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"تبدیل مراکز داده سنتی به سایت‌های محاسباتی AI در اروپا"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"شرکت HIVE Digital Technologies اعلام کرده است ظرفیت خود را از حوزه استخراج رمزارز به توسعه مراکز داده ‌HPC و AI Cloud در سوئد افزایش می‌دهد و یکی از مراکز داده‌های Tier-1 را به سطح Tier-3 ارتقا می‌دهد، با هدف پشتیبانی از GPUهای سنگین در خدمات ابری AI."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2c:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2d:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-cloud",{"children":["$","bdi",null,{"children":["#","AI Cloud"]}]}],["$","span","amd",{"children":["$","bdi",null,{"children":["#","AMD"]}]}],["$","span","applied-digital",{"children":["$","bdi",null,{"children":["#","Applied Digital"]}]}],["$","span","aws",{"children":["$","bdi",null,{"children":["#","AWS"]}]}],["$","span","azure",{"children":["$","bdi",null,{"children":["#","Azure"]}]}],["$","span","core-scientific",{"children":["$","bdi",null,{"children":["#","Core Scientific"]}]}],["$","span","crypto-mining",{"children":["$","bdi",null,{"children":["#","Crypto Mining"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-10412",{"href":"/fa/news/رقابت-زیرساختی-ai؛-دادهسِنتَرها-و-ا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-05T08:16:36.000Z","children":"۱۴ آبان ۱۴۰۴"}],["$","h3",null,{"children":"«رقابت زیرساختی AI»؛ داده‌سِنتَرها و انرژی در خط مقدم"}],["$","p",null,{"children":"گزارش می‌گوید که رقابت جهانی برای تسلط در هوش مصنوعی اکنون کمتر در حوزه کد یا مدل است و بیشتر در اختیار کسانی است که زیرساخت فیزیکی شامل داده‌سِنتَرها، تراشه‌ها و انرژی را کنترل می‌کنند. مصرف برق مراکز داده در Амерکا حدود ۴.۴٪ از کل مصرف برق در ۲۰۲۳ بوده و پیش‌بینی می‌شود تا ۲۰۲۸ به ۱۲٪ برسد."}]]}],["$","$L3","legacy-10181",{"href":"/fa/news/سنگاپور-زمین-برای-پارک-داده-و-انرژی-سبز","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-27T09:39:20.000Z","children":"۵ آبان ۱۴۰۴"}],["$","h3",null,{"children":"سنگاپور زمین برای پارک داده و انرژی سبز اختصاص می‌دهد"}],["$","p",null,{"children":"این حرکت نشان می‌دهد که برای رشد AI، دولت‌ها در حال برنامه‌ریزی هستند که فشار بر زیرساخت برق و زمین را از قبل مدیریت کنند."}]]}],["$","$L3","legacy-10143",{"href":"/fa/news/reliance-industries-قصد-سرمایهگذاری-۱۲-تا-۱۵-میلیارد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-26T09:41:48.000Z","children":"۴ آبان ۱۴۰۴"}],["$","h3",null,{"children":"Reliance Industries قصد سرمایه‌گذاری ۱۲ تا ۱۵ میلیارد دلار در زیرساخت AI دارد"}],["$","p",null,{"children":"بر اساس گزارش منتشرشده، Reliance Industries در هندوستان برنامه دارد طی چند سال آینده مبلغی حدود ۱۲ تا ۱۵ میلیارد دلار برای ساخت زیرساخت‌های هوش مصنوعی – شامل مرکز داده ۱ گیگاواتی – هزینه کند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/سنگاپور-زمین-برای-پارک-داده-و-انرژی-سبز","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"سنگاپور زمین برای پارک داده و انرژی سبز اختصاص می‌دهد"}]]}],["$","$L3",null,{"href":"/fa/news/سرمایهگذاری-استراتژیک-در-رباتیک-تول","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"سرمایه‌گذاری استراتژیک در رباتیک تولید انعطاف‌پذیر"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"تبدیل مراکز داده سنتی به سایت‌های محاسباتی AI در اروپا | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"شرکت HIVE Digital Technologies اعلام کرده است ظرفیت خود را از حوزه استخراج رمزارز به توسعه مراکز داده ‌HPC و AI Cloud در سوئد افزایش می‌دهد و یکی از مراکز داده‌های Tier-1 را به سطح Tier-3 ارتقا می‌دهد، با هدف پشتیبانی از GPUهای سنگین در خدمات ابری AI."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%A7%D8%AF%D9%87-%D8%B3%D9%86%D8%AA%DB%8C-%D8%A8%D9%87-%D8%B3%D8%A7%DB%8C%D8%AA%D9%87%D8%A7%DB%8C-%D9%85%D8%AD%D8%A7/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%A7%D8%AF%D9%87-%D8%B3%D9%86%D8%AA%DB%8C-%D8%A8%D9%87-%D8%B3%D8%A7%DB%8C%D8%AA%D9%87%D8%A7%DB%8C-%D9%85%D8%AD%D8%A7/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%A7%D8%AF%D9%87-%D8%B3%D9%86%D8%AA%DB%8C-%D8%A8%D9%87-%D8%B3%D8%A7%DB%8C%D8%AA%D9%87%D8%A7%DB%8C-%D9%85%D8%AD%D8%A7/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%A7%D8%AF%D9%87-%D8%B3%D9%86%D8%AA%DB%8C-%D8%A8%D9%87-%D8%B3%D8%A7%DB%8C%D8%AA%D9%87%D8%A7%DB%8C-%D9%85%D8%AD%D8%A7/"}],["$","meta","16",{"property":"og:title","content":"تبدیل مراکز داده سنتی به سایت‌های محاسباتی AI در اروپا"}],["$","meta","17",{"property":"og:description","content":"شرکت HIVE Digital Technologies اعلام کرده است ظرفیت خود را از حوزه استخراج رمزارز به توسعه مراکز داده ‌HPC و AI Cloud در سوئد افزایش می‌دهد و یکی از مراکز داده‌های Tier-1 را به سطح Tier-3 ارتقا می‌دهد، با هدف پشتیبانی از GPUهای سنگین در خدمات ابری AI."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D9%85%D8%B1%D8%A7%DA%A9%D8%B2-%D8%AF%D8%A7%D8%AF%D9%87-%D8%B3%D9%86%D8%AA%DB%8C-%D8%A8%D9%87-%D8%B3%D8%A7%DB%8C%D8%AA%D9%87%D8%A7%DB%8C-%D9%85%D8%AD%D8%A7/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}]}],"$L2b"]}]
+f:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+15:true
+2e:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1c:["$","meta","24",{"property":"og:image:alt","content":"تبدیل مراکز داده سنتی به سایت‌های محاسباتی AI در اروپا"}]
+1d:["$","meta","25",{"property":"og:type","content":"article"}]
+1e:["$","meta","26",{"property":"article:published_time","content":"2025-10-27T09:16:25.000Z"}]
+1f:["$","meta","27",{"property":"article:modified_time","content":"2025-10-27T09:18:31.000Z"}]
+20:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+21:["$","meta","29",{"name":"twitter:title","content":"تبدیل مراکز داده سنتی به سایت‌های محاسباتی AI در اروپا"}]
+22:["$","meta","30",{"name":"twitter:description","content":"شرکت HIVE Digital Technologies اعلام کرده است ظرفیت خود را از حوزه استخراج رمزارز به توسعه مراکز داده ‌HPC و AI Cloud در سوئد افزایش می‌دهد و یکی از مراکز داده‌های Tier-1 را به سطح Tier-3 ارتقا می‌دهد، با هدف پشتیبانی از GPUهای سنگین در خدمات ابری AI."}]
+23:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+24:["$","meta","32",{"name":"twitter:image:alt","content":"تبدیل مراکز داده سنتی به سایت‌های محاسباتی AI در اروپا"}]
+25:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+26:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+27:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+28:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+29:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2a:["$","$L2e","38",{}]
+2b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

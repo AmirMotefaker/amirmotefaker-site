@@ -1,0 +1,302 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T762,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/project-ire-مایکروسافت-برای-تشخیص-بدافزار-بدون#article","headline":"Project Ire مایکروسافت برای تشخیص بدافزار بدون دخالت انسان","description":"در آزمایشی واقعی روی حدود ۴۰۰۰ فایل بررسی‌شده توسط Defender، ۹۰٪ از فایل‌هایی که Project Ire تشخیص داده بود، واقعاً بدافزار بوده‌اند. اما حساسیت آن (recall) تنها حدود ۲۵٪ بوده.","inLanguage":"en-US","datePublished":"2025-08-06T13:55:07.000Z","dateModified":"2025-08-06T14:05:35.000Z","articleSection":"امنیت و هک","keywords":"AI, Charlotte AI, CrowdStrike Falcon, Cybersecurity, Darktrace Enterprise Immune System, Microsoft, Project Ire, Vectra AI, هوش مصنوعی","wordCount":1600,"timeRequired":"PT8M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/project-ire-مایکروسافت-برای-تشخیص-بدافزار-بدون"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/project-ire-مایکروسافت-برای-تشخیص-بدافزار-بدون#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"امنیت و هک","item":"https://amirmotefaker.ir/en/news/project-ire-مایکروسافت-برای-تشخیص-بدافزار-بدون"}]}]}4:T4bc3,<ul>
+<li>مایکروسافت پروژه‌ای به نام <a href="https://www.microsoft.com/en-us/research/blog/project-ire-autonomously-identifies-malware-at-scale/" target="_blank"><strong>Project Ire</strong></a> را معرفی کرده که یک <a href="https://www.geekwire.com/2025/microsofts-new-ai-reverse-engineers-malware-autonomously-marking-a-shift-in-cybersecurity/#:~:text=Microsoft%20says%20it%20has%20created,and%20whether%20they&#039;re%20dangerous" target="_blank">عامل AI کاملاً خودکار برای شناسایی بدافزار‌ها</a>ست.</li>
+
+<li>در آزمایشی واقعی روی حدود <a href="https://www.axios.com/2025/08/05/microsoft-ai-agent-malware-detection" target="_blank">۴۰۰۰ فایل</a> بررسی‌شده توسط Defender، <a href="https://winbuzzer.com/2025/08/05/project-ire-microsoft-unveils-autonomous-ai-malware-hunter-xcxwbn/" target="_blank">۹۰٪</a> از فایل‌هایی که <a href="https://www.geekwire.com/2025/microsofts-new-ai-reverse-engineers-malware-autonomously-marking-a-shift-in-cybersecurity/" target="_blank">Project Ire</a> تشخیص داده بود، واقعاً <a href="https://www.technadu.com/microsofts-project-ire-launches-breakthrough-ai-tool-for-malware-detection/605382/" target="_blank">بدافزار</a> بوده‌اند. اما حساسیت آن (recall) تنها حدود <a href="https://www.pcmag.com/news/microsoft-project-ire-ai-prototype-reverse-engineer-malware-no-humans" target="_blank">۲۵٪</a> بوده.</li>
+
+<li><strong>تحلیل:</strong> ترکیب بالای دقت با<a href="https://www.securityweek.com/microsofts-project-ire-autonomously-reverse-engineers-software-to-find-malware/" target="_blank"> نرخ کشف پایین نشان‌دهنده پتانسیل و نیاز به پیشرفت است.</a> ترکیب عامل AI با تحلیل انسانی ممکن است بهترین مسیر باشد.</li>
+</ul>
+
+<h3>معرفی Project Ire</h3>
+
+<p><strong>Project Ire</strong> یک سیستم AI خودران مبتنی بر مدل‌های بزرگ زبانی (LLMs) است که توسط مایکروسافت توسعه یافته تا <strong>بدافزارها را بدون نیاز به تحلیل‌گر انسانی</strong> بررسی و شناسایی کند. این پروژه به‌طور رسمی در <strong>۵ اوت ۲۰۲۵</strong> معرفی شد و به‌عنوان گامی پیشرفته در خودکارسازی امنیت سایبری مطرح گردید.</p>
+<hr>
+<h3>معماری و روش‌شناسی فنی</h3>
+
+<ul>
+<li><strong>تحلیل مرحله‌ای (Layered Reasoning):</strong><br>Project Ire بدافزار را در قالب چند مرحله تحلیل می‌کند تا هر مرحله با تمرکز خاص خود انجام شود و از بار اضافی محاسباتی جلوگیری شود. این تفکیک مراحل ساختار منطقی کار را حفظ کرده و دقت را افزایش می‌دهد.</li>
+
+<li><strong>استفاده از ابزارهای متعدد:</strong><br>سیستم شامل sandbox مایکروسافت، ابزارهای تحلیل حافظه، چند decompiler، منابع جستجوی مستندات و ابزارهای متن‌باز برای تحلیل فایل‌ها استفاده می‌کند تا نتیجه‌گیری دقیق‌تری از قصد فایل به دست آید.</li>
+</ul>
+<hr>
+<h3>نتایج آزمایش اولیه</h3>
+
+<p>مایکروسافت Project Ire را روی حدود <strong>۴۰۰۰ فایل مشکوک</strong> که توسط Defender علامت‌گذاری شده بودند، آزمایش کرد:</p>
+
+<ul>
+<li>از فایل‌هایی که این ابزار به‌عنوان بدافزار تشخیص داده بود، <strong>۹۰٪ واقعاً بدافزار بودند</strong> (دقت بالا).</li>
+
+<li>اما تنها حدود <strong>۲۵٪ از همه فایل‌های مخرب موجود را تشخیص داده بود</strong> (برنامه نتوانست به‌طور کامل همه تهدیدها را پوشش دهد).</li>
+</ul>
+
+<p>در یک گزارش تکمیلی، کمک‌خبرنامه «Help Net Security» اشاره می‌کند که نرخ مثبت کاذب بسیار کم (حدود ۲٪) بوده و دقت کلی تشخیص در کلاس‌بندی بین فایل‌های سالم و مخرب حدود ۹۰٪ است.</p>
+<hr>
+<h3>مزایا و چالش‌های فعلی</h3>
+
+<h3>مزایای اصلی:</h3>
+
+<ul>
+<li><strong>خودکفایی بدون دخالت انسان:</strong> کاهش بار کاری تحلیل‌گران و صرفه‌جویی در وقت سیستمی که فایل‌های مشکوک را بررسی می‌کنند.</li>
+
+<li><strong>Uniformity در تحلیل:</strong> تحلیل ساختاریافته و یکسان روی همه فایل‌ها، حذف خطاهای انسانی و تنوع در سبک بررسی.</li>
+
+<li><strong>قابلیت یکپارچه‌سازی:</strong> مایکروسافت برنامه دارد که Project Ire را در Defender ادغام کند تا سرعت و دقت تشخیص افزایش یابد.</li>
+</ul>
+
+<h3>چالش‌ها:</h3>
+
+<ul>
+<li><strong>نرخ تشخیص پایین (Recall):</strong> تنها حدود ۲۵٪ از فایل‌های مخرب در سیستم شناسایی شده است، که نشانگر عدم پوشش کامل مجموعه تهدیدات واقعی است.</li>
+
+<li><strong>توانایی محدود در موارد پیچیده:</strong> با اینکه دقت اولیه بالا است، سیستم هنوز در تشخیص نمونه‌های نامتعارف یا پیشرفته ممکن است ناکام بماند و نیازمند آموزش و تقویت بیشتر است.</li>
+</ul>
+<hr>
+<h3>تاثیر بر آینده دفاع سایبری</h3>
+
+<ul>
+<li><strong>خودکارسازی پردازش‌های تحلیلی:</strong> Project Ire دریچه‌ای به سمت کاهش وابستگی به تحلیل‌گران انسانی برای بررسی فایل‌های مخرب و افزایش مقیاس‌پذیری عملیات امنیتی باز کرده است.</li>
+
+<li><strong>ترکیب با Defender:</strong> ادغام پروژه با Defender می‌تواند به افزایش دقت تشخیص و سرعت پاسخ‌دهی کمک کند و رویکرد ترکیبی تحلیل‌گر+AI را تقویت نماید.</li>
+
+<li><strong>رقابت با پروژه‌های مشابه:</strong> شرکت‌هایی مانند گوگل نیز پیش‌تر نمونه‌هایی از agents خودران در تحلیل بدافزار را معرفی کرده‌اند، نشان‌دهنده یک روند عمومی در صنعت امنیت است.</li>
+</ul>
+<hr>
+<h3>خلاصه و جمع‌بندی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>نکته</th>
+<th>توضیح</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>نوع پروژه</strong></td>
+<td>سیستم AI خودران برای تشخیص بدافزار</td>
+</tr>
+<tr>
+<td><strong>دقت تشخیص (Precision)</strong></td>
+<td>حدود ۹۰٪ آنچه علامت زده شده، واقعاً مخرب بود</td>
+</tr>
+<tr>
+<td><strong>نرخ کشف (Recall)</strong></td>
+<td>حدود ۲۵٪ از کل فایل‌های مخرب موجود شناسایی شدند</td>
+</tr>
+<tr>
+<td><strong>نرخ خطای مثبت (False Positive)</strong></td>
+<td>بسیار پایین، در حدود ۲٪</td>
+</tr>
+<tr>
+<td><strong>مزیت کلیدی</strong></td>
+<td>سرعت تحلیل مستقل، کاهش بار کار انسانی</td>
+</tr>
+<tr>
+<td><strong>محدودیت فعلی</strong></td>
+<td>پوشش نامکمل از تهدیدات و عملکرد در موارد پیچیده</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>نتیجه‌گیری</h3>
+
+<p>Project Ire گام اولیه‌ی مهمی به سوی خودکارسازی استقرار هوش مصنوعی در شناسایی بدافزارهاست و نشان می‌دهد که AI می‌تواند در تحلیل پیچیده فایل‌های مشکوک بدون نظارت انسانی وارد شود. با اینکه هنوز <strong>نرخ کشف کامل تهدید</strong> پایین است، ولی <strong>دقت بالا و خطای کم</strong> آن نشان می‌دهد که این فناوری پتانسیل واقعی‌ای برای تقویت سیستم‌های مانند Defender دارد. در آینده، با به‌روزرسانی مدل‌ها، افزایش گستره داده‌های آموزشی و ترکیب با تحلیل انسانی، این پروژه می‌تواند به ابزار مؤثری برای SOC‌ها تبدیل شود.</p>
+
+<h3>نحوه پیاده‌سازی Project Ire در ساختار هر سازمان</h3>
+
+<h4>۱. معماری ادغام با Defender و SOC</h4>
+
+<ul>
+<li><strong>ادغام مستقیم با Microsoft Defender و Azure Security Center</strong>: Project Ire به‌عنوان یک عامل AI جزیی از اکوسیستم امنیتی مایکروسافت طراحی شده و قرار است در Defender ادغام شود تا فایل‌های مشکوک را در زمان واقعی تحلیل و دسته‌بندی کند.</li>
+
+<li><strong>طراحی لایه‌ای تحلیل (Layered Reasoning)</strong>: سیستم فایل‌ها را در چند مرحله بررسی می‌کند؛ هر مرحله شامل sandboxing، memory analysis، decompilerها و جستجوی مستندات است.</li>
+</ul>
+
+<h4>۲. اتصال به زنجیره تحلیلی موجود</h4>
+
+<ul>
+<li>سیستم‌هایی که قبلاً از Defender یا Microsoft Sentinel استفاده می‌کنند، می‌توانند Project Ire را به‌عنوان گام تحلیل خودکار وارد جریان کار کنند. نتیجه این است که تنها فایل‌هایی که از مرحله‌های اولیه عبور کردند برای بررسی انسانی ارسال شوند.</li>
+
+<li>اگر سازمان از ابزارهای ثبت و تریدینگ تهدید داخلی (EDD) استفاده می‌کند، لاگ‌ها و هشدارها می‌توانند به Project Ire ارسال شوند تا اولویت‌بندی و تحلیل شود سپس گزارش یا تأیید برای تیم SOC ارسال شود.</li>
+</ul>
+
+<h4>۳. استقرار و زیرساخت فناوری</h4>
+
+<ul>
+<li>پیاده‌سازی Project Ire نیاز به <strong>زیرساخت محاسباتی قدرتمند</strong> (CPU/GPU) برای اجرای LLM و sandboxهای تحلیلی دارد. اغلب به‌صورت محیط سرویس ابری یا آن‌پردیس با اتصال امن پیشنهاد می‌شود.</li>
+
+<li>لازم به ترکیب با سیستم‌های DevSecOps باشد تا نسخه‌های جدید مدل و ابزارهای تحلیلی به‌صورت خودکار و کنترل‌شده بروزرسانی شوند.</li>
+</ul>
+
+<h4>۴. مکانیزم موازنه (Guardrails)</h4>
+
+<ul>
+<li>تیم امنیت باید معیارهایی مثل <strong>آستانه اعتماد (confidence threshold)</strong> تعریف کند: مثلاً فقط فایل‌هایی با دقت بالای ۹۰٪ توسط Project Ire به‌عنوان «مخرب» طبقه‌بندی شوند. سایر پرونده‌ها به تیم انسانی ارجاع داده شوند.</li>
+
+<li>گزارش و زمینه تصمیم‌گیری شفاف ایجاد شود: Project Ire باید دلیل هر تشخیص، ابزارهای استفاده‌شده، و منابع نشان‌دهنده رفتار مخرب را ثبت کند.</li>
+</ul>
+<hr>
+<h3>مقایسه Project Ire با سایر ابزارهای AI تشخیص تهدید</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ابزار / سیستم</th>
+<th>نوع سیستم</th>
+<th>دقت (Precision)</th>
+<th>پوشش (Recall)</th>
+<th>مزایا</th>
+<th>محدودیت‌ها</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Project Ire / Microsoft</strong></td>
+<td>عامل خودران تحلیل فایل</td>
+<td>~۹۰٪</td>
+<td>~۲۵٪</td>
+<td>ادغام با Defender، دقت بالا، سرویس OK</td>
+<td>پوشش محدود، نیاز به ترکیب انسانی</td>
+</tr>
+<tr>
+<td>Microsoft Defender ATP + AI</td>
+<td>EDR با یادگیری ماشین</td>
+<td>بالاتر (حدود ۹۰٪)</td>
+<td>بهتر</td>
+<td>ادغام کامل در محیط‌مایکروسافت، ابری</td>
+<td>کمتر در تحلیل تفصیلی فایل</td>
+</tr>
+<tr>
+<td><strong>CrowdStrike Falcon + Charlotte AI</strong></td>
+<td>EDR + ابزار AI رفتاری</td>
+<td>بسیار بالا</td>
+<td>بالا</td>
+<td>شکار خودکار تهدید، پاسخ سریع</td>
+<td>فقط Endpoint، ادغام محدود با Project Ire</td>
+</tr>
+<tr>
+<td>Darktrace Enterprise Immune System</td>
+<td>سیستم NDR بیولوژیکی</td>
+<td>بالا</td>
+<td>بالا</td>
+<td>شناسایی رفتار انومالی در کل شبکه</td>
+<td>تحلیل فایل ساختاری ندارد</td>
+</tr>
+<tr>
+<td>Vectra AI / SentinelOne</td>
+<td>تحلیل رفتار شبکه و endpoint</td>
+<td>بالا</td>
+<td>بالا</td>
+<td>تحلیل تهدید داخلی و ابری پیشرفته</td>
+<td>مناسب‌تر برای محیط‌های بزرگ و ترکیبی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>نکات کلیدی:</h3>
+
+<ul>
+<li><strong>Project Ire</strong> در تحلیل ساختاریافته بدافزارهای باینری و فایل عملکرد قوی دارد و به عنوان مکمل Defender طراحی شده است.</li>
+
+<li><strong>EDR سنتی با AI</strong> مثل Defender، CrowdStrike تمرکز اصلی آن بر داده‌ی رفتار endpoint در شبکه است و کمتر وارد تحلیل بایت‌به‌بایت فایل می‌شود.</li>
+
+<li><strong>Darktrace یا Vectra</strong> برای تشخیص تهدیدات رفتاری و ناهنجاری در شبکه عالی‌اند، اما تحلیل پیچیده فایل را انجام نمی‌دهند.</li>
+</ul>
+<hr>
+<h3>توصیه برای پیاده‌سازی بهینه:</h3>
+
+<ol>
+<li><strong>مرحله‌ای ادغام:</strong> ابتدا Project Ire را به‌عنوان مرحله دوم تحلیل – بعد از تحلیل ابتدایی فایل توسط Defender – فعال کنید. فایل‌هایی که سطح اعتماد پایین دارند خودکار برای بررسی انسانی ارجاع داده شوند.</li>
+
+<li><strong>ترکیب ابزارها:</strong> Project Ire را همراه با EDR پایدار مانند Defender یا CrowdStrike و ابزار رفتار شبکه مانند Darktrace استفاده کنید. ترکیب این سه دسته پوشش تهدیدات را گسترده و دقیق می‌کند.</li>
+
+<li><strong>کنترل کیفیت و بازخورد انسانی:</strong> گزارش‌های تولیدشده توسط Project Ire به تحلیل‌گران تحویل شود تا نتایج بازخورد برای بهبود مدل‌ها استفاده گردد.</li>
+
+<li><strong>ایجاد استانداردها و SOPها (روال‌های عملیاتی):</strong> خط‌مشی‌هایی برای ردسازی تشخیص نادرست، بررسی خطا و آموزش مدل به‌روز تدوین کنید.</li>
+</ol>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<ul>
+<li><strong>Project Ire</strong> ابزار AI خودکار عالی برای تحلیل دقیق و ساختارمند فایل‌های مخرب است، در حالی که هنوز نیاز به مشارکت انسانی دارد به ‌ویژه در مواردی که پوشش تهدید پایین است.</li>
+
+<li>بهترین روش، <strong>استفاده ترکیبی از چند ابزار</strong>—Project Ire برای تحلیل فایل‌ها، یک EDR مبتنی بر ML برای رفتار endpoint، و یک NDR برای تشخیص رفتار مشکوک شبکه—است تا یک زنجیره دفاعی کامل تشکیل شود.</li>
+
+<li>با وجود توسعه‌های آینده در دقت و پوشش یادگیری مدل، تا زمان بلوغ کامل تکنولوژی، <strong>نظارت انسانی همچنان یک ضرورت در فرآیند امنیت سایبری خواهد بود.</strong></li>
+</ul>
+
+<p><strong>خلاصه مقاله: پروژه آیر به‌صورت خودکار بدافزارها را در مقیاس بزرگ شناسایی می‌کند</strong></p>
+
+<h3><strong>نکات کلیدی:</strong></h3>
+
+<ul>
+<li><strong>معرفی پروژه آیر</strong>: یک عامل هوش مصنوعی خودکار که نرم‌افزارها را بدون کمک انسانی تحلیل و طبقه‌بندی می‌کند. این سیستم با مهندسی معکوس کامل فایل‌های نرم‌افزاری، بدافزارها را از نرم‌افزارهای بی‌خطر تشخیص می‌دهد.</li>
+
+<li><strong>عملکرد</strong>: در آزمایش‌ها روی درایورهای ویندوز، دقت 0.98 و فراخوانی 0.83 داشته و تنها 2٪ خطای مثبت کاذب. همچنین، اولین سیستمی در مایکروسافت بود که یک پرونده محکومیت برای بدافزار APT ایجاد کرد که توسط Microsoft Defender مسدود شد.</li>
+
+<li><strong>چالش‌های طبقه‌بندی بدافزار</strong>: تحلیل دستی بدافزارها زمان‌بر و مستعد خستگی و خطاست. پروژه آیر با خودکارسازی این فرآیند، مقیاس‌پذیری را بهبود می‌بخشد.</li>
+
+<li><strong>فناوری</strong>: از مدل‌های زبانی پیشرفته، ابزارهای مهندسی معکوس (مانند angr و Ghidra) و API ابزارها برای تحلیل باینری و بازسازی جریان کنترل استفاده می‌کند. زنجیره شواهد قابل حسابرسی برای شفافیت و بررسی ثانویه تولید می‌کند.</li>
+
+<li><strong>ارزیابی‌ها</strong>:</li>
+
+<li><strong>آزمایش اولیه</strong>: روی مجموعه داده‌های عمومی، 90٪ فایل‌ها را درست شناسایی کرد.</li>
+
+<li><strong>آزمایش دنیای واقعی</strong>: روی 4000 فایل چالش‌برانگیز، دقت 0.89 و فراخوانی 0.26 با نرخ خطای کاذب 4٪.</li>
+
+<li><strong>کاربردها</strong>: در Microsoft Defender به‌عنوان تحلیلگر باینری استفاده خواهد شد. هدف، تشخیص بدافزارهای نوظهور در حافظه و در مقیاس بزرگ است.</li>
+
+<li><strong>همکاری</strong>: نتیجه همکاری Microsoft Research، Defender Research و Discovery &amp; Quantum با استفاده از ابزارهایی مانند پروژه Freta و همکاری با Emotion Labs.</li>
+</ul>
+
+<p><strong>چشم‌انداز آینده</strong>: افزایش سرعت و دقت برای طبقه‌بندی فایل‌ها در اولین مواجهه و تشخیص بدافزار در حافظه.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"امنیت و هک"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-06T13:55:07.000Z","children":"August 6, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["8"," ","min read"]}],[["$","span","امنیت-و-هک",{"className":"NewsExperience-module__WTt2zq__catChip","children":"امنیت و هک"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Project Ire مایکروسافت برای تشخیص بدافزار بدون دخالت انسان"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"در آزمایشی واقعی روی حدود ۴۰۰۰ فایل بررسی‌شده توسط Defender، ۹۰٪ از فایل‌هایی که Project Ire تشخیص داده بود، واقعاً بدافزار بوده‌اند. اما حساسیت آن (recall) تنها حدود ۲۵٪ بوده."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2b:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2c:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","charlotte-ai",{"children":["$","bdi",null,{"children":["#","Charlotte AI"]}]}],["$","span","crowdstrike-falcon",{"children":["$","bdi",null,{"children":["#","CrowdStrike Falcon"]}]}],["$","span","cybersecurity",{"children":["$","bdi",null,{"children":["#","Cybersecurity"]}]}],["$","span","darktrace-enterprise-immune-system",{"children":["$","bdi",null,{"children":["#","Darktrace Enterprise Immune System"]}]}],["$","span","microsoft",{"children":["$","bdi",null,{"children":["#","Microsoft"]}]}],["$","span","project-ire",{"children":["$","bdi",null,{"children":["#","Project Ire"]}]}],["$","span","vectra-ai",{"children":["$","bdi",null,{"children":["#","Vectra AI"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-12008",{"href":"/en/news/هوش-مصنوعی-ممکن-است-پاسخ-بهتری-برای-مقا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-16T12:01:01.000Z","children":"December 16, 2025"}],["$","h3",null,{"children":"هوش مصنوعی ممکن است پاسخ بهتری برای مقاومت در برابر فیشینگ باشد"}],["$","p",null,{"children":"امنیت سایبری را تقویت می‌کند، ممکن است ۳۰٪ حملات فیشینگ را کاهش دهد و رقابت ابزارهای امنیتی را افزایش دهد."}]]}],["$","$L3","legacy-11574",{"href":"/en/news/هوش-مصنوعی-در-۲۰۲۶-رشد-و-تقاضای-امنیتی-ج","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-07T08:31:37.000Z","children":"December 7, 2025"}],["$","h3",null,{"children":"هوش مصنوعی در ۲۰۲۶ رشد و تقاضای امنیتی جدید ایجاد می‌کند"}],["$","p",null,{"children":"شرکت‌های امنیتی را تقویت می‌کند، ممکن است بازار cybersecurity AI را ۴۰٪ رشد دهد و مقررات را سخت‌تر سازد."}]]}],["$","$L3","legacy-11413",{"href":"/en/news/آمازون-سه-عامل-ai-جدید-frontier-agents-را-معرفی-کرد،-ا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-03T10:30:39.000Z","children":"December 3, 2025"}],["$","h3",null,{"children":"آمازون سه عامل AI جدید (Frontier Agents) را معرفی کرد، از کدنویسی تا امنیت"}],["$","p",null,{"children":"عامل‌های AI را برای enterprise واقعی می‌کند، ممکن است بهره‌وری توسعه‌دهندگان را ۴۰٪ افزایش دهد و رقابت با GitHub Copilot را شدیدتر کند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/تحقیق-جنجالی-درباره-استفاده-از-ai-برای-ت","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"تحقیق جنجالی درباره استفاده از AI برای تعیین قیمت بلیط هواپیما"}]]}],["$","$L3",null,{"href":"/en/news/anthropics-claude-به-عنوان-قهرمان-مسابقات-هک-شناخته","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"Anthropic’s Claude به عنوان قهرمان مسابقات هک شناخته شد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Project Ire مایکروسافت برای تشخیص بدافزار بدون دخالت انسان | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"در آزمایشی واقعی روی حدود ۴۰۰۰ فایل بررسی‌شده توسط Defender، ۹۰٪ از فایل‌هایی که Project Ire تشخیص داده بود، واقعاً بدافزار بوده‌اند. اما حساسیت آن (recall) تنها حدود ۲۵٪ بوده."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/project-ire-%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B4%D8%AE%DB%8C%D8%B5-%D8%A8%D8%AF%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%D8%A8%D8%AF%D9%88%D9%86/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/project-ire-%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B4%D8%AE%DB%8C%D8%B5-%D8%A8%D8%AF%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%D8%A8%D8%AF%D9%88%D9%86/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/project-ire-%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B4%D8%AE%DB%8C%D8%B5-%D8%A8%D8%AF%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%D8%A8%D8%AF%D9%88%D9%86/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/project-ire-%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B4%D8%AE%DB%8C%D8%B5-%D8%A8%D8%AF%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%D8%A8%D8%AF%D9%88%D9%86/"}],["$","meta","16",{"property":"og:title","content":"Project Ire مایکروسافت برای تشخیص بدافزار بدون دخالت انسان"}],["$","meta","17",{"property":"og:description","content":"در آزمایشی واقعی روی حدود ۴۰۰۰ فایل بررسی‌شده توسط Defender، ۹۰٪ از فایل‌هایی که Project Ire تشخیص داده بود، واقعاً بدافزار بوده‌اند. اما حساسیت آن (recall) تنها حدود ۲۵٪ بوده."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/project-ire-%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B4%D8%AE%DB%8C%D8%B5-%D8%A8%D8%AF%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%D8%A8%D8%AF%D9%88%D9%86/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]}]}],"$L2a"]}]
+f:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+15:true
+2d:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","24",{"property":"og:image:alt","content":"Project Ire مایکروسافت برای تشخیص بدافزار بدون دخالت انسان"}]
+1c:["$","meta","25",{"property":"og:type","content":"article"}]
+1d:["$","meta","26",{"property":"article:published_time","content":"2025-08-06T13:55:07.000Z"}]
+1e:["$","meta","27",{"property":"article:modified_time","content":"2025-08-06T14:05:35.000Z"}]
+1f:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+20:["$","meta","29",{"name":"twitter:title","content":"Project Ire مایکروسافت برای تشخیص بدافزار بدون دخالت انسان"}]
+21:["$","meta","30",{"name":"twitter:description","content":"در آزمایشی واقعی روی حدود ۴۰۰۰ فایل بررسی‌شده توسط Defender، ۹۰٪ از فایل‌هایی که Project Ire تشخیص داده بود، واقعاً بدافزار بوده‌اند. اما حساسیت آن (recall) تنها حدود ۲۵٪ بوده."}]
+22:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+23:["$","meta","32",{"name":"twitter:image:alt","content":"Project Ire مایکروسافت برای تشخیص بدافزار بدون دخالت انسان"}]
+24:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+25:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+26:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+27:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+28:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+29:["$","$L2d","38",{}]
+2a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

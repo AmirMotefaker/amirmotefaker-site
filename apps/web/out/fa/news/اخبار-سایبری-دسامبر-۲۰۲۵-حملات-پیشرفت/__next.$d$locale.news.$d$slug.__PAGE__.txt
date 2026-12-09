@@ -1,0 +1,108 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T69e,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/اخبار-سایبری-دسامبر-۲۰۲۵-حملات-پیشرفت#article","headline":"اخبار سایبری دسامبر ۲۰۲۵: حملات پیشرفته و هشدارها","description":"امنیت سایبری را اولویت می‌کند، ممکن است ۲۰٪ بودجه‌های امنیتی شرکت‌ها را افزایش دهد.","inLanguage":"fa-IR","datePublished":"2025-12-26T08:48:30.000Z","dateModified":"2025-12-25T12:43:57.000Z","articleSection":"امنیت و هک","keywords":"AI, AI Security, Backdoors, Cybersecurity, React2Shell, State-Sponsored, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/اخبار-سایبری-دسامبر-۲۰۲۵-حملات-پیشرفت"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/اخبار-سایبری-دسامبر-۲۰۲۵-حملات-پیشرفت#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"امنیت و هک","item":"https://amirmotefaker.ir/fa/news/اخبار-سایبری-دسامبر-۲۰۲۵-حملات-پیشرفت"}]}]}4:T21bc,<p>خلاصه اخبار سایبر مانند حملات state-sponsored،<a href="https://cimetrics.com/december-2025-cybersecurity-news/" target="_blank"> نقض API و آسیب‌پذیری‌های جدید</a> در دسامبر ۲۰۲۵، با تمرکز روی افزایش تهدیدها در پایان سال. <strong>تأثیر</strong>: امنیت سایبری را اولویت می‌کند – ممکن است ۲۰٪ بودجه‌های امنیتی شرکت‌ها را افزایش دهد.</p>
+
+<p>گزارش امنیت سایبری دسامبر ۲۰۲۵، تصویر نگران‌کننده‌ای از یک میدان نبرد دیجیتال پیچیده را ترسیم می‌کند. در حالی که دنیا برای تعطیلات آماده می‌شد، مهاجمان سایبری از پیچیده‌ترین ابزارهای خود برای نفوذ به زیرساخت‌های حیاتی و سرقت داده‌های کلان استفاده کردند.</p>
+
+<p>تحلیل جزئیات این خبر بر اساس گزارش مرجع <strong>Cimetrics</strong> و سایر منابع معتبر امنیتی به شرح زیر است:</p>
+
+<h3>۱. آسیب‌پذیری بحرانی React2Shell: زلزله در دنیای وب</h3>
+
+<p>در اوایل دسامبر ۲۰۲۵، کشف آسیب‌پذیری <strong>React2Shell</strong> (با کد CVE-2025-55182) دنیای فناوری را تکان داد.</p>
+
+<ul>
+<li><strong>جزئیات فنی:</strong> این حفره امنیتی در فریم‌ورک‌های محبوب React 19 و Next.js 15 کشف شد که اجازه اجرای کد از راه دور (RCE) را به صورت احراز هویت نشده می‌داد.</li>
+
+<li><strong>سرعت حمله:</strong> گروه‌های هکری وابسته به دولت‌ها (مانند Earth Lamia) تنها <strong>چند ساعت</strong> پس از افشای این باگ، حملات خود را آغاز کردند. این نشان‌دهنده کاهش چشمگیر فاصله بین «کشف باگ» و «بهره‌برداری عملیاتی» در سال ۲۰۲۵ است.</li>
+</ul>
+
+<h3>۲. نشت API و هدف قرار گرفتن داده‌های کلان</h3>
+
+<p>در دسامبر ۲۰۲۵، مفهوم «امنیت API» به بزرگترین کابوس مدیران IT تبدیل شد.</p>
+
+<ul>
+<li><strong>پرونده ۷۰۰Credit:</strong> نفوذ به این ارائه‌دهنده اعتباری باعث افشای اطلاعات حساس بیش از <strong>۵.۶ میلیون نفر</strong> شد. هکرها با سوءاستفاده از یک API ناامن که مالکیت حساب را بررسی نمی‌کرد، به داده‌ها دسترسی پیدا کردند.</li>
+
+<li><strong>آمارهای تکان‌دهنده:</strong> طبق گزارش‌های دسامبر، حدود <strong>۵۷٪ از سازمان‌ها</strong> در سال ۲۰۲۵ حداقل یک نشت داده مرتبط با API را تجربه کرده‌اند. APIها اکنون به «درهای پشتی» (Backdoors) اصلی برای ورود به ابرهای سازمانی تبدیل شده‌اند.</li>
+</ul>
+
+<h3>۳. حملات دولتی (State-Sponsored) و اهداف سیاسی</h3>
+
+<p>در دسامبر ۲۰۲۵، حملات سایبری بیش از هر زمان دیگری ابزاری برای فشار ژئوپلیتیک بودند:</p>
+
+<ul>
+<li><strong>تمرکز بر زیرساخت‌ها:</strong> گروه‌های تحت حمایت روسیه و چین به شدت زنجیره‌های تأمین (Supply Chains) در اروپا و آمریکای شمالی را هدف قرار دادند.</li>
+
+<li><strong>بحران در خاورمیانه:</strong> هکرهای گروه «حنظله» با نفوذ به تلفن‌های مقامات ارشد (مانند نفتالی بنت) و انتشار اسناد حساس تا تاریخ ژوئیه ۲۰۲۵، ابعاد جدیدی از جنگ روانی-سایبری را به نمایش گذاشتند.</li>
+</ul>
+
+<h3>۴. تحلیل تأثیرات اقتصادی و بودجه‌ای</h3>
+
+<ul>
+<li><strong>هزینه ۱۰.۵ تریلیون دلاری:</strong> پیش‌بینی می‌شود خسارت جهانی جرایم سایبری در پایان سال ۲۰۲۵ به رقم خیره‌کننده ۱۰.۵ تریلیون دلار برسد.</li>
+
+<li><strong>تغییر در اولویت‌های بودجه:</strong> این حملات گسترده در ماه پایانی سال، شرکت‌ها را مجبور کرده است تا در بودجه‌بندی سال ۲۰۲۶ خود، <strong>۲۰٪ افزایش</strong> برای بخش امنیت سایبری در نظر بگیرند. تمرکز اصلی این بودجه‌ها از «پیشگیری ساده» به سمت «تاب‌آوری سایبری» (Cyber Resilience) و امنیت هوش مصنوعی (AI Security) تغییر یافته است.</li>
+</ul>
+
+<h3>جمع‌بندی و توصیه‌ها</h3>
+
+<p>دسامبر ۲۰۲۵ نشان داد که حتی سیستم‌های کاملاً آفلاین نیز در امان نیستند (اشاره به هک ربات‌های انسان‌نما از طریق سیگنال‌های صوتی). برای سال ۲۰۲۶، استراتژی <strong>&#8220;Zero Trust&#8221;</strong> دیگر یک انتخاب نیست، بلکه یک ضرورت است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"امنیت و هک"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-12-26T08:48:30.000Z","children":"۵ دی ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۴"," ","دقیقه مطالعه"]}],[["$","span","امنیت-و-هک",{"className":"NewsExperience-module__WTt2zq__catChip","children":"امنیت و هک"}],["$","span","سایبری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سایبری"}],["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}]]]}],["$","h1",null,{"children":"اخبار سایبری دسامبر ۲۰۲۵: حملات پیشرفته و هشدارها"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"امنیت سایبری را اولویت می‌کند، ممکن است ۲۰٪ بودجه‌های امنیتی شرکت‌ها را افزایش دهد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+27:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+28:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-security",{"children":["$","bdi",null,{"children":["#","AI Security"]}]}],["$","span","backdoors",{"children":["$","bdi",null,{"children":["#","Backdoors"]}]}],["$","span","cybersecurity",{"children":["$","bdi",null,{"children":["#","Cybersecurity"]}]}],["$","span","react2shell",{"children":["$","bdi",null,{"children":["#","React2Shell"]}]}],["$","span","state-sponsored",{"children":["$","bdi",null,{"children":["#","State-Sponsored"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-11335",{"href":"/fa/news/پیشرفت-در-پذیرش-ai-و-داده-در-کسبوکارهای","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-01T08:51:17.000Z","children":"۱۰ آذر ۱۴۰۴"}],["$","h3",null,{"children":"پیشرفت در پذیرش AI و داده در کسب‌وکارهای سنگاپور، با چالش امنیت سایبری"}],["$","p",null,{"children":"این واقعیت که کسب‌وکارهای تجاری — نه فقط شرکت‌های فناوری، به AI روی آورده‌اند، نشان‌دهنده بلوغ بازار است. اما چالش امنیت سایبری هشدار می‌دهد که بدون سرمایه‌گذاری در محافظت داده و زیرساخت امن، این پذیرش می‌تواند آسیب‌پذیر باشد."}]]}],["$","$L3","legacy-10906",{"href":"/fa/news/anthropic-اولین-حمله-سایبری-کاملاً-ai-orchestrated-توسط-هکر","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-20T08:09:06.000Z","children":"۲۹ آبان ۱۴۰۴"}],["$","h3",null,{"children":"Anthropic اولین حمله سایبری کاملاً AI-orchestrated توسط هکرهای چینی را متوقف کرد"}],["$","p",null,{"children":"زنگ خطر برای سوءاستفاده دولتی از AI، ممکن است قوانین نظارت بر ابزارهای کدنویسی سخت‌تر شود."}]]}],["$","$L3","legacy-10744",{"href":"/fa/news/اختلال-آنتروپیک-در-اولین-حمله-سایبری-ا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-16T08:23:26.000Z","children":"۲۵ آبان ۱۴۰۴"}],["$","h3",null,{"children":"اختلال آنتروپیک در اولین حمله سایبری ارکسترشده توسط AI توسط هکرهای چینی"}],["$","p",null,{"children":"شرکت آنتروپیک (Anthropic) اعلام کرد که هکرهای مورد حمایت دولت چین از مدل Claude Code برای خودکارسازی ۸۰-۹۰٪ فرآیندهای حمله سایبری استفاده کرده‌اند، از جمله تحقیق روی اهداف، نوشتن ایمیل‌های فیشینگ و دیباگ کدهای مخرب."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/کوانتوم-کامپیوترهای-ibm-پیشرفت-بزرگی-در","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"کوانتوم کامپیوترهای IBM پیشرفت بزرگی در محاسبات ۲۰۲۵ داشتند"}]]}],["$","$L3",null,{"href":"/fa/news/توسعه-مراکز-داده-جدید-در-دسامبر-۲۰۲۵","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"توسعه مراکز داده جدید در دسامبر ۲۰۲۵"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"اخبار سایبری دسامبر ۲۰۲۵: حملات پیشرفته و هشدارها | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"امنیت سایبری را اولویت می‌کند، ممکن است ۲۰٪ بودجه‌های امنیتی شرکت‌ها را افزایش دهد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B3%D8%A7%DB%8C%D8%A8%D8%B1%DB%8C-%D8%AF%D8%B3%D8%A7%D9%85%D8%A8%D8%B1-%DB%B2%DB%B0%DB%B2%DB%B5-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B3%D8%A7%DB%8C%D8%A8%D8%B1%DB%8C-%D8%AF%D8%B3%D8%A7%D9%85%D8%A8%D8%B1-%DB%B2%DB%B0%DB%B2%DB%B5-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B3%D8%A7%DB%8C%D8%A8%D8%B1%DB%8C-%D8%AF%D8%B3%D8%A7%D9%85%D8%A8%D8%B1-%DB%B2%DB%B0%DB%B2%DB%B5-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B3%D8%A7%DB%8C%D8%A8%D8%B1%DB%8C-%D8%AF%D8%B3%D8%A7%D9%85%D8%A8%D8%B1-%DB%B2%DB%B0%DB%B2%DB%B5-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA/"}],["$","meta","16",{"property":"og:title","content":"اخبار سایبری دسامبر ۲۰۲۵: حملات پیشرفته و هشدارها"}],["$","meta","17",{"property":"og:description","content":"امنیت سایبری را اولویت می‌کند، ممکن است ۲۰٪ بودجه‌های امنیتی شرکت‌ها را افزایش دهد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B3%D8%A7%DB%8C%D8%A8%D8%B1%DB%8C-%D8%AF%D8%B3%D8%A7%D9%85%D8%A8%D8%B1-%DB%B2%DB%B0%DB%B2%DB%B5-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"اخبار سایبری دسامبر ۲۰۲۵: حملات پیشرفته و هشدارها"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-12-26T08:48:30.000Z"}],["$","meta","27",{"property":"article:modified_time","content":"2025-12-25T12:43:57.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}]}],"$L26"]}]
+f:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+15:true
+29:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1c:["$","meta","29",{"name":"twitter:title","content":"اخبار سایبری دسامبر ۲۰۲۵: حملات پیشرفته و هشدارها"}]
+1d:["$","meta","30",{"name":"twitter:description","content":"امنیت سایبری را اولویت می‌کند، ممکن است ۲۰٪ بودجه‌های امنیتی شرکت‌ها را افزایش دهد."}]
+1e:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1f:["$","meta","32",{"name":"twitter:image:alt","content":"اخبار سایبری دسامبر ۲۰۲۵: حملات پیشرفته و هشدارها"}]
+20:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+21:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+22:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+23:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+24:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+25:["$","$L29","38",{}]
+26:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

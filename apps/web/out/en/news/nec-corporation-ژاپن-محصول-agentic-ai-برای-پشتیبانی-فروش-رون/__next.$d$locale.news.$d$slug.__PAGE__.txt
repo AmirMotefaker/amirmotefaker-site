@@ -1,0 +1,326 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T81f,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/nec-corporation-ژاپن-محصول-agentic-ai-برای-پشتیبانی-فروش-رون#article","headline":"NEC Corporation ژاپن محصول Agentic AI برای پشتیبانی فروش رونمایی کرد","description":"این خبر نمونه‌ای از انتقال AI از نقش «دستیار» به «عامل فعال» در سازمان‌هاست. وقتی AI بتواند خودکار پیشنهاد فروش طراحی کند، فرآیندهای اداری و تکراری کاهش پیدا می‌کنند، بهره‌وری افزایش می‌یابد، و نیروی انسانی می‌تواند روی بخش استراتژیک تمرکز کند.","inLanguage":"en-US","datePublished":"2025-11-27T10:54:47.000Z","dateModified":"2025-11-27T11:45:24.000Z","articleSection":"عامل‌های هوشمند","keywords":"Agentic AI, AI, Japan, Marketing, NEC Corporation, NLP, Sales, پرایم سیستم, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/nec-corporation-ژاپن-محصول-agentic-ai-برای-پشتیبانی-فروش-رون"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/nec-corporation-ژاپن-محصول-agentic-ai-برای-پشتیبانی-فروش-رون#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"عامل‌های هوشمند","item":"https://amirmotefaker.ir/en/news/nec-corporation-ژاپن-محصول-agentic-ai-برای-پشتیبانی-فروش-رون"}]}]}4:T3744,<ul>
+<li>NEC محصول جدیدی معرفی کرده است که مبتنی بر Agentic AI است و برای <a href="https://www.nec.com/en/press/202511/global_20251127_01.html" target="_blank">خودکارسازی فرآیند فروش</a> طراحی شده: با استفاده از داده‌هایی مثل صورتجلسات ملاقات با مشتری، الگوهای پیشنهادی و فاکتورهای معمول، این AI یک نسخه اولیه پیشنهاد فروش (proposal) ایجاد می‌کند. قرار است این راهکار از اوایل ۲۰۲۶ در ژاپن عرضه شود.</li>
+
+<li><strong>تحلیل:</strong> این خبر نمونه‌ای از انتقال AI از نقش «دستیار» به «عامل فعال» در سازمان‌هاست. وقتی AI بتواند خودکار پیشنهاد فروش طراحی کند، فرآیندهای اداری و تکراری کاهش پیدا می‌کنند، بهره‌وری افزایش می‌یابد، و نیروی انسانی می‌تواند روی بخش استراتژیک تمرکز کند. اما این مسیر نیازمند مدیریت اخلاقی، نظارت مناسب و بازنگری ساختار سازمانی است.</li>
+</ul>
+
+<p>شرکت ژاپنی <strong>NEC Corporation</strong> یک محصول جدید مبتنی بر <em>Agentic AI</em> معرفی کرده که هدف آن <strong>خودکارسازی هوشمند فرآیند فروش</strong> است. این سیستم با تحلیل داده‌هایی مانند:</p>
+
+<ul>
+<li>گزارش جلسات و تماس‌ها با مشتری</li>
+
+<li>الگوهای فروش و پیشنهادهای موفق گذشته</li>
+
+<li>فرمت و اطلاعات فاکتورهای رایج</li>
+
+<li>دیتابیس محصول، قیمت، شرایط قرارداد</li>
+</ul>
+
+<p>می‌تواند <strong>به‌صورت خودکار نسخه اولیه یک پیشنهاد فروش (Sales Proposal / Quotation Proposal)</strong> را تولید کند.<br>این محصول از <strong>اوایل ۲۰۲۶</strong> وارد بازار ژاپن خواهد شد.</p>
+<hr>
+<strong>۲. جزئیات فنی و یافته‌های کلیدی</strong>
+
+<h3><strong>۲.۱. ماهیت Agentic AI</strong></h3>
+
+<p>Agentic AI برخلاف chatbots معمولی:</p>
+
+<ul>
+<li><strong>خودمختار عمل می‌کند</strong> (Autonomous Agents)</li>
+
+<li>چند مرحله تصمیم‌گیری و اجرای وظایف را انجام می‌دهد</li>
+
+<li>داده‌ها را ترکیب و ساختاردهی می‌کند</li>
+
+<li>خروجی عملی و قابل اجرا ارائه می‌دهد</li>
+</ul>
+
+<p>در این محصول، Agentic AI:</p>
+
+<ul>
+<li>داده‌های متنی جلسات را با NLP استخراج می‌کند</li>
+
+<li>از Retrieval Augmented Generation (RAG) برای فراخوانی اطلاعات محصول و قیمت استفاده می‌کند</li>
+
+<li>از یک مدل LLM داخلی برای تبدیل داده‌ها به پیشنهاد فروش رسمی استفاده می‌کند</li>
+
+<li>احتمالاً از Chain-of-Thought پنهان‌شده و Task Planner برای تقسیم کار بهره می‌برد</li>
+</ul>
+
+<h3><strong>۲.۲. ویژگی‌های کلیدی محصول NEC</strong></h3>
+
+<ul>
+<li><strong>تحلیل خودکار Meeting Minutes</strong> (محاسبه نیاز مشتری، محدودیت بودجه، زمان‌بندی و…)</li>
+
+<li><strong>تشخیص الگو از Case Studies</strong> برای یافتن شبیه‌ترین پروژه‌های گذشته</li>
+
+<li><strong>تولید Proposal استاندارد</strong> شامل:
+<ul>
+<li>ساختار فنی</li>
+
+<li>قیمت‌گذاری</li>
+
+<li>توضیحات Value Proposition</li>
+
+<li>Timeline پیشنهادی</li>
+</ul>
+</li>
+
+<li><strong>پشتیبانی چرخه کامل فروش</strong> تا مرحله تهیه Quote</li>
+</ul>
+
+<h3><strong>۲.۳. یافتهٔ کلیدی</strong></h3>
+
+<p>در واقع NEC در حال تبدیل فروش از <em>انسان‌محور</em> → به <em>AI-Augmented</em> → و نهایتاً به <em>AI-Agentic</em> است.</p>
+<hr>
+<strong>۳. انگیزه‌ها و اهداف NEC</strong>
+
+<ol>
+<li><strong>کاهش حجم کار اداری تیم‌های فروش</strong>
+<ul>
+<li>۳۰ تا ۵۰ درصد زمان نیروهای فروش صرف تولید سند، نوشتن پروپوزال، و جمع‌آوری داده می‌شود.</li>
+</ul>
+</li>
+
+<li><strong>هماهنگ‌سازی کیفیت خروجی</strong>
+<ul>
+<li>هر فروشنده سبک و کیفیت خود را دارد؛ AI خروجی استاندارد و بدون خطا می‌دهد.</li>
+</ul>
+</li>
+
+<li><strong>افزایش سرعت چرخه فروش</strong>
+<ul>
+<li>در صنایع ژاپنی، زمان تهیه پیشنهاد فروش گاهی چندین روز طول می‌کشد.</li>
+</ul>
+</li>
+
+<li><strong>پاسخ به کمبود نیروی انسانی</strong>
+<ul>
+<li>ژاپن به طور جدی با کمبود نیروی متخصص روبه‌روست.</li>
+</ul>
+</li>
+
+<li><strong>ورود به موج جهانی Agentic AI</strong>
+<ul>
+<li>سازمان‌ها از ChatGPT-level به سمت AI Agents حرکت می‌کنند.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<strong>۴. مزایای کلیدی</strong>
+
+<h3><strong>۴.۱. مزایا برای سازمان‌ها</strong></h3>
+
+<ul>
+<li><strong>کاهش هزینه فروش</strong> از طریق حذف بخش بزرگی از کارهای تکراری</li>
+
+<li><strong>افزایش نرخ برد (Win Rate)</strong> با تولید پروپوزال‌های دقیق و سریع</li>
+
+<li><strong>استانداردسازی اسناد فروش</strong> و جلوگیری از اشتباهات انسانی</li>
+
+<li><strong>بهبود تجربه مشتری</strong> به دلیل سرعت پاسخ و شفافیت بیشتر</li>
+</ul>
+
+<h3><strong>۴.۲. مزایا برای نیروهای فروش</strong></h3>
+
+<ul>
+<li>تمرکز روی:
+<ul>
+<li>استراتژی</li>
+
+<li>ایجاد اعتماد</li>
+
+<li>ارتباطات انسانی</li>
+</ul>
+</li>
+
+<li>آزاد شدن از کارهای سنگین اداری</li>
+
+<li>دسترسی آسان به اطلاعات پروژه‌های موفق قبلی</li>
+</ul>
+
+<h3><strong>۴.۳. مزایا برای مدیریت</strong></h3>
+
+<ul>
+<li>داشبورد دقیق‌تر از رفتار مشتری و نیازهای بازار</li>
+
+<li>تحلیل بهتر عملکرد فروشندگان</li>
+
+<li>کاهش احتمال از دست رفتن فرصت به دلیل کندی فرآیند</li>
+</ul>
+<hr>
+<strong>۵. چالش‌ها و ریسک‌ها</strong>
+
+<h3><strong>۵.۱. چالش‌های فنی</strong></h3>
+
+<ul>
+<li>کیفیت داده‌های جلسات بسیار متفاوت است، NLP باید دقیق باشد.</li>
+
+<li>نیاز به RAG بسیار قوی؛ چون قیمت‌ها، قراردادها و شرایط متفاوت هستند.</li>
+
+<li>ریسک «توهم» مدل در اطلاعات مهم مثل قیمت‌گذاری.</li>
+</ul>
+
+<h3><strong>۵.۲. چالش‌های سازمانی</strong></h3>
+
+<ul>
+<li>مقاومت نیروهای فروش</li>
+
+<li>بازطراحی فرآیندها و آموزش سازمان</li>
+
+<li>نیاز به Data Governance برای محرمانگی مشتریان</li>
+</ul>
+
+<h3><strong>۵.۳. چالش‌های حقوقی / اخلاقی</strong></h3>
+
+<ul>
+<li>چه کسی مسئول محتوای پیشنهادی است؟ (AI یا انسان؟)</li>
+
+<li>آیا ارائه پیشنهاد نادرست توسط AI قابل پیگیری حقوقی است؟</li>
+
+<li>امنیت داده‌های نشست‌های فروش بسیار حساس است.</li>
+</ul>
+<hr>
+<strong>۶. تأثیرات اقتصادی و اجتماعی</strong>
+
+<h3><strong>۶.۱. در سطح شرکت‌ها</strong></h3>
+
+<ul>
+<li>کاهش هزینه عملیاتی (OPEX)</li>
+
+<li>افزایش بهره‌وری تیم‌های فروش ۳۰–۵۰٪</li>
+
+<li>کوتاه‌تر شدن چرخه فروش → افزایش درآمد</li>
+</ul>
+
+<h3><strong>۶.۲. در سطح بازار ژاپن و جهانی</strong></h3>
+
+<ul>
+<li>افزایش رقابت بین شرکت‌های فناوری در حوزه Agentic-AI</li>
+
+<li>ایجاد استاندارد جدید برای “AI Sales Automation”</li>
+
+<li>تقویت اکوسیستم AI Enterprise ژاپن (و حرکت ژاپن از NLP ضعیف گذشته به مدل‌های Organization-Level)</li>
+</ul>
+
+<h3><strong>۶.۳. در سطح اجتماعی</strong></h3>
+
+<ul>
+<li>کاهش فشار کاری</li>
+
+<li>خطر &#8220;Automation Anxiety&#8221; برای کارکنان فروش سطح پایین</li>
+
+<li>ایجاد فرصت‌های شغلی جدید در حوزه AI Governance و مدیریت داده</li>
+</ul>
+<hr>
+<strong>۷. چشم‌انداز آینده و پیشنهادها</strong>
+
+<h3><strong>۷.۱. آینده Agentic AI در فروش</strong></h3>
+
+<p>تا ۲۰۳۰ موارد زیر رایج می‌شود:</p>
+
+<ul>
+<li>پروپوزال کاملاً خودکار از ابتدا تا انتها</li>
+
+<li>پیگیری خودکار مشتری (Follow-up Agent)</li>
+
+<li>مذاکره اولیه و جمع‌آوری نیاز مشتری توسط AI</li>
+
+<li>اتصال کامل با CRM و ERP برای قیمت‌گذاری آنی</li>
+</ul>
+
+<h3><strong>۷.۲. پیشنهادها برای شرکت‌ها</strong></h3>
+
+<ol>
+<li><strong>شروع آزمایشی (Pilot)</strong> با یک تیم فروش کوچک</li>
+
+<li><strong>تمرکز بر Data Cleaning و ایجاد پایگاه داده استاندارد</strong></li>
+
+<li><strong>ایجاد کمیته AI Governance</strong> برای کنترل ریسک‌ها</li>
+
+<li><strong>آموزش فروشندگان برای استفاده از AI به‌عنوان همکار</strong></li>
+
+<li><strong>بازنگری KPIهای فروش</strong> مطابق مدل جدید</li>
+</ol>
+<hr>
+<strong>۸. نتیجه‌گیری</strong>
+
+<p>رونمایی محصول Agentic-AI NEC نشان‌دهنده یک تحول جدی است:</p>
+
+<ul>
+<li>فروش از عملیات انسانی → به عملیات هوشمند → و سپس به عملیات خودکار در حرکت است.</li>
+
+<li>Agentic AI به یکی از مهم‌ترین ابزارهای سازمانی تبدیل خواهد شد.</li>
+
+<li>شرکت‌هایی که زودتر وارد این فضا شوند، در بهره‌وری، سرعت فروش و تجربه مشتری مزیت رقابتی جدی خواهند داشت.</li>
+
+<li>اما موفقیت آن وابسته به کیفیت داده، نظارت انسانی و بازطراحی فرآیندهای سازمانی است.</li>
+</ul>
+
+<p>این خبر یکی از نمونه‌های آینده‌ساز AI در Enterprise است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p>پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"عامل‌های هوشمند"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-27T10:54:47.000Z","children":"November 27, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["6"," ","min read"]}],[["$","span","عاملهای-هوشمند",{"className":"NewsExperience-module__WTt2zq__catChip","children":"عامل‌های هوشمند"}],["$","span","پشتیبانی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"پشتیبانی"}],["$","span","فروش",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فروش"}]]]}],["$","h1",null,{"children":"NEC Corporation ژاپن محصول Agentic AI برای پشتیبانی فروش رونمایی کرد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این خبر نمونه‌ای از انتقال AI از نقش «دستیار» به «عامل فعال» در سازمان‌هاست. وقتی AI بتواند خودکار پیشنهاد فروش طراحی کند، فرآیندهای اداری و تکراری کاهش پیدا می‌کنند، بهره‌وری افزایش می‌یابد، و نیروی انسانی می‌تواند روی بخش استراتژیک تمرکز کند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2d:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2e:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agentic-ai",{"children":["$","bdi",null,{"children":["#","Agentic AI"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","japan",{"children":["$","bdi",null,{"children":["#","Japan"]}]}],["$","span","marketing",{"children":["$","bdi",null,{"children":["#","Marketing"]}]}],["$","span","nec-corporation",{"children":["$","bdi",null,{"children":["#","NEC Corporation"]}]}],["$","span","nlp",{"children":["$","bdi",null,{"children":["#","NLP"]}]}],["$","span","sales",{"children":["$","bdi",null,{"children":["#","Sales"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-11316",{"href":"/en/news/ai-و-عاملها-agents-نقش-کلیدی-در-فروش-آنلاین-ن","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-30T09:50:11.000Z","children":"November 30, 2025"}],["$","h3",null,{"children":"AI و عامل‌ها (Agents) نقش کلیدی در فروش آنلاین: نسل جدید خریداران Black Friday"}],["$","p",null,{"children":"طبق گزارش، در تعطیلات فروش سالانه (Black Friday 2025) عامل‌ها و ابزارهای AI در سراسر جهان تقریباً 14.2 میلیارد دلار فروش آنلاین را تحت تأثیر قرار دادند؛ از این میزان حدود ۳ میلیارد دلار در آمریکا بوده است."}]]}],["$","$L3","legacy-12557",{"href":"/en/news/چین-قوانین-پیشنهادی-برای-تنظیم-ai-با-تعا-2","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-03T08:05:54.000Z","children":"January 3, 2026"}],["$","h3",null,{"children":"چین قوانین پیشنهادی برای تنظیم AI با تعامل انسانی صادر کرد"}],["$","p",null,{"children":"استانداردهای جهانی را تحت تأثیر قرار می‌دهد، ممکن است ۲۰٪ مقررات اخلاقی را تغییر دهد."}]]}],["$","$L3","legacy-12520",{"href":"/en/news/پایان-سال-۲۰۲۵-ai-agentic-پیشتاز-پیشرفتها-بود","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-02T08:00:25.000Z","children":"January 2, 2026"}],["$","h3",null,{"children":"پایان سال ۲۰۲۵: AI agentic پیشتاز پیشرفت‌ها بود"}],["$","p",null,{"children":"۲۰۲۶ را سال اتوماسیون می‌کند، ممکن است ۳۰٪ بهره‌وری را افزایش دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/aramco-ventures-دفتر-جدید-سرمایهگذاری-ai-در-پاریس-ا","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Aramco Ventures دفتر جدید سرمایه‌گذاری AI در پاریس افتتاح می‌کند"}]]}],["$","$L3",null,{"href":"/en/news/بازار-ai-در-انرژی-و-خدمات-عمومی-با-رشد-سنگ","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"بازار AI در انرژی و خدمات عمومی با رشد سنگین مواجه است"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"NEC Corporation ژاپن محصول Agentic AI برای پشتیبانی فروش رونمایی کرد | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"این خبر نمونه‌ای از انتقال AI از نقش «دستیار» به «عامل فعال» در سازمان‌هاست. وقتی AI بتواند خودکار پیشنهاد فروش طراحی کند، فرآیندهای اداری و تکراری کاهش پیدا می‌کنند، بهره‌وری افزایش می‌یابد، و نیروی انسانی می‌تواند روی بخش استراتژیک تمرکز کند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/nec-corporation-%DA%98%D8%A7%D9%BE%D9%86-%D9%85%D8%AD%D8%B5%D9%88%D9%84-agentic-ai-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86%DB%8C-%D9%81%D8%B1%D9%88%D8%B4-%D8%B1%D9%88%D9%86/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/nec-corporation-%DA%98%D8%A7%D9%BE%D9%86-%D9%85%D8%AD%D8%B5%D9%88%D9%84-agentic-ai-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86%DB%8C-%D9%81%D8%B1%D9%88%D8%B4-%D8%B1%D9%88%D9%86/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/nec-corporation-%DA%98%D8%A7%D9%BE%D9%86-%D9%85%D8%AD%D8%B5%D9%88%D9%84-agentic-ai-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86%DB%8C-%D9%81%D8%B1%D9%88%D8%B4-%D8%B1%D9%88%D9%86/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/nec-corporation-%DA%98%D8%A7%D9%BE%D9%86-%D9%85%D8%AD%D8%B5%D9%88%D9%84-agentic-ai-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86%DB%8C-%D9%81%D8%B1%D9%88%D8%B4-%D8%B1%D9%88%D9%86/"}],["$","meta","16",{"property":"og:title","content":"NEC Corporation ژاپن محصول Agentic AI برای پشتیبانی فروش رونمایی کرد"}],["$","meta","17",{"property":"og:description","content":"این خبر نمونه‌ای از انتقال AI از نقش «دستیار» به «عامل فعال» در سازمان‌هاست. وقتی AI بتواند خودکار پیشنهاد فروش طراحی کند، فرآیندهای اداری و تکراری کاهش پیدا می‌کنند، بهره‌وری افزایش می‌یابد، و نیروی انسانی می‌تواند روی بخش استراتژیک تمرکز کند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/nec-corporation-%DA%98%D8%A7%D9%BE%D9%86-%D9%85%D8%AD%D8%B5%D9%88%D9%84-agentic-ai-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86%DB%8C-%D9%81%D8%B1%D9%88%D8%B4-%D8%B1%D9%88%D9%86/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}]
+f:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2d",null,{"parallelRouterKey":"children","template":["$","$L2e",null,{}]}]]}]
+15:true
+2f:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1c:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1d:["$","meta","24",{"property":"og:image:alt","content":"NEC Corporation ژاپن محصول Agentic AI برای پشتیبانی فروش رونمایی کرد"}]
+1e:["$","meta","25",{"property":"og:type","content":"article"}]
+1f:["$","meta","26",{"property":"article:published_time","content":"2025-11-27T10:54:47.000Z"}]
+20:["$","meta","27",{"property":"article:modified_time","content":"2025-11-27T11:45:24.000Z"}]
+21:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","29",{"name":"twitter:title","content":"NEC Corporation ژاپن محصول Agentic AI برای پشتیبانی فروش رونمایی کرد"}]
+23:["$","meta","30",{"name":"twitter:description","content":"این خبر نمونه‌ای از انتقال AI از نقش «دستیار» به «عامل فعال» در سازمان‌هاست. وقتی AI بتواند خودکار پیشنهاد فروش طراحی کند، فرآیندهای اداری و تکراری کاهش پیدا می‌کنند، بهره‌وری افزایش می‌یابد، و نیروی انسانی می‌تواند روی بخش استراتژیک تمرکز کند."}]
+24:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+25:["$","meta","32",{"name":"twitter:image:alt","content":"NEC Corporation ژاپن محصول Agentic AI برای پشتیبانی فروش رونمایی کرد"}]
+26:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+27:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+28:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+29:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2a:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2b:["$","$L2f","38",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

@@ -1,0 +1,151 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T8ae,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/دستگاه-پوشیدنی-near-telepathic-به-شما-امکان-میدهد#article","headline":"دستگاه پوشیدنی Near Telepathic به شما امکان می‌دهد بی‌صدا با دستگاه‌ها ارتباط برقرار کنید","description":"رونمایی از دستگاه پوشیدنی AlterEgo، که به عنوان یک رابط &#8220;نزدیک به تله‌پاتیک&#8221; توصیف می‌شود، یکی از جالب‌ترین پیشرفت‌های اخیر در حوزه رابط‌های مغز-کامپیوتر (BCI) و فناوری‌های پوشیدنی است. این دستگاه توسط استارت‌آپ بوستونی AlterEgo معرفی شده و بر پایه تحقیقاتی از سال ۲۰۱۸ در آزمایشگاه رسانه MIT بنا شده.","inLanguage":"en-US","datePublished":"2025-09-18T09:26:58.000Z","dateModified":"2025-09-18T09:31:48.000Z","articleSection":"پزشکی","keywords":"AI, AlterEgo, Apple, AR Glasses, Arnav Kapur, BCI, BrainCo, EEG Headband, Elon Musk, EMG, EMG Wristband, Google Wearables, Meta, MIT, Muse, Near Telepathic, Neuralink, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/دستگاه-پوشیدنی-near-telepathic-به-شما-امکان-میدهد"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/دستگاه-پوشیدنی-near-telepathic-به-شما-امکان-میدهد#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"پزشکی","item":"https://amirmotefaker.ir/en/news/دستگاه-پوشیدنی-near-telepathic-به-شما-امکان-میدهد"}]}]}c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"پزشکی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-18T09:26:58.000Z","children":"September 18, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["4"," ","min read"]}],[["$","span","پزشکی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"پزشکی"}],["$","span","دستگاه-پوشیدنی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"دستگاه پوشیدنی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"دستگاه پوشیدنی Near Telepathic به شما امکان می‌دهد بی‌صدا با دستگاه‌ها ارتباط برقرار کنید"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"رونمایی از دستگاه پوشیدنی AlterEgo، که به عنوان یک رابط &#8220;نزدیک به تله‌پاتیک&#8221; توصیف می‌شود، یکی از جالب‌ترین پیشرفت‌های اخیر در حوزه رابط‌های مغز-کامپیوتر (BCI) و فناوری‌های پوشیدنی است. این دستگاه توسط استارت‌آپ بوستونی AlterEgo معرفی شده و بر پایه تحقیقاتی از سال ۲۰۱۸ در آزمایشگاه رسانه MIT بنا شده."}],null,null,null]}],"$L4","$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+31:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+32:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+16:T279e,<p>خبر رونمایی از دستگاه پوشیدنی <a href="https://www.alterego.io/" target="_blank">AlterEgo</a>، که به عنوان یک رابط &#8220;نزدیک به تله‌پاتیک&#8221; توصیف می‌شود، یکی از جالب‌ترین پیشرفت‌های اخیر در حوزه رابط‌های مغز-کامپیوتر (BCI) و <a href="https://decrypt.co/338527/near-telepathic-wearable-communicate-silently-devices" target="_blank">فناوری‌های پوشیدنی</a> است. این دستگاه توسط استارت‌آپ بوستونی AlterEgo معرفی شده و بر پایه تحقیقاتی از سال ۲۰۱۸ در آزمایشگاه رسانه <a href="https://www.media.mit.edu/projects/alterego/overview/" target="_blank">MIT</a> بنا شده. </p>
+
+<h4>۱. خلاصه و زمینه تاریخی</h4>
+
+<p>AlterEgo یک دستگاه پوشیدنی غیرتهاجمیه که به کاربران اجازه می‌ده بدون صدا (فقط با فکر کردن و تلفظ درونی کلمات) با کامپیوترها، دستیارهای هوش مصنوعی (AI) یا حتی افراد دیگه ارتباط برقرار کنن. این فناوری از <a href="https://fastcompany.co.za/tech/2025-09-11-alterego-launches-worlds-first-near-telepathic-wearable-this-is-how-it-works/" target="_blank">&#8220;گفتار زیرصوتی&#8221; (subvocal speech)</a> استفاده می‌کنه، یعنی سیگنال‌های عصبی-عضلانی ضعیفی که موقع تلفظ درونی کلمات (بدون حرکت دهان) در فک و گلو تولید می‌شن.</p>
+
+<p><strong>ریشه‌ها</strong>: پروژه در سال ۲۰۱۸ در MIT Media Lab توسط <a href="https://www.linkedin.com/in/arnav-kapur-a1224b7a/" target="_blank">آرناو کاپور (Arnav Kapur)</a>، دانشجوی دکترای اون زمان، تحت نظارت پروفسور پتی میس (Pattie Maes) شروع شد. کاپور پروتوتایپی ساخت که با دقت بالا گفتار زیرصوتی رو ضبط و به دستورات تبدیل می‌کرد، مثلاً کنترل سیستم‌های ساده مثل شطرنج یا محاسبات ریاضی. این پروتوتایپ در TED دمو شد و توجه زیادی جلب کرد، چون کاربر بدون هیچ حرکت خارجی با کامپیوتر &#8220;حرف&#8221; می‌زد. در اوایل ۲۰۲۵، پروژه به عنوان یک شرکت سودآور اسپین‌آف شد و حالا AlterEgo به عنوان محصول تجاری رونمایی شده. رونمایی رسمی اوایل سپتامبر ۲۰۲۵ (حدود ۱۱ سپتامبر) اتفاق افتاد و شرکت در اجلاس Axios AI+ در واشنگتن دی‌سی (۱۷ سپتامبر) اون رو ارائه داد.</p>
+
+<p>این فناوری از رشته‌های تحقیقاتی قدیمی‌تری مثل الکترومیوگرافی (EMG) الهام گرفته، که از دهه‌ها پیش در پروتزها برای کنترل اندام‌های مصنوعی استفاده می‌شده، و حتی آزمایش‌های نظامی آمریکا در دهه ۲۰۰۰ روی گفتار زیرصوتی (که البته حجیم و نادقیق بودن).</p>
+
+<h4>۲. چگونگی کارکرد فناوری</h4>
+
+<p>دستگاه مثل یک هدست سبک طراحی شده: دور گوش می‌پیچه و沿 خط فک قرار می‌گیره، بدون اینکه مزاحم باشه یا جلب توجه کنه. فرآیند کار به این صورته:</p>
+
+<ul>
+<li><strong>تشخیص سیگنال‌ها</strong>: با استفاده از سنسورهای EMG، سیگنال‌های عصبی-عضلانی ضعیف در عضلات صورت و گلو (مثل موقع جویدن یا بلعیدن، اما برای تلفظ درونی) رو ضبط می‌کنه. این سیگنال‌ها &#8220;حرکتی ارادی&#8221; هستن، نه مستقیم از مغز.</li>
+
+<li><strong>پردازش با هوش مصنوعی</strong>: سیگنال‌ها توسط مدل‌های یادگیری ماشین (machine learning) به متن یا دستورات تبدیل می‌شن. دقتش در پروتوتایپ‌های اولیه حدود ۹۲% بود و حالا با بهبود الگوریتم‌ها، real-time کار می‌کنه.</li>
+
+<li><strong>بازخورد</strong>: پاسخ‌ها از طریق &#8220;صوت هدایتی استخوانی&#8221; (bone-conduction audio) به کاربر می‌رسه – صدا از طریق لرزش جمجمه منتقل می‌شه، بدون اینکه دیگران بشنون یا محیط مختل بشه. این فناوری در هدست‌های مصرفی مثل AfterShokz رایجه.</li>
+</ul>
+
+<p>نقل قول کلیدی از آرناو کاپور: &#8220;AlterEgo isn’t about reading your mind. It’s about creating a private channel between you and the digital world.&#8221; این یعنی تمرکز روی حریم خصوصی: فقط سیگنال‌های ارادی ثبت می‌شن، نه افکار تصادفی.</p>
+
+<h4>۳. مقایسه با رقبا و تمایزها</h4>
+
+<p>بازار رابط‌های پوشیدنی شلوغه، اما AlterEgo با رویکرد غیرتهاجمی و discreet (نامرئی) خودش رو متمایز می‌کنه. جدول زیر مقایسه‌ای خلاصه بر اساس منابع ارائه می‌ده:</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>فناوری/شرکت</th>
+<th>نوع رابط</th>
+<th>مزایا/معایب</th>
+<th>تمایز AlterEgo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Neuralink (Elon Musk)</strong></td>
+<td>ایمپلنت مغزی تهاجمی</td>
+<td>دقت بالا برای کاربردهای پزشکی؛ نیاز به جراحی و مسائل اخلاقی</td>
+<td>غیرتهاجمی، بدون جراحی؛ تمرکز روی حریم خصوصی</td>
+</tr>
+<tr>
+<td><strong>Meta (EMG Wristband)</strong></td>
+<td>نوار مچی EMG برای AR</td>
+<td>کنترل ژست‌ها؛ محدود به ساعد</td>
+<td>تمرکز روی فک/گلو برای گفتار؛ سبک‌تر و خصوصی‌تر</td>
+</tr>
+<tr>
+<td><strong>Apple/Google Wearables</strong></td>
+<td>صدا/ژست/صفحه لمسی</td>
+<td>رایج و ارزان؛ نیاز به صدا یا حرکت</td>
+<td>کاملاً بی‌صدا و hands-free؛ بدون صفحه</td>
+</tr>
+<tr>
+<td><strong>Muse (EEG Headband)</strong></td>
+<td>حسگر مغزی برای مدیتیشن</td>
+<td>اندازه‌گیری امواج مغز؛ ترجمه به زبان نمی‌کنه</td>
+<td>ترجمه مستقیم به متن/دستور؛ closed-loop</td>
+</tr>
+<tr>
+<td><strong>AR Glasses (Meta/Apple)</strong></td>
+<td>عینک AR با صفحه</td>
+<td>immersive؛ intrusive و جلب توجه</td>
+<td>نامرئی، بدون distraction محیطی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>منبع: AlterEgo شرط‌بندی می‌کنه که کاربران عادی ایمپلنت‌های تهاجمی رو نپذیرن و به جای اون‌ها، یک دستگاه سبک و قابل حمل رو ترجیح بدن.</p>
+
+<h4>۴. کاربردهای بالقوه</h4>
+
+<ul>
+<li><strong>دسترسی‌پذیری</strong>: اصلی‌ترین هدف، کمک به افراد مبتلا به اختلالات گفتاری مثل ALS (اسکلروز جانبی آمیوتروفیک) یا MS (مولتیپل اسکلروزیس). می‌تونه &#8220;صدایی&#8221; جدید براشون بسازه بدون نیاز به حرکت.</li>
+
+<li><strong>بهره‌وری و زندگی روزمره</strong>: ارتباط خصوصی با AI در محیط‌های شلوغ (مثل دستور دادن به دستیار بدون شنیده شدن)، افزایش سرعت تعامل با دستگاه‌ها (بدون کیبورد یا صدا)، و حتی آموزش/کار (مثل محاسبات ذهنی سریع).</li>
+
+<li><strong>انسان-ماشین یکپارچه</strong>: به قول MIT، AI رو مثل &#8220;خود دوم&#8221; (second self) می‌کنه و cognition رو تقویت می‌کنه – مثلاً وب‌گردی یا چت بدون قطع ارتباط با محیط.</li>
+</ul>
+
+<h4>۵. جزئیات شرکت و وضعیت فعلی</h4>
+
+<ul>
+<li><strong>بنیان‌گذاران</strong>: آرناو کاپور (CEO، خالق پروژه MIT) و مکس نیولون (COO، با تجربه در BrainCo).</li>
+
+<li><strong>وب‌سایت و به‌روزرسانی</strong>: <a href="https://www.alterego.io/" target="_blank">https://www.alterego.io/</a> برای جزئیات بیشتر در مورد فرم فاکتور و عملکرد فعلی. شرکت هنوز جزئیات بودجه، زمان عرضه یا استراتژی تجاری رو فاش نکرده.</li>
+
+<li><strong>رونمایی</strong>: <a href="https://www.linkedin.com/posts/alteregoio_introducing-alterego-the-worlds-first-near-telepathic-activity-7370880681545084928-8LJY?utm_source=share&amp;utm_medium=member_desktop&amp;rcm=ACoAAA4jsVsBizN03xyBfLobt31xbInNH5eRyzA" target="_blank">اوایل سپتامبر ۲۰۲۵</a></li>
+</ul>
+
+<h4>۶. چشم‌انداز آینده و چالش‌ها</h4>
+
+<p>اگر موفق بشه، AlterEgo می‌تونه &#8220;انقلاب گفتار بی‌صدا&#8221; رو رقم بزنه و فاصله بین فکر و عمل رو کم کنه – تصور کنین بدون touchscreen یا صدا، با AI حرف بزنین. اما چالش‌ها شامل رقابت با غول‌هایی مثل Neuralink/Meta، بهبود دقت در سناریوهای واقعی (مثل نویز محیطی)، و پذیرش مصرف‌کننده (آیا مردم راحت هستن سیگنال‌های عضلانی‌شون رو به دستگاه بدن؟) می‌شه. منابع اشاره‌ای به برنامه‌های خاص آینده ندارن، اما تمرکز روی تجاری‌سازی نشون می‌ده هدف، ورود به بازار مصرفی و دسترسی‌پذیریه.</p>4:["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$16"}}]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","alterego",{"children":["$","bdi",null,{"children":["#","AlterEgo"]}]}],["$","span","apple",{"children":["$","bdi",null,{"children":["#","Apple"]}]}],["$","span","ar-glasses",{"children":["$","bdi",null,{"children":["#","AR Glasses"]}]}],["$","span","arnav-kapur",{"children":["$","bdi",null,{"children":["#","Arnav Kapur"]}]}],["$","span","bci",{"children":["$","bdi",null,{"children":["#","BCI"]}]}],["$","span","brainco",{"children":["$","bdi",null,{"children":["#","BrainCo"]}]}],["$","span","eeg-headband",{"children":["$","bdi",null,{"children":["#","EEG Headband"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10835",{"href":"/en/news/هشدار-yoshua-bengio-پدر-یادگیری-عمیق-در-مورد-تهدی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-18T09:35:04.000Z","children":"November 18, 2025"}],["$","h3",null,{"children":"هشدار Yoshua Bengio (پدر یادگیری عمیق) در مورد تهدیدهای AI برای بشریت"}],["$","p",null,{"children":"این اظهارات بحث‌های ایمنی AI را داغ‌تر می‌کند و ممکن است به مقررات سخت‌گیرانه‌تر در ۲۰۲۶ منجر شود، در حالی که پیشرفت‌های مثبت مانند درمان سرطان را برجسته می‌کند."}]]}],["$","$L3","legacy-9428",{"href":"/en/news/microsoft-از-متخصصان-harvard-برای-تقویت-قابلیتهای-ه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-11T10:35:23.000Z","children":"October 11, 2025"}],["$","h3",null,{"children":"Microsoft از متخصصان Harvard برای تقویت قابلیت‌های هوش مصنوعی پزشکی بهره می‌برد"}],["$","p",null,{"children":"ماکروسافت، یک توافق لایسنسینگ است که به مایکروسافت اجازه می‌دهد از محتوای آموزشی و اطلاع‌رسانی سلامت هاروارد، شامل اطلاعات در مورد بیماری‌های خاص، درمان‌ها، پیشگیری و سبک زندگی سالم، استفاده کند. هاروارد محتوای خود را به عنوان منبع معتبر پزشکی ارائه می‌دهد، در حالی که مایکروسافت آن را در پلتفرم‌های AI خود ادغام می‌کند."}]]}],["$","$L3","legacy-9076",{"href":"/en/news/apple-برای-توسعه-عینکهای-هوش-مصنوعی،-تولی","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-04T09:19:39.000Z","children":"October 4, 2025"}],["$","h3",null,{"children":"Apple برای توسعه عینک‌های هوش مصنوعی، تولید Vision Pro را متوقف کرده است."}],["$","p",null,{"children":"اپل، که Vision Pro رو در فوریه ۲۰۲۴ با قیمت ۳۴۹۹ دلار عرضه کرد، حالا پروژه N100 (نسخه ارزان‌تر و سبک‌تر هدست برای عرضه در ۲۰۲۷) رو متوقف کرده تا روی عینک‌های هوشمند AI تمرکز کنه. این عینک‌ها دو مدل دارن: N50 (بدون نمایشگر، جفت‌شونده با آیفون، رونمایی احتمالی سال آینده و عرضه ۲۰۲۷) و مدل پیشرفته با نمایشگر (عرضه ۲۰۲۸، ر"}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/claude-اکنون-میتواند-در-چت-برای-شما-فایل-ای","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Claude اکنون می‌تواند در چت برای شما فایل ایجاد و ویرایش کند."}]]}],["$","$L3",null,{"href":"/en/news/تشدید-مناقشه-بین-ایالات-متحده-و-ایالت-ک","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"تشدید مناقشه بین ایالات متحده و ایالت کالیفرنیا بر سر قوانین AI"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+d:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"دستگاه پوشیدنی Near Telepathic به شما امکان می‌دهد بی‌صدا با دستگاه‌ها ارتباط برقرار کنید | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"رونمایی از دستگاه پوشیدنی AlterEgo، که به عنوان یک رابط &#8220;نزدیک به تله‌پاتیک&#8221; توصیف می‌شود، یکی از جالب‌ترین پیشرفت‌های اخیر در حوزه رابط‌های مغز-کامپیوتر (BCI) و فناوری‌های پوشیدنی است. این دستگاه توسط استارت‌آپ بوستونی AlterEgo معرفی شده و بر پایه تحقیقاتی از سال ۲۰۱۸ در آزمایشگاه رسانه MIT بنا شده."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%BE%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-near-telepathic-%D8%A8%D9%87-%D8%B4%D9%85%D8%A7-%D8%A7%D9%85%DA%A9%D8%A7%D9%86-%D9%85%DB%8C%D8%AF%D9%87%D8%AF/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%BE%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-near-telepathic-%D8%A8%D9%87-%D8%B4%D9%85%D8%A7-%D8%A7%D9%85%DA%A9%D8%A7%D9%86-%D9%85%DB%8C%D8%AF%D9%87%D8%AF/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%BE%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-near-telepathic-%D8%A8%D9%87-%D8%B4%D9%85%D8%A7-%D8%A7%D9%85%DA%A9%D8%A7%D9%86-%D9%85%DB%8C%D8%AF%D9%87%D8%AF/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%BE%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-near-telepathic-%D8%A8%D9%87-%D8%B4%D9%85%D8%A7-%D8%A7%D9%85%DA%A9%D8%A7%D9%86-%D9%85%DB%8C%D8%AF%D9%87%D8%AF/"}],["$","meta","16",{"property":"og:title","content":"دستگاه پوشیدنی Near Telepathic به شما امکان می‌دهد بی‌صدا با دستگاه‌ها ارتباط برقرار کنید"}],["$","meta","17",{"property":"og:description","content":"رونمایی از دستگاه پوشیدنی AlterEgo، که به عنوان یک رابط &#8220;نزدیک به تله‌پاتیک&#8221; توصیف می‌شود، یکی از جالب‌ترین پیشرفت‌های اخیر در حوزه رابط‌های مغز-کامپیوتر (BCI) و فناوری‌های پوشیدنی است. این دستگاه توسط استارت‌آپ بوستونی AlterEgo معرفی شده و بر پایه تحقیقاتی از سال ۲۰۱۸ در آزمایشگاه رسانه MIT بنا شده."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%BE%D9%88%D8%B4%DB%8C%D8%AF%D9%86%DB%8C-near-telepathic-%D8%A8%D9%87-%D8%B4%D9%85%D8%A7-%D8%A7%D9%85%DA%A9%D8%A7%D9%86-%D9%85%DB%8C%D8%AF%D9%87%D8%AF/"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}]}],"$L30"]}]
+f:["$","$1","c",{"children":[null,["$","$L31",null,{"parallelRouterKey":"children","template":["$","$L32",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L31",null,{"parallelRouterKey":"children","template":["$","$L32",null,{}]}]]}]
+15:true
+33:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}]
+1d:["$","meta","20",{"property":"og:locale","content":"en_US"}]
+1e:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1f:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+20:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+21:["$","meta","24",{"property":"og:image:alt","content":"دستگاه پوشیدنی Near Telepathic به شما امکان می‌دهد بی‌صدا با دستگاه‌ها ارتباط برقرار کنید"}]
+22:["$","meta","25",{"property":"og:type","content":"article"}]
+23:["$","meta","26",{"property":"article:published_time","content":"2025-09-18T09:26:58.000Z"}]
+24:["$","meta","27",{"property":"article:modified_time","content":"2025-09-18T09:31:48.000Z"}]
+25:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+26:["$","meta","29",{"name":"twitter:title","content":"دستگاه پوشیدنی Near Telepathic به شما امکان می‌دهد بی‌صدا با دستگاه‌ها ارتباط برقرار کنید"}]
+27:["$","meta","30",{"name":"twitter:description","content":"رونمایی از دستگاه پوشیدنی AlterEgo، که به عنوان یک رابط &#8220;نزدیک به تله‌پاتیک&#8221; توصیف می‌شود، یکی از جالب‌ترین پیشرفت‌های اخیر در حوزه رابط‌های مغز-کامپیوتر (BCI) و فناوری‌های پوشیدنی است. این دستگاه توسط استارت‌آپ بوستونی AlterEgo معرفی شده و بر پایه تحقیقاتی از سال ۲۰۱۸ در آزمایشگاه رسانه MIT بنا شده."}]
+28:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+29:["$","meta","32",{"name":"twitter:image:alt","content":"دستگاه پوشیدنی Near Telepathic به شما امکان می‌دهد بی‌صدا با دستگاه‌ها ارتباط برقرار کنید"}]
+2a:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+2b:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2c:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2d:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2e:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2f:["$","$L33","38",{}]
+30:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

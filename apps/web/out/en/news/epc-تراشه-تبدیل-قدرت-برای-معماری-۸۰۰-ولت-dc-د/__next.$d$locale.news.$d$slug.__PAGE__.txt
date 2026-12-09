@@ -1,0 +1,148 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T860,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/epc-تراشه-تبدیل-قدرت-برای-معماری-۸۰۰-ولت-dc-د#article","headline":"EPC تراشه تبدیل قدرت برای معماری ۸۰۰ ولت DC در مراکز داده AI می‌سازد","description":"شرکت EPC (Efficient Power Conversion Corp.) از کالیفرنیا، نسل جدیدی از مبدل‌های برق (power converters) بر پایه گالیم نیترید (GaN) معرفی کرده است که ورودی ۸۰۰ ولت DC را به ۱۲٫۵ ولت DC تبدیل می‌کند. این مبدل ۶ کیلوواتی، کم‌ارتفاع و با بازده بالا طراحی شده (ابعاد کوچک و ارتفاع تنها ۸ میلی‌متر) تا مناسب قرار گیری در رک‌ها ","inLanguage":"en-US","datePublished":"2025-10-17T11:23:37.000Z","dateModified":"2025-10-17T11:29:55.000Z","articleSection":"انرژی","keywords":"Data Center, Efficient Power Conversion (EPC), EPC, GaN, Gemini, Google, GPT, Green Datacenters, Huawei, LLM, Nvidia, Power, Power Converters, PSU, پرایم سیستم","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/epc-تراشه-تبدیل-قدرت-برای-معماری-۸۰۰-ولت-dc-د"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/epc-تراشه-تبدیل-قدرت-برای-معماری-۸۰۰-ولت-dc-د#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"انرژی","item":"https://amirmotefaker.ir/en/news/epc-تراشه-تبدیل-قدرت-برای-معماری-۸۰۰-ولت-dc-د"}]}]}c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"انرژی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-17T11:23:37.000Z","children":"October 17, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","انرژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"انرژی"}],["$","span","برق",{"className":"NewsExperience-module__WTt2zq__catChip","children":"برق"}],["$","span","تراشه",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تراشه"}]]]}],["$","h1",null,{"children":"EPC تراشه تبدیل قدرت برای معماری ۸۰۰ ولت DC در مراکز داده AI می‌سازد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"شرکت EPC (Efficient Power Conversion Corp.) از کالیفرنیا، نسل جدیدی از مبدل‌های برق (power converters) بر پایه گالیم نیترید (GaN) معرفی کرده است که ورودی ۸۰۰ ولت DC را به ۱۲٫۵ ولت DC تبدیل می‌کند. این مبدل ۶ کیلوواتی، کم‌ارتفاع و با بازده بالا طراحی شده (ابعاد کوچک و ارتفاع تنها ۸ میلی‌متر) تا مناسب قرار گیری در رک‌ها "}],null,null,null]}],"$L4","$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+17:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1b:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+31:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+32:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+16:T2899,<p>شرکت <a href="https://www.semiconductor-today.com/news_items/2025/oct/epc-171025.shtml" target="_blank"><strong>EPC (Efficient Power Conversion Corp.)</strong></a> از کالیفرنیا، نسل جدیدی از مبدل‌های برق (power converters) بر پایه گالیم نیترید (GaN) معرفی کرده است که ورودی <strong>۸۰۰ ولت DC</strong> را به <strong>۱۲٫۵ ولت DC</strong> تبدیل می‌کند. این مبدل ۶ کیلوواتی، کم‌ارتفاع و با بازده بالا طراحی شده (ابعاد کوچک و ارتفاع تنها ۸ میلی‌متر) تا مناسب قرار گیری در رک‌ها باشد.<br>هدف از این طراحی، کاهش اتلاف انرژی در مسیر برق‌رسانی داخل رک‌ها است.</p>
+
+<p><strong>تحلیل:</strong></p>
+
+<ul>
+<li>این خبر نشان می‌دهد که چالش‌های انرژی و توزیع داخلی برق در مراکز داده AI به یکی از فاکتورهای کلیدی تبدیل شده است.</li>
+
+<li>آماده‌سازی مبدل‌های DC به‌طور مستقیم به رک، اتلاف برق را کاهش می‌دهد، خصوصاً در معماری‌هایی که برق ورودی DC استفاده می‌کنند.</li>
+
+<li>استفاده از GaN (گالیم نیترید) مزیت انرژی بالا و سایز کوچک دارد، که اجازه می‌دهد مبدل‌ها نزدیک بار باشند و مسیر کوتاه‌تری برای انتقال برق طی شود—کاهش افت ولتاژ و افزایش بهره‌وری.</li>
+
+<li>اما چالش‌هایی مانند پایداری عملکرد، هزینه تولید و اثبات دوام در محیط مراکز داده بزرگ وجود دارد.</li>
+</ul>
+
+<p>شرکت <strong>Efficient Power Conversion (EPC)</strong> از نسل جدیدی از <strong>تراشه‌ها و ماژول‌های مبدل توان (Power Converters)</strong> رونمایی کرده که توانایی تبدیل مستقیم <strong>۸۰۰ ولت DC به ۱۲.۵ ولت DC</strong> را با <strong>بازده بسیار بالا و ابعاد فشرده (تنها ۸ میلی‌متر ارتفاع)</strong> دارند.<br>این مبدل‌ها بر پایه فناوری <strong>گالیم نیترید (GaN)</strong> ساخته شده‌اند و با توان خروجی <strong>۶ کیلووات</strong>، مستقیماً برای استفاده در <strong>رک‌های مراکز داده AI</strong> طراحی شده‌اند.</p>
+<hr>
+<h3>زمینه فنی و اهمیت موضوع</h3>
+
+<p>در نسل جدید مراکز داده، به‌ویژه آن‌هایی که برای اجرای مدل‌های سنگین AI مانند GPT و Gemini طراحی شده‌اند، مصرف برق به سطحی <strong>بی‌سابقه (ده‌ها مگاوات)</strong> رسیده است.<br>در چنین شرایطی، <strong>اتلاف انرژی در تبدیل و توزیع برق داخل رک‌ها</strong> به یکی از گلوگاه‌های حیاتی تبدیل شده است.</p>
+
+<p>معماری سنتی مراکز داده معمولاً برق را از:</p>
+
+<blockquote>
+<p>AC (برق شهری) → DC (تبدیل مرکزی) → DC محلی (در رک‌ها)<br>تبدیل می‌کند، که باعث اتلاف ۱۰ تا ۱۵٪ انرژی در مسیر می‌شود.</p>
+</blockquote>
+
+<p>اما EPC با این فناوری جدید می‌خواهد مسیر را به:</p>
+
+<blockquote>
+<p><strong>۸۰۰V DC مستقیم → ۱۲.۵V DC در رک</strong><br>تغییر دهد، یعنی حذف چند مرحله تبدیل و کاهش تلفات حرارتی.</p>
+</blockquote>
+<hr>
+<h3>مزایای فناوری EPC</h3>
+
+<ol>
+<li><strong>بهره‌وری بالا در انتقال توان:</strong><br>GaN در مقایسه با سیلیکون (Si) مقاومت پایین‌تر و سرعت سوییچینگ بالاتری دارد، که منجر به بازدهی بالاتر و گرمای کمتر می‌شود.</li>
+
+<li><strong>تراکم توان بیشتر (Power Density):</strong><br>ابعاد ۸ میلی‌متری به اپراتورهای مراکز داده اجازه می‌دهد تا مبدل‌ها را در هر رک تعبیه کنند، یک گام بزرگ به سمت طراحی ماژولار.</li>
+
+<li><strong>سازگاری با معماری‌های ۸۰۰V:</strong><br>بسیاری از مراکز داده نسل بعد (از جمله Google TPUv5 Pod و NVIDIA DGX GH200) به سمت معماری ۸۰۰ ولت DC رفته‌اند تا کابل‌کشی، وزن و هزینه را کاهش دهند.</li>
+</ol>
+<hr>
+<h3>تأثیر صنعتی و بازار</h3>
+
+<p>این نوآوری می‌تواند مسیر <strong>بهینه‌سازی مصرف انرژی در مراکز داده AI</strong> را دگرگون کند.<br>با رشد انفجاری مدل‌های بزرگ زبانی (LLMs) و تقاضای GPU، هزینه انرژی به بزرگ‌ترین بخش هزینه عملیاتی شرکت‌ها تبدیل شده است.<br>به همین دلیل، مبدل‌های جدید EPC می‌توانند:</p>
+
+<ul>
+<li>هزینه برق را ۵ تا ۸٪ کاهش دهند،</li>
+
+<li>نیاز به خنک‌سازی را کاهش دهند،</li>
+
+<li>و به اپراتورها کمک کنند تا به <strong>استانداردهای پایداری زیست‌محیطی (ESG)</strong> نزدیک‌تر شوند.</li>
+</ul>
+<hr>
+<h3>چشم‌انداز آینده</h3>
+
+<p>با توجه به روندهایی که NVIDIA، Google و Meta دنبال می‌کنند (حرکت به سمت برق DC و GaN)، احتمال دارد در آینده:</p>
+
+<ul>
+<li><strong>GaN</strong> جایگزین سیلیکون در سطح رک‌های AI شود.</li>
+
+<li>تولیدکنندگان بزرگ PSU (مانند Delta، Lite-On و Huawei) نیز به بازار مبدل‌های رک‌مستقل DC وارد شوند.</li>
+
+<li><strong>مراکز داده سبز (Green Datacenters)</strong> از این نوع فناوری برای کاهش تلفات و افزایش بهره‌وری استفاده کنند.</li>
+</ul>
+<hr>
+<h3>چالش‌ها و ریسک‌ها</h3>
+
+<ul>
+<li><strong>قیمت بالا و پیچیدگی تولید GaN:</strong> نسبت به سیلیکون هنوز هزینه‌بر است.</li>
+
+<li><strong>پایداری حرارتی در مقیاس بالا:</strong> باید اثبات شود که در بارهای طولانی AI پایدار می‌ماند.</li>
+
+<li><strong>استانداردسازی و پذیرش صنعتی:</strong> نیازمند همکاری با سازندگان رک و PSU برای یکپارچه‌سازی کامل است.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی تحلیلی</h3>
+
+<p>حرکت EPC نشان می‌دهد که <strong>بهینه‌سازی توان در مراکز داده AI</strong> از سطح سرورها فراتر رفته و به <strong>معماری برق و مواد نیمه‌هادی</strong> رسیده است.<br>در دنیایی که GPUها میلیاردها ترانزیستور دارند، <strong>هر وات انرژی اهمیت دارد</strong>.<br>بنابراین، مبدل‌های ۸۰۰V GaN EPC نه فقط یک پیشرفت مهندسی، بلکه گامی استراتژیک در مسیر <strong>پایداری، بهره‌وری و کاهش هزینه در عصر AI Infrastructure</strong> محسوب می‌شوند.</p>
+<hr>
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>4:["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$16"}}]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","data-center",{"children":["$","bdi",null,{"children":["#","Data Center"]}]}],["$","span","efficient-power-conversion-epc",{"children":["$","bdi",null,{"children":["#","Efficient Power Conversion (EPC)"]}]}],["$","span","epc",{"children":["$","bdi",null,{"children":["#","EPC"]}]}],["$","span","gan",{"children":["$","bdi",null,{"children":["#","GaN"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","gpt",{"children":["$","bdi",null,{"children":["#","GPT"]}]}],["$","span","green-datacenters",{"children":["$","bdi",null,{"children":["#","Green Datacenters"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10709",{"href":"/en/news/گویانا-میزبان-مرکز-داده-ai-تا-ظرفیت-۱۰۰-م","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-15T08:59:00.000Z","children":"November 15, 2025"}],["$","h3",null,{"children":"گویانا میزبان مرکز داده AI تا ظرفیت ۱۰۰ مگاوات شد"}],["$","p",null,{"children":"این پروژه شامل استفاده از ابررایانه‌های CS-3 Cerebras، آموزش و ارتقای نیروی انسانی محلی، و توسعه زیست‌بوم فناوری در آن کشور است."}]]}],["$","$L3","legacy-10115",{"href":"/en/news/رشد-تقاضا-برای-مراکز-داده-و-ai-در-حوزه-انر","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-25T10:58:10.000Z","children":"October 25, 2025"}],["$","h3",null,{"children":"رشد تقاضا برای مراکز داده و AI در حوزه انرژی در کنفرانسی در پنسیلوانیا"}],["$","p",null,{"children":"در کنفرانس انرژی ایالت پنسیلوانیا، از جمله موضوعات اصلی مورد بحث، نیاز رو به افزایش انرژی و زیرساخت برای مراکز داده و هوش مصنوعی بود. افزون بر این، نگرانی بیان شد که شبکه انتقال برق منطقه (PJM) ممکن است تا سال ۲۰۳۰ با تنش تامین انرژی مواجه شود."}]]}],["$","$L3","legacy-10213",{"href":"/en/news/google-llc-برنامه-از-سرگیری-یک-نیروگاه-هستهای","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-28T09:07:41.000Z","children":"October 28, 2025"}],["$","h3",null,{"children":"Google LLC برنامه از سرگیری یک نیروگاه هسته‌ای برای تأمین برق مراکز داده AI"}],["$","p",null,{"children":"گوگل با شرکت تولید برق NextEra Energy قرارداد امضا کرده است تا نیروگاه هسته‌ای «Duane Arnold Energy Center» در ایالت آیووا (که در ۲۰۲۰ تعطیل شده بود) را بازراه‌اندازی کرده و از سال ۲۰۲۹ بخشی از برق مراکز داده و زیرساخت AI خود را تأمین کند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/picus-security-قابلیت-جدید-ai-برای-شبیهسازی-حملات-س","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Picus Security قابلیت جدید AI برای شبیه‌سازی حملات سایبری عرضه کرد"}]]}],["$","$L3",null,{"href":"/en/news/چین-واردات-gpuهای-انویدیا-را-سختتر-می","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"چین واردات GPUهای انویدیا را سخت‌تر می‌کند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+d:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"EPC تراشه تبدیل قدرت برای معماری ۸۰۰ ولت DC در مراکز داده AI می‌سازد | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"شرکت EPC (Efficient Power Conversion Corp.) از کالیفرنیا، نسل جدیدی از مبدل‌های برق (power converters) بر پایه گالیم نیترید (GaN) معرفی کرده است که ورودی ۸۰۰ ولت DC را به ۱۲٫۵ ولت DC تبدیل می‌کند. این مبدل ۶ کیلوواتی، کم‌ارتفاع و با بازده بالا طراحی شده (ابعاد کوچک و ارتفاع تنها ۸ میلی‌متر) تا مناسب قرار گیری در رک‌ها "}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/epc-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D9%82%D8%AF%D8%B1%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B9%D9%85%D8%A7%D8%B1%DB%8C-%DB%B8%DB%B0%DB%B0-%D9%88%D9%84%D8%AA-dc-%D8%AF/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/epc-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D9%82%D8%AF%D8%B1%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B9%D9%85%D8%A7%D8%B1%DB%8C-%DB%B8%DB%B0%DB%B0-%D9%88%D9%84%D8%AA-dc-%D8%AF/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/epc-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D9%82%D8%AF%D8%B1%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B9%D9%85%D8%A7%D8%B1%DB%8C-%DB%B8%DB%B0%DB%B0-%D9%88%D9%84%D8%AA-dc-%D8%AF/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/epc-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D9%82%D8%AF%D8%B1%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B9%D9%85%D8%A7%D8%B1%DB%8C-%DB%B8%DB%B0%DB%B0-%D9%88%D9%84%D8%AA-dc-%D8%AF/"}],["$","meta","16",{"property":"og:title","content":"EPC تراشه تبدیل قدرت برای معماری ۸۰۰ ولت DC در مراکز داده AI می‌سازد"}],["$","meta","17",{"property":"og:description","content":"شرکت EPC (Efficient Power Conversion Corp.) از کالیفرنیا، نسل جدیدی از مبدل‌های برق (power converters) بر پایه گالیم نیترید (GaN) معرفی کرده است که ورودی ۸۰۰ ولت DC را به ۱۲٫۵ ولت DC تبدیل می‌کند. این مبدل ۶ کیلوواتی، کم‌ارتفاع و با بازده بالا طراحی شده (ابعاد کوچک و ارتفاع تنها ۸ میلی‌متر) تا مناسب قرار گیری در رک‌ها "}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/epc-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D9%82%D8%AF%D8%B1%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B9%D9%85%D8%A7%D8%B1%DB%8C-%DB%B8%DB%B0%DB%B0-%D9%88%D9%84%D8%AA-dc-%D8%AF/"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}]}],"$L30"]}]
+f:["$","$1","c",{"children":[null,["$","$L31",null,{"parallelRouterKey":"children","template":["$","$L32",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L31",null,{"parallelRouterKey":"children","template":["$","$L32",null,{}]}]]}]
+15:true
+33:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+19:null
+1c:["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}]
+1d:["$","meta","20",{"property":"og:locale","content":"en_US"}]
+1e:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1f:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+20:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+21:["$","meta","24",{"property":"og:image:alt","content":"EPC تراشه تبدیل قدرت برای معماری ۸۰۰ ولت DC در مراکز داده AI می‌سازد"}]
+22:["$","meta","25",{"property":"og:type","content":"article"}]
+23:["$","meta","26",{"property":"article:published_time","content":"2025-10-17T11:23:37.000Z"}]
+24:["$","meta","27",{"property":"article:modified_time","content":"2025-10-17T11:29:55.000Z"}]
+25:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+26:["$","meta","29",{"name":"twitter:title","content":"EPC تراشه تبدیل قدرت برای معماری ۸۰۰ ولت DC در مراکز داده AI می‌سازد"}]
+27:["$","meta","30",{"name":"twitter:description","content":"شرکت EPC (Efficient Power Conversion Corp.) از کالیفرنیا، نسل جدیدی از مبدل‌های برق (power converters) بر پایه گالیم نیترید (GaN) معرفی کرده است که ورودی ۸۰۰ ولت DC را به ۱۲٫۵ ولت DC تبدیل می‌کند. این مبدل ۶ کیلوواتی، کم‌ارتفاع و با بازده بالا طراحی شده (ابعاد کوچک و ارتفاع تنها ۸ میلی‌متر) تا مناسب قرار گیری در رک‌ها "}]
+28:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+29:["$","meta","32",{"name":"twitter:image:alt","content":"EPC تراشه تبدیل قدرت برای معماری ۸۰۰ ولت DC در مراکز داده AI می‌سازد"}]
+2a:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+2b:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2c:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2d:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2e:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2f:["$","$L33","38",{}]
+30:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

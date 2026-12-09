@@ -1,0 +1,297 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T70e,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/bill-gates-درباره-حباب-احتمالی-سرمایهگذاری-د#article","headline":"Bill Gates درباره حباب احتمالی سرمایه‌گذاری در AI هشدار داد","description":"بیل گیتس در مصاحبه‌ای با CNBC گفته است که موج سرمایه‌گذاری در هوش مصنوعی ممکن است به یک «حباب» تبدیل شود؛ مخصوصاً در حوزه‌هایی که بازده فوری ندارند.","inLanguage":"en-US","datePublished":"2025-11-23T08:58:44.000Z","dateModified":"2025-11-23T09:00:09.000Z","articleSection":"سرمایه‌گذاری","keywords":"AI, Bill Gates, Google, Nvidia, OpenAI, xAI, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/bill-gates-درباره-حباب-احتمالی-سرمایهگذاری-د"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/bill-gates-درباره-حباب-احتمالی-سرمایهگذاری-د#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"سرمایه‌گذاری","item":"https://amirmotefaker.ir/en/news/bill-gates-درباره-حباب-احتمالی-سرمایهگذاری-د"}]}]}4:T33dd,<p>بیل گیتس در مصاحبه‌ای با CNBC گفته است که موج سرمایه‌گذاری در هوش مصنوعی ممکن است به یک <a href="https://www.indianewsnetwork.com/en/bill-gates-highlights-concerns-over-ai-bubble-tech-industry-20251123" target="_blank">«حباب»</a> تبدیل شود؛ مخصوصاً در حوزه‌هایی که بازده فوری ندارند.</p>
+
+<p>او به شرکت‌هایی مانند Nvidia و بسیاری دیگر اشاره کرده که ممکن است در این نبرد برای AI عقب بمانند یا ضرر کنند.</p>
+
+<p><strong>اهمیت</strong>: وقتی یکی از بزرگان فناوری چنین هشداری می‌دهد، یعنی بازار دارد خیلی سریع رشد می‌کند و امکان «سرریز» (overinvestment) وجود دارد.</p>
+
+<p><strong>برای ایران / شما</strong>: در برنامه‌های شما برای توسعه مدل یا سرویس هوش مصنوعی، «پایداری مالی» و «مدل کسب‌وکار شفاف» باید در اولویت باشند.</p>
+
+<p>بیل گیتس کسی نیست که درباره ترندهای فناوری شتاب‌زده نظر بدهد؛ او معمولاً <strong>وقتی خطر را جدی ببیند</strong> حرف می‌زند. هشدار او درباره احتمال شکل‌گیری <em>AI Bubble</em> یعنی:</p>
+
+<blockquote>
+<p>«سرمایه‌گذاری‌ها در بسیاری از بخش‌های هوش مصنوعی، بسیار سریع‌تر از واقعیت رشد درآمد یا کاربرد رشد می‌کنند.»</p>
+</blockquote>
+
+<p>این پیام برای صنعت یک شوک است؛ چون همه تصور می‌کردند بازار AI بدون توقف فقط صعودی است.</p>
+
+<p>بیایید این هشدار را در سه سطح بررسی کنیم:</p>
+<hr>
+<h3>1️⃣ تحلیل فنی: چرا برخی بخش‌های AI در معرض حباب هستند؟</h3>
+
+<p>حوزه‌هایی که گیتس اشاره می‌کند بیشتر این ویژگی‌ها را دارند:</p>
+
+<h2><strong>۱. مدل‌های بسیار بزرگ (Frontier Models)</strong></h2>
+
+<ul>
+<li>هزینه آموزش: میلیارد دلار</li>
+
+<li>هزینه زیرساخت: هزاران GPU</li>
+
+<li>هزینه inference: بسیار بالا</li>
+
+<li>عدم قابلیت استقرار محلی</li>
+
+<li>وابستگی به چند شرکت بزرگ (OpenAI, Google, xAI)</li>
+</ul>
+
+<p><strong>مشکل:</strong><br>کاربردهای تجاری این مدل‌ها هنوز به اندازه هزینه‌ای که برایشان شده پول‌ساز نیست.</p>
+<hr>
+<h2><strong>۲. شرکت‌هایی که فقط “روی قدرت محاسباتی” شرط‌بندی کرده‌اند</strong></h2>
+
+<p>مثل بسیاری از استارتاپ‌های GPU-as-a-Service یا شرکت‌هایی که فقط روی inference cloud سرمایه‌گذاری کرده‌اند.</p>
+
+<p>اگر:</p>
+
+<ul>
+<li>مدل‌های کوچک‌تر بهتر شوند</li>
+
+<li>لبه (on-device) قدرتمند شود</li>
+
+<li>یا تقاضا به مدل‌های open-source مهاجرت کند،</li>
+</ul>
+
+<p>این شرکت‌ها ممکن است با ظرفیت بلااستفاده مواجه شوند.</p>
+<hr>
+<h2><strong>۳. حوزه‌هایی که بازده سریع ندارند</strong></h2>
+
+<p>مثل:</p>
+
+<ul>
+<li>AGI تحقیقاتی</li>
+
+<li>مدل‌های reasoning عمیق</li>
+
+<li>مدل‌های مولد ویدیو سنگین</li>
+
+<li>مدل‌های ۴۸۰ میلیارد پارامتری که فقط در آزمایشگاه‌ها کاربرد دارند</li>
+</ul>
+
+<p>گیتس اشاره می‌کند:</p>
+
+<blockquote>
+<p>چنین حوزه‌هایی <strong>مصرف منابع بالا</strong> و <strong>بازده پایین کوتاه‌مدت</strong> دارند—فرمول کلاسیک یک حباب.</p>
+</blockquote>
+<hr>
+<h3>2️⃣ تحلیل اقتصادی: چرا گیتس از overinvestment می‌ترسد؟</h3>
+
+<p>بازار AI از سال 2022 تا 2025 رشد نمایی داشته:</p>
+
+<ul>
+<li>ارزش شرکت‌های مرتبط ۵ تا ۱۵ برابر رشد کرده</li>
+
+<li>GPUها با قیمت نجومی مبادله می‌شوند</li>
+
+<li>میلیاردها دلار روی مدل‌های بزرگ هزینه شده</li>
+
+<li>شرکت‌ها بدون مدل کسب‌وکار روشن هزینه زیرساخت می‌کنند</li>
+</ul>
+
+<p>گیتس می‌گوید:</p>
+
+<blockquote>
+<p>«اگر ROI (بازگشت سرمایه) با هزینه‌ها هماهنگ نشود، حباب شکل می‌گیرد.»</p>
+</blockquote>
+
+<h3>مثال مهم:</h3>
+
+<p>اگر Nvidia رشدی فراتر از تقاضای واقعی داشته باشد، بازار یک‌باره دچار اصلاح می‌شود.<br>این یعنی:</p>
+
+<ul>
+<li>شرکت‌ها GPU مازاد می‌خرند</li>
+
+<li>اما مشتری نهایی ندارند</li>
+
+<li>یا مشتریان به مدل‌های open-source مهاجرت می‌کنند</li>
+</ul>
+
+<p>در چنین حالتی سرمایه‌گذاران آسیب جدی می‌بینند.</p>
+<hr>
+<h3>3️⃣ تحلیل رقابتی: چرا حتی شرکت‌های بزرگ ممکن است عقب بمانند؟</h3>
+
+<p>بیل گیتس اشاره کرده که <strong>حتی Nvidia هم ممکن است در آینده عقب بماند</strong><br>این جمله تکان‌دهنده است.</p>
+
+<h2>دلایل احتمالی:</h2>
+
+<h3><strong>۱. پیشرفت مدل‌های کارآمدتر</strong></h3>
+
+<p>اگر مدل‌هایی مثل:</p>
+
+<ul>
+<li>Phi-4</li>
+
+<li>Mistral Small</li>
+
+<li>Qwen</li>
+
+<li>Llama 4-light</li>
+
+<li>Google Nano</li>
+
+<li>Meta On-device models</li>
+</ul>
+
+<p>همچنان بهتر و کوچکتر شوند<br>→ نیاز به GPUهای عظیم کم می‌شود.</p>
+<hr>
+<h3><strong>۲. پردازش روی دستگاه (On-Device AI)</strong></h3>
+
+<p>اگر موبایل‌ها، لپ‌تاپ‌ها و چیپ‌های موبایلی (Apple Neural Engine, Qualcomm AI Engine) قوی شوند:</p>
+
+<ul>
+<li>بار ابری کم می‌شود</li>
+
+<li>فروش GPU دیتاسنتر افت می‌کند</li>
+</ul>
+<hr>
+<h3><strong>۳. مدل‌های ارزان و متن‌باز</strong></h3>
+
+<p>شرکت‌ها متوجه می‌شوند:</p>
+
+<ul>
+<li>Open-source + fine-tune<br>ارزان‌تر از APIهای گران ابری است.</li>
+</ul>
+
+<p>این یعنی تغییر جریان سرمایه‌گذاری و کاهش وابستگی به شرکت‌های بزرگ.</p>
+<hr>
+<h3>4️⃣ نتیجه استراتژیک: بازار AI وارد «فاز بلوغ و واقع‌گرایی» می‌شود</h3>
+
+<p>وقتی چهره‌ای مثل Bill Gates از حباب می‌گوید، یعنی:</p>
+
+<blockquote>
+<p>بازار از فاز هایپ (Hype) وارد فاز تعادل (Normalization) شده.</p>
+</blockquote>
+
+<p>این تغییر به معنای:</p>
+
+<ul>
+<li>شرکت‌ها باید مدل کسب‌وکار پایدار داشته باشند</li>
+
+<li>سرمایه‌گذاران رفتار محافظه‌کارانه‌تری نشان خواهند داد</li>
+
+<li>تمرکز از “بزرگ‌ترین مدل ممکن” → “مدل کاربردی و سودده” تغییر می‌کند</li>
+
+<li>انفجار استارتاپ‌های صرفاً نمایشی تمام می‌شود</li>
+</ul>
+<hr>
+<h3>5️⃣ اهمیت خبر برای ایران و برای شما</h3>
+
+<p>این بخش دقیقاً روی تصمیم‌های شما تأثیر می‌گذارد:</p>
+<hr>
+<h2>🔵 برای توسعه مدل بومی (مثلاً نسخه محلی Qwen3-Coder)</h2>
+
+<p>این هشدار می‌گوید:</p>
+
+<ul>
+<li>مدل بزرگ نسازید، مدل <strong>کاربردی</strong> بسازید</li>
+
+<li>مدل باید <strong>درآمدزا</strong> باشد، نه فقط نمایشی</li>
+
+<li>به جای رقابت با GPT-5، روی <strong>بازار niche تخصصی ایرانی</strong> تمرکز کنید</li>
+
+<li>هزینه GPU و زیرساخت باید دقیق محاسبه شود</li>
+
+<li>بهترین مسیر فعلی:<br><strong>مدل متوسط + RAG + فاین‌تیون + کاربرد واقعی</strong></li>
+</ul>
+<hr>
+<h2>🔵 برای عرضه مدل به شرکت‌های ایرانی</h2>
+
+<p>شرکت‌ها به‌طور جدی دنبال:</p>
+
+<ul>
+<li>هزینه کم</li>
+
+<li>قابلیت استقرار داخلی</li>
+
+<li>امنیت داده</li>
+
+<li>پاسخ‌دهی قابل کنترل<br>هستند.</li>
+</ul>
+
+<p>این دقیقاً برخلاف مدل‌های غول‌پیکر ابری آمریکایی است.</p>
+
+<p>بنابراین:<br><strong>یک مدل خوب محلی‌شده می‌تواند بسیار سودآورتر از یک مدل فوق‌العاده بزرگ باشد.</strong></p>
+<hr>
+<h2>🔵 برای صادرات مدل آموزشی</h2>
+
+<p>شرکت‌های خارجی اکنون از هزینه‌های سرسام‌آور هوش مصنوعی می‌ترسند.<br>این یعنی:</p>
+
+<ul>
+<li>مدل سبک، دقیق و ارزان → بازار دارد</li>
+
+<li>مدل تخصصی حوزه آموزش → تقاضای رو به رشد دارد</li>
+</ul>
+
+<p>این دقیقاً برخلاف ترند حبابی “مدل‌های بیش‌ازحد بزرگ” است.</p>
+<hr>
+🎯 جمع‌بندی نهایی
+
+<p>هشدار بیل گیتس یعنی:</p>
+
+<blockquote>
+<p>«AI به سمت عقلانی شدن حرکت می‌کند.<br>سرمایه‌گذاری بدون مدل درآمد واقعی، خطرناک است.<br>آینده متعلق به مدل‌های کاربردی، سبک و قابل استقرار است.»</p>
+</blockquote>
+
+<p>این خبر برای شما <strong>فرصت</strong> است:<br>اگر مدل بومی بسازید، همین الان زمان استراتژیک ورود به بازار است.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p>پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"سرمایه‌گذاری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-23T08:58:44.000Z","children":"November 23, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","سرمایهگذاری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سرمایه‌گذاری"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Bill Gates درباره حباب احتمالی سرمایه‌گذاری در AI هشدار داد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"بیل گیتس در مصاحبه‌ای با CNBC گفته است که موج سرمایه‌گذاری در هوش مصنوعی ممکن است به یک «حباب» تبدیل شود؛ مخصوصاً در حوزه‌هایی که بازده فوری ندارند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","bill-gates",{"children":["$","bdi",null,{"children":["#","Bill Gates"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","xai",{"children":["$","bdi",null,{"children":["#","xAI"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-11265",{"href":"/en/news/گوگل-به-عنوان-داغترین-شرکت-ai-جدید-شنا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-29T18:39:27.000Z","children":"November 29, 2025"}],["$","h3",null,{"children":"گوگل به عنوان “داغ‌ترین شرکت AI جدید” شناخته شد"}],["$","p",null,{"children":"رقابت گوگل با Nvidia شدیدتر می‌شود و ممکن است قیمت چیپ‌های AI را ۱۵-۲۰٪ کاهش دهد."}]]}],["$","$L3","legacy-9325",{"href":"/en/news/شرکت-confluent-برای-فروش-بررسی-میشود","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-08T08:23:46.000Z","children":"October 8, 2025"}],["$","h3",null,{"children":"شرکت Confluent برای فروش بررسی می‌شود"}],["$","p",null,{"children":"شرکت تولید نرم‌افزار جریان داده (data streaming) به نام Confluent در حال بررسی فروش با کمک سرمایه‌گذاران خصوصی است، چون ارزش آن در بازار تحت فشار است و تقاضا برای زیرساخت داده‌ای در حوزه AI رشد چشمگیری دارد."}]]}],["$","$L3","legacy-12358",{"href":"/en/news/شرکتهای-هوش-مصنوعی-میلیاردها-وام-می","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-28T08:20:58.000Z","children":"December 28, 2025"}],["$","h3",null,{"children":"شرکت‌های هوش مصنوعی میلیاردها وام می‌گیرند، سرمایه‌گذاران بدهی محتاط می‌شوند"}],["$","p",null,{"children":"سرمایه‌گذاری AI را محتاط‌تر می‌کند، ممکن است ۲۵٪ funding را به پروژه‌های پایدار سوق دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/نفوذ-سایبری-به-بانک-داده-harvard-university","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"نفوذ سایبری به بانک داده Harvard University"}]]}],["$","$L3",null,{"href":"/en/news/هشدار-تحلیلگر-bank-of-america-درباره-همکاری-شرکت","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"هشدار تحلیل‌گر Bank of America درباره همکاری شرکت‌های بزرگ با OpenAI"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Bill Gates درباره حباب احتمالی سرمایه‌گذاری در AI هشدار داد | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"بیل گیتس در مصاحبه‌ای با CNBC گفته است که موج سرمایه‌گذاری در هوش مصنوعی ممکن است به یک «حباب» تبدیل شود؛ مخصوصاً در حوزه‌هایی که بازده فوری ندارند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/bill-gates-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AD%D8%A8%D8%A7%D8%A8-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84%DB%8C-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AF/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/bill-gates-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AD%D8%A8%D8%A7%D8%A8-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84%DB%8C-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AF/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/bill-gates-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AD%D8%A8%D8%A7%D8%A8-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84%DB%8C-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AF/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/bill-gates-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AD%D8%A8%D8%A7%D8%A8-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84%DB%8C-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AF/"}],["$","meta","16",{"property":"og:title","content":"Bill Gates درباره حباب احتمالی سرمایه‌گذاری در AI هشدار داد"}],["$","meta","17",{"property":"og:description","content":"بیل گیتس در مصاحبه‌ای با CNBC گفته است که موج سرمایه‌گذاری در هوش مصنوعی ممکن است به یک «حباب» تبدیل شود؛ مخصوصاً در حوزه‌هایی که بازده فوری ندارند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/bill-gates-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AD%D8%A8%D8%A7%D8%A8-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84%DB%8C-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AF/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"Bill Gates درباره حباب احتمالی سرمایه‌گذاری در AI هشدار داد"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-11-23T08:58:44.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-11-23T09:00:09.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"Bill Gates درباره حباب احتمالی سرمایه‌گذاری در AI هشدار داد"}]
+20:["$","meta","30",{"name":"twitter:description","content":"بیل گیتس در مصاحبه‌ای با CNBC گفته است که موج سرمایه‌گذاری در هوش مصنوعی ممکن است به یک «حباب» تبدیل شود؛ مخصوصاً در حوزه‌هایی که بازده فوری ندارند."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"Bill Gates درباره حباب احتمالی سرمایه‌گذاری در AI هشدار داد"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

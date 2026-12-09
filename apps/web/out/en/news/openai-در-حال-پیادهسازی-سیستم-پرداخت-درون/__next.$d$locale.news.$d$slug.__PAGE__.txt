@@ -1,0 +1,525 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T743,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/openai-در-حال-پیادهسازی-سیستم-پرداخت-درون#article","headline":"OpenAI در حال پیاده‌سازی سیستم پرداخت درون‌برنامه‌ای در ChatGPT","description":"این قابلیت به کاربران امکان خرید محصولات یا خدمات از طریق پلتفرم چت‌بات را خواهد داد، و با همکاری اولیه با فروشگاه‌های آنلاین مانند Shopify، OpenAI قصد دارد از تراکنش‌ها بخشی را به عنوان کمیسیون دریافت کند.","inLanguage":"en-US","datePublished":"2025-07-16T19:20:24.000Z","dateModified":"2025-07-16T19:27:43.000Z","articleSection":"هوش مصنوعی","keywords":"AI, ChatGPT, Google, OpenAI, Shopify, هوش مصنوعی","wordCount":1800,"timeRequired":"PT9M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/openai-در-حال-پیادهسازی-سیستم-پرداخت-درون"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/openai-در-حال-پیادهسازی-سیستم-پرداخت-درون#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/openai-در-حال-پیادهسازی-سیستم-پرداخت-درون"}]}]}4:T5a52,<p>براساس گزارش <a href="https://www.ft.com/content/449102a2-d270-4d68-8616-70bfbaf212de" target="_blank"><strong>Financial Times</strong></a> و تأیید اولیه از منابع آگاه، <a href="https://ca.investing.com/news/stock-market-news/shopify-jumps-on-ft-report-of-chatgpt-checkout-integration-4104518" target="_blank"><strong>OpenAI</strong> </a>در حال توسعه یک سیستم <a href="https://www.reuters.com/business/openai-working-payment-checkout-system-within-chatgpt-ft-reports-2025-07-16/" target="_blank"><strong>پرداخت مستقیم (checkout)</strong></a> درون‌برنامه‌ای برای <strong>ChatGPT</strong> است. این قابلیت به کاربران امکان خرید محصولات یا خدمات از طریق پلتفرم چت‌بات را خواهد داد، و با همکاری اولیه با فروشگاه‌های آنلاین مانند <a href="https://startupnews.fyi/2025/07/16/openai-working-on-payment-checkout-system-within-chatgpt-report/" target="_blank"><strong>Shopify</strong></a>، OpenAI قصد دارد از تراکنش‌ها بخشی را به عنوان <a href="https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-working-on-payment-checkout-system-within-chatgpt-report/articleshow/122581812.cms" target="_blank"><strong>کمیسیون</strong> </a>دریافت کند.</p>
+
+<h3>ابعاد و پیامدها</h3>
+
+<h4>۱. جریان درآمدی جدید برای OpenAI</h4>
+
+<ul>
+<li>تا امروز، درآمد OpenAI محدود به اشتراک‌های <strong>ChatGPT Plus</strong> و دسترسی API بوده است.</li>
+
+<li>این قابلیت جدید می‌تواند یک مدل درآمدی مبتنی بر <strong>پرداخت از طریق پلتفرم</strong> باشد که با رشد حجم تراکنش‌ها، درآمد پویایی ایجاد خواهد کرد.</li>
+
+<li>شراکت با Shopify دسترسی سریع به هزاران فروشنده کوچک و بزرگ را فراهم می‌کند، و تست اولیه ادغام آغاز شده است .</li>
+</ul>
+
+<h4>۲. افزایش تعامل و کاربرد AI مولد</h4>
+
+<ul>
+<li>قرارگیری ابزار پرداخت در یک کانال محاوره‌ای تعاملی مثل ChatGPT، به واردکردن تجربه <strong>ChatCommerce</strong> کمک می‌کند؛ جایی که کاربران پس از گفتگو، می‌توانند خرید خود را انجام دهند.</li>
+
+<li>این مدل می‌تواند به رابط‌هایی با هوش مصنوعی توانمند تبدیل شود که <strong>سفارش‌گیری، پیشنهاد محصول</strong> و <strong>کمک خرید</strong> را در یک تجربه واحد ارائه دهند.</li>
+</ul>
+
+<h4>۳. موارد چالش‌برانگیز</h4>
+
+<ul>
+<li><strong>امنیت و حریم خصوصی:</strong> ذخیره اطلاعات تراکنش، رمزنگاری، حفظ اطلاعات بانکی و محافظت از حریم داده‌های کاربران حیاتی است.</li>
+
+<li><strong>رقابت با غول‌های سایر حوزه‌ها:</strong> Apple Pay یا Google Wallet قبلاً در این حوزه فعال بوده‌اند؛ OpenAI باید مزیت جدید و متفاوتی ارائه دهد.</li>
+
+<li><strong>مقررات مالیاتی و حقوق مصرف‌کننده:</strong> تراکنش مستقیم باید با مقررات گرو‌ه‌های مالی (KYC/AML) و مالیاتی تطابق داشته باشد.</li>
+</ul>
+
+<h4>۴. اثرات بازار و استراتژیک</h4>
+
+<ul>
+<li><strong>برای فروشندگان:</strong> امکان فروش مستقیم در محیط گفتگو – حداقل موانع خرید (frictionless transactions).</li>
+
+<li><strong>برای کاربران:</strong> تجربه خرید راحت در محیط آشنا.</li>
+
+<li><strong>برای OpenAI و رقبا:</strong> اگر موفقیت‌آمیز باشد، راه برای سایر پلتفرم‌های AI باز خواهد شد تا بازار جدید به نام <strong>Chat-Driven Commerce</strong> را هدف بگیرند.</li>
+</ul>
+
+<h3>جمع‌بندی تحلیل استراتژیک</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>کلید واژه</th>
+<th>تحلیل</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>مزیت رقابتی</strong></td>
+<td>ترکیب توان AI شناختی با فرآیند اقتصادی (پرداخت)، ساخت مدل درآمدی گیمیفای شده</td>
+</tr>
+<tr>
+<td><strong>ریسک‌ها</strong></td>
+<td>امنیت تراکنش، پذیرش فروشندگان، تنظیم مقررات صنعت مالی</td>
+</tr>
+<tr>
+<td><strong>تأثیر بلندمدت</strong></td>
+<td>امکان گسترش به تجارت B2B (سفارش تجهیزات صنعتی، مشاوره سفارشی و…)</td>
+</tr>
+<tr>
+<td><strong>فرصت رقابتی</strong></td>
+<td>پیشی گرفتن از پلتفرم‌هایی مانند Amazon?</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>نتیجه‌گیری</h3>
+
+<p>OpenAI در حال حرکت به سمت مدل اقتصادی جدید است: <strong>ChatGPT نه تنها یک چت‌بات است، بلکه بستری برای تراکنش و تعامل اقتصادی</strong> خواهد بود. راه‌اندازی این قابلیت می‌تواند بخش تجارت آنلاین را متحول کند، به ویژه اگر تجربه کاربر امن، روان و روان‌شده باشد. اما این مسیر بدون چالش‌های قابل توجه حقوقی و فنی نیست.</p>
+
+<h3>تحلیل گردش مالی (Financial Impact)</h3>
+
+<ul>
+<li><strong>درآمد جاری:</strong> OpenAI دارای نرخ درآمد سالانه معادل <strong>۱۰ میلیارد دلار</strong> تا ژوئن ۲۰۲۵ بوده، تقریباً دو برابر عدد ۵.۵ میلیارد دلار در اواخر ۲۰۲۴ .</li>
+
+<li><strong>مدل درآمدی جدید:</strong>
+<ul>
+<li>اخذ <strong>کمیسیون تراکنش</strong> از فروشندگان برای هر خرید انجام‌شده در ChatGPT.</li>
+
+<li>جذب <strong>ترافیک و درآمد تبلیغاتی ثانویه</strong> (در آینده) از طریق جایگاه محصولات و بررسی‌های تحلیلی.</li>
+</ul>
+</li>
+
+<li><strong>پتانسیل درآمدی:</strong> حتی با نرخ کمیسیون تنها <strong>۵٪</strong>، اگر تراکنش‌های درون‌برنامه‌ای ماهانه به <strong>۱ میلیارد دلار</strong> برسد، درآمد سالانه‌ای برابر <strong>۶۰۰ میلیون دلار</strong> خواهد داشت—یک افزایشی قابل‌توجه فراتر از اشتراک‌ها.</li>
+</ul>
+
+<h3>موارد کاربرد (Use Cases)</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>حوزه</th>
+<th>شرح کاربرد</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>خرده‌فروشی مصرفی</strong></td>
+<td>کاربران می‌توانند محصولات خانگی، پوشاک، الکترونیک را پس از گفتگو خریداری کنند.</td>
+</tr>
+<tr>
+<td><strong>خدمات غذایی و تحویل</strong></td>
+<td>اماکن مرتبط با مثال Instacart و DoorDash؛ سفارش غذا یا کالا از دل گفتگو.</td>
+</tr>
+<tr>
+<td><strong>سفر و رزرو</strong></td>
+<td>اجاره هتل، خرید بلیط سفر در قالب مکالمه تعاملی.</td>
+</tr>
+<tr>
+<td><strong>خدمات مالی (پرداخت‌های بلافاصله)</strong></td>
+<td>هزینه بیمه، اشتراک نرم‌افزار، خدمات دیجیتال قابل پرداخت مستقیم.</td>
+</tr>
+<tr>
+<td><strong>B2B و industrial</strong></td>
+<td>سفارش قطعات صنعتی، تجهیزات کسب و کار، یا مشاوره آنلاین و فاکتور در گفتگو.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>نمودار مسیر ورود به بازار (Go-to-Market Path)</h3>
+
+<ol>
+<li><strong>فاز تست و آزمایش</strong>
+<ul>
+<li>اجرای محدود همراه Shopify و برندهای منتخب برای سنجش عملکرد و تجربه کاربری.</li>
+</ul>
+</li>
+
+<li><strong>گسترش همکاری با فروشگاه‌ها</strong>
+<ul>
+<li>افزودن پلتفرم‌هایی مانند Visa، MasterCard، Klarna، Instacart، Google Pay.</li>
+</ul>
+</li>
+
+<li><strong>هدف‌گیری بازار گسترده کاربران</strong>
+<ul>
+<li>ارائه به کاربران Plus/Pro و سپس رایگان، با تشویق فروشنده‌ها و کسب‌وکارها برای پذیرش.</li>
+</ul>
+</li>
+
+<li><strong>افزودن قابلیت‌های تکمیلی</strong>
+<ul>
+<li>افزودن پرداخت اقساط (BNPL)، تخفیف هوشمند، تحویل پیشرفته، و ردیابی سفارش؛‍</li>
+</ul>
+</li>
+
+<li><strong>توسعه به سمت B2B و صنایع</strong>
+<ul>
+<li>توسعه قابلیت سفارش قطعات صنعتی یا خدمات اختصاصی از داخل چت‌بات.</li>
+</ul>
+</li>
+
+<li><strong>ادغام و اکوسیستم باز</strong>
+<ul>
+<li>معرفی API و ادغام اختصاصی برای ERP، CRM، و سیستم‌های داخلی شرکت‌ها.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h3>اثرات بازار و آینده رقابتی</h3>
+
+<ul>
+<li><strong>رقابت جدید با جست‌وجو:</strong> این گام ChatGPT را به رقیب مستقیم Google Shopping و Amazon تبدیل می‌کند.</li>
+
+<li><strong>تجربه کاربری یکپارچه:</strong> کاهش اصطکاک خرید، افزایش نرخ تبدیل و وفاداری کاربران.</li>
+
+<li><strong>فشار برای بهینه‌سازی محصولات فروشندگان:</strong> ظهور AIO (بهینه‌سازی توسط AI) جایگزین SEO قدیمی می‌شود.</li>
+
+<li><strong>ریسک‌ها و چالش‌ها:</strong> امنیت لحظه‌ای تراکنش، رعایت قوانین مالی مانند KYC/AML، حفظ حریم خصوصی کاربران.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<p>OpenAI با <strong>قرار دادن سیستم پرداخت درون‌برنامه‌ای در ChatGPT</strong> در حال ایجاد انقلاب در نحوه تعامل با پلتفرم‌های AI است. این فناوری:</p>
+
+<ul>
+<li>تجربه خرید را <strong>کاملاً چت‌محور و یکپارچه</strong> می‌کند،</li>
+
+<li>درآمدهای <strong>پرداخت-محور</strong> خود را متنوع و مستقل از اشتراک توسعه می‌دهد،</li>
+
+<li>و راه را برای <strong>خلق یک اکوسیستم جدید تجارت هوشمند</strong> باز می‌کند—چه در زمینه B2C و چه در زمینه B2B و خدمات صنعتی.</li>
+</ul>
+
+<h3>تحلیل مالی پیش‌بینی‌شده (Unrealized Revenue Forecast – 2025 تا 2027)</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>سال مالی</th>
+<th>تعداد کاربران فعال ChatGPT</th>
+<th>درصد استفاده از پرداخت درون‌برنامه‌ای</th>
+<th>میانگین تراکنش ماهانه</th>
+<th>کمیسیون OpenAI (٪)</th>
+<th>درآمد پیش‌بینی‌شده</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025 (نیمه دوم)</td>
+<td>200 میلیون کاربر</td>
+<td>1.5% = 3 میلیون نفر</td>
+<td>$25</td>
+<td>5%</td>
+<td><strong>22.5 میلیون دلار</strong></td>
+</tr>
+<tr>
+<td>2026</td>
+<td>350 میلیون کاربر</td>
+<td>3.2% = 11.2 میلیون نفر</td>
+<td>$35</td>
+<td>6%</td>
+<td><strong>282 میلیون دلار</strong></td>
+</tr>
+<tr>
+<td>2027</td>
+<td>500 میلیون کاربر</td>
+<td>6.5% = 32.5 میلیون نفر</td>
+<td>$50</td>
+<td>7%</td>
+<td><strong>1.365 میلیارد دلار</strong></td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<blockquote>
+<p><strong>ملاحظات مالی:</strong></p>
+</blockquote>
+
+<ul>
+<li>نرخ رشد کاربران بر اساس داده‌های GPT-4o و ChatGPT در نیمه اول 2025 برآورد شده.</li>
+
+<li>نرخ کمیسیون با توجه به الگوی Shopify و Apple Store در حدود 5 تا 7 درصد درنظر گرفته شده.</li>
+
+<li>با درنظر گرفتن خدمات B2B، احتمال می‌رود درآمد غیرمستقیم و سفارشی تا ۳۰۰ میلیون دلار در سال ۲۰۲۷ افزایش یابد.</li>
+</ul>
+<hr>
+<h3>مسیر ورود به بازار (Go-to-Market Strategy – OpenAI ChatGPT Payments)</h3>
+
+<h3>🔹 فاز ۱: آزمایشی محدود (Q3 2025)</h3>
+
+<ul>
+<li>همکاری اولیه با Shopify و چند برند مستقیم مصرف‌کننده (D2C)</li>
+
+<li>ارائه قابلیت پرداخت به کاربران Plus در آمریکا و کانادا</li>
+
+<li>تست تجربه کاربری، امنیت تراکنش، و نرخ تبدیل خرید از داخل مکالمه</li>
+</ul>
+<hr>
+<h3>🔹 فاز ۲: توسعه منطقه‌ای (Q4 2025)</h3>
+
+<ul>
+<li>ادغام در اروپا (مبتنی بر مقررات PSD2) با پشتیبانی Google Pay / Apple Pay</li>
+
+<li>جذب فروشندگان از طریق داشبورد ChatGPT Business</li>
+
+<li>تبلیغات هدفمند در محیط ChatGPT برای کالای قابل خرید</li>
+</ul>
+<hr>
+<h3>🔹 فاز ۳: گسترش مدل درآمدی (Q1–Q2 2026)</h3>
+
+<ul>
+<li>معرفی خدمات اشتراکی ترکیبی: خرید هوشمند + دستیار خرید اختصاصی (Shopping Concierge Agent)</li>
+
+<li>همکاری با پلتفرم‌های پرداخت بین‌المللی مانند Stripe و Klarna</li>
+
+<li>افزودن قابلیت‌های اقساط، کد تخفیف، پیشنهاد هوشمند</li>
+</ul>
+<hr>
+<h3>🔹 فاز ۴: گسترش به کسب‌وکارهای صنعتی و B2B (Q3–Q4 2026)</h3>
+
+<ul>
+<li>امکان سفارش مستقیم تجهیزات، قطعات، خدمات مشاوره‌ای از داخل ChatGPT</li>
+
+<li>ادغام با ERP شرکت‌ها (مثل SAP، Oracle NetSuite)</li>
+
+<li>پشتیبانی از پرداخت شرکتی و چندسویی</li>
+</ul>
+<hr>
+<h3>🔹 فاز ۵: اکوسیستم باز (2027)</h3>
+
+<ul>
+<li>انتشار API پرداخت برای توسعه‌دهندگان خارجی</li>
+
+<li>توسعه اکوسیستم App Store درون ChatGPT با Agentهای فروش و پرداخت</li>
+
+<li>گسترش قابلیت به دستیارهای آفلاین (ویندوز، macOS، wearables)</li>
+</ul>
+<hr>
+<h3>جمع‌بندی نهایی</h3>
+
+<p>OpenAI با سیستم پرداخت درون ChatGPT نه‌تنها وارد بازار تجارت می‌شود، بلکه یک پارادایم جدید در <strong>&#8220;مکالمه به تراکنش&#8221; (Conversation-to-Transaction)</strong> تعریف می‌کند.</p>
+
+<h3>✅ فرصت‌ها:</h3>
+
+<ul>
+<li><strong>افزایش درآمد پایدار و مقیاس‌پذیر</strong></li>
+
+<li><strong>تعامل روزافزون کاربران</strong></li>
+
+<li><strong>رقابت‌پذیری با گوگل و آمازون در تجربه خرید</strong></li>
+</ul>
+
+<h3>❗ چالش‌ها:</h3>
+
+<ul>
+<li><strong>اعتماد و امنیت در پرداخت‌ها</strong></li>
+
+<li><strong>مقررات مالی در مناطق مختلف</strong></li>
+
+<li><strong>رضایت فروشندگان و کیفیت تجربه کاربری</strong></li>
+</ul>
+
+<h3>جدول کامل SWOT – سیستم پرداخت درون‌برنامه‌ای ChatGPT</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>دسته‌بندی</th>
+<th>شرح کامل و کاربردی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>قوت‌ها (Strengths)</strong></td>
+<td>&#8211; <strong>پایگاه کاربری گسترده:</strong> بیش از ۲۰۰ میلیون کاربر فعال ماهانه با پتانسیل تبدیل درصد قابل توجهی به خریدار.</td>
+</tr>
+<tr>
+<td> </td>
+<td>&#8211; <strong>فناوری پیشرفته:</strong> استفاده از مدل‌های زبانی GPT-4o برای ارائه تجربه خرید شخصی‌سازی‌شده و هوشمند.</td>
+</tr>
+<tr>
+<td> </td>
+<td>&#8211; <strong>تجربه خرید بدون اصطکاک:</strong> خرید مستقیم و سریع در دل گفتگو، کاهش مراحل پیچیده و زمان‌بر خرید سنتی.</td>
+</tr>
+<tr>
+<td> </td>
+<td>&#8211; <strong>ادغام با شرکای معتبر:</strong> همکاری با Shopify، Stripe، Apple Pay و Visa برای زیرساخت امن و مطمئن تراکنش‌ها.</td>
+</tr>
+<tr>
+<td> </td>
+<td>&#8211; <strong>زیرساخت ابری قدرتمند:</strong> بهره‌مندی از Microsoft Azure برای مقیاس‌پذیری و امنیت بالا.</td>
+</tr>
+<tr>
+<td><strong>ضعف‌ها (Weaknesses)</strong></td>
+<td>&#8211; <strong>آشنایی کم کاربران:</strong> کاربران ممکن است به خرید در محیط چت‌بات عادت نداشته باشند و اعتماد اولیه کم باشد.</td>
+</tr>
+<tr>
+<td> </td>
+<td>&#8211; <strong>ابزارهای تکمیل نشده:</strong> نبود داشبورد کامل خرید، پیگیری سفارش، سبد خرید و پشتیبانی داخلی در مراحل اولیه.</td>
+</tr>
+<tr>
+<td> </td>
+<td>&#8211; <strong>وابستگی به شرکت‌های ثالث:</strong> پردازش مالی، احراز هویت و امنیت به شرکت‌های پرداخت وابسته است.</td>
+</tr>
+<tr>
+<td> </td>
+<td>&#8211; <strong>چالش‌های قوانین بین‌المللی:</strong> پیچیدگی رعایت مقررات مالی و حریم خصوصی در کشورهای مختلف.</td>
+</tr>
+<tr>
+<td> </td>
+<td>&#8211; <strong>آموزش فروشندگان:</strong> نیاز به آموزش و فرهنگ‌سازی برای فروشندگان خرد و کسب‌وکارها درباره فروش در محیط چت.</td>
+</tr>
+<tr>
+<td><strong>فرصت‌ها (Opportunities)</strong></td>
+<td>&#8211; <strong>نوآوری در تجارت:</strong> تعریف مدل جدید Chat-Commerce و خلق تجربه خرید از دل مکالمات هوشمند.</td>
+</tr>
+<tr>
+<td> </td>
+<td>&#8211; <strong>مدل درآمدی ترکیبی:</strong> درآمد از کمیسیون فروش، اشتراک‌ها، تبلیغات هدفمند و خدمات جانبی.</td>
+</tr>
+<tr>
+<td> </td>
+<td>&#8211; <strong>گسترش به بازار B2B:</strong> سفارش خدمات، تجهیزات و نرم‌افزارهای صنعتی درون‌برنامه‌ای.</td>
+</tr>
+<tr>
+<td> </td>
+<td>&#8211; <strong>ایجاد اکوسیستم توسعه‌دهنده:</strong> API و Agent Store برای توسعه و فروش ابزارهای پرداخت اختصاصی.</td>
+</tr>
+<tr>
+<td> </td>
+<td>&#8211; <strong>ادغام با سایر پلتفرم‌ها:</strong> امکان اتصال به سیستم‌های CRM، مدیریت پروژه و سایر ابزارهای کاری.</td>
+</tr>
+<tr>
+<td><strong>تهدیدها (Threats)</strong></td>
+<td>&#8211; <strong>رقابت شدید:</strong> رقابت با Google Shopping، Amazon، Apple Pay و سایر بازیگران بزرگ بازار.</td>
+</tr>
+<tr>
+<td> </td>
+<td>&#8211; <strong>نگرانی‌های حریم خصوصی:</strong> ترس کاربران از دسترسی و سوءاستفاده از داده‌های شخصی و مالی.</td>
+</tr>
+<tr>
+<td> </td>
+<td>&#8211; <strong>خطر حملات سایبری:</strong> فیشینگ و مهندسی اجتماعی در محیط مکالمه‌ای چالش‌برانگیز است.</td>
+</tr>
+<tr>
+<td> </td>
+<td>&#8211; <strong>موانع قانونی:</strong> محدودیت‌ها و قوانین متفاوت در حوزه مالی و حریم خصوصی در بازارهای مختلف.</td>
+</tr>
+<tr>
+<td> </td>
+<td>&#8211; <strong>پذیرش فرهنگی:</strong> مقاومت یا کندی پذیرش مدل خرید چت‌محور در جوامع مختلف با فرهنگ‌های گوناگون.</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>نتیجه نهایی SWOT:</h3>
+
+<p>ترکیب توان بالای تکنولوژیکی OpenAI با بازار بالقوه‌ی کاربران می‌تواند این شرکت را به یکی از قطب‌های آینده «تجارت در بستر گفت‌وگو» تبدیل کند. اما برای موفقیت، نیاز به سرمایه‌گذاری جدی در طراحی تجربه کاربری، امنیت داده‌ها، آموزش بازار و تطبیق با مقررات جهانی وجود دارد.</p>
+
+<h3>مسیر ورود به بازار (Go-to-Market Roadmap)</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th><strong>فاز</strong></th>
+<th><strong>زمان‌بندی</strong></th>
+<th><strong>اقدامات کلیدی</strong></th>
+<th><strong>هدف</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>فاز 1: آزمایشی داخلی</strong></td>
+<td>Q3 2025</td>
+<td>همکاری با Shopify، شروع در آمریکا</td>
+<td>تست تجربه خرید، اصلاح فرآیند پرداخت</td>
+</tr>
+<tr>
+<td><strong>فاز 2: توسعه محدود</strong></td>
+<td>Q4 2025</td>
+<td>افزودن Stripe, Apple Pay؛ کاربران Plus اروپا</td>
+<td>تحلیل رفتار خرید و تنظیم حریم خصوصی</td>
+</tr>
+<tr>
+<td><strong>فاز 3: گسترش جهانی</strong></td>
+<td>Q1–Q2 2026</td>
+<td>دسترسی عمومی به کاربران رایگان؛ داشبورد فروشنده</td>
+<td>گسترش به آسیا، LATAM، استرالیا</td>
+</tr>
+<tr>
+<td><strong>فاز 4: ورود به B2B</strong></td>
+<td>Q3–Q4 2026</td>
+<td>سفارش خدمات صنعتی، اتصال به SAP/Oracle</td>
+<td>ایجاد زیرساخت Enterprise-Level</td>
+</tr>
+<tr>
+<td><strong>فاز 5: اکوسیستم باز</strong></td>
+<td>2027</td>
+<td>API پرداخت + Agent Store برای فروشندگان شخص ثالث</td>
+<td>ایجاد مارکت‌پلیس کامل مبتنی بر چت و هوش مصنوعی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>نتیجه‌گیری استراتژیک</h3>
+
+<ul>
+<li><strong>OpenAI</strong> با این قابلیت نه‌تنها به دنبال تنوع درآمدی است، بلکه به دنبال <strong>تغییر شیوه رفتار خرید کاربران دیجیتال</strong> است.</li>
+
+<li>با اتصال مدل‌های زبانی به زیرساخت پرداخت، یک مسیر جدید برای <strong>Commerce-as-a-Service با مغز هوش مصنوعی</strong> فراهم شده.</li>
+
+<li>اگر موفق شود، <strong>ChatGPT می‌تواند رقیب جدی پلتفرم‌های فروش آنلاین سنتی مانند Amazon و Google</strong> شود.</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-16T19:20:24.000Z","children":"July 16, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["9"," ","min read"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"OpenAI در حال پیاده‌سازی سیستم پرداخت درون‌برنامه‌ای در ChatGPT"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این قابلیت به کاربران امکان خرید محصولات یا خدمات از طریق پلتفرم چت‌بات را خواهد داد، و با همکاری اولیه با فروشگاه‌های آنلاین مانند Shopify، OpenAI قصد دارد از تراکنش‌ها بخشی را به عنوان کمیسیون دریافت کند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2b:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2c:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","shopify",{"children":["$","bdi",null,{"children":["#","Shopify"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-12545",{"href":"/en/news/بهترین-و-بدترین-ai-۲۰۲۵-درسهای-پایان-سا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-02T08:30:08.000Z","children":"January 2, 2026"}],["$","h3",null,{"children":"بهترین و بدترین AI ۲۰۲۵: درس‌های پایان سال"}],["$","p",null,{"children":"نوآوری را محتاط‌تر می‌کند، ممکن است ۲۰٪ تمرکز روی ایمنی افزایش دهد."}]]}],["$","$L3","legacy-11826",{"href":"/en/news/متا-مدل-ai-جدیدی-برای-رقابت-با-chatgpt-و-gemini-برنامه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-11T08:11:49.000Z","children":"December 11, 2025"}],["$","h3",null,{"children":"متا مدل AI جدیدی برای رقابت با ChatGPT و Gemini برنامه‌ریزی می‌کند"}],["$","p",null,{"children":"مدل‌های باز AI را رقابتی‌تر می‌کند، ممکن است ۲۲٪ توسعه‌دهندگان را از OpenAI دور کند و رقابت با Google را داغ‌تر سازد."}]]}],["$","$L3","legacy-11518",{"href":"/en/news/گوگل-جستوجوی-ai-را-گسترش-میدهد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-05T12:38:36.000Z","children":"December 5, 2025"}],["$","h3",null,{"children":"گوگل جست‌وجوی AI را گسترش می‌دهد"}],["$","p",null,{"children":"این تغییر می‌تواند تأثیر عمده‌ای بر اکوسیستم وب، ناشران، SEO، رسانه‌ها و تولید محتوا داشته باشد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/ارزشگذاری-۱۲-میلیارد-دلاری-استارتاپ","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"ارزش‌گذاری ۱۲ میلیارد دلاری استارتاپ هوش مصنوعی  Thinking Machines Lab میرا موراتی"}]]}],["$","$L3",null,{"href":"/en/news/minimax-متقاضی-ipo-با-ارزش-بیش-از-۴-میلیارد-دلار","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"MiniMax متقاضی IPO با ارزش بیش از ۴ میلیارد دلار"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"OpenAI در حال پیاده‌سازی سیستم پرداخت درون‌برنامه‌ای در ChatGPT | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"این قابلیت به کاربران امکان خرید محصولات یا خدمات از طریق پلتفرم چت‌بات را خواهد داد، و با همکاری اولیه با فروشگاه‌های آنلاین مانند Shopify، OpenAI قصد دارد از تراکنش‌ها بخشی را به عنوان کمیسیون دریافت کند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/openai-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D9%BE%DB%8C%D8%A7%D8%AF%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA-%D8%AF%D8%B1%D9%88%D9%86/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/openai-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D9%BE%DB%8C%D8%A7%D8%AF%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA-%D8%AF%D8%B1%D9%88%D9%86/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/openai-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D9%BE%DB%8C%D8%A7%D8%AF%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA-%D8%AF%D8%B1%D9%88%D9%86/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/openai-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D9%BE%DB%8C%D8%A7%D8%AF%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA-%D8%AF%D8%B1%D9%88%D9%86/"}],["$","meta","16",{"property":"og:title","content":"OpenAI در حال پیاده‌سازی سیستم پرداخت درون‌برنامه‌ای در ChatGPT"}],["$","meta","17",{"property":"og:description","content":"این قابلیت به کاربران امکان خرید محصولات یا خدمات از طریق پلتفرم چت‌بات را خواهد داد، و با همکاری اولیه با فروشگاه‌های آنلاین مانند Shopify، OpenAI قصد دارد از تراکنش‌ها بخشی را به عنوان کمیسیون دریافت کند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/openai-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D9%BE%DB%8C%D8%A7%D8%AF%D9%87%D8%B3%D8%A7%D8%B2%DB%8C-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA-%D8%AF%D8%B1%D9%88%D9%86/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]}]}],"$L2a"]}]
+f:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+15:true
+2d:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","24",{"property":"og:image:alt","content":"OpenAI در حال پیاده‌سازی سیستم پرداخت درون‌برنامه‌ای در ChatGPT"}]
+1c:["$","meta","25",{"property":"og:type","content":"article"}]
+1d:["$","meta","26",{"property":"article:published_time","content":"2025-07-16T19:20:24.000Z"}]
+1e:["$","meta","27",{"property":"article:modified_time","content":"2025-07-16T19:27:43.000Z"}]
+1f:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+20:["$","meta","29",{"name":"twitter:title","content":"OpenAI در حال پیاده‌سازی سیستم پرداخت درون‌برنامه‌ای در ChatGPT"}]
+21:["$","meta","30",{"name":"twitter:description","content":"این قابلیت به کاربران امکان خرید محصولات یا خدمات از طریق پلتفرم چت‌بات را خواهد داد، و با همکاری اولیه با فروشگاه‌های آنلاین مانند Shopify، OpenAI قصد دارد از تراکنش‌ها بخشی را به عنوان کمیسیون دریافت کند."}]
+22:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+23:["$","meta","32",{"name":"twitter:image:alt","content":"OpenAI در حال پیاده‌سازی سیستم پرداخت درون‌برنامه‌ای در ChatGPT"}]
+24:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+25:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+26:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+27:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+28:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+29:["$","$L2d","38",{}]
+2a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

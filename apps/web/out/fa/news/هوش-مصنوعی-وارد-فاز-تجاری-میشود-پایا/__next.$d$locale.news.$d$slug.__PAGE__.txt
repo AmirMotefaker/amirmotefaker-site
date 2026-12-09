@@ -1,0 +1,115 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T70d,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/هوش-مصنوعی-وارد-فاز-تجاری-میشود-پایا#article","headline":"هوش مصنوعی وارد فاز تجاری می‌شود: پایان دوره آزمایشی","description":"استیوجانگ، مدیر شرکت سرمایه‌گذاری Kindred Ventures، در مصاحبه‌ای گفته است که هوش مصنوعی دیگر در مرحله آزمایشی نیست بلکه وارد دوره کاربردهای تجاری شده است.","inLanguage":"fa-IR","datePublished":"2025-09-25T09:07:12.000Z","dateModified":"2025-09-30T19:26:03.000Z","articleSection":"تجارت","keywords":"AI, AIOps, amazon, Data Center, Google, Kindred Ventures, Microsoft, MLOps, OverHype, PoC, Proof of Concept, ROI, هوش مصنوعی","wordCount":400,"timeRequired":"PT2M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/هوش-مصنوعی-وارد-فاز-تجاری-میشود-پایا"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/هوش-مصنوعی-وارد-فاز-تجاری-میشود-پایا#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تجارت","item":"https://amirmotefaker.ir/fa/news/هوش-مصنوعی-وارد-فاز-تجاری-میشود-پایا"}]}]}4:T16a6,<p><a href="https://www.bloomberg.com/news/videos/2025-09-24/ai-enters-commercial-era-says-kindred-s-jang-video" target="_blank">استیوجانگ، مدیر شرکت سرمایه‌گذاری Kindred Ventures</a>، در مصاحبه‌ای گفته است که هوش مصنوعی دیگر در مرحله آزمایشی نیست بلکه وارد دوره کاربردهای تجاری شده است. <br>او تصریح کرد که اکنون سرمایه‌گذاری‌های بزرگ بر مراکز داده، مدل‌های تخصصی و راهکارهای عملیاتی — نه طرح‌های آزمایشی — دیده می‌شوند.</p>
+
+<p><strong>تحلیل</strong></p>
+
+<ul>
+<li>این نقطه عطف مهمی است چون نشان می‌دهد هوش مصنوعی دارد از مرحله «نمایش» و «پژوهش» به مرحله «تولید تجاری» و مقیاس‌دهی منتقل می‌شود.</li>
+
+<li>شرکت‌هایی که زود به این مرحله وارد نمی‌شوند ممکن است عقب بمانند، اما توسعه مقیاس‌پذیری، پایداری، کنترل هزینه و تضمین کیفیت اهمیت حیاتی می‌یابد.</li>
+
+<li>در این وضعیت، تمرکز بر بازگشت سرمایه، معیارهای کارایی، و تضمین امنیت و مقیاس پذیری محصول‌ها اهمیت بیشتری خواهد یافت.</li>
+</ul>
+
+<p>این خبر از نظر <strong>تکامل چرخه عمر فناوری</strong> یک نقطه عطف کلیدی برای هوش مصنوعی است و چند بعد مهم دارد:</p>
+<hr>
+<h3>۱. گذار از آزمایش به تجاری‌سازی</h3>
+
+<ul>
+<li>تا همین چند سال پیش، بیشتر پروژه‌های AI در حد <strong>Proof of Concept (PoC)</strong> یا آزمایش‌های نمایشی بودند (چت‌بات‌های ساده، اپلیکیشن‌های دمو).</li>
+
+<li>حالا سرمایه‌گذاری‌ها در حوزه‌هایی مثل:
+<ul>
+<li><strong>مراکز داده (Data Centers)</strong> در مقیاس بزرگ</li>
+
+<li><strong>مدل‌های تخصصی (Domain-specific models)</strong> برای صنایع خاص مثل پزشکی، مالی، حقوقی</li>
+
+<li><strong>زیرساخت‌های عملیاتی (Ops/AI Infrastructure)</strong> برای اجرای پایدار و مقیاس‌پذیر</li>
+</ul>
+</li>
+
+<li>این یعنی اکوسیستم وارد فاز <strong>industrialization</strong> شده است: دیگر بحث &#8220;می‌شود یا نمی‌شود؟&#8221; نیست، بلکه &#8220;چگونه بهتر و سریع‌تر تجاری کنیم؟&#8221; است.</li>
+</ul>
+<hr>
+<h3>۲. پیامدهای اقتصادی و سرمایه‌گذاری</h3>
+
+<ul>
+<li><strong>سرمایه خطرپذیر (VCs)</strong> حالا به‌جای استارتاپ‌های آزمایشی، به دنبال طرح‌هایی هستند که <strong>بازگشت سرمایه (ROI) سریع‌تر و پایدارتر</strong> داشته باشند.</li>
+
+<li>این موضوع احتمالاً باعث:
+<ul>
+<li>کاهش سرمایه‌گذاری در پروژه‌های صرفاً تحقیقاتی</li>
+
+<li>افزایش فشار روی استارتاپ‌ها برای <strong>مدل کسب‌وکار روشن و سوددهی</strong></li>
+</ul>
+</li>
+
+<li>شرکت‌های بزرگ (مایکروسافت، گوگل، آمازون) با مقیاس عظیم سرمایه‌گذاری، عملاً فضا را برای کوچک‌ترها سخت‌تر می‌کنند.</li>
+</ul>
+<hr>
+<h3>۳. پیامدهای فناورانه</h3>
+
+<ul>
+<li>ورود به مرحله تجاری یعنی <strong>پایداری (reliability)</strong>، <strong>کنترل هزینه (cost optimization)</strong> و <strong>کیفیت (quality assurance)</strong> اهمیت بیشتری دارد.</li>
+
+<li>نیاز به <strong>MLOps و AIOps</strong> قوی‌تر: مدیریت چرخه عمر مدل‌ها، مانیتورینگ لحظه‌ای، و تضمین انطباق با مقررات.</li>
+
+<li><strong>کاربردهای تخصصی</strong> (مثل تشخیص بیماری یا پیش‌بینی مالی) احتمالاً رشد بیشتری از ابزارهای عمومی خواهند داشت.</li>
+</ul>
+<hr>
+<h3>۴. پیامدهای رقابتی و استراتژیک</h3>
+
+<ul>
+<li>شرکت‌هایی که <strong>زودتر وارد تجاری‌سازی شوند</strong>، مزیت رقابتی بزرگی خواهند داشت (first-mover advantage).</li>
+
+<li>اما شرکت‌هایی که هنوز در مرحله تحقیق مانده‌اند، ممکن است خیلی سریع عقب بمانند.</li>
+
+<li>در عین حال، خطر <strong>overhype و انتظارات غیرواقعی</strong> هم هست؛ اگر محصولات در مقیاس واقعی کارایی لازم را نداشته باشند، ممکن است موجی از ناامیدی به وجود آید.</li>
+</ul>
+<hr>
+<p><strong>جمع‌بندی</strong>:<br>این خبر نشان می‌دهد که هوش مصنوعی به مرحله‌ای رسیده که دیگر فقط یک «آزمایش جالب» یا «نمایش تکنولوژیک» نیست؛ بلکه در حال تبدیل شدن به یک <strong>زیرساخت حیاتی اقتصادی</strong> است. اکنون موفقیت در AI به معنی <strong>توانایی در مقیاس‌دهی، پایدارسازی، و ایجاد ارزش تجاری واقعی</strong> است.<br><br></p>
+<p><a href="https://primesys.ir/" target="_blank"><strong>پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</strong></a></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تجارت"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-25T09:07:12.000Z","children":"۳ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۲"," ","دقیقه مطالعه"]}],[["$","span","تجارت",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تجارت"}],["$","span","تکنولوژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تکنولوژی"}],["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}]]]}],["$","h1",null,{"children":"هوش مصنوعی وارد فاز تجاری می‌شود: پایان دوره آزمایشی"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"استیوجانگ، مدیر شرکت سرمایه‌گذاری Kindred Ventures، در مصاحبه‌ای گفته است که هوش مصنوعی دیگر در مرحله آزمایشی نیست بلکه وارد دوره کاربردهای تجاری شده است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+29:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2a:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","aiops",{"children":["$","bdi",null,{"children":["#","AIOps"]}]}],["$","span","amazon",{"children":["$","bdi",null,{"children":["#","amazon"]}]}],["$","span","data-center",{"children":["$","bdi",null,{"children":["#","Data Center"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","kindred-ventures",{"children":["$","bdi",null,{"children":["#","Kindred Ventures"]}]}],["$","span","microsoft",{"children":["$","bdi",null,{"children":["#","Microsoft"]}]}],["$","span","mlops",{"children":["$","bdi",null,{"children":["#","MLOps"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-5794",{"href":"/fa/news/پیشبینی-رشد-سالانه-۳۰٪-بازار-حافظه-ai-ت","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-08-11T11:39:49.000Z","children":"۲۰ مرداد ۱۴۰۴"}],["$","h3",null,{"children":"پیش‌بینی رشد سالانه ۳۰٪ بازار حافظه AI تا ۲۰۳۰"}],["$","p",null,{"children":"شرکت SK Hynix پیش‌بینی کرده بازار جهانی حافظه پرسرعت (HBM) ویژه کاربردهای AI، تا سال ۲۰۳۰ با نرخ رشدی معادل ۳۰٪ سالانه مواجه باشد. تقاضا از سوی غول‌های ابری و AI مانند Amazon، Google و Microsoft عامل اصلی این رشد است."}]]}],["$","$L3","legacy-10729",{"href":"/fa/news/برنامهریزی-مشترک-کربنزدایی-برای-م","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-15T10:26:31.000Z","children":"۲۴ آبان ۱۴۰۴"}],["$","h3",null,{"children":"برنامه‌ریزی مشترک کربن‌زدایی برای مراکز داده و سیستم‌های برق در بلندمدت"}],["$","p",null,{"children":"این خبر علمی نشان‌دهنده آگاهی فزاینده در میان رشته‌های انرژی و AI است: اگر زیرساخت AI رشد کند اما با مصرف انرژی بالا، انتشار کربن نیز زیاد شود، پایداری فناوری به چالش خواهد افتاد."}]]}],["$","$L3","legacy-10584",{"href":"/fa/news/رونق-ai،-شهرهای-کوچک-آمریکا-را-به-پایتخت","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-10T10:10:57.000Z","children":"۱۹ آبان ۱۴۰۴"}],["$","h3",null,{"children":"رونق AI، شهرهای کوچک آمریکا را به “پایتخت‌های دیتاسنتر” تبدیل کرده – اما موقتی است"}],["$","p",null,{"children":"این تحول، نابرابری‌های جغرافیایی را کاهش داده اما ریسک‌های زیست‌محیطی را افزایش می‌دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/سازمان-ملل-گفتگوی-جهانی-درباره-حکمرا","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"سازمان ملل «گفتگوی جهانی درباره حکمرانی هوش مصنوعی» را راه‌اندازی کرد"}]]}],["$","$L3",null,{"href":"/fa/news/حمله-زنجیرهای-ناشی-از-یک-اپلیکیشن-هو","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"حمله زنجیره‌ای ناشی از یک اپلیکیشن هوش مصنوعی: افشای اطلاعات صدها شرکت"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"هوش مصنوعی وارد فاز تجاری می‌شود: پایان دوره آزمایشی | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"استیوجانگ، مدیر شرکت سرمایه‌گذاری Kindred Ventures، در مصاحبه‌ای گفته است که هوش مصنوعی دیگر در مرحله آزمایشی نیست بلکه وارد دوره کاربردهای تجاری شده است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF-%D9%81%D8%A7%D8%B2-%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C-%D9%85%DB%8C%D8%B4%D9%88%D8%AF-%D9%BE%D8%A7%DB%8C%D8%A7/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF-%D9%81%D8%A7%D8%B2-%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C-%D9%85%DB%8C%D8%B4%D9%88%D8%AF-%D9%BE%D8%A7%DB%8C%D8%A7/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF-%D9%81%D8%A7%D8%B2-%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C-%D9%85%DB%8C%D8%B4%D9%88%D8%AF-%D9%BE%D8%A7%DB%8C%D8%A7/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF-%D9%81%D8%A7%D8%B2-%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C-%D9%85%DB%8C%D8%B4%D9%88%D8%AF-%D9%BE%D8%A7%DB%8C%D8%A7/"}],["$","meta","16",{"property":"og:title","content":"هوش مصنوعی وارد فاز تجاری می‌شود: پایان دوره آزمایشی"}],["$","meta","17",{"property":"og:description","content":"استیوجانگ، مدیر شرکت سرمایه‌گذاری Kindred Ventures، در مصاحبه‌ای گفته است که هوش مصنوعی دیگر در مرحله آزمایشی نیست بلکه وارد دوره کاربردهای تجاری شده است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%88%D8%A7%D8%B1%D8%AF-%D9%81%D8%A7%D8%B2-%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C-%D9%85%DB%8C%D8%B4%D9%88%D8%AF-%D9%BE%D8%A7%DB%8C%D8%A7/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"هوش مصنوعی وارد فاز تجاری می‌شود: پایان دوره آزمایشی"}],["$","meta","25",{"property":"og:type","content":"article"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}]}],"$L28"]}]
+f:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+15:true
+2b:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","26",{"property":"article:published_time","content":"2025-09-25T09:07:12.000Z"}]
+1c:["$","meta","27",{"property":"article:modified_time","content":"2025-09-30T19:26:03.000Z"}]
+1d:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1e:["$","meta","29",{"name":"twitter:title","content":"هوش مصنوعی وارد فاز تجاری می‌شود: پایان دوره آزمایشی"}]
+1f:["$","meta","30",{"name":"twitter:description","content":"استیوجانگ، مدیر شرکت سرمایه‌گذاری Kindred Ventures، در مصاحبه‌ای گفته است که هوش مصنوعی دیگر در مرحله آزمایشی نیست بلکه وارد دوره کاربردهای تجاری شده است."}]
+20:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+21:["$","meta","32",{"name":"twitter:image:alt","content":"هوش مصنوعی وارد فاز تجاری می‌شود: پایان دوره آزمایشی"}]
+22:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+23:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+24:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+25:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+26:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+27:["$","$L2b","38",{}]
+28:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

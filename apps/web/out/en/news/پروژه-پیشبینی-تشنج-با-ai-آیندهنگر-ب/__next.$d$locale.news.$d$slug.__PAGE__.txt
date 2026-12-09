@@ -1,0 +1,131 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T749,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/پروژه-پیشبینی-تشنج-با-ai-آیندهنگر-ب#article","headline":"پروژه «پیش‌بینی تشنج» با AI آینده‌نگر بهبود می‌یابد","description":"محققان دانشگاه کالیفرنیا سانتا کروز یک روش جدید AI برای پیش‌بینی تشنج ارائه کرده‌اند که با استفاده از داده‌های سری‌زمانی (time-series) و اطلاعات آینده‌نگر، عملکرد بهتری تا ۴۴.۸٪ نسبت به روش‌های مرسوم دارد.","inLanguage":"en-US","datePublished":"2025-10-03T11:53:54.000Z","dateModified":"2025-10-03T13:44:51.000Z","articleSection":"هوش مصنوعی","keywords":"AI, EEg, Epilepsy Management, Neuromorphic, Real-Time Medicine, پرایم سیستم, هوش مصنوعی","wordCount":800,"timeRequired":"PT4M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/پروژه-پیشبینی-تشنج-با-ai-آیندهنگر-ب"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/پروژه-پیشبینی-تشنج-با-ai-آیندهنگر-ب#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/پروژه-پیشبینی-تشنج-با-ai-آیندهنگر-ب"}]}]}4:T22a8,<p>محققان دانشگاه کالیفرنیا سانتا کروز یک <a href="https://news.ucsc.edu/2025/10/future-guided-ai-improves-seizure-prediction" target="_blank">روش جدید AI برای پیش‌بینی تشنج</a> ارائه کرده‌اند که با استفاده از داده‌های سری‌زمانی (time-series) و اطلاعات آینده‌نگر، عملکرد بهتری تا <strong>۴۴.۸٪</strong> نسبت به روش‌های مرسوم دارد.</p>
+
+<p><strong>جزئیات:</strong></p>
+
+<ul>
+<li>مدل یاد می‌گیرد نه فقط بر اساس داده‌های گذشته بلکه با پیش‌بینی داده‌های نزدیک آینده، الگوهای پنهان را شناسایی کند.</li>
+
+<li>کاربرد این روش در تشخیص بیماری‌های عصبی و پزشکی زمان واقعی (real-time) می‌تواند بسیار حیاتی باشد.</li>
+</ul>
+
+<p><strong>تحلیل:</strong></p>
+
+<ul>
+<li>این پیشرفت نمونه‌ای از AI پزشکی است که به سمت استفاده از داده‌های زمانی هوشمند حرکت می‌کند، نه صرفاً تحلیل گذشته.</li>
+
+<li>اگر این روش در محیط‌های بالینی به موفقیت برسد، می‌تواند کیفیت زندگی بیماران مبتلا به صرع را بسیار بهبود دهد (هشدار قبل از حمله، مدیریت دارو).</li>
+
+<li>چالش پیاده‌سازی در محیط بالینی: تضمین دقت بالا، دستیابی به داده‌های با کیفیت، مجوزهای قانون‌گذاری و اعتماد جامعه پزشکی.</li>
+
+<li>اما اگر موفق شود، می‌تواند شروعی باشد برای AI‌هایی که واقعاً «پیش‌بینی‌کننده» هستند، نه فقط «واکنش‌دهنده».</li>
+</ul>
+
+<h3>۱. <strong>ماهیت نوآوری</strong></h3>
+
+<p>نوآوری اصلی تیم دانشگاه کالیفرنیا سانتا کروز در این است که مدل هوش مصنوعی را از وضعیت <strong>تحلیل گذشته</strong> به سمت <strong>پیش‌بینی آینده نزدیک</strong> برده‌اند.</p>
+
+<ul>
+<li>در روش‌های سنتی: مدل فقط بر اساس داده‌های EEG گذشته (امواج مغزی) پیش‌بینی می‌کرد.</li>
+
+<li>در روش جدید: AI تلاش می‌کند داده‌های آینده (که هنوز دیده نشده) را تخمین بزند و با این نگاه آینده‌نگر، الگوهای پنهان تشنج را بهتر تشخیص دهد.</li>
+</ul>
+
+<p>نتیجه: <strong>بهبود ۴۴.۸٪ در دقت پیش‌بینی</strong> — که در حوزه پزشکی یک جهش چشمگیر است.</p>
+<hr>
+<h3>۲. <strong>کاربردها در دنیای واقعی</strong></h3>
+
+<ul>
+<li><strong>مدیریت صرع (Epilepsy Management):</strong> بیماران می‌توانند چند دقیقه قبل از شروع حمله هشدار دریافت کنند → فرصت مصرف دارو یا یافتن مکان امن.</li>
+
+<li><strong>پزشکی زمان واقعی (Real-Time Medicine):</strong> ادغام در دستگاه‌های پوشیدنی یا ایمپلنت‌های عصبی برای نظارت دائم.</li>
+
+<li><strong>دیگر بیماری‌های عصبی:</strong> مثل پارکینسون، آلزایمر یا اختلالات حرکتی که الگوهای عصبی زمان‌بندی‌شده دارند.</li>
+</ul>
+<hr>
+<h3>۳. <strong>مزایای این رویکرد</strong></h3>
+
+<ul>
+<li>تغییر پارادایم: از <strong>واکنش به رخداد</strong> → به سمت <strong>پیش‌بینی قبل از رخداد</strong>.</li>
+
+<li>بهبود کیفیت زندگی بیماران: کاهش اضطراب و افزایش استقلال فردی.</li>
+
+<li>کاهش بار سیستم سلامت: جلوگیری از بستری‌های اورژانسی و کاهش هزینه‌ها.</li>
+</ul>
+<hr>
+<h3>۴. <strong>چالش‌ها و محدودیت‌ها</strong></h3>
+
+<ol>
+<li><strong>داده‌های بالینی:</strong> دسترسی به داده‌های EEG با کیفیت و گسترده همیشه دشوار است.</li>
+
+<li><strong>دقت و اعتمادپذیری:</strong> حتی خطای کوچک می‌تواند پیامد جدی داشته باشد (مثلاً هشدار اشتباه یا عدم هشدار).</li>
+
+<li><strong>مقررات و تأیید FDA / EMA:</strong> تا قبل از تأیید بالینی گسترده، استفاده در محیط بیمارستانی محدود خواهد بود.</li>
+
+<li><strong>اخلاق و پذیرش:</strong> بیماران و پزشکان باید اعتماد کنند که AI یک &#8220;کمک‌کننده&#8221; است نه جایگزین تصمیم پزشکی.</li>
+</ol>
+<hr>
+<h3>۵. <strong>چشم‌انداز آینده</strong></h3>
+
+<ul>
+<li>اگر این مدل به صورت موفق در بالین آزمایش شود، می‌تواند نقطه آغاز <strong>AI‌های پیش‌بینی‌کننده در پزشکی</strong> باشد (نه صرفاً ابزار تحلیل).</li>
+
+<li>تصور کنید در آینده، دستگاه‌های پوشیدنی مثل ساعت هوشمند یا هدبند EEG کوچک بتوانند <strong>حملات عصبی را قبل از وقوع هشدار دهند</strong>.</li>
+
+<li>این فناوری می‌تواند به استاندارد جدیدی در پزشکی عصبی و حتی سلامت عمومی تبدیل شود.</li>
+</ul>
+<hr>
+<p>✅ <strong>جمع‌بندی</strong>:<br>پروژه AI پیش‌بینی تشنج یک گام مهم در مسیر &#8220;پزشکی آینده‌نگر&#8221; است. اگر چالش‌های بالینی و قانونی برطرف شوند، این فناوری می‌تواند زندگی میلیون‌ها بیمار صرع و سایر اختلالات عصبی را تغییر دهد.<br><br></p>
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+<p><strong>1- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+<p><strong>2- سیناپ: <br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+<p><strong>3- ماپرا: <br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+<p><strong>4- سخت‌افزار: <br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+<p><strong>5- نیلپر: <br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong> <br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+<p><strong>6- زبرآسیا: <br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-03T11:53:54.000Z","children":"October 3, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["4"," ","min read"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"پروژه «پیش‌بینی تشنج» با AI آینده‌نگر بهبود می‌یابد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"محققان دانشگاه کالیفرنیا سانتا کروز یک روش جدید AI برای پیش‌بینی تشنج ارائه کرده‌اند که با استفاده از داده‌های سری‌زمانی (time-series) و اطلاعات آینده‌نگر، عملکرد بهتری تا ۴۴.۸٪ نسبت به روش‌های مرسوم دارد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","eeg",{"children":["$","bdi",null,{"children":["#","EEg"]}]}],["$","span","epilepsy-management",{"children":["$","bdi",null,{"children":["#","Epilepsy Management"]}]}],["$","span","neuromorphic",{"children":["$","bdi",null,{"children":["#","Neuromorphic"]}]}],["$","span","real-time-medicine",{"children":["$","bdi",null,{"children":["#","Real-Time Medicine"]}]}],["$","span","پرایم-سیستم",{"children":["$","bdi",null,{"children":["#","پرایم سیستم"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-12836",{"href":"/en/news/بوم-هوش-مصنوعی-در-مرحله-اولیه-حباب-است","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-11T08:29:06.000Z","children":"January 11, 2026"}],["$","h3",null,{"children":"بوم هوش مصنوعی در مرحله اولیه حباب است"}],["$","p",null,{"children":"سرمایه‌گذاری AI را محتاط‌تر می‌کند، ممکن است ۲۰٪ اصلاح سهام AI رخ دهد."}]]}],["$","$L3","legacy-12829",{"href":"/en/news/رشد-سهام-رهبر-چیپهای-ai-محاسباتی-چین","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-11T08:23:25.000Z","children":"January 11, 2026"}],["$","h3",null,{"children":"رشد سهام رهبر چیپ‌های AI محاسباتی چین"}],["$","p",null,{"children":"بازار چیپ AI را داغ می‌کند، ممکن است ۲۰٪ سرمایه‌گذاری در چیپ‌های محلی افزایش یابد."}]]}],["$","$L3","legacy-12823",{"href":"/en/news/ai-هنوز-در-وظایف-انسانی-ساده-ضعیف-است","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-11T08:16:23.000Z","children":"January 11, 2026"}],["$","h3",null,{"children":"AI هنوز در وظایف انسانی ساده ضعیف است"}],["$","p",null,{"children":"نوآوری AI را محتاط‌تر می‌کند، ممکن است ۲۵٪ تمرکز روی ایمنی افزایش یابد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/infinitix-و-graid-technology-زیرساخت-یکپارچه-ai-و-ذخیرهسازی-ر","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"INFINITIX و Graid Technology زیرساخت یکپارچه AI و ذخیره‌سازی را معرفی می‌کنند"}]]}],["$","$L3",null,{"href":"/en/news/cisco-با-roomos-26-وارد-عصر-عاملمحور-ai-در-جلسات-ک","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"Cisco با RoomOS 26 وارد عصر «عامل‌محور» AI در جلسات کاری می‌شود"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"پروژه «پیش‌بینی تشنج» با AI آینده‌نگر بهبود می‌یابد | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"محققان دانشگاه کالیفرنیا سانتا کروز یک روش جدید AI برای پیش‌بینی تشنج ارائه کرده‌اند که با استفاده از داده‌های سری‌زمانی (time-series) و اطلاعات آینده‌نگر، عملکرد بهتری تا ۴۴.۸٪ نسبت به روش‌های مرسوم دارد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D9%BE%DB%8C%D8%B4%D8%A8%DB%8C%D9%86%DB%8C-%D8%AA%D8%B4%D9%86%D8%AC-%D8%A8%D8%A7-ai-%D8%A2%DB%8C%D9%86%D8%AF%D9%87%D9%86%DA%AF%D8%B1-%D8%A8/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D9%BE%DB%8C%D8%B4%D8%A8%DB%8C%D9%86%DB%8C-%D8%AA%D8%B4%D9%86%D8%AC-%D8%A8%D8%A7-ai-%D8%A2%DB%8C%D9%86%D8%AF%D9%87%D9%86%DA%AF%D8%B1-%D8%A8/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D9%BE%DB%8C%D8%B4%D8%A8%DB%8C%D9%86%DB%8C-%D8%AA%D8%B4%D9%86%D8%AC-%D8%A8%D8%A7-ai-%D8%A2%DB%8C%D9%86%D8%AF%D9%87%D9%86%DA%AF%D8%B1-%D8%A8/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D9%BE%DB%8C%D8%B4%D8%A8%DB%8C%D9%86%DB%8C-%D8%AA%D8%B4%D9%86%D8%AC-%D8%A8%D8%A7-ai-%D8%A2%DB%8C%D9%86%D8%AF%D9%87%D9%86%DA%AF%D8%B1-%D8%A8/"}],["$","meta","16",{"property":"og:title","content":"پروژه «پیش‌بینی تشنج» با AI آینده‌نگر بهبود می‌یابد"}],["$","meta","17",{"property":"og:description","content":"محققان دانشگاه کالیفرنیا سانتا کروز یک روش جدید AI برای پیش‌بینی تشنج ارائه کرده‌اند که با استفاده از داده‌های سری‌زمانی (time-series) و اطلاعات آینده‌نگر، عملکرد بهتری تا ۴۴.۸٪ نسبت به روش‌های مرسوم دارد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D9%BE%DB%8C%D8%B4%D8%A8%DB%8C%D9%86%DB%8C-%D8%AA%D8%B4%D9%86%D8%AC-%D8%A8%D8%A7-ai-%D8%A2%DB%8C%D9%86%D8%AF%D9%87%D9%86%DA%AF%D8%B1-%D8%A8/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"پروژه «پیش‌بینی تشنج» با AI آینده‌نگر بهبود می‌یابد"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-10-03T11:53:54.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-10-03T13:44:51.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"پروژه «پیش‌بینی تشنج» با AI آینده‌نگر بهبود می‌یابد"}]
+20:["$","meta","30",{"name":"twitter:description","content":"محققان دانشگاه کالیفرنیا سانتا کروز یک روش جدید AI برای پیش‌بینی تشنج ارائه کرده‌اند که با استفاده از داده‌های سری‌زمانی (time-series) و اطلاعات آینده‌نگر، عملکرد بهتری تا ۴۴.۸٪ نسبت به روش‌های مرسوم دارد."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"پروژه «پیش‌بینی تشنج» با AI آینده‌نگر بهبود می‌یابد"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

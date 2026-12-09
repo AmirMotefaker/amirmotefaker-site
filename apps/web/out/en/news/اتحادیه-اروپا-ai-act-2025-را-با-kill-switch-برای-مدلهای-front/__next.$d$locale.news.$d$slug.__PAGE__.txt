@@ -1,0 +1,234 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T71e,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/اتحادیه-اروپا-ai-act-2025-را-با-kill-switch-برای-مدلهای-front#article","headline":"اتحادیه اروپا AI Act 2025 را با Kill Switch برای مدل‌های frontier اجرایی کرد","description":"OpenAI و Google اعلام کردند مدل‌های frontier را در اروپا محدود یا مسدود می‌کنند، شکاف دیجیتال بزرگ‌تر می‌شود.","inLanguage":"en-US","datePublished":"2025-11-20T07:54:53.000Z","dateModified":"2025-11-20T07:56:32.000Z","articleSection":"تکنولوژی","keywords":"AI, Anthropic, Claude, EU AI Act, Gemini, Google, GPT, GPU, Grok, LLaMA, Meta, OpenAI, xAI, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/اتحادیه-اروپا-ai-act-2025-را-با-kill-switch-برای-مدلهای-front"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/اتحادیه-اروپا-ai-act-2025-را-با-kill-switch-برای-مدلهای-front#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"تکنولوژی","item":"https://amirmotefaker.ir/en/news/اتحادیه-اروپا-ai-act-2025-را-با-kill-switch-برای-مدلهای-front"}]}]}4:T2d65,<p>کمیسیون اروپا نسخه نهایی AI Act را با الزام <a href="https://www.euractiv.com/news/commission-proposes-delaying-key-part-of-eus-ai-rules/" target="_blank">kill switch</a> برای مدل‌های بالای ۱۰^۲۶ FLOP (مانند GPT-5, Gemini 2, Claude 4) تصویب کرد. از ۱ فوریه ۲۰۲۶ هر شرکت باید نهاد ارزیابی مستقل اروپایی داشته باشد و جریمه تا ۷٪ گردش جهانی. <strong>تأثیر</strong>: OpenAI و Google اعلام کردند مدل‌های frontier را در اروپا محدود یا مسدود می‌کنند – شکاف دیجیتال بزرگ‌تر می‌شود.</p>
+
+<p>۱۹ نوامبر کمیسیون اروپا نسخه نهایی و لازم‌الاجرا <strong>European Artificial Intelligence Act 2025</strong> را منتشر و امروز (۲۰ نوامبر) رسماً در Official Journal اتحادیه اروپا ثبت کرد. این قانون از <strong>۱ فوریه ۲۰۲۶</strong> اجرایی می‌شود و سخت‌گیرانه‌ترین مقررات جهانی برای مدل‌های هوش مصنوعی بزرگ (General-Purpose AI Models – GPAI) است. مهم‌ترین ویژگی جدید: <strong>مکانیزم Kill Switch</strong> که به دولت‌های عضو اجازه می‌دهد در شرایط اضطراری (مثل malicious use یا ریسک systemic) مدل را در کل اتحادیه مسدود یا خاموش کنند.</p>
+
+<p>این قانون مستقیماً GPT-5, Gemini 2/Ultra, Claude 4, Grok-5, Llama-4 و هر مدل بعدی با قدرت محاسباتی بیش از <strong>۱۰^۲۶ FLOP</strong> در آموزش را هدف قرار داده.</p>
+
+<h4>۱. تغییرات کلیدی نسبت به نسخه ۲۰۲۴ (جدول مقایسه دقیق)</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>مورد</th>
+<th>AI Act 2024 (قدیمی)</th>
+<th>AI Act 2025 (جدید – اجرایی از ۱ فوریه ۲۰۲۶)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>آستانه مدل‌های Systemic Risk</td>
+<td>۱۰^۲۵ FLOP</td>
+<td>۱۰^۲۶ FLOP + هر مدلی که بیش از ۱۵,۰۰۰ کاربر enterprise فعال در EU داشته باشد</td>
+</tr>
+<tr>
+<td>ارزیابی ریسک</td>
+<td>خوداظهاری + گزارش سالانه</td>
+<td>ارزیابی اجباری توسط نهادهای مجاز اروپایی (Notified Bodies) + انتشار عمومی گزارش کامل</td>
+</tr>
+<tr>
+<td>Red Teaming مستقل</td>
+<td>داوطلبانه</td>
+<td>اجباری قبل از انتشار + حداقل ۳ نهاد مستقل + گزارش عمومی</td>
+</tr>
+<tr>
+<td>Kill Switch</td>
+<td>وجود نداشت</td>
+<td>دولت‌های عضو می‌توانند در شرایط اضطراری (malicious use, systemic risk) مدل را در کل اتحادیه مسدود کنند</td>
+</tr>
+<tr>
+<td>گزارش‌دهی فنی</td>
+<td>خلاصه سالانه</td>
+<td>هر ۶ ماه + گزارش کامل (شامل dataset card, energy consumption, training data summary)</td>
+</tr>
+<tr>
+<td>جریمه</td>
+<td>تا ۶٪ گردش جهانی یا ۳۵ میلیون یورو</td>
+<td>تا ۷٪ گردش جهانی یا ۵۰ میلیون یورو + جریمه روزانه تا ۱ میلیون یورو در صورت عدم همکاری</td>
+</tr>
+<tr>
+<td>مدل‌های Open-Source</td>
+<td>معافیت تقریباً کامل</td>
+<td>معافیت فقط اگر وزن‌ها + کد آموزش + documentation کامل + dataset card منتشر شده باشد</td>
+</tr>
+<tr>
+<td>زمان‌بندی اجرا</td>
+<td>از اوت ۲۰۲۶</td>
+<td>بخش GPAI از ۱ فوریه ۲۰۲۶ (۶ ماه زودتر)</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h4>۲. واکنش‌های فوری شرکت‌های آمریکایی (تا ۲۰ نوامبر عصر)</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>شرکت</th>
+<th>واکنش رسمی</th>
+<th>اقدام احتمالی تا فوریه ۲۰۲۶</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenAI</td>
+<td>Sam Altman: «این قانون نوآوری را می‌کشد. ما مجبوریم نسخه اروپایی ضعیف‌تر بسازیم یا خارج شویم»</td>
+<td>احتمال ایجاد شرکت تابعه در ایرلند + محدود کردن o3-pro/GPT-5 به ۱۰^۲۵ FLOP در EU</td>
+</tr>
+<tr>
+<td>Google</td>
+<td>Sundar Pichai: «متأسفیم که اروپا خودش را از فناوری آینده محروم می‌کند»</td>
+<td>استفاده از Google Cloud EU-only + کاهش قابلیت reasoning در Gemini برای کاربران اروپایی</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td>Dario Amodei: «ایمنی مهم است، اما این قانون بیش از حد سخت‌گیرانه است»</td>
+<td>احتمال خروج کامل از بازار enterprise اروپا (مانند Meta با Llama 3.1)</td>
+</tr>
+<tr>
+<td>Meta</td>
+<td>Yann LeCun: «این قانون فقط به نفع چین است»</td>
+<td>ادامه انتشار کامل open-source برای حفظ معافیت</td>
+</tr>
+<tr>
+<td>xAI</td>
+<td>Elon Musk: «خوشحالم که xAI در آمریکا است»</td>
+<td>احتمال نادیده گرفتن کامل بازار اروپا (هنوز enterprise بزرگ ندارد)</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h4>۳. سناریوهای محتمل تا پایان ۲۰۲۶</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>سناریو</th>
+<th>احتمال (برآورد من)</th>
+<th>توضیح</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>خروج یا محدودسازی شدید</td>
+<td>۶۵٪</td>
+<td>OpenAI/Google مدل‌های frontier را در EU مسدود یا به نسخه‌های قدیمی‌تر محدود می‌کنند → شکاف دیجیتال</td>
+</tr>
+<tr>
+<td>ایجاد شرکت‌های تابعه EU</td>
+<td>۲۵٪</td>
+<td>مثل GDPR، شرکت‌های جداگانه در ایرلند/هلند می‌سازند و مدل‌های «EU-compliant» ضعیف‌تر ارائه می‌دهند</td>
+</tr>
+<tr>
+<td>مذاکره و تعدیل قانون</td>
+<td>۱۰٪</td>
+<td>فشار آمریکا/لابی شرکت‌ها باعث تعویق یا تعدیل kill switch می‌شود (مانند مذاکرات ۲۰۲۳-۲۰۲۴)</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h4>۴. برندگان و بازندگان واقعی</h4>
+
+<p><strong>برندگان</strong>:</p>
+
+<ul>
+<li>شرکت‌های open-source اروپایی (Mistral, AlephAlpha) که معافیت کامل دارند</li>
+
+<li>چین (Baidu, Alibaba, Huawei) که حالا بازار enterprise اروپا را بدون رقیب آمریکایی می‌گیرند</li>
+
+<li>ارائه‌دهندگان ابری اروپایی (OVH, Scaleway)</li>
+</ul>
+
+<p><strong>بازندگان</strong>:</p>
+
+<ul>
+<li>شهروندان و شرکت‌های اروپایی که به مدل‌های ضعیف‌تر دسترسی خواهند داشت</li>
+
+<li>نوآوری AI در اروپا (سرمایه‌گذاری VC در AI اروپا در ۲۰۲۵ فقط ۹ میلیارد دلار بود vs ۱۳۰ میلیارد آمریکا)</li>
+</ul>
+
+<h4>۵. نتیجه‌گیری و پیش‌بینی</h4>
+
+<p>AI Act 2025 اروپا رسماً اعلام کرد: <strong>«ایمنی &gt; سرعت»</strong>. این قانون یا باعث می‌شود اروپا به «صحرای هوش مصنوعی» تبدیل شود (مانند GDPR که برخی شرکت‌ها اروپا را ترک کردند) یا مجبور کند شرکت‌ها دو نسخه مدل بسازند: یکی کامل برای آمریکا/چین و یکی محدود برای اروپا.</p>
+
+<p>در هر صورت، <strong>سال ۲۰۲۶ سال شکاف دیجیتال بزرگ بین قاره‌ها</strong> خواهد بود. چین و آمریکا با سرعت کامل جلو می‌روند، اروپا با ترمز دستی.</p>
+
+<p>اگر متن کامل ۲۱۲ صفحه‌ای قانون یا واکنش‌های دقیق‌تر Altman/Pichai رو می‌خوای، بگو برات بفرستم! 🇪🇺🚫🤖</p>
+
+<p><strong>منابع کلیدی</strong>:</p>
+
+<ul>
+<li>متن رسمی AI Act 2025 – Official Journal of the EU (۲۰ نوامبر ۲۰۲۵)</li>
+
+<li>بیانیه کمیسیون اروپا (۱۹-۲۰ نوامبر)</li>
+
+<li>واکنش‌های Altman, Pichai, Musk در X (۲۰ نوامبر ۲۰۲۵)</li>
+</ul>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p>۷-فاطر:<br><strong>پرایم سیستم، طراحی و تولید سخت افزار کامپیوتر</strong><br>انتقال و توسعه تکنولوژی های بروز در جهت تولید داخلی، محصولات باکیفیت قابل رقابت برند های مطرح خارجی باقیمت‌منصفانه، خدمات پس از فروش متفاوت و گارانتی تعویض بی‌قید و شرط</p>
+
+<p>پرایم سیستم | پلتفرم ابری حسابداری و مالی، سخت افزار و لوازم جانبی</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تکنولوژی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-11-20T07:54:53.000Z","children":"November 20, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","تکنولوژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تکنولوژی"}],["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}],["$","span","قانونگذاری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"قانونگذاری"}]]]}],["$","h1",null,{"children":"اتحادیه اروپا AI Act 2025 را با Kill Switch برای مدل‌های frontier اجرایی کرد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"OpenAI و Google اعلام کردند مدل‌های frontier را در اروپا محدود یا مسدود می‌کنند، شکاف دیجیتال بزرگ‌تر می‌شود."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+29:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2a:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","claude",{"children":["$","bdi",null,{"children":["#","Claude"]}]}],["$","span","eu-ai-act",{"children":["$","bdi",null,{"children":["#","EU AI Act"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","gpt",{"children":["$","bdi",null,{"children":["#","GPT"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10980",{"href":"/en/news/سرمایهگذاری-معنوی-و-چشمانداز-عمیق","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-22T10:16:42.000Z","children":"November 22, 2025"}],["$","h3",null,{"children":"سرمایه‌گذاری معنوی و چشم‌انداز عمیق‌تر گوگل: اشاره Hassabis به “بزرگ‌ترین عرضه AI در ۲۰۲۵”"}],["$","p",null,{"children":"این حرکت می‌تواند نشانه‌ی آن باشد که گوگل، نه فقط مدل‌های LLM سطح بالا را توسعه می‌دهد، بلکه در حال آماده‌سازی یک پلن گسترده برای سیستم‌های هوش مصنوعی پیشرفته‌تر در آینده است، احتمالا با هدف AGI ساده‌تر یا هوش تعاملی‌تر."}]]}],["$","$L3","legacy-10764",{"href":"/en/news/سرمایهگذاریهای-ai-غولهای-فناوری-ر","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-17T07:33:13.000Z","children":"November 17, 2025"}],["$","h3",null,{"children":"سرمایه‌گذاری‌های AI غول‌های فناوری را ضعیف‌تر می‌کند"}],["$","p",null,{"children":"سرمایه‌گذاران را وادار به بازنگری در ارزش‌گذاری شرکت‌های tech می‌کند و ممکن است به تمرکز بیشتر بر AI سودآور (مانند ابزارهای کاربردی) منجر شود، در حالی که استارت‌آپ‌های کوچک‌تر فرصت رشد پیدا می‌کنند."}]]}],["$","$L3","legacy-10125",{"href":"/en/news/anthropic-با-گوگل-توافقی-چندمیلیارد-دلاری-برا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-26T08:49:01.000Z","children":"October 26, 2025"}],["$","h3",null,{"children":"Anthropic با گوگل توافقی چندمیلیارد دلاری برای استفاده از تراشه‌های TPU امضا کرد"}],["$","p",null,{"children":"این قرارداد نشان‌دهنده رقابت شدید در بازار سخت‌افزار AI است؛ Anthropic می‌خواهد وابستگی به انویدیا را کاهش دهد و تنوع تأمین‌کنندگان را افزایش دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/anthropic-اولین-حمله-سایبری-کاملاً-ai-orchestrated-توسط-هکر","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Anthropic اولین حمله سایبری کاملاً AI-orchestrated توسط هکرهای چینی را متوقف کرد"}]]}],["$","$L3",null,{"href":"/en/news/گزارش-mckinsey-هزینه-جهانی-ai-در-۲۰۲۵-به-۵۰۰-میلی","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"گزارش McKinsey: هزینه جهانی AI در ۲۰۲۵ به ۵۰۰ میلیارد دلار رسید"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"اتحادیه اروپا AI Act 2025 را با Kill Switch برای مدل‌های frontier اجرایی کرد | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"OpenAI و Google اعلام کردند مدل‌های frontier را در اروپا محدود یا مسدود می‌کنند، شکاف دیجیتال بزرگ‌تر می‌شود."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-ai-act-2025-%D8%B1%D8%A7-%D8%A8%D8%A7-kill-switch-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-front/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-ai-act-2025-%D8%B1%D8%A7-%D8%A8%D8%A7-kill-switch-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-front/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-ai-act-2025-%D8%B1%D8%A7-%D8%A8%D8%A7-kill-switch-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-front/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-ai-act-2025-%D8%B1%D8%A7-%D8%A8%D8%A7-kill-switch-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-front/"}],["$","meta","16",{"property":"og:title","content":"اتحادیه اروپا AI Act 2025 را با Kill Switch برای مدل‌های frontier اجرایی کرد"}],["$","meta","17",{"property":"og:description","content":"OpenAI و Google اعلام کردند مدل‌های frontier را در اروپا محدود یا مسدود می‌کنند، شکاف دیجیتال بزرگ‌تر می‌شود."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-ai-act-2025-%D8%B1%D8%A7-%D8%A8%D8%A7-kill-switch-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%AF%D9%84%D9%87%D8%A7%DB%8C-front/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"اتحادیه اروپا AI Act 2025 را با Kill Switch برای مدل‌های frontier اجرایی کرد"}],["$","meta","25",{"property":"og:type","content":"article"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}]}],"$L28"]}]
+f:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+15:true
+2b:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","26",{"property":"article:published_time","content":"2025-11-20T07:54:53.000Z"}]
+1c:["$","meta","27",{"property":"article:modified_time","content":"2025-11-20T07:56:32.000Z"}]
+1d:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1e:["$","meta","29",{"name":"twitter:title","content":"اتحادیه اروپا AI Act 2025 را با Kill Switch برای مدل‌های frontier اجرایی کرد"}]
+1f:["$","meta","30",{"name":"twitter:description","content":"OpenAI و Google اعلام کردند مدل‌های frontier را در اروپا محدود یا مسدود می‌کنند، شکاف دیجیتال بزرگ‌تر می‌شود."}]
+20:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+21:["$","meta","32",{"name":"twitter:image:alt","content":"اتحادیه اروپا AI Act 2025 را با Kill Switch برای مدل‌های frontier اجرایی کرد"}]
+22:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+23:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+24:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+25:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+26:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+27:["$","$L2b","38",{}]
+28:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

@@ -1,0 +1,564 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T695,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/همکاری-openai-با-اوراکل-برای-افزایش-ظرفیت-مر#article","headline":"همکاری OpenAI با اوراکل برای افزایش ظرفیت مرکز داده به ۴.۵ گیگاوات","description":"اوراکل بیش از ۲ میلیون تراشه برای اجرای حجم کاری هوش مصنوعی تأمین خواهد کرد.","inLanguage":"fa-IR","datePublished":"2025-07-23T18:41:23.000Z","dateModified":"2025-07-23T18:53:20.000Z","articleSection":"تکنولوژی","keywords":"AI, Microsoft, Nvidia, OpenAI, Oracle, SoftBank, Stargate, هوش مصنوعی","wordCount":2000,"timeRequired":"PT10M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/همکاری-openai-با-اوراکل-برای-افزایش-ظرفیت-مر"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/همکاری-openai-با-اوراکل-برای-افزایش-ظرفیت-مر#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تکنولوژی","item":"https://amirmotefaker.ir/fa/news/همکاری-openai-با-اوراکل-برای-افزایش-ظرفیت-مر"}]}]}4:T68d2,<ul>
+<li><a href="https://openai.com/index/stargate-advances-with-partnership-with-oracle/" target="_blank"><strong>OpenAI</strong> </a>با <a href="https://timesofindia.indiatimes.com/technology/tech-news/openai-ceo-sam-altman-shares-photos-of-gigantic-stargate-ai-project-easy-to-throw-around-numbers-but/articleshow/122840784.cms" target="_blank"><strong>Oracle</strong></a> همکاری می‌کند تا ظرفیت مراکز داده پروژه &#8220;<a href="https://www.engadget.com/ai/openai-partners-with-oracle-to-built-out-45-gigawatts-in-data-center-capacity-143423570.html?guccounter=1&amp;guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&amp;guce_referrer_sig=AQAAAAJPKIue8q67eysWauLADgB5oSCSi1_Z02LBbDJcn0d9u8_cRfDyhGIcj5Sh1-Cc-ZiM2WBqU4ih3hOpUJtjZdftUvMohC90cmjGSbQUOmpa_5yAFcXFl9HlkE4f_DkEqMZlEq4-LsEJS_5CeZb5CfCZqr3ljYedKy3rf0Yxudr3" target="_blank">Stargate</a>&#8221; را<a href="https://www.axios.com/2025/07/23/openai-data-centers-stargate" target="_blank"> <strong>۴.۵ گیگاوات</strong></a> دیگر توسعه دهد. این پروژه اکنون بیش از <strong>۵ گیگاوات</strong> در ظرفیت را شامل می‌شود و میزبان بیش از <a href="https://www.marketwatch.com/story/as-oracles-stock-falls-in-the-wake-of-stargate-developments-heres-one-big-question-for-investors-42f4f3cd" target="_blank"><strong>۲ میلیون چیپ هوش مصنوعی</strong></a> خواهد بود.</li>
+
+<li>پروژه Stargate، یک مشارکت بین‌المللی به ارزش نهایی تا <strong>۵۰۰ میلیارد دلار</strong> است، با مشارکت‌هایی مانند SoftBank، Microsoft، CoreWeave و Oracle.</li>
+</ul>
+<hr>
+<h3>اهمیت استراتژیک</h3>
+
+<ol>
+<li><strong>تقویت توان محاسباتی ملی برای AI</strong>: توسعه زیرساخت‌های بسیار بزرگ داده، آمریکا را برای باقی ماندن در رقابت جهانی AI در موضع برتر قرار می‌دهد.</li>
+
+<li><strong>ری‌این‌داستریالیزیشن دیجیتال</strong>: بازگشت سرمایه به بخش‌های صنعت مانند ساخت دیتاسنتر، شبکه و انرژی با هدف پشتیبانی از هوش مصنوعی.</li>
+
+<li><strong>ایجاد اشتغال</strong>: تخمین زده می‌شود بیش از <strong>۱۰۰,۰۰۰ شغل</strong> مستقیم ایجاد شود، در زمینه‌های ساخت و بهره‌برداری دیتاسنتر.</li>
+</ol>
+<hr>
+<h3>جزئیات اقتصادی و مالی</h3>
+
+<ul>
+<li><strong>قرارداد پرده‌ای</strong>: OpenAI با Oracle قرار است <strong>۳۰ میلیارد دلار درآمد سالانه</strong> در قالب سرویس دیتاسنتر به‌دست آورد.</li>
+
+<li><strong>اوراکل</strong> برای تأمین زیرساخت و چیپ‌های Nvidia هزینه‌ای بالغ‌بر <strong>۴۰ میلیارد دلار تا سال ۲۰۲۸</strong> در نظر گرفته است.</li>
+
+<li><strong>ریسک نقدینگی اوراکل</strong>: عکس‌العمل اولیه بازار سهام منفی بود؛ سهام اوراکل ۲–۳٪ افت کرد، اما تحلیلگران همچنان آینده آن را مثبت ارزیابی کردند.</li>
+</ul>
+<hr>
+<h3>چالش‌ها و ریسک‌ها</h3>
+
+<ul>
+<li><strong>تأخیرها و اختلافات داخلی</strong>: مشارکت Stargate با SoftBank در مراحل اولیه تاخیر و اختلافاتی داشته، اما با حضور Oracle، جهت‌گیری پروژه تثبیت شد.</li>
+
+<li><strong>هزینه‌های بالا و نیاز به تأمین مالی سنگین</strong>: برای موفقیت باید میلیاردها دلار سرمایه جذب شده و نقدینگی تأمین شود.</li>
+
+<li><strong>تأثیر زیست‌محیطی</strong>: افزایش مراکز داده افزایش مصرف برق و انتشار کربن را به همراه دارد؛ بر اساس گزارش دانشگاهی، دیتاسنترهای آمریکا بیش از ۴٪ مصرف برق را به خود اختصاص داده‌اند.</li>
+</ul>
+<hr>
+<h3>عمق فنی پروژه</h3>
+
+<ul>
+<li><strong>چیپ‌ها</strong>: بیش از <strong>۲ میلیون چیپ Nvidia GB200/Blackwell</strong> برای پردازش AI مستقر خواهد شد.</li>
+
+<li><strong>زیرساخت چند ایالتی</strong>: مکان‌هایی چون تگزاس، میشیگان، ویسکانسین و وایومینگ هدف توسعه‌های بعدی هستند.</li>
+
+<li><strong>زنجیره تأمین حرفه‌ای</strong>: Oracle نقش اصلی در ساخت دیتاسنتر و تأمین چیپ‌ها را ایفا می‌کند، در حالی که CoreWeave و SoftBank نیز در Stargate مشارکت دارند.</li>
+</ul>
+<hr>
+<h3>چشم‌انداز آینده</h3>
+
+<ul>
+<li>تا پایان دهه، <strong>ظرفیت ۱۰ گیگاوات</strong> محاسباتی و سرمایه‌گذاری بالغ‌بر <strong>۵۰۰ میلیارد دلار</strong> در پروژه Stargate تحقق خواهد یافت.</li>
+
+<li><strong>تداوم تمرکز دولت بر امنیت فناوری</strong>: این پروژه در راستای حفظ رقابت با چین و تأمین زیرساخت داخلی AI مورد حمایت قرار گرفته.</li>
+
+<li><strong>پتانسیل کاهش وابستگی خارجی</strong>: با توسعه داخلی سخت‌افزار و زیرساخت، آمریکا را در مقابل محدودیت‌های جهانی مقاوم‌تر می‌سازد.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی تحلیلی</h3>
+
+<p>این همکاری، فصل جدیدی از مقیاس‌سازی زیرساخت AI در آمریکا را رقم زده است. ویژگی‌های متمایز آن عبارت‌اند از:</p>
+
+<ul>
+<li><strong>ابعاد بسیار بزرگ</strong> در ظرفیت محاسباتی (گیگاوات و میلیون‌ها چیپ)</li>
+
+<li><strong>سرمایه‌گذاری جسورانه اقتصادی</strong> با مشارکت بازیگران بزرگ مثل Oracle و SoftBank</li>
+
+<li><strong>جایگاه ملی در رقابت فناوری جهانی</strong> و بازسازی صنعتی اقتصادی هوش مصنوعی</li>
+</ul>
+
+<p>اگر دوست داری، می‌توانیم این تحلیل را به مدل بومی‌سازی ایران تدوین کنیم، یا برای آماده‌سازی پرزنت جذاب سرمایه‌گذاری استفاده کنیم.</p>
+
+<h4>Oracle یکی از بزرگ‌ترین شرکت‌های فناوری اطلاعات در جهان است که طی دهه‌ها، زیرساخت‌های عظیم و تجربه‌ گسترده‌ای در حوزه <strong>پایگاه‌های داده، خدمات ابری (Cloud)، امنیت سایبری، زیرساخت سخت‌افزاری و نرم‌افزاری سازمانی</strong> به‌دست آورده است. همکاری اخیر Oracle با OpenAI برای توسعه ظرفیت دیتاسنترها تا <strong>۴۵ گیگاوات</strong> یک گام بزرگ است که نقش مهم Oracle را در آینده زیرساخت AI روشن‌تر می‌کند.</h4>
+
+<p>در ادامه، ظرفیت‌ها و توانمندی‌های Oracle که می‌توانند به OpenAI کمک کنند را در ۵ حوزه کلیدی بررسی می‌کنیم:</p>
+<hr>
+<h3>🔹 1. زیرساخت ابری فوق‌مقیاس (Hyperscale Cloud Infrastructure)</h3>
+
+<ul>
+<li><strong>Oracle Cloud Infrastructure (OCI)</strong> یکی از رقابتی‌ترین پلتفرم‌های ابری در سطح جهانی است.</li>
+
+<li>در مقایسه با AWS و Azure، OCI مزیت‌هایی از جمله <strong>پهنای باند بیشتر (higher throughput)</strong>، تأخیر کمتر، و هزینه کمتر برای I/O دارد.</li>
+
+<li>OCI به‌طور خاص برای اجرای بارهای کاری سنگین مانند آموزش مدل‌های زبانی بزرگ (LLMها) و مدل‌های هوش مصنوعی بهینه‌سازی شده است.</li>
+
+<li>همکاری با <strong>NVIDIA</strong> برای ارائه دسترسی مستقیم به <strong>GPUهای A100 و H100</strong> در دیتاسنترهای خود.</li>
+</ul>
+
+<p><strong>مزیت برای OpenAI:</strong><br>اجرای آموزش مدل‌های بسیار بزرگ با هزینه کمتر و سرعت بالاتر نسبت به رقبا.</p>
+<hr>
+<h3>🔹 2. مراکز داده قابل توسعه و سبز (Green + Scalable Data Centers)</h3>
+
+<ul>
+<li>Oracle دارای مراکز داده با طراحی مدولار و بهینه برای مصرف انرژی است.</li>
+
+<li>در پروژه جدید مشترک با OpenAI، هدف توسعه دیتاسنترهایی با ظرفیت <strong>۴۵ گیگاوات انرژی</strong> است. این عدد معادل ده‌ها برابر بزرگ‌ترین دیتاسنترهای کنونی جهان است.</li>
+
+<li>Oracle در زمینه استفاده از انرژی‌های تجدیدپذیر و خنک‌کننده‌های پیشرفته برای مصرف بهینه برق نیز پیشرو است.</li>
+</ul>
+
+<p><strong>مزیت برای OpenAI:</strong><br>تأمین پایدار انرژی، مقیاس‌پذیری بالا، و تطابق با نیازهای آینده برای اجرای مدل‌هایی مانند GPT-5 و فراتر از آن.</p>
+<hr>
+<h3>🔹 3. تجربه در مدیریت داده و امنیت (Database + Security)</h3>
+
+<ul>
+<li>Oracle یکی از بزرگ‌ترین ارائه‌دهندگان پایگاه داده‌های سازمانی است.</li>
+
+<li>تجربه دهه‌ها در مدیریت داده‌های حساس (بانک‌ها، بیمارستان‌ها، دولت‌ها).</li>
+
+<li>راه‌حل‌های امنیتی قوی در برابر حملات سایبری و نشت داده.</li>
+
+<li>پشتیبانی از پردازش Real-time، Data Warehousing و تحلیل‌های پیشرفته.</li>
+</ul>
+
+<p><strong>مزیت برای OpenAI:</strong><br>امنیت بیشتر در محافظت از داده‌های حساس، مدیریت حجم عظیم داده‌های آموزشی و inference در مقیاس سازمانی.</p>
+<hr>
+<h3>🔹 4. همکاری‌های استراتژیک و حضور جهانی</h3>
+
+<ul>
+<li>Oracle دارای مشتریان کلان در صنایع بانکداری، سلامت، دفاعی و انرژی است.</li>
+
+<li>دیتاسنترهای مستقر در ایالات متحده، اروپا، آسیا و خاورمیانه.</li>
+
+<li>توانایی تأمین فنی و قراردادی برای deployment مدل‌های OpenAI در محیط‌های خاص مشتریان (مثلاً محیط‌های امنیتی یا بسته).</li>
+</ul>
+
+<p><strong>مزیت برای OpenAI:</strong><br>دسترسی به بازارهای شرکتی (Enterprise) از طریق شبکه Oracle، و استقرار ایمن در صنایع حساس.</p>
+<hr>
+<h3>🔹 5. ظرفیت مالی و سرمایه‌گذاری</h3>
+
+<ul>
+<li>Oracle یکی از شرکت‌های دارای ذخایر نقدی بالا است و در پروژه‌های بزرگ سرمایه‌گذاری بلندمدت می‌کند.</li>
+
+<li>در همکاری با OpenAI و Microsoft، Oracle هزینه‌های زیرساختی سنگینی را برای ساخت دیتاسنترهای جدید تقبل کرده است.</li>
+
+<li>پیش‌بینی می‌شود تا <strong>میلیاردها دلار</strong> طی چند سال آینده برای این پروژه صرف شود.</li>
+</ul>
+
+<p><strong>مزیت برای OpenAI:</strong><br>سرمایه‌گذاری مشترک با ریسک کمتر، تأمین زیرساخت بدون نیاز به سرمایه‌گذاری مستقیم زیاد از سوی OpenAI.</p>
+
+<h3>جمع‌بندی تحلیلی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>حوزه همکاری</th>
+<th>نقش Oracle</th>
+<th>مزیت برای OpenAI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cloud Infrastructure</td>
+<td>ارائه GPUهای فوق‌قدرتمند و پردازش سنگین</td>
+<td>افزایش سرعت آموزش مدل‌ها و inference</td>
+</tr>
+<tr>
+<td>Data Center Power</td>
+<td>توسعه ۴۵ گیگاوات دیتاسنتر</td>
+<td>مقیاس‌پذیری عظیم برای نسل‌های بعدی GPT</td>
+</tr>
+<tr>
+<td>Database + Security</td>
+<td>امنیت داده و انطباق با قوانین</td>
+<td>اعتماد سازمان‌ها برای پذیرش مدل‌های OpenAI</td>
+</tr>
+<tr>
+<td>Global Reach</td>
+<td>دسترسی به مشتریان بزرگ و حساس</td>
+<td>نفوذ در صنایع مالی، پزشکی، دولتی</td>
+</tr>
+<tr>
+<td>سرمایه‌گذاری</td>
+<td>تقبل هزینه‌های دیتاسنتر و توسعه</td>
+<td>توسعه بدون محدودیت بودجه‌ای</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>همکاری بزرگ <strong>OpenAI و Oracle</strong> برای ایجاد ظرفیت ۴۵ گیگاواتی در دیتاسنترها، فراتر از یک مشارکت ساده تکنولوژیک است؛ این حرکت، نمایانگر آغاز <strong>دور جدیدی از هم‌افزایی زیرساختی برای آینده هوش مصنوعی</strong> است. اگر بخواهیم <strong>از این الگو در ایران و منطقه غرب آسیا الگوبرداری کنیم</strong>، باید ابتدا سناریوهای قابل تطبیق را تحلیل و سپس شرکت‌های بالقوه داخلی را شناسایی کنیم.</p>
+
+<h3>تحلیل سناریوهای استفاده از همکاری OpenAI و Oracle در ایران یا منطقه</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>سناریو</th>
+<th>کاربرد در بازار ایران/منطقه</th>
+<th>الزامات بومی‌سازی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>۱. توسعه مدل‌های زبانی ملی</strong></td>
+<td>ایجاد LLMهای بومی مانند &#8220;فارسا&#8221; یا مدل‌های تخصصی (پزشکی، حقوقی)</td>
+<td>GPU سرور داخلی، مراکز داده امن، پشتیبانی زیرساختی مثل ابر آروان یا آسیاتک</td>
+</tr>
+<tr>
+<td><strong>۲. پشتیبانی از چت‌بات‌های خدمات عمومی</strong></td>
+<td>چت‌بات‌ در آموزش، بانکداری، دولت الکترونیک، بیمه</td>
+<td>دسترسی API ایمن، احراز هویت با سطوح کاربری متفاوت، همکاری با نهادهای حاکمیتی</td>
+</tr>
+<tr>
+<td><strong>۳. آموزش هوش مصنوعی برای شرکت‌های ایرانی</strong></td>
+<td>Fine-tune مدل‌ها روی داده‌های فارسی، توسعه محصولات SaaS</td>
+<td>نیاز به دیتا مارکت قابل اعتماد، تیم‌های آموزش‌دهنده و زیرساخت ابری قابل کنترل</td>
+</tr>
+<tr>
+<td><strong>۴. توسعه پلتفرم‌های داخلی مانند Azure یا OCI</strong></td>
+<td>ایجاد پلتفرم بومی Cloud AI با ابزارهای خودکارسازی ML</td>
+<td>مدل سرمایه‌گذاری مشترک بین بخش خصوصی و دولتی، الزامات امنیت داده</td>
+</tr>
+<tr>
+<td><strong>۵. راه‌اندازی مراکز داده سبز (Green Data Centers)</strong></td>
+<td>کاهش هزینه انرژی و سازگاری با تغییرات اقلیمی</td>
+<td>بازیابی حرارتی، بهره‌گیری از انرژی خورشیدی در مناطق مرکزی یا جنوب کشور</td>
+</tr>
+<tr>
+<td><strong>۶. صادرات خدمات AI به کشورهای منطقه</strong></td>
+<td>سرویس AI فارسی-عربی برای قطر، عراق، لبنان، افغانستان</td>
+<td>پشتیبانی از چندزبانگی، هماهنگی با مقررات صادرات فناوری</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>چه شرکت‌هایی در ایران می‌توانند از این الگو الگوبرداری کنند؟</h3>
+
+<h4>۱. <strong>ابر آروان</strong></h4>
+
+<ul>
+<li>تخصص: Cloud و CDN، دیتاسنتر مجازی</li>
+
+<li>امکان: می‌تواند نقش <strong>Oracle Cloud ایران</strong> را ایفا کند.</li>
+
+<li>فرصت: ارائه زیرساخت برای میزبانی مدل‌های LLM فارسی</li>
+</ul>
+
+<h4>۲. <strong>فن‌آوا / آسیاتک / شاتل / های‌وب</strong></h4>
+
+<ul>
+<li>تخصص: دیتاسنتر، زیرساخت شبکه</li>
+
+<li>امکان: تامین بخشی از ظرفیت دیتاسنتر مورد نیاز برای مدل‌های سنگین AI</li>
+
+<li>فرصت: همکاری با استارتاپ‌های AI در راه‌اندازی پلتفرم بومی</li>
+</ul>
+
+<h4>۳. <strong>شرکت‌های فناور محور دانشگاهی (مثلاً وابسته به شریف، تهران، صنعتی اصفهان)</strong></h4>
+
+<ul>
+<li>تخصص: تیم‌های فنی و تحقیقاتی هوش مصنوعی</li>
+
+<li>امکان: توسعه مدل، ریزتنظیم، ساخت دیتاست، پژوهش</li>
+</ul>
+
+<h4>۴. <strong>شرکت‌های نرم‌افزاری بزرگ مثل داتین، فناپ، حصین، یا توسن</strong></h4>
+
+<ul>
+<li>تخصص: نرم‌افزارهای بانکی و دولتی</li>
+
+<li>امکان: یکپارچه‌سازی AI در سرویس‌های پرکاربرد روزمره (مالی، قضایی، بیمه)</li>
+</ul>
+
+<h4>۵. <strong>مراکز رشد و استارتاپ‌های هوش مصنوعی مثل &#8220;هوما&#8221; یا &#8220;دیدیوب&#8221;</strong></h4>
+
+<ul>
+<li>تخصص: توسعه LLMهای سفارشی، سرویس‌های NLP</li>
+
+<li>امکان: الگوبرداری از OpenAI با تمرکز بر fine-tuning و کاربردهای بومی</li>
+</ul>
+
+<h3>جمع‌بندی تحلیلی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>محور</th>
+<th>OpenAI + Oracle</th>
+<th>الگوی بومی‌شده در ایران</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>قدرت محاسباتی</td>
+<td>دیتاسنتر ۴۵ گیگاواتی</td>
+<td>نیاز به دیتاسنترهای Tier3 داخلی</td>
+</tr>
+<tr>
+<td>سرمایه‌گذاری</td>
+<td>میلیارد دلاری با چند تامین‌کننده برق</td>
+<td>سرمایه‌گذاری مشترک دولتی-خصوصی</td>
+</tr>
+<tr>
+<td>کاربرد</td>
+<td>مدل‌های چندزبانه، آموزش، inference real-time</td>
+<td>مدل‌های فارسی، کاربرد در دولت، آموزش و سلامت</td>
+</tr>
+<tr>
+<td>الزامات</td>
+<td>امنیت، برق، خنک‌سازی، IP محفوظ</td>
+<td>دیتاسنتر داخلی، انطباق با حاکمیت داده، GPU cluster امن</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>پیشنهاد استراتژیک</h3>
+
+<p>برای الگوبرداری مؤثر از همکاری OpenAI-Oracle، <strong>باید یک کنسرسیوم ملی AI</strong> ایجاد شود شامل:</p>
+
+<ul>
+<li>یک پلتفرم زیرساخت (ابر آروان یا آسیاتک)</li>
+
+<li>یک بخش پژوهشی (دانشگاه‌ها)</li>
+
+<li>چند توسعه‌دهنده سرویس (استارتاپ‌ها)</li>
+
+<li>حمایت نهادی از مرکز هوش مصنوعی ریاست‌جمهوری یا وزارت ارتباطات</li>
+</ul>
+
+<p><strong>نقشه عملیاتی (Roadmap) همکاری بین شرکت‌های ایرانی برای توسعه زیرساخت و مدل‌های بومی مشابه OpenAI با مشارکت‌هایی شبیه به همکاری Oracle و OpenAI</strong>، باید ابتدا پتانسیل بازیگران ایرانی در چند لایه بررسی شود:<br>زیرساخت ابری، توسعه مدل‌های زبانی، استفاده از داده‌های بومی، و بازار هدف (مثل آموزش، سلامت، مالی، صنعتی).</p>
+
+<p>در ادامه یک <strong>نقشه راه ۶ ماهه تا ۲ ساله</strong> برای این همکاری‌ها ارائه می‌دهم:</p>
+<hr>
+<h3>چشم‌انداز:</h3>
+
+<p>توسعه یک اکوسیستم بومی AI با تمرکز بر مدل‌های LLM/Code/Health با زیرساخت بومی امن و قابل مقیاس، متناسب با نیاز بازار ایران.</p>
+
+<h3>مرحله صفر: تعیین بازیگران کلیدی (ماه 0)</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>نقش</th>
+<th>شرکت/سازمان پیشنهادی</th>
+<th>وظایف اصلی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>زیرساخت ابری</td>
+<td>آسیاتک، ابر آروان، ابر زس</td>
+<td>ارائه GPU، شبکه دیتاسنتر و مجازی‌سازی</td>
+</tr>
+<tr>
+<td>سخت‌افزار</td>
+<td>فناپ‌تل، مپنا، گرین‌وب</td>
+<td>واردات یا تولید سرورهای GPU Base</td>
+</tr>
+<tr>
+<td>مدل‌سازی</td>
+<td>دانشگاه تهران، هوما AI، ترنسیس، شرکت‌های دانش‌بنیان NLP</td>
+<td>fine-tune و training مدل بومی (مثلاً بر اساس QwenCoder یا LLaMA)</td>
+</tr>
+<tr>
+<td>داده و محتوا</td>
+<td>فیداخبار، سامانه‌های آموزشی، شبکه‌های سلامت داخلی</td>
+<td>تأمین داده ساختارمند فارسی</td>
+</tr>
+<tr>
+<td>بازار هدف</td>
+<td>شتاب‌دهنده‌ها (نوین‌تک، همتک)، وزارت بهداشت، شرکت‌های HR</td>
+<td>پیاده‌سازی کاربردی در بازار آموزش، سلامت، منابع انسانی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>Roadmap اجرایی:</h3>
+<hr>
+<h3>⏱ ماه 1 تا 3: طراحی اولیه و توافقات</h3>
+
+<ul>
+<li>تشکیل کنسرسیوم غیررسمی با توافق‌نامه همکاری</li>
+
+<li>انتخاب زیرساخت هدف (ابر آروان یا ابر زس)</li>
+
+<li>خرید/تامین اولیه GPU (A100 یا H100، ترجیحاً از طریق همکاری با چین/روسیه)</li>
+
+<li>انتخاب مدل پایه (مانند Qwen3 یا LLaMA 3 برای فارسی‌سازی)</li>
+
+<li>طراحی اولیه معماری داده: متن، کد، آموزش، سلامت (سازگار با زبان فارسی)</li>
+</ul>
+
+<p>📌 خروجی‌ها:</p>
+
+<ul>
+<li>توافق MOU</li>
+
+<li>لیست دیتا و منابع پردازشی</li>
+
+<li>انتخاب مدل اولیه برای آموزش بومی</li>
+</ul>
+<hr>
+<h3>⏱ ماه 4 تا 6: شروع توسعه مدل</h3>
+
+<ul>
+<li>آموزش نسخه اولیه مدل زبان فارسی (مثلاً Qwen-Fa-Coder)</li>
+
+<li>توسعه نسخه دمو Chatbot حوزه آموزش/پزشکی</li>
+
+<li>تست داخلی با دانشگاه‌ها، کلینیک‌ها یا پلتفرم‌های آموزشی (مثل فرادرس، مکتب‌خونه)</li>
+
+<li>طراحی API و داشبورد بومی برای تعامل</li>
+</ul>
+
+<p>📌 خروجی‌ها:</p>
+
+<ul>
+<li>نسخه v0.1 مدل</li>
+
+<li>مدل اولیه آموزش با داده فارسی</li>
+
+<li>2 پلتفرم Pilot (مثلاً معلم هوش مصنوعی، دستیار پزشکی)</li>
+</ul>
+<hr>
+<h3>⏱ ماه 7 تا 12: عرضه محدود و تست بازار</h3>
+
+<ul>
+<li>راه‌اندازی نسخه beta در محیط نیمه‌واقعی (تحت شبکه ملی اطلاعات)</li>
+
+<li>بومی‌سازی دانش فنی inferencing</li>
+
+<li>آموزش مدل‌های خاص مثل AI معلم ریاضی (IMO)، پزشک عمومی مجازی، HR Assistant</li>
+
+<li>جذب سرمایه اولیه از صندوق نوآوری یا VCهای صنعتی (مثل اسمارت‌آپ یا شناسا)</li>
+</ul>
+
+<p>📌 خروجی‌ها:</p>
+
+<ul>
+<li>نسخه تست شده مدل‌ها برای آموزش، سلامت، HR</li>
+
+<li>داشبورد inference بومی</li>
+
+<li>گزارش‌های عملکرد بازار آزمایشی</li>
+</ul>
+<hr>
+<h3>سال دوم: مقیاس‌پذیری و درآمدزایی</h3>
+
+<h4>ماه 13 تا 18:</h4>
+
+<ul>
+<li>شروع قراردادهای B2B با بانک‌ها، بیمارستان‌ها، شرکت‌های آموزشی</li>
+
+<li>بهبود مدل از طریق RLHF بومی (با دیتای واقعی کاربران ایرانی)</li>
+
+<li>توسعه بازار API برای کسب‌وکارها</li>
+
+<li>استقرار نسخه پایدار در شبکه ملی اطلاعات (همکاری با زیرساخت)</li>
+</ul>
+
+<h4>ماه 19 تا 24:</h4>
+
+<ul>
+<li>بازاریابی گسترده از طریق نمایشگاه‌ها (الکامپ، اینوتکس)</li>
+
+<li>گسترش همکاری با وزارت آموزش و پرورش، دانشگاه‌ها، مراکز درمانی</li>
+
+<li>صادرات مدل به کشورهای فارسی‌زبان منطقه (افغانستان، تاجیکستان)</li>
+</ul>
+
+<p>📌 خروجی‌ها:</p>
+
+<ul>
+<li>مدل پایدار با قابلیت اتصال API</li>
+
+<li>چندین قرارداد درآمدزا</li>
+
+<li>پذیرش در مقیاس عمومی</li>
+</ul>
+
+<h3>KPI‌های کلیدی موفقیت</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>شاخص</th>
+<th>هدف در ۶ ماه</th>
+<th>هدف در ۲ سال</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>قدرت پردازشی</td>
+<td>200 GPU ساعت</td>
+<td>1,000,000 GPU ساعت</td>
+</tr>
+<tr>
+<td>حجم دیتای فارسی</td>
+<td>50GB متنی</td>
+<td>2TB متنی + کدی + سلامت</td>
+</tr>
+<tr>
+<td>کاربران تست</td>
+<td>1,000</td>
+<td>100,000+</td>
+</tr>
+<tr>
+<td>مشتری B2B</td>
+<td>2 مشتری</td>
+<td>30+ مشتری سازمانی</td>
+</tr>
+<tr>
+<td>دقت مدل</td>
+<td>60% در تاسک‌های آموزشی</td>
+<td>بالای 80% با RLHF</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>جمع‌بندی:</h3>
+
+<p>یک کنسرسیوم از بازیگران داخلی در زیرساخت، محتوا و مدل‌سازی می‌تواند نسخه بومی GPT یا Qwen را با محوریت <strong>کاربردی‌سازی در آموزش، پزشکی و منابع انسانی</strong> تولید کرده و طی دو سال به درآمد و صادرات نیز برسد.<br>تکیه بر منابع فارسی، همکاری دانشگاهی، و ایجاد بازار B2B-API محور، کلید موفقیت این مسیر است.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تکنولوژی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-23T18:41:23.000Z","children":"۱ مرداد ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۱۰"," ","دقیقه مطالعه"]}],[["$","span","تکنولوژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تکنولوژی"}],["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"همکاری OpenAI با اوراکل برای افزایش ظرفیت مرکز داده به ۴.۵ گیگاوات"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"اوراکل بیش از ۲ میلیون تراشه برای اجرای حجم کاری هوش مصنوعی تأمین خواهد کرد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+28:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+29:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","microsoft",{"children":["$","bdi",null,{"children":["#","Microsoft"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","oracle",{"children":["$","bdi",null,{"children":["#","Oracle"]}]}],["$","span","softbank",{"children":["$","bdi",null,{"children":["#","SoftBank"]}]}],["$","span","stargate",{"children":["$","bdi",null,{"children":["#","Stargate"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-7929",{"href":"/fa/news/جهش-سهام-oracle-بر-پایه-نتایج-سهماهه،-ورود","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-18T12:24:43.000Z","children":"۲۷ شهریور ۱۴۰۴"}],["$","h3",null,{"children":"جهش سهام Oracle بر پایه نتایج سه‌ماهه، ورود به عصر AI ابری"}],["$","p",null,{"children":"این جهش، Oracle را از &#8220;لاک‌پشت&#8221; ابری به &#8220;خرگوش AI&#8221; تبدیل کرده – با bookings انفجاری، اما چالش‌هایی مثل capex بالا (جریان نقدی منفی) و رقابت شدید. برای سرمایه‌گذاران، Oracle گزینه‌ای پرریسک/پرپاداش است، به‌ویژه با P/E بالا. در بلندمدت، شراکت‌های استراتژیک و نقش در Stargate می‌تواند آن را به تریلی"}]]}],["$","$L3","legacy-9532",{"href":"/fa/news/openai-با-broadcom-وارد-همکاری-ساخت-چیپ-سفارشی-میش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-14T08:35:06.000Z","children":"۲۲ مهر ۱۴۰۴"}],["$","h3",null,{"children":"OpenAI با Broadcom وارد همکاری ساخت چیپ سفارشی می‌شود"}],["$","p",null,{"children":"OpenAI اعلام کرده است که با Broadcom همکاری خواهد کرد تا اولین چیپ هوش مصنوعی اختصاصی خود را طراحی کنند، با هدف استقرار در زیرساخت محاسباتی عظیم در بازه زمانی ۲۰۲۶ تا ۲۰۲۹."}]]}],["$","$L3","legacy-7460",{"href":"/fa/news/طبق-گزارشها،-شرکت-openai-نرخ-هدررفت-نقدین","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-07T13:00:53.000Z","children":"۱۶ شهریور ۱۴۰۴"}],["$","h3",null,{"children":"طبق گزارش‌ها، شرکت OpenAI نرخ هدررفت نقدینگی خود را ۸۰ میلیارد دلار اشتباه محاسبه کرده است."}],["$","p",null,{"children":"این افزایش به دلیل سرمایه‌گذاری عظیم در زیرساخت‌های محاسباتی برای تقویت هوش مصنوعی (AI) پشت ChatGPT است. OpenAI، که یکی از بزرگ‌ترین اجاره‌کنندگان سرورهای ابری جهان است، در سال ۲۰۲۵ بیش از ۸ میلیارد دلار هزینه خواهد کرد (۱.۵ میلیارد دلار بیشتر از پیش‌بینی قبلی) و این رقم تا سال ۲۰۲۸ به ۴۵ میلیارد دلار می‌رسد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/تبلیغات-مبتنی-بر-ai-محرک-رشد-صنعت-رسانه-و","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"تبلیغات مبتنی بر AI محرک رشد صنعت رسانه و سرگرمی"}]]}],["$","$L3",null,{"href":"/fa/news/هشدار-جدی-درباره-حذف-هشدارهای-پزشکی-در","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"هشدار جدی درباره حذف هشدارهای پزشکی در چت‌بات‌های AI"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"همکاری OpenAI با اوراکل برای افزایش ظرفیت مرکز داده به ۴.۵ گیگاوات | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"اوراکل بیش از ۲ میلیون تراشه برای اجرای حجم کاری هوش مصنوعی تأمین خواهد کرد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-openai-%D8%A8%D8%A7-%D8%A7%D9%88%D8%B1%D8%A7%DA%A9%D9%84-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D9%85%D8%B1/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-openai-%D8%A8%D8%A7-%D8%A7%D9%88%D8%B1%D8%A7%DA%A9%D9%84-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D9%85%D8%B1/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-openai-%D8%A8%D8%A7-%D8%A7%D9%88%D8%B1%D8%A7%DA%A9%D9%84-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D9%85%D8%B1/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-openai-%D8%A8%D8%A7-%D8%A7%D9%88%D8%B1%D8%A7%DA%A9%D9%84-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D9%85%D8%B1/"}],["$","meta","16",{"property":"og:title","content":"همکاری OpenAI با اوراکل برای افزایش ظرفیت مرکز داده به ۴.۵ گیگاوات"}],["$","meta","17",{"property":"og:description","content":"اوراکل بیش از ۲ میلیون تراشه برای اجرای حجم کاری هوش مصنوعی تأمین خواهد کرد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-openai-%D8%A8%D8%A7-%D8%A7%D9%88%D8%B1%D8%A7%DA%A9%D9%84-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D9%85%D8%B1/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"همکاری OpenAI با اوراکل برای افزایش ظرفیت مرکز داده به ۴.۵ گیگاوات"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-07-23T18:41:23.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}]}],"$L27"]}]
+f:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+15:true
+2a:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","27",{"property":"article:modified_time","content":"2025-07-23T18:53:20.000Z"}]
+1c:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1d:["$","meta","29",{"name":"twitter:title","content":"همکاری OpenAI با اوراکل برای افزایش ظرفیت مرکز داده به ۴.۵ گیگاوات"}]
+1e:["$","meta","30",{"name":"twitter:description","content":"اوراکل بیش از ۲ میلیون تراشه برای اجرای حجم کاری هوش مصنوعی تأمین خواهد کرد."}]
+1f:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+20:["$","meta","32",{"name":"twitter:image:alt","content":"همکاری OpenAI با اوراکل برای افزایش ظرفیت مرکز داده به ۴.۵ گیگاوات"}]
+21:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+22:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+23:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+24:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+25:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+26:["$","$L2a","38",{}]
+27:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

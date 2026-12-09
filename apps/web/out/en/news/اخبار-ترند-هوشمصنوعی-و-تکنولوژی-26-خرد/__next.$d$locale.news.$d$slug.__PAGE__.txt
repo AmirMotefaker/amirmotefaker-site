@@ -1,0 +1,339 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T700,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/اخبار-ترند-هوشمصنوعی-و-تکنولوژی-26-خرد#article","headline":"اخبار ترند هوش‌مصنوعی و تکنولوژی (26 خرداد – 10 تیر 1404)","description":"OpenAI برنده قرارداد ۲۰۰ میلیون دلاری با پنتاگون، همکاری Nvidia با اتحادیه اروپا برای «هوش مصنوعی مستقل»، معرفی ابزارهای تبلیغاتی مبتنی بر AI","inLanguage":"en-US","datePublished":"2025-07-01T13:22:51.000Z","dateModified":"2025-07-03T13:53:57.000Z","articleSection":"تکنولوژی","keywords":"Agentic AI, AI, Alibaba, AMD, Apple, Foxconn, Microsoft, Nvidia, OpenAI, Reddit, Siemens, TikTok, تکنولوژی, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/اخبار-ترند-هوشمصنوعی-و-تکنولوژی-26-خرد"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/اخبار-ترند-هوشمصنوعی-و-تکنولوژی-26-خرد#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"تکنولوژی","item":"https://amirmotefaker.ir/en/news/اخبار-ترند-هوشمصنوعی-و-تکنولوژی-26-خرد"}]}]}4:T4125,<h3>1. <a href="https://openai.com/" target="_blank">OpenAI</a> برنده قرارداد ۲۰۰ میلیون دلاری با پنتاگون</h3>
+
+<ul>
+<li><strong>جزئیات:</strong>
+<ul>
+<li>وزارت دفاع ایالات متحده (DoD) قراردادی به ارزش <strong>۲۰۰ میلیون دلار</strong> به OpenAI اعطا کرد تا ابزارهای AI پیشرفته‌ای برای کاربردهای نظامی و سازمانی توسعه دهد.</li>
+
+<li>کار تا <strong>ژوئیه ۲۰۲۶</strong> ادامه خواهد داشت و شامل نمونه‌سازی سیستم‌های AI برای تجزیه و تحلیل پیچیده و تصمیم‌گیری در میدان جنگ و عملیات داخلی است.</li>
+</ul>
+</li>
+
+<li><strong>تحلیل:</strong>
+<ol>
+<li>این قرارداد نشان‌دهنده اعتماد دولت آمریکا به OpenAI و نقش تاثیرگذار AI در امنیت ملی است.</li>
+
+<li>هم‌زمان با <strong>رشد درآمد سالانه‌ی ۱۰ میلیارد دلاری OpenAI</strong> و مذاکرات گسترده برای جذب سرمایه، این همکاری نامشخصی از آینده روابط عمومی–دولتی AI را ترسیم می‌کند.</li>
+</ol>
+</li>
+</ul>
+<p><a href="https://www.reuters.com/world/us/openai-wins-200-million-us-defense-contract-2025-06-16/" target="_blank">لینک خبر</a></p>
+
+<h3>2. همکاری Nvidia با اتحادیه اروپا برای «هوش مصنوعی مستقل»</h3>
+
+<ul>
+<li><strong>جزئیات:</strong>
+<ul>
+<li>مدیرعامل Nvidia، <a href="https://www.linkedin.com/in/jenhsunhuang" target="_blank">جن‌سن هوانگ</a>، پروژه «Sovereign AI» را به مقامات در <strong>لندن، پاریس و برلین</strong> ارائه کرد و تاکید کرد اروپا باید به‌سرعت زیرساخت AI خود را تقویت کند.</li>
+</ul>
+</li>
+
+<li><strong>تحلیل:</strong>
+<ul>
+<li>این اقدام پاسخی به <strong>هراس از تسلط تکنولوژی آمریکایی‌ها</strong> است و تأکید بر خودمختاری دیجیتال اروپا.</li>
+
+<li>با توجه به هزینه بالای برق و چالش سریع در مقیاس‌سازی، همکاری Nvidia می‌تواند مشکل مراکز داده و امنیت داده‌ها را حل کند.</li>
+</ul>
+</li>
+</ul>
+<p><a href="https://www.reuters.com/business/media-telecom/nvidias-pitch-sovereign-ai-resonates-with-eu-leaders-2025-06-16/" target="_blank">لینک خبر</a></p>
+
+<h3>3. <a href="https://www.reddit.com/" target="_blank">Reddit</a> معرفی ابزارهای تبلیغاتی مبتنی بر AI</h3>
+
+<ul>
+<li><strong>جزئیات:</strong>
+<ul>
+<li>این شرکت دو قابلیت جدید شامل <strong>&#8220;Reddit Insights&#8221;</strong> برای تحلیل روند گفتگوها و <strong>Conversation Summary Add‑ons</strong> را برای درج نظرات مثبت کاربران در تبلیغات معرفی کرد.</li>
+</ul>
+</li>
+
+<li><strong>تحلیل:</strong>
+<ul>
+<li>Reddit با این اقدامات به رقابت با <strong>Facebook و TikTok</strong> وارد شده و AI را به‌عنوان موتور تحلیل محتوا برای کسب‌وکارها ارائه می‌کند.</li>
+
+<li>این گام می‌تواند نقش قابل‌توجهی در افزایش اثربخشی تبلیغات و بهبود جلب تعامل کاربران داشته باشد.</li>
+</ul>
+</li>
+</ul>
+<p><a href="https://www.reuters.com/business/media-telecom/reddit-unveils-ai-driven-ad-tools-help-brands-tap-into-user-discussions-2025-06-16/" target="_blank">لینک خبر</a></p>
+
+<h3>4. بیش از ۴۰٪ پروژه‌های «Agentic AI» تا ۲۰۲۷ لغو خواهند شد</h3>
+
+<ul>
+<li><strong>جزئیات:</strong>
+<ul>
+<li>شرکت مشاوره Gartner پیش‌بینی می‌کند که تا پایان <strong>۲۰۲۷، بیش از ۴۰٪</strong> از پروژه‌های AI عاملی (چندعامله) کنار گذاشته شوند؛ دلیل آن هزینه‌ بالا و ارزش تجاری نامعلوم است .</li>
+
+<li>فقط حدود ۱۵٪ از تصمیم‌ها تا ۲۰۲۸ توسط این سیستم‌ها انجام خواهد شد و تنها ۳۳٪ از اپلیکیشن‌های سازمانی شامل آنها خواهند بود.</li>
+</ul>
+</li>
+
+<li><strong>تحلیل:</strong>
+<ul>
+<li>این هشدار نشان‌دهنده رشد سریع اما نامتعادل فناوری‌ست؛ تنها پروژه‌های با مدل تجاری روشن و بهره‌وری تضمین‌شده باقی خواهند ماند.</li>
+</ul>
+</li>
+</ul>
+
+<h3>5. Alibaba معرفی مدل‌های Qwen3 AI برای اکوسیستم Apple MLX</h3>
+
+<ul>
+<li><strong>جزئیات:</strong>
+<ul>
+<li>Alibaba مدل جدید <strong>Qwen 3</strong> را معرفی کرد که مخصوص معماری MLX شرکت اپل طراحی شده و قابلیت اجرا روی iPhone، iPad و Mac را دارد.</li>
+</ul>
+</li>
+
+<li><strong>تحلیل:</strong>
+<ul>
+<li>این همکاری نشان می‌دهد چین و غرب در حال همگرایی تکنولوژیک هستند؛ Alibaba با این حرکت می‌تواند به کاربران اپل در چین دسترسی مستقیم به فناوری‌های AI قوی بدهد.</li>
+</ul>
+</li>
+</ul>
+
+<p><a href="https://www.reuters.com/business/media-telecom/alibaba-launches-new-qwen3-ai-models-apples-mlx-architecture-2025-06-16/" target="_blank">لینک خبر</a></p>
+<h4><br><strong>🧭 جمع‌بندی تحلیلی</strong></h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>حوزه</th>
+<th>پیام</th>
+<th>آینده</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>دولت &amp; دفاع</strong></td>
+<td>پیوند AI با امنیت و دفاع ملی در سطح جهانی</td>
+<td>احتمال افزایش همکاری‌های عمومی–خصوصی در AI</td>
+</tr>
+<tr>
+<td><strong>زیرساخت &amp; حاکمیت دیجیتال</strong></td>
+<td>اروپا حرکت به سمت استقلال با کمک Nvidia</td>
+<td>برنامه‌های Gigafactory و خودکفایی بیشتر</td>
+</tr>
+<tr>
+<td><strong>تبلیغات &amp; رسانه</strong></td>
+<td>AI در خدمت کسب‌وکارهای دیجیتال</td>
+<td>رقابت سنگین‌تر تبلیغات هدفمند و داده‌محور</td>
+</tr>
+<tr>
+<td><strong>پروژه‌های پیچیده AI</strong></td>
+<td>تعدیل به دلیل هزینه‌ها و نبود بازده تضمین‌شده</td>
+<td>تمرکز بر موارد کاربردی با ROI مشخص</td>
+</tr>
+<tr>
+<td>
+<p><strong>هم‌افزایی چین و اکوسیستم غربی</strong></p>
+</td>
+<td>Alibaba برای اعطای خدمات AI به کاربران اپل</td>
+<td>نشان‌دهنده تغییر دیوارهای جغرافیایی تکنولوژی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+ 
+ 
+ 
+ 
+ <h3>6. <strong>اتحادیه اروپا ۷۶ پیشنهاد برای ساخت گیگافکتوری AI دریافت کرد</strong></h3>
+<ul>
+<li>
+<p>درخواست برای ساخت مراکز بزرگ AI در ۱۶ کشور اتحادیه اروپا ارسال شد؛ ۷۶ شرکت متقاضی هستند.</p>
+</li>
+<li>
+<p><strong>جزئیات:</strong> با بودجه <strong>۲۰ میلیارد یورو</strong> جهت تولید ~۱۰۰ هزار چیپ هوش مصنوعی و سه میلیون پردازنده AI نسل جدید، سرعت جذب، فراتر از انتظار کمیسیون اروپاست.</p>
+</li>
+<li>
+<p><strong>تحلیل:</strong> این خبر گواهی است بر فشار اروپا جهت استقلال دیجیتال، خودکفایی نرم‌افزار-سخت‌افزار و رقابت با چین و آمریکا.</p>
+</li>
+</ul>
+<p><a href="https://www.reuters.com/sustainability/boards-policy-regulation/europes-ai-gigafactory-push-attracts-76-bids-eu-tech-chief-says-2025-06-30/" target="_blank">لینک خبر</a></p>
+<h3>7. <strong>اپل به دنبال شراکت با Anthropic یا OpenAI برای ارتقای Siri</strong></h3>
+<ul>
+<li>
+<p>اپل در حال بررسی استفاده از مدل‌های پیشرفته شرکت‌هایی مثل Anthropic یا OpenAI برای Siri است.</p>
+</li>
+<li>
+<p><strong>جزئیات:</strong> حرکت بزرگ از توسعه داخلی به سمت استفاده از LLMهای قدرتمند؛ احتمالاً در سال آینده با تحول اساسی همراه خواهد بود.</p>
+</li>
+<li>
+<p><strong>تحلیل:</strong> این تغییر پیام قطعیت روی آوردن اپل به آینده‌ای متکی بر هوش مصنوعی و اعتراف غیررسمی به عقب‌ماندگی نسبت به رقباست.</p>
+</li>
+</ul>
+<p><a href="https://www.reuters.com/business/apple-weighs-using-anthropic-or-openai-power-siri-major-reversal-bloomberg-news-2025-06-30/" target="_blank">لینک خبر</a></p>
+<h3>8. <strong>تشکیل آزمایشگاه Meta Superintelligence Labs با سرمایه‌گذاری ۱۴.۳ میلیارد دلاری</strong></h3>
+<ul>
+<li>
+<p>متا بخش جدیدی برای توسعه AGI تأسیس کرده است و <strong>الکساندر وانگ</strong> رهبر آن است.</p>
+</li>
+<li>
+<p><strong>جزئیات:</strong> جذب نیرو از شرکت‌هایی نظیر OpenAI و DeepMind، با هدف تولید اپ AI و عینک هوشمند .</p>
+</li>
+<li>
+<p><strong>تحلیل:</strong> گرچه این برنامه جاه‌طلبانه است، اما برخی آن را هزینه‌بران می‌دانند؛ نشان‌دهنده رقابت شدید در مسیر AGI.</p>
+</li>
+</ul>
+<h3>9. <strong>OpenAI هنوز قصد استفاده از تراشه گوگل را ندارد</strong></h3>
+<ul>
+<li>
+<p>علیرغم تست اولیه، OpenAI قصد ندارد فعلاً از TPUهای گوگل استفاده کند.</p>
+</li>
+<li>
+<p><strong>جزئیات:</strong> این شرکت به GPUهای Nvidia و AMD وفادار مانده و حتی در تلاش برای طراحی تراشه خاص خود تا پایان سال است.</p>
+</li>
+<li>
+<p><strong>تحلیل:</strong> ادامه وابستگی به Nvidia و AMD، نشان‌دهنده اهمیت حفظ تنوع سخت‌افزاری و استقلال در زنجیره تأمین AI است.</p>
+</li>
+</ul>
+<p><a href="https://www.reuters.com/business/openai-says-it-has-no-plan-use-googles-in-house-chip-2025-06-30/" target="_blank">لینک خبر</a></p>
+<h3>10. <strong>زیمنس مسئول AI جدید استخدام کرد</strong></h3>
+<ul>
+<li>
+<p>زیمس «واسی فیلو مین» از آمازون به‌عنوان مسئول هوش مصنوعی استخدام کرده است؛</p>
+</li>
+<li>
+<p><strong>جزئیات:</strong> تمرکز بر توسعه محصولات صنعتی مثل Industrial Copilot؛ ادامه همکاری با مایکروسافت.</p>
+</li>
+<li>
+<p><strong>تحلیل:</strong> اصرار صنایع سنتی بر تجهیز AI داخلی، نشان‌دهنده تسری این فناوری به فاز تجاری کاملاً کاربردی است.</p>
+</li>
+</ul>
+<p><a href="https://www.reuters.com/business/retail-consumer/siemens-recruits-artificial-intelligence-expert-amazon-2025-06-30/" target="_blank">لینک خبر</a></p>
+<h3>11. <strong>سنا پیشنهاد تعلیق قوانین ایالتی AI را بررسی می‌کند</strong></h3>
+<ul>
+<li>
+<p>سنای آمریکا لایحه‌ای پنج‌ساله برای توقف قوانین AI ایالتی را بررسی می‌کند.</p>
+</li>
+<li>
+<p><strong>جزئیات:</strong> تخصیص بودجه تا ۵۰۰ میلیون دلار برای زیرساخت، در حالی که قانون‌گذاران نگران حقوق مصرف‌کننده و آزادی‌ها هستند .</p>
+</li>
+<li>
+<p><strong>تحلیل:</strong> این تعارض بین تمرکز فدرال و حقوق ایالات، ابهامات فناوری را افزایش داده و نیاز به چارچوب ملی را پررنگ می‌کند.</p>
+</li>
+</ul>
+<h3>12. <strong>تأخیر تولید تراشه AI ماژیا مایکروسافت تا ۲۰۲۶</strong></h3>
+<ul>
+<li>
+<p>مایکروسافت تولید تراشه “Braga” را از ۲۰۲۵ به ۲۰۲۶ موکول کرد.</p>
+</li>
+<li>
+<p><strong>جزئیات:</strong> دلیل: طراحی پیچیده، نیروی فنی محدود؛ عملکرد تراشه هم کمی عقب‌تر از Nvidia Blackwell پیش‌بینی شده است.</p>
+</li>
+<li>
+<p><strong>تحلیل:</strong> فشار برای استقلال سخت‌افزاری در AI همچنان ادامه دارد، اما مسیر پیچیده‌تر از آن است كه صرفاً رقابتی پیش‌رود.</p>
+</li>
+</ul>
+<p><a href="https://www.reuters.com/business/microsofts-next-gen-ai-chip-production-delayed-2026-information-reports-2025-06-27/" target="_blank">لینک خبر</a></p>
+<h3>13. <strong>هلند ۷۰ میلیون یورو برای ساخت مرکز تحقیق AI اختصاص داد</strong></h3>
+<ul>
+<li>
+<p>دولت هلند سرمایه‌گذاری ۷۰ میلیون یورویی (با کمک اتحادیه اروپا) برای ساخت مرکز تحقیقاتی AI در گرونینگن را تصویب کرد.</p>
+</li>
+<li>
+<p><strong>جزئیات:</strong> هدف تولید برنامه در حوزه‌هایی مانند کشاورزی، انرژی، سلامت است؛ مرحله نهایی تا اوایل ۲۰۲۷.</p>
+</li>
+<li>
+<p><strong>تحلیل:</strong> اولویت امنیت فناوری اروپا و ایجاد اقتصاد دانش‌بنیان، این مرکز را به نمادی از خوداتکایی تبدیل کرده است.</p>
+</li>
+</ul>
+<p><a href="https://www.reuters.com/technology/dutch-government-commits-70-million-euros-ai-factory-2025-06-27/" target="_blank">لینک خبر</a></p>
+<h3>14. <strong>Nvidia و Foxconn کارخانه سرور AI با ربات انسانی در هوستون راه‌اندازی می‌کنند</strong></h3>
+<ul>
+<li>
+<p>گفتگو برای استفاده از ربات‌های انسان‌نما در تولید سرورهای Nvidia در کارخانه Foxconn در تگزاس.</p>
+</li>
+<li>
+<p><strong>جزئیات:</strong> دو مدل ربات توسعه داده می‌شوند؛ برنامه آغاز تولید در سال ۲۰۲۶.</p>
+</li>
+<li>
+<p><strong>تحلیل:</strong> این گام، نشان می‌دهد اتوماسیون رباتیک در زنجیره تأمین AI به سطح عملیاتی رسیده است.</p>
+</li>
+</ul>
+<p><a href="https://www.techradar.com/pro/nvidia-could-use-humanoid-robots-to-build-ai-servers-in-foxconns-us-factory-but-i-wonder-where-these-robots-will-be-built" target="_blank">لینک خبر</a></p>
+<h3>15. <strong>قانون دوجانبه بهره‌گیری از هوش مصنوعی چین در نهادهای فدرال ممنوع کرد</strong></h3>
+<ul>
+<li>
+<p>طرح کنگره آمریکا ممنوعیت استفاده تکنولوژی AI چینی در نهادهای فدرال را احیا کرده است.</p>
+</li>
+<li>
+<p><strong>جزئیات:</strong> هدف امنیت ملی، با یک چالش دیپلماتیک جدید در جنگ تکنولوژیک چین و آمریکا .</p>
+</li>
+<li>
+<p><strong>تحلیل:</strong> این قانون، نمونه‌ای عملی از نحوه تأثیرگذاری سیاست بین‌المللی بر بازار AI و محدودسازی فناوری بر پایه ژئوپلیتیک است.</p>
+</li>
+</ul>
+<h3>🔍 جمع‌بندی تحلیلی</h3>
+<table>
+<thead>
+<tr>
+<th>موضوع</th>
+<th>پیام کلیدی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>زیرساخت</strong></td>
+<td>اروپا و هلند سرمایه‌گذاری عظیم برای خوداتکایی AI.</td>
+</tr>
+<tr>
+<td><strong>رقابت سخت‌افزاری</strong></td>
+<td>تأخیر مایکروسافت، پایبندی OpenAI به GPU، ورود Nvidia به اتوماسیون.</td>
+</tr>
+<tr>
+<td><strong>امنیت و سیاست</strong></td>
+<td>ممنوعیت قانون‌گذاری ایالتی در آمریکا و قانون فدرال علیه AI چینی.</td>
+</tr>
+<tr>
+<td><strong>کاربرد صنعتی</strong></td>
+<td>ورود صنعتی AI در زیمنس، Foxconn و حوزه سازمانی.</td>
+</tr>
+</tbody>
+</table>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تکنولوژی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-01T13:22:51.000Z","children":"July 1, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["6"," ","min read"]}],[["$","span","تکنولوژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تکنولوژی"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"اخبار ترند هوش‌مصنوعی و تکنولوژی (26 خرداد – 10 تیر 1404)"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"OpenAI برنده قرارداد ۲۰۰ میلیون دلاری با پنتاگون، همکاری Nvidia با اتحادیه اروپا برای «هوش مصنوعی مستقل»، معرفی ابزارهای تبلیغاتی مبتنی بر AI"}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+29:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2a:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agentic-ai",{"children":["$","bdi",null,{"children":["#","Agentic AI"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","alibaba",{"children":["$","bdi",null,{"children":["#","Alibaba"]}]}],["$","span","amd",{"children":["$","bdi",null,{"children":["#","AMD"]}]}],["$","span","apple",{"children":["$","bdi",null,{"children":["#","Apple"]}]}],["$","span","foxconn",{"children":["$","bdi",null,{"children":["#","Foxconn"]}]}],["$","span","microsoft",{"children":["$","bdi",null,{"children":["#","Microsoft"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-12705",{"href":"/en/news/ces-۲۰۲۶-زنده-اخبار-بزرگترین-نمایشگاه-tech","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-07T08:29:53.000Z","children":"January 7, 2026"}],["$","h3",null,{"children":"CES ۲۰۲۶ زنده: اخبار بزرگ‌ترین نمایشگاه Tech جهان"}],["$","p",null,{"children":"بازار tech را داغ می‌کند، ممکن است ۲۰٪ سهام فناوری رشد کند."}]]}],["$","$L3","legacy-10238",{"href":"/en/news/بازار-سرمایه-هوش-مصنوعی-به-اوجهای-جد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-29T09:08:52.000Z","children":"October 29, 2025"}],["$","h3",null,{"children":"بازار سرمایه هوش مصنوعی به اوج‌های جدید رسید؛ اپل به ارزش ۴ تریلیون دلار نزدیک شد"}],["$","p",null,{"children":"بازار AI و سهام شرکت‌های فن‌آوری در روز جاری رشد چشمگیری داشتند؛ اپل به آستانه ارزش بازار ۴ تریلیون دلار رسید و سهام Nvidia حدود ۵٪ افزایش یافت."}]]}],["$","$L3","legacy-9532",{"href":"/en/news/openai-با-broadcom-وارد-همکاری-ساخت-چیپ-سفارشی-میش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-14T08:35:06.000Z","children":"October 14, 2025"}],["$","h3",null,{"children":"OpenAI با Broadcom وارد همکاری ساخت چیپ سفارشی می‌شود"}],["$","p",null,{"children":"OpenAI اعلام کرده است که با Broadcom همکاری خواهد کرد تا اولین چیپ هوش مصنوعی اختصاصی خود را طراحی کنند، با هدف استقرار در زیرساخت محاسباتی عظیم در بازه زمانی ۲۰۲۶ تا ۲۰۲۹."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/سنا-آمریکا-ممنوعیت-۱۰-ساله-قوانین-ایال","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"سنا آمریکا ممنوعیت ۱۰ ساله قوانین ایالتی در مورد هوش مصنوعی را لغو کرد"}]]}],["$","$L3",null,{"href":"/en/news/مدیرعامل-bt-هشدار-میدهد-هوش-مصنوعی-فشا","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"مدیرعامل BT هشدار می‌دهد: هوش مصنوعی فشار بیشتری به کاهش نیروی کار وارد خواهد کرد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"اخبار ترند هوش‌مصنوعی و تکنولوژی (26 خرداد – 10 تیر 1404) | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"OpenAI برنده قرارداد ۲۰۰ میلیون دلاری با پنتاگون، همکاری Nvidia با اتحادیه اروپا برای «هوش مصنوعی مستقل»، معرفی ابزارهای تبلیغاتی مبتنی بر AI"}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%AA%D8%B1%D9%86%D8%AF-%D9%87%D9%88%D8%B4%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%88-%D8%AA%DA%A9%D9%86%D9%88%D9%84%D9%88%DA%98%DB%8C-26-%D8%AE%D8%B1%D8%AF/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%AA%D8%B1%D9%86%D8%AF-%D9%87%D9%88%D8%B4%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%88-%D8%AA%DA%A9%D9%86%D9%88%D9%84%D9%88%DA%98%DB%8C-26-%D8%AE%D8%B1%D8%AF/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%AA%D8%B1%D9%86%D8%AF-%D9%87%D9%88%D8%B4%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%88-%D8%AA%DA%A9%D9%86%D9%88%D9%84%D9%88%DA%98%DB%8C-26-%D8%AE%D8%B1%D8%AF/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%AA%D8%B1%D9%86%D8%AF-%D9%87%D9%88%D8%B4%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%88-%D8%AA%DA%A9%D9%86%D9%88%D9%84%D9%88%DA%98%DB%8C-26-%D8%AE%D8%B1%D8%AF/"}],["$","meta","16",{"property":"og:title","content":"اخبار ترند هوش‌مصنوعی و تکنولوژی (26 خرداد – 10 تیر 1404)"}],["$","meta","17",{"property":"og:description","content":"OpenAI برنده قرارداد ۲۰۰ میلیون دلاری با پنتاگون، همکاری Nvidia با اتحادیه اروپا برای «هوش مصنوعی مستقل»، معرفی ابزارهای تبلیغاتی مبتنی بر AI"}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%AA%D8%B1%D9%86%D8%AF-%D9%87%D9%88%D8%B4%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%88-%D8%AA%DA%A9%D9%86%D9%88%D9%84%D9%88%DA%98%DB%8C-26-%D8%AE%D8%B1%D8%AF/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"اخبار ترند هوش‌مصنوعی و تکنولوژی (26 خرداد – 10 تیر 1404)"}],["$","meta","25",{"property":"og:type","content":"article"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}]}],"$L28"]}]
+f:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L29",null,{"parallelRouterKey":"children","template":["$","$L2a",null,{}]}]]}]
+15:true
+2b:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","26",{"property":"article:published_time","content":"2025-07-01T13:22:51.000Z"}]
+1c:["$","meta","27",{"property":"article:modified_time","content":"2025-07-03T13:53:57.000Z"}]
+1d:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1e:["$","meta","29",{"name":"twitter:title","content":"اخبار ترند هوش‌مصنوعی و تکنولوژی (26 خرداد – 10 تیر 1404)"}]
+1f:["$","meta","30",{"name":"twitter:description","content":"OpenAI برنده قرارداد ۲۰۰ میلیون دلاری با پنتاگون، همکاری Nvidia با اتحادیه اروپا برای «هوش مصنوعی مستقل»، معرفی ابزارهای تبلیغاتی مبتنی بر AI"}]
+20:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+21:["$","meta","32",{"name":"twitter:image:alt","content":"اخبار ترند هوش‌مصنوعی و تکنولوژی (26 خرداد – 10 تیر 1404)"}]
+22:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+23:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+24:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+25:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+26:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+27:["$","$L2b","38",{}]
+28:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

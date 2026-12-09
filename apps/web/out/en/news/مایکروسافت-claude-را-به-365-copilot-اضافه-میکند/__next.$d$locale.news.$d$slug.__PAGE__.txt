@@ -1,0 +1,301 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T708,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/مایکروسافت-claude-را-به-365-copilot-اضافه-میکند#article","headline":"مایکروسافت Claude را به 365 Copilot اضافه می‌کند.","description":"مدل‌های هوش مصنوعی شرکت Anthropic به طور خاص Claude Sonnet 4 و Claude Opus 4.1 از امروز به عنوان گزینه‌های اضافی در Microsoft Copilot Studio اضافه شدن.","inLanguage":"en-US","datePublished":"2025-09-26T18:19:42.000Z","dateModified":"2025-09-30T19:07:15.000Z","articleSection":"هوش مصنوعی","keywords":"AI, Anthropic, Claude Opus 4.1, Claude Sonnet 4, Google, Microsoft, Microsoft 365, Microsoft Copilot Studio, OpenAI, Power Platform Admin Center (PPAC), هوش مصنوعی","wordCount":1600,"timeRequired":"PT8M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/مایکروسافت-claude-را-به-365-copilot-اضافه-میکند"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/مایکروسافت-claude-را-به-365-copilot-اضافه-میکند#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/مایکروسافت-claude-را-به-365-copilot-اضافه-میکند"}]}]}4:T4591,<h4>۱. خلاصه خبر</h4>
+
+<ul>
+<li><strong>عنوان و زمینه</strong>: خبر اصلی با عنوان <a href="https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/anthropic-joins-the-multi-model-lineup-in-microsoft-copilot-studio/" target="_blank">&#8220;Anthropic joins the multi-model lineup in Microsoft Copilot Studio&#8221;</a>، اعلام می‌کنه که مدل‌های هوش مصنوعی شرکت <a href="https://www.microsoft.com/en-us/microsoft-365/blog/2025/09/24/expanding-model-choice-in-microsoft-365-copilot/" target="_blank">Anthropic</a> (به طور خاص Claude Sonnet 4 و Claude Opus 4.1) از امروز (۲۴ سپتامبر ۲۰۲۵) به عنوان گزینه‌های اضافی در <a href="https://www.theverge.com/news/784392/microsoft-365-copilot-anthropic-ai-models-feature" target="_blank">Microsoft Copilot Studio</a> اضافه شدن. این در حالیه که مدل‌های OpenAI (مثل GPT-4o و GPT-5) همچنان مدل پیش‌فرض باقی می‌مونن. پست مرتبط در وبلاگ Microsoft 365، این رو به عنوان &#8220;Expanding model choice in Microsoft 365 Copilot&#8221; توصیف می‌کنه و تمرکز رو روی ادغام در ابزارهایی مثل Researcher agent می‌ذاره.</li>
+
+<li><strong>زمان‌بندی rollout</strong>:</li>
+
+<li><strong>امروز (۲۴ سپتامبر)</strong>: در دسترس برای محیط‌های early release cycle (نسخه‌های آزمایشی اولیه) در سراسر جهان.</li>
+
+<li><strong>دو هفته آینده</strong>: rollout به preview (نسخه آزمایشی) در تمام محیط‌ها.</li>
+
+<li><strong>پایان سال ۲۰۲۵</strong>: آماده برای استفاده در production (محیط‌های عملیاتی واقعی).</li>
+
+<li><strong>پیش‌نیازها</strong>: ادمین‌های سازمان باید دسترسی رو در Microsoft 365 Admin Center (MAC) فعال کنن. مدل‌های Anthropic خارج از محیط‌های مدیریت‌شده مایکروسافت میزبانی می‌شن و مشمول Terms of Service شرکت Anthropic هستن. اگر غیرفعال بشن، سیستم به طور خودکار به مدل OpenAI برمی‌گرده.</li>
+</ul>
+
+<p>این خبر بخشی از استراتژی بزرگ‌تر مایکروسافت برای &#8220;مدل agnostic&#8221; بودن (عدم وابستگی به یک مدل خاص) هست، که به کاربران اجازه می‌ده بهترین مدل رو بر اساس نیاز انتخاب کنن.</p>
+
+<h4>۲. جزئیات فنی و ادغام</h4>
+
+<p>خبر جزئیات عملی رو برای چگونگی استفاده از این مدل‌ها توصیف می‌کنه. بیایم قدم به قدم بررسی کنیم:</p>
+
+<ul>
+<li><strong>مدل‌های جدید</strong>:</li>
+
+<li><strong>Claude Sonnet 4</strong>: مناسب برای وظایف چت، orchestration (هماهنگی) و reasoning عمیق. مثلاً در سناریوهای conversational مثل پاسخ به سؤالات کارکنان.</li>
+
+<li><strong>Claude Opus 4.1</strong>: قدرتمندتر برای reasoning پیچیده، تحلیل داده‌های چندمرحله‌ای و workflow automation. مثلاً در تحلیل روندهای بازار یا گزارش‌های فصلی.</li>
+
+<li><strong>ادغام در Copilot Studio</strong> (تمرکز اصلی خبر):</li>
+
+<li><strong>Orchestration</strong>: می‌تونی agentهای enterprise-grade بسازی که از مدل‌های Anthropic برای reasoning پیشرفته، اتوماسیون workflow و وظایف agentic (مثل استفاده از ابزارها) استفاده کنن. مثلاً multi-agent systems، جایی که agentهای مختلف با مدل‌های متفاوت (Anthropic + OpenAI) با هم کار می‌کنن.</li>
+
+<li><strong>Prompt Builder</strong>: یک منوی کشویی ساده برای انتخاب مدل در promptهای سفارشی. این اجازه می‌ده رفتار agent رو برای وظایف خاص بهینه کنی – مثلاً Claude برای compliance checks (بررسی انطباق) و OpenAI برای ارتباطات روزمره.</li>
+
+<li><strong>مثال عملی (از پست بلاگ)</strong>: ساخت یک agent HR برای onboarding کارکنان:<br>۱. ایجاد agent جدید در Copilot Studio.<br>۲. اتصال منابع دانش (مثل اسناد HR، FAQها).<br>۳. طراحی promptها و flowها برای تعاملات.<br>۴. انتخاب مدل اصلی (مثل Claude Opus 4.1) در پنل تنظیمات.<br>۵. تنظیم ابزارهای AI برای وظایف خاص (مثل استفاده از Claude برای تفسیر سیاست‌ها).<br>۶. deploy و تست.</li>
+
+<li><strong>ادغام در Researcher Agent</strong> (از پست Microsoft 365):</li>
+
+<li>این agent اولین &#8220;reasoning agent&#8221; مایکروسافته که حالا می‌تونه با Claude Opus 4.1 یا مدل‌های OpenAI کار کنه. برای تحقیق‌های پیچیده (مثل استراتژی go-to-market یا تحلیل روند محصولات) از داده‌های وب، third-party و محتوای کاری (ایمیل‌ها، چت‌ها، فایل‌ها) استفاده می‌کنه.</li>
+
+<li>کاربران بعد از opt-in می‌تونن بین مدل‌ها سوییچ کنن – بدون نیاز به پلتفرم‌های دیگه.</li>
+
+<li><strong>کنترل‌های ادمین</strong>:</li>
+
+<li>فعال‌سازی در MAC (برای کل tenant).</li>
+
+<li>مدیریت در Power Platform Admin Center (PPAC) برای محیط‌های خاص.</li>
+
+<li>fallback خودکار به GPT-4o اگر Anthropic در دسترس نباشه.</li>
+</ul>
+
+<p>در کل، این ادغام seamless (بدون دردسر) طراحی شده و از Azure Model Catalog هم پشتیبانی می‌کنه، که به معنای گسترش بیشتر در آینده‌ست.</p>
+
+<h4>۳. اهمیت و تأثیر</h4>
+
+<ul>
+<li><strong>برای کاربران و کسب‌وکارها</strong>: این خبر انعطاف‌پذیری رو افزایش می‌ده. قبلاً، وابستگی به OpenAI می‌تونست محدودیت‌هایی مثل هزینه، سرعت یا دقت در سناریوهای خاص ایجاد کنه. حالا، کاربران می‌تونن مدل رو بر اساس &#8220;use case&#8221; انتخاب کنن – مثلاً Claude برای reasoning اخلاقی و ایمن (که Anthropic روش تأکید داره) یا OpenAI برای خلاقیت. این به خصوص برای صنایع مثل HR، بازاریابی یا finance مفیده، جایی که agentها باید multistep tasks رو مدیریت کنن. مایکروسافت ادعا می‌کنه این کار &#8220;هر فرآیند کسب‌وکاری رو با agentها تحول می‌ده&#8221;.</li>
+
+<li><strong>رقابتی و استراتژیک</strong>: مایکروسافت با اضافه کردن Anthropic (رقیب OpenAI)، خودش رو به عنوان پلتفرم neutral AI позициони می‌کنه. این می‌تونه رقابت با Google (با Gemini) یا Amazon رو تشدید کنه. همچنین، هزاران شرکت که از Copilot Studio استفاده می‌کنن (طبق پست بلاگ)، حالا ابزارهای قدرتمندتری برای اتوماسیون دارن. از نظر اقتصادی، ممکنه هزینه‌ها رو بهینه کنه چون کاربران می‌تونن مدل ارزان‌تر یا سریع‌تر رو انتخاب کنن.</li>
+
+<li><strong>چالش‌ها و محدودیت‌ها</strong>:</li>
+
+<li><strong>امنیتی</strong>: مدل‌های Anthropic خارج از محیط مایکروسافت میزبانی می‌شن، پس ریسک‌های compliance (مثل GDPR) رو افزایش می‌ده. ادمین‌ها باید Terms of Service Anthropic رو چک کنن.</li>
+
+<li><strong>دسترسی اولیه</strong>: فقط برای licensed customers و opt-in، و rollout کامل تا پایان سال طول می‌کشه.</li>
+
+<li><strong>وابستگی به feedback</strong>: مایکروسافت کاربران رو تشویق به آزمایش و اشتراک‌گذاری بازخورد می‌کنه (از طریق Power Users forum)، که نشون‌دهنده اینه که این ویژگی هنوز در مراحل اولیه‌ست.</li>
+</ul>
+
+<p>در مقایسه با اخبار مشابه (مثل ادغام مدل‌های Llama در Azure)، این گام مایکروسافته برای &#8220;multi-model&#8221; بودن، بخشی از روند بزرگ‌تر AI hybrid (ترکیبی) در ۲۰۲۵ هست.</p>
+
+<h4>۴. نتیجه‌گیری و پیشنهادها</h4>
+
+<p>این خبر نشون‌دهنده تعهد مایکروسافت به &#8220;نوآوری سریع مدل‌ها&#8221; (به قول خودشون: &#8220;delivering model innovation at speed&#8221;) هست و می‌تونه Copilot رو به یک پلتفرم واقعاً agentic (عامل‌محور) تبدیل کنه. اگر سازمانت از Microsoft 365 Copilot استفاده می‌کنه، حالا وقت خوبیه برای تست – به خصوص اگر به reasoning عمیق نیاز داری. پیشنهادم:</p>
+
+<ul>
+<li><strong>برای شروع</strong>: ادمینت رو وادار کن دسترسی رو در MAC فعال کنه (لینک: learn.microsoft.com/en-us/copilot/microsoft-365/connect-to-ai-models).</li>
+
+<li><strong>تست کن</strong>: با مثال HR شروع کن و مدل‌ها رو مقایسه کن (Claude vs. OpenAI در دقت reasoning).</li>
+
+<li><strong>پیگیری</strong>: پست‌های بعدی رو چک کن، چون قول دادن &#8220;even more powerful experiences&#8221; با Anthropic.</li>
+</ul>
+
+<h3>مقایسه فنی مدل‌های هوش مصنوعی: Claude Sonnet 4، Claude Opus 4.1، GPT-4o و GPT-5</h3>
+
+<p>سلام! با توجه به زمینه قبلی (ادغام مدل‌های Anthropic در Microsoft Copilot Studio)، فرض کردم منظورت مقایسه فنی بین مدل‌های Claude Sonnet 4 و Claude Opus 4.1 (از Anthropic) با مدل‌های OpenAI مثل GPT-4o و GPT-5 هست. این مقایسه بر اساس داده‌های به‌روز (تا سپتامبر ۲۰۲۵) از منابع رسمی و بنچمارک‌های معتبر مثل SWE-bench، GPQA، MMLU و AIME انجام شده. تمرکز روی جنبه‌های فنی کلیدی مثل بنچمارک‌ها، context window، قابلیت‌ها، سرعت و هزینه‌ست. تعداد پارامترها (parameters) برای هیچ‌کدوم به طور عمومی فاش نشده، پس ازش صرف‌نظر کردم.</p>
+
+<p>توجه: بنچمارک‌ها می‌تونن بسته به تنظیمات (مثل &#8220;extended thinking&#8221; در Claude یا &#8220;tools&#8221; در GPT) تغییر کنن. GPT-4o مدل قدیمی‌تریه و در مقایسه با بقیه ضعیف‌تر عمل می‌کنه، پس بیشتر به عنوان baseline استفاده شده. برای وضوح، از جدول استفاده کردم.</p>
+
+<h4>۱. خلاصه کلی</h4>
+
+<ul>
+<li><strong>Claude Sonnet 4</strong>: مدل عمومی و سریع، مناسب برای کارهای روزمره مثل coding و reasoning. ارزان و در دسترس رایگان.</li>
+
+<li><strong>Claude Opus 4.1</strong>: flagship مدل Anthropic، برتر در reasoning عمیق و coding پیچیده، با تمرکز روی reliability و agentic tasks (مثل workflowهای طولانی).</li>
+
+<li><strong>GPT-4o</strong>: مدل قبلی OpenAI، خوب برای کارهای عمومی اما در بنچمارک‌های ۲۰۲۵ عقب‌تر از رقبا.</li>
+
+<li><strong>GPT-5</strong>: جدیدترین OpenAI، SOTA (state-of-the-art) در math، coding و agentic capabilities، با context window بزرگ‌تر و هزینه کمتر.</li>
+</ul>
+
+<h4>۲. مقایسه بنچمارک‌ها (عملکرد فنی)</h4>
+
+<p>بنچمارک‌ها نشون‌دهنده دقت در وظایف خاص هستن. اعداد بالاتر بهتره. (منبع: Anthropic announcement، DataCamp، Vellum AI)</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>بنچمارک</th>
+<th>توضیح</th>
+<th>Claude Sonnet 4</th>
+<th>Claude Opus 4.1</th>
+<th>GPT-4o</th>
+<th>GPT-5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>SWE-bench Verified</strong></td>
+<td>دقت در حل مسائل coding واقعی (بدون/با compute بالا)</td>
+<td>72.7% (80.2%)</td>
+<td>72.5% (79.4%)</td>
+<td>~54.6%</td>
+<td>74.9%</td>
+</tr>
+<tr>
+<td><strong>GPQA Diamond</strong></td>
+<td>سؤالات علمی سطح PhD (reasoning)</td>
+<td>75.4%</td>
+<td>79.6% (83.3%)</td>
+<td>~70%</td>
+<td>89.4% (با tools)</td>
+</tr>
+<tr>
+<td><strong>MMLU</strong></td>
+<td>دانش عمومی چندرشته‌ای</td>
+<td>86.5%</td>
+<td>88.8%</td>
+<td>~86%</td>
+<td>~90%+ (تخمینی)</td>
+</tr>
+<tr>
+<td><strong>AIME 2025</strong></td>
+<td>مسائل ریاضی رقابتی (math)</td>
+<td>70.5%</td>
+<td>75.5% (90%)</td>
+<td>~60%</td>
+<td>100% (با tools)</td>
+</tr>
+<tr>
+<td><strong>TerminalBench</strong></td>
+<td>وظایف terminal-based coding</td>
+<td>35.5%</td>
+<td>43.2% (50%)</td>
+<td>30.3%</td>
+<td>~45% (تخمینی)</td>
+</tr>
+<tr>
+<td><strong>TAU-bench</strong></td>
+<td>وظایف agentic (retail/airline)</td>
+<td>80.5%/60%</td>
+<td>81.4%/59.6%</td>
+<td>~75%</td>
+<td>~82% (تخمینی)</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<ul>
+<li><strong>تحلیل</strong>: GPT-5 در math و reasoning با tools برتری داره، اما Claude Opus 4.1 در coding sustained (طولانی‌مدت) و debugging دقیق‌تره. Sonnet 4 رقابتیه اما برای کارهای سبک‌تر مناسبه. GPT-4o در همه جا عقبه.</li>
+</ul>
+
+<h4>۳. قابلیت‌های فنی (Capabilities)</h4>
+
+<ul>
+<li><strong>Context Window</strong> (ظرفیت ورودی):</li>
+
+<li>Claude Sonnet 4 / Opus 4.1: 200K tokens (مناسب برای اسناد طولانی، اما کمتر از رقبا).</li>
+
+<li>GPT-4o: 128K tokens.</li>
+
+<li>GPT-5: 400K tokens (بهترین برای تحلیل داده‌های عظیم مثل codebaseهای بزرگ).</li>
+
+<li><strong>Output Tokens</strong> (ظرفیت خروجی):</li>
+
+<li>Claude: تا 64K.</li>
+
+<li>GPT-4o: 4K-16K.</li>
+
+<li>GPT-5: 128K (ایده‌آل برای گزارش‌های طولانی).</li>
+
+<li><strong>Reasoning و Extended Thinking</strong>:</li>
+
+<li>Claude: &#8220;Extended thinking&#8221; mode برای reasoning multistep (تا چند ساعت)، با memory tracking و ۶۵% کمتر hallucination (اشتباهات خیالی) نسبت به مدل‌های قبلی.</li>
+
+<li>GPT-5: &#8220;Thinking&#8221; chain-of-thought با tools (مثل Python)، که عملکرد رو تا ۲۲% در coding افزایش می‌ده. hallucination &lt;1% در تست‌های پزشکی.</li>
+
+<li>GPT-4o: reasoning پایه، بدون modes پیشرفته.</li>
+
+<li><strong>Coding و Tool Use</strong>:</li>
+
+<li>همه مدل‌ها tool use (مثل web search، parallel execution) رو ساپورت می‌کنن، اما Claude Opus در agent workflows (مثل refactoring پروژه‌های open-source) برتره. GPT-5 در polyglot coding (چندزبانه) ۸۸% دقت داره.</li>
+
+<li><strong>Vision و Multimodal</strong>:</li>
+
+<li>Claude: پشتیبانی پایه از vision (تصاویر)، اما تمرکز روی text.</li>
+
+<li>GPT-5 / GPT-4o: قوی‌تر در multimodal (تصاویر + text)، مناسب برای تحلیل بصری.</li>
+
+<li><strong>سایر</strong>: Claude کمتر به shortcuts (راه‌حل‌های غیراخلاقی) متوسل می‌شه؛ GPT-5 safety-focused برای health queries.</li>
+</ul>
+
+<h4>۴. سرعت، هزینه و دسترسی</h4>
+
+<ul>
+<li><strong>سرعت</strong>:</li>
+
+<li>Claude Sonnet 4: سریع‌ترین (near-instant responses)، مناسب free tier.</li>
+
+<li>Opus 4.1: کندتر در extended mode، اما sustained برای tasks طولانی.</li>
+
+<li>GPT-5: بهینه‌شده برای سرعت، با latency پایین در API.</li>
+
+<li>GPT-4o: متوسط.</li>
+
+<li><strong>هزینه (per million tokens, input/output)</strong>:</li>
+
+<li>Sonnet 4: $3 / $15 (ارزان‌ترین).</li>
+
+<li>Opus 4.1: $15 / $75 (گران‌ترین).</li>
+
+<li>GPT-4o: ~$5 / $15.</li>
+
+<li>GPT-5: $1.25 / $10 (بهترین value برای حجم بالا).</li>
+
+<li><strong>دسترسی در Copilot Studio</strong>: همه از طریق opt-in، با fallback به GPT-4o. Claude برای reasoning عمیق، GPT-5 برای agentic tasks پیشنهاد می‌شه.</li>
+</ul>
+
+<h4>۵. نتیجه‌گیری و پیشنهاد</h4>
+
+<ul>
+<li><strong>بهترین برای…</strong>:</li>
+
+<li><strong>Coding پیچیده</strong>: Claude Opus 4.1 (reliability بالا).</li>
+
+<li><strong>Math/Reasoning</strong>: GPT-5 (با tools).</li>
+
+<li><strong>کارهای عمومی/ارزان</strong>: Sonnet 4.</li>
+
+<li><strong>حجم داده بالا</strong>: GPT-5 (context بزرگ).</li>
+
+<li>در Copilot Studio، بسته به use case (مثل HR agent)، تست کن – مثلاً Claude برای compliance checks، GPT-5 برای creative tasks.<br><br>
+<p><a href="https://primesys.ir/" target="_blank"><strong>پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</strong></a></p>
+</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-26T18:19:42.000Z","children":"September 26, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["8"," ","min read"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"مایکروسافت Claude را به 365 Copilot اضافه می‌کند."}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"مدل‌های هوش مصنوعی شرکت Anthropic به طور خاص Claude Sonnet 4 و Claude Opus 4.1 از امروز به عنوان گزینه‌های اضافی در Microsoft Copilot Studio اضافه شدن."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+27:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+28:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","claude-opus-4-1",{"children":["$","bdi",null,{"children":["#","Claude Opus 4.1"]}]}],["$","span","claude-sonnet-4",{"children":["$","bdi",null,{"children":["#","Claude Sonnet 4"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","microsoft",{"children":["$","bdi",null,{"children":["#","Microsoft"]}]}],["$","span","microsoft-365",{"children":["$","bdi",null,{"children":["#","Microsoft 365"]}]}],["$","span","microsoft-copilot-studio",{"children":["$","bdi",null,{"children":["#","Microsoft Copilot Studio"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-10916",{"href":"/en/news/محققان-چینی-استعداد-اصلی-تحقیقات-ai-آمری","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-20T08:48:28.000Z","children":"November 20, 2025"}],["$","h3",null,{"children":"محققان چینی استعداد اصلی تحقیقات AI آمریکا هستند"}],["$","p",null,{"children":"تنش ژئوپلیتیک AI بیشتر می‌شود، آمریکا وابسته به استعداد چینی است."}]]}],["$","$L3","legacy-10764",{"href":"/en/news/سرمایهگذاریهای-ai-غولهای-فناوری-ر","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-17T07:33:13.000Z","children":"November 17, 2025"}],["$","h3",null,{"children":"سرمایه‌گذاری‌های AI غول‌های فناوری را ضعیف‌تر می‌کند"}],["$","p",null,{"children":"سرمایه‌گذاران را وادار به بازنگری در ارزش‌گذاری شرکت‌های tech می‌کند و ممکن است به تمرکز بیشتر بر AI سودآور (مانند ابزارهای کاربردی) منجر شود، در حالی که استارت‌آپ‌های کوچک‌تر فرصت رشد پیدا می‌کنند."}]]}],["$","$L3","legacy-10238",{"href":"/en/news/بازار-سرمایه-هوش-مصنوعی-به-اوجهای-جد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-29T09:08:52.000Z","children":"October 29, 2025"}],["$","h3",null,{"children":"بازار سرمایه هوش مصنوعی به اوج‌های جدید رسید؛ اپل به ارزش ۴ تریلیون دلار نزدیک شد"}],["$","p",null,{"children":"بازار AI و سهام شرکت‌های فن‌آوری در روز جاری رشد چشمگیری داشتند؛ اپل به آستانه ارزش بازار ۴ تریلیون دلار رسید و سهام Nvidia حدود ۵٪ افزایش یافت."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/nvidia-با-alibaba-در-حوزه-هوش-مصنوعی-قرارداد-امضا-ک","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"NVIDIA با Alibaba در حوزه هوش مصنوعی قرارداد امضا کرد"}]]}],["$","$L3",null,{"href":"/en/news/توافقهای-صنعتی-و-محصولی-همکاریها-و","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"توافق‌های صنعتی و محصولی: همکاری‌ها و محصولات جدید"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"مایکروسافت Claude را به 365 Copilot اضافه می‌کند. | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"مدل‌های هوش مصنوعی شرکت Anthropic به طور خاص Claude Sonnet 4 و Claude Opus 4.1 از امروز به عنوان گزینه‌های اضافی در Microsoft Copilot Studio اضافه شدن."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-claude-%D8%B1%D8%A7-%D8%A8%D9%87-365-copilot-%D8%A7%D8%B6%D8%A7%D9%81%D9%87-%D9%85%DB%8C%DA%A9%D9%86%D8%AF/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-claude-%D8%B1%D8%A7-%D8%A8%D9%87-365-copilot-%D8%A7%D8%B6%D8%A7%D9%81%D9%87-%D9%85%DB%8C%DA%A9%D9%86%D8%AF/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-claude-%D8%B1%D8%A7-%D8%A8%D9%87-365-copilot-%D8%A7%D8%B6%D8%A7%D9%81%D9%87-%D9%85%DB%8C%DA%A9%D9%86%D8%AF/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-claude-%D8%B1%D8%A7-%D8%A8%D9%87-365-copilot-%D8%A7%D8%B6%D8%A7%D9%81%D9%87-%D9%85%DB%8C%DA%A9%D9%86%D8%AF/"}],["$","meta","16",{"property":"og:title","content":"مایکروسافت Claude را به 365 Copilot اضافه می‌کند."}],["$","meta","17",{"property":"og:description","content":"مدل‌های هوش مصنوعی شرکت Anthropic به طور خاص Claude Sonnet 4 و Claude Opus 4.1 از امروز به عنوان گزینه‌های اضافی در Microsoft Copilot Studio اضافه شدن."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D9%85%D8%A7%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%D8%A7%D9%81%D8%AA-claude-%D8%B1%D8%A7-%D8%A8%D9%87-365-copilot-%D8%A7%D8%B6%D8%A7%D9%81%D9%87-%D9%85%DB%8C%DA%A9%D9%86%D8%AF/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"مایکروسافت Claude را به 365 Copilot اضافه می‌کند."}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-09-26T18:19:42.000Z"}],["$","meta","27",{"property":"article:modified_time","content":"2025-09-30T19:07:15.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}]}],"$L26"]}]
+f:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+15:true
+29:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1c:["$","meta","29",{"name":"twitter:title","content":"مایکروسافت Claude را به 365 Copilot اضافه می‌کند."}]
+1d:["$","meta","30",{"name":"twitter:description","content":"مدل‌های هوش مصنوعی شرکت Anthropic به طور خاص Claude Sonnet 4 و Claude Opus 4.1 از امروز به عنوان گزینه‌های اضافی در Microsoft Copilot Studio اضافه شدن."}]
+1e:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1f:["$","meta","32",{"name":"twitter:image:alt","content":"مایکروسافت Claude را به 365 Copilot اضافه می‌کند."}]
+20:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+21:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+22:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+23:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+24:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+25:["$","$L29","38",{}]
+26:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

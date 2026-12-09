@@ -1,0 +1,208 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6f9,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/ادعای-هواوی-درباره-مستقل-بودن-توسعه-مد#article","headline":"ادعای هواوی درباره مستقل بودن توسعه مدل Pangu Pro Moe","description":"لابراتوار «Noah Ark» هواوی اعلام کرد که مدل زبان بزرگ Pangu Pro Moe کاملاً مستقل توسعه یافته و هیچ گونه استخراج مستقیم یا “upcycling” از مدل رقیبی مانند Alibaba Qwen انجام نشده است.","inLanguage":"en-US","datePublished":"2025-07-07T17:07:55.000Z","dateModified":"2025-07-07T17:29:08.000Z","articleSection":"هوش مصنوعی","keywords":"AI, ChatGPT, China, DeepSeek, Huawei, LLMs, OpenAI, Qwen, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/ادعای-هواوی-درباره-مستقل-بودن-توسعه-مد"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/ادعای-هواوی-درباره-مستقل-بودن-توسعه-مد#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/ادعای-هواوی-درباره-مستقل-بودن-توسعه-مد"}]}]}4:T2fb5,<ul>
+<li>لابراتوار «Noah Ark» هواوی اعلام کرد که مدل زبان بزرگ Pangu Pro Moe کاملاً مستقل توسعه یافته و هیچ گونه استخراج مستقیم یا “upcycling” از مدل رقیبی مانند Alibaba Qwen انجام نشده است. پس از انتشار مقاله‌ای در GitHub توسط HonestAGI که به شباهت‌های نامعمول اشاره کرده بود، هواوی این موضوع را تکذیب کرده است. هواوی همچنین اعلام کرده که Pangu Pro Moe اولین مدل بزرگ ساخته شده بر روی تراشه‌های داخلی Ascend بوده است.</li>
+</ul>
+
+<h3>تحلیل:</h3>
+
+<ul>
+<li><strong>رقابت جدی در بازار LLM چینی‌ها:</strong> این واکنش نشانگر حساسیت شدید در مورد مالکیت معنوی و استقلال فنی در چین است و رقابت هواوی و علی‌بابا را برجسته‌تر می‌کند.</li>
+
+<li><strong>تقویت اکوسیستم داخلی:</strong> ادعای استقلال نشان‌دهنده سرمایه‌گذاری قابل توجه هواوی در توسعه سخت‌افزار (Ascend) و نرم‌افزار بومی است.</li>
+
+<li><strong>جنبه حقوقی:</strong> این موضوع می‌تواند به تنش‌های قانونی مرتبط با حقوق مالکیت معنوی و تطبیق با مجوزهای متن‌باز منجر شود.</li>
+
+<li><strong>دنبال‌کنندگان این موضوع:</strong> جامعه توسعه‌دهندگان و مشتریان B2B هواوی در بخش دولت و بانکی.</li>
+</ul>
+
+<h3>۱. بررسی فنی ادعا و پاسخ هواوی</h3>
+
+<h3>🔸 ادعای «اشتراک شدید الگوریتمی»</h3>
+
+<ul>
+<li>در تاریخ ۴ ژوئیه ۲۰۲۵، گروه <strong>HonestAGI</strong> مستندی فنی منتشر کرد و اشاره کرد که <strong>پارامترهای «multi‑head attention»</strong> در مدل Pangu Pro Moe با <strong>نظم آماری ۰.۹۲۷</strong> مشابهت قابل توجهی با مدل <a href="https://zh.wikipedia.org/wiki/%E7%9B%98%E5%8F%A4%E5%A4%A7%E6%A8%A1%E5%9E%8B" target="_blank">Qwen</a> 2.5‑14B دارد.</li>
+
+<li>این نتیجه نمایش‌دهنده‌ &#8220;fingerprint&#8221; دو مدل است که به ادعای آنها بازتابی از استفاده از همان وزن‌ها با تغییرات جزئی است.</li>
+</ul>
+
+<h3>🔸 واکنش رسمی هواوی</h3>
+
+<ul>
+<li><a href="https://www.reuters.com/business/media-telecom/huaweis-ai-lab-denies-that-one-its-pangu-models-copied-alibabas-qwen-2025-07-07/" target="_blank"><strong>Noah Ark Lab</strong></a> ادعا کرد مدل را <strong>کاملا مستقل</strong> ساخته‌اند؛ نه از Qwen استفاده شده و نه از مدل‌های دیگر برای آموزش تدریجی (upcycling) کمک گرفته‌اند.</li>
+
+<li>تأکید شد که معماری و ویژگی‌های فنی در کد Pangu Pro Moe اختصاصی بوده و تمامی اجزای متن‌باز، مطابق مجوزها، درج شده‌اند .</li>
+
+<li>اولین مدل بزرگ LLM ساخته‌شده بر روی تراشه‌ «Ascend» هواوی معرفی و به‌صورت متن‌باز در <strong>GitCode</strong> منتشر شده است.</li>
+</ul>
+<hr>
+<h3>۲. تحلیل گسترده‌تر</h3>
+
+<h3>🔹 اهمیت استقلال فنی</h3>
+
+<ul>
+<li>مستقل بودن در این زمینه یعنی:
+<ol>
+<li><strong>طراحی معماری از پایه</strong> (بدون طراحی از روی مدل‌های دیگر مانند Qwen)</li>
+
+<li><strong>آموزش کامل مدل از صفر</strong> (بدون تکیه بر weightهای ذخیره‌شده)</li>
+
+<li>استفاده از <strong>زنجیره داخلی سخت‌افزاری به‌صورت end‑to‑end</strong> (مدل + آموزش + تراشه Ascend).</li>
+</ol>
+</li>
+</ul>
+
+<h3>🔹 اهمیت سخت‌افزاری</h3>
+
+<ul>
+<li>یکی از نقاط قوت اصلی هواوی استفاده از تراشه‌های داخلی <strong>Ascend</strong> برای آموزش مدل MoE 72B است، نشان‌دهنده‌ی درک عمیق این شرکت از <a href="https://www.ainvest.com/news/huawei-ai-ecosystem-play-open-source-models-weapon-sanctions-path-global-chip-dominance-2507/" target="_blank"><strong>هم‌ترازی سخت‌افزار و نرم‌افزار</strong></a>.</li>
+</ul>
+<hr>
+<h3>۳. تأثیر این خبر بر دنیای هوش مصنوعی</h3>
+
+<ol>
+<li><a href="https://www.mobileworldlive.com/huawei/huawei-adopts-hybrid-approach-in-bid-to-outperform-rival-llms/" target="_blank"><strong>تقویت حاکمیت فناوری چین</strong></a>
+<ul>
+<li>استقلال در توسعه AI باعث توانمندسازی شرکت‌های داخلی برای پروژه‌های حساس ملی و تجاری بدون وابستگی به کشورهای غربی می‌شود.</li>
+</ul>
+</li>
+
+<li><strong>رقابت در بازار جهانی LLM</strong>
+<ul>
+<li>هواوی با ایجاد مدل مستقل، به رقیب جدی برای Qwen، DeepSeek و GPT تبدیل می‌شود و نگاه جهانیان را به AI چینی جلب می‌کند.</li>
+</ul>
+</li>
+
+<li><a href="https://www.globaltimes.cn/page/202506/1337329.shtml" target="_blank"><strong>توسعه اکوسیستم متن‌باز / سخت‌افزار داخلی</strong></a>
+<ul>
+<li>انتشار متن‌باز Pangu و آموزش آن روی Ascend به توسعه‌دهندگان در داخل و خارج چین امکان می‌دهد بدون استفاده از تراشه‌های خارجی پروژه خود را اجرا کنند. این محرکی برای بازار AI مستقل جهانی است.</li>
+</ul>
+</li>
+
+<li><strong>بحث حقوق معنوی و اخلاق مدل‌سازی</strong>
+<ul>
+<li>ادعاهای plagiarism باعث <strong>تشدید توجه به مسائل اخلاقی AI</strong> و شفافیت آموزش مدل می‌شود؛ نیاز به استانداردهای مورد پذیرش بین‌المللی را یادآور می‌گردد .</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h3>نتیجه‌گیری</h3>
+
+<p>خبر ادعای استقلال Pangu Pro Moe و واکنش هواوی در برابر اتهامات plagiarism نقطه عطفی در توسعه AI چین است. هواوی با تکیه بر معماری اختصاصی، استفاده از تراشه Ascend و انتشار متن‌باز، نشان داده که در تلاش است زنجیره کامل توسعه LLM را در حوزه ملی کنترل کند.<br>این خبر برای جامعه AI جهانی پیامی شفاف دارد: توسعه LLM بدون اتکا به فناوری خارجی و با توجه به اصول مالکیت معنوی قابل تحقق است.</p>
+
+<p>تحلیل جامع و دقیق مسیر توسعه مدل <strong>Pangu</strong> از ابتدای پروژه تا نسخه‌های پیشرفته‌تر و نقش آن در صنعت</p>
+
+<h3>۱. مسیر توسعه Pangu – از آغاز تا متن‌بازسازی</h3>
+
+<h3>الف. Pangu α و PanGu‑Σ (۲۰۲۱–۲۰۲3)</h3>
+
+<ul>
+<li><strong>آوریل ۲۰۲۱</strong>: انتشار <strong>PanGu‑α</strong> با معماری Transformer و <strong>۲۰۰ میلیارد پارامتر</strong>، تمرکز بر زبان چینی و کد و ساخت اولین LLM بزرگ چینی.</li>
+
+<li><strong>آوریل ۲۰۲۳</strong>: معرفی <strong>PanGu‑Σ</strong> با بیش از <strong>۱ تریلیون پارامتر</strong>، معماری ترکیبی MoE و افزاش قابل توجه در توانایی تحلیل چندرسانه‌ای .</li>
+</ul>
+
+<h3>ب. PanGu 3.0 و 5.0 (۲۰۲۳–۲۰۲4)</h3>
+
+<ul>
+<li><strong>ژوئیه ۲۰۲۳</strong>: عرضه <a href="https://en.wikipedia.org/wiki/Huawei_PanGu" target="_blank">PanGu 3.0</a> برای صنایع مثل دولت، معدن، و آب‌وهوا.</li>
+
+<li><strong>ژوئن ۲۰۲۴</strong>: انتشار <a href="https://www.huawei.com/en/media-center/transform/15-5/04-building-large-ai-models-best-suited-to-industry-needs" target="_blank"><strong>PanGu 5.0</strong></a> با معماری سه‌سطحی (L0–L2)، شامل مدل‌های NLP، CV، مولتی‌مدال، پیش‌بینی و محاسبات علمی.</li>
+</ul>
+
+<h3>ج. Pangu 5.5 و Pangu Pro MoE (2025)</h3>
+
+<ul>
+<li><strong>ژوئن ۲۰۲5</strong>: معرفی <a href="https://technologymagazine.com/news/how-huawei-pangu-5-5-ai-models-transform-industry-operations" target="_blank"><strong>Pangu 5.5</strong></a> با ۷۱۸ میلیارد پارامتر، مدل MoE با ۲۵۶ اکسپرت، طراحی سریع و تحلیل عمیق و کاربرد در صنعت کشاورزی و تولید.</li>
+
+<li><a href="https://gitcode.com/ascend-tribe/pangu-pro-moe-model" target="_blank"><strong>Pangu Pro MoE</strong></a>: مدل ۷۲ میلیارد پارامتر پیاده‌سازی‌شده با معماری MoGE روی تراشه Ascend، بهره‌وری بالا و متن‌باز شده در GitCode.</li>
+</ul>
+<hr>
+<h3>۲. کاربردها و اثربخشی Pangu در صنعت</h3>
+
+<h3>🌾 کشاورزی</h3>
+
+<ul>
+<li>دانشگاه کشاورزی چین با استفاده از Pangu، رقم برنجی با <a href="https://technologymagazine.com/news/how-huawei-pangu-5-5-ai-models-transform-industry-operations" target="_blank"><strong>کاهش ۲۵٪ ارتفاع ولی حفظ عملکرد</strong></a> تولید کرده‌اند.</li>
+</ul>
+
+<h3>🏭 تولید و ساخت</h3>
+
+<ul>
+<li>شرکت‌های صنعتی مثل Conch Cement برای پیش‌بینی مقاومت کلینکر در چند روز آینده استفاده، که منجر به <strong>کاهش مصرف انرژی و بازیافت پسماند</strong> می‌شود .</li>
+
+<li><a href="https://www.huaweicloud.com/intl/en-us/news/20250620192415143.html" target="_blank">China Baowu Steel</a> با مدل Blast Furnace توانسته نرخ ذوب بیش از ۹۰٪ را حفظ کرده و هر تن سوخت را ذخیره کند.</li>
+</ul>
+
+<h3>⚙️ معدن، انرژی، و برق</h3>
+
+<ul>
+<li>Pangu در معادن برای تشخیص خطا استفاده می‌شود و <strong>در صنایع شیمیایی، برق و انرژی‌های نو</strong> نیز کاربرد دارد .</li>
+</ul>
+
+<h3>🔬 تحقیقات علمی و آب‌وهوا</h3>
+
+<ul>
+<li>مدل <strong>Pangu‑Weather</strong> در ECMWF استفاده می‌شود و <strong>۱۰⁴ برابر سریع‌تر از روش‌های سنتی</strong> است و دقت پیش‌بینی بسیار بالا دارد.</li>
+</ul>
+
+<h3>رباتیک و خودروهای هوشمند</h3>
+
+<ul>
+<li><a href="https://www.crnasia.com/news/2025/artificial-intelligence/huawei-reshaping-industries-with-new-and-upgraded-pingu-mode" target="_blank"><strong>CloudRobo</strong> </a>و <strong>Pangu World Model</strong> برای ربات‌های embodied و نقشه‌برداری در صنایع خودروسازی مانند GAC به کار گرفته می‌شود.</li>
+</ul>
+<hr>
+<h3>۳. نتیجه‌گیری و جایگاه Pangu</h3>
+
+<ul>
+<li>مسیر Pangu از یک LLM عمومی تا نسخه‌های تخصصی صنعتی (۷۱۸B MoE) پیش رفته که نشان از تعهد هواوی به توسعه کاملا بومی و چندرسانه‌ای دارد.</li>
+
+<li>نقش پررنگ در صنایع سنتی، ‌کشاورزی هوشمند، انرژی و رباتیک، Pangu را از ابزار تحقیقاتی به نیروی محرک صنعتی تبدیل کرده.</li>
+
+<li>متن‌بازسازی Pangu Pro MoE و بومی‌سازی سخت‌افزار Ascend این امکان را فراهم می‌کند که کشورهای دیگر نیز مستقل از اکوسیستم آمریکا به AI دسترسی داشته باشند.</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-07T17:07:55.000Z","children":"July 7, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"ادعای هواوی درباره مستقل بودن توسعه مدل Pangu Pro Moe"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"لابراتوار «Noah Ark» هواوی اعلام کرد که مدل زبان بزرگ Pangu Pro Moe کاملاً مستقل توسعه یافته و هیچ گونه استخراج مستقیم یا “upcycling” از مدل رقیبی مانند Alibaba Qwen انجام نشده است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2b:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2c:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","chatgpt",{"children":["$","bdi",null,{"children":["#","ChatGPT"]}]}],["$","span","china",{"children":["$","bdi",null,{"children":["#","China"]}]}],["$","span","deepseek",{"children":["$","bdi",null,{"children":["#","DeepSeek"]}]}],["$","span","huawei",{"children":["$","bdi",null,{"children":["#","Huawei"]}]}],["$","span","llms",{"children":["$","bdi",null,{"children":["#","LLMs"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","qwen",{"children":["$","bdi",null,{"children":["#","Qwen"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-7295",{"href":"/en/news/anthropic-تحریم-گروههای-چینی-تحت-مالکیت-عمده","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-05T18:04:36.000Z","children":"September 5, 2025"}],["$","h3",null,{"children":"Anthropic: تحریم گروه‌های چینی تحت مالکیت عمده AI"}],["$","p",null,{"children":"این اقدام بازتابی از افزایش نگرانی‌های امنیت ملی و ژئوپلیتیکی درباره AI است و ممکن است جبهه جدیدی از دوگانگی تکنولوژیک–امنیتی شکل دهد."}]]}],["$","$L3","legacy-12352",{"href":"/en/news/چین-قوانین-پیشنهادی-برای-تنظیم-هوش-مصن","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-28T08:00:09.000Z","children":"December 28, 2025"}],["$","h3",null,{"children":"چین قوانین پیشنهادی برای تنظیم هوش مصنوعی با تعامل انسانی صادر کرد"}],["$","p",null,{"children":"مقررات AI را جهانی‌تر می‌کند، ممکن است ۲۰٪ استانداردهای بین‌المللی را تحت تأثیر قرار دهد."}]]}],["$","$L3","legacy-10662",{"href":"/en/news/ورود-مدلهای-هوش-مصنوعی-چینی-به-سیلیک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-13T08:33:35.000Z","children":"November 13, 2025"}],["$","h3",null,{"children":"ورود مدل‌های هوش مصنوعی چینی به سیلیکون ولی: رقابت نرمی در عرصه فناوری"}],["$","p",null,{"children":"مزیت این مدل‌ها: هزینه کمتر، دسترسی بازتر و سرعت بیشتر پذیرش نسبت به برخی بازیگران غربی."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/خرید-شرکت-wns-توسط-capgemini-برای-تقویت-هوش-مصنوعی","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"خرید شرکت WNS توسط Capgemini برای تقویت هوش مصنوعی سازمانی"}]]}],["$","$L3",null,{"href":"/en/news/ژاپن-قانون-هوش-مصنوعی-را-تصویب-کرد؛-پرچ","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"ژاپن قانون هوش مصنوعی را تصویب کرد؛ پرچمدار رگولاتوری AI در آسیا"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ادعای هواوی درباره مستقل بودن توسعه مدل Pangu Pro Moe | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"لابراتوار «Noah Ark» هواوی اعلام کرد که مدل زبان بزرگ Pangu Pro Moe کاملاً مستقل توسعه یافته و هیچ گونه استخراج مستقیم یا “upcycling” از مدل رقیبی مانند Alibaba Qwen انجام نشده است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AF%D8%B9%D8%A7%DB%8C-%D9%87%D9%88%D8%A7%D9%88%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D8%B3%D8%AA%D9%82%D9%84-%D8%A8%D9%88%D8%AF%D9%86-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D9%85%D8%AF/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%AF%D8%B9%D8%A7%DB%8C-%D9%87%D9%88%D8%A7%D9%88%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D8%B3%D8%AA%D9%82%D9%84-%D8%A8%D9%88%D8%AF%D9%86-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D9%85%D8%AF/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AF%D8%B9%D8%A7%DB%8C-%D9%87%D9%88%D8%A7%D9%88%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D8%B3%D8%AA%D9%82%D9%84-%D8%A8%D9%88%D8%AF%D9%86-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D9%85%D8%AF/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AF%D8%B9%D8%A7%DB%8C-%D9%87%D9%88%D8%A7%D9%88%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D8%B3%D8%AA%D9%82%D9%84-%D8%A8%D9%88%D8%AF%D9%86-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D9%85%D8%AF/"}],["$","meta","16",{"property":"og:title","content":"ادعای هواوی درباره مستقل بودن توسعه مدل Pangu Pro Moe"}],["$","meta","17",{"property":"og:description","content":"لابراتوار «Noah Ark» هواوی اعلام کرد که مدل زبان بزرگ Pangu Pro Moe کاملاً مستقل توسعه یافته و هیچ گونه استخراج مستقیم یا “upcycling” از مدل رقیبی مانند Alibaba Qwen انجام نشده است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%A7%D8%AF%D8%B9%D8%A7%DB%8C-%D9%87%D9%88%D8%A7%D9%88%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D8%B3%D8%AA%D9%82%D9%84-%D8%A8%D9%88%D8%AF%D9%86-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D9%85%D8%AF/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]}]}],"$L2a"]}]
+f:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
+15:true
+2d:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","24",{"property":"og:image:alt","content":"ادعای هواوی درباره مستقل بودن توسعه مدل Pangu Pro Moe"}]
+1c:["$","meta","25",{"property":"og:type","content":"article"}]
+1d:["$","meta","26",{"property":"article:published_time","content":"2025-07-07T17:07:55.000Z"}]
+1e:["$","meta","27",{"property":"article:modified_time","content":"2025-07-07T17:29:08.000Z"}]
+1f:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+20:["$","meta","29",{"name":"twitter:title","content":"ادعای هواوی درباره مستقل بودن توسعه مدل Pangu Pro Moe"}]
+21:["$","meta","30",{"name":"twitter:description","content":"لابراتوار «Noah Ark» هواوی اعلام کرد که مدل زبان بزرگ Pangu Pro Moe کاملاً مستقل توسعه یافته و هیچ گونه استخراج مستقیم یا “upcycling” از مدل رقیبی مانند Alibaba Qwen انجام نشده است."}]
+22:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+23:["$","meta","32",{"name":"twitter:image:alt","content":"ادعای هواوی درباره مستقل بودن توسعه مدل Pangu Pro Moe"}]
+24:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+25:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+26:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+27:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+28:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+29:["$","$L2d","38",{}]
+2a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

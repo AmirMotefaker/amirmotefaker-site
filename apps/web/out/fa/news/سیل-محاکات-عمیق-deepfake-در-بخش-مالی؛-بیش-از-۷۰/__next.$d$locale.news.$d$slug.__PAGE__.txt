@@ -1,0 +1,236 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T723,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/سیل-محاکات-عمیق-deepfake-در-بخش-مالی؛-بیش-از-۷۰#article","headline":"سیل محاکات عمیق (Deepfake) در بخش مالی؛ بیش از ۷۰٪ ثبت‌نام‌ها جعلی است","description":"تحقیقات اخیر نشان می‌دهد که در برخی شرکت‌های مالی، بیش از ۷۰ درصد ثبت‌نام‌های جدید جعلی‌اند، آن هم با استفاده از هوش مصنوعی برای تولید تصاویر و ویدیوهای تقلبی (deepfake).","inLanguage":"fa-IR","datePublished":"2025-08-13T14:45:33.000Z","dateModified":"2025-08-13T14:48:59.000Z","articleSection":"هوش مصنوعی","keywords":"AI, Deepfake, هوش مصنوعی","wordCount":1200,"timeRequired":"PT6M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/سیل-محاکات-عمیق-deepfake-در-بخش-مالی؛-بیش-از-۷۰"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/سیل-محاکات-عمیق-deepfake-در-بخش-مالی؛-بیش-از-۷۰#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/سیل-محاکات-عمیق-deepfake-در-بخش-مالی؛-بیش-از-۷۰"}]}]}4:T3be8,<p>تحقیقات اخیر نشان می‌دهد که در برخی شرکت‌های مالی، بیش از <a href="https://fortune.com/asia/2025/08/13/ant-international-ai-deepfakes-cybersecurity/" target="_blank"><strong>۷۰ درصد ثبت‌نام‌های جدید</strong></a> جعلی‌اند، آن هم با استفاده از <a href="https://apnews.com/article/artificial-intelligence-deepfake-trump-espionage-hack-scammers-da90ad1e5298a9ce50c997458d6aa610" target="_blank"><strong>هوش مصنوعی برای تولید تصاویر و ویدیوهای تقلبی (deepfake)</strong>.</a><br>این موضوع زنگ خطر را برای سیستم‌های مالی به صدا درآورده است؛ چرا که اعتماد کاربران و سلامت معاملات می‌تواند به‌سرعت آسیب ببیند.<br>اقدامات امنیتی و احراز هویت باید تقویت شود تا جلوی خطرات برجسته این نوع حملات گرفته شود.</p>
+
+<h3>واقعیت‌های کلیدی از منابع معتبر</h3>
+
+<ul>
+<li>طبق گزارش <strong>فورتون (Fortune Asia)</strong>، در برخی شرکت‌های مالی بیش از <strong>۷۰٪ ثبت‌نام‌های جدید</strong> به‌صورت جعلی و با استفاده از deepfake انجام شده است، این یعنی اکثریت عملیات <a href="https://www.techradar.com/pro/inside-the-deepfake-threat-thats-reshaping-corporate-risk" target="_blank">KYC (احراز هویت مشتری جدید)</a> به‌طور کامل نادرست بوده‌اند.</li>
+
+<li>گزارش مرکز <strong>دیلویت (Deloitte)</strong> نیز تأیید می‌کند که deepfake-enabled fraud در بخش مالی به‌سرعت در حال رشد است؛ تنها در سه‌ماهه اول ۲۰۲5، بیش از <strong>۲۰۰ میلیون دلار</strong> خسارت مالی به‌جا گذاشته است.</li>
+</ul>
+<hr>
+<h3>تحلیل پدیده: علل، پیامدها، و رهیافت‌ها</h3>
+
+<h3>1. چرا این اتفاق افتاده؟</h3>
+
+<ul>
+<li><strong>دمکراتیزه‌ شدن تکنولوژی deepfake</strong>: ابزارهای تولید ویدیو و تصویر جعلی اکنون در دسترس عموم‌اند و ساخت نمونه‌های بسیار واقعی بسیار آسان شده‌اند.</li>
+
+<li><strong>ضعف در سیستم‌های احراز هویت دیجیتال</strong>: سیستم‌های KYC تصویری—خصوصاً آن‌هایی که بدون احراز هویت زنده (liveness detection) یا تحلیل رفتار هستند—قابل نفوذند.</li>
+
+<li><strong>سرمایه‌گذاری ناکافی روی امنیت</strong>: بسیاری از شرکت‌ها باز کردن ثبت‌نام و سرعت را بر دقت ترجیح می‌دهند و فناوری‌های هدفمند مبارزه با deepfake را به اندازهٔ کافی به خدمت نگرفته‌اند.</li>
+</ul>
+<hr>
+<h3>2. تأثیرات کوتاه‌مدت (۳–۶ ماه آینده)</h3>
+
+<ul>
+<li><strong>خسارت مستقیم مالی</strong>: با نرخ بالای ثبت‌نام جعلی، احتمال جذب کاربران یا سرمایه‌گذاران تقلبی بالا آمده که می‌تواند تهدیدی مستقیم برای سرمایه و اعتبار شرکت باشد.</li>
+
+<li><strong>کاهش اعتماد مشتری و سرمایه‌گذار</strong>: انتشار چنین گزارش‌هایی اعتماد بازار و کاربران را تحت تأثیر قرار می‌دهد، به‌ویژه در شرایطی که اعتبار مهم‌ترین دارایی شرکت مالی است.</li>
+
+<li><strong>تشدید نیاز به فناوری ضد deepfake</strong>: فشار فوری برای استفاده از ابزارهای تشخیص deepfake در فرایندهای KYC تصویری، و دقت بر روش‌هایی مانند تشخیص زنده بودن (liveness) یا رفتارشناسی.</li>
+</ul>
+<hr>
+<h3>3. تأثیرات بلندمدت (سال‌های آینده)</h3>
+
+<ul>
+<li><strong>بازتعریف ساختار احراز هویت دیجیتال</strong>: سیستم‌های KYC باید به نسل جدیدی از ابزارهای چندمرحله‌ای مجهز شوند—از جمله رفتارشناسی، تشخیص لایو بودن، شناسه‌هایرفرنس‌دار، و تحلیل داده‌های بیومتریک ترکیبی.</li>
+
+<li><strong>سرمایه‌گذاری گسترده در فناوری تشخیص deepfake</strong>: استفاده از AI برای مقابله با AI. فناوری‌هایی مانند <strong>watermarking</strong>، تحلیل متادیتا، بررسی رفتار و شباهت بیومتریک از جلوه‌های مورد نیازند.<br><a href="https://arxiv.org/abs/2507.21150?utm_source=chatgpt.com" target="_blank">arXiv</a></li>
+
+<li><strong>افزایش مقررات و فشار نظارتی</strong>: احتمال وضع مقررات سخت‌گیرانه‌تر از سوی نهادهای مالی دربارهٔ استفاده از هوش مصنوعی در فرایندهای احراز هویت و مقابله با deepfake.</li>
+
+<li><strong>فرصت برای نوآوری در امنیت مالی</strong>: شرکت‌هایی که در توسعه ابزارهای تشخیص و احراز هویت پیشرفته پیشگام شوند، می‌توانند جایگاهی رقابتی پیدا کنند و علاوه بر درآمد امنیتی، به اعتماد کاربران نیز دست یابند.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<p>بیش از <strong>۷۰٪ ثبت‌نام‌های جدید در برخی شرکت‌های مالی</strong> به‌صورت deepfake و جعلی انجام شده است، یک زنگ خطر برای کل صنعت مالی. این موضوع نشان می‌دهد:</p>
+
+<ul>
+<li>فناوری deepfake دیگر یک تهدید فناوری نیست، بلکه یک <strong>بحران امنیتی در بخش مالی</strong> است.</li>
+
+<li>شرکت‌ها باید <strong>فوراً سیستم‌های احراز هویت خود را بازبینی</strong> کرده و به ابزارهای تشخیص deepfake مجهز شوند.</li>
+
+<li>در بلندمدت، تنها راه پایدار مقابله، <strong>استفاده از AI برای دفاع در برابر AI</strong> و ایجاد اکوسیستمی است که اعتماد و امنیت را بازتولید کند.</li>
+</ul>
+
+<p>تأثیرات <strong>Deepfake</strong> بر صنعت آموزش دو‌وجهی و بسیار پیچیده است؛ یعنی می‌تواند فرصت‌های نوآورانه ایجاد کند، اما تهدیدهای عمیق هم دارد.<br>بیایید با جزئیات به <strong>مزایا</strong> و <strong>چالش‌ها</strong> نگاه کنیم، همراه با اثرات کوتاه‌مدت و بلندمدت.</p>
+<hr>
+<h3><strong>۱. فرصت‌ها و مزایای احتمالی</strong></h3>
+
+<h3>1.1 شبیه‌سازی اساتید و محتوای چندزبانه</h3>
+
+<ul>
+<li><strong>کاربرد:</strong> یک مدرس می‌تواند با استفاده از Deepfake به چند زبان تدریس کند، بدون نیاز به دوباره ضبط کردن محتوا. تصویر و لب‌خوانی کاملاً هماهنگ با زبان مقصد می‌شود.</li>
+
+<li><strong>اثر کوتاه‌مدت:</strong> صرفه‌جویی در هزینه تولید محتوای بین‌المللی.</li>
+
+<li><strong>اثر بلندمدت:</strong> گسترش آموزش جهانی با محتوای بومی‌سازی‌شده، کاهش شکاف زبانی.</li>
+</ul>
+
+<h3>1.2 بازسازی لحظات تاریخی و شبیه‌سازی شخصیت‌ها</h3>
+
+<ul>
+<li><strong>کاربرد:</strong> دروس تاریخ یا علوم اجتماعی می‌توانند با بازآفرینی شخصیت‌های تاریخی یا شبیه‌سازی رویدادها جذاب‌تر شوند.</li>
+
+<li><strong>اثر کوتاه‌مدت:</strong> افزایش مشارکت دانش‌آموزان.</li>
+
+<li><strong>اثر بلندمدت:</strong> توسعه شیوه‌های آموزش تجربی و تعاملی.</li>
+</ul>
+
+<h3>1.3 آموزش مهارت‌های عملی در محیط‌های مجازی</h3>
+
+<ul>
+<li><strong>کاربرد:</strong> شبیه‌سازی پزشکان، وکلا یا مهندسان برای تمرین دانشجویان در سناریوهای واقعی.</li>
+
+<li><strong>اثر کوتاه‌مدت:</strong> کاهش هزینه‌های کارآموزی حضوری.</li>
+
+<li><strong>اثر بلندمدت:</strong> رشد آموزش مهارت‌های پیچیده در محیط امن و کنترل‌شده.</li>
+</ul>
+<hr>
+<h3><strong>۲. تهدیدها و چالش‌ها</strong></h3>
+
+<h3>2.1 جعل هویت اساتید و تخریب اعتبار</h3>
+
+<ul>
+<li><strong>چالش:</strong> افراد می‌توانند با Deepfake سخنان یا رفتارهای جعلی از یک استاد منتشر کنند.</li>
+
+<li><strong>اثر کوتاه‌مدت:</strong> بی‌اعتمادی به محتوای آنلاین.</li>
+
+<li><strong>اثر بلندمدت:</strong> کاهش اعتبار پلتفرم‌های آموزشی، نیاز به راستی‌آزمایی پیشرفته.</li>
+</ul>
+
+<h3>2.2 تولید محتوای آموزشی جعلی یا گمراه‌کننده</h3>
+
+<ul>
+<li><strong>چالش:</strong> Deepfake می‌تواند برای ساخت ویدئوهایی استفاده شود که محتوای علمی نادرست را معتبر جلوه دهد.</li>
+
+<li><strong>اثر کوتاه‌مدت:</strong> سردرگمی دانشجویان و آسیب به کیفیت یادگیری.</li>
+
+<li><strong>اثر بلندمدت:</strong> تضعیف استانداردهای آموزشی و افزایش نیاز به ممیزی محتوا.</li>
+</ul>
+
+<h3>2.3 مشکلات اخلاقی و حقوقی</h3>
+
+<ul>
+<li><strong>چالش:</strong> نبود قوانین مشخص در مورد استفاده از تصویر و صدای افراد.</li>
+
+<li><strong>اثر کوتاه‌مدت:</strong> ریسک شکایت و دعوای حقوقی برای مؤسسات آموزشی.</li>
+
+<li><strong>اثر بلندمدت:</strong> شکل‌گیری چارچوب‌های سخت‌گیرانه قانونی که می‌تواند سرعت نوآوری را کاهش دهد.</li>
+</ul>
+<hr>
+<h3><strong>۳. راهکارهای پیشنهادی برای صنعت آموزش</strong></h3>
+
+<ol>
+<li><strong>استفاده از واترمارک و متادیتای ضد جعل</strong> برای محتوای آموزشی.</li>
+
+<li><strong>ایجاد سامانه‌های تأیید هویت دیجیتال اساتید</strong> پیش از انتشار محتوا.</li>
+
+<li><strong>آموزش سواد رسانه‌ای به دانشجویان</strong> برای تشخیص محتوای جعلی.</li>
+
+<li><strong>تدوین چارچوب حقوقی شفاف</strong> برای استفاده مشروع از Deepfake.</li>
+</ol>
+<hr>
+<p>به طور خلاصه، Deepfake در آموزش مثل یک چاقوی جراحی است:<br>اگر در دست یک جراح ماهر باشد، می‌تواند زندگی نجات دهد؛ ولی در دست فرد ناآگاه یا سوءاستفاده‌گر، می‌تواند آسیب‌های جبران‌ناپذیر ایجاد کند.</p>
+
+<h3>ماتریس ریسک–فرصت Deepfake در صنعت آموزش</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th><strong>سطح ریسک ↓ / سطح فرصت →</strong></th>
+<th><strong>پایین</strong></th>
+<th><strong>متوسط</strong></th>
+<th><strong>بالا</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>بالا</strong> (High Risk)</td>
+<td><strong>❌ حوزه‌های پرخطر و کم‌فرصت</strong><br>&#8211; جعل مدارک دانشگاهی<br>&#8211; جعل هویت اساتید برای اخاذی<br>&#8211; ویدیوهای تقلب در امتحانات آنلاین</td>
+<td><strong>⚠️ نیازمند حفاظت قوی</strong><br>&#8211; سیستم‌های آموزش از راه دور بدون احراز هویت بیومتریک<br>&#8211; فروش دوره‌های جعلی با نام برندهای معتبر</td>
+<td><strong>🚨 ممنوعیت یا کنترل شدید</strong><br>&#8211; جعل محتوای آموزشی حساس (علوم پزشکی، هسته‌ای)<br>&#8211; تغییر عمدی محتوای تاریخی یا علمی</td>
+</tr>
+<tr>
+<td><strong>متوسط</strong> (Medium Risk)</td>
+<td><strong>🔍 کم‌فرصت و نسبتاً امن</strong><br>&#8211; محتوای سرگرمی آموزشی ساده<br>&#8211; شبیه‌سازی کاراکترهای آموزشی ساده بدون حساسیت حقوقی</td>
+<td><strong>⚖️ تعادل بین فرصت و ریسک</strong><br>&#8211; بازسازی کلاس‌های مجازی با معلم‌های شبیه‌سازی‌شده<br>&#8211; استفاده برای زبان‌آموزی با شخصیت‌های تاریخی</td>
+<td><strong>📈 فرصت با کنترل لازم</strong><br>&#8211; آموزش مهارت‌های فنی با شبیه‌سازی افراد مشهور (با مجوز)</td>
+</tr>
+<tr>
+<td><strong>پایین</strong> (Low Risk)</td>
+<td><strong>💤 کم‌اهمیت</strong><br>&#8211; ویدیوهای سرگرمی آموزشی کوتاه<br>&#8211; انیمیشن‌های ساده</td>
+<td><strong>🌱 فرصت‌های کوچک</strong><br>&#8211; محتوای تبلیغاتی برای مدارس و دانشگاه‌ها</td>
+<td><strong>🚀 بیشترین ارزش سرمایه‌گذاری</strong><br>&#8211; بازآفرینی تجربیات آموزشی تاریخی یا علمی واقعی<br>&#8211; معلم‌های دیجیتال چندزبانه با صدای طبیعی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>تحلیل کوتاه‌مدت</h3>
+
+<ul>
+<li><strong>افزایش جذابیت آموزش آنلاین</strong> با استفاده از معلمان مجازی و شبیه‌سازی شخصیت‌های تاریخی.</li>
+
+<li><strong>افزایش خطر فریب دانش‌آموزان</strong> توسط دوره‌های جعلی و اساتید تقلبی.</li>
+
+<li>نیاز فوری به <strong>استانداردهای احراز هویت و واترمارکینگ محتوای آموزشی</strong>.</li>
+</ul>
+
+<h3>تحلیل بلندمدت</h3>
+
+<ul>
+<li>Deepfake می‌تواند <strong>آموزش شخصی‌سازی‌شده و تعاملی</strong> را به اوج برساند (تجربه آموزش یک به یک با هر شخصیت یا استاد).</li>
+
+<li>بدون چارچوب قانونی، <strong>اعتماد به آموزش آنلاین ممکن است کاهش یابد</strong>.</li>
+
+<li>ایجاد <strong>بازار بزرگ برای فناوری‌های تشخیص Deepfake</strong> در آموزش، مشابه بازار آنتی‌ویروس در کامپیوتر.</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-13T14:45:33.000Z","children":"۲۲ مرداد ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۶"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"سیل محاکات عمیق (Deepfake) در بخش مالی؛ بیش از ۷۰٪ ثبت‌نام‌ها جعلی است"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"تحقیقات اخیر نشان می‌دهد که در برخی شرکت‌های مالی، بیش از ۷۰ درصد ثبت‌نام‌های جدید جعلی‌اند، آن هم با استفاده از هوش مصنوعی برای تولید تصاویر و ویدیوهای تقلبی (deepfake)."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","deepfake",{"children":["$","bdi",null,{"children":["#","Deepfake"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12576",{"href":"/fa/news/قوانین-جدید-۲۰۲۶-ai-و-deepfake-را-هدف-قرار-میده","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-03T08:30:48.000Z","children":"۱۳ دی ۱۴۰۴"}],["$","h3",null,{"children":"قوانین جدید ۲۰۲۶ AI و deepfake را هدف قرار می‌دهد"}],["$","p",null,{"children":"AI را محدودتر می‌کند، ممکن است ۲۰٪ کاربردهای خلاق کاهش یابد."}]]}],["$","$L3","legacy-12466",{"href":"/fa/news/چین-قوانین-پیشنهادی-برای-تنظیم-ai-با-تعا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-31T08:10:34.000Z","children":"۱۰ دی ۱۴۰۴"}],["$","h3",null,{"children":"چین قوانین پیشنهادی برای تنظیم AI با تعامل انسانی منتشر کرد"}],["$","p",null,{"children":"مقررات جهانی AI را تحت تأثیر قرار می‌دهد، ممکن است ۲۰٪ استانداردهای اخلاقی را تغییر دهد."}]]}],["$","$L3","legacy-8933",{"href":"/fa/news/cisco-با-roomos-26-وارد-عصر-عاملمحور-ai-در-جلسات-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-02T11:57:52.000Z","children":"۱۰ مهر ۱۴۰۴"}],["$","h3",null,{"children":"Cisco با RoomOS 26 وارد عصر «عامل‌محور» AI در جلسات کاری می‌شود"}],["$","p",null,{"children":"این عامل‌ها نه تنها پاسخ می‌دهند بلکه می‌توانند وظایف را مدیریت کنند: ضبط خودکار جلسات، زمان‌بندی، خلاصه‌سازی گفتگوها و مقایسه محتوا."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/هشدار-کمیسر-حقوق-بشر-استرالیا-هوش-مصنو","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"هشدار کمیسر حقوق بشر استرالیا: هوش مصنوعی می‌تواند تبعیض‌های نژادی و جنسیتی را تشدید کند"}]]}],["$","$L3",null,{"href":"/fa/news/perplexity-ai-پیشنهاد-خرید-۳۴-۵-میلیارد-دلاری-برای","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"Perplexity AI پیشنهاد خرید ۳۴.۵ میلیارد دلاری برای گوگل کروم ارائه داد"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"سیل محاکات عمیق (Deepfake) در بخش مالی؛ بیش از ۷۰٪ ثبت‌نام‌ها جعلی است | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"تحقیقات اخیر نشان می‌دهد که در برخی شرکت‌های مالی، بیش از ۷۰ درصد ثبت‌نام‌های جدید جعلی‌اند، آن هم با استفاده از هوش مصنوعی برای تولید تصاویر و ویدیوهای تقلبی (deepfake)."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%B3%DB%8C%D9%84-%D9%85%D8%AD%D8%A7%DA%A9%D8%A7%D8%AA-%D8%B9%D9%85%DB%8C%D9%82-deepfake-%D8%AF%D8%B1-%D8%A8%D8%AE%D8%B4-%D9%85%D8%A7%D9%84%DB%8C%D8%9B-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%DB%B7%DB%B0/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%B3%DB%8C%D9%84-%D9%85%D8%AD%D8%A7%DA%A9%D8%A7%D8%AA-%D8%B9%D9%85%DB%8C%D9%82-deepfake-%D8%AF%D8%B1-%D8%A8%D8%AE%D8%B4-%D9%85%D8%A7%D9%84%DB%8C%D8%9B-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%DB%B7%DB%B0/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%B3%DB%8C%D9%84-%D9%85%D8%AD%D8%A7%DA%A9%D8%A7%D8%AA-%D8%B9%D9%85%DB%8C%D9%82-deepfake-%D8%AF%D8%B1-%D8%A8%D8%AE%D8%B4-%D9%85%D8%A7%D9%84%DB%8C%D8%9B-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%DB%B7%DB%B0/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%B3%DB%8C%D9%84-%D9%85%D8%AD%D8%A7%DA%A9%D8%A7%D8%AA-%D8%B9%D9%85%DB%8C%D9%82-deepfake-%D8%AF%D8%B1-%D8%A8%D8%AE%D8%B4-%D9%85%D8%A7%D9%84%DB%8C%D8%9B-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%DB%B7%DB%B0/"}],["$","meta","16",{"property":"og:title","content":"سیل محاکات عمیق (Deepfake) در بخش مالی؛ بیش از ۷۰٪ ثبت‌نام‌ها جعلی است"}],["$","meta","17",{"property":"og:description","content":"تحقیقات اخیر نشان می‌دهد که در برخی شرکت‌های مالی، بیش از ۷۰ درصد ثبت‌نام‌های جدید جعلی‌اند، آن هم با استفاده از هوش مصنوعی برای تولید تصاویر و ویدیوهای تقلبی (deepfake)."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%B3%DB%8C%D9%84-%D9%85%D8%AD%D8%A7%DA%A9%D8%A7%D8%AA-%D8%B9%D9%85%DB%8C%D9%82-deepfake-%D8%AF%D8%B1-%D8%A8%D8%AE%D8%B4-%D9%85%D8%A7%D9%84%DB%8C%D8%9B-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%DB%B7%DB%B0/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"سیل محاکات عمیق (Deepfake) در بخش مالی؛ بیش از ۷۰٪ ثبت‌نام‌ها جعلی است"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-08-13T14:45:33.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-08-13T14:48:59.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"سیل محاکات عمیق (Deepfake) در بخش مالی؛ بیش از ۷۰٪ ثبت‌نام‌ها جعلی است"}]
+20:["$","meta","30",{"name":"twitter:description","content":"تحقیقات اخیر نشان می‌دهد که در برخی شرکت‌های مالی، بیش از ۷۰ درصد ثبت‌نام‌های جدید جعلی‌اند، آن هم با استفاده از هوش مصنوعی برای تولید تصاویر و ویدیوهای تقلبی (deepfake)."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"سیل محاکات عمیق (Deepfake) در بخش مالی؛ بیش از ۷۰٪ ثبت‌نام‌ها جعلی است"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

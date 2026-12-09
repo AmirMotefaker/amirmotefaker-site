@@ -1,0 +1,515 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7df,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/anthropic-پیش-از-انتشار-رقیب-خود،-gpt-5،-از-مدل-هوش-م#article","headline":"Anthropic پیش از انتشار رقیب خود، GPT-5، از مدل هوش مصنوعی قدرتمندتری رونمایی کرد.","description":"Anthropic نسخه Claude Opus 4.1 را به‌عنوان یک ارتقاء دقیق و پیشرفته نسبت به مدل قبلی، Claude Opus 4 معرفی کرد. این مدل به‌عنوان یک جایگزین فوری (&#8220;drop‑in replacement&#8221;) ارائه شده که قابلیت‌هایی قدرتمندتر در برنامه‌نویسی واقعی، جستجوی خودکار و حل مسئله را به همراه دارد.","inLanguage":"en-US","datePublished":"2025-08-07T15:21:07.000Z","dateModified":"2025-08-07T15:28:14.000Z","articleSection":"هوش مصنوعی","keywords":"AI, Anthropic, GPT-5, OpenAI, هوش مصنوعی","wordCount":2000,"timeRequired":"PT10M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/anthropic-پیش-از-انتشار-رقیب-خود،-gpt-5،-از-مدل-هوش-م"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/anthropic-پیش-از-انتشار-رقیب-خود،-gpt-5،-از-مدل-هوش-م#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/en/news/anthropic-پیش-از-انتشار-رقیب-خود،-gpt-5،-از-مدل-هوش-م"}]}]}4:T5ecc,<p>Anthropic نسخه <a href="https://www.anthropic.com/news/claude-opus-4-1" target="_blank"><strong>Claude Opus 4.1</strong></a> را به‌عنوان یک <a href="https://www.zdnet.com/article/anthropics-powerful-opus-4-1-model-is-here-how-to-access-it-and-why-youll-want-to/" target="_blank">ارتقاء دقیق و پیشرفته</a> نسبت به مدل قبلی، <strong>Claude Opus 4</strong> معرفی کرد. این مدل به‌عنوان یک جایگزین فوری (&#8220;drop‑in replacement&#8221;) ارائه شده که <a href="https://www.bloomberg.com/news/articles/2025-08-05/anthropic-unveils-more-powerful-model-ahead-of-gpt-5-release" target="_blank">قابلیت‌هایی قدرتمندتر در برنامه‌نویسی واقعی، جستجوی خودکار و حل مسئله</a> را به همراه دارد.</p>
+<hr>
+<h3>عملکرد و پیشرفت‌های کلیدی</h3>
+
+<ul>
+<li><strong>امتیاز SWE‑bench Verified</strong>: این مدل به امتیاز <strong>۷۴.۵٪</strong> رسیده که از نسخه‌ی قبلی بالاتر است.</li>
+
+<li><strong>بهبود در Refactoring چندفایلی و دیباگینگ</strong>: خصوصاً در پروژه‌های بزرگ، مدل توانایی برجسته‌ای در تشخیص دقیق خطاها بدون ایجاد تغییرات اضافی دارد، بر این اساس تیم Rakuten از دقت آن رضایت دارد.</li>
+
+<li><strong>افزایش توان جستجو و تحلیل اطلاعات</strong>: مدل 4.1 در ارائه Insights، تحلیل داده‌ها، و جستجوی خودکار (agentic search) عملکرد قوی‌تری دارد.</li>
+</ul>
+<hr>
+<h3>دسترسی و پشتیبانی پلتفرم‌ها</h3>
+
+<p>Claude Opus 4.1 هم‌اکنون برای کاربران Pro، Max، Team و Enterprise در پلتفرم Claude در دسترس است. علاوه بر این، از طریق API، Claude Code، و سایر زیرساخت‌ها مانند Amazon Bedrock و Google Cloud Vertex AI نیز قابل استفاده است.</p>
+
+<p>همچنین به‌طور رسمی در GitHub Copilot نیز در دسترس قرار گرفته و به‌عنوان بخشی از اکو‌سیستم توسعه ابزارهای کدنویسی ارائه می‌شود.</p>
+<hr>
+<h3>ارزیابی ایمنی و تعادل‌سازی (Safety &amp; Alignment)</h3>
+
+<ul>
+<li>Claude Opus 4.1 همچنان تحت استاندارد <strong>AI Safety Level 3 (ASL‑3)</strong> قرار دارد، همانند نسخه قبلی.</li>
+
+<li>نسبت پاسخ‌های بی‌ضرر (Harmless) در درخواست‌های ممنوعه افزایش یافته است: از <strong>۹۷.۲۷٪</strong> در نسخه ۴ به <strong>۹۸.۷۶٪</strong> در نسخه ۴.۱.</li>
+
+<li>در حوزه‌های حساس مانند امنیت کودکان و تعصبات الگوریتمی (Bias)، عملکرد مدل تقریبا با نسخه قبلی برابر و در محدوده خطای آماری است.</li>
+</ul>
+<hr>
+<h3>تحلیل رقابتی و زمینه بازار</h3>
+
+<ul>
+<li><strong>موقعیت در رقابت بالاتر از GPT‑5 احتمالی</strong>: انتشار مدل ۴.۱ هم‌زمان با انتظار برای GPT‑5، یک حرکت سنجیده برای حفظ موقعیت رقابتی محسوب می‌شود.</li>
+
+<li><strong>عملکرد فنی بهتر از مدل OpenAI o3</strong>: در معیار Terminal-Bench، Opus 4.1 امتیاز <strong>۴۳.۳٪</strong> را کسب کرده که بهتر از o3 (۳۹.۲٪) و Gemini 2.5 Pro است.</li>
+
+<li><strong>شرکت‌ها نظیر Windsurf و Rakuten</strong> گزارش داده‌اند که با استفاده از مدل جدید: کارها تا <strong>۵۰٪ سریع‌تر</strong> انجام می‌شود و نیاز به ابزار کمتری دارند.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی</h3>
+
+<ul>
+<li><strong>Claue Opus 4.1</strong> نسخه‌ای دقیق و ارتقاءیافته نسبت به Opus 4 است؛ با بهبودهای ملموس در کدنویسی عملی، جستجوی خودمختار و تحلیل داده.</li>
+
+<li>با هزینه‌ای مشابه نسخه قبلی و در دسترس بودن گسترده‌ها، انتخاب جذابی برای توسعه‌دهندگان و سازمان‌ها است.</li>
+
+<li>حفظ تعادل امنیتی و اخلاقی، در کنار افزایش دقت و سرعت، مدل را در برابر رقبای قدرتمند به‌ویژه OpenAI، در موقعیت رقابتی‌تری قرار می‌دهد.</li>
+
+<li>می‌توان گفت Anthropic با این حرکت، زمینه را برای رقابت با GPT‑5، قبل از انتشار رسمی آن، محکم کرده است.</li>
+</ul>
+
+<p>در ادامه، یک مقایسه فنی و دقیق بین <strong>Claude Opus 4.1</strong> (جدیدترین مدل ارائه‌شده توسط Anthropic) و آخرین ورژن <strong>ChatGPT</strong> (GPT‑4.1 / GPT‑4o) را براساس داده‌ها و بنچمارک‌های معتبر ارائه می‌دهم:</p>
+<hr>
+<h3>عملکرد فنی و بنچمارک‌ها</h3>
+
+<ul>
+<li><strong>Claude Opus 4.1</strong> در <strong>SWE-bench Verified</strong> (معیاری برای سنجش مهارت‌های مهندسی نرم‌افزار) امتیاز <strong>۷۴.۵٪</strong> کسب کرده؛ در حالی که GPT‑4.1 تنها <strong>۵۴.۶٪</strong> داشته است.</li>
+
+<li>مدل Opus 4 اولیه نیز امتیاز <strong>۷۲.5٪</strong> داشت که به کمک بهینه‌سازی در نسخه 4.1 بهبود یافته است.</li>
+
+<li>در <strong>بنچمارک Terminal‑Bench</strong>، Opus 4 از GPT‑4.1 با امتیاز <strong>۴۳.۲٪</strong> بهتر عمل کرده است.</li>
+
+<li>بنچمارک‌های دیگر مانند <strong>MATH</strong>، GPT‑4o عملکرد بهتری دارد (مثلاً حدود ۷۶.۶٪ در برابر ۷۱.۱٪ کلود).</li>
+</ul>
+<hr>
+<h3>قابلیت‌های چندوظیفه‌ای و زمینه طولانی (Context)</h3>
+
+<ul>
+<li><strong>Claude Opus 4.1</strong> از یک <strong>context window بسیار طولانی تا ۲۰۰٬۰۰۰ توکن</strong> بهره می‌برد که برای پردازش اسناد حجیم مانند قانونی یا فنی مناسب است.</li>
+
+<li><strong>GPT‑4.1 / GPT‑4o</strong> تا <strong>یک میلیون توکن</strong> context را پشتیبانی می‌کرده که برای کارهای بزرگ‌تر مناسب‌تر است.</li>
+</ul>
+<hr>
+<h3>توانایی‌های ابزار و عامل‌محوری (Tool Use / Agentic Capabilities)</h3>
+
+<ul>
+<li><strong>Claude Opus 4.1</strong> با قابلیت‌های <strong>extended thinking</strong> و agentic search، قادر است وظایف چندمرحله‌ای را با حداقل دخالت کاربر انجام دهد—مثلاً عیب‌یابی پروژه‌های بزرگ، تولید تست و مستندسازی بدون ریست مداوم.</li>
+
+<li><strong>ChatGPT</strong> با ابزارهایی مثل Agent feature و دیپ‌لینک به Copilot، قابلیت انجام خودکار کارها مثل مرور وب، ایجاد اسناد و هماهنگی بین اپ‌ها را دارد.</li>
+</ul>
+<hr>
+<h3>تعامل چندرسانه‌ای و تنوع کاربرد</h3>
+
+<ul>
+<li><strong>GPT‑4.1 / GPT‑4o</strong> از قابلیت‌های چندرسانه‌ای قوی برخوردار است: پشتیبانی از ورودی و خروجی متن، تصویر، و صدا؛ تولید تصویر و تعامل صوتی مستقیم.</li>
+
+<li><strong>Claude Opus 4.1</strong> فقط ورودی عکس را پشتیبانی می‌کند و خروجی صرفاً متنی است؛ خروجی صدا یا تصویر تولید نمی‌کند.</li>
+</ul>
+<hr>
+<h3>سبک پاسخ‌دهی و لحن تعامل</h3>
+
+<ul>
+<li><strong>Claude</strong> با بیشینه‌سازی شیوایی، انسجام و لحن متفکرانه، برای نوشتار طولانی، تحلیل و پاسخ‌های دقیق مناسب‌تر است. بیشتر حس یک دستیار تحلیلی و آرام را ایجاد می‌کند.</li>
+
+<li><strong>ChatGPT</strong> حرفه‌ای‌تر، قابل تنظیم‌تر و متنوع‌تر است و می‌تواند لحن رسمی یا غیررسمی، کوتاه یا گسترده را بسته به نیاز کاربر تغییر دهد.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی مقایسه</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ویژگی</th>
+<th>Claude Opus 4.1</th>
+<th>GPT‑4.1 / GPT‑4o (ChatGPT)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>مهندسی نرم‌افزار (Sne‑bench)</td>
+<td>۷۴.۵٪ (قوی‌تر در کدنویسی و refactoring)</td>
+<td>۵۴.۶٪</td>
+</tr>
+<tr>
+<td>زمینه طولانی (Context)</td>
+<td>تا ۲۰۰٬۰۰۰ توکن (مناسب اسناد حجیم)</td>
+<td>تا ۱ میلیون توکن</td>
+</tr>
+<tr>
+<td>کار عامل‌محور (Agentic)</td>
+<td>قوی، autonome، extended thinking مناسب سازمان</td>
+<td>ابزارهای Agent، اتصال به اکوسیستم مایکروسافت</td>
+</tr>
+<tr>
+<td>چندرسانه‌ای (Multimodal)</td>
+<td>فقط ورودی تصویر، خروجی متن</td>
+<td>ورودی/خروجی متن، تصویر و صدا؛ تولید تصویر و صدا</td>
+</tr>
+<tr>
+<td>سبک تعامل</td>
+<td>طبیعی، متفکرانه، تحلیلی</td>
+<td>قابل تنظیم، حرفه‌ای و متنوع</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>سخن برنامه‌نویسی</h3>
+
+<p>اگر در پی <strong>کدنویسی، تحلیل پیچیده، کار با اسناد طولانی، یا ساخت ابزار عامل‌محور سازمانی</strong> هستید، <strong>Claude Opus 4.1</strong> گزینه‌ای بهتر و دقیق‌تر است. اما برای <strong>کارهای مولتی‌مدیا، تعامل گرافیکی/صوتی، یا حلول در اکوسیستم Copilot و مایکروسافت</strong>، <strong>GPT‑4.1 (ChatGPT)</strong> همچنان انتخاب برتری خواهد بود.</p>
+
+<p>رقابت غول‌های فناوری در صنعت هوش مصنوعی (AI) به شکلی بی‌سابقه وارد فاز استراتژیک، عمیق و ساختارشکن شده است. آینده این رقابت نه‌تنها بر آینده فناوری، بلکه بر ساختارهای اقتصادی، سیاسی، اجتماعی و حتی فرهنگی جهان تأثیرگذار خواهد بود.</p>
+
+<h3>در ادامه، تحلیل آینده‌ی این رقابت را در پنج محور اصلی بررسی می‌کنم:</h3>
+<hr>
+<h3>۱. <strong>جنگ مدل‌های بنیادین (Foundation Models): رقابت در سطح هسته</strong></h3>
+
+<h3>بازیگران:</h3>
+
+<ul>
+<li><strong>OpenAI (مایکروسافت)</strong>: با ChatGPT و مدل GPT-5/4-turbo</li>
+
+<li><strong>Anthropic</strong>: با Claude 3.5 و Claude Opus 4.1</li>
+
+<li><strong>Google DeepMind</strong>: با Gemini 1.5 Pro / Ultra</li>
+
+<li><strong>Meta AI</strong>: با LLaMA 3</li>
+
+<li><strong>Mistral / Cohere / xAI (تسلا)</strong>: با مدل‌های سبک، اپن‌سورس یا سفارشی</li>
+</ul>
+
+<h3>تحلیل آینده:</h3>
+
+<ul>
+<li><strong>حرکت به سمت مدل‌های چندوجهی (Multimodal)</strong>: همه غول‌ها در حال افزودن قابلیت‌های صوتی، تصویری، کدنویسی و تعاملی هستند.</li>
+
+<li><strong>تمرکز بر عملکرد بلندمدت حافظه، استدلال زنجیره‌ای (Chain-of-Thought)، و پایدارسازی پاسخ‌ها</strong></li>
+
+<li><strong>شخصی‌سازی مدل‌ها برای صنایع خاص</strong> مانند آموزش، پزشکی، حقوق، تولید محتوا، نظامی</li>
+</ul>
+<hr>
+<h3>۲. <strong>رقابت بر سر API و زیرساخت: تصاحب اکوسیستم توسعه‌دهندگان</strong></h3>
+
+<h3>بازیگران:</h3>
+
+<ul>
+<li><strong>مایکروسافت Azure (با OpenAI)</strong></li>
+
+<li><strong>Amazon AWS (با Anthropic + Titan Models)</strong></li>
+
+<li><strong>Google Cloud (با Gemini)</strong></li>
+
+<li><strong>Meta (با استراتژی اوپن‌سورس و سخت‌افزار AR/VR)</strong></li>
+</ul>
+
+<h3>مسیر آینده:</h3>
+
+<ul>
+<li><strong>افزایش رقابت در قیمت API، امنیت داده‌ها، و سهولت توسعه</strong></li>
+
+<li><strong>مدل Platform-as-a-Service برای ساخت اپلیکیشن‌های AI-native</strong></li>
+
+<li><strong>نبرد پنهان برای وابسته‌سازی توسعه‌دهندگان به اکوسیستم خود</strong></li>
+</ul>
+<hr>
+<h3>۳. <strong>نبرد سخت‌افزار: از تراشه تا دیتاسنتر</strong></h3>
+
+<h3>بازیگران:</h3>
+
+<ul>
+<li><strong>NVIDIA</strong>: با GPUهای H100، B100 و سلطه بر محاسبات AI</li>
+
+<li><strong>AMD و Intel</strong>: تلاش برای بازپس‌گیری بازار</li>
+
+<li><strong>Google TPU و Amazon Inferentia</strong></li>
+
+<li><strong>Apple و Tesla</strong>: تمرکز بر inference در دستگاه‌های شخصی</li>
+</ul>
+
+<h3>روند آینده:</h3>
+
+<ul>
+<li><strong>فشار برای طراحی تراشه‌های اختصاصی برای inference سریع‌تر و کم‌مصرف‌تر</strong></li>
+
+<li><strong>تمرکز بر مدل‌های قابل‌اجرا روی گوشی، عینک AR، ربات و خودرو</strong></li>
+
+<li><strong>ادغام AI در لبه (Edge AI)</strong> برای اجرای محلی بدون نیاز به اینترنت</li>
+</ul>
+<hr>
+<h3>۴. <strong>مدیریت داده، امنیت و رقابت در اخلاق هوش مصنوعی</strong></h3>
+
+<h3>محورهای کلیدی:</h3>
+
+<ul>
+<li><strong>حق حاکمیت داده‌ها (Data Sovereignty)</strong></li>
+
+<li><strong>محافظت از داده‌های شخصی و حریم خصوصی</strong></li>
+
+<li><strong>مبارزه بر سر محتوای تولیدی جعلی (Deepfake Detection, Watermarking)</strong></li>
+
+<li><strong>تقنین و سیاست‌گذاری AI (AI Act اتحادیه اروپا، نظارت بایدن، مقررات چین)</strong></li>
+</ul>
+
+<h3>آینده:</h3>
+
+<ul>
+<li>غول‌ها مجبور به ایجاد ابزارهای شفافیت، کنترل و اخلاق‌محور خواهند شد.</li>
+
+<li>رقابت روی ایجاد استانداردهای بین‌المللی برای توسعه مسئولانه AI</li>
+
+<li>توسعه مدل‌هایی با قابلیت کنترل و تطبیق با قوانین منطقه‌ای (قانون‌پذیر)</li>
+</ul>
+<hr>
+<h3>۵. <strong>هوش مصنوعی به عنوان ابرپلتفرم آینده: اتحاد یا انشعاب؟</strong></h3>
+
+<h3>چشم‌انداز نهایی:</h3>
+
+<ul>
+<li><strong>AI به یک ابرپلتفرم جدید تبدیل می‌شود</strong> (مانند اینترنت یا تلفن همراه)</li>
+
+<li><strong>تقسیم قدرت بین چند بلوک بزرگ</strong>: چین، آمریکا، اروپا، هند و کشورهای اسلامی</li>
+
+<li><strong>دو مسیر محتمل:</strong>
+<ul>
+<li><strong>اتحاد تدریجی پلتفرم‌ها با زبان مشترک و APIهای استاندارد</strong></li>
+
+<li><strong>انشعاب شدید (AI fragmentation)</strong> با مدل‌ها و پلتفرم‌های مخصوص هر منطقه، زبان، یا ارزش فرهنگی</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3>جمع‌بندی نهایی:</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>جنبه</th>
+<th>روند آینده</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>مدل‌های AI</td>
+<td>از چندزبانه به چندحسی و شخصی‌شده</td>
+</tr>
+<tr>
+<td>زیرساخت</td>
+<td>از APIهای عمومی به اکوسیستم‌های اختصاصی</td>
+</tr>
+<tr>
+<td>سخت‌افزار</td>
+<td>از مرکز داده به لبه و دستگاه‌های شخصی</td>
+</tr>
+<tr>
+<td>قوانین</td>
+<td>از تمرکز بر کارایی به تمرکز بر اخلاق و شفافیت</td>
+</tr>
+<tr>
+<td>قدرت ژئوپلیتیک</td>
+<td>از سلطه آمریکا به چندقطبی‌سازی جهانی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3>در ادامه یک <strong>تحلیل سناریو‌محور از آینده رقابت غول‌های فناوری اطلاعات در صنعت هوش مصنوعی تا سال ۲۰۳۰</strong> برای شما ارائه می‌دهم. این تحلیل بر اساس روندهای فعلی، استراتژی‌های اعلام‌شده شرکت‌ها، و تحولات اقتصادی/سیاسی جهان تا سال <strong>۲۰۳۰</strong> است:</h3>
+<hr>
+<h3><strong>پیش‌فرض‌های مشترک در همه سناریوها</strong></h3>
+
+<ul>
+<li>هوش مصنوعی مولد (GenAI) در مرکز رقابت باقی می‌ماند.</li>
+
+<li>داده‌های خصوصی، امنیت مدل‌ها، و رگولاتوری (قوانین جهانی و ملی) نقش تعیین‌کننده دارند.</li>
+
+<li>افزایش ادغام AI با سخت‌افزار (چیپست‌ها، دستگاه‌های شخصی، AR/VR).</li>
+
+<li>نخبگان AI به عنوان سرمایه استراتژیک شرکت‌ها دست به مهاجرت و جابجایی خواهند زد.</li>
+</ul>
+<hr>
+<h3><strong>سناریو ۱: سلطه چندقطبی – ائتلاف‌های هوش مصنوعی</strong></h3>
+
+<h3>توضیح:</h3>
+
+<p>در این سناریو، تا سال ۲۰۳۰ بازار به ۳–۴ قطب تقسیم می‌شود. هر قطب شامل یک غول فناوری (مثل OpenAI-Microsoft، Google DeepMind، Meta، Anthropic-Amazon) و زنجیره‌ای از استارتاپ‌ها، دانشگاه‌ها و شرکای صنعتی است.</p>
+
+<h3>پیامدها:</h3>
+
+<ul>
+<li>APIها و LLMهای هر ائتلاف به اکوسیستم بسته (walled garden) تبدیل می‌شوند.</li>
+
+<li>کاربران باید یکی از اکوسیستم‌ها را انتخاب کنند (مثل iOS vs Android).</li>
+
+<li>رقابت عمدتاً روی عملکرد مدل‌ها، ریسک‌پذیری در باز بودن، و ابزارهای سفارشی‌سازی خواهد بود.</li>
+</ul>
+
+<h3>برندگان:</h3>
+
+<ul>
+<li>شرکت‌هایی که بتوانند اکوسیستم یکپارچه بسازند و سخت‌افزار/نرم‌افزار را همزمان کنترل کنند (مانند Apple در موبایل).</li>
+</ul>
+<hr>
+<h3><strong>سناریو ۲: ابرهوش در سایه – رقابت پنهان برای سوپرحافظه‌ها</strong></h3>
+
+<h3>توضیح:</h3>
+
+<p>در این سناریو، شرکت‌ها رقابت را از بازار مصرفی به سطوح نظامی، دولتی، و نخبگانی منتقل می‌کنند. تمرکز بر ساخت <strong>AGI</strong> (هوش عمومی مصنوعی) است.</p>
+
+<h3>پیامدها:</h3>
+
+<ul>
+<li>مدل‌های عمومی ضعیف‌تر از آن چیزی خواهند بود که در سطح پنهان توسعه یافته‌اند.</li>
+
+<li>بازیگران دولتی (چین، آمریکا، اتحادیه اروپا) وارد راند جدیدی از رقابت ژئوپلتیک می‌شوند.</li>
+
+<li>جنگ داده و محاسبات کوانتومی به سطح استراتژیک می‌رسد.</li>
+</ul>
+
+<h3>برندگان:</h3>
+
+<ul>
+<li>شرکت‌هایی که زیرساخت‌های عظیم (ابررایانه، دیتاسنتر، تراشه‌های خاص) در اختیار دارند.</li>
+
+<li>غول‌هایی مثل NVIDIA، Intel و AWS.</li>
+</ul>
+<hr>
+<h3><strong>سناریو ۳: باز شدن بازی – انفجار مدل‌های Open Source</strong></h3>
+
+<h3>توضیح:</h3>
+
+<p>در این مسیر، تا سال ۲۰۳۰ مدل‌های منبع‌باز (مثل Mistral، Meta Llama، و HuggingFace) به قدری پیشرفت می‌کنند که قدرتی معادل مدل‌های تجاری خواهند داشت.</p>
+
+<h3>پیامدها:</h3>
+
+<ul>
+<li>شرکت‌ها به جای توسعه مدل، به بهینه‌سازی و fine-tune مدل‌های open-source خواهند پرداخت.</li>
+
+<li>نوآوری به اکوسیستم‌های کوچکتر و محلی منتقل می‌شود (مثل GPT ایرانی یا مدل‌های عربی/هندی/ترکی).</li>
+
+<li>هزینه ورود به بازار کاهش می‌یابد و رقابت شدیدتر می‌شود.</li>
+</ul>
+
+<h3>برندگان:</h3>
+
+<ul>
+<li>جامعه توسعه‌دهندگان مستقل، شرکت‌های محلی، و دولت‌هایی که خودکفایی داده‌ای را جدی می‌گیرند.</li>
+</ul>
+<hr>
+<h3><strong>سناریو ۴: فروپاشی اعتماد – موج رگولاتوری و کنترل جهانی</strong></h3>
+
+<h3>توضیح:</h3>
+
+<p>در این حالت، سواستفاده از AI در deepfake، اتوماسیون اشتباه، و تبعیض الگوریتمی باعث واکنش شدید دولت‌ها و مردم می‌شود. رشد AI با قوانین سنگین مواجه خواهد شد.</p>
+
+<h3>پیامدها:</h3>
+
+<ul>
+<li>صدور مجوز برای مدل‌ها و محدودیت در آموزش مدل‌های بزرگ.</li>
+
+<li>جریمه‌های سنگین برای انتشار محتوای آسیب‌زا.</li>
+
+<li>تمرکز شرکت‌ها روی explainability (قابلیت توضیح) و شفافیت الگوریتمی.</li>
+</ul>
+
+<h3>برندگان:</h3>
+
+<ul>
+<li>شرکت‌هایی که بتوانند مدل‌های قابل‌اطمینان، امن و شفاف بسازند.</li>
+
+<li>بازیگرانی که با دولت‌ها و رگولاتورها همکاری فعال دارند (مثلاً Google یا IBM).</li>
+</ul>
+<hr>
+<h3>جدول مقایسه‌ای سناریوها</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>سناریو</th>
+<th>محور رقابت</th>
+<th>نقش کاربر</th>
+<th>برنده‌های احتمالی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>سلطه چندقطبی</td>
+<td>اکوسیستم‌های یکپارچه</td>
+<td>مصرف‌کننده وفادار</td>
+<td>OpenAI-Microsoft، Google</td>
+</tr>
+<tr>
+<td>ابرهوش در سایه</td>
+<td>قدرت پردازشی و داده</td>
+<td>ناظر</td>
+<td>NVIDIA، Amazon، دولت‌ها</td>
+</tr>
+<tr>
+<td>بازی باز</td>
+<td>مدل‌های منبع‌باز</td>
+<td>مشارکت‌کننده</td>
+<td>Meta، Mistral، دولت‌های محلی</td>
+</tr>
+<tr>
+<td>فروپاشی اعتماد</td>
+<td>اعتماد و قانون‌گذاری</td>
+<td>مطالبه‌گر</td>
+<td>IBM، Google، پلتفرم‌های شفاف</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3><strong>جمع‌بندی: چشم‌انداز آینده</strong></h3>
+
+<p>تا سال ۲۰۳۰، هیچ سناریویی به‌تنهایی غالب نخواهد شد. بلکه به احتمال زیاد، ترکیبی از:</p>
+
+<ul>
+<li><strong>پیشروی مدل‌های منبع‌باز در جهان در حال توسعه</strong></li>
+
+<li><strong>تمرکز غول‌ها بر اکوسیستم‌های تجاری در جهان توسعه‌یافته</strong></li>
+
+<li><strong>نظارت شدیدتر جهانی بر کاربردهای خطرناک AI</strong><br>رخ خواهد داد.</li>
+</ul>
+
+<p>🔻 اگر کشوری یا شرکتی بتواند در این فضای پیچیده:</p>
+
+<ul>
+<li>زیرساخت خوب داشته باشد</li>
+
+<li>داده بومی باکیفیت جمع‌آوری کند</li>
+
+<li>و تیم علمی و مهندسی پویا داشته باشد<br>می‌تواند سهمی از آینده را به خود اختصاص دهد.</li>
+</ul>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-07T15:21:07.000Z","children":"August 7, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["10"," ","min read"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Anthropic پیش از انتشار رقیب خود، GPT-5، از مدل هوش مصنوعی قدرتمندتری رونمایی کرد."}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"Anthropic نسخه Claude Opus 4.1 را به‌عنوان یک ارتقاء دقیق و پیشرفته نسبت به مدل قبلی، Claude Opus 4 معرفی کرد. این مدل به‌عنوان یک جایگزین فوری (&#8220;drop‑in replacement&#8221;) ارائه شده که قابلیت‌هایی قدرتمندتر در برنامه‌نویسی واقعی، جستجوی خودکار و حل مسئله را به همراه دارد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2f:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+30:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","anthropic",{"children":["$","bdi",null,{"children":["#","Anthropic"]}]}],["$","span","gpt-5",{"children":["$","bdi",null,{"children":["#","GPT-5"]}]}],["$","span","openai",{"children":["$","bdi",null,{"children":["#","OpenAI"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-5640",{"href":"/en/news/gpt-5-بهعنوان-پیشرفتهترین-مدل-openai-معرفی-ش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-08-09T11:15:51.000Z","children":"August 9, 2025"}],["$","h3",null,{"children":"GPT-5 به‌عنوان پیشرفته‌ترین مدل OpenAI معرفی شد"}],["$","p",null,{"children":"یک سیستم یکپارچه است که بسته به نیاز، بین پاسخ سریع و «تفکر عمیق» (reasoning) سوئیچ می‌کند. این کنترل توسط یک روتر بلادرنگ انجام می‌شود که به‌طور خودکار مدل مناسب را انتخاب می‌نماید — بنابراین کاربران خودشان نیازی به انتخاب مدل ندارند و همه‌چیز خودکار اتفاق می‌افتد."}]]}],["$","$L3","legacy-12545",{"href":"/en/news/بهترین-و-بدترین-ai-۲۰۲۵-درسهای-پایان-سا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-02T08:30:08.000Z","children":"January 2, 2026"}],["$","h3",null,{"children":"بهترین و بدترین AI ۲۰۲۵: درس‌های پایان سال"}],["$","p",null,{"children":"نوآوری را محتاط‌تر می‌کند، ممکن است ۲۰٪ تمرکز روی ایمنی افزایش دهد."}]]}],["$","$L3","legacy-12358",{"href":"/en/news/شرکتهای-هوش-مصنوعی-میلیاردها-وام-می","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-28T08:20:58.000Z","children":"December 28, 2025"}],["$","h3",null,{"children":"شرکت‌های هوش مصنوعی میلیاردها وام می‌گیرند، سرمایه‌گذاران بدهی محتاط می‌شوند"}],["$","p",null,{"children":"سرمایه‌گذاری AI را محتاط‌تر می‌کند، ممکن است ۲۵٪ funding را به پروژه‌های پایدار سوق دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/رونمایی-مدل-هوش-مصنوعی-جدید-elevenlabs-برای-تول","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"رونمایی مدل هوش مصنوعی جدید ElevenLabs برای تولید موسیقی تبلیغاتی"}]]}],["$","$L3",null,{"href":"/en/news/سرمایهگذاری-گوگل-۱-میلیارد-برای-آمو","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"سرمایه‌گذاری گوگل $۱ میلیارد برای آموزش AI در دانشگاه‌ها"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Anthropic پیش از انتشار رقیب خود، GPT-5، از مدل هوش مصنوعی قدرتمندتری رونمایی کرد. | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"Anthropic نسخه Claude Opus 4.1 را به‌عنوان یک ارتقاء دقیق و پیشرفته نسبت به مدل قبلی، Claude Opus 4 معرفی کرد. این مدل به‌عنوان یک جایگزین فوری (&#8220;drop‑in replacement&#8221;) ارائه شده که قابلیت‌هایی قدرتمندتر در برنامه‌نویسی واقعی، جستجوی خودکار و حل مسئله را به همراه دارد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/anthropic-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%B1%D9%82%DB%8C%D8%A8-%D8%AE%D9%88%D8%AF%D8%8C-gpt-5%D8%8C-%D8%A7%D8%B2-%D9%85%D8%AF%D9%84-%D9%87%D9%88%D8%B4-%D9%85/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/anthropic-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%B1%D9%82%DB%8C%D8%A8-%D8%AE%D9%88%D8%AF%D8%8C-gpt-5%D8%8C-%D8%A7%D8%B2-%D9%85%D8%AF%D9%84-%D9%87%D9%88%D8%B4-%D9%85/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/anthropic-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%B1%D9%82%DB%8C%D8%A8-%D8%AE%D9%88%D8%AF%D8%8C-gpt-5%D8%8C-%D8%A7%D8%B2-%D9%85%D8%AF%D9%84-%D9%87%D9%88%D8%B4-%D9%85/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/anthropic-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%B1%D9%82%DB%8C%D8%A8-%D8%AE%D9%88%D8%AF%D8%8C-gpt-5%D8%8C-%D8%A7%D8%B2-%D9%85%D8%AF%D9%84-%D9%87%D9%88%D8%B4-%D9%85/"}],["$","meta","16",{"property":"og:title","content":"Anthropic پیش از انتشار رقیب خود، GPT-5، از مدل هوش مصنوعی قدرتمندتری رونمایی کرد."}],["$","meta","17",{"property":"og:description","content":"Anthropic نسخه Claude Opus 4.1 را به‌عنوان یک ارتقاء دقیق و پیشرفته نسبت به مدل قبلی، Claude Opus 4 معرفی کرد. این مدل به‌عنوان یک جایگزین فوری (&#8220;drop‑in replacement&#8221;) ارائه شده که قابلیت‌هایی قدرتمندتر در برنامه‌نویسی واقعی، جستجوی خودکار و حل مسئله را به همراه دارد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/anthropic-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1-%D8%B1%D9%82%DB%8C%D8%A8-%D8%AE%D9%88%D8%AF%D8%8C-gpt-5%D8%8C-%D8%A7%D8%B2-%D9%85%D8%AF%D9%84-%D9%87%D9%88%D8%B4-%D9%85/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}]}],"$L2e"]}]
+f:["$","$1","c",{"children":[null,["$","$L2f",null,{"parallelRouterKey":"children","template":["$","$L30",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2f",null,{"parallelRouterKey":"children","template":["$","$L30",null,{}]}]]}]
+15:true
+31:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","20",{"property":"og:locale","content":"en_US"}]
+1c:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1d:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1e:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1f:["$","meta","24",{"property":"og:image:alt","content":"Anthropic پیش از انتشار رقیب خود، GPT-5، از مدل هوش مصنوعی قدرتمندتری رونمایی کرد."}]
+20:["$","meta","25",{"property":"og:type","content":"article"}]
+21:["$","meta","26",{"property":"article:published_time","content":"2025-08-07T15:21:07.000Z"}]
+22:["$","meta","27",{"property":"article:modified_time","content":"2025-08-07T15:28:14.000Z"}]
+23:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+24:["$","meta","29",{"name":"twitter:title","content":"Anthropic پیش از انتشار رقیب خود، GPT-5، از مدل هوش مصنوعی قدرتمندتری رونمایی کرد."}]
+25:["$","meta","30",{"name":"twitter:description","content":"Anthropic نسخه Claude Opus 4.1 را به‌عنوان یک ارتقاء دقیق و پیشرفته نسبت به مدل قبلی، Claude Opus 4 معرفی کرد. این مدل به‌عنوان یک جایگزین فوری (&#8220;drop‑in replacement&#8221;) ارائه شده که قابلیت‌هایی قدرتمندتر در برنامه‌نویسی واقعی، جستجوی خودکار و حل مسئله را به همراه دارد."}]
+26:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+27:["$","meta","32",{"name":"twitter:image:alt","content":"Anthropic پیش از انتشار رقیب خود، GPT-5، از مدل هوش مصنوعی قدرتمندتری رونمایی کرد."}]
+28:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+29:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+2a:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2b:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2c:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2d:["$","$L31","38",{}]
+2e:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

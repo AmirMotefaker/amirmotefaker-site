@@ -1,0 +1,367 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T72d,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/آزمایشگاه-خودران-ai-کشف-مواد-جدید-با-سرع#article","headline":"آزمایشگاه خودران AI: کشف مواد جدید با سرعت ۱۰ برابر","description":"این سیستم که توسط ترکیب ML و ربات‌های آزمایشگاهی توسعه یافته، با جمع‌آوری داده بلادرنگ میتواند فرآیند کشف مواد را تا ۱۰ برابر سریع‌تر و با هزینه کمتر انجام دهد.","inLanguage":"fa-IR","datePublished":"2025-07-14T18:25:01.000Z","dateModified":"2025-07-14T18:48:50.000Z","articleSection":"تکنولوژی","keywords":"AI, Industry, Materials Science, North Carolina State University, Science, Self-Driven, صنعت, هوش مصنوعی","wordCount":1400,"timeRequired":"PT7M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/آزمایشگاه-خودران-ai-کشف-مواد-جدید-با-سرع"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/آزمایشگاه-خودران-ai-کشف-مواد-جدید-با-سرع#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تکنولوژی","item":"https://amirmotefaker.ir/fa/news/آزمایشگاه-خودران-ai-کشف-مواد-جدید-با-سرع"}]}]}4:T4411,<p>پژوهشگران دانشگاه ایالتی کارولینای شمالی در مطالعه‌ای که در Nature Chemical Engineering منتشر شده، از ایجاد یک <a href="https://www.sciencedaily.com/releases/2025/07/250714052105.htm" target="_blank"><strong>آزمایشگاه خودران هوشمند</strong></a> خبر دادند. این سیستم که توسط ترکیب ML و ربات‌های آزمایشگاهی توسعه یافته، با جمع‌آوری داده بلادرنگ میتواند فرآیند کشف مواد را تا <strong>۱۰ برابر سریع‌تر</strong> و با هزینه کمتر انجام دهد.</p>
+
+<h4><strong>تحلیل</strong></h4>
+
+<ul>
+<li>این دستاورد نقطه‌عطفی در تلفیق AI با علوم تجربی است و می‌تواند زمان کشف مواد جدید برای انرژی پاک، الکترونیک یا دارو را از سال‌ها به روزها کاهش دهد.</li>
+
+<li>این مدل تحقیقاتی بهینه‌سازی داده را بدون اتکا به حجم زیاد نمونه‌ها ممکن می‌سازد و هزینه و مصرف منابع را کاهش می‌دهد.</li>
+
+<li>آگاهی محیط‌زیستی و دقت بالا این رویکرد می‌تواند انقلابی در پژوهش علمی و توسعه صنعتی ایجاد کند.</li>
+</ul>
+
+<h3>جزئیات فنی و عملیاتی</h3>
+
+<h4>۱. روش سنتی در برابر روش جدید</h4>
+
+<ul>
+<li><strong>آزمایش‌های جاری پیشین</strong> (steady-state flow) فقط پس از پایان واکنش، داده یک نقطه‌ای ایجاد می‌کردند که سرعت آزمایش را محدود می‌کرد. چنین فرآیندی ممکن بود تا یک ساعت طول بکشد .</li>
+
+<li>در روش جدید، <strong>جریان دینامیک مداوم</strong> با داده‌برداری هر نیم‌ثانیه اجرا می‌شود. این یعنی در هر آزمایش دقیقاً به جای یک داده، بیش از ۲۰ نقطه داده ثبت می‌شود—شبیه تبدیل عکس به فیلم فرآیند .</li>
+</ul>
+
+<h4>۲. هوش مصنوعی پیشران</h4>
+
+<ul>
+<li>الگوریتم ‌ML سیستم به طور مداوم داده‌ها را تجزیه‌وتحلیل کرده و برای آزمایش بعدی تصمیم می‌گیرد. با داده بیشتر، عملکرد مدل بهبود یافته و آزمایش‌ها هدفمندتر انجام می‌شوند .</li>
+
+<li>نتیجه: شناسایی نامزدهای مواد مطلوب <strong>در همان اولین اجرای بهینه</strong>، صرفاً بعد از آموزش اولیه.</li>
+</ul>
+
+<h4>۳. کاهش زمان، هزینه و اثرات زیست‌محیطی</h4>
+
+<ul>
+<li>کاهش قابل‌توجه در مصرف مواد شیمیایی و تولید زباله آزمایشگاهی</li>
+
+<li>سرعت کشف مواد از <strong>ماه‌ها یا سال‌ها به روزها</strong> کاهش می‌یابد</li>
+
+<li>فرآیند بهینه‌تر باعث کاهش هزینه کل و انتشار CO₂ می‌شود.</li>
+</ul>
+<hr>
+<h3>زمینه و جایگاه در تحقیقات جهانی</h3>
+
+<ul>
+<li>آزمایشگاه خودران (Self-driving labs / SDLs) اکنون به <a href="https://www.axios.com/2024/08/09/ai-self-driving-science-labs-research" target="_blank"><strong>یکی از دارایی‌های جدید AI برای کشورها و صنایع</strong></a> تبدیل شده است. این سیستم‌ها ترکیبی از رباتیک، AI و محاسبات پیشرفته برای شتاب‌بخشی به کشف مواد هستند و حتی انتظار می‌رود روند ارزش‌گذاریا آن‌ها از یک متوسط ۲۰ سال و ۱۰۰ میلیون دلار به یک میزان قابل‌تحقق و اقتصادی تبدیل شود.</li>
+
+<li>مطالعه قبلی تیم Abolhasani با نام <a href="https://news.ncsu.edu/2023/03/alphaflow-speeds-chemical-discovery/" target="_blank"><strong>AlphaFlow</strong> </a>نشان داد ترکیب آموزش تقویتی (reinforcement learning) با آزمایش اتوماتیک از عهده انجام آزمایش‌های بیشتر از ۱۰۰ شیمیدان انسانی با مصرف کمتر از ۰.۰۱٪ مواد شیمیایی برمی‌آید—در عرض تنها یک ماه، در حالی‌که ادبیات تجربی انسان بیش از ۱۵ سال نتایج قابل‌مقایسه داده بود.</li>
+</ul>
+<hr>
+<h3>تحلیل عمیق و پیامدها</h3>
+
+<h4>شتاب چشمگیر در کشف مواد</h4>
+
+<p>مکانیزم جریان دینامیک &#8211; به همراه داده‌برداری پیوسته &#8211; امکان <strong>عدم توقف سیستم آزمایشگاهی</strong> و استفاده بهینه از زمان و مواد را فراهم کرده است.</p>
+
+<h4>کاربردهای پیشرفته در صنایع مختلف</h4>
+
+<ul>
+<li><strong>انرژی پاک</strong>: ساخت مواد نیمه‌هادی برای پیل‌های خورشیدی یا باتری‌هایی با کارایی بالا در زمان کم</li>
+
+<li><strong>الکترونیک</strong>: بهینه‌سازی مواد برای تراشه و دستگاه‌های کوچک</li>
+
+<li><strong>مواد پایدار و زیستی</strong>: تولید مواد دوست‌دار محیط‌زیست با مصرف کم و کمترین انتشار زباله</li>
+</ul>
+
+<h4>حفاظت محیط زیستی</h4>
+
+<ul>
+<li>کاهش تعداد آزمایش‌ها به معنی <strong>مصرف کمتر مواد شیمیایی</strong> و تولید کمتر زباله شده است</li>
+
+<li>شتاب در R&amp;D باعث کاهش اثرات زیست‌محیطی پروژه‌های تحقیقاتی می‌شود .</li>
+</ul>
+
+<h4>عملکرد موثر ML</h4>
+
+<ul>
+<li>سیستم با داده‌های streaming و یادگیری فعال به تصمیم‌گیری هوشمند تر و بهینه‌تر تجهیز شده است</li>
+
+<li>با افزایش دقت مدل، تعداد آزمایش‌های مورد نیاز نیز کاهش یافته است—همچنین مصرف مواد به شدت پایین آمده است .</li>
+</ul>
+
+<h4>پتانسیل صنعتی</h4>
+
+<p>مهم‌ترین کاربرد این فناوری در انتقال سریع‌تر اختراع و مواد جدید از آزمایشگاه به تولید تجاری، با بهبود زمان to-market و کاهش هزینه‌های تحقیق و توسعه است.</p>
+
+<h3>نتیجه‌گیری نهایی</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ویژگی</th>
+<th>اهمیت</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>سرعت</strong></td>
+<td>کشف مواد در چند روز به جای سال‌ها</td>
+</tr>
+<tr>
+<td><strong>اقتصادی</strong></td>
+<td>کاهش هزینه‌های شمیایی و وقت</td>
+</tr>
+<tr>
+<td><strong>محیط‌زیستی</strong></td>
+<td>کاهش ضایعات و انتشار گاز</td>
+</tr>
+<tr>
+<td><strong>کاربرد صنعتی</strong></td>
+<td>امکان تجاری‌سازی سریع در صنایع پیشرفته</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<p>این پیشرفت نمایانگر <strong>آغازی نوین در روش‌های تحقیق و ساخت مواد آزمایشگاهی</strong> است، جایی که <strong>هوش مصنوعی، رباتیک و میکروفلوئیدیک</strong> در کنار هم باعث تحول جدی در کشف مواد علمی، انرژی پاک و فناوری‌های نوین صنعتی شده‌اند.</p>
+
+<h3>خلاصه کامل مقاله Nature Chemical Engineering</h3>
+
+<p>بر اساس گزارش دانشگاه ایالتی کارولینا شمالی و مقاله منتشرشده در <em>Nature Chemical Engineering</em> در تاریخ <strong>۱۴ ژوئیه ۲۰۲۵</strong>، فناوری جدید مبتنی بر <strong>آزمایشگاه خودران شیمی (Self-driving Lab)</strong> ارائه می‌دهد:</p>
+
+<ul>
+<li>استفاده از <strong>جریان دینامیک (dynamic flow)</strong> به‌جای آزمایش‌های سنتی <strong>steady-state flow</strong>؛ این امکان را فراهم می‌کند که داده‌ها هر نیم‌ثانیه جمع‌آوری شوند. نتیجه: آزمایش‌ها مانند فیلم عمل می‌کنند، نه عکس تنها.</li>
+
+<li>الگوریتم ML سیستم با تحلیل لحظه‌ای داده‌ها تصمیم می‌گیرد آزمایش بعدی چه باشد. این رویکرد هوشمند امکان کشف مواد مناسب را تقریباً بلافاصله در اولینتلاش فراهم می‌کند.</li>
+
+<li>کاهش زمان و هزینه به دلیل مصرف مواد کمتر، افزایش سرعت به حداقل یک دهم روش سنتی، و کاهش اثرات محیط زیستی.</li>
+</ul>
+
+<p><strong>نتیجه نهایی:</strong> سیستم توانست با جمع‌آوری حداقل ۱۰ برابر داده بیشتر نسبت به روش‌های رایج، زودترین مواد مطلوب را شناسایی کند و آن‌ را با سرعت و مسئولیت‌پذیری محیط‌زیستی بالا انجام دهد.</p>
+<hr>
+<h3>مسیر انتقال فناوری از آزمایشگاه به بازار واقعی</h3>
+
+<h4>گام ۱: مقیاس‌گذاری آزمایشگاهی → همکاری با صنعت</h4>
+
+<ul>
+<li>نمونه پروژه‌های مشابه مثل <strong>Fast‑Cat</strong> که در شتاب‌دهی پژوهش کاتالیزورها موفق عمل کرده، نشان داده چطور این فناوری با صنعت تماس می‌گیرد.</li>
+</ul>
+
+<h4>گام ۲: تولید نمونه اولیه (Prototype) برای کاربردهای ویژه</h4>
+
+<ul>
+<li>ساخت <strong>دی‌توئین‌های دیجیتال (Digital Twins)</strong> از فرآیند ماده در کارخانه، امکان انتقال سریع از پیش‌بینی به تولید واقعی را فراهم می‌کند.</li>
+</ul>
+
+<h4>گام ۳: اتصال به زنجیره تولید واقعی</h4>
+
+<ul>
+<li>انطباق مواد کشف‌شده برای <strong>باتری EV</strong> یا <strong>پنل خورشیدی</strong> با تکنیک‌های تولید انبوه، همراه با مواجهه با مسائلی مانند پایداری، هزینه و تست عمر نهایی.</li>
+</ul>
+
+<h4>گام ۴: تایید صنعتی و تاییدیه‌های بین‌المللی</h4>
+
+<ul>
+<li>تضمین کیفیت و ایمنی مواد با تاییدیه‌های استاندارد مانند ASTM، IEC و گواهینامه‌های زیست‌محیطی.</li>
+</ul>
+
+<h4>گام ۵: تجاری‌سازی و بازاریابی صنعتی</h4>
+
+<ul>
+<li>همکاری با بزرگ‌ترین صنایع انرژی، نیمه‌هادی یا اتومبیل‌سازی برای عرضه مواد به‌صورت متریالی مستقل یا تولید مشترک.</li>
+</ul>
+
+<h4>گام ۶: توسعه مداوم</h4>
+
+<ul>
+<li>توسعه نسخه اجتماعی یا نرم‌افزاری این سیستم (AI Agent) برای استفاده دانشگاه‌ها، مراکز علمی یا شرکت‌های فناور.</li>
+</ul>
+<hr>
+<h3>کاربرد در ایران: انرژی و فناوری پیشرفته</h3>
+
+<h4>کاربرد A: انرژی پاک و باتری</h4>
+
+<ul>
+<li>استفاده در توسعه <strong>مواد کاتدی باتری‌های لیتیوم–یون یا جامد</strong> برای خودروهای برقی، مشابه پروژه‌های دانشگاه کارولینا یا همکاری PNNL با Microsoft.</li>
+</ul>
+
+<h4>کاربرد B: ادوات شیمیایی و نیمه‌هادی</h4>
+
+<ul>
+<li>تولید <strong>نانوکریستال‌های بازتاب‌کننده یا نوری</strong> مانند Cs₃Cu₂I₅ برای LEDs یا سنسورهای فوتونیک با فناوری مشابه SDFL که کاربرد آن در مقاله RSC توصیف شده.</li>
+</ul>
+
+<h4>کاربرد C: محیط‌زیست و کشاورزی</h4>
+
+<ul>
+<li>استفاده برای تولید <strong>نمک‌های بهینه کودها یا مواد جذب‌کننده CO₂</strong> با حجم و هزینه پایین‌تر و سرعت کشف بالا، مشابه AlphaFlow.</li>
+</ul>
+
+<h3>اقدام پیشنهادی:</h3>
+
+<ul>
+<li>راه‌اندازی <strong>مرکز فناوری آزمایشگاهی خودران AI</strong> در مراکز پیشرفته مانند پژوهشگاه صنعت نفت، مرکز رشد فناوری دانشگاه صنعتی شریف یا مرکز رشد پارک فناوری پردیس؛ با هدف تحقیق انرژی سبز و مواد نوین.</li>
+</ul>
+
+<h3>مزیت‌ها:</h3>
+
+<ul>
+<li>تسریع R&amp;D، کاهش هزینه‌ها و سرعت به بازار،</li>
+
+<li>ارتقای رقابت‌پذیری ایران در صنایع انرژی و فناوری پیشرفته،</li>
+
+<li>حفظ محیط‌زیست و کمترین انتشار مواد شیمیایی.</li>
+</ul>
+<hr>
+<h3>جمع‌بندی تحلیلی</h3>
+
+<p>این فناوری نوین بر پایه ترکیب <strong>جریان دینامیک میکروفلوئیدیک، اتوماسیون روباتیک و هوش مصنوعی</strong> است که منجر به:</p>
+
+<ul>
+<li>افزایش سرعت کشف مواد بیش از ۱۰ برابر،</li>
+
+<li>کاهش مصرف مواد و هزینه و زباله شیمیایی،</li>
+
+<li>پتانسیل کاربرد در حوزه‌های مانند انرژی پاک، باتری‌های EV، مواد نیمه‌هادی و فلزات ویژه صنعتی.</li>
+</ul>
+
+<h3><strong>مسیر انتقال فناوری AI از آزمایشگاه خودران تا تجاری‌سازی</strong></h3>
+
+<ol>
+<li><strong>مرحله 1: طراحی دستگاه AI Lab در مقیاس آزمایشگاهی</strong>
+<ul>
+<li>توسعه مودل ML بر مبنای جریان دینامیک</li>
+
+<li>آزمایش شرایط شیمیایی و داده‌برداری هر 0.5 ثانیه</li>
+</ul>
+</li>
+
+<li><strong>مرحله 2: نمونه سازی مواد در مقیاس نیمهصنعتی</strong>
+<ul>
+<li>انتخاب مواد کاربردی (باتری، سنسور، شارهای صنعتی)</li>
+
+<li>سنجش نونینیت و تکرارپذیری</li>
+</ul>
+</li>
+
+<li><strong>مرحله 3: ساخت نمودار Digital Twin</strong>
+<ul>
+<li>مشابه‌سازی جریان مواد و دما در شرایط موجود صنعتی</li>
+
+<li>تصمیم‌گیری هوشمند بر مبنای واکنش داده‌محور</li>
+</ul>
+</li>
+
+<li><strong>مرحله 4: انطباق با زنجیره تولید صنعتی</strong>
+<ul>
+<li>همکاری با OEM ها و تولیدکننده‌های مواد</li>
+
+<li>گرفتن تاییدیه استاندار ها</li>
+</ul>
+</li>
+
+<li><strong>مرحله 5: تجاری‌سازی و انتشار فناوری</strong>
+<ul>
+<li>شرکت‌های مشارکتی B2B</li>
+
+<li>توسعه SaaS/هاردویر در مقیاس بازار</li>
+</ul>
+</li>
+</ol>
+<hr>
+<p><strong>مطالعه تطبیقی: GNoME و A-Lab</strong></p>
+
+<figure>
+<table>
+<tbody>
+<tr>
+<th>مودل</th>
+<th>GNoME (DeepMind)</th>
+<th>A-Lab (LBNL + Google)</th>
+</tr>
+<tr>
+<td>محور</td>
+<td>AI برای اکتشاف مواد شکلگیری گرفته</td>
+<td>ابزار خودران برای تولید و ارزیابی مواد</td>
+</tr>
+<tr>
+<td>معادن</td>
+<td>بیش از 2.2M ماده نوین شناسایی شده</td>
+<td>41 ماده قابل تولید و استفاده عملی</td>
+</tr>
+<tr>
+<td>تجاری‌سازی</td>
+<td>توسعه API و همکاری با مولدان نیمه‌هادی</td>
+<td>همکاری با نانوتک‌ها و شرکت‌های سرمایه‌گذار</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<h3><strong>نسخه اجرایی برای ایران</strong></h3>
+
+<h4>1. مرکز سرور و مخازنه داده:</h4>
+
+<ul>
+<li>پارک علوم و فناوری تهران، شریف یا فنی‌طراحی شرکت های AI محلی</li>
+</ul>
+
+<h4>2. مورد کاربرد:</h4>
+
+<ul>
+<li>کشف مواد جایگزین سرامیکی و نانویی برای باتری و روشنایی‌های LED</li>
+</ul>
+
+<h4>3. مدل مالی:</h4>
+
+<ul>
+<li>میزان سرمایه: حداقل 50 میلیارد تومان برای ایجاد AI Lab</li>
+
+<li>منابع: تسهیلات موسسات فناوری (صندوق نوآوری، ونچرها)</li>
+</ul>
+
+<h4>4. نحوه بازگشت سرمایه:</h4>
+
+<ul>
+<li>فروش مواد کاشفته شده به شرکت‌های سنصور، الکترونیک ، باتری و تجهیزات سنتی</li>
+
+<li>لایسنس فنی به شرکت‌های صنعتی خارجی/داخلی</li>
+</ul>
+<hr>
+<p>این نقشه مسیر قابل اجرا و سرمایه‌گذاری میتواند ایران را در صنعت کشف مواد دهه ۲۰۳۰ وارد رسته کشورهای پیشرو کند.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تکنولوژی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-14T18:25:01.000Z","children":"۲۳ تیر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۷"," ","دقیقه مطالعه"]}],[["$","span","تکنولوژی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تکنولوژی"}],["$","span","صنعت",{"className":"NewsExperience-module__WTt2zq__catChip","children":"صنعت"}],["$","span","علوم",{"className":"NewsExperience-module__WTt2zq__catChip","children":"علوم"}]]]}],["$","h1",null,{"children":"آزمایشگاه خودران AI: کشف مواد جدید با سرعت ۱۰ برابر"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"این سیستم که توسط ترکیب ML و ربات‌های آزمایشگاهی توسعه یافته، با جمع‌آوری داده بلادرنگ میتواند فرآیند کشف مواد را تا ۱۰ برابر سریع‌تر و با هزینه کمتر انجام دهد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","industry",{"children":["$","bdi",null,{"children":["#","Industry"]}]}],["$","span","materials-science",{"children":["$","bdi",null,{"children":["#","Materials Science"]}]}],["$","span","north-carolina-state-university",{"children":["$","bdi",null,{"children":["#","North Carolina State University"]}]}],["$","span","science",{"children":["$","bdi",null,{"children":["#","Science"]}]}],["$","span","self-driven",{"children":["$","bdi",null,{"children":["#","Self-Driven"]}]}],["$","span","صنعت",{"children":["$","bdi",null,{"children":["#","صنعت"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-12705",{"href":"/fa/news/ces-۲۰۲۶-زنده-اخبار-بزرگترین-نمایشگاه-tech","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2026-01-07T08:29:53.000Z","children":"۱۷ دی ۱۴۰۴"}],["$","h3",null,{"children":"CES ۲۰۲۶ زنده: اخبار بزرگ‌ترین نمایشگاه Tech جهان"}],["$","p",null,{"children":"بازار tech را داغ می‌کند، ممکن است ۲۰٪ سهام فناوری رشد کند."}]]}],["$","$L3","legacy-11043",{"href":"/fa/news/خلاصهای-از-تحولات-هفته-در-فناوری-و-هو","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-24T08:09:28.000Z","children":"۳ آذر ۱۴۰۴"}],["$","h3",null,{"children":"خلاصه‌ای از تحولات هفته در فناوری و هوش مصنوعی توسط ‎Aviation Week"}],["$","p",null,{"children":"این خبر نشان می‌دهد که هوش مصنوعی تنها در بخش نرم‌افزار مصرفی یا محتوا نیست، بلکه وارد حوزه‌های بسیار فنی و صنعتی شده است."}]]}],["$","$L3","legacy-10064",{"href":"/fa/news/رویداد-ai-factory-austria-فرصتی-برای-همکاری-دانشگا","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-23T08:58:32.000Z","children":"۱ آبان ۱۴۰۴"}],["$","h3",null,{"children":"رویداد «AI Factory Austria» فرصتی برای همکاری دانشگاه–صنعت"}],["$","p",null,{"children":"رویداد AI Factory Austria در وین برگزار می‌شود و تمرکزش بر وضعیت هوش مصنوعی در اتریش، رشته‌های دانشگاهی، فرصت‌های نوآوری و پیوند با راهبردهای اتحادیه اروپا است."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/سرمایهگذاری-کلان-oracle-در-ai-و-زیرساخت-ابری","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"سرمایه‌گذاری کلان Oracle در AI و زیرساخت ابری در آلمان و هلند"}]]}],["$","$L3",null,{"href":"/fa/news/شرکتهای-siemens-و-sap-خواستار-بازنگری-قوانین-ai","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"شرکت‌های Siemens و SAP خواستار بازنگری قوانین AI اتحادیه اروپا شدند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"آزمایشگاه خودران AI: کشف مواد جدید با سرعت ۱۰ برابر | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"این سیستم که توسط ترکیب ML و ربات‌های آزمایشگاهی توسعه یافته، با جمع‌آوری داده بلادرنگ میتواند فرآیند کشف مواد را تا ۱۰ برابر سریع‌تر و با هزینه کمتر انجام دهد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%A2%D8%B2%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%AE%D9%88%D8%AF%D8%B1%D8%A7%D9%86-ai-%DA%A9%D8%B4%D9%81-%D9%85%D9%88%D8%A7%D8%AF-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D8%A7-%D8%B3%D8%B1%D8%B9/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A2%D8%B2%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%AE%D9%88%D8%AF%D8%B1%D8%A7%D9%86-ai-%DA%A9%D8%B4%D9%81-%D9%85%D9%88%D8%A7%D8%AF-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D8%A7-%D8%B3%D8%B1%D8%B9/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A2%D8%B2%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%AE%D9%88%D8%AF%D8%B1%D8%A7%D9%86-ai-%DA%A9%D8%B4%D9%81-%D9%85%D9%88%D8%A7%D8%AF-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D8%A7-%D8%B3%D8%B1%D8%B9/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A2%D8%B2%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%AE%D9%88%D8%AF%D8%B1%D8%A7%D9%86-ai-%DA%A9%D8%B4%D9%81-%D9%85%D9%88%D8%A7%D8%AF-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D8%A7-%D8%B3%D8%B1%D8%B9/"}],["$","meta","16",{"property":"og:title","content":"آزمایشگاه خودران AI: کشف مواد جدید با سرعت ۱۰ برابر"}],["$","meta","17",{"property":"og:description","content":"این سیستم که توسط ترکیب ML و ربات‌های آزمایشگاهی توسعه یافته، با جمع‌آوری داده بلادرنگ میتواند فرآیند کشف مواد را تا ۱۰ برابر سریع‌تر و با هزینه کمتر انجام دهد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%A2%D8%B2%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%AE%D9%88%D8%AF%D8%B1%D8%A7%D9%86-ai-%DA%A9%D8%B4%D9%81-%D9%85%D9%88%D8%A7%D8%AF-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D8%A7-%D8%B3%D8%B1%D8%B9/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"آزمایشگاه خودران AI: کشف مواد جدید با سرعت ۱۰ برابر"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}]}],"$L29"]}]
+f:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2a",null,{"parallelRouterKey":"children","template":["$","$L2b",null,{}]}]]}]
+15:true
+2c:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","25",{"property":"og:type","content":"article"}]
+1c:["$","meta","26",{"property":"article:published_time","content":"2025-07-14T18:25:01.000Z"}]
+1d:["$","meta","27",{"property":"article:modified_time","content":"2025-07-14T18:48:50.000Z"}]
+1e:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1f:["$","meta","29",{"name":"twitter:title","content":"آزمایشگاه خودران AI: کشف مواد جدید با سرعت ۱۰ برابر"}]
+20:["$","meta","30",{"name":"twitter:description","content":"این سیستم که توسط ترکیب ML و ربات‌های آزمایشگاهی توسعه یافته، با جمع‌آوری داده بلادرنگ میتواند فرآیند کشف مواد را تا ۱۰ برابر سریع‌تر و با هزینه کمتر انجام دهد."}]
+21:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+22:["$","meta","32",{"name":"twitter:image:alt","content":"آزمایشگاه خودران AI: کشف مواد جدید با سرعت ۱۰ برابر"}]
+23:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+24:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+25:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+26:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+27:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+28:["$","$L2c","38",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

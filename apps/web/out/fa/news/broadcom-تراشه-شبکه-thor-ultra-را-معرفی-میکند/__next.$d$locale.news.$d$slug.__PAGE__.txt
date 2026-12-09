@@ -1,0 +1,139 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T730,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/broadcom-تراشه-شبکه-thor-ultra-را-معرفی-میکند#article","headline":"Broadcom تراشه شبکه «Thor Ultra» را معرفی می‌کند","description":"Broadcom از رونمایی تراشه شبکه جدیدی به نام Thor Ultra خبر داده است که برای مراکز داده AI طراحی شده و قرار است مستقیماً با تراشه‌های شبکه انویدیا رقابت کند.","inLanguage":"fa-IR","datePublished":"2025-10-15T09:04:06.000Z","dateModified":"2025-10-15T09:05:50.000Z","articleSection":"تراشه","keywords":"AI, AMD, Broadcom, Broadcom تراشه شبکه «Thor Ultra» را معرفی می‌کند, Claude, GPU, Hardware, HPE, Intel, LLM, Nvidia, Supermicro, پرایم سیستم, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/broadcom-تراشه-شبکه-thor-ultra-را-معرفی-میکند"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/broadcom-تراشه-شبکه-thor-ultra-را-معرفی-میکند#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"تراشه","item":"https://amirmotefaker.ir/fa/news/broadcom-تراشه-شبکه-thor-ultra-را-معرفی-میکند"}]}]}4:T2ba9,<p>Broadcom از رونمایی تراشه شبکه جدیدی به نام <a href="https://www.reuters.com/business/broadcom-launch-new-networking-chip-battle-with-nvidia-intensifies-2025-10-14/" target="_blank"><strong>Thor Ultra</strong></a> خبر داده است که برای مراکز داده AI طراحی شده و قرار است مستقیماً با تراشه‌های شبکه انویدیا رقابت کند.</p>
+
+<p><strong>تحلیل:</strong><br>شبکه در سیستم‌های هوش مصنوعی بزرگ یکی از گلوگاه‌های اصلی است. وقتی هزاران پردازنده باید داده‌ها را به‌سرعت میان خود رد و بدل کنند، تأخیر و پهنای‌باند اهمیت حیاتی پیدا می‌کند. تراشه‌ای مثل Thor Ultra می‌تواند نقشی کلیدی در کاهش تأخیر و افزایش کارایی ارتباط بین GPUها داشته باشد. برای Broadcom، این امکان را فراهم می‌کند که بخشی از ارزش افزوده اکوسیستم AI را عمده‌تر در اختیار بگیرد—نه فقط به‌عنوان تأمین‌کننده اجزای شبکه، بلکه به‌عنوان طراح کل راهکار شبکه AI.</p>
+
+<p>این خبر یکی از <strong>تحولات زیرساختی و استراتژیک کلیدی در بازار سخت‌افزار AI</strong> است، چون دقیقاً به نقطه‌ای از زنجیره محاسبات هوش مصنوعی می‌پردازد که تا همین اواخر در سایه مانده بود: <strong>شبکه‌های ارتباطی بین GPUها.</strong><br>معرفی تراشه <strong>Thor Ultra</strong> از سوی <strong>Broadcom</strong> می‌تواند به‌طور جدی معادله‌ی قدرت میان بازیگران بزرگ مانند NVIDIA و AMD را در مراکز داده‌ی هوش مصنوعی تغییر دهد.</p>
+
+<hr>
+<h3>۱. <strong>زمینه‌ی فنی: گلوگاه واقعی مدل‌های بزرگ هوش مصنوعی</strong></h3>
+
+<p>در مدل‌های زبانی بزرگ (LLMs) مانند GPT-4 یا Claude 3، هزاران GPU به‌صورت خوشه‌ای (Cluster) با هم کار می‌کنند.<br>در چنین ساختاری، سرعت کل سیستم فقط به قدرت GPUها بستگی ندارد، بلکه به <strong>شبکه‌ای که آن‌ها را به هم متصل می‌کند</strong> نیز وابسته است.</p>
+
+<p>وقتی میلیاردها پارامتر باید بین GPUها ردوبدل شوند، حتی <strong>۱ میلی‌ثانیه تأخیر</strong> می‌تواند عملکرد کل مدل را چند برابر کند.<br>اینجاست که <strong>تراشه‌های شبکه (Network Interface Chips)</strong> مثل <strong>Thor Ultra</strong> اهمیت پیدا می‌کنند:<br>آن‌ها داده‌ها را فشرده‌تر، سریع‌تر و با تأخیر کمتر از طریق کابل‌های نوری بین GPUها جابه‌جا می‌کنند.</p>
+
+<p>Broadcom با Thor Ultra به‌دنبال ایجاد <strong>زیرساخت شبکه مخصوص هوش مصنوعی در مقیاس ابری</strong> است — جایی که GPUها، CPUها و ذخیره‌سازها همگی باید با حداقل تأخیر کار کنند.</p>
+<hr>
+<h3>۲. <strong>ویژگی‌ها و تمایز Thor Ultra</strong></h3>
+
+<p>در حالی که جزئیات کامل فنی هنوز منتشر نشده، اما طبق گزارش Reuters و داده‌های فاش‌شده از Broadcom Labs:</p>
+
+<ul>
+<li>Thor Ultra از <strong>پهنای باند بیش از ۱۲۰۰ گیگابیت بر ثانیه</strong> پشتیبانی می‌کند.</li>
+
+<li>از فناوری‌های <strong>RoCEv3</strong> (Remote Direct Memory Access over Converged Ethernet) و <strong>AI-optimized congestion control</strong> بهره می‌برد.</li>
+
+<li>مصرف انرژی آن نسبت به نسل قبل (Tomahawk 5) تا <strong>۲۵٪ کمتر</strong> است.</li>
+</ul>
+
+<p>این یعنی Thor Ultra می‌تواند جایگزین تراشه‌های شبکه‌ی <strong>NVIDIA Spectrum-X</strong> شود، که در حال حاضر برای اتصال GPUهای H100 در مراکز داده استفاده می‌شود.</p>
+
+<p>به زبان ساده، Broadcom با این تراشه عملاً وارد رقابت مستقیم با <strong>NVIDIA Networking Division (Mellanox سابق)</strong> شده است.</p>
+<hr>
+<h3>۳. <strong>بعد اقتصادی و استراتژیک: Broadcom در مسیر تصاحب بخشی از سود اکوسیستم AI</strong></h3>
+
+<p>بازار زیرساخت‌های شبکه برای مراکز داده AI در سال ۲۰۲۵ حدود <strong>۲۰ میلیارد دلار</strong> ارزش دارد و تاکنون NVIDIA حدود <strong>۷۰٪</strong> آن را در اختیار داشته است.<br>Broadcom با معرفی Thor Ultra به‌دنبال کاهش این سهم است — به‌ویژه در شرکت‌هایی مثل <strong>Amazon (AWS)</strong>، <strong>Meta</strong> و <strong>Oracle Cloud</strong> که مایل‌اند زیرساخت خود را مستقل از انویدیا بسازند.</p>
+
+<p>این حرکت دو پیام مهم دارد:</p>
+
+<ol>
+<li><strong>تنوع زنجیره تأمین برای مشتریان بزرگ:</strong> شرکت‌ها دیگر مجبور نیستند کل پشته‌ی NVIDIA (از GPU تا شبکه) را خریداری کنند.</li>
+
+<li><strong>افزایش ارزش سهام Broadcom در بازار AI:</strong> تحلیل‌گران انتظار دارند بخش Data Center شرکت تا سال ۲۰۲۶ رشد سالانه‌ی بیش از ۳۰٪ را تجربه کند.</li>
+</ol>
+<hr>
+<h3>۴. <strong>تحلیل کلان: رقابت در لایه‌ی “شبکه” شروع شده است</strong></h3>
+
+<p>تا امروز جنگ اصلی در دنیای AI بر سر GPUها بود (NVIDIA در مقابل AMD و Intel). اما حالا رقابت وارد مرحله‌ی جدیدی شده:<br><strong>شبکه و ارتباط بین GPUها.</strong></p>
+
+<p>🔹 Broadcom با Thor Ultra می‌خواهد لایه‌ی ارتباطی بین GPUها را از انحصار NVIDIA خارج کند.<br>🔹 اگر موفق شود، تولیدکنندگان سرور مانند <strong>Supermicro</strong>، <strong>Dell</strong> و <strong>HPE</strong> می‌توانند معماری‌های متنوع‌تر و مقرون‌به‌صرفه‌تری برای مشتریان AI ارائه دهند.<br>🔹 از نظر نرم‌افزاری نیز، Broadcom احتمالاً روی توسعه‌ی SDKهای متن‌باز برای مجتمع‌سازی Thor Ultra با PyTorch و TensorFlow کار خواهد کرد، مشابه کاری که NVIDIA با NVLink و NCCL انجام داده است.</p>
+<hr>
+<h3>جمع‌بندی تحلیلی:</h3>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>بُعد</th>
+<th>تأثیر کلیدی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>فنی</strong></td>
+<td>افزایش پهنای باند و کاهش تأخیر بین GPUها در آموزش مدل‌های بزرگ</td>
+</tr>
+<tr>
+<td><strong>بازاری</strong></td>
+<td>چالش مستقیم با NVIDIA Spectrum-X و شکستن انحصار شبکه‌ی AI</td>
+</tr>
+<tr>
+<td><strong>اقتصادی</strong></td>
+<td>رشد بازار شبکه‌های AI تا ۲۰ میلیارد دلار و افزایش سهم Broadcom</td>
+</tr>
+<tr>
+<td><strong>استراتژیک</strong></td>
+<td>تبدیل Broadcom از یک تأمین‌کننده قطعات به طراح کامل زیرساخت شبکه هوش مصنوعی</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<hr>
+<p>📌 <strong>نتیجه‌گیری:</strong><br>Thor Ultra فقط یک تراشه نیست — بلکه <strong>گامی نمادین برای آزادسازی اکوسیستم AI از انحصار NVIDIA</strong> است.<br>اگر Broadcom بتواند ثبات، سازگاری نرم‌افزاری و کارایی وعده‌داده‌شده را ثابت کند، مراکز داده‌ی نسل بعد احتمالاً ترکیبی از GPUهای AMD/NVIDIA و شبکه‌های Broadcom خواهند بود.</p>
+
+<p>پرایم سیستم، رهبر فناوری اطلاعات در قزوین و زنجان، با افتخار نمایندگی رسمی معتبرترین برندهای ایران و جهان است:</p>
+
+<p><strong>۱- تخت جمشید:<br>پرایم سیستم، پیشگام سخت‌افزار، گیمینگ، رندرینگ و لوازم جانبی کامپیوتر</strong></p>
+
+<p><strong>۲- سیناپ:<br>پرایم سیستم، سیستم‌های AIDC<br></strong>پیشرو در شناسایی خودکار و جمع‌آوری داده، نرم‌افزارهای انبار و لجستیک و تجهیزات بارکد/RFID برای صنایع تولیدی، خرده‌فروشی و راه‌حل‌های دقیق برای زنجیره تأمین.</p>
+
+<p><strong>۳- ماپرا:<br>پرایم سیستم، تحول دیجیتال صنعت F&amp;B<br></strong>نرم‌افزار یکپارچه مدیریت فروش، انبارداری، باشگاه مشتریان و رزرو آنلاین بر پایه فناوری ابری و داده‌محور، همراه هزاران رستوران، کافه و فست‌فود برای مدیریت بدون محدودیت مکان/زمان، افزایش کارایی و هوشمندسازی عملیات.</p>
+
+<p><strong>۴- سخت‌افزار:<br>پرایم سیستم، پیشتاز قطعات دیجیتال<br></strong>فروش آنلاین/آفلاین قطعات کامپیوتر و دیجیتال و نمایندگی برندهای ایرانی/خارجی، ارسال به تمام ایران، سیستم‌های گیمینگ/رندرینگ/ماینینگ و تیم اورکلاکر حرفه‌ای. تولید محتوای تخصصی، برترین فروشگاه سخت افزار و نرم افزار قزوین/زنجان.</p>
+
+<p><strong>۵- نیلپر:<br>پرایم سیستم، تولیدکننده محصولات ارگونومیک، کوله و کیف</strong><br>تمرکز بر کیفیت، طراحی دانش‌محور و بازارهای اداری/آموزشی/رستورانی. مدیریت استراتژیک برای رضایت مشتری.</p>
+
+<p><strong>۶- زبرآسیا:<br>پرایم سیستم، فناوری AIDC و بارکد<br></strong>تسهیل در جمع‌آوری داده بدون خطا با تمرکز بر بارکد و AID، راه‌حل‌های اطلاعاتی برای صنایع، افزایش سرعت/دقت و برنامه‌ریزی منابع. تکیه بر متخصصان داخلی و دانش جهانی، جلب اعتماد مشتریان.</p>
+
+<p><strong><a href="https://primesys.ir/" target="_blank">پرایم سیستم | پلتفرم ابری ماپرا، سخت افزار و لوازم جانبی</a></strong></p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"تراشه"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-10-15T09:04:06.000Z","children":"۲۳ مهر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","تراشه",{"className":"NewsExperience-module__WTt2zq__catChip","children":"تراشه"}],["$","span","سخت-افزار",{"className":"NewsExperience-module__WTt2zq__catChip","children":"سخت افزار"}]]]}],["$","h1",null,{"children":"Broadcom تراشه شبکه «Thor Ultra» را معرفی می‌کند"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"Broadcom از رونمایی تراشه شبکه جدیدی به نام Thor Ultra خبر داده است که برای مراکز داده AI طراحی شده و قرار است مستقیماً با تراشه‌های شبکه انویدیا رقابت کند."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+26:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+27:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","amd",{"children":["$","bdi",null,{"children":["#","AMD"]}]}],["$","span","broadcom",{"children":["$","bdi",null,{"children":["#","Broadcom"]}]}],["$","span","broadcom-تراشه-شبکه-thor-ultra-را-معرفی-میکند",{"children":["$","bdi",null,{"children":["#","Broadcom تراشه شبکه «Thor Ultra» را معرفی می‌کند"]}]}],["$","span","claude",{"children":["$","bdi",null,{"children":["#","Claude"]}]}],["$","span","gpu",{"children":["$","bdi",null,{"children":["#","GPU"]}]}],["$","span","hardware",{"children":["$","bdi",null,{"children":["#","Hardware"]}]}],["$","span","hpe",{"children":["$","bdi",null,{"children":["#","HPE"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-9532",{"href":"/fa/news/openai-با-broadcom-وارد-همکاری-ساخت-چیپ-سفارشی-میش","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-14T08:35:06.000Z","children":"۲۲ مهر ۱۴۰۴"}],["$","h3",null,{"children":"OpenAI با Broadcom وارد همکاری ساخت چیپ سفارشی می‌شود"}],["$","p",null,{"children":"OpenAI اعلام کرده است که با Broadcom همکاری خواهد کرد تا اولین چیپ هوش مصنوعی اختصاصی خود را طراحی کنند، با هدف استقرار در زیرساخت محاسباتی عظیم در بازه زمانی ۲۰۲۶ تا ۲۰۲۹."}]]}],["$","$L3","legacy-10161",{"href":"/fa/news/sk-hynix-چشمانداز-خود-را-برای-حافظه-nand-بهینه","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-27T08:24:46.000Z","children":"۵ آبان ۱۴۰۴"}],["$","h3",null,{"children":"SK hynix چشم‌انداز خود را برای حافظه NAND بهینه‌شده برای AI رونمایی کرد"}],["$","p",null,{"children":"شرکت کره‌ای SK hynix در جریان رویداد OCP Global Summit، از راهبرد جدیدی پرده برداشت با عنوان «AI-NAND»، خط محصولات حافظه NAND سفارشی‌شده برای نیازهای فشرده و خاص AI را معرفی کرد."}]]}],["$","$L3","legacy-10233",{"href":"/fa/news/nvidia-اعلام-ساخت-۷-ابررایانه-ai-برای-وزارت-ان","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-10-29T08:52:04.000Z","children":"۷ آبان ۱۴۰۴"}],["$","h3",null,{"children":"Nvidia اعلام ساخت ۷ ابررایانه AI برای وزارت انرژی آمریکا"}],["$","p",null,{"children":"ابررایانه‌های جدید احتمالاً برای پژوهش‌های علمی (انرژی، فیزیک، ژنومیک) استفاده خواهند شد و تمرکز دولت بر خودکفایی فناوری را نشان می‌دهد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/عمان-۲۰۰-مگاوات-از-کمپِس-ai-stargate-uae-در-سال-آی","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"عمان ۲۰۰ مگاوات از کمپِس AI «Stargate UAE» در سال آینده روشن می‌شود"}]]}],["$","$L3",null,{"href":"/fa/news/oracle-با-پردازندههای-ai-جدید-amd-وارد-بازار-اب","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"Oracle با پردازنده‌های AI جدید AMD وارد بازار ابری می‌شود"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Broadcom تراشه شبکه «Thor Ultra» را معرفی می‌کند | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"Broadcom از رونمایی تراشه شبکه جدیدی به نام Thor Ultra خبر داده است که برای مراکز داده AI طراحی شده و قرار است مستقیماً با تراشه‌های شبکه انویدیا رقابت کند."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/broadcom-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-%D8%B4%D8%A8%DA%A9%D9%87-thor-ultra-%D8%B1%D8%A7-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%85%DB%8C%DA%A9%D9%86%D8%AF/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/broadcom-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-%D8%B4%D8%A8%DA%A9%D9%87-thor-ultra-%D8%B1%D8%A7-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%85%DB%8C%DA%A9%D9%86%D8%AF/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/broadcom-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-%D8%B4%D8%A8%DA%A9%D9%87-thor-ultra-%D8%B1%D8%A7-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%85%DB%8C%DA%A9%D9%86%D8%AF/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/broadcom-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-%D8%B4%D8%A8%DA%A9%D9%87-thor-ultra-%D8%B1%D8%A7-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%85%DB%8C%DA%A9%D9%86%D8%AF/"}],["$","meta","16",{"property":"og:title","content":"Broadcom تراشه شبکه «Thor Ultra» را معرفی می‌کند"}],["$","meta","17",{"property":"og:description","content":"Broadcom از رونمایی تراشه شبکه جدیدی به نام Thor Ultra خبر داده است که برای مراکز داده AI طراحی شده و قرار است مستقیماً با تراشه‌های شبکه انویدیا رقابت کند."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/broadcom-%D8%AA%D8%B1%D8%A7%D8%B4%D9%87-%D8%B4%D8%A8%DA%A9%D9%87-thor-ultra-%D8%B1%D8%A7-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%85%DB%8C%DA%A9%D9%86%D8%AF/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"Broadcom تراشه شبکه «Thor Ultra» را معرفی می‌کند"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-10-15T09:04:06.000Z"}],["$","meta","27",{"property":"article:modified_time","content":"2025-10-15T09:05:50.000Z"}],["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24"]}]}]}],"$L25"]}]
+f:["$","$1","c",{"children":[null,["$","$L26",null,{"parallelRouterKey":"children","template":["$","$L27",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L26",null,{"parallelRouterKey":"children","template":["$","$L27",null,{}]}]]}]
+15:true
+28:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","29",{"name":"twitter:title","content":"Broadcom تراشه شبکه «Thor Ultra» را معرفی می‌کند"}]
+1c:["$","meta","30",{"name":"twitter:description","content":"Broadcom از رونمایی تراشه شبکه جدیدی به نام Thor Ultra خبر داده است که برای مراکز داده AI طراحی شده و قرار است مستقیماً با تراشه‌های شبکه انویدیا رقابت کند."}]
+1d:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1e:["$","meta","32",{"name":"twitter:image:alt","content":"Broadcom تراشه شبکه «Thor Ultra» را معرفی می‌کند"}]
+1f:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+20:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+21:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+22:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+23:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+24:["$","$L28","38",{}]
+25:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

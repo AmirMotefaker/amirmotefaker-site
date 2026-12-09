@@ -1,0 +1,121 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T80a,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/اضطراب-کارکنان-از-مدیران-هوش-مصنوعی#article","headline":"اضطراب کارکنان از «مدیران هوش مصنوعی»: هشدار جدی درباره جایگاه AI در مدیریت","description":"طبق گزارش مشترک Workday و Hanover Research، در سال ۲۰۲۵ حدود ۸۲٪ سازمان‌ها از AI برای کاهش بار کاری استفاده می‌کنند؛ اما زمانی که AI مسئول تصمیم‌گیری‌های حساس (مانند استخدام یا امور مالی) می‌شود، ۷۰٪ کارکنان احساس راحتی ندارند. ترجیح کارکنان (به‌ویژه نسل جوان) بر ترکیب AI با نظارت انسانی است.","inLanguage":"en-US","datePublished":"2025-09-03T10:15:31.000Z","dateModified":"2025-09-03T10:16:33.000Z","articleSection":"استخدام","keywords":"AI, AI Managers, HR, Human Resources, Industry 5.0, Journal of Business Research, McKinsey, SEM, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/اضطراب-کارکنان-از-مدیران-هوش-مصنوعی"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/اضطراب-کارکنان-از-مدیران-هوش-مصنوعی#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"استخدام","item":"https://amirmotefaker.ir/en/news/اضطراب-کارکنان-از-مدیران-هوش-مصنوعی"}]}]}4:T2bf1,<p>این خبر، که بر اساس مطالعه تجربی منتشرشده در مجله <a href="https://www.sciencedirect.com/science/article/pii/S0148296325004072" target="_blank">Journal of Business Research</a> در تاریخ ۲ سپتامبر ۲۰۲۵ (با DOI: 10.1016/j.jbusres.2025.115584) شکل گرفته، به بررسی تأثیر هوش مصنوعی (AI) بر رفاه کارکنان در محیط کار می‌پردازد. مطالعه توسط تیمی از محققان دانشگاه LUT فنلاند انجام شده و بر اضطراب کارکنان ناشی از ادغام AI در مدیریت تمرکز دارد. این تحقیق نشان می‌دهد که AI مستقیماً رفاه کارکنان را تحت تأثیر قرار نمی‌دهد، بلکه به طور غیرمستقیم از طریق عواملی مانند بهینه‌سازی وظایف و ایمنی تأثیرگذار است. عنوان خبر (&#8220;اضطراب کارکنان از مدیران هوش مصنوعی&#8221;) به عنوان یک هشدار جدی عمل می‌کند و تأکید می‌کند که بدون استراتژی مناسب برای پیاده‌سازی AI، اضطراب کارکنان افزایش یافته و ادغام انسان-AI در محیط کار مختل می‌شود. در ادامه، به صورت تحلیلی و جامع، زمینه، جزئیات مطالعه، مزایا، چالش‌ها، تأثیرات اقتصادی و اجتماعی، و چشم‌انداز آینده را بررسی می‌کنیم.</p>
+
+<h4>زمینه و تعریف</h4>
+
+<p>اضطراب کارکنان در مورد AI، که اغلب به &#8220;مدیران هوش مصنوعی&#8221; (AI managers) نسبت داده می‌شود، بخشی از روند گسترده‌تر تحول دیجیتال در محیط کار است. با ورود به صنعت ۵.۰ (Industry 5.0)، که بر ادغام AI با نیروی کار انسانی تمرکز دارد، کارکنان نگران از دست دادن شغل، افزایش نظارت، یا ناتوانی در رقابت با سیستم‌های هوشمند هستند. این مطالعه بر اساس نظرسنجی از ۲۰۷ کارمند در شرکت‌های فنلاندی و بین‌المللی مستقر در فنلاند انجام شده و از مدل معادلات ساختاری (SEM) برای تحلیل داده‌ها استفاده کرده است. محققان (مانند Alena Valtonen و Paavo Ritala) تأکید دارند که AI می‌تواند رفاه را بهبود بخشد، اما تنها اگر به طور استراتژیک برای بهینه‌سازی وظایف و افزایش ایمنی پیاده شود.</p>
+
+<p>از دیدگاه تحلیلی، این خبر هشداری است برای مدیران که AI را نه به عنوان جایگزین انسان، بلکه به عنوان مکمل ببینند. مطالعه نشان می‌دهد که اضطراب ناشی از عدم اطمینان است: کارکنان نگران هستند که AI وظایف آن‌ها را بی‌معنی کند یا امنیت شغلی‌شان را تهدید کند. این تحقیق بخشی از ادبیات رو به رشد در مورد &#8220;انسان-AI&#8221; است و با مطالعات قبلی (مانند گزارش‌های McKinsey در مورد اضطراب دیجیتال) همخوانی دارد، که نشان می‌دهد ۴۰-۶۰ درصد کارکنان از تغییرات AI نگران هستند.</p>
+
+<h4>جزئیات مطالعه و نتایج</h4>
+
+<ul>
+<li><strong>روش‌شناسی</strong>: نظرسنجی آنلاین از کارکنان شرکت‌های فنلاندی (با تمرکز بر شرکت‌های بین‌المللی) جمع‌آوری شد. متغیرهای کلیدی شامل پذیرش AI، بهینه‌سازی وظایف (task optimization)، امنیت داده‌ها (data security)، ایمنی شغلی (occupational safety)، و رفاه کارکنان (employee wellbeing) بودند. از SEM برای بررسی روابط مستقیم و غیرمستقیم استفاده شد. داده‌ها از پلتفرم‌های مانند Prolific جمع‌آوری گردید و تحلیل با نرم‌افزارهای آماری مانند Mplus انجام شد.</li>
+
+<li><strong>اصلاحات و فرضیات</strong>: محققان فرضیاتی مانند &#8220;پذیرش AI مستقیماً رفاه را افزایش می‌دهد&#8221; را آزمایش کردند، اما نتایج نشان داد که تأثیر مستقیم وجود ندارد. در عوض، تأثیر غیرمستقیم از طریق بهینه‌سازی وظایف (افزایش تنوع و معنی‌داری وظایف) و ایمنی (کاهش خطرات شغلی و بهبود سلامت) رخ می‌دهد. امنیت داده‌ها تأثیر مستقیمی بر رفاه نداشت، اما بخشی از زنجیره بود.</li>
+
+<li><strong>نتایج کلیدی</strong>:</li>
+
+<li>اضطراب کارکنان اغلب از ترس &#8220;مدیریت AI&#8221; ناشی می‌شود، جایی که AI تصمیم‌گیری‌ها را بر عهده می‌گیرد (مانند ارزیابی عملکرد یا تخصیص وظایف).</li>
+
+<li>AI می‌تواند اضطراب را کاهش دهد اگر وظایف را جذاب‌تر کند (مثلاً کاهش کارهای تکراری) و ایمنی را افزایش دهد (مانند پیش‌بینی خطرات با الگوریتم‌ها).</li>
+
+<li>آمار: ۲۰۷ پاسخ‌دهنده، با میانگین سن ۳۵ سال و تجربه کاری متوسط. نتایج SEM نشان‌دهنده تناسب مدل خوب (RMSEA = 0.05) بود.</li>
+
+<li><strong>محدودیت‌ها</strong>: مطالعه بر شرکت‌های فنلاندی تمرکز داشت و داده‌ها خودگزارشی بودند، که ممکن است偏 ایجاد کند. محققان پیشنهاد می‌کنند مطالعات طولی برای بررسی بلندمدت انجام شود.</li>
+</ul>
+
+<p>از دیدگاه تحلیلی، نتایج نشان می‌دهد که AI نه تهدید، بلکه فرصتی برای کاهش اضطراب است، اما نیاز به رویکرد انسان‌محور (human-centric) دارد.</p>
+
+<h4>مزایای کلیدی</h4>
+
+<ul>
+<li><strong>برای کارکنان</strong>: AI می‌تواند اضطراب را با بهینه‌سازی وظایف کاهش دهد، مانند تبدیل کارهای تکراری به خلاقانه‌تر، که رفاه روانی را افزایش می‌دهد. مطالعه نشان داد که ایمنی بهبودیافته (مانند تشخیص خطرات با AI) اضطراب را تا ۳۰-۴۰ درصد کاهش می‌دهد.</li>
+
+<li><strong>برای سازمان‌ها</strong>: کاهش اضطراب منجر به بهره‌وری بالاتر، کاهش غیبت (که سالانه میلیاردها دلار هزینه دارد) و بهبود ادغام AI می‌شود. والمارت و گوگل از AI برای کاهش اضطراب کارکنان استفاده کرده‌اند و نتایج مثبت گزارش کرده‌اند.</li>
+
+<li><strong>برای جامعه</strong>: این رویکرد می‌تواند به صنعت ۵.۰ کمک کند، جایی که AI و انسان همکاری می‌کنند، و اضطراب عمومی از فناوری را کاهش دهد.</li>
+</ul>
+
+<h4>چالش‌ها و ریسک‌های اخلاقی</h4>
+
+<ul>
+<li><strong>چالش‌های فنی</strong>: AI ممکن است تصمیم‌گیری‌های ناعادلانه ایجاد کند (مانند ارزیابی عملکرد biased)، که اضطراب را افزایش می‌دهد. مطالعه تأکید دارد که بدون بهینه‌سازی درست، AI می‌تواند اضطراب را تشدید کند.</li>
+
+<li><strong>ریسک‌های اخلاقی</strong>: نظارت بیش از حد AI می‌تواند حریم خصوصی را نقض کند و احساس کنترل را کاهش دهد. همچنین، خطر &#8220;انسان‌زدایی&#8221; مدیریت وجود دارد، جایی که کارکنان احساس می‌کنند توسط ماشین‌ها قضاوت می‌شوند.</li>
+
+<li><strong>اجتماعی</strong>: اضطراب می‌تواند به مقاومت در برابر AI منجر شود، که نوآوری را کند می‌کند. گزارش‌های جهانی نشان می‌دهد که ۵۰ درصد کارکنان از AI نگران هستند، به ویژه در صنایع خدماتی.</li>
+</ul>
+
+<h4>تأثیرات اقتصادی و اجتماعی</h4>
+
+<ul>
+<li><strong>اقتصادی</strong>: اضطراب کارکنان سالانه ۱ تریلیون دلار به اقتصاد جهانی هزینه می‌زند (به دلیل کاهش بهره‌وری). کاهش آن با AI می‌تواند رشد اقتصادی را افزایش دهد، اما بدون مدیریت، هزینه‌های آموزشی و درمانی افزایش می‌یابد.</li>
+
+<li><strong>اجتماعی</strong>: این خبر بحث‌های اجتماعی در مورد &#8220;آینده کار&#8221; را تشدید می‌کند. پست‌های اخیر در X نشان‌دهنده نگرانی کارکنان است، اما برخی آن را فرصتی برای بهبود رفاه می‌دانند. در فنلاند، جایی که مطالعه انجام شد، فرهنگ کاری انسان‌محور می‌تواند الگویی برای جهان باشد.</li>
+</ul>
+
+<h4>چشم‌انداز آینده و پیشنهادها</h4>
+
+<p>تا سال ۲۰۲۸، پیش‌بینی می‌شود AI در ۷۰ درصد محیط‌های کاری ادغام شود، اما اضطراب ممکن است مانع شود. آینده شامل توسعه AI اخلاقی و آموزش کارکنان است.</p>
+
+<ul>
+<li><strong>برای مدیران</strong>: AI را برای بهبود وظایف و ایمنی پیاده کنید، نه جایگزینی. آموزش برای کاهش اضطراب ضروری است.</li>
+
+<li><strong>برای کارکنان</strong>: از AI به عنوان ابزار کمک استفاده کنید و نگرانی‌ها را با مدیران مطرح کنید.</li>
+
+<li><strong>برای سیاست‌گذاران</strong>: مقررات برای حفاظت از رفاه کارکنان، مانند استانداردهای EU برای AI در کار.</li>
+</ul>
+
+<h4>نتیجه‌گیری</h4>
+
+<p>این مطالعه هشداری جدی است که AI می‌تواند اضطراب کارکنان را کاهش دهد، اما تنها با تمرکز بر بهینه‌سازی انسانی. بدون رویکرد استراتژیک، &#8220;مدیران AI&#8221; می‌توانند اضطراب را افزایش دهند و ادغام فناوری را مختل کنند. با مدیریت درست، AI می‌تواند رفاه را بهبود بخشد و به صنعت ۵.۰ کمک کند.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"استخدام"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-03T10:15:31.000Z","children":"September 3, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","استخدام",{"className":"NewsExperience-module__WTt2zq__catChip","children":"استخدام"}],["$","span","صنعت",{"className":"NewsExperience-module__WTt2zq__catChip","children":"صنعت"}],["$","span","منابع-انسانی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"منابع انسانی"}]]]}],["$","h1",null,{"children":"اضطراب کارکنان از «مدیران هوش مصنوعی»: هشدار جدی درباره جایگاه AI در مدیریت"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"طبق گزارش مشترک Workday و Hanover Research، در سال ۲۰۲۵ حدود ۸۲٪ سازمان‌ها از AI برای کاهش بار کاری استفاده می‌کنند؛ اما زمانی که AI مسئول تصمیم‌گیری‌های حساس (مانند استخدام یا امور مالی) می‌شود، ۷۰٪ کارکنان احساس راحتی ندارند. ترجیح کارکنان (به‌ویژه نسل جوان) بر ترکیب AI با نظارت انسانی است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2e:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2f:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-managers",{"children":["$","bdi",null,{"children":["#","AI Managers"]}]}],["$","span","hr",{"children":["$","bdi",null,{"children":["#","HR"]}]}],["$","span","human-resources",{"children":["$","bdi",null,{"children":["#","Human Resources"]}]}],["$","span","industry-5-0",{"children":["$","bdi",null,{"children":["#","Industry 5.0"]}]}],["$","span","journal-of-business-research",{"children":["$","bdi",null,{"children":["#","Journal of Business Research"]}]}],["$","span","mckinsey",{"children":["$","bdi",null,{"children":["#","McKinsey"]}]}],["$","span","sem",{"children":["$","bdi",null,{"children":["#","SEM"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-11862",{"href":"/en/news/بیشتر-مردم-نگران-حباب-ai-نیستند-آنچه-می","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-12T20:03:31.000Z","children":"December 12, 2025"}],["$","h3",null,{"children":"بیشتر مردم نگران حباب AI نیستند. آنچه می‌ترسند… اخراج‌های انبوه و نابرابری درآمدی است"}],["$","p",null,{"children":"سیاست‌های اجتماعی را تغییر می‌دهد، ممکن است ۲۲٪ دولت‌ها UBI آزمایشی راه‌اندازی کنند و بحث‌های عدالت را داغ‌تر سازد."}]]}],["$","$L3","legacy-12207",{"href":"/en/news/اخراجهای-ناشی-از-هوش-مصنوعی-در-آمازو","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-23T10:38:30.000Z","children":"December 23, 2025"}],["$","h3",null,{"children":"اخراج‌های ناشی از هوش مصنوعی در آمازون و مایکروسافت در ۲۰۲۵"}],["$","p",null,{"children":"بازار کار را تغییر می‌دهد، ممکن است بحث‌های UBI را ۳۰٪ افزایش دهد."}]]}],["$","$L3","legacy-12110",{"href":"/en/news/گوگل-۲۰٪-مهندسان-نرمافزار-ai-خود-را-از-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-12-20T08:08:20.000Z","children":"December 20, 2025"}],["$","h3",null,{"children":"گوگل ۲۰٪ مهندسان نرم‌افزار AI خود را از کارمندان سابق استخدام کرد"}],["$","p",null,{"children":"رقابت برای استعدادهای AI را شدیدتر می‌کند، ممکن است ۲۵٪ شرکت‌های فناوری را به استخدام مجدد وامی‌دارد."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/همگرایی-صنعت-و-دانشگاه-در-هند-اجلاس-samanvay-2025","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"همگرایی صنعت و دانشگاه در هند: اجلاس “Samanvay 2025” توسط IIT Kanpur"}]]}],["$","$L3",null,{"href":"/en/news/salesforce-چهارهزار-شغل-پشتیبانی-را-با-کارشناس","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"Salesforce چهارهزار شغل پشتیبانی را با کارشناسان هوش مصنوعی جایگزین می‌کند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"اضطراب کارکنان از «مدیران هوش مصنوعی»: هشدار جدی درباره جایگاه AI در مدیریت | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"طبق گزارش مشترک Workday و Hanover Research، در سال ۲۰۲۵ حدود ۸۲٪ سازمان‌ها از AI برای کاهش بار کاری استفاده می‌کنند؛ اما زمانی که AI مسئول تصمیم‌گیری‌های حساس (مانند استخدام یا امور مالی) می‌شود، ۷۰٪ کارکنان احساس راحتی ندارند. ترجیح کارکنان (به‌ویژه نسل جوان) بر ترکیب AI با نظارت انسانی است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8-%DA%A9%D8%A7%D8%B1%DA%A9%D9%86%D8%A7%D9%86-%D8%A7%D8%B2-%D9%85%D8%AF%DB%8C%D8%B1%D8%A7%D9%86-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8-%DA%A9%D8%A7%D8%B1%DA%A9%D9%86%D8%A7%D9%86-%D8%A7%D8%B2-%D9%85%D8%AF%DB%8C%D8%B1%D8%A7%D9%86-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8-%DA%A9%D8%A7%D8%B1%DA%A9%D9%86%D8%A7%D9%86-%D8%A7%D8%B2-%D9%85%D8%AF%DB%8C%D8%B1%D8%A7%D9%86-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8-%DA%A9%D8%A7%D8%B1%DA%A9%D9%86%D8%A7%D9%86-%D8%A7%D8%B2-%D9%85%D8%AF%DB%8C%D8%B1%D8%A7%D9%86-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"اضطراب کارکنان از «مدیران هوش مصنوعی»: هشدار جدی درباره جایگاه AI در مدیریت"}],["$","meta","17",{"property":"og:description","content":"طبق گزارش مشترک Workday و Hanover Research، در سال ۲۰۲۵ حدود ۸۲٪ سازمان‌ها از AI برای کاهش بار کاری استفاده می‌کنند؛ اما زمانی که AI مسئول تصمیم‌گیری‌های حساس (مانند استخدام یا امور مالی) می‌شود، ۷۰٪ کارکنان احساس راحتی ندارند. ترجیح کارکنان (به‌ویژه نسل جوان) بر ترکیب AI با نظارت انسانی است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8-%DA%A9%D8%A7%D8%B1%DA%A9%D9%86%D8%A7%D9%86-%D8%A7%D8%B2-%D9%85%D8%AF%DB%8C%D8%B1%D8%A7%D9%86-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}]}],"$L2d"]}]
+f:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2e",null,{"parallelRouterKey":"children","template":["$","$L2f",null,{}]}]]}]
+15:true
+30:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+1c:["$","meta","22",{"property":"og:image:width","content":"1024"}]
+1d:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1e:["$","meta","24",{"property":"og:image:alt","content":"اضطراب کارکنان از «مدیران هوش مصنوعی»: هشدار جدی درباره جایگاه AI در مدیریت"}]
+1f:["$","meta","25",{"property":"og:type","content":"article"}]
+20:["$","meta","26",{"property":"article:published_time","content":"2025-09-03T10:15:31.000Z"}]
+21:["$","meta","27",{"property":"article:modified_time","content":"2025-09-03T10:16:33.000Z"}]
+22:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+23:["$","meta","29",{"name":"twitter:title","content":"اضطراب کارکنان از «مدیران هوش مصنوعی»: هشدار جدی درباره جایگاه AI در مدیریت"}]
+24:["$","meta","30",{"name":"twitter:description","content":"طبق گزارش مشترک Workday و Hanover Research، در سال ۲۰۲۵ حدود ۸۲٪ سازمان‌ها از AI برای کاهش بار کاری استفاده می‌کنند؛ اما زمانی که AI مسئول تصمیم‌گیری‌های حساس (مانند استخدام یا امور مالی) می‌شود، ۷۰٪ کارکنان احساس راحتی ندارند. ترجیح کارکنان (به‌ویژه نسل جوان) بر ترکیب AI با نظارت انسانی است."}]
+25:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+26:["$","meta","32",{"name":"twitter:image:alt","content":"اضطراب کارکنان از «مدیران هوش مصنوعی»: هشدار جدی درباره جایگاه AI در مدیریت"}]
+27:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+28:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+29:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+2a:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+2b:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2c:["$","$L30","38",{}]
+2d:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

@@ -1,0 +1,240 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T77c,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/سفر-رئیس-nvidia-به-چین؛-تمرکز-بر-فروش-h20-ai-و-محدو#article","headline":"سفر رئیس Nvidia به چین؛ تمرکز بر فروش H20 AI و محدودیت صادرات","description":"جنسن هوانگ، مدیرعامل Nvidia، قرار است در تاریخ ۱۶ ژوئیه در پکن نشست خبری برگزار کند. این دیدار در حالی صورت می‌گیرد که صادرات تراشه‌های قدرتمندی مانند H20 AI به چین محدود شده است ولی هنوز تقاضای قابل‌توجهی در چین وجود دارد.","inLanguage":"fa-IR","datePublished":"2025-07-13T17:30:58.000Z","dateModified":"2025-07-13T17:41:17.000Z","articleSection":"فناوری","keywords":"AI, Alibaba, Baidu, Huawei, Nvidia, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/سفر-رئیس-nvidia-به-چین؛-تمرکز-بر-فروش-h20-ai-و-محدو"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/سفر-رئیس-nvidia-به-چین؛-تمرکز-بر-فروش-h20-ai-و-محدو#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"فناوری","item":"https://amirmotefaker.ir/fa/news/سفر-رئیس-nvidia-به-چین؛-تمرکز-بر-فروش-h20-ai-و-محدو"}]}]}4:T2f39,<p>Jensen Huang، مدیرعامل Nvidia، قرار است در تاریخ <a href="https://www.reuters.com/world/china/nvidia-ceo-hold-media-briefing-beijing-july-16-2025-07-13/" target="_blank"><strong>۱۶ ژوئیه</strong> در پکن</a> نشست خبری برگزار کند. این دیدار در حالی صورت می‌گیرد که صادرات تراشه‌های قدرتمندی مانند <strong>H20 AI</strong> به چین محدود شده است ولی هنوز تقاضای قابل‌توجهی در چین وجود دارد. چین ۱۳٪ از درآمد ۱۷ میلیارد دلاری Nvidia را در سال مالی اخیر تامین کرده است.</p>
+
+<h4><strong>تحلیل:</strong></h4>
+
+<ul>
+<li><strong>اهمیت چین برای Nvidia:</strong> با وجود محدودیت صادرات، مشتریان چینی هنوز علاقه‌مند به استفاده از فناوری‌های NVIDIA هستند، عمدتاً به دلیل وابستگی به پلتفرم CUDA و معماری پیشرفته.</li>
+
+<li><strong>تنش تجاری:</strong> این سفر تحت نظارت شدید آمریکایی‌ها قرار دارد تا همکاری با شرکت‌های مرتبط با چین یا حوزه‌های نظامی صورت نگیرد.</li>
+
+<li><strong>استراتژی بلندمدت:</strong> Nvidia با این حرکت می‌کوشد سهم خود را در بازار تحت فشار حفظ کرده و حضور خود را تقویت کند.</li>
+</ul>
+
+<h3>محدودیت‌های صادراتی</h3>
+
+<p>از سال ۲۰۲۲، دولت ایالات متحده صادرات پیشرفته‌ترین تراشه‌های Nvidia را به چین ممنوع کرده است. اخیراً فروش <strong>H20 AI</strong>، قوی‌ترین تراشه‌ای که پیش‌تر برای فروش قانونی به چین مجاز بود، نیز تعلیق شده است .</p>
+<hr>
+<h3>هشدارهای قانون‌گذاران ایالات متحده</h3>
+
+<p>گروهی از سناتورهای دوحزبی، از جمله <a href="https://www.reuters.com/world/china/us-senators-warn-nvidia-ceo-about-upcoming-china-trip-2025-07-11/?utm_source=chatgpt.com" target="_blank"><strong>جیم بنکس</strong> و </a><strong><a href="_wp_link_placeholder">الیزابت وارن</a>، </strong>هوانگ را پیش از سفر به چین به‌طور رسمی هشدار داده‌اند تا از دیدار با شرکت‌هایی اجتناب کند که ممکن است در فهرست محدودیت صادرات یا مرتبط با بخش امنیت چین باشند .</p>
+<hr>
+<h3>استراتژی فناوری برای بازار چین</h3>
+
+<h4>چیپ ویژه چین</h4>
+
+<ul>
+<li>Nvidia در حال توسعه یک تراشه AI مختص بازار چین است که نسخه تغییر یافته‌ای از Blackwell RTX Pro 6000 محسوب می‌شود و برای تطابق با مقررات صادراتی آمریکا، ویژگی‌هایی مانند <strong>حافظه بالا و NVLink</strong> محدود شده‌اند.</li>
+
+<li>باوجود ویژگی‌های کمتر نسبت به H20، این چیپ جدید همچنان توسط شرکت‌های چینی مورد توجه قرار گرفته است، عمدتاً به دلیل وابستگی به <strong>پلتفرم CUDA</strong>.</li>
+</ul>
+
+<h4>تاریخ رونمایی</h4>
+
+<p>انتظار می‌رود این تراشه‌ی جدید در <strong>سپتامبر ۲۰۲۵</strong> عرضه شود تا نیاز چین به پردازش AI را با رعایت چارچوب‌های قانونی آمریکا استمرار بخشد .</p>
+<hr>
+<h3>پیامدهای مالی و عملکردی</h3>
+
+<ul>
+<li>Nvidia برای جبران ممنوعیت فروش H20، با گرفتن <strong>۵.۵ میلیارد دلار هزینه</strong> مرتبط با انبارداری و فروش معوق مواجه شده است. همچنین انتظار می‌رود زیان فروش H20 برابر حدود <strong>۸ میلیارد دلار</strong> باشد .</li>
+
+<li>بازار چین چیزی حدود <strong>۱۳٪ از فروش نهایی Nvidia</strong> را تشکیل می‌دهد؛ سهمی که هوانگ آن را <strong>کلیدی برای رشد جهانی شرکت</strong> می‌داند.</li>
+</ul>
+<hr>
+<h3>تحلیل خارجی و داخلی</h3>
+
+<h4>بازار چین همچنان مهم</h4>
+
+<p>با وجود محدودیت‌ها، شرکت‌های چینی هنوز برای استفاده از اکوسیستم NVIDIA و CUDA وابسته هستند. حتی رقبا داخلی مانند <strong>Huawei</strong> نیز نتوانسته‌اند به‌سرعت جایگزین شوند .</p>
+
+<h4>تنش‌های تجاری</h4>
+
+<p>ابراز نگرانی از سوی قانون‌گذاران آمریکا و دیدار برنامه‌ریزی‌شده با رئیس‌جمهور پیشین، نشانه جدیت نگرانی‌ها درباره انتقال فناوری فوق‌پیشرفته به چین است.<br>از سوی دیگر، Nvidia شعار داده: اگر زیرساخت‌های جهانی AI مبتنی بر فناوری آمریکا باشد، «آمریکا موفق خواهد بود» .</p>
+
+<h4>ضعف در سازگاری با ممنوعیت‌ها</h4>
+
+<p>علیرغم تلاش برای تولید چیپ جدید، برخی تحلیلگران می‌گویند محدودیت‌های حافظه و پهنای باند در ورژن چین، ممکن است کافی نباشد. مصرف‌کنندگان چینی ممکن است در طبیعت تراشه‌ی جدید ارزش کمتری نسبت به نسخه‌های پیشین ببینند .</p>
+<hr>
+<h3>جمع‌بندی تحلیلی</h3>
+
+<ul>
+<li>سفر هوانگ به پکن در روزهای پیش‌رو تحت نظارت بالا قرار دارد و هدفش حفظ جایگاه Nvidia در بازار حیاتی چین است.</li>
+
+<li>محدودیت صادرات H20 تحت فشار سیاسی و امنیتی اتفاق افتاده و اکنون جایگزینی طراحی‌شده توسط Nvidia در حال آماده‌سازی است.</li>
+
+<li>Nvidia با وجود ضرر مالی سنگین، همچنان بر اهمیت چین تأکید دارد چراکه وابستگی به اکوسیستم CUDA آن را در وضعیت ویژه‌ای قرار داده است.</li>
+
+<li>سؤال اصلی برای آینده این است: آیا چیپ اصلاح‌شده می‌تواند سهم بازار Nvidia را حفظ کند یا رقابت با رقبای داخلی چین گسترش بیشتری خواهد یافت؟</li>
+</ul>
+
+<h3><strong>آیا چیپ اصلاح‌شده Nvidia می‌تواند سهم بازارش در چین را حفظ کند یا خیر</strong>؟</h3>
+<h4>۱. وضعیت فعلی بازار چین</h4>
+
+<h5>برتری فنی تاریخی Nvidia:</h5>
+
+<ul>
+<li>Nvidia با <strong>معماری CUDA</strong> و <strong>نرم‌افزارهای توسعه AI</strong> مانند TensorRT و cuDNN به‌عنوان ستون‌فقرات آموزش مدل‌های بزرگ زبان (LLM) شناخته می‌شود.</li>
+
+<li>اکثر شرکت‌های چینی در سال‌های اخیر زیرساخت خود را روی پلتفرم Nvidia بنا کرده‌اند و <strong>تغییر آن بسیار پرهزینه و زمان‌بر است</strong>.</li>
+</ul>
+
+<h5>وابستگی اقتصادی:</h5>
+
+<ul>
+<li>چین حدود <strong>۱۳٪ از درآمد Nvidia</strong> را تأمین می‌کند و این سهم حتی پس از تحریم‌ها هم کاهش چشمگیری نداشته است.</li>
+
+<li>بسیاری از مشتریان چینی ترجیح می‌دهند نسخه ضعیف‌شده‌ی تراشه‌های Nvidia (مانند H20 یا نسخه Blackwell اصلاح‌شده) را بخرند تا از پایداری و سازگاری بهره‌مند شوند.</li>
+</ul>
+<hr>
+<h4>۲. محدودیت‌های چیپ اصلاح‌شده</h4>
+
+<h5>چیپ محدودشده چه چیزی از دست داده؟</h5>
+
+<ul>
+<li>محدودیت در <strong>توان محاسباتی FP16/INT8</strong></li>
+
+<li>کاهش <strong>پهنای باند NVLink و حافظه HBM3</strong></li>
+
+<li>فاقد برخی امکانات ارتباطی پیشرفته میان GPUها در کلسترهای عظیم (مهم برای آموزش LLM)</li>
+</ul>
+
+<h4>نتیجه فنی:</h4>
+
+<p>اما برای inference، یا مدل‌های سبک‌تر (زیر ۲۰B)، همچنان <strong>رقابتی و کارا</strong> است.</p>
+
+<p>برای شرکت‌های بزرگ چینی مثل <strong>Alibaba یا Baidu</strong> که به آموزش مدل‌های ۷B تا 70B نیاز دارند، این چیپ <strong>گزینه بهینه نیست</strong>.</p>
+
+<h4>3. رشد رقبای داخلی چین</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>برند</th>
+<th>محصول</th>
+<th>مزیت رقابتی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Huawei</td>
+<td>Ascend 910B</td>
+<td>طراحی داخلی، عدم وابستگی به امریکا</td>
+</tr>
+<tr>
+<td>Biren</td>
+<td>BR100</td>
+<td>تمرکز روی AI، معماری متفاوت و بومی</td>
+</tr>
+<tr>
+<td>Cambricon</td>
+<td>MLU Series</td>
+<td>همکاری نزدیک با Alibaba و دولت چین</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h4>پیشرفت معماری:</h4>
+
+<ul>
+<li>Huawei با Ascend 910B توانسته در بسیاری از شاخص‌های محاسباتی با A100 رقابت کند، و نسخه‌های جدیدتری در راه است.</li>
+
+<li>با فشار دولت چین برای خودکفایی، این شرکت‌ها بودجه‌های کلان و حمایت دولتی دریافت کرده‌اند.</li>
+</ul>
+
+<h4>۴. تحلیل رقابتی ترکیبی</h4>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>معیار</th>
+<th>Nvidia (چیپ اصلاح‌شده)</th>
+<th>رقبای چینی</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>عملکرد محض</td>
+<td>متوسط تا خوب (وابسته به کاربرد)</td>
+<td>در حال پیشرفت اما هنوز عقب‌تر</td>
+</tr>
+<tr>
+<td>اکوسیستم نرم‌افزاری</td>
+<td>بسیار قوی و پایدار</td>
+<td>هنوز در حال توسعه</td>
+</tr>
+<tr>
+<td>مقیاس تولید و پشتیبانی</td>
+<td>جهانی و با تجربه بالا</td>
+<td>محدودتر ولی در حال رشد</td>
+</tr>
+<tr>
+<td>قیمت نهایی</td>
+<td>بالاتر به دلیل تحریم و هزینه تراشه</td>
+<td>ارزان‌تر و بومی‌تر</td>
+</tr>
+<tr>
+<td>پایداری و سازگاری</td>
+<td>اثبات‌شده در دیتاسنترهای فعلی</td>
+<td>نیازمند تست و سازگاری بیشتر</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h3>نتیجه نهایی</h3>
+
+<p><strong>در کوتاه‌مدت (تا پایان ۲۰۲۵):</strong><br>Nvidia با چیپ اصلاح‌شده می‌تواند بخش قابل توجهی از بازار inference و آموزش مدل‌های سبک را حفظ کند. پایداری و اکوسیستم CUDA همچنان مزیت اصلی‌اش باقی خواهد ماند.</p>
+
+<p><strong>در میان‌مدت (۲۰۲۶ تا ۲۰۲۸):</strong><br>اگر چین در توسعه تراشه‌های داخلی پیشرفت مداوم داشته باشد، سهم Nvidia در بازار تراشه‌های پیشرفته کاهش خواهد یافت، به‌خصوص اگر آمریکا محدودیت‌ها را بیشتر کند.</p>
+
+<p><strong>در بلندمدت:</strong><br>تنها راه حفظ جایگاه Nvidia در بازار چین، یا <strong>توسعه تراشه‌های سفارشی‌تر با هماهنگی سیاسی</strong> است، یا <strong>سرمایه‌گذاری غیرمستقیم در داخل چین</strong> (که فعلاً تحت فشار دولت آمریکا دشوار است).</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"فناوری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-07-13T17:30:58.000Z","children":"۲۲ تیر ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۵"," ","دقیقه مطالعه"]}],[["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"سفر رئیس Nvidia به چین؛ تمرکز بر فروش H20 AI و محدودیت صادرات"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"جنسن هوانگ، مدیرعامل Nvidia، قرار است در تاریخ ۱۶ ژوئیه در پکن نشست خبری برگزار کند. این دیدار در حالی صورت می‌گیرد که صادرات تراشه‌های قدرتمندی مانند H20 AI به چین محدود شده است ولی هنوز تقاضای قابل‌توجهی در چین وجود دارد."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2c:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2d:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","alibaba",{"children":["$","bdi",null,{"children":["#","Alibaba"]}]}],["$","span","baidu",{"children":["$","bdi",null,{"children":["#","Baidu"]}]}],["$","span","huawei",{"children":["$","bdi",null,{"children":["#","Huawei"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-8474",{"href":"/fa/news/nvidia-با-alibaba-در-حوزه-هوش-مصنوعی-قرارداد-امضا-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-26T18:27:51.000Z","children":"۴ مهر ۱۴۰۴"}],["$","h3",null,{"children":"NVIDIA با Alibaba در حوزه هوش مصنوعی قرارداد امضا کرد"}],["$","p",null,{"children":"اعلام کرده است که ابزارهای توسعه فیزیکی AI شرکت Nvidia را در پلتفرم ابری خود (Cloud/AI Platform) ادغام می‌کند."}]]}],["$","$L3","legacy-6824",{"href":"/fa/news/alibaba-چیپ-ai-بومی-برای-جایگزینی-nvidia-میسازد","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-08-29T15:51:31.000Z","children":"۷ شهریور ۱۴۰۴"}],["$","h3",null,{"children":"Alibaba چیپ AI بومی برای جایگزینی Nvidia می‌سازد"}],["$","p",null,{"children":"Alibaba دست به توسعه چیپ AI جدیدی زده که داخل کشور تولید شده و قابلیت‌های inference متنوعی دارد. این حرکت پاسخی به محدودیت‌های تکنولوژیک و قوانین صادراتی علیه Nvidia است."}]]}],["$","$L3","legacy-2862",{"href":"/fa/news/دیدگاه-مدیرعامل-nvidia-درباره-کیفیت-مدلها","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-07-16T18:39:04.000Z","children":"۲۵ تیر ۱۴۰۴"}],["$","h3",null,{"children":"دیدگاه مدیرعامل Nvidia درباره کیفیت مدل‌های چینی: تحسین یا رقابت پنهان؟"}],["$","p",null,{"children":"در نمایشگاه زنجیره تأمین در پکن، جنسن هوانگ (مدیرعامل Nvidia) از عملکرد مدل‌های AI چینی توسعه یافته توسط شرکت‌هایی مانند Alibaba، Tencent و Deepseek تمجید کرد و آن‌ها را “رده جهانی” خواند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/ابزارهای-هوش-مصنوعی-پوشیدنی-تجربه-فضا","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"ابزارهای هوش مصنوعی پوشیدنی تجربه فضاهای عمومی را تغییر می‌دهند"}]]}],["$","$L3",null,{"href":"/fa/news/سرمایهگذاری-2-میلیارد-دلاری-spacex-در-xai","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"سرمایه‌گذاری 2 میلیارد دلاری SpaceX در xAI"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"سفر رئیس Nvidia به چین؛ تمرکز بر فروش H20 AI و محدودیت صادرات | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"جنسن هوانگ، مدیرعامل Nvidia، قرار است در تاریخ ۱۶ ژوئیه در پکن نشست خبری برگزار کند. این دیدار در حالی صورت می‌گیرد که صادرات تراشه‌های قدرتمندی مانند H20 AI به چین محدود شده است ولی هنوز تقاضای قابل‌توجهی در چین وجود دارد."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/%D8%B3%D9%81%D8%B1-%D8%B1%D8%A6%DB%8C%D8%B3-nvidia-%D8%A8%D9%87-%DA%86%DB%8C%D9%86%D8%9B-%D8%AA%D9%85%D8%B1%DA%A9%D8%B2-%D8%A8%D8%B1-%D9%81%D8%B1%D9%88%D8%B4-h20-ai-%D9%88-%D9%85%D8%AD%D8%AF%D9%88/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/%D8%B3%D9%81%D8%B1-%D8%B1%D8%A6%DB%8C%D8%B3-nvidia-%D8%A8%D9%87-%DA%86%DB%8C%D9%86%D8%9B-%D8%AA%D9%85%D8%B1%DA%A9%D8%B2-%D8%A8%D8%B1-%D9%81%D8%B1%D9%88%D8%B4-h20-ai-%D9%88-%D9%85%D8%AD%D8%AF%D9%88/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/%D8%B3%D9%81%D8%B1-%D8%B1%D8%A6%DB%8C%D8%B3-nvidia-%D8%A8%D9%87-%DA%86%DB%8C%D9%86%D8%9B-%D8%AA%D9%85%D8%B1%DA%A9%D8%B2-%D8%A8%D8%B1-%D9%81%D8%B1%D9%88%D8%B4-h20-ai-%D9%88-%D9%85%D8%AD%D8%AF%D9%88/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/%D8%B3%D9%81%D8%B1-%D8%B1%D8%A6%DB%8C%D8%B3-nvidia-%D8%A8%D9%87-%DA%86%DB%8C%D9%86%D8%9B-%D8%AA%D9%85%D8%B1%DA%A9%D8%B2-%D8%A8%D8%B1-%D9%81%D8%B1%D9%88%D8%B4-h20-ai-%D9%88-%D9%85%D8%AD%D8%AF%D9%88/"}],["$","meta","16",{"property":"og:title","content":"سفر رئیس Nvidia به چین؛ تمرکز بر فروش H20 AI و محدودیت صادرات"}],["$","meta","17",{"property":"og:description","content":"جنسن هوانگ، مدیرعامل Nvidia، قرار است در تاریخ ۱۶ ژوئیه در پکن نشست خبری برگزار کند. این دیدار در حالی صورت می‌گیرد که صادرات تراشه‌های قدرتمندی مانند H20 AI به چین محدود شده است ولی هنوز تقاضای قابل‌توجهی در چین وجود دارد."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/%D8%B3%D9%81%D8%B1-%D8%B1%D8%A6%DB%8C%D8%B3-nvidia-%D8%A8%D9%87-%DA%86%DB%8C%D9%86%D8%9B-%D8%AA%D9%85%D8%B1%DA%A9%D8%B2-%D8%A8%D8%B1-%D9%81%D8%B1%D9%88%D8%B4-h20-ai-%D9%88-%D9%85%D8%AD%D8%AF%D9%88/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}]}],"$L2b"]}]
+f:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+15:true
+2e:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1c:["$","meta","24",{"property":"og:image:alt","content":"سفر رئیس Nvidia به چین؛ تمرکز بر فروش H20 AI و محدودیت صادرات"}]
+1d:["$","meta","25",{"property":"og:type","content":"article"}]
+1e:["$","meta","26",{"property":"article:published_time","content":"2025-07-13T17:30:58.000Z"}]
+1f:["$","meta","27",{"property":"article:modified_time","content":"2025-07-13T17:41:17.000Z"}]
+20:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+21:["$","meta","29",{"name":"twitter:title","content":"سفر رئیس Nvidia به چین؛ تمرکز بر فروش H20 AI و محدودیت صادرات"}]
+22:["$","meta","30",{"name":"twitter:description","content":"جنسن هوانگ، مدیرعامل Nvidia، قرار است در تاریخ ۱۶ ژوئیه در پکن نشست خبری برگزار کند. این دیدار در حالی صورت می‌گیرد که صادرات تراشه‌های قدرتمندی مانند H20 AI به چین محدود شده است ولی هنوز تقاضای قابل‌توجهی در چین وجود دارد."}]
+23:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+24:["$","meta","32",{"name":"twitter:image:alt","content":"سفر رئیس Nvidia به چین؛ تمرکز بر فروش H20 AI و محدودیت صادرات"}]
+25:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+26:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+27:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+28:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+29:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2a:["$","$L2e","38",{}]
+2b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

@@ -1,0 +1,145 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T7e1,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/fa/news/jeff-dean-از-گفتوگو-درباره-agi-هوش-مصنوعی-عمومی#article","headline":"Jeff Dean: از گفت‌وگو درباره AGI (هوش مصنوعی عمومی) ترجیحاً اجتناب می‌کنم","description":"جف دین، دانشمند ارشد گوگل، اذعان کرده که از بحث درباره AGI اجتناب می‌کند زیرا دیدگاه‌ها بسیار متفاوت و متضادند. این ابراز احتیاط نشان می‌دهد حتی در درون دره سیلیکون نیز، برنامه‌ریزی و تعریف AGI به‌شدت مبهم و پرچالش است.","inLanguage":"fa-IR","datePublished":"2025-09-01T11:57:25.000Z","dateModified":"2025-09-01T11:58:48.000Z","articleSection":"هوش مصنوعی","keywords":"AGI, AI, AI Act, Artificial General Intelligence, DeepMind, Gemini, Google, Jeff Dean, Narrow AI, OpenAI, TensorFlow, هوش مصنوعی","wordCount":1400,"timeRequired":"PT7M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/fa/news/jeff-dean-از-گفتوگو-درباره-agi-هوش-مصنوعی-عمومی"},"author":{"@id":"https://amirmotefaker.ir/fa#person"},"publisher":{"@id":"https://amirmotefaker.ir/fa#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/fa/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/fa/news/jeff-dean-از-گفتوگو-درباره-agi-هوش-مصنوعی-عمومی#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://amirmotefaker.ir/fa"},{"@type":"ListItem","position":2,"name":"اخبار فناوری","item":"https://amirmotefaker.ir/fa/news"},{"@type":"ListItem","position":3,"name":"هوش مصنوعی","item":"https://amirmotefaker.ir/fa/news/jeff-dean-از-گفتوگو-درباره-agi-هوش-مصنوعی-عمومی"}]}]}4:T392f,<p>جف دین، دانشمند ارشد گوگل و یکی از تأثیرگذارترین چهره‌های حوزه هوش مصنوعی (AI)، در مصاحبه‌ای در پادکست &#8220;The Moonshot Podcast&#8221; در تاریخ ۳۱ آگوست ۲۰۲۵، اعلام کرد که ترجیح می‌دهد از بحث درباره <a href="https://timesofindia.indiatimes.com/technology/tech-news/google-chief-scientist-jeff-dean-says-that-there-are-certain-things-in-ai-he-always-avoids-talking-about-as-lots-of-people-have-very-different-/articleshow/123615153.cms" target="_blank"><strong>هوش مصنوعی عمومی (Artificial General Intelligence یا AGI)</strong></a> اجتناب کند. دلیل اصلی او، وجود تعاریف متعدد و متضاد برای AGI است که باعث ابهام و اختلاف‌نظر در جامعه علمی و عمومی می‌شود. این اظهارات در حالی مطرح شده که AGI به عنوان یکی از موضوعات داغ و جنجالی در حوزه هوش مصنوعی، توجه زیادی را به خود جلب کرده است.</p>
+
+<p>AGI به هوش مصنوعی‌ای اشاره دارد که قادر است همانند انسان، در طیف گسترده‌ای از وظایف شناختی و غیرفیزیکی عملکردی مشابه یا بهتر از انسان داشته باشد. برخلاف هوش مصنوعی محدود (Narrow AI) که برای وظایف خاص مانند تشخیص تصویر یا پردازش زبان طراحی شده، AGI توانایی یادگیری، استدلال و حل مسائل در حوزه‌های مختلف را دارد. با این حال، فقدان تعریف واحد برای AGI و پیش‌بینی‌های بسیار متفاوت درباره زمان دستیابی به آن (از چند سال تا چند دهه)، بحث در این زمینه را پیچیده کرده است.</p>
+
+<p>از دیدگاه تحلیلی، اظهارات دین نشان‌دهنده رویکرد محتاطانه‌ای است که نه تنها به پیچیدگی‌های فنی AGI، بلکه به تأثیرات اجتماعی، اخلاقی و انتظارات عمومی از این فناوری توجه دارد. این موضع‌گیری همچنین بازتاب‌دهنده استراتژی گوگل برای تمرکز بر پیشرفت‌های ملموس در هوش مصنوعی محدود، به جای گمانه‌زنی درباره مفهومی مبهم و آینده‌نگرانه است.</p>
+
+<h3>جزئیات اظهارات جف دین</h3>
+
+<p>جف دین در این مصاحبه نکات کلیدی زیر را مطرح کرد:</p>
+
+<ul>
+<li><strong>ابهام در تعریف AGI</strong>: دین تأکید کرد که AGI تعاریف متعددی دارد. برخی آن را به عنوان سیستمی با هوش مشابه انسان در نظر می‌گیرند، در حالی که دیگران آن را سیستمی می‌دانند که در تمام وظایف ارزشمند اقتصادی از انسان پیشی می‌گیرد. این اختلاف‌نظر باعث می‌شود تخمین دشواری و زمان دستیابی به AGI بسیار متغیر باشد، گاهی تا یک تریلیون برابر تفاوت در برآوردها.</li>
+
+<li><strong>قابلیت‌های فعلی AI</strong>: او معتقد است که مدل‌های کنونی هوش مصنوعی در بسیاری از وظایف غیرفیزیکی (مانند پردازش زبان، تحلیل داده‌ها یا حل مسائل خاص) از انسان متوسط عملکرد بهتری دارند، هرچند هنوز به سطح متخصصان انسانی نرسیده‌اند. این مدل‌ها در حوزه‌هایی مانند جست‌وجوی خودکار و محاسبات، توانایی‌های قابل‌توجهی دارند و می‌توانند به عنوان ابزارهایی &#8220;تقریباً معقول&#8221; عمل کنند.</li>
+
+<li><strong>تأثیر آینده AI</strong>: دین پیش‌بینی کرد که در پنج تا بیست سال آینده، هوش مصنوعی به ویژه از طریق جست‌وجوی خودکار و محاسبات، پیشرفت‌های علمی و مهندسی را تسریع خواهد کرد. این امر توانایی‌های انسانی را تقویت کرده و به حل مسائل پیچیده در حوزه‌هایی مانند پزشکی، انرژی و فناوری کمک خواهد کرد.</li>
+
+<li><strong>اجتناب از گمانه‌زنی</strong>: دین به جای تمرکز بر AGI، ترجیح می‌دهد بر کاربردهای عملی و قابل‌دسترس هوش مصنوعی کنونی تمرکز کند. او معتقد است که گمانه‌زنی درباره AGI به دلیل ابهامات و انتظارات غیرواقعی، ممکن است به سردرگمی یا ایجاد ترس در جامعه منجر شود.</li>
+</ul>
+
+<h3>تحلیل مزایا و اهمیت</h3>
+
+<h3>برای جامعه علمی</h3>
+
+<ul>
+<li><strong>تمرکز بر واقعیت‌های کنونی</strong>: اجتناب دین از بحث درباره AGI، جامعه علمی را تشویق می‌کند تا بر بهبود فناوری‌های موجود مانند مدل‌های زبانی بزرگ (مانند Gemini گوگل) و کاربردهای عملی آن‌ها تمرکز کنند. این رویکرد از پراکندگی منابع در گمانه‌زنی‌های غیرقابل اثبات جلوگیری می‌کند.</li>
+
+<li><strong>تسریع پیشرفت‌های علمی</strong>: تأکید دین بر نقش جست‌وجوی خودکار و محاسبات در تسریع اکتشافات علمی، پتانسیل هوش مصنوعی برای حل مشکلات جهانی مانند تغییرات اقلیمی، بیماری‌ها و فقر را برجسته می‌کند.</li>
+
+<li><strong>مدیریت انتظارات</strong>: با پرهیز از بحث‌های جنجالی درباره AGI، دین به کاهش هیجانات غیرواقعی و ترس‌های عمومی (مانند سناریوهای آخرالزمانی) کمک می‌کند و بر نوآوری مسئولانه تمرکز دارد.</li>
+</ul>
+
+<h3>برای صنعت فناوری</h3>
+
+<ul>
+<li><strong>تقویت جایگاه گوگل</strong>: این موضع‌گیری نشان‌دهنده استراتژی گوگل برای حفظ رهبری در هوش مصنوعی محدود است، جایی که این شرکت در حوزه‌هایی مانند جست‌وجو، تبلیغات و سیستم‌های یادگیری ماشین (مانند TensorFlow) پیشرو است.</li>
+
+<li><strong>رقابت با سایر شرکت‌ها</strong>: در حالی که شرکت‌هایی مانند OpenAI (با GPT-5) و مایکروسافت بر AGI تمرکز دارند، رویکرد محتاطانه گوگل می‌تواند اعتماد عمومی و سرمایه‌گذاران را به دلیل تمرکز بر نتایج ملموس تقویت کند.</li>
+</ul>
+
+<h3>برای جامعه عمومی</h3>
+
+<ul>
+<li><strong>کاهش ترس از AI</strong>: اجتناب از بحث درباره AGI می‌تواند نگرانی‌های عمومی درباره جایگزینی مشاغل یا سناریوهای خطرناک (مانند هوش مصنوعی خارج از کنترل) را کاهش دهد.</li>
+
+<li><strong>تمرکز بر فواید ملموس</strong>: اظهارات دین بر کاربردهای عملی هوش مصنوعی، مانند بهبود مراقبت‌های بهداشتی یا تسریع اکتشافات علمی، تأکید دارد که می‌تواند اعتماد عمومی را به این فناوری افزایش دهد.</li>
+</ul>
+
+<h3>چالش‌ها و ریسک‌ها</h3>
+
+<h3>چالش‌های فنی</h3>
+
+<ul>
+<li><strong>عدم اجماع در تعریف AGI</strong>: فقدان تعریف واحد برای AGI، پیش‌بینی پیشرفت‌ها و تخصیص منابع را دشوار می‌کند. این موضوع می‌تواند هماهنگی بین محققان و شرکت‌ها را مختل کند.</li>
+
+<li><strong>محدودیت‌های مدل‌های کنونی</strong>: اگرچه دین معتقد است که مدل‌های کنونی از انسان متوسط در برخی وظایف بهتر عمل می‌کنند، اما همچنان در برابر متخصصان انسانی کمبودهایی دارند. برای مثال، مدل‌ها ممکن است در استدلال پیچیده یا درک زمینه‌ای ضعف نشان دهند.</li>
+
+<li><strong>توهمات AI</strong>: همان‌طور که در منابع دیگر ذکر شده، مدل‌های هوش مصنوعی گاهی اطلاعات نادرست تولید می‌کنند (توهمات)، که می‌تواند اعتماد به کاربردهای عملی آن‌ها را کاهش دهد.</li>
+</ul>
+
+<h3>ریسک‌های اخلاقی و اجتماعی</h3>
+
+<ul>
+<li><strong>انتظارات غیرواقعی</strong>: اجتناب از بحث درباره AGI ممکن است به کاهش شفافیت در مورد اهداف بلندمدت گوگل منجر شود، که می‌تواند اعتماد عمومی را تضعیف کند.</li>
+
+<li><strong>تأثیر بر نیروی کار</strong>: اظهارات دین درباره برتری هوش مصنوعی در وظایف غیرفیزیکی، نگرانی‌هایی درباره جایگزینی مشاغل انسانی ایجاد می‌کند. برای مثال، پست‌های X نشان‌دهنده نگرانی‌هایی درباره کاهش مشاغل در حوزه‌های مهندسی نرم‌افزار است.</li>
+
+<li><strong>دوگانگی در نوآوری مسئولانه</strong>: در حالی که گوگل بر اصول هوش مصنوعی مسئولانه تأکید دارد (مانند اصول منتشرشده در سال ۲۰۱۸)، اجتناب از بحث درباره AGI ممکن است به عنوان تلاشی برای دوری از مسئولیت‌پذیری در قبال پیامدهای احتمالی این فناوری تفسیر شود.</li>
+</ul>
+
+<h3>تأثیرات اقتصادی و اجتماعی</h3>
+
+<h3>اقتصادی</h3>
+
+<p>اظهارات دین نشان‌دهنده تمرکز گوگل بر کاربردهای عملی هوش مصنوعی است که بازار آن تا سال ۲۰۳۰ به صدها میلیارد دلار خواهد رسید. این رویکرد می‌تواند سرمایه‌گذاری در پروژه‌های ملموس مانند Google DeepMind و TensorFlow را تقویت کند. با این حال، اجتناب از بحث درباره AGI ممکن است گوگل را در رقابت با شرکت‌هایی مانند OpenAI که بر AGI متمرکزند، عقب نگه دارد.</p>
+
+<h3>اجتماعی</h3>
+
+<p>این موضع‌گیری می‌تواند بحث‌های عمومی درباره آینده هوش مصنوعی را تحت تأثیر قرار دهد. پست‌های X نشان‌دهنده دوگانگی در افکار عمومی است: برخی از نوآوری‌های هوش مصنوعی استقبال می‌کنند، اما دیگران نگران تأثیرات آن بر مشاغل و حریم خصوصی هستند. اجتناب دین از بحث درباره AGI می‌تواند به کاهش ترس‌های عمومی کمک کند، اما ممکن است گفت‌وگوهای لازم درباره پیامدهای بلندمدت این فناوری را به تأخیر بیندازد.</p>
+
+<h3>چشم‌انداز آینده و پیشنهادها</h3>
+
+<p>با توجه به اظهارات دین، انتظار می‌رود گوگل در سال‌های آینده بر بهبود مدل‌های هوش مصنوعی محدود و کاربردهای آن‌ها در حوزه‌هایی مانند مراقبت‌های بهداشتی، آموزش و مهندسی تمرکز کند. تا سال ۲۰۲۶، پیشرفت‌های بیشتری در جست‌وجوی خودکار و محاسبات انتظار می‌رود که می‌تواند اکتشافات علمی را تسریع کند. با این حال، برای مدیریت چالش‌های AGI، پیشنهادهای زیر ارائه می‌شود:</p>
+
+<ul>
+<li><strong>برای گوگل</strong>: ایجاد چارچوبی شفاف برای تعریف و بحث درباره AGI، که ضمن حفظ نوآوری مسئولانه، اعتماد عمومی را تقویت کند. همکاری با نهادهای دانشگاهی برای استانداردسازی تعاریف AGI ضروری است.</li>
+
+<li><strong>برای محققان</strong>: تمرکز بر بهبود دقت و قابلیت اطمینان مدل‌های کنونی، به ویژه در کاهش توهمات و افزایش توانایی استدلال پیچیده.</li>
+
+<li><strong>برای سیاست‌گذاران</strong>: وضع مقرراتی مشابه EU AI Act برای مدیریت ریسک‌های AGI، با تأکید بر شفافیت و ایمنی.</li>
+
+<li><strong>برای جامعه عمومی</strong>: افزایش آگاهی درباره قابلیت‌ها و محدودیت‌های هوش مصنوعی از طریق آموزش عمومی برای کاهش ترس و انتظارات غیرواقعی.</li>
+</ul>
+
+<h3>نتیجه‌گیری</h3>
+
+<p>اظهارات جف دین درباره اجتناب از بحث در مورد AGI نشان‌دهنده رویکردی محتاطانه و عمل‌گرایانه است که بر پیشرفت‌های ملموس هوش مصنوعی کنونی تمرکز دارد. این موضع‌گیری ضمن تقویت جایگاه گوگل در حوزه هوش مصنوعی محدود، از جنجال‌های غیرضروری درباره AGI دوری می‌کند. با این حال، مدیریت ریسک‌های اجتماعی و اخلاقی، مانند تأثیر بر نیروی کار و اعتماد عمومی، نیازمند شفافیت بیشتر و گفت‌وگوی باز است. با ادامه این مسیر، گوگل می‌تواند رهبری خود را در هوش مصنوعی حفظ کند، به شرطی که تعادل بین نوآوری و مسئولیت‌پذیری را رعایت کند.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/fa","children":"خانه"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/fa/news","children":"اخبار فناوری"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"هوش مصنوعی"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-09-01T11:57:25.000Z","children":"۱۰ شهریور ۱۴۰۴"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["۷"," ","دقیقه مطالعه"]}],[["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Jeff Dean: از گفت‌وگو درباره AGI (هوش مصنوعی عمومی) ترجیحاً اجتناب می‌کنم"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"جف دین، دانشمند ارشد گوگل، اذعان کرده که از بحث درباره AGI اجتناب می‌کند زیرا دیدگاه‌ها بسیار متفاوت و متضادند. این ابراز احتیاط نشان می‌دهد حتی در درون دره سیلیکون نیز، برنامه‌ریزی و تعریف AGI به‌شدت مبهم و پرچالش است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"fa","dir":"rtl","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+2c:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2d:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","agi",{"children":["$","bdi",null,{"children":["#","AGI"]}]}],["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","ai-act",{"children":["$","bdi",null,{"children":["#","AI Act"]}]}],["$","span","artificial-general-intelligence",{"children":["$","bdi",null,{"children":["#","Artificial General Intelligence"]}]}],["$","span","deepmind",{"children":["$","bdi",null,{"children":["#","DeepMind"]}]}],["$","span","gemini",{"children":["$","bdi",null,{"children":["#","Gemini"]}]}],["$","span","google",{"children":["$","bdi",null,{"children":["#","Google"]}]}],["$","span","jeff-dean",{"children":["$","bdi",null,{"children":["#","Jeff Dean"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"مطالب مرتبط"}],["$","div",null,{"children":[["$","$L3","legacy-3671",{"href":"/fa/news/نسخه-پیشرفته-gemini-با-deep-think-رسماً-مدال-طلای-الم","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-07-23T11:55:26.000Z","children":"۱ مرداد ۱۴۰۴"}],["$","h3",null,{"children":"نسخه پیشرفته Gemini با Deep Think رسماً مدال طلای المپیاد بین‌المللی ریاضی را کسب کرد"}],["$","p",null,{"children":"گوگل در مسابقات جهانی ریاضی به مدال طلا دست یافت، در حالی که OpenAI نیز مدعی پیروزی است."}]]}],["$","$L3","legacy-1146",{"href":"/fa/news/هوش-مصنوعی-مولدgenerative-ai-چیست-و-چگونه-به-ما-کم","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-07-06T11:22:13.000Z","children":"۱۵ تیر ۱۴۰۴"}],["$","h3",null,{"children":"هوش مصنوعی مولد (Generative AI) چیست و چگونه به ما کمک میکند؟"}],["$","p",null,{"children":"هوش مصنوعی مولد (Generative AI) نوعی از هوش مصنوعی است که قادر به تولید محتوای جدید مانند متن، تصویر، صدا، ویدئو یا حتی داده‌های مصنوعی است."}]]}],["$","$L3","legacy-10980",{"href":"/fa/news/سرمایهگذاری-معنوی-و-چشمانداز-عمیق","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-11-22T10:16:42.000Z","children":"۱ آذر ۱۴۰۴"}],["$","h3",null,{"children":"سرمایه‌گذاری معنوی و چشم‌انداز عمیق‌تر گوگل: اشاره Hassabis به “بزرگ‌ترین عرضه AI در ۲۰۲۵”"}],["$","p",null,{"children":"این حرکت می‌تواند نشانه‌ی آن باشد که گوگل، نه فقط مدل‌های LLM سطح بالا را توسعه می‌دهد، بلکه در حال آماده‌سازی یک پلن گسترده برای سیستم‌های هوش مصنوعی پیشرفته‌تر در آینده است، احتمالا با هدف AGI ساده‌تر یا هوش تعاملی‌تر."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/fa/news/سقوط-سهام-nvidia-در-حالی-که-alibaba-بر-بازار-ai-در-چین","children":[["$","small",null,{"children":"مطلب تازه‌تر"}],["$","span",null,{"children":"سقوط سهام Nvidia در حالی که Alibaba بر بازار AI در چین تسلط می‌یابد"}]]}],["$","$L3",null,{"href":"/fa/news/والمارت-از-عاملهای-هوشمند-ai-برای-به","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"مطلب پیشین"}],["$","span",null,{"children":"والمارت از «عامل‌های هوشمند AI» برای بهینه‌سازی تجربه مشتری استفاده می‌کند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/fa/news","children":["بازگشت به آرشیو"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Jeff Dean: از گفت‌وگو درباره AGI (هوش مصنوعی عمومی) ترجیحاً اجتناب می‌کنم | اخبار فناوری امیر متفکر"}],["$","meta","1",{"name":"description","content":"جف دین، دانشمند ارشد گوگل، اذعان کرده که از بحث درباره AGI اجتناب می‌کند زیرا دیدگاه‌ها بسیار متفاوت و متضادند. این ابراز احتیاط نشان می‌دهد حتی در درون دره سیلیکون نیز، برنامه‌ریزی و تعریف AGI به‌شدت مبهم و پرچالش است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/fa/about"}],["$","meta","3",{"name":"author","content":"امیر متفکر"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"امیر متفکر,امیرمتفکر,amirmotefaker,کارآفرین فناوری,کارآفرینی,کارآفرینی فناوری,کسب و کار,کسب‌وکار دیجیتال,استارتاپ ایرانی,محصولات فناوری,هوش مصنوعی,فناوری مالی,فناوری سلامت,فناوری گردشگری,فناوری آموزشی,رستیار,پرایم‌سیستم,لینک‌رسان,فارسیو,فهمیو,زبدینو,ایده‌جو,تسویا,وایران,دارمیک,فیلم‌ترک"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/fa/news/jeff-dean-%D8%A7%D8%B2-%DA%AF%D9%81%D8%AA%D9%88%DA%AF%D9%88-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-agi-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B9%D9%85%D9%88%D9%85%DB%8C/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/jeff-dean-%D8%A7%D8%B2-%DA%AF%D9%81%D8%AA%D9%88%DA%AF%D9%88-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-agi-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B9%D9%85%D9%88%D9%85%DB%8C/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/jeff-dean-%D8%A7%D8%B2-%DA%AF%D9%81%D8%AA%D9%88%DA%AF%D9%88-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-agi-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B9%D9%85%D9%88%D9%85%DB%8C/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/jeff-dean-%D8%A7%D8%B2-%DA%AF%D9%81%D8%AA%D9%88%DA%AF%D9%88-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-agi-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B9%D9%85%D9%88%D9%85%DB%8C/"}],["$","meta","16",{"property":"og:title","content":"Jeff Dean: از گفت‌وگو درباره AGI (هوش مصنوعی عمومی) ترجیحاً اجتناب می‌کنم"}],["$","meta","17",{"property":"og:description","content":"جف دین، دانشمند ارشد گوگل، اذعان کرده که از بحث درباره AGI اجتناب می‌کند زیرا دیدگاه‌ها بسیار متفاوت و متضادند. این ابراز احتیاط نشان می‌دهد حتی در درون دره سیلیکون نیز، برنامه‌ریزی و تعریف AGI به‌شدت مبهم و پرچالش است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/fa/news/jeff-dean-%D8%A7%D8%B2-%DA%AF%D9%81%D8%AA%D9%88%DA%AF%D9%88-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-agi-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%B9%D9%85%D9%88%D9%85%DB%8C/"}],["$","meta","19",{"property":"og:site_name","content":"امیر متفکر"}],["$","meta","20",{"property":"og:locale","content":"fa_IR"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}]}],"$L2b"]}]
+f:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+15:true
+2e:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","23",{"property":"og:image:height","content":"1024"}]
+1c:["$","meta","24",{"property":"og:image:alt","content":"Jeff Dean: از گفت‌وگو درباره AGI (هوش مصنوعی عمومی) ترجیحاً اجتناب می‌کنم"}]
+1d:["$","meta","25",{"property":"og:type","content":"article"}]
+1e:["$","meta","26",{"property":"article:published_time","content":"2025-09-01T11:57:25.000Z"}]
+1f:["$","meta","27",{"property":"article:modified_time","content":"2025-09-01T11:58:48.000Z"}]
+20:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+21:["$","meta","29",{"name":"twitter:title","content":"Jeff Dean: از گفت‌وگو درباره AGI (هوش مصنوعی عمومی) ترجیحاً اجتناب می‌کنم"}]
+22:["$","meta","30",{"name":"twitter:description","content":"جف دین، دانشمند ارشد گوگل، اذعان کرده که از بحث درباره AGI اجتناب می‌کند زیرا دیدگاه‌ها بسیار متفاوت و متضادند. این ابراز احتیاط نشان می‌دهد حتی در درون دره سیلیکون نیز، برنامه‌ریزی و تعریف AGI به‌شدت مبهم و پرچالش است."}]
+23:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+24:["$","meta","32",{"name":"twitter:image:alt","content":"Jeff Dean: از گفت‌وگو درباره AGI (هوش مصنوعی عمومی) ترجیحاً اجتناب می‌کنم"}]
+25:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+26:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+27:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+28:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+29:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+2a:["$","$L2e","38",{}]
+2b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"

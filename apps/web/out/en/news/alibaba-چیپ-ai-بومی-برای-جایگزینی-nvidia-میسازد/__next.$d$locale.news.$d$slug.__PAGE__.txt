@@ -1,0 +1,132 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/37rzlwb27_o0z.js"],""]
+2:T6d0,{"@context":"https://schema.org","@graph":[{"@type":"NewsArticle","@id":"https://amirmotefaker.ir/en/news/alibaba-چیپ-ai-بومی-برای-جایگزینی-nvidia-میسازد#article","headline":"Alibaba چیپ AI بومی برای جایگزینی Nvidia می‌سازد","description":"Alibaba دست به توسعه چیپ AI جدیدی زده که داخل کشور تولید شده و قابلیت‌های inference متنوعی دارد. این حرکت پاسخی به محدودیت‌های تکنولوژیک و قوانین صادراتی علیه Nvidia است.","inLanguage":"en-US","datePublished":"2025-08-29T15:51:31.000Z","dateModified":"2025-10-01T12:53:30.000Z","articleSection":"فناوری","keywords":"AI, Alibaba, H20, Huawei, Nvidia, SMIC, هوش مصنوعی","wordCount":1000,"timeRequired":"PT5M","image":["https://amirmotefaker.ir/assets/profile/amir-motefaker.png"],"mainEntityOfPage":{"@id":"https://amirmotefaker.ir/en/news/alibaba-چیپ-ai-بومی-برای-جایگزینی-nvidia-میسازد"},"author":{"@id":"https://amirmotefaker.ir/en#person"},"publisher":{"@id":"https://amirmotefaker.ir/en#person"},"isPartOf":{"@id":"https://amirmotefaker.ir/en/news#collection"}},{"@type":"BreadcrumbList","@id":"https://amirmotefaker.ir/en/news/alibaba-چیپ-ai-بومی-برای-جایگزینی-nvidia-میسازد#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://amirmotefaker.ir/en"},{"@type":"ListItem","position":2,"name":"Technology News","item":"https://amirmotefaker.ir/en/news"},{"@type":"ListItem","position":3,"name":"فناوری","item":"https://amirmotefaker.ir/en/news/alibaba-چیپ-ai-بومی-برای-جایگزینی-nvidia-میسازد"}]}]}4:T276b,<p><a href="https://www.reuters.com/world/china/chinas-alibaba-develops-new-ai-chip-help-fill-nvidia-void-wsj-reports-2025-08-29/" target="_blank">Alibaba</a> دست به توسعه چیپ AI جدیدی زده که داخل کشور تولید شده و قابلیت‌های inference متنوعی دارد. این حرکت پاسخی به محدودیت‌های تکنولوژیک و قوانین صادراتی علیه Nvidia است. اگر عملکرد این چیپ مناسب باشد، چین می‌تواند به‌سرعت به خودکفایی در صنعت نیمه‌رسانا نزدیک شود.</p>
+
+<p>خبر اخیر درباره توسعه یک چیپ هوش مصنوعی (AI) جدید توسط Alibaba برای پر کردن خلاء ناشی از محدودیت‌های Nvidia در بازار چین، یکی از مهم‌ترین تحولات در حوزه فناوری نیمه‌رساناها و رقابت ژئوپلیتیکی محسوب می‌شود. طبق گزارش وال‌استریت ژورنال (WSJ) در ۲۹ اوت ۲۰۲۵، Alibaba یک چیپ AI جدید توسعه داده که versatileتر (انعطاف‌پذیرتر) از پردازنده‌های قبلی خود است، در چین تولید می‌شود و با اکوسیستم نرم‌افزاری Nvidia سازگار است. این چیپ عمدتاً برای کارهای inference AI طراحی شده و هدف آن جایگزینی چیپ H20 Nvidia است که قدرتمندترین چیپ مجاز برای فروش به چین توسط دولت آمریکا محسوب می‌شود. این حرکت بخشی از تلاش گسترده چین برای استقلال فناوری در برابر تحریم‌های آمریکا است و می‌تواند تأثیرات عمیقی بر بازار جهانی AI داشته باشد. در ادامه، این خبر را از جنبه‌های مختلف بررسی می‌کنم.</p>
+
+<h2>زمینه تاریخی و دلایل توسعه چیپ</h2>
+
+<p>تنش‌های ژئوپلیتیکی بین آمریکا و چین در حوزه فناوری، به ویژه از سال ۲۰۲۲ با اعمال محدودیت‌های صادراتی توسط دولت بایدن، شرکت‌های چینی مانند Alibaba را وادار به سرمایه‌گذاری سنگین در فناوری‌های بومی کرده است. آمریکا فروش چیپ‌های پیشرفته AI مانند A100 و H100 Nvidia را به چین ممنوع کرده تا جلوی پیشرفت نظامی و هوش مصنوعی چین را بگیرد. در نتیجه، Nvidia تنها می‌تواند نسخه‌های ضعیف‌تری مانند H20 را به چین بفروشد، که عملکرد کمتری (حدود ۵۰% کمتر از نسخه‌های اصلی) دارد.</p>
+
+<p>Alibaba، به عنوان یکی از غول‌های فناوری چین با تمرکز بر cloud computing و AI، از سال‌های قبل چیپ‌های خود مانند Yitian 710 (برای سرورها) و Hanguang 800 (برای inference) را توسعه داده بود. اما چیپ جدید، که جزئیات دقیق نام و مشخصات آن هنوز عمومی نشده، بر اساس گزارش‌ها برای طیف وسیع‌تری از وظایف AI طراحی شده و به شرکت‌های چینی کمک می‌کند تا وابستگی به واردات را کاهش دهند. این چیپ کاملاً در چین تولید می‌شود، احتمالاً با همکاری شرکت‌هایی مانند SMIC (بزرگ‌ترین تولیدکننده نیمه‌رساناهای چین)، و سازگاری با نرم‌افزار Nvidia (مانند CUDA) آن را برای کاربران فعلی جذاب می‌کند.</p>
+
+<p>چین بیش از ۵۳ میلیارد دلار در سه سال آینده برای توسعه AI سرمایه‌گذاری کرده، که بخشی از آن به چیپ‌های بومی اختصاص دارد. شرکت‌های دیگری مانند MetaX (با چیپ جایگزین H20)، Huawei (با Ascend 910B که عملکردی مشابه A100 Nvidia دارد) و Cambricon نیز در این رقابت شرکت دارند. این تلاش‌ها بخشی از استراتژی &#8220;Made in China 2025&#8221; است که هدف آن استقلال در فناوری‌های کلیدی مانند نیمه‌رساناها است.</p>
+
+<h2>جزئیات فنی و مقایسه با Nvidia</h2>
+
+<p>چیپ جدید Alibaba بر inference تمرکز دارد، که بخش مهمی از کاربردهای AI مانند مدل‌های زبانی بزرگ (مانند ChatGPT) است. بر خلاف چیپ‌های آموزشی (training) که نیاز به قدرت محاسباتی بالا دارند، inference بر اجرای مدل‌های آماده تمرکز دارد و نیاز به حافظه بیشتر و کارایی انرژی دارد. گزارش‌ها نشان می‌دهد این چیپ حافظه بزرگ‌تری نسبت به H20 دارد و می‌تواند وظایف متنوع‌تری را مدیریت کند.</p>
+
+<p>مقایسه با Nvidia:</p>
+
+<ul>
+<li><strong>عملکرد</strong>: Ascend 910B Huawei (مشابه این چیپ Alibaba) عملکردی برابر یا بهتر از A100 Nvidia دارد، اما چیپ Alibaba هنوز تست عمومی نشده. H20 Nvidia حدود ۲۹۶ گیگافلاپس (TFLOPS) در FP16 دارد، در حالی که چیپ‌های چینی مانند Ascend 910B به ۳۱۴ TFLOPS می‌رسند.</li>
+
+<li><strong>هزینه</strong>: چیپ‌های چینی مانند Ascend 910B حدود ۲۰% ارزان‌تر از معادل‌های Nvidia هستند، که می‌تواند مزیت رقابتی ایجاد کند.</li>
+
+<li><strong>تولید</strong>: تولید محلی در چین (با فرآیند ۷ نانومتری SMIC) ریسک تحریم‌ها را کاهش می‌دهد، اما هنوز به فرآیند ۴ نانومتری TSMC (برای Nvidia) نمی‌رسد.</li>
+
+<li><strong>سازگاری</strong>: حفظ اکوسیستم Nvidia، انتقال را آسان می‌کند.</li>
+</ul>
+
+<p>Alibaba این چیپ را در ژوئیه ۲۰۲۵ معرفی کرده و انتظار می‌رود تا پایان سال به بازار عرضه شود.</p>
+
+<h2>تحلیل اقتصادی و تأثیر بر بازار</h2>
+
+<ul>
+<li><strong>برای Alibaba و چین</strong>: این چیپ می‌تواند درآمد cloud Alibaba را افزایش دهد، که در سه‌ماهه اخیر ۲۰۲۵ رشد ۱۵% داشته. چین بازار AI بزرگی دارد (تقاضای سالانه ۵۰ میلیارد دلار چیپ AI) و شرکت‌هایی مانند Baidu و Alibaba بیش از ۱۶۰۰ چیپ Ascend Huawei سفارش داده‌اند. این حرکت وابستگی به واردات را کاهش می‌دهد و سهام شرکت‌های چینی AI را تقویت می‌کند.</li>
+
+<li><strong>برای Nvidia</strong>: چین ۱۳% درآمد Nvidia (حدود ۱۷ میلیارد دلار در ۲۰۲۴) را تشکیل می‌دهد، اما محدودیت‌ها سهم بازار را از ۹۵% به ۵۰% کاهش داده. توسعه چیپ‌های چینی می‌تواند این بازار را بیشتر تهدید کند، به ویژه با کاهش قیمت‌ها توسط Nvidia در چین. سهام Nvidia پس از اخبار مشابه در گذشته نوسان داشته.</li>
+
+<li><strong>بازار جهانی</strong>: رقابت می‌تواند قیمت‌ها را پایین بیاورد و نوآوری را افزایش دهد، اما زنجیره تأمین جهانی را مختل کند. سهم آمریکا در محاسبات AI جهانی ۷۴% است، اما چین با رشد ۲۸% تا ۲۰۳۰ (به ۸۰۶ میلیارد دلار capex AI) در حال نزدیک شدن است.</li>
+</ul>
+
+<p>جدول مقایسه کلیدی:</p>
+
+<figure>
+<table>
+<thead>
+<tr>
+<th>ویژگی</th>
+<th>چیپ Alibaba جدید</th>
+<th>Nvidia H20</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>تمرکز</td>
+<td>Inference متنوع</td>
+<td>Inference محدود</td>
+</tr>
+<tr>
+<td>تولید</td>
+<td>چین (SMIC)</td>
+<td>آمریکا/تایوان</td>
+</tr>
+<tr>
+<td>سازگاری</td>
+<td>Nvidia ecosystem</td>
+<td>اصلی Nvidia</td>
+</tr>
+<tr>
+<td>هزینه</td>
+<td>۲۰% ارزان‌تر (تقریبی)</td>
+<td>بالاتر</td>
+</tr>
+<tr>
+<td>عملکرد</td>
+<td>حافظه بیشتر، versatile</td>
+<td>۲۹۶ TFLOPS FP16</td>
+</tr>
+</tbody>
+</table>
+</figure>
+
+<h2>تحلیل سیاسی و امنیتی</h2>
+
+<p>این توسعه بخشی از جنگ فناوری آمریکا-چین است. آمریکا نگران استفاده AI چین در اهداف نظامی است، در حالی که چین آن را &#8220;استقلال ملی&#8221; می‌داند. اگر چیپ‌های چینی موفق شوند، تحریم‌ها بی‌اثر می‌شوند و برتری آمریکا در AI (با سهم ۷۴%) تهدید می‌شود. پست‌های X نشان‌دهنده هیجان در چین و نگرانی برای Nvidia است، مانند پست‌هایی که &#8220;Nvidia مرده است&#8221; می‌گویند.</p>
+
+<h2>چشم‌انداز آینده و نتیجه‌گیری</h2>
+
+<p>این چیپ می‌تواند الگویی برای شرکت‌های چینی باشد و تا ۲۰۲۶، چین را به خودکفایی در AI نزدیک کند. اگر موفق شود، Nvidia ممکن است بازار چین را از دست بدهد و رقابت جهانی شدت گیرد. با این حال، چالش‌هایی مانند کیفیت تولید و اکوسیستم نرم‌افزاری باقی می‌ماند. در کل، این خبر نشان‌دهنده تغییر تعادل قدرت در AI است و سرمایه‌گذاران باید نوسانات بازار را نظارت کنند.</p>c:X
+11:X
+11:C
+0:{"buildId":"CfYJzDVHjqHJiKpzmM_Ms","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"NewsExperience-module__WTt2zq__article","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","div",null,{"className":"wrap NewsExperience-module__WTt2zq__articleInner","children":[["$","nav",null,{"className":"NewsExperience-module__WTt2zq__breadcrumb","aria-label":"Breadcrumb","children":[["$","$L3",null,{"href":"/en","children":"Home"}],["$","span",null,{"children":"/"}],["$","$L3",null,{"href":"/en/news","children":"Technology News"}],[["$","span",null,{"children":"/"}],["$","b",null,{"children":"فناوری"}]]]}],["$","header",null,{"className":"NewsExperience-module__WTt2zq__articleHeader","children":[["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleMeta","children":[null,["$","time",null,{"dateTime":"2025-08-29T15:51:31.000Z","children":"August 29, 2025"}],["$","span",null,{"className":"NewsExperience-module__WTt2zq__metaDivider","aria-hidden":"true"}],["$","span",null,{"children":["5"," ","min read"]}],[["$","span","فناوری",{"className":"NewsExperience-module__WTt2zq__catChip","children":"فناوری"}],["$","span","هوش-مصنوعی",{"className":"NewsExperience-module__WTt2zq__catChip","children":"هوش مصنوعی"}]]]}],["$","h1",null,{"children":"Alibaba چیپ AI بومی برای جایگزینی Nvidia می‌سازد"}],["$","p",null,{"className":"NewsExperience-module__WTt2zq__standfirst","children":"Alibaba دست به توسعه چیپ AI جدیدی زده که داخل کشور تولید شده و قابلیت‌های inference متنوعی دارد. این حرکت پاسخی به محدودیت‌های تکنولوژیک و قوانین صادراتی علیه Nvidia است."}],null,null,null]}],["$","article",null,{"className":"NewsExperience-module__WTt2zq__articleBody","lang":"en","dir":"ltr","dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5",null,"$L6","$L7","$L8"]}]]}],["$L9"],"$La"]}],"isPartial":"$@b","staleTime":"$c","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$c","varyParams":null},{"rsc":"$Lf","isPartial":"$@10","staleTime":"$c","varyParams":"$11"},{"rsc":"$L12","isPartial":"$@13","staleTime":"$c","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+1a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+28:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+29:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+:HL["/_next/static/chunks/2sduog32--w80.css","style"]
+5:["$","div",null,{"className":"NewsExperience-module__WTt2zq__tagRow","children":[["$","span","ai",{"children":["$","bdi",null,{"children":["#","AI"]}]}],["$","span","alibaba",{"children":["$","bdi",null,{"children":["#","Alibaba"]}]}],["$","span","h20",{"children":["$","bdi",null,{"children":["#","H20"]}]}],["$","span","huawei",{"children":["$","bdi",null,{"children":["#","Huawei"]}]}],["$","span","nvidia",{"children":["$","bdi",null,{"children":["#","Nvidia"]}]}],["$","span","smic",{"children":["$","bdi",null,{"children":["#","SMIC"]}]}],["$","span","هوش-مصنوعی",{"children":["$","bdi",null,{"children":["#","هوش مصنوعی"]}]}]]}]
+6:["$","section",null,{"className":"NewsExperience-module__WTt2zq__relatedNews","children":[["$","h2",null,{"children":"Related stories"}],["$","div",null,{"children":[["$","$L3","legacy-6734",{"href":"/en/news/برنامه-چین-برای-سهبرابر-کردن-تولید","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-08-28T08:59:21.000Z","children":"August 28, 2025"}],["$","h3",null,{"children":"برنامه‌ چین برای سه‌برابر کردن تولید چیپ‌های AI در تلاش برای کاهش وابستگی به NVIDIA"}],["$","p",null,{"children":"این استراتژی نشان‌دهنده رقابت سخت‌افزاری بین غول‌های جهانی است و فشار را بر قیمت و تکیه ‌جهانی روی تراشه‌های NVIDIA افزایش می‌دهد."}]]}],["$","$L3","legacy-8474",{"href":"/en/news/nvidia-با-alibaba-در-حوزه-هوش-مصنوعی-قرارداد-امضا-ک","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-09-26T18:27:51.000Z","children":"September 26, 2025"}],["$","h3",null,{"children":"NVIDIA با Alibaba در حوزه هوش مصنوعی قرارداد امضا کرد"}],["$","p",null,{"children":"اعلام کرده است که ابزارهای توسعه فیزیکی AI شرکت Nvidia را در پلتفرم ابری خود (Cloud/AI Platform) ادغام می‌کند."}]]}],["$","$L3","legacy-6845",{"href":"/en/news/چین،-نظم-در-توسعه-ai-را-الزامی-میدانند؛","className":"NewsExperience-module__WTt2zq__relatedCard","children":[["$","time",null,{"dateTime":"2025-08-29T16:32:09.000Z","children":"August 29, 2025"}],["$","h3",null,{"children":"چین، نظم در توسعه AI را الزامی می‌دانند؛ از رقابت بی‌قانون خودداری شود"}],["$","p",null,{"children":"کمیسیون ملی توسعه چین (NDRC) با تاکید بر جلوگیری از پروژه‌های موازی غیرهماهنگ، شرکت‌ها را به تدوین طرح‌های منطقه‌ای منسجم تشویق کرده است. این اقدام، سیاست کاربردی‌سازی AI در مناطق را تسریع می‌کند و از هدررفت منابع جلوگیری می‌کند."}]]}]]}]]}]
+7:["$","nav",null,{"className":"NewsExperience-module__WTt2zq__articleNav","children":[["$","$L3",null,{"href":"/en/news/nvidia-همچنان-موتور-پیشران-بازار-ai،-رشد-۵۶٪","children":[["$","small",null,{"children":"Newer story"}],["$","span",null,{"children":"Nvidia همچنان موتور پیش‌ران بازار AI، رشد ۵۶٪ درآمد، اما خطرات باقی‌ست"}]]}],["$","$L3",null,{"href":"/en/news/نمایشگاه-ifa-2025-ai-به-لایههای-مختلف-فناوری","className":"NewsExperience-module__WTt2zq__articleNavNext","children":[["$","small",null,{"children":"Older story"}],["$","span",null,{"children":"نمایشگاه AI :IFA 2025 به لایه‌های مختلف فناوری مصرفی نفوذ می‌کند"}]]}]]}]
+8:["$","div",null,{"className":"NewsExperience-module__WTt2zq__articleBack","children":["$","$L3",null,{"href":"/en/news","children":["Back to archive"," ↖"]}]}]
+9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2sduog32--w80.css","precedence":"next"}]
+a:["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]
+d:["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Alibaba چیپ AI بومی برای جایگزینی Nvidia می‌سازد | Amir Motefaker Tech News"}],["$","meta","1",{"name":"description","content":"Alibaba دست به توسعه چیپ AI جدیدی زده که داخل کشور تولید شده و قابلیت‌های inference متنوعی دارد. این حرکت پاسخی به محدودیت‌های تکنولوژیک و قوانین صادراتی علیه Nvidia است."}],["$","link","2",{"rel":"author","href":"https://amirmotefaker.ir/en/about"}],["$","meta","3",{"name":"author","content":"Amir Motefaker"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"Amir Motefaker,amirmotefaker,technology entrepreneur,entrepreneurship,business,startup,Iranian entrepreneur,technology products,artificial intelligence,FinTech,digital health,travel technology,education technology,RestYar,PrimeSYS,LinkResan,Farsio,Fahmio,Zobdino,IdehJo,Tasvia,Vayran,Darmic,FilmTrack"}],["$","meta","6",{"name":"creator","content":"Amir Motefaker"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","9",{"name":"geo.region","content":"IR-07"}],["$","meta","10",{"name":"geo.placename","content":"Tehran, Iran"}],["$","meta","11",{"name":"ICBM","content":"35.6892, 51.3890"}],["$","link","12",{"rel":"canonical","href":"https://amirmotefaker.ir/en/news/alibaba-%DA%86%DB%8C%D9%BE-ai-%D8%A8%D9%88%D9%85%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86%DB%8C-nvidia-%D9%85%DB%8C%D8%B3%D8%A7%D8%B2%D8%AF/"}],["$","link","13",{"rel":"alternate","hrefLang":"fa-IR","href":"https://amirmotefaker.ir/fa/news/alibaba-%DA%86%DB%8C%D9%BE-ai-%D8%A8%D9%88%D9%85%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86%DB%8C-nvidia-%D9%85%DB%8C%D8%B3%D8%A7%D8%B2%D8%AF/"}],["$","link","14",{"rel":"alternate","hrefLang":"en-US","href":"https://amirmotefaker.ir/en/news/alibaba-%DA%86%DB%8C%D9%BE-ai-%D8%A8%D9%88%D9%85%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86%DB%8C-nvidia-%D9%85%DB%8C%D8%B3%D8%A7%D8%B2%D8%AF/"}],["$","link","15",{"rel":"alternate","hrefLang":"x-default","href":"https://amirmotefaker.ir/en/news/alibaba-%DA%86%DB%8C%D9%BE-ai-%D8%A8%D9%88%D9%85%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86%DB%8C-nvidia-%D9%85%DB%8C%D8%B3%D8%A7%D8%B2%D8%AF/"}],["$","meta","16",{"property":"og:title","content":"Alibaba چیپ AI بومی برای جایگزینی Nvidia می‌سازد"}],["$","meta","17",{"property":"og:description","content":"Alibaba دست به توسعه چیپ AI جدیدی زده که داخل کشور تولید شده و قابلیت‌های inference متنوعی دارد. این حرکت پاسخی به محدودیت‌های تکنولوژیک و قوانین صادراتی علیه Nvidia است."}],["$","meta","18",{"property":"og:url","content":"https://amirmotefaker.ir/en/news/alibaba-%DA%86%DB%8C%D9%BE-ai-%D8%A8%D9%88%D9%85%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86%DB%8C-nvidia-%D9%85%DB%8C%D8%B3%D8%A7%D8%B2%D8%AF/"}],["$","meta","19",{"property":"og:site_name","content":"Amir Motefaker"}],["$","meta","20",{"property":"og:locale","content":"en_US"}],["$","meta","21",{"property":"og:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}],["$","meta","22",{"property":"og:image:width","content":"1024"}],["$","meta","23",{"property":"og:image:height","content":"1024"}],["$","meta","24",{"property":"og:image:alt","content":"Alibaba چیپ AI بومی برای جایگزینی Nvidia می‌سازد"}],["$","meta","25",{"property":"og:type","content":"article"}],["$","meta","26",{"property":"article:published_time","content":"2025-08-29T15:51:31.000Z"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}]}],"$L27"]}]
+f:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+15:true
+2a:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+18:null
+1b:["$","meta","27",{"property":"article:modified_time","content":"2025-10-01T12:53:30.000Z"}]
+1c:["$","meta","28",{"name":"twitter:card","content":"summary_large_image"}]
+1d:["$","meta","29",{"name":"twitter:title","content":"Alibaba چیپ AI بومی برای جایگزینی Nvidia می‌سازد"}]
+1e:["$","meta","30",{"name":"twitter:description","content":"Alibaba دست به توسعه چیپ AI جدیدی زده که داخل کشور تولید شده و قابلیت‌های inference متنوعی دارد. این حرکت پاسخی به محدودیت‌های تکنولوژیک و قوانین صادراتی علیه Nvidia است."}]
+1f:["$","meta","31",{"name":"twitter:image","content":"https://amirmotefaker.ir/assets/profile/amir-motefaker.png"}]
+20:["$","meta","32",{"name":"twitter:image:alt","content":"Alibaba چیپ AI بومی برای جایگزینی Nvidia می‌سازد"}]
+21:["$","meta","33",{"name":"twitter:image:width","content":"1024"}]
+22:["$","meta","34",{"name":"twitter:image:height","content":"1024"}]
+23:["$","link","35",{"rel":"icon","href":"/favicon.ico?favicon.2_ia0wlxkgiz6.ico","sizes":"48x48","type":"image/x-icon"}]
+24:["$","link","36",{"rel":"icon","href":"/icon.png?icon.228yz2szhli-v.png","sizes":"512x512","type":"image/png"}]
+25:["$","link","37",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.3wxs-0lil6el9.png","sizes":"180x180","type":"image/png"}]
+26:["$","$L2a","38",{}]
+27:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+c:C
+14:0
+10:"$undefined"
+13:"$undefined"
+e:"$undefined"
+b:"$undefined"
