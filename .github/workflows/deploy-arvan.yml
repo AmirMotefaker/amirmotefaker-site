@@ -22,6 +22,15 @@ name: Deploy site (GitHub Pages)
 #
 # 2026-12-02 05:20 UTC: the owner completed the one manual step
 # (Settings → Pages → Source: GitHub Actions, custom domain
+# 2026-12-09 ~07:00Z incident + recovery note: the site started
+# serving 404 "Site not found" on github.io, the custom domain, and
+# origin-SNI simultaneously, while the Pages config (cname
+# amirmotefaker.ir, workflow source) and the latest deployment (Dec 6,
+# status success) were intact. Serving layer had no active site. This
+# comment-only change re-triggers the deploy pipeline (this file is in
+# the push paths filter) to publish a fresh deployment and restore
+# service.
+
 # amirmotefaker.ir — certificate approved). This commit re-triggers
 # the pipeline so the first real Pages deployment goes out.
 
