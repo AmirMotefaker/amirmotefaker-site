@@ -4,6 +4,39 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2026-12-09 ~12:20 Tehran — SITE RESTORED: amirmotefaker.ir live on Cloudflare Pages (direct upload, ZERO GitHub dependency)
+
+Owner delivered the CF API token (Pages:Edit + DNS:Edit). Execution,
+all verified from the ops sandbox:
+
+- Created Pages project "amirmotefaker" (direct upload, production
+  branch main) → amirmotefaker.pages.dev
+- Uploaded the full static export (14,137 files, 819 MB) via wrangler
+  4.129 (first run died silently ~1,600 files in; retry resumed on
+  content-addressed storage and completed) → deployment 4ed5c107
+- DNS cutover: deleted @ + www A records (185.199.108.153, GitHub),
+  created @ + www CNAME → amirmotefaker.pages.dev, proxied (orange)
+- Added custom domains amirmotefaker.ir + www to the project; cert
+  issued same minute (valid to 2027-03-07)
+- Verified: /, /fa/, /en/, /fa/news/, /fa/notes/, /fa/about/,
+  /fa/contact/, /sitemap.xml, /robots.txt → all 200; http→https 301;
+  proper 404s; Shecan + Radar resolvers return CF edge IPs
+  (188.114.x). Cloudflare serves from edge = reachable on Iranian
+  home ISPs (crazygames pre-test proved CF is open there).
+
+FINAL ARCHITECTURE: IRNIC → Cloudflare Pages (edge, free tier,
+unlimited bandwidth). GitHub is now a code/backup repo only — site
+serving no longer depends on it in any way. Monthly cost: 0.
+
+Future deploys (manual, no Actions needed):
+  cd apps/web && npm run build:static
+  CLOUDFLARE_API_TOKEN=<token> CLOUDFLARE_ACCOUNT_ID=... \
+    wrangler pages deploy out --project-name=amirmotefaker --branch=main
+
+Remaining cleanup (non-urgent): owner home-ISP test as ground truth;
+delete deSEC zone + revoke its token; GitHub account-flag appeal
+(support.github.com); consider www→apex redirect rule for SEO.
+
 ## 2026-12-09 ~11:45 Tehran — ROOT CAUSE FOUND: GitHub account FLAGGED — Actions/Pages suspended account-wide; pivot to Cloudflare Pages direct upload (no GitHub)
 
 After the source switch to gh-pages (build_type=legacy, confirmed via
