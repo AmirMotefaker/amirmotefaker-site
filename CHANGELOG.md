@@ -4,6 +4,50 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2026-12-09 ~11:45 Tehran — ROOT CAUSE FOUND: GitHub account FLAGGED — Actions/Pages suspended account-wide; pivot to Cloudflare Pages direct upload (no GitHub)
+
+After the source switch to gh-pages (build_type=legacy, confirmed via
+API) and TWO trigger pushes to the branch, ZERO legacy builds started
+and the site stayed 404. Deeper probing found why:
+
+- github.com/AmirMotefaker (public profile) → HTTP 404 for the world
+- github.com/AmirMotefaker/amirmotefaker-site (public repo) → 404
+- Authenticated API + git push with owner token → all work fine
+- githubstatus.com: Actions/Pages/Git all "operational" (control:
+  github.com/torvalds → 200 from the same vantage point)
+
+This is the signature of a GitHub account FLAG: GitHub hides all
+public content, suspends Actions and Pages serving/building for the
+account, while the owner can still log in and use it normally. It
+single-handedly explains the entire incident timeline: Actions last
+ran Dec 7 08:49 Tehran, Pages went dark with config intact, no new
+builds fire, public 404s everywhere.
+
+Implications:
+- gh-pages emergency deploy (fe4e4f2) is parked — it will build and
+  serve automatically IF/WHEN the flag is lifted.
+- Owner should also appeal the flag: log in at github.com, check for
+  a warning banner, then support.github.com → contact form →
+  "Account flag" appeal (flagging is frequently automated and often
+  reversed on appeal).
+
+DECISION (owner request: host WITHOUT GitHub, critical that
+amirmotefaker.ir comes back up): pivot to Cloudflare Pages direct
+upload. Cloudflare zone is already live at IRNIC + proxy verified
+reachable from Iranian home ISPs. Static export fits CF Pages Free
+limits with margin: 14,138 files (< 20,000), largest file 3.8 MB
+(< 25 MB), 819 MB total, unlimited bandwidth on Free.
+
+Owner step: mint an API token at dash.cloudflare.com (My Profile →
+API Tokens → Create Token) with:
+  - Account / Cloudflare Pages / Edit
+  - Zone / DNS / Edit (zone: amirmotefaker.ir)
+Agent then: wrangler pages deploy (direct upload, no GitHub), create
+production domain amirmotefaker.ir on the project, switch @ and www
+to CNAME <project>.pages.dev, verify end-to-end including owner's
+home ISP. Target architecture becomes: IRNIC → Cloudflare Pages
+(edge) — zero GitHub dependency, zero cost.
+
 ## 2026-12-09 ~11:00 Tehran — SITE DOWN 404: Actions pipeline dead since Dec 7 — emergency deploy via gh-pages branch (no Actions)
 
 Incident: amirmotefaker.ir, github.io and origin-SNI all serve GitHub's
