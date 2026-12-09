@@ -1,8 +1,46 @@
-# CHANGELOG — AmirMotefaker.ir (November 27 – December 5, 2026)
+# CHANGELOG — AmirMotefaker.ir (November 27 – December 9, 2026)
 
 Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
+
+## 2026-12-09 ~11:00 Tehran — SITE DOWN 404: Actions pipeline dead since Dec 7 — emergency deploy via gh-pages branch (no Actions)
+
+Incident: amirmotefaker.ir, github.io and origin-SNI all serve GitHub's
+"Site not found" 404. Pages config intact (cname, approved cert,
+workflow source); last github-pages deployment = Dec 6 14:39Z (status
+success) yet nothing is served.
+
+Diagnosis:
+- Owner's report confirmed: last Actions run Dec 7 08:49 Tehran
+  (= 05:19Z, the ca3b2a2 push). No automated commits (status monitor,
+  daily note, daily news) since Dec 7 — the scheduled pipelines are
+  not running. Fine-grained PAT cannot read/dispatch Actions API
+  (403), so the root cause inside Actions is not observable remotely.
+- deploy-arvan.yml push trigger has been broken since <= Nov 30:
+  `branches: ain]` (never matches main) — push deploys silently never
+  fired; all past deployments came via workflow_call from the daily
+  pipelines. With pipelines stopped, no fresh deployment could be
+  published, and the serving layer dropped the site.
+- DNS layer is GREEN: IRNIC registry now serves Cloudflare NS
+  (aiden/angela), CF proxy active (104.21/172.67/188.114 edge IPs at
+  global + Iranian resolvers), and origin 404s carry
+  x-github-request-id — Cloudflare -> GitHub origin path works. Only
+  the origin has nothing to serve.
+
+Recovery (no Actions involved):
+- Built the full static export in the ops sandbox (Node 24,
+  npm ci + build:static): 2,145 HTML pages, 819 MB, CNAME +
+  .nojekyll added.
+- Pushed as orphan branch `gh-pages` @ fe4e4f2 (one-time 819 MB
+  upload). No working tree impact; main untouched.
+- PAT cannot flip the Pages source (403 pages:write) -> owner
+  performs the one manual step: Settings -> Pages -> Source:
+  "Deploy from a branch" -> branch gh-pages, folder / (root) -> Save.
+  Legacy branch pipeline rebuilds and re-publishes without Actions.
+- Future option (owner request "host without GitHub"): Cloudflare
+  Pages direct upload via wrangler — free, fully off GitHub; pending
+  owner decision after service is restored.
 
 ## 2026-12-05 20:0x Tehran — PRE-TEST PASSED: crazygames.com (Cloudflare 104.17.x) loads fully on owner's home ISP — green light for Cloudflare proxy migration
 
