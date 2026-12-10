@@ -4,6 +4,68 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2026-12-10 ~16:30 Tehran — FULL mobile & tablet responsive overhaul (v16) after visual audit
+
+Owner report: "the site is really bad on mobile". Executed a complete
+audit + fix cycle.
+
+AUDIT (evidence-driven):
+- Headless browser (agent-browser) at iPhone 14 (390px), 820px and
+  1024px viewports; programmatic checks (horizontal overflow, element
+  widths, tap-target heights, computed font sizes) + 47 full-page
+  screenshot strips analyzed with a vision model.
+- Findings: 14.5px base font; meta text 10-11px; tap targets 17-24px;
+  low-contrast faint greys in both themes; product board 1-column
+  (3,570px section); stats forced to 1 full-width column; footer
+  2,512px tall (14 product links stacked full-width below 480px);
+  product-detail capability cards with 180px min-heights creating
+  ~viewport-sized internal gaps; solution card pinned to bottom of a
+  320px reserved box; Persian words sliced mid-word; footer legal
+  links cramped.
+
+ROOT CAUSES FOUND (why naive fixes failed):
+1. CSS-module chunks load AFTER global CSS files, so plain attribute
+   selectors lose all ties -> every override in the new layer uses
+   html body [class*="__name"] (0,1,2) precision.
+2. MobileFinal.module.css (root wrapper, <=680px) forces
+   grid-template-columns:1fr !important on every "*metrics*" grid and
+   overflow-wrap:anywhere on ALL text — the source of the 1-col stats
+   and the mid-word Persian breaks. Overridden with equal-or-higher
+   specificity + !important, scoped to <=680px.
+3. [class*="board"] style substring collisions ("Dashboard") avoided
+   by matching "__name" (module classes always embed __name).
+
+FIXES (new app/responsive-v16.css, imported last in layout.tsx):
+- R1 base font 15.5px mobile, meta minimums 12-13px
+- R2 contrast tokens lifted (dark: faint #64708a->#7d88a1, dim
+  #98a3b8->#a6b0c4; light: faint ->#66718a, dim ->#3f4a63; product
+  detail --muted -> #b6b8c3)
+- R3 tap targets: footer links 34-40px, socials 44px, legal 12.5px
+  with 8px padding, filter pills 44px, evidence links 40px
+- R4 vertical rhythm: section padding 46-56px mobile, card
+  min-heights zeroed (capCard/solutionCard/journey), homepage
+  11,870px -> ~11,050px, product detail 7,529 -> 7,235px
+- R5 grids: product board 2-col on phones (3,570 -> ~1,650px
+  section), metrics + heroMetrics restored to 2x2, footer product
+  grid 2-col below 480px
+- R6 Persian typography: overflow-wrap break-word (kills mid-word
+  slicing), text-wrap balance, heading clamps per breakpoint
+- R7 product-detail widget (capOrbit) compacted, numbers stay inside
+- R8 filter pills: scroll-snap + edge fade masks
+- R9 footer 2,512 -> ~2,300px with 2-col nav links, line-clamped bio
+- Tablet 769-1080: compressed scale (section padding, cards)
+
+VERIFICATION (all on the LIVE site after deploy 4fb968fd):
+- 390px: no horizontal scroll; board 2-col; metrics 174px x 174px
+  2x2; footer 2,299px; body 15.5px; capCard min-height 0
+- 820px tablet: no overflow, board 2-col, total 8,435px
+- 320px tiny phone: zero overflowing elements
+- All key URLs 200 (home fa/en, products, detail, news, status)
+- Vision-model QA on post-fix screenshots: homepage stats+grid PASS,
+  portfolio PASS (conditional on filter fade, addressed), detail hero
+  PASS, capabilities PASS (minor spacing notes), news PASS with
+  content-level bidi notes (generated headlines, not CSS)
+
 ## 2026-12-09 ~13:15 Tehran — Status dashboard updated for the Cloudflare Pages era + full product sweep (all green)
 
 Owner request: verify the whole site is up and refresh the status page

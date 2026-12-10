@@ -1,0 +1,335 @@
+/* ============================================================================
+   RESPONSIVE v16 — Mobile & tablet experience overhaul (2026-12-10)
+   Amir Motefaker · amirmotefaker.ir
+   ----------------------------------------------------------------------------
+   Built from a full visual audit of the live site at 390px (iPhone 14),
+   820px and 1024px. Fixes, grouped:
+
+   R1  Readability: minimum text sizes, base font bump on phones
+   R2  Contrast: darker/lighter "faint" & "dim" tokens in BOTH themes
+   R3  Tap targets: >=44px for nav/footer/pill/inline-action links
+   R4  Vertical rhythm: compress section padding + card min-heights so
+       mobile pages stop being 2-3x longer than needed
+   R5  Grids: 2-col product board on phones, tighter metric gaps
+   R6  Persian typography: no mid-word breaks, balanced headings
+   R7  Product detail page: capCard/solutionCard/capOrbit mobile fixes
+   R8  Filter pills: horizontal scroll with snap + fade hint
+   R9  Footer: denser, larger legal/social taps, no cramped rows
+   R10 News list: readable meta, wider tag pills
+
+   CSS-module classes are targeted via html body [class*="__name"] — the hashed class
+   always embeds the original name (e.g. HomeV14-module__E4WsuG__board),
+   so these selectors are stable across rebuilds.
+   This file is imported LAST in app/layout.tsx and therefore wins ties.
+   ========================================================================== */
+
+/* ------------------------------------------------ R2 · contrast tokens */
+
+/* Dark theme: lift the faintest greys so secondary text passes ~4.5:1 */
+:root {
+  --v14-faint: #7d88a1;
+  --v14-dim: #a6b0c4;
+}
+
+/* Light theme: push the same greys darker */
+html[data-theme="light"] {
+  --v14-faint: #66718a;
+  --v14-dim: #3f4a63;
+}
+
+/* Light-theme globals tokens (globals.css "light" block) */
+html[data-theme="light"] body,
+html[data-theme="light"] {
+  --text-faint: #66718a;
+  --text-dim: #3f4a63;
+}
+
+/* Product detail pages define their own muted tone on a dark canvas */
+html body [class*="ProductDetailExperience-module"] {
+  --muted: #b6b8c3;
+}
+
+/* Mono "metadata" eyebrows: a notch larger + stronger everywhere */
+.v14-eyebrow,
+html body [class*="__eyebrow"] span {
+  font-size: 12.5px;
+}
+
+/* ------------------------------------------------ R3 · tap targets (all sizes) */
+
+/* Footer quick links: 32px rows -> 40px, readable size */
+html body [class*="__footerNavLinks"] > a {
+  min-height: 40px;
+  font-size: 13px;
+}
+
+/* Footer social icons: 34 -> 44px hit area */
+html body [class*="__footerSocial"] {
+  width: 44px;
+  height: 44px;
+}
+
+/* Footer legal row: roomier, tappable */
+html body [class*="__footerLegal"] > a {
+  padding: 10px 10px;
+  font-size: 12.5px;
+}
+
+/* Footer contact CTA ("تماس با ما") — was 10.5px in a tight pill */
+html body [class*="__footerContactCta"] {
+  font-size: 12.5px;
+  min-height: 44px;
+  padding: 10px 16px;
+  white-space: nowrap;
+}
+
+/* "مشاهده همه محصولات" and similar inline action links */
+html body [class*="__proofCard"] a,
+html body [class*="__boardCta"],
+html body [class*="__sectionIntro"] a {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  font-size: 13.5px;
+}
+
+/* "بررسی مدرک ↗" evidence links — were ~24px tall */
+html body [class*="__achievementCard"] a,
+html body [class*="__evidence"] a,
+a[class*="__proofLink"] {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+}
+
+/* ------------------------------------------------ R6 · Persian typography */
+
+/* Never break Persian words mid-word; balance long headings.
+   MobileFinal forces overflow-wrap:anywhere on all text at <=680px,
+   which slices Persian words mid-letter ("پرایم سی/ستم"). break-word
+   only breaks when a single word cannot fit a line at all. */
+h1, h2, h3 {
+  overflow-wrap: break-word;
+  word-break: normal;
+  text-wrap: balance;
+}
+
+@media (max-width: 680px) {
+  html body [class*="__mobileFinal"] :is(h1, h2, h3, h4, p, a, span, strong, li) {
+    overflow-wrap: break-word !important;
+    word-break: normal !important;
+  }
+}
+
+/* MobileFinal also forces every "*metrics*" grid to ONE full-width
+   column at <=680px; the design (and HomeV14's own breakpoints) calls
+   for a compact 2x2. Restore it (needs >= its specificity + important).
+   :not(__metricsSection) keeps the section wrapper out of the > div rules. */
+@media (max-width: 680px) {
+  html body [class*="__mobileFinal"] [class*="__metrics"]:not([class*="__metricsSection"]),
+  html body [class*="__mobileFinal"] [class*="__heroMetrics"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+  html body [class*="__mobileFinal"] [class*="__metrics"]:not([class*="__metricsSection"]) > div,
+  html body [class*="__mobileFinal"] [class*="__heroMetrics"] > div {
+    min-height: 0 !important;
+    padding: 14px 12px !important;
+  }
+}
+
+/* Footer contact rows (email / phone — plain <a> without classes) */
+html body [class*="__footerContact"] > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  font-size: 13px;
+}
+
+/* ------------------------------------------------ R1+R4 · mobile ≤768px */
+
+@media (max-width: 768px) {
+
+  /* Base: larger floor for body text */
+  html { font-size: 100%; }
+  body { font-size: 15.5px; }
+
+  /* Slightly smaller hero/section headings so they stop wrapping
+     mid-word in one-column containers */
+  html body [class*="__sectionTitle"],
+  .v14-h2 { font-size: clamp(22px, 6.4vw, 30px); }
+  html body [class*="__hero"] h1 { font-size: clamp(30px, 9vw, 44px); }
+  html body [class*="__hero"] h2 { font-size: clamp(20px, 5.6vw, 26px); }
+
+  /* R4 · compress vertical rhythm */
+  html body [class*="__section"] { padding-top: 46px; }
+  html body [class*="__sectionIntro"] { margin-bottom: 20px; gap: 12px; }
+  html body [class*="__hero"] { padding-top: 26px; }
+
+  /* R5 · product board: 2 columns on phones (was 1 col x ~290px cards
+     => 3,570px section; now ~1,900px) */
+  html body [class*="__board"] { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  html body [class*="__boardCard"] {
+    min-height: 0;
+    padding: 14px 12px 12px;
+    gap: 6px;
+  }
+  html body [class*="__boardMonogram"] { width: 38px; height: 38px; font-size: 17px; border-radius: 11px; }
+  html body [class*="__boardName"] { font-size: 14.5px; }
+  html body [class*="__boardNameAlt"] { font-size: 10.5px; }
+  html body [class*="__boardCard"] p,
+  html body [class*="__boardDesc"] { font-size: 12.5px; line-height: 1.8; }
+  html body [class*="__boardFoot"] { font-size: 11.5px; flex-wrap: wrap; gap: 4px; }
+  /* card chips: readable, never ellipsized mid-word on phones */
+  html body [class*="__boardCategory"] {
+    font-size: 12px;
+    min-height: 30px;
+    display: inline-flex;
+    align-items: center;
+    padding-inline: 10px;
+    white-space: normal;
+    line-height: 1.6;
+  }
+  html body [class*="__boardStatus"] { font-size: 12px; min-height: 30px; }
+  html body [class*="__boardDomain"] { font-size: 12px; color: var(--v14-dim); }
+  /* breathing room under section headings */
+  html body [class*="__sectionLead"] { margin-top: 6px; }
+  html body [class*="__boardCta"] { min-height: 96px; }
+
+  /* Metric + achievement cards: tighter */
+  html body [class*="__metricsGrid"] { gap: 10px; }
+  html body [class*="__metricCard"] { padding: 14px; }
+  html body [class*="__achievementCard"] { padding: 14px; }
+  html body [class*="__achievementsRow"] { gap: 10px; }
+
+  /* News cards */
+  html body [class*="__newsGrid"] { gap: 12px; }
+  html body [class*="__newsCard"], html body [class*="__newsItem"] { padding: 14px; }
+  html body [class*="__newsMeta"] { font-size: 12px; }
+  html body [class*="__newsTag"], html body [class*="__tag"] {
+    font-size: 12px;
+    min-height: 30px;
+    display: inline-flex;
+    align-items: center;
+    padding-inline: 10px;
+  }
+
+  /* R8 · filter pills: horizontal scroll with snap + fade hint */
+  html body [class*="__filters"] {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+    padding-bottom: 6px;
+    mask-image: linear-gradient(to left, transparent 0, #000 28px, #000 calc(100% - 28px), transparent 100%);
+    -webkit-mask-image: linear-gradient(to left, transparent 0, #000 28px, #000 calc(100% - 28px), transparent 100%);
+  }
+  html body [class*="__filters"] > * { scroll-snap-align: start; flex: none; }
+  html body [class*="__filterButton"], html body [class*="__activeFilter"] {
+    min-height: 44px;
+    padding-inline: 16px;
+    font-size: 13.5px;
+  }
+
+  /* products index editorial cards: tighten — MobileFinal renders each
+     card ~600px tall with a 39px product name on phones */
+  html body [class*="__mobileFinal"] [class*="__productCard"] {
+    padding: 16px !important;
+  }
+  html body [class*="__mobileFinal"] [class*="__cardTop"] h2 {
+    font-size: clamp(1.45rem, 6.4vw, 1.9rem) !important;
+    margin: 10px 0 4px !important;
+  }
+
+  /* R7 · product detail page */
+  html body [class*="__page"] [class*="__section"] { padding-top: 56px; }
+  /* capability cards: kill the 180px min-height that opened giant
+     gaps between the index number and the title in one-column mode */
+  html body [class*="__capCard"] {
+    min-height: 0;
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 16px;
+  }
+  html body [class*="__capCard"] h3 { margin-top: 6px; }
+  /* solution card: stop reserving 320px and pinning text to the bottom */
+  html body [class*="__solutionCard"] { min-height: 0; justify-content: flex-start; }
+  /* hero capability widget: compact, keep numbers inside the cards */
+  html body [class*="__capOrbit"] { inset: 76px 12px 12px; gap: 8px; }
+  html body [class*="__capOrbit"] div { min-height: 64px; padding: 10px; border-radius: 12px; }
+  html body [class*="__capOrbit"] small { font-size: 9.5px; }
+  html body [class*="__capOrbit"] span { font-size: 11.5px; }
+  html body [class*="__visual"] { min-height: 330px; padding: 16px; }
+  html body [class*="__snapshot"] article { padding: 16px 12px; }
+  html body [class*="__closing"] { margin-top: 64px; padding: 24px; }
+  html body [class*="__journey"] > article { min-height: 0; padding: 20px; }
+  html body [class*="__storyCard"] li { padding: 12px 14px; }
+  html body [class*="__actions"] a { min-height: 46px; font-size: 13.5px; }
+
+  /* R9 · footer: dense mobile stack (was 2,500px+ of stacked blocks) */
+  html body [class*="__footer"] { margin-top: 56px; }
+  html body [class*="__footerTop"] { gap: 20px; padding-top: 26px; }
+  html body [class*="__footerIdentity"] p {
+    font-size: 12.5px;
+    line-height: 1.85;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  html body [class*="__footerNavLinks"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  html body [class*="__footerNavLinks"] > a { min-height: 36px; font-size: 12.5px; border-bottom: 0; }
+  html body [class*="__footerProductsBlock"] h3 { margin-bottom: 10px; }
+  /* keep the 14-link product grid 2-col on phones (module drops to 1 col
+     below 480px, which stacked every link full-width) */
+  html body [class*="__footerProductGrid"] { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
+  html body [class*="__footerProductGrid"] a { min-height: 36px; font-size: 12px; }
+  html body [class*="__footerContact"] { gap: 2px; }
+  html body [class*="__footerContact"] > a { min-height: 34px; font-size: 12.5px; }
+  html body [class*="__footerContact"] h3 { margin-bottom: 4px; }
+  /* bottom bar: compact legal + rss rows */
+  html body [class*="__footerBottom"] { gap: 6px; padding-block: 14px; font-size: 12px; }
+  html body [class*="__footerLegal"] { gap: 0 4px; }
+  html body [class*="__footerLegal"] > a { padding: 8px 8px; font-size: 12px; }
+
+  /* Mobile panel menu: generous rows at every phone width */
+  html body [class*="__mobilePanel"] nav > a { min-height: 48px; font-size: 15px; }
+  html body [class*="__mobileProducts"] a { min-height: 44px; }
+
+  /* Status dashboard + misc cards */
+  html body [class*="__checkRow"] { min-height: 40px; }
+  html body [class*="__statValue"] { font-size: 22px; }
+
+  /* Legal/privacy long-form pages */
+  html body [class*="__legal"] { font-size: 15px; }
+}
+
+/* ------------------------------------------------ tiny phones ≤350px */
+
+@media (max-width: 350px) {
+  html body [class*="__board"] { grid-template-columns: 1fr; }
+  html body [class*="__boardCard"] { padding: 16px 14px; }
+  html body [class*="__footerProductGrid"] { grid-template-columns: 1fr; }
+}
+
+/* ------------------------------------------------ tablet 769–1080px */
+
+@media (min-width: 769px) and (max-width: 1080px) {
+  /* compress the desktop scale a notch on narrow landscape tablets */
+  html body [class*="__section"] { padding-top: clamp(44px, 6vw, 72px); }
+  html body [class*="__boardCard"] { min-height: 180px; }
+  html body [class*="__footerNavLinks"] > a { min-height: 36px; }
+  /* product detail: 2-col capability grid already kicks in at 980;
+     keep cards compact when it does */
+  html body [class*="__capCard"] { min-height: 140px; }
+}
+
+/* ------------------------------------------------ reduced motion parity */
+
+@media (prefers-reduced-motion: reduce) {
+  html body [class*="__boardCard"]:hover,
+  html body [class*="__capCard"]:hover,
+  html body [class*="__footerSocial"]:hover,
+  html body [class*="__footerContactCta"]:hover { transform: none; }
+}
