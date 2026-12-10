@@ -1,0 +1,85 @@
+{
+  "updatedAt": "2026-12-09T09:40:00Z",
+  "intervalMinutes": 15,
+  "uptimeWindowHours": 48,
+  "uptime": 75.0,
+  "lastDeploy": {
+    "ok": true,
+    "at": "2026-12-09T08:55:00Z",
+    "sha": "cloudflare-pages/4ed5c107"
+  },
+  "entries": [
+    {
+      "t": "2026-12-06T02:18:04Z",
+      "ok": true,
+      "ms": 603,
+      "failed": [],
+      "https": false,
+      "dnsRecords": 1,
+      "ir": true
+    },
+    {
+      "t": "2026-12-06T10:39:04Z",
+      "ok": true,
+      "ms": 148,
+      "failed": [],
+      "https": false,
+      "dnsRecords": 4,
+      "ir": false
+    },
+    {
+      "t": "2026-12-06T18:52:06Z",
+      "ok": true,
+      "ms": 90,
+      "failed": [],
+      "https": false,
+      "dnsRecords": 4,
+      "ir": true
+    },
+    {
+      "t": "2026-12-07T00:47:57Z",
+      "ok": true,
+      "ms": 76,
+      "failed": [],
+      "https": false,
+      "dnsRecords": 4,
+      "ir": true
+    },
+    {
+      "t": "2026-12-07T05:19:00Z",
+      "ok": false,
+      "ms": 0,
+      "failed": [],
+      "https": true,
+      "dnsRecords": 1,
+      "ir": true
+    },
+    {
+      "t": "2026-12-09T07:10:00Z",
+      "ok": false,
+      "ms": 0,
+      "failed": [],
+      "https": true,
+      "dnsRecords": 2,
+      "ir": true
+    },
+    {
+      "t": "2026-12-09T08:55:00Z",
+      "ok": true,
+      "ms": 290,
+      "failed": [],
+      "https": true,
+      "dnsRecords": 2,
+      "ir": true
+    },
+    {
+      "t": "2026-12-09T09:40:00Z",
+      "ok": true,
+      "ms": 305,
+      "failed": [],
+      "https": true,
+      "dnsRecords": 2,
+      "ir": true
+    }
+  ]
+}

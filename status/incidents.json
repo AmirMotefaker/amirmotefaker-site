@@ -1,35 +1,45 @@
 {
- "incidents": [
-  {
-   "id": "2026-11-28-hosting-suspension",
-   "titleFa": "قطعی میزبانی (تعلیق حساب Cloudflare و Render)",
-   "titleEn": "Hosting outage (Cloudflare account suspended and Render suspension)",
-   "started": "2026-11-28T00:00:00Z",
-   "ended": "2026-11-30T12:00:00Z",
-   "status": "resolved",
-   "detailFa": "حساب Cloudflare حذف/تعلیق شد و سرویس Render نیز به حالت suspend رفت (خطای ۵۰۳). سایت با مهاجرت کامل به ArvanCloud (Object Storage + CDN) و انتقال DNS به آروان بازگشت.",
-   "detailEn": "The Cloudflare account was deleted/suspended and the Render service entered suspension (503). The site was restored by fully migrating to ArvanCloud (Object Storage + CDN) and moving DNS to Arvan."
-  },
-  {
-   "id": "2026-12-02-arvan-wallet-suspension",
-   "titleFa": "تعلیق حساب ArvanCloud به‌دلیل کاهش موجودی کیف پول",
-   "titleEn": "ArvanCloud account suspension (wallet below threshold)",
-   "started": "2026-12-02T04:26:00Z",
-   "ended": "2026-12-02T05:30:00Z",
-   "status": "resolved",
-   "detailFa": "موجودی کیف پول ArvanCloud از آستانهٔ الزامی (۷۸,۶۲۱ تومان) کمتر شد؛ ابتدا نوشتن روی Object Storage قفل شد و سپس دامنهٔ CDN روی حالت paused قرار گرفت و مرورگرها خطای ERR_SSL_VERSION_OR_CIPHER_MISMATCH می‌گرفتند. سایت با مهاجرت دائمی و رایگان به GitHub Pages بازگشت و هرگز دیگر به کیف پول وابسته نیست.",
-   "detailEn": "The ArvanCloud wallet fell below the required threshold (78,621 Toman); Object Storage writes were locked first, then the CDN domain was paused and browsers showed ERR_SSL_VERSION_OR_CIPHER_MISMATCH. The site was restored by permanently migrating to free GitHub Pages and no longer depends on any wallet."
-  },
-  {
-   "id": "auto-2026-12-03T08:16:36Z",
-   "titleFa": "اختلال در دسترسی سایت (DNS/TLS)",
-   "titleEn": "Site availability issue (DNS/TLS)",
-   "started": "2026-12-03T08:16:36Z",
-   "status": "resolved",
-   "auto": true,
-   "detailFa": "پایش خودکار ۱۵ دقیقه‌ای خطا ثبت کرد؛ صفحهٔ وضعیت را برای جزئیات ببینید.",
-   "detailEn": "The 15-minute automated monitor recorded a failure; see the status page for details.",
-   "ended": "2026-12-04T15:30:46Z"
-  }
- ]
+  "incidents": [
+    {
+      "id": "2026-11-28-hosting-suspension",
+      "titleFa": "قطعی میزبانی (تعلیق حساب Cloudflare و Render)",
+      "titleEn": "Hosting outage (Cloudflare account suspended and Render suspension)",
+      "started": "2026-11-28T00:00:00Z",
+      "ended": "2026-11-30T12:00:00Z",
+      "status": "resolved",
+      "detailFa": "حساب Cloudflare حذف/تعلیق شد و سرویس Render نیز به حالت suspend رفت (خطای ۵۰۳). سایت با مهاجرت کامل به ArvanCloud (Object Storage + CDN) و انتقال DNS به آروان بازگشت.",
+      "detailEn": "The Cloudflare account was deleted/suspended and the Render service entered suspension (503). The site was restored by fully migrating to ArvanCloud (Object Storage + CDN) and moving DNS to Arvan."
+    },
+    {
+      "id": "2026-12-02-arvan-wallet-suspension",
+      "titleFa": "تعلیق حساب ArvanCloud به‌دلیل کاهش موجودی کیف پول",
+      "titleEn": "ArvanCloud account suspension (wallet below threshold)",
+      "started": "2026-12-02T04:26:00Z",
+      "ended": "2026-12-02T05:30:00Z",
+      "status": "resolved",
+      "detailFa": "موجودی کیف پول ArvanCloud از آستانهٔ الزامی (۷۸,۶۲۱ تومان) کمتر شد؛ ابتدا نوشتن روی Object Storage قفل شد و سپس دامنهٔ CDN روی حالت paused قرار گرفت و مرورگرها خطای ERR_SSL_VERSION_OR_CIPHER_MISMATCH می‌گرفتند. سایت با مهاجرت دائمی و رایگان به GitHub Pages بازگشت و هرگز دیگر به کیف پول وابسته نیست.",
+      "detailEn": "The ArvanCloud wallet fell below the required threshold (78,621 Toman); Object Storage writes were locked first, then the CDN domain was paused and browsers showed ERR_SSL_VERSION_OR_CIPHER_MISMATCH. The site was restored by permanently migrating to free GitHub Pages and no longer depends on any wallet."
+    },
+    {
+      "id": "auto-2026-12-03T08:16:36Z",
+      "titleFa": "اختلال در دسترسی سایت (DNS/TLS)",
+      "titleEn": "Site availability issue (DNS/TLS)",
+      "started": "2026-12-03T08:16:36Z",
+      "status": "resolved",
+      "auto": true,
+      "detailFa": "پایش خودکار ۱۵ دقیقه‌ای خطا ثبت کرد؛ صفحهٔ وضعیت را برای جزئیات ببینید.",
+      "detailEn": "The 15-minute automated monitor recorded a failure; see the status page for details.",
+      "ended": "2026-12-04T15:30:46Z"
+    },
+    {
+      "id": "2026-12-07-github-flag-full-outage",
+      "titleFa": "قطعی کامل سایت — محدود شدن حساب GitHub (تعلیق Actions و Pages)",
+      "titleEn": "Full site outage — GitHub account flagged (Actions and Pages suspended)",
+      "started": "2026-12-07T05:19:00Z",
+      "ended": "2026-12-09T08:55:00Z",
+      "status": "resolved",
+      "detailFa": "گیت‌هاب حساب را به‌صورت خودکار محدود (flag) کرد؛ در نتیجه همهٔ Action‌ها (پایش ۱۵ دقیقه‌ای، خبر و یادداشت روزانه) از ۷ دسامبر متوقف شدند و سرو صفحه‌ها نیز قطع شد و سایت روی همهٔ آدرس‌ها خطای 404 می‌داد. سایت با مهاجرت کامل به Cloudflare Pages (آپلود مستقیم بستهٔ استاتیک، بدون وابستگی به GitHub) و اتصال دامنه به آن بازگشت. معماری نهایی: ایرنیک → Cloudflare Pages.",
+      "detailEn": "GitHub automatically flagged the account; all Actions (15-minute monitor, daily news and notes) stopped on Dec 7 and Pages serving was suspended — the site returned 404 on every hostname. Restored by fully migrating to Cloudflare Pages (direct static upload, no GitHub dependency) and attaching the domain to it. Final architecture: IRNIC -> Cloudflare Pages."
+    }
+  ]
 }

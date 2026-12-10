@@ -4,6 +4,40 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2026-12-09 ~13:15 Tehran — Status dashboard updated for the Cloudflare Pages era + full product sweep (all green)
+
+Owner request: verify the whole site is up and refresh the status page
+(https://amirmotefaker.ir/status — the old github.io/status URL only
+serves a stale cached copy now).
+
+Ops sweep (all verified 200 on the live site):
+- 16 key URLs: /, /fa/, /en/, news, notes, products index, contact,
+  about, sitemap.xml, robots.txt, status (x3 locales), api/health,
+  feed.xml
+- All 22 product pages: 11 live products (restyar, primesys,
+  linkresan, farsio, fahmio, zobdino, idehjo, tasvia, vayran, darmic,
+  filmtrack) x fa/en — 22/22 OK
+
+StatusDashboard changes (deployed as build acbcd08f):
+- Monitor data now ships WITH the site: status/*.json copied to
+  apps/web/public/status/, RAW_BASE switched from
+  raw.githubusercontent.com to same-origin /status (no GitHub
+  dependency; repo-root status/ kept in sync for the raw external
+  link, which still resolves)
+- 11 per-product live checks added to the browser probe list
+- New cross-origin probe: amirmotefaker.pages.dev (domain-independent
+  origin)
+- External links: dead "GitHub Actions 15-min monitor" link replaced
+  with raw monitoring-data link (check-host.net kept)
+- Hosting-infrastructure section rewritten for the new architecture
+  (Cloudflare Pages / Cloudflare DNS / IRNIC NS); DNS pill logic
+  4-records→2-CNAMEs threshold
+- history.json: honest reconstruction of Dec 7–9 outage (last Actions
+  run 05:19Z Dec 7, 404 observed 07:10Z Dec 9, CF Pages live 08:55Z
+  Dec 9, full sweep 09:40Z Dec 9); 8 entries, uptime 75%
+- incidents.json: added "2026-12-07-github-flag-full-outage"
+  (resolved, fa+en details)
+
 ## 2026-12-09 ~12:20 Tehran — SITE RESTORED: amirmotefaker.ir live on Cloudflare Pages (direct upload, ZERO GitHub dependency)
 
 Owner delivered the CF API token (Pages:Edit + DNS:Edit). Execution,

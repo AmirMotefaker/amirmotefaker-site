@@ -14,15 +14,15 @@ import styles from "./StatusDashboard.module.css";
  *    no-cors probes) and reports up/down + latency. Auto-refreshes every
  *    60 seconds. This answers "is it just me?" instantly.
  *
- * 2. MONITOR HISTORY — the status-monitor GitHub Actions workflow checks
- *    the site every 15 minutes from GitHub's runners and commits
- *    status/history.json + status/incidents.json to the repo. The page
- *    reads them from raw.githubusercontent.com (CORS-enabled, 5-min CDN
- *    cache) and renders a 48-hour timeline, uptime % and the incident log.
+ * 2. MONITOR HISTORY — status/history.json + status/incidents.json ship
+ *    WITH the site (apps/web/public/status/, same-origin fetch — no
+ *    external dependency) and are refreshed with every deployment by the
+ *    ops pipeline. 2026-12-09: the GitHub Actions 15-minute monitor was
+ *    retired (GitHub account flag suspended Actions account-wide); data
+ *    now updates on each deploy of the site to Cloudflare Pages.
  */
 
-const RAW_BASE =
-  "https://raw.githubusercontent.com/AmirMotefaker/amirmotefaker-site/main/status";
+const RAW_BASE = "/status";
 
 type CheckState = "pending" | "ok" | "fail";
 
@@ -50,16 +50,33 @@ const LIVE_CHECKS: LiveCheckDef[] = [
   { id: "about", fa: "درباره", en: "About", url: "/fa/about/" },
   { id: "sitemap", fa: "نقشه سایت (sitemap.xml)", en: "Sitemap (sitemap.xml)", url: "/sitemap.xml" },
   { id: "robots", fa: "robots.txt", en: "robots.txt", url: "/robots.txt" },
+  /* 2026-12-09: per-product checks — every live product page is probed
+     individually (all 11 slugs × fa/en verified 200 in the ops sweep
+     before this change). */
+  { id: "p-restyar", fa: "محصول: رستيار", en: "Product: Restyar", url: "/fa/products/restyar" },
+  { id: "p-primesys", fa: "محصول: پرایم‌سیس", en: "Product: PrimeSys", url: "/fa/products/primesys" },
+  { id: "p-linkresan", fa: "محصول: لینک‌رسان", en: "Product: LinkResan", url: "/fa/products/linkresan" },
+  { id: "p-farsio", fa: "محصول: فارسیو", en: "Product: Farsio", url: "/fa/products/farsio" },
+  { id: "p-fahmio", fa: "محصول: فهمیو", en: "Product: Fahmio", url: "/fa/products/fahmio" },
+  { id: "p-zobdino", fa: "محصول: زبدینو", en: "Product: Zobdino", url: "/fa/products/zobdino" },
+  { id: "p-idehjo", fa: "محصول: ایده‌جو", en: "Product: Idehjo", url: "/fa/products/idehjo" },
+  { id: "p-tasvia", fa: "محصول: تصویه", en: "Product: Tasvia", url: "/fa/products/tasvia" },
+  { id: "p-vayran", fa: "محصول: وایران", en: "Product: Vayran", url: "/fa/products/vayran" },
+  { id: "p-darmic", fa: "محصول: دارمیک", en: "Product: Darmic", url: "/fa/products/darmic" },
+  { id: "p-filmtrack", fa: "محصول: فیلم‌ترک", en: "Product: FilmTrack", url: "/fa/products/filmtrack" },
 ];
 
 const CROSS_CHECKS: LiveCheckDef[] = [
   { id: "www", fa: "www.amirmotefaker.ir (ریدایرکت)", en: "www.amirmotefaker.ir (redirect)", url: "https://www.amirmotefaker.ir/", cross: true },
+  /* Independent origin: the Cloudflare Pages host itself — works even if
+     the custom domain or its DNS has a problem. */
+  { id: "pagesdev", fa: "amirmotefaker.pages.dev (مسیر مستقل از دامنه)", en: "amirmotefaker.pages.dev (domain-independent origin)", url: "https://amirmotefaker.pages.dev/", cross: true },
 ];
 
 /* Independent, out-of-band status links (open in a new tab): an external
-   probe network with Iranian nodes, and the GitHub Actions log where the
-   15-minute monitor + deploys publish their full results. These work even
-   if the site itself is unreachable from the visitor's network. */
+   probe network with Iranian nodes, and the raw monitoring data hosted
+   outside the site. These work even if the site itself is unreachable
+   from the visitor's network. */
 const EXTERNAL_LINKS: LiveCheckDef[] = [
   {
     id: "checkhost",
@@ -68,10 +85,10 @@ const EXTERNAL_LINKS: LiveCheckDef[] = [
     url: "https://check-host.net/check-http?host=https%3A%2F%2Famirmotefaker.ir%2F",
   },
   {
-    id: "actions",
-    fa: "گزارش کامل پایش ۱۵ دقیقه‌ای در GitHub Actions",
-    en: "Full 15-minute monitoring runs on GitHub Actions",
-    url: "https://github.com/AmirMotefaker/amirmotefaker-site/actions",
+    id: "raw-history",
+    fa: "دادهٔ خام پایش (مستقل از سایت، روی GitHub)",
+    en: "Raw monitoring data (independent of the site, on GitHub)",
+    url: "https://raw.githubusercontent.com/AmirMotefaker/amirmotefaker-site/main/status/history.json",
   },
 ];
 
@@ -117,17 +134,17 @@ const T = {
     recheck: "بررسی مجدد",
     lastRun: "آخرین بررسی",
     secondsAgo: "ثانیه پیش",
-    monitorTitle: "پایش خودکار (هر ۱۵ دقیقه)",
-    monitorSub: "از زیرساخت GitHub Actions، مستقل از سرورهای سایت.",
+    monitorTitle: "پایش عملیاتی",
+    monitorSub: "داده‌های پایش همراه هر استقرار سایت به‌روزرسانی می‌شود — مستقل از لایهٔ میزبانی.",
     lastCheck: "آخرین بررسی خودکار",
     uptime48: "آپتایم ۴۸ ساعت اخیر",
     avgLatency: "میانگین زمان پاسخ",
     lastDeploy: "آخرین استقرار موفق",
     sigHttps: "ریدایرکت HTTPS",
     sigDns: "رکوردهای DNS",
-    sigDnsFull: "۴ رکورد GitHub Pages",
-    sigDnsOne: "۱ رکورد — تک‌نقطه خطا",
-    sigDnsPartial: (n: number) => `${n} از ۴ رکورد`,
+    sigDnsFull: "۲ رکورد CNAME → Cloudflare Pages",
+    sigDnsOne: "۱ رکورد — ناقص",
+    sigDnsPartial: (n: number) => `${n} رکورد — ناقص`,
     sigIran: "دسترسی از ایران",
     irOk: "برقرار (نودهای تهران)",
     irFail: "قطع/مسدود",
@@ -149,22 +166,22 @@ const T = {
     ],
     archTitle: "زیرساخت میزبانی",
     archItems: [
-      ["میزبان", "GitHub Pages — رایگان و دائمی، بدون نیاز به کارت بانکی"],
-      ["گواهی HTTPS", "Let's Encrypt به‌صورت خودکار توسط GitHub (تمدید خودکار)"],
-      ["DNS", "آروان‌کلود (محصول رایگان DNS)"],
-      ["اتوماسیون محتوا", "GitHub Actions + Groq (سطح رایگان)"],
-      ["پایش", "هر ۱۵ دقیقه از GitHub Actions، نتیجه در همین صفحه"],
-      ["نسخه پشتیبان", "کل سورس سایت در GitHub + استقرار خودکار با هر تغییر؛ بدون وابستگی به هیچ حساب پولی"],
+      ["میزبان", "Cloudflare Pages — رایگان، پهنای باند نامحدود، بدون نیاز به کارت بانکی"],
+      ["گواهی HTTPS", "Cloudflare — صدور و تمدید خودکار"],
+      ["DNS", "Cloudflare (رایگان) — NS در ایرنیک"],
+      ["اتوماسیون محتوا", "در حال بازطراحی — قبلاً GitHub Actions"],
+      ["پایش", "بررسی زنده از مرورگر شما در هر بازدید + به‌روزرسانی داده‌ها با هر استقرار"],
+      ["نسخه پشتیبان", "سورس کامل در GitHub + استقرار مستقیم روی Cloudflare Pages؛ بدون وابستگی به هیچ حساب پولی"],
     ],
     probeTitle: "بررسی مستقل از خود سایت (حتی اگر سایت برای شما باز نمی‌شود)",
     notAvailable: "در دسترس نیست",
     min: "دقیقه پیش",
     hourAgo: "ساعت پیش",
-    noData: "دادهٔ پایش هنوز تولید نشده است؛ اولین بررسی خودکار تا ۱۵ دقیقه دیگر اینجا ظاهر می‌شود.",
+    noData: "دادهٔ پایش هنوز تولید نشده است؛ با اولین استقرار سایت اینجا ظاهر می‌شود.",
     ms: "میلی‌ثانیه",
     pagesTitle: "بررسی صفحات کلیدی",
     externalTitle: "بررسی‌های جانبی",
-    autoNote: "این صفحه بخشی از خود سایت است؛ برای دیدن وضعیت مستقل از سایت، دادهٔ پایش را می‌توانید مستقیماً در GitHub ببینید.",
+    autoNote: "این صفحه بخشی از خود سایت است؛ برای دیدن وضعیت مستقل از سایت، دادهٔ خام پایش را می‌توانید مستقیماً در GitHub ببینید.",
     viewOnGithub: "مشاهده دادهٔ پایش در GitHub",
   },
   en: {
@@ -179,17 +196,17 @@ const T = {
     recheck: "Re-check now",
     lastRun: "Last checked",
     secondsAgo: "s ago",
-    monitorTitle: "Automated monitoring (every 15 min)",
-    monitorSub: "From GitHub Actions infrastructure, independent of the site's servers.",
+    monitorTitle: "Operational monitoring",
+    monitorSub: "Monitoring data is refreshed with every site deployment — independent of the hosting layer.",
     lastCheck: "Last automated check",
     uptime48: "48-hour uptime",
     avgLatency: "Average response time",
     lastDeploy: "Last successful deploy",
     sigHttps: "HTTPS redirect",
     sigDns: "DNS records",
-    sigDnsFull: "4 GitHub Pages records",
-    sigDnsOne: "1 record — single point of failure",
-    sigDnsPartial: (n: number) => `${n} of 4 records`,
+    sigDnsFull: "2 CNAME records → Cloudflare Pages",
+    sigDnsOne: "1 record — incomplete",
+    sigDnsPartial: (n: number) => `${n} records — incomplete`,
     sigIran: "Reachability from Iran",
     irOk: "OK (Tehran nodes)",
     irFail: "blocked/unreachable",
@@ -211,18 +228,18 @@ const T = {
     ],
     archTitle: "Hosting infrastructure",
     archItems: [
-      ["Host", "GitHub Pages — free forever, no card required"],
-      ["HTTPS certificate", "Let's Encrypt, issued and auto-renewed by GitHub"],
-      ["DNS", "ArvanCloud free DNS product"],
-      ["Content automation", "GitHub Actions + Groq free tier"],
-      ["Monitoring", "Every 15 minutes from GitHub Actions, results on this page"],
-      ["Backup", "Full site source on GitHub + automatic deploy on every change; no paid third-party dependency"],
+      ["Host", "Cloudflare Pages — free, unlimited bandwidth, no card required"],
+      ["HTTPS certificate", "Cloudflare — issued and auto-renewed automatically"],
+      ["DNS", "Cloudflare (free) — nameservers at IRNIC"],
+      ["Content automation", "Being redesigned — previously GitHub Actions"],
+      ["Monitoring", "Live browser checks on every visit + data refreshed with every deploy"],
+      ["Backup", "Full site source on GitHub + direct deploy to Cloudflare Pages; no paid third-party dependency"],
     ],
     probeTitle: "Independent checks (work even if the site does not open for you)",
     notAvailable: "not available",
     min: "min ago",
     hourAgo: "h ago",
-    noData: "Monitoring data not generated yet; the first automated check appears here within 15 minutes.",
+    noData: "Monitoring data not generated yet; it appears here with the first site deployment.",
     ms: "ms",
     pagesTitle: "Key page checks",
     externalTitle: "Ancillary checks",
@@ -463,12 +480,12 @@ export default function StatusDashboard({ locale }: { locale: Locale }) {
                 </li>
                 <li className={styles.checkRow}>
                   <span
-                    className={`${styles.pill} ${(dnsRec ?? 0) >= 4 ? styles.ok : dnsRec === 1 ? styles.fail : styles.pending}`}
+                    className={`${styles.pill} ${(dnsRec ?? 0) >= 2 ? styles.ok : dnsRec === 1 ? styles.fail : styles.pending}`}
                     aria-hidden="true"
                   />
                   <span className={styles.checkLabel}>{t.sigDns}</span>
                   <span className={styles.checkMeta} dir="ltr">
-                    {dnsRec === undefined ? "—" : dnsRec >= 4 ? t.sigDnsFull : dnsRec === 1 ? t.sigDnsOne : t.sigDnsPartial(dnsRec)}
+                    {dnsRec === undefined ? "—" : dnsRec >= 2 ? t.sigDnsFull : dnsRec === 1 ? t.sigDnsOne : t.sigDnsPartial(dnsRec)}
                   </span>
                 </li>
                 {irState !== undefined && (
@@ -553,7 +570,7 @@ export default function StatusDashboard({ locale }: { locale: Locale }) {
         <p className={styles.note}>
           {t.autoNote}{" "}
           <a
-            href="https://github.com/AmirMotefaker/amirmotefaker-site/tree/main/status"
+            href="https://raw.githubusercontent.com/AmirMotefaker/amirmotefaker-site/main/status/history.json"
             target="_blank"
             rel="noreferrer"
             dir="ltr"
