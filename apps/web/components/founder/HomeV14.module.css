@@ -22,40 +22,8 @@
   align-items: center;
 }
 
-.identity {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  font-family: var(--font-mono);
-  font-size: 12px;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--v14-accent);
-  border: 1px solid var(--v14-line);
-  border-radius: 999px;
-  padding: 8px 16px;
-  background: color-mix(in srgb, var(--v14-surface) 70%, transparent);
-}
-
-.identityDot {
-  position: relative;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--v14-accent);
-}
-
-.identityDot::after {
-  content: "";
-  position: absolute;
-  inset: -4px;
-  border-radius: 50%;
-  border: 1px solid var(--v14-accent);
-  animation: v14ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
-}
-
 .heroName {
-  margin: 20px 0 6px;
+  margin: 0 0 14px;
   font-size: clamp(15px, 1.8vw, 19px);
   font-weight: 700;
   color: var(--v14-dim);
@@ -389,6 +357,20 @@
   color: #ffffff;
   margin-bottom: 4px;
   direction: rtl;
+}
+
+/* Real product logo tiles: white app-icon tile so any brand mark stays visible */
+.boardMonogram[data-has-logo="1"] {
+  background: #ffffff;
+  border: 1px solid var(--v14-line-strong);
+  box-shadow: 0 2px 8px -2px rgba(0, 0, 0, 0.35);
+}
+
+.boardMonogram[data-has-logo="1"] img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  display: block;
 }
 
 .boardMonogram[data-hue="0"] { background: linear-gradient(135deg, #46e3c8, #1a9e8f); }
@@ -751,11 +733,6 @@
 
 /* ---------------------------------------------------------- responsive */
 
-@keyframes v14ping {
-  0% { transform: scale(0.6); opacity: 0.9; }
-  80%, 100% { transform: scale(1.9); opacity: 0; }
-}
-
 @media (max-width: 1000px) {
   .heroInner { grid-template-columns: 1fr; }
   .board { grid-template-columns: repeat(2, 1fr); }
@@ -773,13 +750,20 @@
   .metrics { grid-template-columns: 1fr 1fr; }
 }
 
+/* Mobile: the decorative "thinking console" is removed — the hero stays
+   clean (restyar.ir tier) and the portfolio board below already links every
+   product with its real logo. Desktop keeps the console as hero visual. */
+@media (max-width: 820px) {
+  .console { display: none; }
+  .heroInner { grid-template-columns: 1fr; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .boardCard,
   .newsCard,
   .primaryAction,
   .secondaryAction,
-  .consoleLine,
-  .identityDot::after {
+  .consoleLine {
     transition: none;
     animation: none;
   }

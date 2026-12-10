@@ -116,13 +116,35 @@
 .footerNews{font-weight:600}
 @media(max-width:1180px){.nav{gap:12px!important}.links>a,.productsTrigger{font-size:11.5px;padding-inline:6px}.brandCopy small{display:none}.megaMenu{width:min(700px,82vw)}.footerTop{grid-template-columns:1fr 1fr 1.4fr;gap:30px}.footerContact{grid-column:1/-1;display:grid;grid-template-columns:auto repeat(3,max-content) auto auto;align-items:center}.footerContact h3{margin:0}.footerContactCta{margin:0}.footerStatusLink{margin:0}}
 @media(max-width:900px){.nav{height:64px!important;grid-template-columns:minmax(0,1fr) auto auto!important;padding-inline:max(14px,env(safe-area-inset-left))!important;gap:10px!important}.links{display:none}.actions{display:flex}.actions .themeAction,.actions .iconAction:not(.mailAction){display:none}.actions .mailAction{width:44px;height:44px}.mobile{display:block}.brandCopy strong{font-size:13px}.brandCopy small{display:block;font-size:9px}.avatar{width:38px;height:38px}.mobilePanel,.mobileBackdrop{top:64px}.footer{margin-top:48px}.footerTop{grid-template-columns:1fr 1fr;gap:32px}.footerProductsBlock{grid-column:1/-1}.footerContact{grid-column:1/-1;display:flex}.footerContactCta{margin-top:10px;align-self:flex-start}.footerStatusLink{margin-top:2px}}
-@media(max-width:640px){.footerTop{grid-template-columns:1fr;padding-top:34px;gap:0}.footerIdentity,.footerContact{align-items:flex-start}.footerProductsBlock{grid-column:auto}.footerProductGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.footerBottom{min-height:78px;flex-direction:column;align-items:flex-start;justify-content:center;gap:8px}.footerLegal{gap:0}.footerPortfolioBadge strong{font-size:20px}
-/* v17: mobile footer rhythm — hairline-separated stacked sections */
-.footerTop>*+*{border-top:1px solid var(--shell-border);margin-top:22px;padding-top:22px}
-.footerNavBlock h3,.footerProductsBlock h3,.footerContact h3{font-size:13px;letter-spacing:.02em;color:var(--shell-text)}
-.footerIdentity>p{margin-top:14px}
-.footerSocials{margin-top:14px}}
-@media(max-width:480px){.brand{gap:8px}.brandCopy strong{font-size:12.5px}.mobileNav>a{font-size:15px}.footerProductGrid{grid-template-columns:1fr}.footerIdentity>p{max-width:none}.footerSocials{gap:6px}.footerSocial{width:44px;height:44px}}
+/* ===== v18: mobile footer — clean stacked sections (restyar-tier) ===== */
+@media(max-width:640px){
+.footer{margin-top:40px}
+.footerTop{grid-template-columns:1fr;padding-top:26px;gap:0}
+.footerTop>*+*{border-top:1px solid var(--shell-border);margin-top:20px;padding-top:20px}
+/* brand row: compact avatar + name/tagline */
+.footerIdentity,.footerContact{align-items:flex-start}
+.footerBrandTop{align-items:center}
+.footerIdentity>p{margin-top:10px;max-width:none;font-size:12px;line-height:1.9}
+/* socials: one even row, 44px tap targets */
+.footerSocials{margin-top:14px;display:grid;grid-template-columns:repeat(4,44px);gap:10px}
+.footerPortfolioBadge{margin-top:14px}
+.footerPortfolioBadge strong{font-size:20px}
+/* quick links: 2-column grid halves the height */
+.footerNavBlock h3,.footerProductsBlock h3,.footerContact h3{font-size:13px;letter-spacing:.02em;color:var(--shell-text);margin-bottom:12px}
+.footerNavLinks{grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+.footerNavLinks>a{min-height:42px;font-size:12.5px}
+/* products: stay 2-col compact cards */
+.footerProductsHead{margin-bottom:10px}
+.footerProductGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.footerProductLink{min-height:48px;padding:8px 10px}
+/* contact rows */
+.footerContact{gap:8px}
+.footerContactCta{margin-top:6px}
+/* bottom bar: centered, evenly wrapped legal links */
+.footerBottom{min-height:0;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding-block:16px}
+.footerLegal{justify-content:center;gap:0;flex-wrap:wrap}
+.footerDomain{letter-spacing:.04em}}
+@media(max-width:480px){.brand{gap:8px}.brandCopy strong{font-size:12.5px}.mobileNav>a{font-size:15px}.footerSocials{gap:8px}.footerProductGrid{gap:7px}}
 @media(max-width:360px){.brandCopy small{display:none}.mobileNav>a{min-height:50px;font-size:14.5px}.mobileCtas{gap:8px}.mobileCtaPrimary,.mobileCtaGhost{min-height:50px;font-size:14px}}
 :global([data-theme="light"]) .shell,:global(.light) .shell{--shell-bg:rgba(250,250,251,.97);--shell-text:#111114;--shell-muted:#5f6068;--shell-border:rgba(0,0,0,.15);--shell-hover:rgba(0,0,0,.055);--shell-accent:#5f7400}
 :global([data-theme="light"]) .megaMenu,:global(.light) .megaMenu{background:#fff}

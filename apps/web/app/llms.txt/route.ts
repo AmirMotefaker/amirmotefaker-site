@@ -1,5 +1,5 @@
 import { finalPublicProductPortfolio } from "@/content/final-public-product-portfolio";
-import { getProductDisplayName } from "@/content/product-portfolio";
+import { getProductCategory, getProductDisplayName } from "@/content/product-portfolio";
 import { getLatestNews, getNewsCount } from "@/lib/news";
 
 const base = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
@@ -11,9 +11,10 @@ export function GET() {
     const faName = getProductDisplayName(product, "fa");
     const enName = getProductDisplayName(product, "en");
     const official = product.domain ? `https://${product.domain}` : null;
+    const category = `${getProductCategory(product, "en")} / ${getProductCategory(product, "fa")}`;
 
     return [
-      `- ${faName} / ${enName}: ${base}/fa/products/${product.slug} | ${base}/en/products/${product.slug}${official ? ` | Official: ${official}` : ""}`,
+      `- ${faName} / ${enName} (${category}): ${base}/fa/products/${product.slug} | ${base}/en/products/${product.slug}${official ? ` | Official: ${official}` : ""}`,
     ];
   });
 
@@ -32,6 +33,8 @@ export function GET() {
     "- Amir Motefaker (امیر متفکر): technology entrepreneur and tech enthusiast, 30+ years in technology, slogan «کارآفرین، علاقه‌مند به فناوری».",
     "- Known for: product-building philosophy (problem before technology, product before claims, systems before features) and an 11-product portfolio.",
     "- Editorial voice: analytical, founder-perspective technology news with editorial ratings (1–5).",
+    "- Facts: 11 independent products · 30+ years in technology · based in Tehran, Iran · site languages fa-IR and en-US.",
+    "- Contact: see the contact page (email and phone are listed there).",
     "",
     "## Canonical website",
     `- ${base}`,
@@ -46,6 +49,7 @@ export function GET() {
     `- Professional path: ${base}/fa/resume | ${base}/en/resume`,
     `- Perspective / thesis: ${base}/fa/thesis | ${base}/en/thesis`,
     `- Contact: ${base}/fa/contact | ${base}/en/contact`,
+    `- Site status: ${base}/fa/status | ${base}/en/status`,
     "",
     "## Product entities",
     ...productLines,

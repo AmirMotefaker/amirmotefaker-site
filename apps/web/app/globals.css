@@ -15,9 +15,17 @@
   --cyan:#43e6ff;
   --grad:linear-gradient(90deg,var(--blue),var(--purple));
   --grad-soft:linear-gradient(135deg,rgba(79,124,255,.16),rgba(157,92,255,.10));
-  --font-fa:'Estedad Variable','Estedad',sans-serif;
-  --font-en:'Space Grotesk Variable','Space Grotesk',sans-serif;
-  --font-mono:'JetBrains Mono Variable','JetBrains Mono',monospace;
+  /* Vazirmatn everywhere for Persian text AND numerals (consistent fa digits on every page).
+     It is also appended to the en/mono stacks so any Persian glyph inside those
+     contexts (dates, counters, stats) renders in Vazirmatn instead of a random fallback.
+     --font-vazirmatn is the single source of truth also consumed by the legacy
+     experience-v2.css and founder-v13-polish.css rules (previously undefined,
+     which silently dropped the whole fa stack to Tahoma — the root cause of
+     inconsistent Persian numerals). */
+  --font-vazirmatn:'Vazirmatn Variable','Vazirmatn';
+  --font-fa:var(--font-vazirmatn),sans-serif;
+  --font-en:'Space Grotesk Variable','Space Grotesk',var(--font-vazirmatn),sans-serif;
+  --font-mono:'JetBrains Mono Variable','JetBrains Mono',var(--font-vazirmatn),monospace;
   --ease:cubic-bezier(.16,.8,.24,1);
 }
 
@@ -575,7 +583,7 @@ html[data-theme="dark"]{
   --accent-2:#49c6ff;
   --accent-3:#5877ff;
   --shadow:0 20px 70px rgba(0,0,0,.45);
-  --font-ui:'Estedad Variable','Estedad','Space Grotesk Variable','Space Grotesk',sans-serif;
+  --font-ui:'Vazirmatn Variable','Vazirmatn','Space Grotesk Variable','Space Grotesk',sans-serif;
   color-scheme:dark;
 }
 html[data-theme="light"]{
@@ -593,7 +601,7 @@ html[data-theme="light"]{
   --accent-2:#1aa6ff;
   --accent-3:#435bff;
   --shadow:0 20px 60px rgba(68,84,122,.16);
-  --font-ui:'Estedad Variable','Estedad','Space Grotesk Variable','Space Grotesk',sans-serif;
+  --font-ui:'Vazirmatn Variable','Vazirmatn','Space Grotesk Variable','Space Grotesk',sans-serif;
   color-scheme:light;
 }
 html{

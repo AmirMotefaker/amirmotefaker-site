@@ -26,6 +26,20 @@ const lifecycleLabels = {
   en: { live: "Live", development: "In development", discovery: "Discovery", concept: "Concept", "to-confirm": "To confirm" },
 } as const;
 
+/** Official product logos (fetched from each product's own domain, self-hosted
+ *  under /assets/logos/<slug>.png). Products whose sites expose no icon yet
+ *  (tasvia, vayran, darmic) fall back to a distinct letter monogram. */
+const PRODUCT_LOGOS = new Set([
+  "restyar",
+  "primesys",
+  "linkresan",
+  "farsio",
+  "fahmio",
+  "zobdino",
+  "idehjo",
+  "filmtrack",
+]);
+
 function lifecycle(status: Product["status"], locale: Locale) {
   return lifecycleLabels[locale][status];
 }
@@ -55,7 +69,6 @@ export default function HomeV14({ locale }: { locale: Locale }) {
   const newsCount = getNewsCount();
 
   const t = {
-    identity: fa ? "کارآفرین · علاقه‌مند به فناوری" : "Entrepreneur · Tech-savvy",
     name: fa ? "امیر متفکر" : "Amir Motefaker",
     headline: fa ? (
       <>
@@ -133,11 +146,7 @@ export default function HomeV14({ locale }: { locale: Locale }) {
       <section className={styles.hero}>
         <div className={`wrap ${styles.heroInner}`}>
           <div className={styles.heroCopy}>
-            <span className={styles.identity}>
-              <i className={styles.identityDot} />
-              {t.identity}
-            </span>
-            <p className={styles.heroName}>{t.name} — {fa ? "«" : "“"}{fa ? "کارآفرین، علاقه‌مند به فناوری" : "Entrepreneur & Tech Enthusiast"}{fa ? "»" : "”"}</p>
+            <p className={styles.heroName}>{t.name}</p>
             <h1 className={styles.headline}>{t.headline}</h1>
             <p className={styles.heroLead}>{t.lead}</p>
             <div className={styles.heroActions}>
@@ -251,6 +260,7 @@ export default function HomeV14({ locale }: { locale: Locale }) {
           {products.map((product, index) => {
             const name = getProductDisplayName(product, locale);
             const monogram = name.trim().charAt(0);
+            const hasLogo = PRODUCT_LOGOS.has(product.slug);
             return (
               <Link
                 key={product.slug}
@@ -258,8 +268,13 @@ export default function HomeV14({ locale }: { locale: Locale }) {
                 className={styles.boardCard}
                 data-status={product.status}
               >
-                <span className={styles.boardMonogram} data-hue={index % 6}>
-                  {monogram}
+                <span className={styles.boardMonogram} data-hue={index % 6} data-has-logo={hasLogo ? "1" : undefined}>
+                  {hasLogo ? (
+                    /* eslint-disable-next-line @next/next/no-img-element */
+                    <img src={`/assets/logos/${product.slug}.png`} alt="" width={30} height={30} loading="lazy" decoding="async" />
+                  ) : (
+                    monogram
+                  )}
                 </span>
                 <span className={styles.boardTitleRow}>
                   <strong className={styles.boardName}>{name}</strong>

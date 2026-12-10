@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
-import type { CSSProperties } from "react";
-import localFont from "next/font/local";
+import "@fontsource-variable/vazirmatn/wght.css";
 import "@fontsource-variable/space-grotesk/wght.css";
 import "@fontsource-variable/jetbrains-mono/wght.css";
 import "./globals.css";
@@ -12,16 +11,13 @@ import "./responsive-v17.css"; // mobile pro: focus rings, tap feedback, drawer/
 import ThemeBoot from "@/components/founder/ThemeBoot";
 
 /*
- * Persian: Estedad — a modern, geometric Persian/Latin variable font
- * (SIL OFL 1.1, https://github.com/aminabedi68/Estedad).
+ * Persian: Vazirmatn — the reference Persian UI typeface
+ * (SIL OFL 1.1, https://github.com/rastikerdar/vazirmatn).
+ * Used for ALL Persian text AND Persian numerals site-wide, so digits and
+ * letters are typographically consistent on every page, web and mobile.
  * English: Space Grotesk (via @fontsource-variable).
+ * Mono: JetBrains Mono, with Vazirmatn fallback for Persian glyphs.
  */
-const estedad = localFont({
-  src: "./fonts/Estedad-VF.ttf",
-  variable: "--font-estedad",
-  display: "swap",
-  weight: "100 900",
-});
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
 
@@ -120,15 +116,11 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const fontStyle = { "--font-fa": "var(--font-estedad)" } as CSSProperties;
-
   return (
     <html
       lang="fa"
       dir="rtl"
       suppressHydrationWarning
-      className={estedad.variable}
-      style={fontStyle}
     >
       <body>
         {/* Automatic http → https upgrade. GitHub Pages' "Enforce HTTPS"

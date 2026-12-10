@@ -4,6 +4,70 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2026-12-10 ~18:30 Tehran — V18: Vazirmatn typography unification, hero cleanup, real product logos, mobile footer rebuild, SEO/GEO pass
+
+Owner report (5 items) — all executed and verified live:
+
+1) TYPOGRAPHY ROOT CAUSE FIXED — Vazirmatn everywhere (fa text + numerals):
+- Root cause found: experience-v2.css and founder-v13-polish.css referenced
+  var(--font-vazirmatn) which was NEVER DEFINED — the entire fa font stack
+  silently fell back to Tahoma, so Persian digits rendered inconsistently
+  across pages/components.
+- Fix: --font-vazirmatn ('Vazirmatn Variable','Vazirmatn') now defined in
+  globals.css as the single source of truth; --font-fa/--font-en/--font-mono
+  and --font-ui all resolve through it. Estedad fully removed (localFont,
+  app/fonts/Estedad-VF.ttf deleted, -285KB). Vazirmatn self-hosted via
+  @fontsource-variable/vazirmatn (works in Iran, no CDN).
+- Verified live: document.fonts.check('Vazirmatn Variable') = true; arabic
+  woff2 subset (46KB) served 200 from the site's own origin.
+
+2) HERO CLEANUP (web + mobile): green blinking identity pill
+   («کارآفرین · علاقه‌مند به فناوری» with ping animation) removed from
+   HomeV14 hero; heroName line now shows only «امیر متفکر». Related CSS
+   (.identity/.identityDot/@keyframes v14ping) deleted.
+
+3) MOBILE: decorative «کنسول متفکر» terminal box removed at <=820px
+   (hero is now clean copy-only on phones, restyar.ir tier); desktop keeps
+   the console as the hero visual. Console no longer lists products on
+   mobile — the portfolio board below links every product with its logo.
+
+4) REAL PRODUCT LOGOS in the homepage portfolio board: official logos
+   fetched from each product's own domain (restyar, primesys, linkresan,
+   farsio, fahmio, zobdino, idehjo, filmtrack), normalized to 128x128
+   transparent PNGs, self-hosted at /assets/logos/<slug>.png, rendered on
+   white rounded app-icon tiles. Products whose sites expose no icon yet
+   (tasvia=coming-soon page, vayran, darmic) keep distinct letter
+   monograms. Previously فارسیو/فهمیو/فیلم‌ترک all showed «ف».
+   Verified live: 8 logo images 200 in fa homepage HTML.
+
+5) MOBILE FOOTER REBUILT (<=640px): compact brand row, bio, social icons
+   as even 44px-tap grid, quick links as 2-column grid (half the height),
+   product cards stay 2-column (was collapsing to 1-col at 480px),
+   compact contact block, centered bottom bar. Verified clean at 390px
+   and 360px — no overflow, no overlap (vision-model audit).
+
+6) SEO/GEO PROFESSIONAL PASS:
+- robots.txt: 21 explicit bot rules — classic search (Googlebot, Bingbot,
+  DuckDuckBot, YandexBot) + AI/GEO engines (GPTBot, OAI-SearchBot,
+  ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, Google-Extended,
+  PerplexityBot/User, meta-externalagent, Applebot-Extended, Amazonbot,
+  DuckAssistBot, cohere-ai, Qwantbot, YouBot, MistralAI-User) — all allow.
+- llms.txt enriched: per-product category (en/fa), entity facts line
+  (11 products, 30+ years, Tehran, fa-IR/en-US), status page added.
+- JSON-LD: SoftwareApplication nodes now carry sameAs -> official product
+  domain, operatingSystem Web, isAccessibleForFree (entity linking for
+  AI answers); Person/WebSite/ItemList/NewsArticle/BreadcrumbList/FAQPage
+  already in place.
+- _headers: immutable caching for /assets/*, edge caching for
+  sitemap/robots/llms/feed, security headers (nosniff, Referrer-Policy,
+  Permissions-Policy) — verified live in response headers.
+
+Deploy: direct upload 14,149 files -> Cloudflare Pages (a9f3b1e2-era
+build, deployment 1ee47bd8). Verified: /, /fa/, /en/, /fa/products(+11
+product pages via board links), /fa/news, /fa/about, /fa/contact,
+/fa/status, /llms.txt, /robots.txt, /sitemap.xml all 200; Vazirmatn
+woff2 + logo PNGs 200 from origin.
+
 ## 2026-12-10 ~17:30 Tehran — MOBILE PRO v17: drawer menu, header, footer & pagination rebuilt to restyar.ir tier
 
 Owner report: "خیلی بهتر شد ولی خیلی حرفه‌ای‌تر می‌خوام" + benchmark
