@@ -23,9 +23,13 @@
      which silently dropped the whole fa stack to Tahoma — the root cause of
      inconsistent Persian numerals). */
   --font-vazirmatn:'Vazirmatn Variable','Vazirmatn';
-  --font-fa:var(--font-vazirmatn),sans-serif;
-  --font-en:'Space Grotesk Variable','Space Grotesk',var(--font-vazirmatn),sans-serif;
-  --font-mono:'JetBrains Mono Variable','JetBrains Mono',var(--font-vazirmatn),monospace;
+  /* v19 typography unification (user request): ONE font for letters AND digits
+     everywhere — Vazirmatn is first in every stack, so Latin digits inside
+     "English-styled" or "mono-styled" elements no longer render in Space
+     Grotesk / JetBrains Mono. Vazirmatn ships full Latin + Persian glyphs. */
+  --font-fa:var(--font-vazirmatn),Tahoma,"Noto Sans Arabic",Arial,sans-serif;
+  --font-en:var(--font-vazirmatn),system-ui,Arial,sans-serif;
+  --font-mono:var(--font-vazirmatn),ui-monospace,monospace;
   --ease:cubic-bezier(.16,.8,.24,1);
 }
 

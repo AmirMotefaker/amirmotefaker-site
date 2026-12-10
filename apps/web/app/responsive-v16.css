@@ -63,8 +63,12 @@ html body [class*="__footerNavLinks"] > a {
   font-size: 13px;
 }
 
-/* Footer social icons: 34 -> 44px hit area */
-html body [class*="__footerSocial"] {
+/* Footer social icons: 34 -> 44px hit area.
+   NOTE: must exclude the container — its hashed class is `__footerSocials`,
+   which CONTAINS `__footerSocial` as a substring; without :not() this rule
+   also shrank the container itself to 44×44 and stacked all icons vertically
+   (the desktop footer "به هم ریخته" bug). */
+html body [class*="__footerSocial"]:not([class*="__footerSocials"]) {
   width: 44px;
   height: 44px;
 }
@@ -318,7 +322,7 @@ html body [class*="__footerContact"] > a {
 
 @media (min-width: 769px) and (max-width: 1080px) {
   /* compress the desktop scale a notch on narrow landscape tablets */
-  html body [class*="__section"] { padding-top: clamp(44px, 6vw, 72px); }
+  html body [class*="__section"]:not([class*="__sectionIntro"]):not([class*="__sectionTitle"]):not([class*="__sectionLead"]):not([class*="__sectionHead"]):not([class*="__sectionShell"]):not([class*="__sectionCard"]) { padding-top: clamp(44px, 6vw, 72px); }
   html body [class*="__boardCard"] { min-height: 180px; }
   html body [class*="__footerNavLinks"] > a { min-height: 36px; }
   /* product detail: 2-col capability grid already kicks in at 980;
@@ -331,6 +335,6 @@ html body [class*="__footerContact"] > a {
 @media (prefers-reduced-motion: reduce) {
   html body [class*="__boardCard"]:hover,
   html body [class*="__capCard"]:hover,
-  html body [class*="__footerSocial"]:hover,
+  html body [class*="__footerSocial"]:not([class*="__footerSocials"]):hover,
   html body [class*="__footerContactCta"]:hover { transform: none; }
 }

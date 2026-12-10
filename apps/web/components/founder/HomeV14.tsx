@@ -248,7 +248,8 @@ export default function HomeV14({ locale }: { locale: Locale }) {
       </section>
 
       {/* -------------------------------------------------------- PORTFOLIO */}
-      <section className={styles.section}>
+      {/* v19: hidden on mobile (≤820px) — see responsive-v19.css */}
+      <section className={`${styles.section} ${styles.portfolioSection}`}>
         <div className={`wrap ${styles.sectionIntro}`}>
           <span className={styles.eyebrow}>{t.portfolioEyebrow}</span>
           <div>
@@ -357,8 +358,9 @@ export default function HomeV14({ locale }: { locale: Locale }) {
       </section>
 
       {/* ------------------------------------------------------------ PROOF */}
+      {/* v19: hidden on mobile (≤820px) — see responsive-v19.css */}
       {evidence.length ? (
-        <section className={styles.section}>
+        <section className={`${styles.section} ${styles.proofSection}`}>
           <div className={`wrap ${styles.sectionIntro}`}>
             <span className={styles.eyebrow}>{t.proofEyebrow}</span>
             <div>

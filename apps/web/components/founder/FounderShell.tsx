@@ -188,7 +188,6 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
                 </a>
               ))}
             </div>
-            <div className={styles.footerPortfolioBadge}><strong>{productCount}</strong><span>{l.portfolioCount}</span></div>
           </div>
 
           <nav className={styles.footerNavBlock} aria-label={l.quickLinks}>
@@ -196,23 +195,9 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
             <div className={styles.footerNavLinks}>
               {navigation.map(item => <Link key={item.href} href={item.href}>{item.label}<span>↗</span></Link>)}
               <Link href={`/${locale}`}>{l.home}<span>↗</span></Link>
+              <Link href={`/${locale}/products`}>{l.products}<span>↗</span></Link>
             </div>
           </nav>
-
-          <div className={styles.footerProductsBlock}>
-            <div className={styles.footerProductsHead}>
-              <h3>{l.productLinks}</h3>
-              <Link href={`/${locale}/products`}>{l.explorePortfolio}<ArrowIcon /></Link>
-            </div>
-            <div className={styles.footerProductGrid}>
-              {brandRegistry.slice(0, 6).map(product => (
-                <Link key={product.slug} href={`/${locale}/products/${product.slug}`} className={styles.footerProductLink}>
-                  <strong>{productName(product)}</strong>
-                  <small dir={secondaryDirection}>{productSecondary(product)}</small>
-                </Link>
-              ))}
-            </div>
-          </div>
 
           <div className={styles.footerContact}>
             <h3>{l.contactBlock}</h3>

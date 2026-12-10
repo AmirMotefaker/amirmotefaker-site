@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+/* v19 typography: Vazirmatn is the ONLY font (letters + digits, fa + en,
+   web + mobile) — Space Grotesk / JetBrains Mono imports removed. */
 import "@fontsource-variable/vazirmatn/wght.css";
-import "@fontsource-variable/space-grotesk/wght.css";
-import "@fontsource-variable/jetbrains-mono/wght.css";
 import "./globals.css";
 import "./foundation-v14.css";
 import "./experience-v2.css";
 import "./founder-v13-polish.css";
 import "./responsive-v16.css"; // mobile & tablet overhaul (2026-12)
-import "./responsive-v17.css"; // mobile pro: focus rings, tap feedback, drawer/pagination companion (2026-12) — keep LAST
+import "./responsive-v17.css"; // mobile pro: focus rings, tap feedback, drawer/pagination companion (2026-12)
+import "./responsive-v19.css"; // v19: Vazirmatn-only typography, justify, image alignment, mobile home redesign (2026-12) — keep LAST
 import ThemeBoot from "@/components/founder/ThemeBoot";
 
 /*

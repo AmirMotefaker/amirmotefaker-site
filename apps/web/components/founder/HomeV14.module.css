@@ -913,3 +913,10 @@
   .metricsGrid { grid-template-columns: 1fr 1fr; gap: 12px; }
   .achievementsRow { grid-template-columns: 1fr 1fr; }
 }
+
+/* v19: section hooks — portfolio & proof sections are hidden on mobile by
+   responsive-v19.css (user request). Defined here so the module import
+   resolves; rules live in the global v19 layer. */
+.portfolioSection { position: relative; }
+.proofSection { position: relative; }
+.proofSection { }

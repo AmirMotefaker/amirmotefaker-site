@@ -1,6 +1,7 @@
 :root{
   --font-fa:var(--font-vazirmatn),Tahoma,"Noto Sans Arabic",Arial,sans-serif;
-  --font-en:"Space Grotesk Variable","Space Grotesk",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  /* v19: Vazirmatn first everywhere — letters and digits use ONE font */
+  --font-en:var(--font-vazirmatn),system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
   --focus:#8fb0ff;
   --bg:#070708;
   --surface:#101012;

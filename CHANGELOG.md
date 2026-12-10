@@ -4,6 +4,66 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2026-12-10 ~14:30 Tehran — V19: footer rebuilt to standard (products removed), desktop footer bug root-caused, Vazirmatn digits final fix, justify pass, mobile home curated redesign
+
+Owner report (5 items) — all executed, verified locally at 390/1280px
+and live (deploy e0ddd6d6):
+
+1) FONT — "اعداد هنوز متفاوت است" root cause: big numerals used
+   Space Grotesk (--font-en) and JetBrains Mono (--font-mono) stacks;
+   Latin digits inside them rendered in a different typeface than
+   Vazirmatn body text. Fix: Vazirmatn is now FIRST in every stack
+   (globals.css + experience-v2.css): --font-fa/--font-en/--font-mono
+   all resolve to 'Vazirmatn Variable' first. Space Grotesk +
+   JetBrains Mono @fontsource imports and packages removed entirely
+   (layout.tsx + package.json). ONE font for letters AND digits on
+   every page, web + mobile, fa + en. Verified live: 0 references to
+   the old fonts in production CSS.
+
+2) DESKTOP FOOTER "به هم ریخته" — ROOT CAUSE FOUND: responsive-v16.css
+   tap-target rule `html body [class*="__footerSocial"] {width:44px}`
+   substring-matched the CONTAINER's hashed class `__footerSocials`
+   too, shrinking it to 44×44 so all 10 social icons stacked
+   vertically down the right edge, overflowing the footer. Fixed with
+   `:not([class*="__footerSocials"])` (+ same guard on the hover rule).
+   Also: footer PRODUCTS block removed entirely (owner: "نیاز نیست در
+   فوتر محصولات باشد") and the portfolio badge dropped — the footer is
+   now the standard 3-column layout: identity+socials | quick links |
+   contact, plus the legal bottom bar. A "محصولات" link was added to
+   quick links so products stay reachable from the footer.
+
+3) MOBILE FOOTER REBUILT to standard footer anatomy: brand row →
+   socials (even 5×2 grid, 44px targets) → quick links (2-col) →
+   contact (one right-aligned column: email/phone/city rows +
+   full-width «تماس با ما» pill + status row) → centered legal bar.
+   No products, no extras.
+
+4) MOBILE HOMEPAGE — three sections removed per owner request
+   («اکوسیستم محصولات» portfolio board, «تحریریه فناوری» newsroom,
+   «شواهد اجرا» proof) at ≤820px via responsive-v19.css
+   (display:none — still in HTML for SEO, still on desktop).
+   Redesigned mobile home benchmarked on the world's best founder
+   sites (hero-as-MVP, strict hierarchy, compact proof, strong
+   closing CTA): full-width stacked CTAs, 2×2 proof-number chips,
+   2×2 metric cards, single-column achievements, tighter vertical
+   rhythm, centered full-width contact CTA. Page height 8136 → ~5500px.
+
+5) JUSTIFY + IMAGE ALIGNMENT ("جاستیفای متن و تصویر") site-wide:
+   responsive-v19.css justifies paragraphs and list items on the
+   homepage and ALL internal/dedicated pages (fa + en, with hyphens
+   for LTR), with exceptions where justification creates rivers
+   (card descriptions, achievement cards, console lines); images
+   capped at 100% width and centered in article body copy. Also
+   fixed two pre-existing substring-selector bugs: v16
+   `[class*="__section"]` hit __sectionIntro/Title/Lead as well
+   (extra padding inside sections on tablets), and v19's own
+   `[class*="__metrics"]`/`[class*="hero"]` selectors were scoped
+   with :not()/element guards.
+
+Deploy: wrangler pages deploy (12860 files), all key URLs + 11
+product pages verified 200 live; production CSS contains 0 old-font
+references and 0 products-in-footer markup.
+
 ## 2026-12-10 ~18:30 Tehran — V18: Vazirmatn typography unification, hero cleanup, real product logos, mobile footer rebuild, SEO/GEO pass
 
 Owner report (5 items) — all executed and verified live:
