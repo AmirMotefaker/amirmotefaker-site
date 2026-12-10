@@ -271,36 +271,42 @@
   padding: 2px 9px;
 }
 
-/* ------------------------------------------------------------ pagination */
+/* ------------------------------------------------------------ pagination (v17 pill buttons) */
 
 .pagination {
   display: flex;
   align-items: center;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 8px;
-  font-family: var(--font-mono);
+  gap: 7px;
+  font-family: var(--font-fa);
+  font-variant-numeric: tabular-nums;
+  margin-top: 12px;
 }
 
 .pagination a,
 .paginationWrap a {
-  min-width: 38px;
-  height: 38px;
+  min-width: 44px;
+  height: 44px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0 10px;
-  border: 1px solid var(--v14-line);
-  border-radius: 12px;
+  padding: 0 13px;
+  border: 1px solid var(--v14-line-strong);
+  border-radius: 999px;
   color: var(--v14-dim);
-  font-size: 13px;
-  transition: all 0.3s var(--v14-ease);
+  font-size: 14px;
+  font-weight: 600;
+  background: color-mix(in srgb, var(--v14-bg-elev) 72%, transparent);
+  transition: all 0.25s var(--v14-ease);
+  -webkit-tap-highlight-color: transparent;
 }
 
 .pagination a:hover,
 .paginationWrap a:hover {
   border-color: var(--v14-accent);
   color: var(--v14-text);
+  transform: translateY(-1px);
 }
 
 .activePage,
@@ -309,23 +315,43 @@
   color: #04110d;
   border-color: transparent;
   font-weight: 700;
+  box-shadow: 0 10px 28px rgba(70, 227, 200, 0.18);
 }
 
 .pageNav {
-  height: 38px;
+  height: 44px;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 0 14px;
-  border: 1px solid var(--v14-line);
-  border-radius: 12px;
+  justify-content: center;
+  gap: 7px;
+  padding: 0 18px;
+  border: 1px solid var(--v14-line-strong);
+  border-radius: 999px;
   color: var(--v14-dim);
-  font-size: 13px;
+  font-size: 13.5px;
+  font-weight: 600;
+  background: color-mix(in srgb, var(--v14-bg-elev) 72%, transparent);
+  transition: all 0.25s var(--v14-ease);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.pageNav:hover {
+  border-color: var(--v14-accent);
+  color: var(--v14-text);
+  transform: translateY(-1px);
+}
+
+.pageNav[aria-disabled="true"],
+.pageNavDisabled {
+  opacity: 0.38;
+  pointer-events: none;
 }
 
 .dots {
   color: var(--v14-faint);
-  padding-inline: 2px;
+  padding-inline: 3px;
+  font-size: 15px;
+  font-weight: 400;
 }
 
 /* -------------------------------------------------------- portfolio strip */
@@ -825,8 +851,8 @@
   align-items: center;
   gap: 6px;
   padding: 0 16px;
-  height: 38px;
-  border-radius: 12px;
+  height: 44px;
+  border-radius: 999px;
   border: 1px dashed var(--v14-line-strong);
   color: var(--v14-faint);
   font-size: 12px;
@@ -837,9 +863,18 @@
   font-weight: 700;
 }
 
-.pageNavDisabled {
-  opacity: 0.35;
-  pointer-events: none;
+.pageNavLabel {
+  white-space: nowrap;
+}
+
+/* desktop/mobile page windows (display:contents keeps the wrapper out of
+   the flex layout so children flow straight into .pagination) */
+.paginationDesktop {
+  display: contents;
+}
+
+.paginationMobile {
+  display: none;
 }
 
 /* article rating block */
@@ -884,4 +919,52 @@
   color: var(--v14-dim);
   margin: 2px 0 0;
   padding: 0 2px;
+}
+
+/* ============================================ v17 mobile pagination (LAST — wins the cascade over the base rules above) */
+
+@media (max-width: 640px) {
+  /* buttons on ONE row (prev · numbers · next); the "صفحه N از M" indicator
+     drops to its own centered line below so nothing wraps into orphans */
+  .pagination.pagination {
+    gap: 5px;
+  }
+  .pagination .pageNav {
+    padding: 0;
+    min-width: 42px;
+    height: 42px;
+    flex: none;
+  }
+  .pagination .pageNavLabel {
+    display: none;
+  }
+  .pagination .paginationDesktop {
+    display: none;
+  }
+  .pagination .paginationMobile {
+    display: contents;
+  }
+  .pagination .pageIndicator {
+    order: 10;
+    flex-basis: 100%;
+    height: auto;
+    padding: 6px 0 0;
+    border: 0;
+    justify-content: center;
+    font-size: 12px;
+  }
+  .pagination a,
+  .pagination .paginationWrap a {
+    min-width: 38px;
+    height: 42px;
+    flex: none;
+  }
+  .pagination .paginationWrap {
+    display: inline-flex;
+    align-items: center;
+  }
+  .pagination .dots {
+    font-size: 12px;
+    padding-inline: 1px;
+  }
 }

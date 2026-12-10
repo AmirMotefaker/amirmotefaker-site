@@ -7,7 +7,8 @@ import "./globals.css";
 import "./foundation-v14.css";
 import "./experience-v2.css";
 import "./founder-v13-polish.css";
-import "./responsive-v16.css"; // mobile & tablet overhaul (2026-12) — keep LAST
+import "./responsive-v16.css"; // mobile & tablet overhaul (2026-12)
+import "./responsive-v17.css"; // mobile pro: focus rings, tap feedback, drawer/pagination companion (2026-12) — keep LAST
 import ThemeBoot from "@/components/founder/ThemeBoot";
 
 /*

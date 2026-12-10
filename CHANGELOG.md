@@ -1,8 +1,90 @@
-# CHANGELOG — AmirMotefaker.ir (November 27 – December 9, 2026)
+# CHANGELOG — AmirMotefaker.ir (November 27 – December 10, 2026)
 
 Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
+
+## 2026-12-10 ~17:30 Tehran — MOBILE PRO v17: drawer menu, header, footer & pagination rebuilt to restyar.ir tier
+
+Owner report: "خیلی بهتر شد ولی خیلی حرفه‌ای‌تر می‌خوام" + benchmark
+reference: restyar.ir mobile experience (professional hamburger drawer,
+header, footer, pagination). Executed a second, design-level pass on
+top of v16's structural fixes.
+
+BENCHMARK ANALYSIS (evidence-driven):
+- restyar.ir crawled at iPhone 14 (390px) with headless browser:
+  header anatomy (announcement bar, dark 64px bar, logo+phone+hamburger),
+  drawer pattern (content-height dark sheet under the header, page dimmed
+  behind, hairline-separated 54-64px rows, expandable submenus with
+  rotating chevrons, stacked pill CTAs at the bottom, phone row), footer
+  anatomy (single column, hairline-separated blocks, circular social
+  icons), flat large-radius cards, pill buttons everywhere.
+- Current site audited the same way + vision model: hamburger bars thin
+  (1.5px), menu = bare full-screen text list (no separators, no CTAs,
+  22 product cards dumped as a wall), news pagination 38px squares with
+  mono font (no Persian digits), light-theme footer CTA rendered
+  black-on-black (contrast ~1:1), drawer closed-state leaked DOM-visible
+  panel in first build (caught and fixed pre-deploy).
+
+SHIPPED (all verified live at 360/390/820/1280px, dark+light, fa+en):
+
+1. MOBILE DRAWER (components/founder/FounderShell.tsx +
+   FounderShell.module.css, rewritten):
+   - content-height sheet below the 64px header + dimmed blur backdrop
+     that closes the menu on tap (backdrop is a second <summary> —
+     pure HTML, no JS needed)
+   - 8 nav rows (خانه، اخبار، یادداشت‌ها، نگاه من، مسیر حرفه‌ای، درباره،
+     وضعیت سایت، تماس با ما) with 1px hairline separators + muted
+     chevrons (flipped for LTR)
+   - products accordion (nested <details>) with lime count badge «۱۱»,
+     rotating chevron, 11 indented bilingual rows + lime "مشاهده همه
+     محصولات" link — replaces the old 22-card wall
+   - stacked pill CTAs: lime primary «تماس با ما» (52px) + ghost
+     «مشاهده همه محصولات»; contact rows (phone + email, LTR values,
+     lime icons); theme + language pills side by side
+   - new MobileMenuCloser.tsx (client): closes drawer on route change
+     (a link tap no longer leaves the menu open over the next page) +
+     Escape key; drawer itself still works with JS disabled
+   - hamburger rebuilt: 46px hit area, 2px bars, asymmetric middle bar,
+     clean morph to X; active press feedback; safe-area padding
+   - closed-state hard-hide rule (.mobile:not([open])>*:not(summary))
+     because display:flex on the panel defeats the UA's details hiding
+
+2. HEADER: on ≤900px the mail action (44px) now stays beside the
+   hamburger like restyar's phone slot — theme/locale icons remain in
+   the drawer.
+
+3. PAGINATION v2 (NewsExperience.module.css + both news pages):
+   - 44px pill buttons (42px numbers on phones), gradient active state
+     with glow, hover lift, Persian-digit font (Estedad — JetBrains Mono
+     has no Persian digits)
+   - mobile: one tidy row (prev-circle · numbers · next-circle) with
+     "صفحه N از M" as a centered line below — no more orphan wrapping
+   - responsive window: desktop shows [1 … n-1 n n+1 … 79], mobile
+     drops the leading "1 …" pair on deep pages (PageWindow component
+     renders both, CSS toggles) — verified single-row at 360px on
+     page 40
+   - news index (page 1) now has prev/next + page indicator like the
+     deep pages (was numbers-only with a broken filter)
+
+4. FOOTER: mobile sections now hairline-separated with a consistent
+   22px rhythm, headings 13px, social icons 44px.
+
+5. LIGHT THEME (pre-existing bugs found by the audit, fixed):
+   - footer «تماس با ما» pill was black-on-black → now dark bg + near-
+     white text (8.5:1)
+   - drawer hairlines were invisible (hardcoded white) → theme tokens
+   - --shell-accent in light = olive #5f7400 (readable lime family),
+     stronger borders/hairlines, ghost CTA border 24% black
+
+6. GLOBAL (app/responsive-v17.css, new, imported last): consistent
+   lime focus-visible rings (no browser blue boxes), tap-highlight
+   removed, "/" search kbd hint hidden on touch devices, press-scale
+   feedback on cards/rows for touch, iOS safe-area on the footer bar.
+
+QA: geometry-verified (no element overlaps), VLM-rated drawer/pagination
+PASS at restyar tier; 11 live URLs 200 after deploy aab0d39c; EN LTR
+mirror verified; no console errors.
 
 ## 2026-12-10 ~16:30 Tehran — FULL mobile & tablet responsive overhaul (v16) after visual audit
 

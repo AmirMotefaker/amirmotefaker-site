@@ -47,6 +47,7 @@ const labels = {
     view: "خواندن خبر",
     latest: "تازه‌ترین مطالب",
     page: "صفحه",
+    ofPages: "از",
     prev: "قبلی",
     next: "بعدی",
     first: "اول",
@@ -73,6 +74,7 @@ const labels = {
     view: "Read story",
     latest: "Latest stories",
     page: "Page",
+    ofPages: "of",
     prev: "Previous",
     next: "Next",
     first: "First",
@@ -228,25 +230,38 @@ export default async function NewsPage({ params }: { params: Promise<{ locale: s
           ))}
         </div>
 
-        {totalPages > 1 ? (
-          <nav className={styles.pagination} aria-label={l.page}>
-            {Array.from({ length: totalPages })
-              .map((_, i) => i + 1)
-              .filter((n) => n === 1 || n === 2 || n === 3 || n === totalPages || Math.abs(n - 1) <= 1)
-              .map((n, i, arr) => (
+        {totalPages > 1 ? (() => {
+          const page = 1;
+          const pageHref = (n: number) => (n === 1 ? `/${locale}/news` : `/${locale}/news/page/${n}`);
+          const windowPages = [...new Set([1, 2, 3, totalPages])]
+            .filter((n) => n >= 1 && n <= totalPages)
+            .sort((a, b) => a - b);
+          return (
+            <nav className={styles.pagination} aria-label={l.page}>
+              <span className={`${styles.pageNav} ${styles.pageNavDisabled}`} aria-disabled="true">
+                <span aria-hidden>‹</span> <span className={styles.pageNavLabel}>{l.prev}</span>
+              </span>
+              <span className={styles.pageIndicator}>
+                {l.page} <b>{formatSiteNumber(page, locale)}</b> {l.ofPages} <b>{formatSiteNumber(totalPages, locale)}</b>
+              </span>
+              {windowPages.map((n, i, arr) => (
                 <span key={n} className={styles.paginationWrap}>
                   {i > 0 && arr[i - 1] !== n - 1 ? <b className={styles.dots}>…</b> : null}
                   <Link
-                    href={n === 1 ? `/${locale}/news` : `/${locale}/news/page/${n}`}
-                    aria-current={n === 1 ? "page" : undefined}
-                    className={n === 1 ? styles.activePage : undefined}
+                    href={pageHref(n)}
+                    aria-current={n === page ? "page" : undefined}
+                    className={n === page ? styles.activePage : undefined}
                   >
                     {formatSiteNumber(n, locale)}
                   </Link>
                 </span>
               ))}
-          </nav>
-        ) : null}
+              <Link href={pageHref(2)} className={styles.pageNav} aria-label={l.next}>
+                <span className={styles.pageNavLabel}>{l.next}</span> <span aria-hidden>›</span>
+              </Link>
+            </nav>
+          );
+        })() : null}
 
         <aside className={styles.portfolioLink}>
           <span>{l.fromNewsToProduct}</span>

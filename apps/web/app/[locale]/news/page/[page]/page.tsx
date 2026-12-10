@@ -89,6 +89,39 @@ export async function generateMetadata({
   };
 }
 
+/** Numbered page window with ellipses. Rendered twice (desktop + mobile
+ *  windows) and toggled by CSS so phones never overflow the pill row. */
+function PageWindow({
+  pages,
+  page,
+  pageHref,
+  locale,
+  className,
+}: {
+  pages: number[];
+  page: number;
+  pageHref: (n: number) => string;
+  locale: Locale;
+  className?: string;
+}) {
+  return (
+    <span className={className}>
+      {pages.map((n, i, arr) => (
+        <span key={n} className={styles.paginationWrap}>
+          {i > 0 && arr[i - 1] !== n - 1 ? <b className={styles.dots}>…</b> : null}
+          <Link
+            href={pageHref(n)}
+            aria-current={n === page ? "page" : undefined}
+            className={n === page ? styles.activePage : undefined}
+          >
+            {formatSiteNumber(n, locale)}
+          </Link>
+        </span>
+      ))}
+    </span>
+  );
+}
+
 export default async function NewsListPage({ params }: { params: Promise<{ locale: string; page: string }> }) {
   const { locale: raw, page: rawPage } = await params;
   const locale: Locale = raw === "en" ? "en" : "fa";
@@ -99,7 +132,15 @@ export default async function NewsListPage({ params }: { params: Promise<{ local
   if (page !== requested || requested < 2) notFound();
 
   const pageHref = (n: number) => (n === 1 ? `/${locale}/news` : `/${locale}/news/page/${n}`);
-  const windowPages = [...new Set([1, 2, page - 1, page, page + 1, totalPages])]
+  // desktop window: first, neighbours, last — mobile window drops the leading
+  // "1 …" pair on deep pages so the pill row always fits a 360px phone
+  const desktopPages = [...new Set([1, page - 1, page, page + 1, totalPages])]
+    .filter((n) => n >= 1 && n <= totalPages)
+    .sort((a, b) => a - b);
+  const mobilePages = (page <= 3
+    ? [...new Set([1, 2, 3, totalPages])]
+    : [...new Set([page - 1, page, page + 1, totalPages])]
+  )
     .filter((n) => n >= 1 && n <= totalPages)
     .sort((a, b) => a - b);
 
@@ -147,26 +188,22 @@ export default async function NewsListPage({ params }: { params: Promise<{ local
             href={pageHref(Math.max(1, page - 1))}
             className={`${styles.pageNav} ${page <= 1 ? styles.pageNavDisabled : ""}`}
             aria-disabled={page <= 1}
+            aria-label={l.prev}
           >
-            <span aria-hidden>‹</span> {l.prev}
+            <span aria-hidden>‹</span> <span className={styles.pageNavLabel}>{l.prev}</span>
           </Link>
           <span className={styles.pageIndicator}>
             {l.page} <b>{formatSiteNumber(page, locale)}</b> {l.ofPages} <b>{formatSiteNumber(totalPages, locale)}</b>
           </span>
-          {windowPages.map((n, i, arr) => (
-            <span key={n} className={styles.paginationWrap}>
-              {i > 0 && arr[i - 1] !== n - 1 ? <b className={styles.dots}>…</b> : null}
-              <Link href={pageHref(n)} aria-current={n === page ? "page" : undefined} className={n === page ? styles.activePage : undefined}>
-                {formatSiteNumber(n, locale)}
-              </Link>
-            </span>
-          ))}
+          <PageWindow pages={desktopPages} page={page} pageHref={pageHref} locale={locale} className={styles.paginationDesktop} />
+          <PageWindow pages={mobilePages} page={page} pageHref={pageHref} locale={locale} className={styles.paginationMobile} />
           <Link
             href={pageHref(Math.min(totalPages, page + 1))}
             className={`${styles.pageNav} ${page >= totalPages ? styles.pageNavDisabled : ""}`}
             aria-disabled={page >= totalPages}
+            aria-label={l.next}
           >
-            {l.next} <span aria-hidden>›</span>
+            <span className={styles.pageNavLabel}>{l.next}</span> <span aria-hidden>›</span>
           </Link>
         </nav>
       </section>

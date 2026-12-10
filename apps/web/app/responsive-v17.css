@@ -1,0 +1,87 @@
+/* ============================================================================
+   RESPONSIVE v17 — "mobile pro" layer (2026-12-10)
+   Amir Motefaker · amirmotefaker.ir
+   ----------------------------------------------------------------------------
+   Companion to the v17 shell/drawer/pagination rebuild:
+   • global focus rings (no browser-default blue boxes on tap/keyboard focus)
+   • no grey tap-flash rectangles on iOS/Android
+   • desktop-only affordances (keyboard "/" hint) hidden on touch devices
+   • small cross-page touch & polish fixes surfaced by the restyar.ir-level
+     mobile audit (header, drawer menu, footer, pagination are styled in
+   FounderShell.module.css + NewsExperience.module.css — this file only
+   covers what those modules cannot reach).
+   ========================================================================== */
+
+/* ------------------------------------------------ focus rings (both themes) */
+
+/* One consistent, brand-colored ring for keyboard focus; tapping never
+   flashes the old blue rectangle. Some v14 rules set outline:none without
+   a focus-visible replacement — this restores it globally. */
+:where(a, button, summary, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid #c9ff4a;
+  outline-offset: 2px;
+}
+
+html[data-theme="light"] :where(a, button, summary, input, select, textarea, [tabindex]):focus-visible {
+  outline-color: #5f7400;
+}
+
+/* ------------------------------------------------ touch ergonomics */
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body,
+a,
+button,
+summary,
+[role="button"] {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* ------------------------------------------------ desktop-only affordances */
+
+/* The "/" keyboard shortcut hint next to the news search trigger is
+   meaningless on touch devices and reads like a rendering bug. */
+@media (hover: none) and (pointer: coarse) {
+  .news-search-trigger kbd {
+    display: none;
+  }
+}
+
+/* ------------------------------------------------ active feedback on touch */
+
+/* Gentle press feedback for primary tappable cards/rows on phones
+   (where :hover cannot fire), mirroring native app behavior. */
+@media (hover: none) and (pointer: coarse) {
+  html body [class*="__boardCard"]:active,
+  html body [class*="__newsCard"]:active,
+  html body [class*="__newsItem"]:active,
+  html body [class*="__footerProductLink"]:active,
+  html body [class*="__footerNavLinks"] > a:active,
+  html body [class*="__mobileProductsList"] > a:active {
+    transform: scale(0.985);
+    transition: transform 0.12s ease;
+  }
+}
+
+/* ------------------------------------------------ safe-area & momentum */
+
+/* Respect the iOS home-indicator strip on the footer's legal bar. */
+@supports (padding: max(0px)) {
+  @media (max-width: 768px) {
+    html body footer .wrap:last-child {
+      padding-bottom: max(14px, env(safe-area-inset-bottom));
+    }
+  }
+}
+
+/* Reduced-motion parity for everything this layer introduces. */
+@media (prefers-reduced-motion: reduce) {
+  html body [class*="__boardCard"]:active,
+  html body [class*="__newsCard"]:active,
+  html body [class*="__newsItem"]:active {
+    transform: none;
+  }
+}

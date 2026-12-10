@@ -293,9 +293,10 @@ html body [class*="__footerContact"] > a {
   html body [class*="__footerLegal"] { gap: 0 4px; }
   html body [class*="__footerLegal"] > a { padding: 8px 8px; font-size: 12px; }
 
-  /* Mobile panel menu: generous rows at every phone width */
-  html body [class*="__mobilePanel"] nav > a { min-height: 48px; font-size: 15px; }
-  html body [class*="__mobileProducts"] a { min-height: 44px; }
+  /* Mobile panel menu: v17 drawer styles live in FounderShell.module.css —
+     only align touch minimums here (v17 rows are 54px/47px by design) */
+  html body [class*="__mobileNav"] > a { min-height: 54px; }
+  html body [class*="__mobileProductsList"] > a { min-height: 47px; }
 
   /* Status dashboard + misc cards */
   html body [class*="__checkRow"] { min-height: 40px; }

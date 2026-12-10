@@ -6,6 +6,7 @@ import ThemeToggle from "@/components/founder/ThemeToggle";
 import AuthAction from "@/components/founder/AuthAction";
 import LocaleSwitch from "@/components/founder/LocaleSwitch";
 import { SocialGlyph, getSocialBrands } from "@/components/founder/SocialIcons";
+import MobileMenuCloser from "@/components/founder/MobileMenuCloser";
 import { formatSiteYear, localeDigits } from "@/lib/locale-format";
 import styles from "./FounderShell.module.css";
 import megaFix from "./FounderMegaMenuFix.module.css";
@@ -40,7 +41,11 @@ const labels = {
 
 const GlobeIcon = () => <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3c2.2 2.4 3.3 5.4 3.3 9S14.2 18.6 12 21c-2.2-2.4-3.3-5.4-3.3-9S9.8 5.4 12 3Z"/></svg>;
 const MailIcon = () => <svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4 7l8 6 8-6"/></svg>;
+const PhoneIcon = () => <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>;
 const ArrowIcon = () => <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10M11 6l4 4-4 4"/></svg>;
+
+/** 09127893644 -> "0912 789 3644" (groups read naturally in LTR) */
+const formatPhoneDisplay = (phone: string) => phone.replace(/(\d{4})(\d{3})(\d{4})/, "$1 $2 $3");
 
 export default function FounderShell({ locale, children }: { locale: Locale; children: React.ReactNode }) {
   const l = labels[locale];
@@ -104,25 +109,67 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
           <div className={styles.actions}>
             <span className={styles.themeAction}><ThemeToggle locale={locale}/></span>
             <LocaleSwitch locale={locale} className={styles.iconAction} ariaLabel={l.languageSwitch}><GlobeIcon/></LocaleSwitch>
-            <Link href={`/${locale}/contact`} className={styles.iconAction} aria-label={l.contact}><MailIcon/></Link>
+            <Link href={`/${locale}/contact`} className={`${styles.iconAction} ${styles.mailAction}`} aria-label={l.contact}><MailIcon/></Link>
             <AuthAction locale={locale} className={styles.iconAction} />
           </div>
 
-          <details className={styles.mobile}>
-            <summary aria-label={l.menu}><span className={styles.menuIcon}><i/><i/><i/></span></summary>
+          <details className={`${styles.mobile} mobile-menu-details`}>
+            <summary className={styles.menuSummary} aria-label={l.menu}>
+              <span className={styles.menuIcon} aria-hidden="true"><i/><i/><i/></span>
+            </summary>
+            {/* second <summary>: a tap anywhere on the dimmed backdrop closes the menu (pure HTML, no JS) */}
+            <summary className={styles.mobileBackdrop} aria-hidden="true" tabIndex={-1} />
             <div className={styles.mobilePanel}>
-              <nav>
-                <Link href={`/${locale}/products`}>{l.products}</Link>
-                {navigation.map(item => <Link key={item.href} href={item.href}>{item.label}</Link>)}
-                <AuthAction locale={locale} variant="mobile" />
-              </nav>
-              <div className={styles.mobileProducts}>{brandRegistry.map(product => <Link key={product.slug} href={`/${locale}/products/${product.slug}`}><strong>{productName(product)}</strong><small dir={secondaryDirection}>{productSecondary(product)}</small></Link>)}</div>
-              <div className={styles.mobileTheme}><ThemeToggle locale={locale}/></div>
-              <div className={styles.mobileUtilities}><LocaleSwitch locale={locale} ariaLabel={l.languageSwitch}>{l.languageSwitch}</LocaleSwitch></div>
+              <div className={styles.mobilePanelScroll}>
+                <nav className={styles.mobileNav} aria-label={l.menu}>
+                  <Link href={`/${locale}`}>{l.home}<span className={styles.mobileNavArrow} aria-hidden="true"><ArrowIcon/></span></Link>
+                  <Link href={`/${locale}/news`}>{l.news}<span className={styles.mobileNavArrow} aria-hidden="true"><ArrowIcon/></span></Link>
+                  <Link href={`/${locale}/notes`}>{l.notes}<span className={styles.mobileNavArrow} aria-hidden="true"><ArrowIcon/></span></Link>
+                  <Link href={`/${locale}/thesis`}>{l.thesis}<span className={styles.mobileNavArrow} aria-hidden="true"><ArrowIcon/></span></Link>
+                  <Link href={`/${locale}/resume`}>{l.timeline}<span className={styles.mobileNavArrow} aria-hidden="true"><ArrowIcon/></span></Link>
+                  <Link href={`/${locale}/about`}>{l.about}<span className={styles.mobileNavArrow} aria-hidden="true"><ArrowIcon/></span></Link>
+                  <Link href={`/${locale}/status`}>{l.status}<span className={styles.mobileNavArrow} aria-hidden="true"><ArrowIcon/></span></Link>
+                  <Link href={`/${locale}/contact`}>{l.contact}<span className={styles.mobileNavArrow} aria-hidden="true"><ArrowIcon/></span></Link>
+                </nav>
+
+                <details className={styles.mobileProducts}>
+                  <summary>
+                    <span className={styles.mobileProductsLabel}>{l.products}</span>
+                    <b className={styles.mobileProductsCount}>{productCount}</b>
+                    <span className={styles.productsChevron} aria-hidden="true" />
+                  </summary>
+                  <div className={styles.mobileProductsList}>
+                    {brandRegistry.map(product => (
+                      <Link key={product.slug} href={`/${locale}/products/${product.slug}`}>
+                        <strong>{productName(product)}</strong>
+                        <small dir={secondaryDirection}>{productSecondary(product)}</small>
+                      </Link>
+                    ))}
+                    <Link href={`/${locale}/products`} className={styles.mobileProductsAll}>{l.explorePortfolio}<ArrowIcon/></Link>
+                  </div>
+                </details>
+
+                <div className={styles.mobileCtas}>
+                  <Link href={`/${locale}/contact`} className={styles.mobileCtaPrimary}>{l.contact}<MailIcon/></Link>
+                  <Link href={`/${locale}/products`} className={styles.mobileCtaGhost}>{l.explorePortfolio}<ArrowIcon/></Link>
+                </div>
+
+                <div className={styles.mobileContact}>
+                  <a href={`tel:${founder.phoneHref}`}><PhoneIcon/><span className={styles.ltrValue}>{fa ? localeDigits(formatPhoneDisplay(founder.phone), locale) : formatPhoneDisplay(founder.phone)}</span></a>
+                  <a href={`mailto:${founder.email}`}><MailIcon/><span className={styles.ltrValue}>{founder.email}</span></a>
+                </div>
+
+                <div className={styles.mobileUtils}>
+                  <ThemeToggle locale={locale}/>
+                  <LocaleSwitch locale={locale} className={styles.mobileUtilLink} ariaLabel={l.languageSwitch}><GlobeIcon/><span>{l.languageSwitch}</span></LocaleSwitch>
+                </div>
+              </div>
             </div>
           </details>
         </nav>
       </header>
+
+      <MobileMenuCloser />
 
       {children}
 
