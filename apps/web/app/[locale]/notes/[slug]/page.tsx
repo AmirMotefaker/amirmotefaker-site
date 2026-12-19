@@ -9,9 +9,21 @@ import {
 } from "@/lib/daily-notes";
 import { founder, type Locale } from "@/content/founder-site";
 import { formatSiteDate, formatSiteNumber } from "@/lib/locale-format";
+import PageBackdrop from "@/components/founder/PageBackdrop";
 import styles from "./NoteArticle.module.css";
 
 const base = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
+
+/** v21: faint full-page backdrop ، three editorial photos rotated by slug. */
+const NOTE_BACKDROPS = [
+  "/assets/backgrounds/notes/note-1.jpg",
+  "/assets/backgrounds/notes/note-2.jpg",
+  "/assets/backgrounds/notes/note-3.jpg",
+];
+function noteBackdropSrc(slug: string): string {
+  const hash = [...slug].reduce((acc, ch) => acc + ch.charCodeAt(0), 0);
+  return NOTE_BACKDROPS[hash % NOTE_BACKDROPS.length];
+}
 
 export function generateStaticParams() {
   return getDailyNotes().flatMap((note) => [
@@ -145,9 +157,11 @@ export default async function NoteArticlePage({ params }: { params: Promise<{ lo
 
   return (
     <main className={styles.page}>
+      {/* v21: faint full-page photo backdrop (rotated per note) */}
+      <PageBackdrop src={noteBackdropSrc(note.slug)} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-      {/* Cover band — dedicated editorial identity for daily notes */}
+      {/* Cover band ، dedicated editorial identity for daily notes */}
       <section className={styles.cover}>
         <div className={`wrap ${styles.coverInner}`}>
           <nav className={styles.breadcrumb} aria-label="Breadcrumb">
@@ -183,7 +197,7 @@ export default async function NoteArticlePage({ params }: { params: Promise<{ lo
         </div>
       </section>
 
-      {/* Body — reading column with a sticky rail of related notes */}
+      {/* Body ، reading column with a sticky rail of related notes */}
       <div className={`wrap ${styles.bodyWrap}`}>
         <article className={styles.article} dir={fa ? "rtl" : "ltr"}>
           {note.rating >= 1 ? (

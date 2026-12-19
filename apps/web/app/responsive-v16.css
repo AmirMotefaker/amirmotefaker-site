@@ -1,5 +1,5 @@
 /* ============================================================================
-   RESPONSIVE v16 — Mobile & tablet experience overhaul (2026-12-10)
+   RESPONSIVE v16 ، Mobile & tablet experience overhaul (2026-12-10)
    Amir Motefaker · amirmotefaker.ir
    ----------------------------------------------------------------------------
    Built from a full visual audit of the live site at 390px (iPhone 14),
@@ -17,7 +17,7 @@
    R9  Footer: denser, larger legal/social taps, no cramped rows
    R10 News list: readable meta, wider tag pills
 
-   CSS-module classes are targeted via html body [class*="__name"] — the hashed class
+   CSS-module classes are targeted via html body [class*="__name"] ، the hashed class
    always embeds the original name (e.g. HomeV14-module__E4WsuG__board),
    so these selectors are stable across rebuilds.
    This file is imported LAST in app/layout.tsx and therefore wins ties.
@@ -64,7 +64,7 @@ html body [class*="__footerNavLinks"] > a {
 }
 
 /* Footer social icons: 34 -> 44px hit area.
-   NOTE: must exclude the container — its hashed class is `__footerSocials`,
+   NOTE: must exclude the container ، its hashed class is `__footerSocials`,
    which CONTAINS `__footerSocial` as a substring; without :not() this rule
    also shrank the container itself to 44×44 and stacked all icons vertically
    (the desktop footer "به هم ریخته" bug). */
@@ -79,7 +79,7 @@ html body [class*="__footerLegal"] > a {
   font-size: 12.5px;
 }
 
-/* Footer contact CTA ("تماس با ما") — was 10.5px in a tight pill */
+/* Footer contact CTA ("تماس با ما") ، was 10.5px in a tight pill */
 html body [class*="__footerContactCta"] {
   font-size: 12.5px;
   min-height: 44px;
@@ -97,7 +97,7 @@ html body [class*="__sectionIntro"] a {
   font-size: 13.5px;
 }
 
-/* "بررسی مدرک ↗" evidence links — were ~24px tall */
+/* "بررسی مدرک ↗" evidence links ، were ~24px tall */
 html body [class*="__achievementCard"] a,
 html body [class*="__evidence"] a,
 a[class*="__proofLink"] {
@@ -143,7 +143,7 @@ h1, h2, h3 {
   }
 }
 
-/* Footer contact rows (email / phone — plain <a> without classes) */
+/* Footer contact rows (email / phone ، plain <a> without classes) */
 html body [class*="__footerContact"] > a {
   display: inline-flex;
   align-items: center;
@@ -236,7 +236,7 @@ html body [class*="__footerContact"] > a {
     font-size: 13.5px;
   }
 
-  /* products index editorial cards: tighten — MobileFinal renders each
+  /* products index editorial cards: tighten ، MobileFinal renders each
      card ~600px tall with a 39px product name on phones */
   html body [class*="__mobileFinal"] [class*="__productCard"] {
     padding: 16px !important;
@@ -297,7 +297,7 @@ html body [class*="__footerContact"] > a {
   html body [class*="__footerLegal"] { gap: 0 4px; }
   html body [class*="__footerLegal"] > a { padding: 8px 8px; font-size: 12px; }
 
-  /* Mobile panel menu: v17 drawer styles live in FounderShell.module.css —
+  /* Mobile panel menu: v17 drawer styles live in FounderShell.module.css ،
      only align touch minimums here (v17 rows are 54px/47px by design) */
   html body [class*="__mobileNav"] > a { min-height: 54px; }
   html body [class*="__mobileProductsList"] > a { min-height: 47px; }

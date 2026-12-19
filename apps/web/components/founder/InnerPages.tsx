@@ -15,7 +15,7 @@ export function AboutPageView({ locale }: { locale: Locale }) {
           <div className="story-hero-copy">
             <span className="sec-tag">{fa ? "داستان من" : "MY STORY"}</span>
             <h1>{fa ? "داستان امیر؛ از فناوری تا ساخت اکوسیستم" : "Amir's story: from technology to building ecosystems"}</h1>
-            <p>{fa ? "یک روایت تصویری از مسیر من در فناوری، محصول، داده و رشد؛ با تمرکز بر ساخت چیزهایی که واقعاً ارزش می‌آفرینند." : "A visual story of my journey across technology, product, data and growth — focused on building things that truly create value."}</p>
+            <p>{fa ? "یک روایت تصویری از مسیر من در فناوری، محصول، داده و رشد؛ با تمرکز بر ساخت چیزهایی که واقعاً ارزش می‌آفرینند." : "A visual story of my journey across technology, product, data and growth ، focused on building things that truly create value."}</p>
             <div className="hero-actions">
               <Link href={`/${locale}/resume`} className="btn btn-primary">{fa ? "مشاهده رزومه" : "View resume"}</Link>
               <Link href={`/${locale}/contact`} className="btn btn-ghost">{fa ? "همکاری کنیم" : "Let's work together"}</Link>

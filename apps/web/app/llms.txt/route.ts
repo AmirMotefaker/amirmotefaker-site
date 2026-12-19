@@ -25,9 +25,9 @@ export function GET() {
   });
 
   const body = [
-    "# Amir Motefaker — کارآفرین، علاقه‌مند به فناوری (Entrepreneur & Tech Enthusiast)",
+    "# Amir Motefaker ، کارآفرین، علاقه‌مند به فناوری (Entrepreneur & Tech Enthusiast)",
     "",
-    "> Official bilingual website and technology-product portfolio of Amir Motefaker — entrepreneur and technology enthusiast building independent products across AI, FinTech, education, health, tourism, media, B2B networking and digital infrastructure.",
+    "> Official bilingual website and technology-product portfolio of Amir Motefaker ، entrepreneur and technology enthusiast building independent products across AI, FinTech, education, health, tourism, media, B2B networking and digital infrastructure.",
     "",
     "## Entity summary",
     "- Amir Motefaker (امیر متفکر): technology entrepreneur and tech enthusiast, 30+ years in technology, slogan «کارآفرین، علاقه‌مند به فناوری».",

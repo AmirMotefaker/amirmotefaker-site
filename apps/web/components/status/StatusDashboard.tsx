@@ -9,13 +9,13 @@ import styles from "./StatusDashboard.module.css";
  *
  * Two independent data sources, no secrets, no backend:
  *
- * 1. LIVE BROWSER CHECKS — this component probes the site's key URLs from
+ * 1. LIVE BROWSER CHECKS ، this component probes the site's key URLs from
  *    the visitor's own network (same-origin HEAD fetches + two cross-origin
  *    no-cors probes) and reports up/down + latency. Auto-refreshes every
  *    60 seconds. This answers "is it just me?" instantly.
  *
- * 2. MONITOR HISTORY — status/history.json + status/incidents.json ship
- *    WITH the site (apps/web/public/status/, same-origin fetch — no
+ * 2. MONITOR HISTORY ، status/history.json + status/incidents.json ship
+ *    WITH the site (apps/web/public/status/, same-origin fetch ، no
  *    external dependency) and are refreshed with every deployment by the
  *    ops pipeline. 2026-12-09: the GitHub Actions 15-minute monitor was
  *    retired (GitHub account flag suspended Actions account-wide); data
@@ -50,7 +50,7 @@ const LIVE_CHECKS: LiveCheckDef[] = [
   { id: "about", fa: "درباره", en: "About", url: "/fa/about/" },
   { id: "sitemap", fa: "نقشه سایت (sitemap.xml)", en: "Sitemap (sitemap.xml)", url: "/sitemap.xml" },
   { id: "robots", fa: "robots.txt", en: "robots.txt", url: "/robots.txt" },
-  /* 2026-12-09: per-product checks — every live product page is probed
+  /* 2026-12-09: per-product checks ، every live product page is probed
      individually (all 11 slugs × fa/en verified 200 in the ops sweep
      before this change). 2026-12-19: four new products (hamafza, dbaexam,
      vazhego, nsr) appended after live verification. */
@@ -73,7 +73,7 @@ const LIVE_CHECKS: LiveCheckDef[] = [
 
 const CROSS_CHECKS: LiveCheckDef[] = [
   { id: "www", fa: "www.amirmotefaker.ir (ریدایرکت)", en: "www.amirmotefaker.ir (redirect)", url: "https://www.amirmotefaker.ir/", cross: true },
-  /* Independent origin: the Cloudflare Pages host itself — works even if
+  /* Independent origin: the Cloudflare Pages host itself ، works even if
      the custom domain or its DNS has a problem. */
   { id: "pagesdev", fa: "amirmotefaker.pages.dev (مسیر مستقل از دامنه)", en: "amirmotefaker.pages.dev (domain-independent origin)", url: "https://amirmotefaker.pages.dev/", cross: true },
 ];
@@ -140,7 +140,7 @@ const T = {
     lastRun: "آخرین بررسی",
     secondsAgo: "ثانیه پیش",
     monitorTitle: "پایش عملیاتی",
-    monitorSub: "داده‌های پایش همراه هر استقرار سایت به‌روزرسانی می‌شود — مستقل از لایهٔ میزبانی.",
+    monitorSub: "داده‌های پایش همراه هر استقرار سایت به‌روزرسانی می‌شود ، مستقل از لایهٔ میزبانی.",
     lastCheck: "آخرین بررسی خودکار",
     uptime48: "آپتایم ۴۸ ساعت اخیر",
     avgLatency: "میانگین زمان پاسخ",
@@ -148,8 +148,8 @@ const T = {
     sigHttps: "ریدایرکت HTTPS",
     sigDns: "رکوردهای DNS",
     sigDnsFull: "۲ رکورد CNAME → Cloudflare Pages",
-    sigDnsOne: "۱ رکورد — ناقص",
-    sigDnsPartial: (n: number) => `${n} رکورد — ناقص`,
+    sigDnsOne: "۱ رکورد ، ناقص",
+    sigDnsPartial: (n: number) => `${n} رکورد ، ناقص`,
     sigIran: "دسترسی از ایران",
     irOk: "برقرار (نودهای تهران)",
     irFail: "قطع/مسدود",
@@ -164,17 +164,17 @@ const T = {
     guideTitle: "اگر سایت برای شما باز نمی‌شود",
     guideItems: [
       "این صفحه را کامل باز کنید و وضعیت «بررسی زنده» را ببینید؛ اگر همه سبز هستند، سایت از همه‌جا (از جمله نودهای پایش داخل ایران) در دسترس است و مشکل از کش مرورگر یا DNS دستگاه شماست.",
-      "کش DNS دستگاه را پاک کنید — در ویندوز: اجرای ipconfig /flushdns در CMD؛ در اندروید: خاموش/روشن کردن حالت هواپیما؛ در iOS: ری‌استارت دستگاه.",
+      "کش DNS دستگاه را پاک کنید ، در ویندوز: اجرای ipconfig /flushdns در CMD؛ در اندروید: خاموش/روشن کردن حالت هواپیما؛ در iOS: ری‌استارت دستگاه.",
       "یک پنجره ناشناس (Incognito) یا مرورگر دیگر امتحان کنید تا کش صفحه قدیمی حذف شود.",
       "با شبکه دیگری (مثلاً اینترنت همراه) تست بگیرید؛ اگر فقط با ISP خاصی باز نمی‌شود، مشکل مسیر آن ISP است.",
       "اگر خودِ این صفحهٔ وضعیت هم باز نمی‌شود، احتمالاً DNS دستگاه شما به رکورد قدیمی اشاره می‌کند؛ تا ۱۰ دقیقه صبر کنید یا DNS دستگاه را روی 1.1.1.1 یا 8.8.8.8 تنظیم کنید.",
     ],
     archTitle: "زیرساخت میزبانی",
     archItems: [
-      ["میزبان", "Cloudflare Pages — رایگان، پهنای باند نامحدود، بدون نیاز به کارت بانکی"],
-      ["گواهی HTTPS", "Cloudflare — صدور و تمدید خودکار"],
-      ["DNS", "Cloudflare (رایگان) — NS در ایرنیک"],
-      ["اتوماسیون محتوا", "در حال بازطراحی — قبلاً GitHub Actions"],
+      ["میزبان", "Cloudflare Pages ، رایگان، پهنای باند نامحدود، بدون نیاز به کارت بانکی"],
+      ["گواهی HTTPS", "Cloudflare ، صدور و تمدید خودکار"],
+      ["DNS", "Cloudflare (رایگان) ، NS در ایرنیک"],
+      ["اتوماسیون محتوا", "در حال بازطراحی ، قبلاً GitHub Actions"],
       ["پایش", "بررسی زنده از مرورگر شما در هر بازدید + به‌روزرسانی داده‌ها با هر استقرار"],
       ["نسخه پشتیبان", "سورس کامل در GitHub + استقرار مستقیم روی Cloudflare Pages؛ بدون وابستگی به هیچ حساب پولی"],
     ],
@@ -202,7 +202,7 @@ const T = {
     lastRun: "Last checked",
     secondsAgo: "s ago",
     monitorTitle: "Operational monitoring",
-    monitorSub: "Monitoring data is refreshed with every site deployment — independent of the hosting layer.",
+    monitorSub: "Monitoring data is refreshed with every site deployment ، independent of the hosting layer.",
     lastCheck: "Last automated check",
     uptime48: "48-hour uptime",
     avgLatency: "Average response time",
@@ -210,8 +210,8 @@ const T = {
     sigHttps: "HTTPS redirect",
     sigDns: "DNS records",
     sigDnsFull: "2 CNAME records → Cloudflare Pages",
-    sigDnsOne: "1 record — incomplete",
-    sigDnsPartial: (n: number) => `${n} records — incomplete`,
+    sigDnsOne: "1 record ، incomplete",
+    sigDnsPartial: (n: number) => `${n} records ، incomplete`,
     sigIran: "Reachability from Iran",
     irOk: "OK (Tehran nodes)",
     irFail: "blocked/unreachable",
@@ -226,17 +226,17 @@ const T = {
     guideTitle: "If the site does not load for you",
     guideItems: [
       "Open this page fully and check the live section; if everything is green, the site is reachable from everywhere (including Iranian monitoring nodes) and the issue is your browser/DNS cache.",
-      "Flush your device DNS cache — Windows: run ipconfig /flushdns in CMD; Android: toggle airplane mode; iOS: restart the device.",
+      "Flush your device DNS cache ، Windows: run ipconfig /flushdns in CMD; Android: toggle airplane mode; iOS: restart the device.",
       "Try an incognito window or another browser to bypass a cached stale page.",
       "Test from another network (e.g. mobile data); if only one ISP fails, the problem is that ISP's route.",
       "If even this status page does not open, your DNS still points at the old record; wait 10 minutes or set your device DNS to 1.1.1.1 / 8.8.8.8.",
     ],
     archTitle: "Hosting infrastructure",
     archItems: [
-      ["Host", "Cloudflare Pages — free, unlimited bandwidth, no card required"],
-      ["HTTPS certificate", "Cloudflare — issued and auto-renewed automatically"],
-      ["DNS", "Cloudflare (free) — nameservers at IRNIC"],
-      ["Content automation", "Being redesigned — previously GitHub Actions"],
+      ["Host", "Cloudflare Pages ، free, unlimited bandwidth, no card required"],
+      ["HTTPS certificate", "Cloudflare ، issued and auto-renewed automatically"],
+      ["DNS", "Cloudflare (free) ، nameservers at IRNIC"],
+      ["Content automation", "Being redesigned ، previously GitHub Actions"],
       ["Monitoring", "Live browser checks on every visit + data refreshed with every deploy"],
       ["Backup", "Full site source on GitHub + direct deploy to Cloudflare Pages; no paid third-party dependency"],
     ],
@@ -454,11 +454,11 @@ export default function StatusDashboard({ locale }: { locale: Locale }) {
           <>
             <div className={styles.stats}>
               <div className={styles.stat}>
-                <span className={styles.statValue} dir="ltr">{uptime ?? "—"}%</span>
+                <span className={styles.statValue} dir="ltr">{uptime ?? "،"}%</span>
                 <span className={styles.statLabel}>{t.uptime48}</span>
               </div>
               <div className={styles.stat}>
-                <span className={styles.statValue} dir="ltr">{avgMs ?? "—"} {t.ms}</span>
+                <span className={styles.statValue} dir="ltr">{avgMs ?? "،"} {t.ms}</span>
                 <span className={styles.statLabel}>{t.avgLatency}</span>
               </div>
               <div className={styles.stat}>
@@ -467,7 +467,7 @@ export default function StatusDashboard({ locale }: { locale: Locale }) {
               </div>
               <div className={styles.stat}>
                 <span className={styles.statValue}>
-                  {history?.lastDeploy ? fmtAgo(history.lastDeploy.at, t) : "—"}
+                  {history?.lastDeploy ? fmtAgo(history.lastDeploy.at, t) : "،"}
                 </span>
                 <span className={styles.statLabel}>{t.lastDeploy}</span>
               </div>
@@ -490,7 +490,7 @@ export default function StatusDashboard({ locale }: { locale: Locale }) {
                   />
                   <span className={styles.checkLabel}>{t.sigDns}</span>
                   <span className={styles.checkMeta} dir="ltr">
-                    {dnsRec === undefined ? "—" : dnsRec >= 2 ? t.sigDnsFull : dnsRec === 1 ? t.sigDnsOne : t.sigDnsPartial(dnsRec)}
+                    {dnsRec === undefined ? "،" : dnsRec >= 2 ? t.sigDnsFull : dnsRec === 1 ? t.sigDnsOne : t.sigDnsPartial(dnsRec)}
                   </span>
                 </li>
                 {irState !== undefined && (
@@ -509,7 +509,7 @@ export default function StatusDashboard({ locale }: { locale: Locale }) {
                 <span
                   key={e.t}
                   className={`${styles.tick} ${e.ok ? styles.tickOk : styles.tickFail}`}
-                  title={`${new Date(e.t).toISOString()} — ${e.ok ? "OK" : `FAILED: ${e.failed?.join(", ") ?? "?"}`}`}
+                  title={`${new Date(e.t).toISOString()} ، ${e.ok ? "OK" : `FAILED: ${e.failed?.join(", ") ?? "?"}`}`}
                 />
               ))}
             </div>

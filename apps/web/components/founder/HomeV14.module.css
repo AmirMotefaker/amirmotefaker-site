@@ -1,6 +1,8 @@
-/* HomeV14 — "Thinking Systems" homepage */
+/* HomeV14 ، "Thinking Systems" homepage */
 
 .home {
+  position: relative;
+  isolation: isolate;
   background:
     radial-gradient(1100px 520px at 85% -10%, rgba(124, 140, 255, 0.10), transparent 60%),
     radial-gradient(900px 420px at 6% -6%, rgba(70, 227, 200, 0.07), transparent 55%),
@@ -15,11 +17,16 @@
   padding: clamp(48px, 7vw, 100px) 0 0;
 }
 
+/* v21: console removed per owner request ، hero copy now owns the full row */
 .heroInner {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
-  gap: clamp(26px, 4vw, 60px);
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
   align-items: center;
+}
+
+.heroCopy {
+  max-width: 820px;
 }
 
 .heroName {
@@ -95,125 +102,6 @@
   background: var(--v14-surface-2);
   transform: translateY(-2px);
 }
-
-/* thinking console */
-
-.console {
-  border: 1px solid var(--v14-line-strong);
-  border-radius: var(--v14-radius-lg);
-  background: linear-gradient(180deg, var(--v14-surface-2), var(--v14-surface));
-  box-shadow: var(--v14-shadow);
-  overflow: hidden;
-}
-
-.consoleBar {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  padding: 12px 16px;
-  border-bottom: 1px solid var(--v14-line);
-}
-
-.consoleBar span {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: var(--v14-line-strong);
-}
-
-.consoleBar span:first-child { background: #ff5f57; }
-.consoleBar span:nth-child(2) { background: #febc2e; }
-.consoleBar span:nth-child(3) { background: #28c840; }
-
-.consoleBar strong {
-  margin-inline-start: auto;
-  font-size: 10.5px;
-  letter-spacing: 0.22em;
-  color: var(--v14-faint);
-  font-weight: 500;
-}
-
-.consoleBody {
-  padding: 18px;
-  display: grid;
-  gap: 8px;
-}
-
-.consoleLine {
-  display: flex;
-  align-items: baseline;
-  gap: 8px;
-  font-family: var(--font-mono);
-  font-size: 13px;
-  color: var(--v14-dim);
-  margin: 0;
-  animation: consoleIn 0.5s var(--v14-ease) both;
-}
-
-.consoleLine:nth-child(2) { animation-delay: 0.15s; }
-.consoleLine:nth-child(3) { animation-delay: 0.3s; }
-
-.consolePrompt {
-  color: var(--v14-accent);
-  font-weight: 700;
-}
-
-@keyframes consoleIn {
-  from { opacity: 0; transform: translateY(6px); }
-}
-
-.consoleLedger {
-  margin-top: 10px;
-  border-top: 1px dashed var(--v14-line);
-  padding-top: 12px;
-  display: grid;
-  gap: 2px;
-  max-height: 264px;
-  overflow: auto;
-}
-
-.consoleItem {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 6.5px 9px;
-  border-radius: 10px;
-  font-size: 13px;
-  transition: background 0.25s var(--v14-ease);
-}
-
-.consoleItem:hover {
-  background: var(--v14-surface-2);
-}
-
-.consoleItem em {
-  font-family: var(--font-mono);
-  font-style: normal;
-  font-size: 11px;
-  color: var(--v14-faint);
-  min-width: 22px;
-}
-
-.consoleItem span {
-  flex: 1;
-  font-weight: 600;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.consoleItem i {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--v14-accent);
-}
-
-.consoleItem i[data-status="live"] { background: var(--v14-accent); }
-.consoleItem i[data-status="development"] { background: var(--v14-accent-2); }
-.consoleItem i[data-status="discovery"],
-.consoleItem i[data-status="concept"],
-.consoleItem i[data-status="to-confirm"] { background: var(--v14-amber); }
 
 /* metrics strip */
 
@@ -750,11 +638,9 @@
   .metrics { grid-template-columns: 1fr 1fr; }
 }
 
-/* Mobile: the decorative "thinking console" is removed — the hero stays
-   clean (restyar.ir tier) and the portfolio board below already links every
-   product with its real logo. Desktop keeps the console as hero visual. */
+/* Mobile: hero is single-column (the thinking-console aside was removed in
+   v21; the portfolio board below still links every product with its logo). */
 @media (max-width: 820px) {
-  .console { display: none; }
   .heroInner { grid-template-columns: 1fr; }
 }
 
@@ -762,8 +648,7 @@
   .boardCard,
   .newsCard,
   .primaryAction,
-  .secondaryAction,
-  .consoleLine {
+  .secondaryAction {
     transition: none;
     animation: none;
   }
@@ -914,7 +799,7 @@
   .achievementsRow { grid-template-columns: 1fr 1fr; }
 }
 
-/* v19: section hooks — portfolio & proof sections are hidden on mobile by
+/* v19: section hooks ، portfolio & proof sections are hidden on mobile by
    responsive-v19.css (user request). Defined here so the module import
    resolves; rules live in the global v19 layer. */
 .portfolioSection { position: relative; }

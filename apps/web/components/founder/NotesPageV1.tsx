@@ -41,7 +41,7 @@ export default function NotesPageV1({ locale }: { locale: Locale }) {
         <div className="wrap">
           <div className={styles.sectionIntro}>
             <h2>{fa ? "یادداشت‌های روزانه تحلیلی" : "Daily analytical notes"}</h2>
-            <p>{fa ? "هر روز یک گزارش برتر از منابع مرجع مانند McKinsey، Kantar، Interbrand، Brand Finance و Forbes بررسی، تحلیل و به‌صورت یک یادداشت حرفه‌ای دوزبانه منتشر می‌شود؛ با تحلیل مستقل تحریریه، نه ترجمه." : "Every day, one top report from reference sources such as McKinsey, Kantar, Interbrand, Brand Finance and Forbes is reviewed and analyzed, then published as a professional bilingual note — independent editorial analysis, not translation."}</p>
+            <p>{fa ? "هر روز یک گزارش برتر از منابع مرجع مانند McKinsey، Kantar، Interbrand، Brand Finance و Forbes بررسی، تحلیل و به‌صورت یک یادداشت حرفه‌ای دوزبانه منتشر می‌شود؛ با تحلیل مستقل تحریریه، نه ترجمه." : "Every day, one top report from reference sources such as McKinsey, Kantar, Interbrand, Brand Finance and Forbes is reviewed and analyzed, then published as a professional bilingual note ، independent editorial analysis, not translation."}</p>
           </div>
           {dailyNotes.length > 0 ? (
             <div className={styles.grid}>

@@ -93,8 +93,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const url = `${base}/${locale}/news`;
   const title = fa ? "اخبار فناوری و هوش مصنوعی | امیر متفکر" : "Technology & AI News | Amir Motefaker";
   const description = fa
-    ? `آرشیو ${formatSiteNumber(getNewsCount(), locale)} خبر و نوشته فناوری امیر متفکر؛ هوش مصنوعی، نرم‌افزار، محصولات دیجیتال و روندهای فناوری — به‌روزرسانی خودکار روزانه.`
-    : `An archive of ${getNewsCount()} technology and AI stories from Amir Motefaker — software, digital products and technology trends, updated automatically every day.`;
+    ? `آرشیو ${formatSiteNumber(getNewsCount(), locale)} خبر و نوشته فناوری امیر متفکر؛ هوش مصنوعی، نرم‌افزار، محصولات دیجیتال و روندهای فناوری ، به‌روزرسانی خودکار روزانه.`
+    : `An archive of ${getNewsCount()} technology and AI stories from Amir Motefaker ، software, digital products and technology trends, updated automatically every day.`;
 
   return {
     title,

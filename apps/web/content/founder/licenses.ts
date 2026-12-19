@@ -31,13 +31,13 @@ export const professionalLicenses = [
   },
   {
     titleFa: "صلاحیت مشاوره و نظارت مرتبط با مهندسی شبکه و اینترنت",
-    titleEn: "Consulting and Supervision Qualification — Network and Internet Engineering",
+    titleEn: "Consulting and Supervision Qualification ، Network and Internet Engineering",
     issuerFa: "سازمان نظام صنفی رایانه‌ای",
     issuerEn: "ICT Guild Organization",
   },
   {
     titleFa: "صلاحیت مشاوره و نظارت مرتبط با مهندسی کامپیوتر سخت‌افزار",
-    titleEn: "Consulting and Supervision Qualification — Computer Hardware Engineering",
+    titleEn: "Consulting and Supervision Qualification ، Computer Hardware Engineering",
     issuerFa: "سازمان نظام صنفی رایانه‌ای",
     issuerEn: "ICT Guild Organization",
   },

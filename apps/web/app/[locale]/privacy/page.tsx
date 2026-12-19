@@ -10,8 +10,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const canonical = `${base}/${fa ? "fa" : "en"}/privacy`;
   const title = fa ? "سیاست حفظ حریم خصوصی | امیر متفکر" : "Privacy Policy | Amir Motefaker";
   const description = fa
-    ? "سیاست حفظ حریم خصوصی amirmotefaker.ir — چه داده‌ای جمع می‌شود، لاگ‌های فنی CDN، حقوق شما و نحوه ارتباط."
-    : "The privacy policy of amirmotefaker.ir — what data is collected, technical CDN logs, your rights and how to get in touch.";
+    ? "سیاست حفظ حریم خصوصی amirmotefaker.ir ، چه داده‌ای جمع می‌شود، لاگ‌های فنی CDN، حقوق شما و نحوه ارتباط."
+    : "The privacy policy of amirmotefaker.ir ، what data is collected, technical CDN logs, your rights and how to get in touch.";
   return {
     title, description,
     alternates: { canonical, languages: { "fa-IR": `${base}/fa/privacy`, "en-US": `${base}/en/privacy`, "x-default": `${base}/en/privacy` } },
@@ -29,7 +29,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       title={fa ? "حریم خصوصی شما، شفاف و ساده" : "Your privacy, plain and simple"}
       lead={fa
         ? "این سایت استاتیک است؛ نه ردیاب دارد، نه تبلیغات شخصی‌سازی‌شده و نه حساب کاربری. این صفحه دقیق توضیح می‌دهد چه داده‌ای درگیر است و چه چیزی هرگز جمع‌آوری نمی‌شود."
-        : "This site is static — no trackers, no personalized ads, no accounts. This page explains exactly what data is involved and what is never collected."}
+        : "This site is static ، no trackers, no personalized ads, no accounts. This page explains exactly what data is involved and what is never collected."}
       sections={privacySections}
       updatedLabel={fa ? "آخرین بازنگری" : "Last revised"}
       updatedValue={fa ? legalUpdated.fa : legalUpdated.en}

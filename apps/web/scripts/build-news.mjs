@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * build-news.mjs — canonical news data pipeline for AmirMotefaker.ir
+ * build-news.mjs ، canonical news data pipeline for AmirMotefaker.ir
  *
  * WHY THIS EXISTS
  * --------------
@@ -17,8 +17,8 @@
  *    (produced by automation/tech-news/Update-TopTechNews.ps1).
  * 3. Cleans Elementor markup into semantic HTML (allowlist-based).
  * 4. Emits a static, bundle-friendly dataset:
- *      content/news/generated/index.json        — lightweight index
- *      content/news/generated/posts/<id>.json   — cleaned full posts
+ *      content/news/generated/index.json        ، lightweight index
+ *      content/news/generated/posts/<id>.json   ، cleaned full posts
  * 5. The generated index is imported as an ES module (no runtime fs),
  *    and full post bodies are only touched at BUILD time by pages that
  *    are 100% statically pre-rendered (dynamicParams = false).
@@ -90,7 +90,7 @@ function cleanHtml(raw) {
       const src = kept.find((a) => a.startsWith("src="));
       if (!src) return "";
       let srcValue = src.slice(5, -1);
-      // WordPress media no longer resolves on the production domain — drop it.
+      // WordPress media no longer resolves on the production domain ، drop it.
       if (/^https?:\/\/amirmotefaker\.ir\/wp-content\//i.test(srcValue)) return "";
       if (srcValue.startsWith("/wp-content/")) return "";
       kept.push('loading="lazy"');

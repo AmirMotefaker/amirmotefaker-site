@@ -6,6 +6,7 @@ import { finalPublicProductPortfolio as products } from "@/content/final-public-
 import { primaryExperience, historicalResumeExperience, salesRepresentations, historicalMilestones, selectedAchievements } from "@/content/founder";
 import { formatSiteDate, formatSiteNumber, localeDigits } from "@/lib/locale-format";
 import { getLatestNews, getNewsCount } from "@/lib/news";
+import PageBackdrop from "@/components/founder/PageBackdrop";
 import styles from "./HomeV14.module.css";
 
 const thesisPrinciples = {
@@ -57,7 +58,7 @@ const faqJsonLd = {
   ],
   en: [
     ["Who is Amir Motefaker?", "Amir Motefaker is an entrepreneur and technology enthusiast with 30+ years in technology, building a 15-product portfolio across AI, FinTech, education, health, tourism, B2B networking and Persian-language tools."],
-    ["What products has Amir Motefaker built?", "His portfolio includes RestYar, PrimeSYS, LinkResan, Farsio, Fahmio, Zobdino, IdehJo, Tasvia, Vayran, Darmic, FilmTrack, HamAfza, DBA Exam, Vazhego and the Iran NSR consultants platform — each with its own dedicated page on this site."],
+    ["What products has Amir Motefaker built?", "His portfolio includes RestYar, PrimeSYS, LinkResan, Farsio, Fahmio, Zobdino, IdehJo, Tasvia, Vayran, Darmic, FilmTrack, HamAfza, DBA Exam, Vazhego and the Iran NSR consultants platform ، each with its own dedicated page on this site."],
     ["How is the technology news updated?", "The newsroom automatically gathers, summarizes and publishes the top 5 technology and AI stories every day in both Persian and English, while the full historical archive remains available."],
     ["How can I contact Amir Motefaker?", "Use the Contact page on this site for collaboration, consulting or new product conversations."],
   ],
@@ -84,8 +85,8 @@ export default function HomeV14({ locale }: { locale: Locale }) {
       </>
     ),
     lead: fa
-      ? "کارآفرین و سازنده مجموعه‌ای از محصولات مستقل فناوری؛ از هوش مصنوعی و فناوری مالی تا آموزش، سلامت و گردشگری — با نگاه سیستم‌محور به ساخت محصول."
-      : "Entrepreneur and builder of independent technology products — from AI and FinTech to education, health and tourism, with a systems-first approach to product building.",
+      ? "کارآفرین و سازنده مجموعه‌ای از محصولات مستقل فناوری؛ از هوش مصنوعی و فناوری مالی تا آموزش، سلامت و گردشگری ، با نگاه سیستم‌محور به ساخت محصول."
+      : "Entrepreneur and builder of independent technology products ، from AI and FinTech to education, health and tourism, with a systems-first approach to product building.",
     ctaPrimary: fa ? "کاوش پرتفوی محصولات" : "Explore the portfolio",
     ctaSecondary: fa ? "آخرین اخبار فناوری" : "Latest tech news",
     statsProducts: fa ? "محصول مستقل" : "independent products",
@@ -96,7 +97,7 @@ export default function HomeV14({ locale }: { locale: Locale }) {
     metricsTitle: fa ? "تجربه‌ای که با عدد ثابت می‌شود." : "Experience, proven by numbers.",
     metricsLead: fa
       ? "خلاصه‌ای از تجربه‌ها و دستاوردهای مستند در بیش از سه دهه فعالیت حرفه‌ای در فناوری؛ از رشد فروش و نرخ تبدیل تا پرتفوی ۱۵ محصول مستقل."
-      : "A summary of documented experience and achievements across 30+ years in technology — from sales growth and conversion to a 15-product portfolio.",
+      : "A summary of documented experience and achievements across 30+ years in technology ، from sales growth and conversion to a 15-product portfolio.",
     metricsYearsLabel: fa ? "سال تجربه حرفه‌ای در فناوری" : "years in technology",
     metricsProductsLabel: fa ? "محصول مستقل فعال" : "independent products",
     metricsNewsLabel: fa ? "خبر و تحلیل در آرشیو" : "news stories archived",
@@ -107,14 +108,14 @@ export default function HomeV14({ locale }: { locale: Locale }) {
     portfolioTitle: fa ? "پانزده محصول مستقل؛ یک نگاه مشترک به ساخت فناوری." : "Fifteen independent products. One product-building philosophy.",
     portfolioLead: fa
       ? "از زیرساخت و فروش تا آموزش، رسانه، سلامت، سفر، شبکه‌سازی B2B و فناوری مالی؛ هر محصول صفحه اختصاصی، وضعیت شفاف و مسیر رشد خودش را دارد."
-      : "From infrastructure and commerce to education, media, health, travel, B2B networking and fintech — every product has its own case study, current state and growth path.",
+      : "From infrastructure and commerce to education, media, health, travel, B2B networking and fintech ، every product has its own case study, current state and growth path.",
     caseStudy: fa ? "مطالعه محصول" : "Case study",
     allProducts: fa ? "مشاهده پرتفوی کامل" : "Explore the full portfolio",
     newsEyebrow: fa ? "تحریریه فناوری" : "TECH NEWSROOM",
     newsTitle: fa ? "اخبار فناوری و هوش مصنوعی؛ هر روز، خودکار." : "Technology & AI news. Every day, automatically.",
     newsLead: fa
-      ? "هر روز ۵ خبر تاپ فناوری و هوش مصنوعی از منابع معتبر، دوزبانه خلاصه و منتشر می‌شود — کنار آرشیو کامل مطالب تاریخی."
-      : "The top 5 technology and AI stories of each day, summarized bilingually from trusted sources — beside the complete historical archive.",
+      ? "هر روز ۵ خبر تاپ فناوری و هوش مصنوعی از منابع معتبر، دوزبانه خلاصه و منتشر می‌شود ، کنار آرشیو کامل مطالب تاریخی."
+      : "The top 5 technology and AI stories of each day, summarized bilingually from trusted sources ، beside the complete historical archive.",
     newsLive: fa ? "به‌روزرسانی خودکار روزانه" : "Updated automatically daily",
     newsDaily: fa ? "خبر روز" : "Daily pick",
     newsReading: fa ? "دقیقه مطالعه" : "min read",
@@ -126,10 +127,6 @@ export default function HomeV14({ locale }: { locale: Locale }) {
     inspect: fa ? "بررسی مدرک" : "Inspect evidence",
     contactTitle: fa ? "برای همکاری و ساخت محصولات جدید گفتگو کنیم." : "Let’s talk about building and collaborating.",
     contactCta: fa ? "شروع گفتگو" : "Start a conversation",
-    consoleTitle: fa ? "کنسول متفکر" : "THINKING CONSOLE",
-    consoleLine1: fa ? "«مسئله واقعی را پیدا کن…»" : "scanning real problems…",
-    consoleLine2: fa ? "«سیستم را بساز.»" : "building systems.",
-    consoleLine3: fa ? "«اثر را اندازه بگیر.»" : "measuring impact.",
   };
 
   const faqJsonLdObject = {
@@ -144,6 +141,8 @@ export default function HomeV14({ locale }: { locale: Locale }) {
 
   return (
     <main className={styles.home}>
+      {/* v21: faint full-page photo backdrop (visible in light & dark) */}
+      <PageBackdrop src="/assets/backgrounds/home-stage.jpg" position="center top" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLdObject) }} />
 
       {/* ------------------------------------------------------------- HERO */}
@@ -162,34 +161,6 @@ export default function HomeV14({ locale }: { locale: Locale }) {
               </Link>
             </div>
           </div>
-
-          <aside className={styles.console} aria-label={t.consoleTitle}>
-            <div className={styles.consoleBar}>
-              <span />
-              <span />
-              <span />
-              <strong className="mono">{t.consoleTitle}</strong>
-            </div>
-            <div className={styles.consoleBody}>
-              <p className={styles.consoleLine}><span className={styles.consolePrompt}>›</span> {t.consoleLine1}</p>
-              <p className={styles.consoleLine}><span className={styles.consolePrompt}>›</span> {t.consoleLine2}</p>
-              <p className={styles.consoleLine}><span className={styles.consolePrompt}>›</span> {t.consoleLine3}</p>
-              <div className={styles.consoleLedger}>
-                {products.map((product, index) => (
-                  <Link
-                    key={product.slug}
-                    href={`/${locale}/products/${product.slug}`}
-                    className={styles.consoleItem}
-                    title={getProductDisplayName(product, locale)}
-                  >
-                    <em>{localeDigits(String(index + 1).padStart(2, "0"), locale)}</em>
-                    <span>{getProductDisplayName(product, locale)}</span>
-                    <i data-status={product.status} />
-                  </Link>
-                ))}
-              </div>
-            </div>
-          </aside>
         </div>
 
         <div className={`wrap ${styles.metrics}`}>
@@ -252,7 +223,7 @@ export default function HomeV14({ locale }: { locale: Locale }) {
       </section>
 
       {/* -------------------------------------------------------- PORTFOLIO */}
-      {/* v19: hidden on mobile (≤820px) — see responsive-v19.css */}
+      {/* v19: hidden on mobile (≤820px) ، see responsive-v19.css */}
       <section className={`${styles.section} ${styles.portfolioSection}`}>
         <div className={`wrap ${styles.sectionIntro}`}>
           <span className={styles.eyebrow}>{t.portfolioEyebrow}</span>
@@ -362,7 +333,7 @@ export default function HomeV14({ locale }: { locale: Locale }) {
       </section>
 
       {/* ------------------------------------------------------------ PROOF */}
-      {/* v19: hidden on mobile (≤820px) — see responsive-v19.css */}
+      {/* v19: hidden on mobile (≤820px) ، see responsive-v19.css */}
       {evidence.length ? (
         <section className={`${styles.section} ${styles.proofSection}`}>
           <div className={`wrap ${styles.sectionIntro}`}>

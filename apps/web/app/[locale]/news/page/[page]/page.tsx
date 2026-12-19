@@ -74,7 +74,7 @@ export async function generateMetadata({
   const fa = locale === "en" ? false : true;
   const { page } = getNewsPage(Math.max(2, Number(rawPage) || 2));
   const url = `${base}/${locale}/news/page/${page}`;
-  const title = `${labels[locale].title} — ${fa ? "صفحه" : "Page"} ${formatSiteNumber(page, locale)}`;
+  const title = `${labels[locale].title} ، ${fa ? "صفحه" : "Page"} ${formatSiteNumber(page, locale)}`;
   return {
     title,
     alternates: {
@@ -132,7 +132,7 @@ export default async function NewsListPage({ params }: { params: Promise<{ local
   if (page !== requested || requested < 2) notFound();
 
   const pageHref = (n: number) => (n === 1 ? `/${locale}/news` : `/${locale}/news/page/${n}`);
-  // desktop window: first, neighbours, last — mobile window drops the leading
+  // desktop window: first, neighbours, last ، mobile window drops the leading
   // "1 …" pair on deep pages so the pill row always fits a 360px phone
   const desktopPages = [...new Set([1, page - 1, page, page + 1, totalPages])]
     .filter((n) => n >= 1 && n <= totalPages)

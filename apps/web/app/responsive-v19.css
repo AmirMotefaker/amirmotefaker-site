@@ -1,5 +1,5 @@
 /* ============================================================================
-   RESPONSIVE v19 — typography unification + justify + mobile home redesign
+   RESPONSIVE v19 ، typography unification + justify + mobile home redesign
    Amir Motefaker · amirmotefaker.ir  (2026-12-10)
    ----------------------------------------------------------------------------
    User requests covered by this layer:
@@ -16,7 +16,7 @@
    ========================================================================== */
 
 /* ==========================================================================
-   1 · TYPOGRAPHY — Vazirmatn everywhere, justified body copy
+   1 · TYPOGRAPHY ، Vazirmatn everywhere, justified body copy
    ========================================================================== */
 
 /* v18 left a few hard-coded Space Grotesk / mono overrides on big numerals;
@@ -29,7 +29,7 @@
 }
 
 /* Justified body copy site-wide (Persian typesetting standard).
-   Only real paragraphs are justified — never headings, labels, buttons,
+   Only real paragraphs are justified ، never headings, labels, buttons,
    table cells or the decorative console lines. */
 .founder-site main p,
 .founder-site .wp-content p,
@@ -70,7 +70,7 @@
 }
 
 /* ==========================================================================
-   2 · MOBILE HOMEPAGE — curated, founder-tier (≤820px)
+   2 · MOBILE HOMEPAGE ، curated, founder-tier (≤820px)
    ========================================================================== */
 
 /* 2a · remove the three sections the user asked to drop from the mobile
@@ -85,7 +85,7 @@
 }
 
 /* 2b · hero-as-MVP: only name, headline, lead, two stacked CTAs and the
-   compact proof-number strip — nothing else above the fold. */
+   compact proof-number strip ، nothing else above the fold. */
 @media (max-width: 820px) {
   main[class*="HomeV14-module"][class*="__home"] section[class*="__hero"] {
     padding-top: 34px;
@@ -110,7 +110,7 @@
     margin-top: 14px;
   }
 
-  /* full-width stacked CTAs (also enforced at ≤680 by MobileFinal —
+  /* full-width stacked CTAs (also enforced at ≤680 by MobileFinal ،
      extend it to the whole mobile/tablet range here) */
   main[class*="HomeV14-module"][class*="__home"] [class*="heroActions"] {
     display: grid;

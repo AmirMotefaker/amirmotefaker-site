@@ -5,7 +5,7 @@ import { resolve, extname } from "node:path";
  * Auth readiness gate (post-Clerk era).
  *
  * Clerk authentication was intentionally removed from the site
- * (see commit b23b4c5). The site is fully public — no sign-in, no accounts.
+ * (see commit b23b4c5). The site is fully public ، no sign-in, no accounts.
  * This gate now asserts the Clerk-free state stays clean:
  *   1. No @clerk packages in package.json
  *   2. No Clerk imports anywhere under app/, components/, lib/
@@ -59,4 +59,4 @@ for (const file of removedLegacyFiles) {
   assert(!existsSync(resolve(root, file)), `Legacy Supabase auth file still exists: ${file}`);
 }
 
-console.log("auth-readiness: PASS — site is Clerk-free and fully public.");
+console.log("auth-readiness: PASS ، site is Clerk-free and fully public.");

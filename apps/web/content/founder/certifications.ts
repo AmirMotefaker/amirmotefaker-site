@@ -16,7 +16,7 @@ export const certifications = [
   { nameFa: "مهارت Freehand", nameEn: "Freehand Skills Certificate", issuer: "وزارت فرهنگ و ارشاد اسلامی", group: "creative", source: "resume-1402" },
   { nameFa: "مهارت Photoshop", nameEn: "Photoshop Skills Certificate", issuer: "سازمان آموزش فنی و حرفه‌ای کشور", group: "creative", source: "resume-1402" },
   { nameFa: "مهارت CorelDraw", nameEn: "CorelDraw Skills Certificate", issuer: "سازمان آموزش فنی و حرفه‌ای کشور", group: "creative", source: "resume-1402" },
-  { nameFa: "ICDL مقدماتی و پیشرفته", nameEn: "ICDL — Basic and Advanced", issuer: "وزارت فرهنگ و ارشاد اسلامی", group: "it", source: "resume-1402" },
+  { nameFa: "ICDL مقدماتی و پیشرفته", nameEn: "ICDL ، Basic and Advanced", issuer: "وزارت فرهنگ و ارشاد اسلامی", group: "it", source: "resume-1402" },
   { nameFa: "ISO 27001:2013", nameEn: "ISO 27001:2013", issuer: "USAS / ICS", group: "security", source: "resume-1402" },
   { nameFa: "استاندارد مدیریت امنیت اطلاعات", nameEn: "Information Security Management Standard", issuer: "ثبت‌شده در رزومه مهر ۱۴۰۲", group: "security", source: "resume-1402" },
   { nameFa: "مفاهیم سیستم مدیریت و اصول مستندسازی", nameEn: "Management System Concepts and Documentation Principles", issuer: "ثبت‌شده در رزومه مهر ۱۴۰۲", group: "security", source: "resume-1402" },

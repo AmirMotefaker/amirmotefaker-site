@@ -33,13 +33,13 @@
     },
     {
       "id": "2026-12-07-github-flag-full-outage",
-      "titleFa": "قطعی کامل سایت — محدود شدن حساب GitHub (تعلیق Actions و Pages)",
-      "titleEn": "Full site outage — GitHub account flagged (Actions and Pages suspended)",
+      "titleFa": "قطعی کامل سایت ، محدود شدن حساب GitHub (تعلیق Actions و Pages)",
+      "titleEn": "Full site outage ، GitHub account flagged (Actions and Pages suspended)",
       "started": "2026-12-07T05:19:00Z",
       "ended": "2026-12-09T08:55:00Z",
       "status": "resolved",
       "detailFa": "گیت‌هاب حساب را به‌صورت خودکار محدود (flag) کرد؛ در نتیجه همهٔ Action‌ها (پایش ۱۵ دقیقه‌ای، خبر و یادداشت روزانه) از ۷ دسامبر متوقف شدند و سرو صفحه‌ها نیز قطع شد و سایت روی همهٔ آدرس‌ها خطای 404 می‌داد. سایت با مهاجرت کامل به Cloudflare Pages (آپلود مستقیم بستهٔ استاتیک، بدون وابستگی به GitHub) و اتصال دامنه به آن بازگشت. معماری نهایی: ایرنیک → Cloudflare Pages.",
-      "detailEn": "GitHub automatically flagged the account; all Actions (15-minute monitor, daily news and notes) stopped on Dec 7 and Pages serving was suspended — the site returned 404 on every hostname. Restored by fully migrating to Cloudflare Pages (direct static upload, no GitHub dependency) and attaching the domain to it. Final architecture: IRNIC -> Cloudflare Pages."
+      "detailEn": "GitHub automatically flagged the account; all Actions (15-minute monitor, daily news and notes) stopped on Dec 7 and Pages serving was suspended ، the site returned 404 on every hostname. Restored by fully migrating to Cloudflare Pages (direct static upload, no GitHub dependency) and attaching the domain to it. Final architecture: IRNIC -> Cloudflare Pages."
     }
   ]
 }

@@ -6,7 +6,7 @@ import type { CSSProperties } from "react";
  * Global platforms use the official Simple Icons brand glyph (CC0) with each
  * platform's official brand color. Iranian messengers (Bale, Rubika,
  * Soroush Plus) have no public brand SVG, so they get a consistent
- * letter-mark tile in their brand color — same visual weight, no fake logos.
+ * letter-mark tile in their brand color ، same visual weight, no fake logos.
  */
 
 export type SocialName =
@@ -74,7 +74,7 @@ type IconProps = {
   style?: CSSProperties;
 };
 
-/** Single brand glyph — inline SVG so no network request and full RTL-safety. */
+/** Single brand glyph ، inline SVG so no network request and full RTL-safety. */
 export function SocialGlyph({ name, size = 20, className, style }: IconProps & { name: SocialName }) {
   const brand = BRANDS.find((b) => b.name === name);
   if (!brand) return null;

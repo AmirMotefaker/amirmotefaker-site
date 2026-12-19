@@ -10,8 +10,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const canonical = `${base}/${fa ? "fa" : "en"}/cookies`;
   const title = fa ? "خط‌مشی کوکی‌ها | امیر متفکر" : "Cookie Policy | Amir Motefaker";
   const description = fa
-    ? "خط‌مشی کوکی‌های amirmotefaker.ir — بدون کوکی ردیابی؛ فقط تنظیم نمایش روی دستگاه خودتان و کش استاندارد CDN."
-    : "Cookie policy of amirmotefaker.ir — no tracking cookies; only your on-device theme preference and standard CDN caching.";
+    ? "خط‌مشی کوکی‌های amirmotefaker.ir ، بدون کوکی ردیابی؛ فقط تنظیم نمایش روی دستگاه خودتان و کش استاندارد CDN."
+    : "Cookie policy of amirmotefaker.ir ، no tracking cookies; only your on-device theme preference and standard CDN caching.";
   return {
     title, description,
     alternates: { canonical, languages: { "fa-IR": `${base}/fa/cookies`, "en-US": `${base}/en/cookies`, "x-default": `${base}/en/cookies` } },

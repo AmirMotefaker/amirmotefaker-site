@@ -371,7 +371,7 @@ export const historicalResumeExperience: CareerExperience[] = [
   },
   {
     id: "resume-emam-khomeini-relief-it",
-    company: { fa: "کمیته امداد حضرت امام خمینی (ره) استان قزوین", en: "Imam Khomeini Relief Committee — Qazvin" },
+    company: { fa: "کمیته امداد حضرت امام خمینی (ره) استان قزوین", en: "Imam Khomeini Relief Committee ، Qazvin" },
     role: { fa: "کارشناس ارشد پشتیبانی فناوری اطلاعات", en: "Senior IT Support Specialist" },
     period: { fa: "۱۳۹۷ – ۱۳۹۸", en: "1397 – 1398 (as recorded in the 1402 resume)" },
     location: { fa: "قزوین", en: "Qazvin" },
@@ -395,7 +395,7 @@ export const historicalResumeExperience: CareerExperience[] = [
   },
   {
     id: "resume-karvan-andishe-ebara",
-    company: { fa: "شرکت کارواندیشه – EBARA", en: "Karvan Andisheh — EBARA" },
+    company: { fa: "شرکت کارواندیشه – EBARA", en: "Karvan Andisheh ، EBARA" },
     role: { fa: "مدیر فروش استان قزوین", en: "Qazvin Provincial Sales Manager" },
     period: { fa: "۱۳۹۳ – ۱۳۹۷", en: "1393 – 1397 (as recorded in the 1402 resume)" },
     location: { fa: "قزوین", en: "Qazvin" },

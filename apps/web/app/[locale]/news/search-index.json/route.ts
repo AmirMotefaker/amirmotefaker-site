@@ -2,7 +2,7 @@ import { getNewsIndex } from "@/lib/news";
 
 /**
  * Static search index: prerendered once at build time, fetched on demand by
- * the client-side archive search. No runtime filesystem access — the index
+ * the client-side archive search. No runtime filesystem access ، the index
  * is inlined via the static ES import in lib/news.
  */
 export const dynamic = "force-static";

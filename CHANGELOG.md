@@ -1815,3 +1815,128 @@ until the secrets are set). Optional `OPENAI_API_KEY`, `OPENAI_BASE_URL`,
 - Verified live: 905 stories, sitemap 1848 URLs, RSS 50 items, all pages
   HTTP 200 in fa + en, canonical/hreflang/OG/Twitter/JSON-LD intact,
   llms.txt served, robots.txt lists AI crawlers.
+
+
+## 2026-12-19 ~19:30 Tehran — V21: professional redesign pass 1 (menu/header/home cleanup, photo backdrops site-wide, em-dash purge, 65 news + 13 notes backfill, SEO/GEO refresh)
+
+Owner request (8 items, message of 2026-12-19): step-by-step professional
+redesign with every change documented in GitHub. All verified live
+(deploys 66301a3b / 98998b97 / bb47594f).
+
+1) PRODUCTS MENU — row numbers and English names removed:
+   - Desktop mega menu: `.megaIndex` (01/02/… number chips) deleted from
+     FounderShell.tsx markup + CSS; grid re-balance (2 columns: name + arrow),
+     row height 66→56px.
+   - Mobile drawer products list: secondary `<small>` (English name in fa /
+     Persian name in en) deleted; `.mobileProductsList small` CSS removed.
+   - Menu now shows ONLY the localized product name (fa: Persian names,
+     en: English names), all 15 products verified in live mega menu.
+
+2) HEADER — left actions reduced to dark-mode toggle + language switch:
+   - Email icon (MailIcon link to /contact) removed from header actions
+     (desktop AND the ≤900px mobile rule that previously showed ONLY the
+     mail icon — `.mailAction` exception deleted; theme + locale now visible
+     on mobile header too).
+   - AuthAction stays (renders null); MailIcon kept for mobile drawer CTA
+     + contact block (not part of the header actions bar).
+   - Live check: exactly 2 action controls in header, zero `mailAction`.
+
+3) HOMEPAGE — "کنسول متفکر" (THINKING CONSOLE) box removed:
+   - Console `<aside>` (title bar, 3 fake terminal lines, 15-product ledger)
+     deleted from HomeV14.tsx; `console*` strings, 2.4KB of console CSS
+     (incl. legacy mobile display:none block and reduced-motion entry) removed.
+   - Hero now single-column (`.heroInner` 1.35fr/1fr grid → 1fr,
+     `.heroCopy` max-width 820px); product board below still links all 15
+     products with official logos.
+
+4) FULL-PAGE PHOTO BACKDROP system (new PageBackdrop component + globals.css
+   `.page-backdrop` rules) — fixed, pointer-transparent, z-index:-1 INSIDE an
+   isolated page stacking context (isolation:isolate added to .home/.article/
+   .page after the first deploy proved backdrop slipped under opaque body bg):
+   - Homepage: owner-uploaded conference photo (upload/919e6379-…jpg, 640×640)
+     cropped 16:9, LANCZOS 1280×720, autocontrast+unsharp → public/assets/
+     backgrounds/home-stage.jpg (114KB). Visible in BOTH light (opacity .22)
+     and dark (opacity .27, brightness .62) — tuned up twice after VLM +
+     pixel-variance verification (VLM confirms: podium, Iran flag visible in
+     both modes; text contrast intact).
+   - Product pages (15/15): generated related photo per product →
+     backgrounds/products/<slug>.jpg (restyar mechanics+car … nsr consulting
+     meeting), wired in ProductDetailExperience.tsx.
+   - News article pages: category-based backdrop (seo/geo/search-engines/
+     ai-search.jpg; 945 legacy AI posts default to ai-search) via
+     newsBackdropSrc() in news/[slug]/page.tsx.
+   - Notes pages: 3 editorial photos rotated by slug hash (noteBackdropSrc()).
+   - 17 new AI-generated photos (1344×768, ~120-180KB each), rate-limit-safe
+     generator scripts in /scripts (gen-backdrops*.sh).
+   - Mobile opacity slightly lower (.19/.24). VLM-verified on desktop light,
+     desktop dark, mobile light, news page (magnifier/chart bg visible),
+     product page (mechanic/car bg visible) — all readable.
+
+5) EM-DASH PURGE — site-wide "—" (U+2014) → "،" per owner rule (fa AND en):
+   - 3,032 occurrences replaced across 842 files in apps/web
+     (content 2,894 incl. 895-post legacy WP corpus, components 62, app 62,
+     scripts 9, lib 2, public 3); all JSON re-validated parseable.
+   - Built HTML verified ZERO em-dashes (grep over out/**/*.html) and live
+     spot checks (fa/en home, about, thesis, resume, products, news, notes)
+     all return 0.
+   - New content authored under the same rule (assert checks per file).
+
+6) NEWS BACKFILL — 65 new SEO/GEO articles (13 days × 5, ۱۶ آذر → ۲۸ آذر):
+   - Source files: content/news/daily/2026-12-07.json … 2026-12-19.json
+     (exact daily-file schema; build-news.mjs merges → generated corpus).
+   - Facts grounded in REAL December 2026 events researched on the live web
+     (dossier: /scripts/content-dossier.md — 28 verified fact blocks F1-F28
+     with source URLs): December core update (preannounced Nov 24, Dec 2 →
+     Dec 18 complete, #December2026CoreUpdate), January 2027 core update
+     preannouncement (freshness), Dec spam update, Search Console AI
+     clicks/CTR + AI query groups + platform properties + property groups,
+     Search Console API generative-AI scope (backfill from May 18 2026),
+     GA4 Generative AI report, QRG Dec 10 update (189 pages, Highly Meets+,
+     fake dates → Low/Lowest), AI Mode query stats (3× longer, 15+ words 3×,
+     personal phrasing 5×), ChatGPT Business Hub verification (DNS/meta/
+     Cloudflare), Semrush citation studies (YouTube 45% / Reddit 52%),
+     Bing AI ads ex-China, Apple Siri publisher deals, Adobe Cyber Monday
+     +91% AI visits, sign-in wall (>30 results, Dec 16-28 window,
+     AccuRanker fix), FTC $1B AI-Mode opt-out settlement, Muse Video 2,
+     Perplexity for Engineering, llms.txt v2.1, CWV vibe-coding gap
+     (18.8% vs 52.1%), NPR/ABC OpenAI-Anthropic-safety + Google resignations.
+   - Every item: bilingual (fa body 320-480 words + en body 180-280), 2-3
+     h2 sections, excerpt fa/en, editorial rating + ratingNote, Persian
+     source name + real source URL, categories with slugs (seo/geo/ai/
+     search-engines/tools/industry), 4-6 English tags. Pipeline total:
+     945 → 1,010 posts (115 daily).
+   - New category slugs drive the news-page backdrop mapping.
+
+7) NOTES BACKFILL — 13 daily editorial notes (۱۶ آذر → ۲۸ آذر), one per day:
+   - content/notes/daily/2026-12-07.json … 2026-12-19.json; bilingual essays
+     (fa 550-800 words, en 285-510, 3-6 h2 sections, takeaway lists) on:
+     long-question optimization, quality-vs-spam, AI-visibility KPIs,
+     rater-guideline lessons, verification as technical GEO, llms.txt for
+     Persian sites, multi-platform citations, personalization measurement,
+     anti-AI-slop editorial standards, transparency vs sign-in wall,
+     citation-as-ranking, post-core-update assessment protocol, and the
+     flagship 2027 SEO+GEO 12-move roadmap.
+   - All under the no-em-dash rule; unique openings/structures; Iranian
+     business examples (Tehran retail, SaaS invoicing, cosmetic shop).
+
+8) SEO/GEO REFRESH (auto-pipelines verified + counts):
+   - sitemap.xml: new news + notes slugs confirmed present (live grep).
+   - llms.txt: latest-15 news list now leads with 2026-12-19 items (live).
+   - feed.xml: newest items are the fresh SEO/GEO stories (live).
+   - robots.txt unchanged/healthy; JSON-LD (NewsArticle/FAQ/etc.) unchanged
+     and re-emitted on rebuilt pages; canonical/hreflang intact.
+   - Homepage stats auto-update: "خبر در آرشیو" now counts 1,010.
+
+9) DEPLOY + VERIFICATION:
+   - 3 Cloudflare Pages deployments (13949/15223 files uploaded each pass);
+     final deploy bb47594f live on amirmotefaker.ir.
+   - Live HTTP 200 on: home (fa/en), 6 sampled new news pages (fa+en),
+     notes detail + listing, products detail (hamafza/vazhego/restyar),
+     sitemap/llms.txt/feed/robots.
+   - agent-browser + VLM pass: mega menu (names only, 0 megaIndex nodes),
+     header (2 icons, no mail), hero backdrops both themes, mobile header +
+     backdrop, news/product backdrops, all text readable.
+   - 0 em-dashes in built HTML + live spot checks; 0 invalid JSON.
+
+Next step candidates (owner queued): more redesign passes; deSEC cleanup +
+GitHub appeal remain (infrastructure, untouched here).

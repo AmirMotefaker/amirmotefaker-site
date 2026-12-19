@@ -13,8 +13,8 @@ export async function generateMetadata({
   const fa = raw !== "en";
   const title = fa ? "وضعیت سایت | Amir Motefaker" : "Site Status | Amir Motefaker";
   const description = fa
-    ? "پایش لحظه‌ای وضعیت دسترسی، صفحات و زیرساخت amirmotefaker.ir — بررسی زنده از مرورگر شما + پایش خودکار هر ۱۵ دقیقه."
-    : "Real-time availability, page and infrastructure monitoring for amirmotefaker.ir — live browser checks plus automated 15-minute monitoring.";
+    ? "پایش لحظه‌ای وضعیت دسترسی، صفحات و زیرساخت amirmotefaker.ir ، بررسی زنده از مرورگر شما + پایش خودکار هر ۱۵ دقیقه."
+    : "Real-time availability, page and infrastructure monitoring for amirmotefaker.ir ، live browser checks plus automated 15-minute monitoring.";
   const canonical = `${base}/${fa ? "fa" : "en"}/status`;
 
   return {

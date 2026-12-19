@@ -60,7 +60,7 @@ export default function ContactPageV7({ locale }: { locale: Locale }) {
             </a>
             <div className={styles.channel}>
               <span className={styles.channelLabel}>{fa ? "موقعیت" : "Location"}</span>
-              <strong>{fa ? `${founder.cityFa} — ${founder.addressFa}` : `${founder.cityEn} — ${founder.addressEn}`}</strong>
+              <strong>{fa ? `${founder.cityFa} ، ${founder.addressFa}` : `${founder.cityEn} ، ${founder.addressEn}`}</strong>
             </div>
             <div className={styles.channel}>
               <span className={styles.channelLabel}>{fa ? "زمان پاسخ" : "Response time"}</span>
@@ -97,7 +97,7 @@ export default function ContactPageV7({ locale }: { locale: Locale }) {
         <div className={styles.panel}>
           <span className={styles.sectionEyebrow}>{fa ? "شبکه‌های اجتماعی" : "SOCIAL NETWORKS"}</span>
           <h2>{fa ? "در هر پلتفرمی که راحت‌ترید، در دسترس هستم." : "Reach me on whichever platform suits you."}</h2>
-          <p>{fa ? "همه لینک‌ها رسمی و تأییدشده‌اند؛ از شبکه‌های حرفه‌ای تا پیام‌رسان‌های داخلی." : "All links are official and verified — from professional networks to Iranian messengers."}</p>
+          <p>{fa ? "همه لینک‌ها رسمی و تأییدشده‌اند؛ از شبکه‌های حرفه‌ای تا پیام‌رسان‌های داخلی." : "All links are official and verified ، from professional networks to Iranian messengers."}</p>
           <SocialGrid locale={fa ? "fa" : "en"} className="social-grid" />
         </div>
       </section>

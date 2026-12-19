@@ -8,6 +8,7 @@ import {
 } from "@/content/product-portfolio";
 import { getProductTopicCluster } from "@/content/seo-topic-clusters";
 import { localeDigits } from "@/lib/locale-format";
+import PageBackdrop from "@/components/founder/PageBackdrop";
 import styles from "./ProductDetailExperience.module.css";
 
 const clean = (value?: string | null) => value?.trim() ?? "";
@@ -40,6 +41,8 @@ export default function ProductDetailExperience({ locale, product }: { locale: L
 
   return (
     <main className={styles.page} data-theme={product.slug}>
+      {/* v21: faint full-page photo backdrop related to this product */}
+      <PageBackdrop src={`/assets/backgrounds/products/${product.slug}.jpg`} position="center top" />
       <section className={`wrap ${styles.hero}`}>
         <div className={styles.heroCopy}>
           <div className={styles.eyebrow}>

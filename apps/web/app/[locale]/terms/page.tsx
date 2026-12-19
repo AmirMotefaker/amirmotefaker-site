@@ -10,8 +10,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const canonical = `${base}/${fa ? "fa" : "en"}/terms`;
   const title = fa ? "شرایط استفاده | امیر متفکر" : "Terms of Use | Amir Motefaker";
   const description = fa
-    ? "شرایط استفاده از وب‌سایت amirmotefaker.ir — مالکیت محتوا، دقت اطلاعات، استفاده مجاز و قانون حاکم."
-    : "Terms of use for amirmotefaker.ir — content ownership, accuracy, acceptable use and governing law.";
+    ? "شرایط استفاده از وب‌سایت amirmotefaker.ir ، مالکیت محتوا، دقت اطلاعات، استفاده مجاز و قانون حاکم."
+    : "Terms of use for amirmotefaker.ir ، content ownership, accuracy, acceptable use and governing law.";
   return {
     title, description,
     alternates: { canonical, languages: { "fa-IR": `${base}/fa/terms`, "en-US": `${base}/en/terms`, "x-default": `${base}/en/terms` } },

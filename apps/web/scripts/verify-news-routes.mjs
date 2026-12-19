@@ -16,7 +16,7 @@ const proxy = readFile("proxy.ts");
 const failures = [];
 
 // lib/news must not read the filesystem for index data (Workers-safe).
-// (getNewsBySlug may use fs — it only runs at build time for prerendered routes.)
+// (getNewsBySlug may use fs ، it only runs at build time for prerendered routes.)
 if (!newsLib.includes('import rawIndex from "@/content/news/generated/index.json"')) {
   failures.push("lib/news.ts does not import the generated index as a static ES module");
 }
@@ -74,10 +74,10 @@ if (!proxy.includes("/news/page/")) {
 try {
   const index = JSON.parse(fs.readFileSync(path.join(root, "content", "news", "generated", "index.json"), "utf8"));
   if (!Array.isArray(index) || index.length === 0) {
-    failures.push("generated news index is empty — run scripts/build-news.mjs");
+    failures.push("generated news index is empty ، run scripts/build-news.mjs");
   }
 } catch {
-  failures.push("generated news index is missing — run scripts/build-news.mjs");
+  failures.push("generated news index is missing ، run scripts/build-news.mjs");
 }
 
 if (failures.length) {

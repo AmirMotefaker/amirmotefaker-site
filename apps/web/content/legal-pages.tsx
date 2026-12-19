@@ -116,20 +116,20 @@ export const termsSections: InfoSection[] = [
     headingFa: "مالکیت محتوا",
     headingEn: "Content ownership",
     bodyFa: (
-      <p>تمام محتوای این سایت — متن‌ها، مقالات، یادداشت‌ها، طراحی، لوگوها و تصاویر — متعلق به امیر متفکر است، مگر جایی که منبع دیگری ذکر شده باشد. مطالعه، اشتراک‌گذاری و ارجاع با ذکر نام منبع و پیوند به صفحه مربوطه آزاد است؛ اما بازنشر کامل، استفاده تجاری یا ایجاد اثر مشتق‌شده بدون اجازه کتبی مجاز نیست.</p>
+      <p>تمام محتوای این سایت ، متن‌ها، مقالات، یادداشت‌ها، طراحی، لوگوها و تصاویر ، متعلق به امیر متفکر است، مگر جایی که منبع دیگری ذکر شده باشد. مطالعه، اشتراک‌گذاری و ارجاع با ذکر نام منبع و پیوند به صفحه مربوطه آزاد است؛ اما بازنشر کامل، استفاده تجاری یا ایجاد اثر مشتق‌شده بدون اجازه کتبی مجاز نیست.</p>
     ),
     bodyEn: (
-      <p>All content on this site — texts, articles, notes, design, logos and imagery — belongs to Amir Motefaker unless another source is credited. Reading, sharing and referencing with proper attribution and a link to the original page is welcome; full republication, commercial use or derivative works require written permission.</p>
+      <p>All content on this site ، texts, articles, notes, design, logos and imagery ، belongs to Amir Motefaker unless another source is credited. Reading, sharing and referencing with proper attribution and a link to the original page is welcome; full republication, commercial use or derivative works require written permission.</p>
     ),
   },
   {
     headingFa: "دقت اطلاعات",
     headingEn: "Accuracy of information",
     bodyFa: (
-      <p>محتوای سایت — از جمله سوابق حرفه‌ای، اخبار فناوری و یادداشت‌های تحلیلی — با دقت تهیه می‌شود، اما «همان‌گونه که هست» ارائه می‌شود و هیچ تضمینی درباره کامل، به‌روز یا دقیق بودن لحظه‌ای آن داده نمی‌شود. اخبار از منابع عمومی گردآوری و منبع هر خبر در صفحه همان خبر ذکر می‌شود. مسئولیت تصمیم‌های تجاری یا مالی که بر پایه محتوای سایت گرفته شود، با خواننده است.</p>
+      <p>محتوای سایت ، از جمله سوابق حرفه‌ای، اخبار فناوری و یادداشت‌های تحلیلی ، با دقت تهیه می‌شود، اما «همان‌گونه که هست» ارائه می‌شود و هیچ تضمینی درباره کامل، به‌روز یا دقیق بودن لحظه‌ای آن داده نمی‌شود. اخبار از منابع عمومی گردآوری و منبع هر خبر در صفحه همان خبر ذکر می‌شود. مسئولیت تصمیم‌های تجاری یا مالی که بر پایه محتوای سایت گرفته شود، با خواننده است.</p>
     ),
     bodyEn: (
-      <p>Site content — including career records, technology news and analytical notes — is prepared with care but provided "as is", without any warranty of momentary completeness, freshness or accuracy. News items are gathered from public sources and each item credits its source. Responsibility for business or financial decisions made on the basis of site content stays with the reader.</p>
+      <p>Site content ، including career records, technology news and analytical notes ، is prepared with care but provided "as is", without any warranty of momentary completeness, freshness or accuracy. News items are gathered from public sources and each item credits its source. Responsibility for business or financial decisions made on the basis of site content stays with the reader.</p>
     ),
   },
   {
@@ -168,8 +168,8 @@ export const termsSections: InfoSection[] = [
 
 export const cookiesSections: InfoSection[] = [
   {
-    headingFa: "کوکی نداریم — سایت استاتیک است",
-    headingEn: "No tracking cookies — the site is static",
+    headingFa: "کوکی نداریم ، سایت استاتیک است",
+    headingEn: "No tracking cookies ، the site is static",
     bodyFa: (
       <p>این وب‌سایت یک خروجی استاتیک است: نه کوکی تبلیغاتی دارد، نه پیکسل ردیابی و نه اسکریپت تحلیل رفتار کاربران. هیچ شرکت تبلیغاتی یا تحلیل‌گر شخص ثالثی رفتار شما را دنبال نمی‌کند.</p>
     ),
@@ -191,10 +191,10 @@ export const cookiesSections: InfoSection[] = [
     headingFa: "کش شبکه توزیع محتوا",
     headingEn: "Content delivery network caching",
     bodyFa: (
-      <p>برای سرعت بیشتر، صفحات در کش لبه‌های شبکه توزیع محتوا نگهداری می‌شوند. این کش فقط نسخه‌ای از صفحات عمومی است — هیچ اطلاعاتی درباره شما در آن ذخیره نمی‌شود.</p>
+      <p>برای سرعت بیشتر، صفحات در کش لبه‌های شبکه توزیع محتوا نگهداری می‌شوند. این کش فقط نسخه‌ای از صفحات عمومی است ، هیچ اطلاعاتی درباره شما در آن ذخیره نمی‌شود.</p>
     ),
     bodyEn: (
-      <p>For speed, pages are cached on content delivery network edge servers. That cache holds only copies of public pages — nothing about you is stored in it.</p>
+      <p>For speed, pages are cached on content delivery network edge servers. That cache holds only copies of public pages ، nothing about you is stored in it.</p>
     ),
   },
   {
@@ -223,7 +223,7 @@ export const pressSections: InfoSection[] = [
     ),
     bodyEn: (
       <>
-        <p><strong>Amir Motefaker</strong> is an Iranian technology entrepreneur and product builder active since 1990 — from DOS and hardware to data, AI and product building. He is the founder & CEO of PrimeSYS and has built a portfolio of 15 independent digital products across AI, FinTech, education, health, tourism, media, B2B networking and digital infrastructure.</p>
+        <p><strong>Amir Motefaker</strong> is an Iranian technology entrepreneur and product builder active since 1990 ، from DOS and hardware to data, AI and product building. He is the founder & CEO of PrimeSYS and has built a portfolio of 15 independent digital products across AI, FinTech, education, health, tourism, media, B2B networking and digital infrastructure.</p>
         <p>Previously he represented global technology brands in Iran (LG, Samsung, HP, ASUS, GIGABYTE, Transcend) and, more recently, led sales and marketing at the AI knowledge-based company DataMoon.</p>
       </>
     ),

@@ -61,9 +61,9 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
     { href: `/${locale}/about`, label: l.about },
     { href: `/${locale}/contact`, label: l.contact },
   ];
+  // v21: product menu shows the localized name only ، row numbers and the
+  // secondary (English/Persian) name were removed per owner request.
   const productName = (p: (typeof brandRegistry)[number]) => fa ? p.nameFa : p.name;
-  const productSecondary = (p: (typeof brandRegistry)[number]) => fa ? p.name : p.nameFa;
-  const secondaryDirection = fa ? "ltr" : "rtl";
   const productCount = fa ? localeDigits(String(brandRegistry.length), locale) : String(brandRegistry.length);
 
   return (
@@ -90,12 +90,10 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
                   <Link href={`/${locale}/products`} className={styles.megaAll}>{l.explorePortfolio}<ArrowIcon /></Link>
                 </div>
                 <div className={styles.megaGrid}>
-                  {brandRegistry.map((product, index) => (
+                  {brandRegistry.map((product) => (
                     <Link key={product.slug} href={`/${locale}/products/${product.slug}`} className={styles.megaProduct}>
-                      <span className={styles.megaIndex}>{fa ? localeDigits(String(index + 1).padStart(2, "0"), locale) : String(index + 1).padStart(2, "0")}</span>
                       <span className={styles.megaProductCopy}>
                         <strong>{productName(product)}</strong>
-                        <small dir={secondaryDirection}>{productSecondary(product)}</small>
                       </span>
                       <span className={styles.megaArrow}><ArrowIcon /></span>
                     </Link>
@@ -107,9 +105,10 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
           </div>
 
           <div className={styles.actions}>
+            {/* v21: header actions kept to dark-mode toggle + language switch
+                only (email icon removed per owner request). */}
             <span className={styles.themeAction}><ThemeToggle locale={locale}/></span>
             <LocaleSwitch locale={locale} className={styles.iconAction} ariaLabel={l.languageSwitch}><GlobeIcon/></LocaleSwitch>
-            <Link href={`/${locale}/contact`} className={`${styles.iconAction} ${styles.mailAction}`} aria-label={l.contact}><MailIcon/></Link>
             <AuthAction locale={locale} className={styles.iconAction} />
           </div>
 
@@ -142,7 +141,6 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
                     {brandRegistry.map(product => (
                       <Link key={product.slug} href={`/${locale}/products/${product.slug}`}>
                         <strong>{productName(product)}</strong>
-                        <small dir={secondaryDirection}>{productSecondary(product)}</small>
                       </Link>
                     ))}
                     <Link href={`/${locale}/products`} className={styles.mobileProductsAll}>{l.explorePortfolio}<ArrowIcon/></Link>

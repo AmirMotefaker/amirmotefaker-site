@@ -1,9 +1,9 @@
 /**
- * lib/news.ts — canonical news data layer (Cloudflare Workers safe).
+ * lib/news.ts ، canonical news data layer (Cloudflare Workers safe).
  *
  * Design rules
  * -------------
- * 1. The index is a static ES import — the bundler inlines it, so it is
+ * 1. The index is a static ES import ، the bundler inlines it, so it is
  *    available on every runtime (Node, Vercel, Cloudflare Workers).
  *    NO runtime fs for list/feed/sitemap/llms surfaces.
  * 2. Full post bodies are read from the generated JSON corpus ONLY during

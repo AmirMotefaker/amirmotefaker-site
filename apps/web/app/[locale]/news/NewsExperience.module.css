@@ -1,4 +1,4 @@
-/* Newsroom v2 — editorial experience on the v14 design language */
+/* Newsroom v2 ، editorial experience on the v14 design language */
 
 .newsroom {
   min-height: 100dvh;
@@ -400,6 +400,8 @@
 /* ================================================================ ARTICLE */
 
 .article {
+  position: relative;
+  isolation: isolate;
   min-height: 60dvh;
   padding: clamp(26px, 4vw, 56px) 0 clamp(48px, 6vw, 72px);
   background:
@@ -921,7 +923,7 @@
   padding: 0 2px;
 }
 
-/* ============================================ v17 mobile pagination (LAST — wins the cascade over the base rules above) */
+/* ============================================ v17 mobile pagination (LAST ، wins the cascade over the base rules above) */
 
 @media (max-width: 640px) {
   /* buttons on ONE row (prev · numbers · next); the "صفحه N از M" indicator

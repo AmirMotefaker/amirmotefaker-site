@@ -10,8 +10,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const canonical = `${base}/${fa ? "fa" : "en"}/press`;
   const title = fa ? "برای رسانه‌ها | امیر متفکر" : "Press & Media | Amir Motefaker";
   const description = fa
-    ? "کیت رسانه‌ای امیر متفکر — معرفی آماده نقل‌قول، آمار کلیدی، تصاویر رسمی و نحوه درخواست مصاحبه."
-    : "Amir Motefaker press kit — quotable bio, key facts, official photos and how to request an interview.";
+    ? "کیت رسانه‌ای امیر متفکر ، معرفی آماده نقل‌قول، آمار کلیدی، تصاویر رسمی و نحوه درخواست مصاحبه."
+    : "Amir Motefaker press kit ، quotable bio, key facts, official photos and how to request an interview.";
   return {
     title, description,
     alternates: { canonical, languages: { "fa-IR": `${base}/fa/press`, "en-US": `${base}/en/press`, "x-default": `${base}/en/press` } },

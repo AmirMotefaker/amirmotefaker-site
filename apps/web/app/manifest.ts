@@ -8,7 +8,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "امیر متفکر | Amir Motefaker",
     short_name: "Amir Motefaker",
     description:
-      "Official website of Amir Motefaker — entrepreneur and technology product builder. AI products, technology, digital ecosystems and innovation.",
+      "Official website of Amir Motefaker ، entrepreneur and technology product builder. AI products, technology, digital ecosystems and innovation.",
     start_url: "/fa",
     display: "standalone",
     background_color: "#050505",

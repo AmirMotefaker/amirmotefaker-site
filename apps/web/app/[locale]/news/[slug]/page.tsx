@@ -6,9 +6,18 @@ import { formatSiteDate, formatSiteNumber } from "@/lib/locale-format";
 import type { Locale } from "@/content/founder-site";
 import { getProductDisplayName } from "@/content/product-portfolio";
 import { getRelatedNewsProducts } from "@/content/news-authority";
+import PageBackdrop from "@/components/founder/PageBackdrop";
 import styles from "../NewsExperience.module.css";
 
 const base = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
+
+/** v21: faint full-page backdrop image, chosen by the article's categories. */
+function newsBackdropSrc(categorySlugs: string[]): string {
+  if (categorySlugs.includes("geo")) return "/assets/backgrounds/news/geo.jpg";
+  if (categorySlugs.includes("seo")) return "/assets/backgrounds/news/seo.jpg";
+  if (categorySlugs.includes("search-engines")) return "/assets/backgrounds/news/search-engines.jpg";
+  return "/assets/backgrounds/news/ai-search.jpg";
+}
 
 const labels = {
   fa: {
@@ -45,7 +54,7 @@ const labels = {
 
 /**
  * Every article is pre-rendered at build time. dynamicParams = false means
- * unmatched slugs 404 immediately — no runtime filesystem access, which is
+ * unmatched slugs 404 immediately ، no runtime filesystem access, which is
  * exactly what makes this safe on the Cloudflare Workers runtime.
  */
 export const dynamicParams = false;
@@ -53,8 +62,8 @@ export const dynamicParams = false;
 export function generateStaticParams() {
   return getNewsIndex().flatMap((post) => [
     // Slugs are RAW (decoded, NFC) so the static-export directory names are
-    // plain UTF-8. GitHub Pages — unlike Arvan S3, which matched request
-    // paths verbatim against percent-encoded object keys — URL-decodes the
+    // plain UTF-8. GitHub Pages ، unlike Arvan S3, which matched request
+    // paths verbatim against percent-encoded object keys ، URL-decodes the
     // request path once before the filesystem lookup, so encoded directory
     // names made every Persian-slug article 404. Browsers percent-encode
     // Persian URLs automatically, which decodes right back to these names.
@@ -176,6 +185,8 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
 
   return (
     <main className={styles.article}>
+      {/* v21: faint full-page photo backdrop related to the article topic */}
+      <PageBackdrop src={newsBackdropSrc(post.categories.map((c) => c.slug))} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <div className={`wrap ${styles.articleInner}`}>

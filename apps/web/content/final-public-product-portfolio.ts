@@ -174,7 +174,7 @@ const darmic = syntheticProduct({
   roadmapEn: ["Expand specialist health pages", "Improve response structure", "Strengthen bilingual and accessible experiences"],
 });
 
-/* 2026-12-19 — four new founder-confirmed products added to the public portfolio
+/* 2026-12-19 ، four new founder-confirmed products added to the public portfolio
    (hamafza, dbaexam, vazhego, nsr). Content verified against each product's own
    live site; all four destinations are live and public. */
 
@@ -252,8 +252,8 @@ const dbaexam = syntheticProduct({
     "DBA candidates lack structured, categorized question banks with worked answers for systematic preparation.",
     "Scattered resources and bulky books make focused practice and progress tracking difficult.",
   ],
-  solutionFa: "بانک سوالات DBA پنج هزار سوال را در ۲۱ دستهٔ تخصصی — از رهبری سازمانی، مذاکره و PMBOK7 تا PRINCE2، حقوق کسب‌وکار و تحول دیجیتال — با پاسخ صحیح، توضیح و آزمون آنلاین تعاملی رایگان در یک جا جمع می‌کند.",
-  solutionEn: "The DBA question bank brings 5,000 questions into 21 specialist categories — from organizational leadership, negotiation and PMBOK7 to PRINCE2, business law and digital transformation — with correct answers, explanations and a free interactive online exam in one place.",
+  solutionFa: "بانک سوالات DBA پنج هزار سوال را در ۲۱ دستهٔ تخصصی ، از رهبری سازمانی، مذاکره و PMBOK7 تا PRINCE2، حقوق کسب‌وکار و تحول دیجیتال ، با پاسخ صحیح، توضیح و آزمون آنلاین تعاملی رایگان در یک جا جمع می‌کند.",
+  solutionEn: "The DBA question bank brings 5,000 questions into 21 specialist categories ، from organizational leadership, negotiation and PMBOK7 to PRINCE2, business law and digital transformation ، with correct answers, explanations and a free interactive online exam in one place.",
   capabilitiesFa: [
     "۵۰۰۰ سوال چهارگزینه‌ای و تشریحی",
     "۲۱ دستهٔ تخصصی",
