@@ -2,7 +2,7 @@ import Link from "next/link";
 import { contactIntents } from "@/content/contact-intents";
 import { founder, type Locale } from "@/content/founder-site";
 import { getProductDisplayName } from "@/content/product-portfolio";
-import { canonicalProductPortfolio as products } from "@/content/canonical-product-portfolio";
+import { finalPublicProductPortfolio as products } from "@/content/final-public-product-portfolio";
 import { localeDigits } from "@/lib/locale-format";
 import { SocialGrid } from "@/components/founder/SocialIcons";
 import styles from "./ContactPageV7.module.css";

@@ -56,8 +56,8 @@ const ERAS: Era[] = [
   {
     year: "۱۴۰۴", yearEn: "2025",
     titleFa: "بنیان‌گذاری PrimeSYS", titleEn: "Founding PrimeSYS",
-    textFa: "بنیان‌گذاری PrimeSYS با مدل شریک فناوری و ساخت پرتفوی ۱۱ محصول مستقل دیجیتال.",
-    textEn: "Founding PrimeSYS as a technology partner and building an 11-product digital portfolio.",
+    textFa: "بنیان‌گذاری PrimeSYS با مدل شریک فناوری و ساخت پرتفوی ۱۵ محصول مستقل دیجیتال.",
+    textEn: "Founding PrimeSYS as a technology partner and building a 15-product digital portfolio.",
     icon: "founder",
   },
 ];

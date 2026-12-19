@@ -38,6 +38,10 @@ const PRODUCT_LOGOS = new Set([
   "zobdino",
   "idehjo",
   "filmtrack",
+  "hamafza",
+  "dbaexam",
+  "vazhego",
+  "nsr",
 ]);
 
 function lifecycle(status: Product["status"], locale: Locale) {
@@ -46,14 +50,14 @@ function lifecycle(status: Product["status"], locale: Locale) {
 
 const faqJsonLd = {
   fa: [
-    ["امیر متفکر کیست؟", "امیر متفکر کارآفرین و علاقه‌مند به فناوری است؛ بیش از ۳۰ سال در صنعت فناوری فعالیت کرده و مجموعه‌ای از ۱۱ محصول مستقل فناوری را در حوزه‌های هوش مصنوعی، فناوری مالی، آموزش، سلامت و گردشگری ساخته است."],
-    ["امیر متفکر چه محصولاتی ساخته است؟", "پرتفوی او شامل رستیار، پرایم‌سیستم، لینک‌رسان، فارسیو، فهمیو، زبدینو، ایده‌جو، تسویا، وایران، دارمیک و فیلم‌ترک است؛ هر محصول صفحه اختصاصی خود را در همین سایت دارد."],
+    ["امیر متفکر کیست؟", "امیر متفکر کارآفرین و علاقه‌مند به فناوری است؛ بیش از ۳۰ سال در صنعت فناوری فعالیت کرده و مجموعه‌ای از ۱۵ محصول مستقل فناوری را در حوزه‌های هوش مصنوعی، فناوری مالی، آموزش، سلامت، گردشگری، شبکه‌سازی B2B و ابزارهای فارسی ساخته است."],
+    ["امیر متفکر چه محصولاتی ساخته است؟", "پرتفوی او شامل رستیار، پرایم‌سیستم، لینک‌رسان، فارسیو، فهمیو، زبدینو، ایده‌جو، تسویا، وایران، دارمیک، فیلم‌ترک، هم‌افزا، بانک سوالات DBA، واژه‌گو و پلتفرم مشاوران نصر است؛ هر محصول صفحه اختصاصی خود را در همین سایت دارد."],
     ["اخبار فناوری این سایت چطور به‌روز می‌شود؟", "تحریریه فناوری سایت هر روز به صورت خودکار ۵ خبر برتر فناوری و هوش مصنوعی را از منابع معتبر جهانی گردآوری، خلاصه‌سازی و دوزبانه (فارسی/انگلیسی) منتشر می‌کند و آرشیو تاریخی آن نیز به‌صورت کامل حفظ شده است."],
     ["چگونه با امیر متفکر در تماس باشم؟", "از صفحه «تماس با ما» در همین سایت می‌توانید برای همکاری، مشاوره یا ساخت محصولات جدید پیام بگذارید."],
   ],
   en: [
-    ["Who is Amir Motefaker?", "Amir Motefaker is an entrepreneur and technology enthusiast with 30+ years in technology, building an 11-product portfolio across AI, FinTech, education, health and tourism."],
-    ["What products has Amir Motefaker built?", "His portfolio includes RestYar, PrimeSYS, LinkResan, Farsio, Fahmio, Zobdino, IdehJo, Tasvia, Vayran, Darmic and FilmTrack — each with a dedicated case-study page on this site."],
+    ["Who is Amir Motefaker?", "Amir Motefaker is an entrepreneur and technology enthusiast with 30+ years in technology, building a 15-product portfolio across AI, FinTech, education, health, tourism, B2B networking and Persian-language tools."],
+    ["What products has Amir Motefaker built?", "His portfolio includes RestYar, PrimeSYS, LinkResan, Farsio, Fahmio, Zobdino, IdehJo, Tasvia, Vayran, Darmic, FilmTrack, HamAfza, DBA Exam, Vazhego and the Iran NSR consultants platform — each with its own dedicated page on this site."],
     ["How is the technology news updated?", "The newsroom automatically gathers, summarizes and publishes the top 5 technology and AI stories every day in both Persian and English, while the full historical archive remains available."],
     ["How can I contact Amir Motefaker?", "Use the Contact page on this site for collaboration, consulting or new product conversations."],
   ],
@@ -91,8 +95,8 @@ export default function HomeV14({ locale }: { locale: Locale }) {
     metricsEyebrow: fa ? "شاخص‌های تجربه کاری" : "TRACK RECORD",
     metricsTitle: fa ? "تجربه‌ای که با عدد ثابت می‌شود." : "Experience, proven by numbers.",
     metricsLead: fa
-      ? "خلاصه‌ای از تجربه‌ها و دستاوردهای مستند در بیش از سه دهه فعالیت حرفه‌ای در فناوری؛ از رشد فروش و نرخ تبدیل تا پرتفوی ۱۱ محصول مستقل."
-      : "A summary of documented experience and achievements across 30+ years in technology — from sales growth and conversion to an 11-product portfolio.",
+      ? "خلاصه‌ای از تجربه‌ها و دستاوردهای مستند در بیش از سه دهه فعالیت حرفه‌ای در فناوری؛ از رشد فروش و نرخ تبدیل تا پرتفوی ۱۵ محصول مستقل."
+      : "A summary of documented experience and achievements across 30+ years in technology — from sales growth and conversion to a 15-product portfolio.",
     metricsYearsLabel: fa ? "سال تجربه حرفه‌ای در فناوری" : "years in technology",
     metricsProductsLabel: fa ? "محصول مستقل فعال" : "independent products",
     metricsNewsLabel: fa ? "خبر و تحلیل در آرشیو" : "news stories archived",
@@ -100,10 +104,10 @@ export default function HomeV14({ locale }: { locale: Locale }) {
     metricsImpactEyebrow: fa ? "دستاوردهای قابل استناد" : "VERIFIED OUTCOMES",
     metricsSource: fa ? "منبع: LinkedIn ۲۰۲۶" : "Source: LinkedIn 2026",
     portfolioEyebrow: fa ? "اکوسیستم محصولات" : "PRODUCT ECOSYSTEM",
-    portfolioTitle: fa ? "یازده محصول مستقل؛ یک نگاه مشترک به ساخت فناوری." : "Eleven independent products. One product-building philosophy.",
+    portfolioTitle: fa ? "پانزده محصول مستقل؛ یک نگاه مشترک به ساخت فناوری." : "Fifteen independent products. One product-building philosophy.",
     portfolioLead: fa
-      ? "از زیرساخت و فروش تا آموزش، رسانه، سلامت، سفر و فناوری مالی؛ هر محصول صفحه اختصاصی، وضعیت شفاف و مسیر رشد خودش را دارد."
-      : "From infrastructure and commerce to education, media, health, travel and fintech — every product has its own case study, current state and growth path.",
+      ? "از زیرساخت و فروش تا آموزش، رسانه، سلامت، سفر، شبکه‌سازی B2B و فناوری مالی؛ هر محصول صفحه اختصاصی، وضعیت شفاف و مسیر رشد خودش را دارد."
+      : "From infrastructure and commerce to education, media, health, travel, B2B networking and fintech — every product has its own case study, current state and growth path.",
     caseStudy: fa ? "مطالعه محصول" : "Case study",
     allProducts: fa ? "مشاهده پرتفوی کامل" : "Explore the full portfolio",
     newsEyebrow: fa ? "تحریریه فناوری" : "TECH NEWSROOM",
@@ -171,7 +175,7 @@ export default function HomeV14({ locale }: { locale: Locale }) {
               <p className={styles.consoleLine}><span className={styles.consolePrompt}>›</span> {t.consoleLine2}</p>
               <p className={styles.consoleLine}><span className={styles.consolePrompt}>›</span> {t.consoleLine3}</p>
               <div className={styles.consoleLedger}>
-                {products.slice(0, 11).map((product, index) => (
+                {products.map((product, index) => (
                   <Link
                     key={product.slug}
                     href={`/${locale}/products/${product.slug}`}
@@ -223,7 +227,7 @@ export default function HomeV14({ locale }: { locale: Locale }) {
             <span>{t.metricsYearsLabel}</span>
           </article>
           <article className={styles.metricCard}>
-            <strong>{localeDigits("11", locale)}</strong>
+            <strong>{localeDigits("15", locale)}</strong>
             <span>{t.metricsProductsLabel}</span>
           </article>
           <article className={styles.metricCard}>
@@ -297,7 +301,7 @@ export default function HomeV14({ locale }: { locale: Locale }) {
             <span className={styles.boardCtaPlus}>+</span>
             <strong className={styles.boardCtaTitle}>{t.allProducts}</strong>
             <span className={styles.boardCtaSub}>
-              {fa ? `${localeDigits("11", locale)} محصول مستقل · صفحه اختصاصی هر محصول` : "11 independent products · dedicated case study each"}
+              {fa ? `${localeDigits("15", locale)} محصول مستقل · صفحه اختصاصی هر محصول` : "15 independent products · dedicated case study each"}
             </span>
           </Link>
         </div>

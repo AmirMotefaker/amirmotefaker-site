@@ -217,13 +217,13 @@ export const pressSections: InfoSection[] = [
     headingEn: "Short bio (ready to quote)",
     bodyFa: (
       <>
-        <p><strong>امیر متفکر</strong> کارآفرین و سازنده محصول در حوزه فناوری است که از سال ۱۳۷۰ (۱۹۹۰) در این عرصه فعال است؛ از DOS و سخت‌افزار تا داده، هوش مصنوعی و ساخت محصول. او بنیان‌گذار و مدیرعامل PrimeSYS است و پرتفویی از ۱۱ محصول مستقل دیجیتال در حوزه‌های هوش مصنوعی، فناوری مالی، آموزش، سلامت، گردشگری، رسانه و زیرساخت دیجیتال ساخته است.</p>
+        <p><strong>امیر متفکر</strong> کارآفرین و سازنده محصول در حوزه فناوری است که از سال ۱۳۷۰ (۱۹۹۰) در این عرصه فعال است؛ از DOS و سخت‌افزار تا داده، هوش مصنوعی و ساخت محصول. او بنیان‌گذار و مدیرعامل PrimeSYS است و پرتفویی از ۱۵ محصول مستقل دیجیتال در حوزه‌های هوش مصنوعی، فناوری مالی، آموزش، سلامت، گردشگری، رسانه، شبکه‌سازی B2B و زیرساخت دیجیتال ساخته است.</p>
         <p>پیش از آن، سال‌ها نمایندگی برندهای جهانی فناوری (LG، Samsung، HP، ASUS، GIGABYTE و Transcend) را در ایران بر عهده داشت و در سال‌های اخیر مدیریت فروش و بازاریابی شرکت دانش‌بنیان هوش مصنوعی دیتامون را هدایت کرده است.</p>
       </>
     ),
     bodyEn: (
       <>
-        <p><strong>Amir Motefaker</strong> is an Iranian technology entrepreneur and product builder active since 1990 — from DOS and hardware to data, AI and product building. He is the founder & CEO of PrimeSYS and has built a portfolio of 11 independent digital products across AI, FinTech, education, health, tourism, media and digital infrastructure.</p>
+        <p><strong>Amir Motefaker</strong> is an Iranian technology entrepreneur and product builder active since 1990 — from DOS and hardware to data, AI and product building. He is the founder & CEO of PrimeSYS and has built a portfolio of 15 independent digital products across AI, FinTech, education, health, tourism, media, B2B networking and digital infrastructure.</p>
         <p>Previously he represented global technology brands in Iran (LG, Samsung, HP, ASUS, GIGABYTE, Transcend) and, more recently, led sales and marketing at the AI knowledge-based company DataMoon.</p>
       </>
     ),
@@ -234,7 +234,7 @@ export const pressSections: InfoSection[] = [
     bodyFa: (
       <ul>
         <li>بیش از ۳۰ سال حضور پیوسته در فناوری (از ۱۳۷۰ / ۱۹۹۰)</li>
-        <li>۱۱ محصول مستقل دیجیتال در پرتفوی</li>
+        <li>۱۵ محصول مستقل دیجیتال در پرتفوی</li>
         <li>نمایندگی بیش از ۱۲ برند جهانی فناوری در بازار ایران</li>
         <li>بنیان‌گذار و مدیرعامل PrimeSYS (از ۲۰۲۵)</li>
         <li>موضوعات تخصصی: کارآفرینی فناوری، هوش مصنوعی کاربردی، تحول دیجیتال کسب‌وکارهای کوچک و متوسط</li>
@@ -243,7 +243,7 @@ export const pressSections: InfoSection[] = [
     bodyEn: (
       <ul>
         <li>30+ continuous years in technology (since 1990)</li>
-        <li>11 independent digital products in the portfolio</li>
+        <li>15 independent digital products in the portfolio</li>
         <li>Representation of 12+ global technology brands in Iran</li>
         <li>Founder & CEO of PrimeSYS (since 2025)</li>
         <li>Core topics: technology entrepreneurship, applied AI, digital transformation for SMBs</li>

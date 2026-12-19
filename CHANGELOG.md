@@ -1,8 +1,70 @@
-# CHANGELOG — AmirMotefaker.ir (November 27 – December 10, 2026)
+# CHANGELOG — AmirMotefaker.ir (November 27 – December 19, 2026)
 
 Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
+
+## 2026-12-19 ~17:00 Tehran — V20: four new products added (15-product portfolio), dedicated pages, SEO/GEO refresh
+
+Owner request: add 4 new products with dedicated attractive pages,
+menu placement and SEO/GEO refresh. All verified live (deploy 1c233516).
+
+1) FOUR NEW PRODUCTS — each site reviewed first, then integrated with
+   full bilingual (fa+en) content:
+   - هم‌افزا / HamAfza (businesslink.ir): B2B networking organization —
+     vetted community, exclusive industry seats, weekly referral
+     meetings, human matching. Filter: Digital Platforms.
+   - بانک سوالات DBA / DBA Exam (dbaexam.github.io): 5,000-question
+     bank across 21 categories + free interactive online exam.
+     Filter: Digital Platforms.
+   - واژه‌گو / Vazhego (vazhego.github.io): first free offline Persian
+     teleprompter — no install, no account, zero data collection.
+     Filter: Digital Platforms.
+   - پلتفرم مشاوران نصر / Iran NSR (amirmotefaker.github.io/iranNSR):
+     official Nasr-licensed IT consultant directory (74 consultants,
+     7 fields, license verification). Filter: Enterprise Technology.
+
+2) PORTFOLIO WIRING (11 → 15 products):
+   - brand-registry.ts: +4 entries (order 120–150) → desktop mega menu
+     + mobile drawer + footer product count all auto-update.
+   - final-public-product-portfolio.ts: 4 full syntheticProduct
+     definitions (hero, problem, solution, capabilities, roadmap,
+     audience, promise, related products; live status) + liveSlugs.
+   - product-authority-contract.ts: OFFICIAL_PRODUCT_AUTHORITY +4;
+     verify-product-authority.mjs PASS (15/15).
+   - seo-topic-clusters.ts: +4 keyword clusters (fa+en).
+   - Official product logos fetched from each product's own site
+     (apple-touch icons) → /assets/logos/{hamafza,dbaexam,vazhego,nsr}.png;
+     HomeV14 PRODUCT_LOGOS +4 — ecosystem board now shows 15 logo cards.
+   - Display surfaces switched canonical→finalPublic portfolio so all
+     15 products appear: About grid + hasPart schema, news page chips,
+     news-authority matcher, Contact pages, ProductDetailView related.
+
+3) "11/یازده" COUNT MENTIONS updated to 15 everywhere: products index
+   (title/meta/description/keywords), product pages footer line, home
+   FAQ (fa+en, product list now names all 15), home metrics
+   (portfolio stat + portfolio section title/lead + board CTA), about
+   page (meta + facts + product list), legal/press bio, llms.txt entity
+   facts, CareerInfographic milestone.
+
+4) SEO/GEO REFRESH:
+   - Sitemap auto-includes 8 new URLs (/fa/products/{slug} ×4 +
+     /en/products/{slug} ×4) — verified live.
+   - Each new product page ships full meta (title/description/keywords/
+     canonical/hreflang fa-IR+en-US+x-default/OG/Twitter), JSON-LD
+     SoftwareApplication + WebPage + BreadcrumbList + FAQPage, and
+     links to the verified official product domain.
+   - llms.txt regenerated: 15 product entity lines + updated facts.
+   - StatusDashboard: +4 per-product live checks (p-hamafza, p-dbaexam,
+     p-vazhego, p-nsr).
+
+5) VERIFICATION (all live, HTTP 200): 17 key URLs, all 15 fa product
+   pages, 4 new en product pages, sitemap/robots/llms.txt/feed.xml.
+   Browser audit at 360/1280px: no horizontal overflow, no broken
+   images, mega menu + mobile drawer list all 15 products, ecosystem
+   board renders 15 logo cards in a clean 4-col grid (VLM pass),
+   new product pages pass mobile visual check (RTL, hero, capabilities,
+   no defects).
 
 ## 2026-12-10 ~14:30 Tehran — V19: footer rebuilt to standard (products removed), desktop footer bug root-caused, Vazirmatn digits final fix, justify pass, mobile home curated redesign
 

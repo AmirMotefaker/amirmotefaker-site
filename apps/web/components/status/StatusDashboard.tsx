@@ -52,7 +52,8 @@ const LIVE_CHECKS: LiveCheckDef[] = [
   { id: "robots", fa: "robots.txt", en: "robots.txt", url: "/robots.txt" },
   /* 2026-12-09: per-product checks — every live product page is probed
      individually (all 11 slugs × fa/en verified 200 in the ops sweep
-     before this change). */
+     before this change). 2026-12-19: four new products (hamafza, dbaexam,
+     vazhego, nsr) appended after live verification. */
   { id: "p-restyar", fa: "محصول: رستيار", en: "Product: Restyar", url: "/fa/products/restyar" },
   { id: "p-primesys", fa: "محصول: پرایم‌سیس", en: "Product: PrimeSys", url: "/fa/products/primesys" },
   { id: "p-linkresan", fa: "محصول: لینک‌رسان", en: "Product: LinkResan", url: "/fa/products/linkresan" },
@@ -64,6 +65,10 @@ const LIVE_CHECKS: LiveCheckDef[] = [
   { id: "p-vayran", fa: "محصول: وایران", en: "Product: Vayran", url: "/fa/products/vayran" },
   { id: "p-darmic", fa: "محصول: دارمیک", en: "Product: Darmic", url: "/fa/products/darmic" },
   { id: "p-filmtrack", fa: "محصول: فیلم‌ترک", en: "Product: FilmTrack", url: "/fa/products/filmtrack" },
+  { id: "p-hamafza", fa: "محصول: هم‌افزا", en: "Product: HamAfza", url: "/fa/products/hamafza" },
+  { id: "p-dbaexam", fa: "محصول: بانک سوالات DBA", en: "Product: DBA Exam", url: "/fa/products/dbaexam" },
+  { id: "p-vazhego", fa: "محصول: واژه‌گو", en: "Product: Vazhego", url: "/fa/products/vazhego" },
+  { id: "p-nsr", fa: "محصول: مشاوران نصر", en: "Product: Iran NSR", url: "/fa/products/nsr" },
 ];
 
 const CROSS_CHECKS: LiveCheckDef[] = [

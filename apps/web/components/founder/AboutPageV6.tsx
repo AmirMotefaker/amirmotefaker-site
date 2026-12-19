@@ -3,7 +3,7 @@ import Link from "next/link";
 import { founder, type Locale } from "@/content/founder-site";
 import { founderCareerProfile } from "@/content/founder/profile";
 import { selectedAchievements } from "@/content/founder/achievements";
-import { canonicalProductPortfolio } from "@/content/canonical-product-portfolio";
+import { finalPublicProductPortfolio as canonicalProductPortfolio } from "@/content/final-public-product-portfolio";
 import { getProductDisplayName } from "@/content/product-portfolio";
 import { localeDigits } from "@/lib/locale-format";
 import styles from "./FounderV6.module.css";
@@ -58,7 +58,7 @@ export default function AboutPageV6({ locale }: { locale: Locale }) {
           </article>
           <article>
             <span>{localeDigits("02", locale)}</span>
-            <p>{fa ? "پرتفوی رسمی او شامل ۱۱ محصول مستقل است: رستیار، پرایم سیستم، لینک رسان، فارسیو، فهمیو، زبدینو، ایده جو، تسوین، وایران، دارمیک و فیلم ترک. هر محصول صفحه اختصاصی و مسیر توسعه مستقل دارد." : "His official portfolio includes 11 independent products: RestYar, PrimeSYS, LinkResan, Farsio, Fahmio, Zobdino, IdehJo, Tasvin, Vayran, Darmic and FilmTrack. Each product has its own dedicated page and development path."}</p>
+            <p>{fa ? "پرتفوی رسمی او شامل ۱۵ محصول مستقل است: رستیار، پرایم سیستم، لینک رسان، فارسیو، فهمیو، زبدینو، ایده جو، تسوین، وایران، دارمیک، فیلم ترک، هم‌افزا، بانک سوالات DBA، واژه‌گو و پلتفرم مشاوران نصر. هر محصول صفحه اختصاصی و مسیر توسعه مستقل دارد." : "His official portfolio includes 15 independent products: RestYar, PrimeSYS, LinkResan, Farsio, Fahmio, Zobdino, IdehJo, Tasvin, Vayran, Darmic, FilmTrack, HamAfza, DBA Exam, Vazhego and the Iran NSR consultants platform. Each product has its own dedicated page and development path."}</p>
           </article>
           <article>
             <span>{localeDigits("03", locale)}</span>
@@ -70,7 +70,7 @@ export default function AboutPageV6({ locale }: { locale: Locale }) {
       <section className={`wrap ${styles.principles}`}>
         <div className={styles.principlesHead}>
           <span className={styles.sectionEyebrow}>{fa ? "پرتفوی رسمی" : "OFFICIAL PORTFOLIO"}</span>
-          <h2>{fa ? "۱۱ محصول مستقل در بیش از ۱۰ حوزه فناوری." : "11 independent products across 10+ technology sectors."}</h2>
+          <h2>{fa ? "۱۵ محصول مستقل در بیش از ۱۰ حوزه فناوری." : "15 independent products across 10+ technology sectors."}</h2>
         </div>
         <div className={styles.principlesGrid}>
           {canonicalProductPortfolio.map((product) => (

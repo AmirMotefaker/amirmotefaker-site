@@ -16,6 +16,10 @@ const liveSlugs = new Set([
   "vayran",
   "darmic",
   "filmtrack",
+  "hamafza",
+  "dbaexam",
+  "vazhego",
+  "nsr",
 ]);
 
 function baseProduct(slug: string) {
@@ -48,12 +52,14 @@ function syntheticProduct(input: {
   productPromiseEn: string;
   roadmapFa: string[];
   roadmapEn: string[];
+  filterGroup?: Product["filterGroup"];
+  related?: string[];
 }): Product {
   const template = canonicalProductPortfolio[0];
   if (!template) throw new Error("Canonical product template is unavailable");
 
   const filterGroup: Product["filterGroup"] =
-    input.slug === "darmic" ? "AI & Intelligent Products" : "Digital Platforms";
+    input.filterGroup ?? (input.slug === "darmic" ? "AI & Intelligent Products" : "Digital Platforms");
 
   return clone(template, {
     slug: input.slug,
@@ -108,7 +114,7 @@ function syntheticProduct(input: {
     amirRoleEn: "Founder, directing strategy, product design and development roadmap.",
     visualDirectionFa: "طراحی مینیمال، حرفه‌ای و محصول‌محور متناسب با هویت برند.",
     futureDirections: [],
-    related: [],
+    related: input.related ?? [],
   });
 }
 
@@ -166,6 +172,226 @@ const darmic = syntheticProduct({
   productPromiseEn: "Help users understand health topics more clearly without replacing professional medical diagnosis or care.",
   roadmapFa: ["گسترش صفحات تخصصی سلامت", "بهبود ساختار پاسخ‌ها", "تقویت تجربه دو‌زبانه و دسترسی‌پذیری"],
   roadmapEn: ["Expand specialist health pages", "Improve response structure", "Strengthen bilingual and accessible experiences"],
+});
+
+/* 2026-12-19 — four new founder-confirmed products added to the public portfolio
+   (hamafza, dbaexam, vazhego, nsr). Content verified against each product's own
+   live site; all four destinations are live and public. */
+
+const hamafza = syntheticProduct({
+  slug: "hamafza",
+  name: "HamAfza",
+  domain: "businesslink.ir",
+  industryFa: "شبکه‌سازی کسب‌وکار B2B",
+  industryEn: "B2B Networking",
+  category: "Professional B2B Networking Organization",
+  positioning: "Professional B2B networking organization for Iran",
+  shortDescriptionFa: "هم‌افزا بزرگ‌ترین سازمان شبکه‌سازی حرفه‌ای ایران است؛ جامعهٔ B2B اعتبارسنجی‌شده با تطبیق هدفمند انسانی و جلسات هفتگی ارجاع، دوزبانه.",
+  shortDescriptionEn: "HamAfza is Iran's largest professional B2B networking organization: a vetted business community with human-matched weekly referral meetings, bilingual.",
+  titleFa: "جایی که ارتباط به فرصت تبدیل می‌شود.",
+  titleEn: "Where connections become opportunities.",
+  problemFa: [
+    "بیشتر رویدادهای شبکه‌سازی کسب‌وکار در ایران فرصت‌محور نیستند و بدون اعتبارسنجی و پیگیری، ارجاع واقعی تولید نمی‌کنند.",
+    "کسب‌وکارهای B2B برای فروش از طریق اعتماد و ارجاع، به ساختاری منظم با جلسات، آیین و مسئولیت روشن نیاز دارند.",
+  ],
+  problemEn: [
+    "Most business networking events in Iran are not opportunity-driven; without vetting and follow-up they produce no real referrals.",
+    "B2B businesses that sell through trust and referrals need an organized structure with meetings, rituals and clear accountability.",
+  ],
+  solutionFa: "هم‌افزا جامعهٔ B2B اعتبارسنجی‌شده می‌سازد؛ با صندلی انحصاری هر صنعت، تطبیق هدفمند انسانی، آیین هفتگی ارجاع و معرفی گرم با پیگیری تا نتیجهٔ واقعی.",
+  solutionEn: "HamAfza builds a vetted B2B community: one exclusive seat per industry, human-targeted matching, a weekly referral ritual and warm introductions followed through to real results.",
+  capabilitiesFa: [
+    "جامعهٔ B2B اعتبارسنجی‌شده",
+    "صندلی انحصاری هر صنعت",
+    "تطبیق هدفمند انسانی",
+    "جلسات هفتگی ارجاع",
+    "معرفی گرم و پیگیری تا نتیجه",
+    "محرمانگی کامل",
+    "دوزبانه: فارسی + انگلیسی",
+    "فصل‌های منطقه‌ای",
+  ],
+  capabilitiesEn: [
+    "Vetted B2B community",
+    "One exclusive seat per industry",
+    "Human-targeted matching",
+    "Weekly referral meetings",
+    "Warm introductions with follow-through",
+    "Full confidentiality",
+    "Bilingual: Persian + English",
+    "Regional chapters",
+  ],
+  audienceFa: "کسب‌وکارهای B2B، مدیران فروش، مؤسسان و متخصصانی که فروش از طریق اعتماد و ارجاع برایشان حیاتی است.",
+  audienceEn: "B2B businesses, sales leaders, founders and professionals for whom trust-based referral selling matters.",
+  currentProductFa: "هم‌افزا امروز سازمانی زنده با فصل‌ها، جلسات هفتگی، آکادمی، دایرکتوری اعضا و موتور ارجاع برای جامعهٔ B2B ایران است.",
+  currentProductEn: "HamAfza today is a live organization with chapters, weekly meetings, an academy, a member directory and a referral engine for Iran's B2B community.",
+  productPromiseFa: "ارتباط را به فرصت تبدیل کند؛ با اعتماد، ساختار و پیگیری.",
+  productPromiseEn: "Turn connections into opportunities through trust, structure and follow-through.",
+  roadmapFa: ["گسترش فصل‌های منطقه‌ای", "تکمیل پلتفرم عضویت و موتور ارجاع", "توسعهٔ آکادمی و برنامه‌های پارتنر"],
+  roadmapEn: ["Expand regional chapters", "Complete the membership platform and referral engine", "Grow the academy and partner programs"],
+  filterGroup: "Digital Platforms",
+  related: ["primesys", "linkresan"],
+});
+
+const dbaexam = syntheticProduct({
+  slug: "dbaexam",
+  name: "DBA Exam",
+  domain: "dbaexam.github.io",
+  industryFa: "آموزش و آمادگی آزمون",
+  industryEn: "EdTech / Exam Preparation",
+  category: "DBA Question Bank & Online Exam Platform",
+  positioning: "Doctorate of Business Administration question bank and free online exam",
+  shortDescriptionFa: "بانک سوالات آزمون DBA (دکتری مدیریت کسب‌وکار): ۵۰۰۰ سوال چهارگزینه‌ای و تشریحی در ۲۱ دسته با پاسخ صحیح و توضیح + آزمون آنلاین تعاملی رایگان.",
+  shortDescriptionEn: "A DBA (Doctor of Business Administration) question bank: 5,000 multiple-choice and essay questions across 21 categories with answers and explanations, plus a free interactive online exam.",
+  titleFa: "آزمون DBA، با تمرین هدفمند آماده شو.",
+  titleEn: "Prepare for the DBA exam with focused practice.",
+  problemFa: [
+    "داوطلب‌های آزمون DBA به بانک سوال ساختاریافته، دسته‌بندی‌شده و با پاسخ تشریحی دسترسی منظمی ندارند.",
+    "منابع پراکنده و کتاب‌های حجیم، تمرین هدفمند و سنجش پیشرفت را دشوار می‌کنند.",
+  ],
+  problemEn: [
+    "DBA candidates lack structured, categorized question banks with worked answers for systematic preparation.",
+    "Scattered resources and bulky books make focused practice and progress tracking difficult.",
+  ],
+  solutionFa: "بانک سوالات DBA پنج هزار سوال را در ۲۱ دستهٔ تخصصی — از رهبری سازمانی، مذاکره و PMBOK7 تا PRINCE2، حقوق کسب‌وکار و تحول دیجیتال — با پاسخ صحیح، توضیح و آزمون آنلاین تعاملی رایگان در یک جا جمع می‌کند.",
+  solutionEn: "The DBA question bank brings 5,000 questions into 21 specialist categories — from organizational leadership, negotiation and PMBOK7 to PRINCE2, business law and digital transformation — with correct answers, explanations and a free interactive online exam in one place.",
+  capabilitiesFa: [
+    "۵۰۰۰ سوال چهارگزینه‌ای و تشریحی",
+    "۲۱ دستهٔ تخصصی",
+    "پاسخ صحیح + توضیح هر سوال",
+    "آزمون آنلاین تعاملی رایگان",
+    "رهبری، مذاکره، PMBOK7، PRINCE2، OKR",
+    "صفحات اختصاصی مرور هر دسته",
+    "دوزبانه: فارسی و انگلیسی",
+  ],
+  capabilitiesEn: [
+    "5,000 multiple-choice and essay questions",
+    "21 specialist categories",
+    "Correct answer + explanation for each question",
+    "Free interactive online exam",
+    "Leadership, negotiation, PMBOK7, PRINCE2, OKR",
+    "Dedicated review pages per category",
+    "Bilingual: Persian and English",
+  ],
+  audienceFa: "داوطلب‌های آزمون دکتری مدیریت کسب‌وکار (DBA) و مدیرانی که می‌خواهند دانش مدیریتی خود را بسنجند.",
+  audienceEn: "DBA candidates and managers who want to test and deepen their management knowledge.",
+  currentProductFa: "محصول فعلی، بانک کامل ۵۰۰۰ سوالی در ۲۱ دسته با آزمون آنلاین رایگان و صفحات مرور اختصاصی هر دسته است.",
+  currentProductEn: "The current product is the full 5,000-question bank across 21 categories with a free online exam and dedicated category review pages.",
+  productPromiseFa: "تمرین هدفمند با سوال واقعی؛ راه کوتاه‌تر تا آمادگی آزمون DBA.",
+  productPromiseEn: "Focused practice with real questions; a shorter path to DBA exam readiness.",
+  roadmapFa: ["گسترش بانک سوال و دسته‌های جدید", "تقویت آزمون شبیه‌ساز با زمان‌بندی", "تحلیل پیشرفت داوطلب"],
+  roadmapEn: ["Grow the question bank and add categories", "Strengthen the timed mock exam", "Add candidate progress analytics"],
+  filterGroup: "Digital Platforms",
+  related: ["fahmio", "idehjo"],
+});
+
+const vazhego = syntheticProduct({
+  slug: "vazhego",
+  name: "Vazhego",
+  domain: "vazhego.github.io",
+  industryFa: "ابزار سازندگان محتوا",
+  industryEn: "Creator Tools / MediaTech",
+  category: "Persian Teleprompter App",
+  positioning: "First free offline Persian teleprompter",
+  shortDescriptionFa: "اولین واژه‌گوی فارسیِ رایگان و آفلاین: متن را جلوی دوربین اجرا کنید؛ اسکرول روان، نیم‌فاصله و اعداد فارسیِ درست؛ بدون نصب، حساب و ارسال متن به هیچ سروری.",
+  shortDescriptionEn: "The first free offline Persian teleprompter: run your script in front of the camera with smooth scrolling, correct half-spaces and Persian digits; no install, no account, no server upload.",
+  titleFa: "از متن تا اجرا، بدون نصب و بدون حساب.",
+  titleEn: "From script to delivery, no install, no account.",
+  problemFa: [
+    "واژه‌گوهای (تله‌پرامپتر) موجود فارسی را درست پشتیبانی نمی‌کنند؛ نیم‌فاصله، اعداد فارسی و متن ترکیبی به‌هم می‌ریزد.",
+    "ابزارهای آنلاین بدون اینترنت کار نمی‌کنند و متن کاربر را به سرور می‌فرستند.",
+  ],
+  problemEn: [
+    "Existing teleprompters do not handle Persian correctly; half-spaces, Persian digits and mixed text break apart.",
+    "Online tools fail offline and upload the user's script to a server.",
+  ],
+  solutionFa: "واژه‌گو متن را جلوی دوربین اجرا می‌کند: اسکرول روان با سرعت هماهنگ با مکث شما، نیم‌فاصله و اعداد فارسیِ درست، ۱۰ سطح سرعت، کارکرد کامل بدون اینترنت و ارسال هیچ متنی به هیچ سروری.",
+  solutionEn: "Vazhego runs your script in front of the camera: smooth speed-aware scrolling, correct half-spaces and Persian digits, 10 speed levels, fully functional offline with zero server uploads.",
+  capabilitiesFa: [
+    "اجرای متن جلوی دوربین",
+    "۱۰۰٪ آفلاین بعد از اولین اجرا",
+    "بدون نصب و بدون حساب",
+    "۰ دادهٔ جمع‌آوری‌شده",
+    "اسکرول با ۱۰ سطح سرعت",
+    "نیم‌فاصله و اعداد فارسیِ درست",
+    "RTL فارسی صحیح",
+    "دوزبانه: فارسی و انگلیسی",
+  ],
+  capabilitiesEn: [
+    "Script delivery in front of the camera",
+    "100% offline after first load",
+    "No install, no account",
+    "Zero collected data",
+    "10-level speed scrolling",
+    "Correct half-spaces and Persian digits",
+    "Proper RTL Persian",
+    "Bilingual: Persian and English",
+  ],
+  audienceFa: "سازندگان محتوا، سخنرانان، مدرسان و هر کسی که جلوی دوربین متن اجرا می‌کند.",
+  audienceEn: "Content creators, speakers, educators and anyone who delivers a script on camera.",
+  currentProductFa: "محصول فعلی، واژه‌گوی تحت وب رایگان با اجرای زندهٔ متن، کارکرد کامل آفلاین و حریم خصوصی کامل است.",
+  currentProductEn: "The current product is a free web teleprompter with live script playback, full offline operation and complete privacy.",
+  productPromiseFa: "متن شما، دوربین شما؛ اجرای روان بدون نگرانی فنی.",
+  productPromiseEn: "Your script, your camera; a fluent delivery with no technical friction.",
+  roadmapFa: ["تقویت کنترل‌های اجرا و ضبط", "افزودن تنظیمات تایپوگرافی", "بهبود تجربهٔ دوزبانه"],
+  roadmapEn: ["Strengthen playback and recording controls", "Add typography settings", "Improve the bilingual experience"],
+  filterGroup: "Digital Platforms",
+  related: ["farsio", "filmtrack"],
+});
+
+const nsr = syntheticProduct({
+  slug: "nsr",
+  name: "Iran NSR",
+  domain: "amirmotefaker.github.io/iranNSR",
+  industryFa: "دایرکتوری و مشاوره فناوری اطلاعات",
+  industryEn: "IT Consulting / Directory",
+  category: "Official Nasr IT Consultants Directory Platform",
+  positioning: "Official directory of Iran's Nasr-licensed IT consultants",
+  shortDescriptionFa: "دایرکتوری رسمی مشاوران فناوری اطلاعات ایران: جست‌وجوی مشاوران دارای پروانهٔ سازمان نصر بر پایهٔ رشته، رتبه و استان + اخبار صنفی و استعلام پروانه.",
+  shortDescriptionEn: "The official directory of Iran's IT consultants: search Nasr-licensed professionals by field, rank and province, with industry news and license verification.",
+  titleFa: "دایرکتوری رسمی مشاوران فناوری اطلاعات ایران.",
+  titleEn: "The official directory of Iran's IT consultants.",
+  problemFa: [
+    "یافتن مشاور دارای پروانهٔ رسمی سازمان نظام صنفی رایانه‌ای (نصر) بر پایهٔ رشته، رتبه و استان دشوار و پراکنده است.",
+    "کسب‌وکارها برای انتخاب مشاور معتبر به مرجعی شفاف با استعلام پروانه و اخبار صنفی نیاز دارند.",
+  ],
+  problemEn: [
+    "Finding officially licensed IT consultants of Iran's computer guild organization (Nasr) by field, rank and province is fragmented and hard.",
+    "Businesses need a transparent reference with license verification and industry news to choose a credible consultant.",
+  ],
+  solutionFa: "پلتفرم جامع مشاوران نصر دایرکتوری رسمی مشاوران فناوری اطلاعات را با پروفایل حرفه‌ای، جست‌وجوی رشته/رتبه/استان، استعلام پروانه، تعرفه خدمات، پایگاه دانش و اخبار نصر در یک تجربهٔ منسجم جمع می‌کند.",
+  solutionEn: "The Iran NSR platform brings the official IT consultant directory together with professional profiles, field/rank/province search, license verification, service tariffs, a knowledge base and Nasr industry news in one coherent experience.",
+  capabilitiesFa: [
+    "دایرکتوری ۷۴ مشاور دارای پروانه",
+    "جست‌وجو بر پایهٔ رشته، رتبه و استان",
+    "۷ رشتهٔ تخصصی",
+    "استعلام پروانه",
+    "پروفایل حرفه‌ای مشاور",
+    "تعرفه خدمات",
+    "پایگاه دانش",
+    "اخبار نصر",
+    "ثبت‌نام مشاوران",
+  ],
+  capabilitiesEn: [
+    "Directory of 74 licensed consultants",
+    "Search by field, rank and province",
+    "7 specialist fields",
+    "License verification",
+    "Professional consultant profiles",
+    "Service tariffs",
+    "Knowledge base",
+    "Nasr industry news",
+    "Consultant registration",
+  ],
+  audienceFa: "کسب‌وکارها و سازمان‌هایی که به دنبال مشاور رسمی فناوری اطلاعات هستند و مشاوران دارای پروانهٔ نصر.",
+  audienceEn: "Businesses and organizations looking for officially licensed IT consultants, and the Nasr-licensed consultants themselves.",
+  currentProductFa: "پلتفرم در نسخهٔ ۱٫۲ با دایرکتوری زندهٔ مشاوران، اخبار نصر و ثبت‌نام مشاوران فعال است و در حال تبدیل‌شدن به بازار ملی ارجاع کار مشاوران.",
+  currentProductEn: "The platform is at v1.2 with a live consultant directory, Nasr news and consultant registration, evolving into a national referral marketplace for consultant work.",
+  productPromiseFa: "مسیر شفاف و قابل اعتماد از نیاز مشاوره تا مشاور رسمی دارای پروانه.",
+  productPromiseEn: "A transparent, trustworthy path from a consulting need to a officially licensed consultant.",
+  roadmapFa: ["تبدیل به بازار ملی ارجاع کار مشاوران", "تکمیل پروفایل و ماژول‌های تخصصی", "گسترش دادهٔ مشاوران و اخبار صنفی"],
+  roadmapEn: ["Evolve into a national consultant-referral marketplace", "Complete profiles and specialist modules", "Grow consultant data and guild news"],
+  filterGroup: "Enterprise Technology",
+  related: ["primesys", "hamafza"],
 });
 
 const canonicalBySlug = new Map(canonicalProductPortfolio.map((product) => [product.slug, product]));
@@ -338,6 +564,10 @@ const contentPatches: Record<string, Partial<Product>> = {
 export const finalPublicProductPortfolio: Product[] = brandRegistry.map((brand) => {
   if (brand.slug === "vayran") return vayran;
   if (brand.slug === "darmic") return darmic;
+  if (brand.slug === "hamafza") return hamafza;
+  if (brand.slug === "dbaexam") return dbaexam;
+  if (brand.slug === "vazhego") return vazhego;
+  if (brand.slug === "nsr") return nsr;
 
   const product = canonicalBySlug.get(brand.slug) || baseProduct(brand.slug);
   if (!product) throw new Error(`Missing canonical product data for ${brand.slug}`);

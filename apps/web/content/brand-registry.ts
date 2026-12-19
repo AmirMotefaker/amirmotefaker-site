@@ -13,7 +13,7 @@ export type BrandRegistryEntry = {
 
 /**
  * Founder-confirmed canonical portfolio, ordered for all public surfaces.
- * All eleven products have official public destinations. Legacy internal slugs
+ * All fifteen products have official public destinations. Legacy internal slugs
  * are preserved where needed to avoid breaking established routes; public names
  * and domains remain the source of truth for labels, CTAs and structured data.
  */
@@ -117,6 +117,42 @@ export const brandRegistry = [
     claimStatus: "founder-confirmed",
     order: 110,
   },
+  {
+    slug: "hamafza",
+    name: "HamAfza",
+    nameFa: "هم‌افزا",
+    domain: "businesslink.ir",
+    classification: "active",
+    claimStatus: "founder-confirmed",
+    order: 120,
+  },
+  {
+    slug: "dbaexam",
+    name: "DBA Exam",
+    nameFa: "بانک سوالات DBA",
+    domain: "dbaexam.github.io",
+    classification: "active",
+    claimStatus: "founder-confirmed",
+    order: 130,
+  },
+  {
+    slug: "vazhego",
+    name: "Vazhego",
+    nameFa: "واژه‌گو",
+    domain: "vazhego.github.io",
+    classification: "active",
+    claimStatus: "founder-confirmed",
+    order: 140,
+  },
+  {
+    slug: "nsr",
+    name: "Iran NSR",
+    nameFa: "پلتفرم مشاوران نصر",
+    domain: "amirmotefaker.github.io/iranNSR",
+    classification: "active",
+    claimStatus: "founder-confirmed",
+    order: 150,
+  },
 ] as const satisfies readonly BrandRegistryEntry[];
 
 export type BrandSlug = (typeof brandRegistry)[number]["slug"];
@@ -145,7 +181,7 @@ export const activePortfolioBrands = brandRegistry
   .filter((brand) => brand.classification === "active")
   .sort((a, b) => a.order - b.order);
 
-// All eleven founder-confirmed products currently have active public destinations.
+// All fifteen founder-confirmed products currently have active public destinations.
 // Keep an explicitly typed empty collection to preserve the public API without
 // forcing TypeScript to compare the literal-only active registry against an
 // impossible pending classification.

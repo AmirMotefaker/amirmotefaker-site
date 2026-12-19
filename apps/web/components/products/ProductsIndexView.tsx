@@ -72,8 +72,8 @@ export default function ProductsIndexView({ locale }: { locale: Locale }) {
           <h1>{fa ? <>محصولاتی برای <em>مسئله‌های واقعی.</em></> : <>Products for <em>real problems.</em></>}</h1>
           <p className={styles.heroLead}>
             {fa
-              ? "یازده محصول مستقل در بیش از ده حوزه فناوری؛ هرکدام با مسئله، بازار، تجربه کاربری و مسیر رشد مشخص."
-              : "Eleven independent products across more than ten technology sectors, each with a clear problem, market, user experience and growth path."}
+              ? "پانزده محصول مستقل در بیش از ده حوزه فناوری؛ هرکدام با مسئله، بازار، تجربه کاربری و مسیر رشد مشخص."
+              : "Fifteen independent products across more than ten technology sectors, each with a clear problem, market, user experience and growth path."}
           </p>
         </div>
         <aside className={styles.heroManifesto}>

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { getNewsPage, getNewsCount, getNewsCategories } from "@/lib/news";
 import { formatSiteDate, formatSiteNumber } from "@/lib/locale-format";
 import type { Locale } from "@/content/founder-site";
-import { canonicalProductPortfolio } from "@/content/canonical-product-portfolio";
+import { finalPublicProductPortfolio as canonicalProductPortfolio } from "@/content/final-public-product-portfolio";
 import { getProductDisplayName } from "@/content/product-portfolio";
 import NewsSearchTrigger from "@/components/news/NewsSearchTrigger";
 import styles from "./NewsExperience.module.css";

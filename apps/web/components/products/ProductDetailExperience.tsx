@@ -155,7 +155,7 @@ export default function ProductDetailExperience({ locale, product }: { locale: L
       ) : null}
 
       <section className={`wrap ${styles.closing}`}>
-        <h2>{fa ? `${name} بخشی از پرتفوی یازده‌محصولی امیر متفکر است.` : `${name} is part of Amir Motefaker's eleven-product portfolio.`}</h2>
+        <h2>{fa ? `${name} بخشی از پرتفوی پانزده‌محصولی امیر متفکر است.` : `${name} is part of Amir Motefaker's fifteen-product portfolio.`}</h2>
         <div className={styles.actions}>
           <Link className={styles.secondary} href={`/${locale}/products`}>{fa ? "همه محصولات" : "All products"}</Link>
           {domain ? <a className={styles.primary} href={`https://${domain}`} target="_blank" rel="noopener noreferrer">{fa ? "سایت رسمی محصول" : "Official product site"} ↗</a> : null}

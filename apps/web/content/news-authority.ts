@@ -1,4 +1,4 @@
-import { canonicalProductPortfolio } from "@/content/canonical-product-portfolio";
+import { finalPublicProductPortfolio as canonicalProductPortfolio } from "@/content/final-public-product-portfolio";
 
 /**
  * Conservative topic matcher for Technology News → portfolio context.

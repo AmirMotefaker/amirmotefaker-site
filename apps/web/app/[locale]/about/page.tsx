@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import AboutPageV6 from "@/components/founder/AboutPageV6";
 import { founder, type Locale } from "@/content/founder-site";
-import { canonicalProductPortfolio } from "@/content/canonical-product-portfolio";
+import { finalPublicProductPortfolio as canonicalProductPortfolio } from "@/content/final-public-product-portfolio";
 import { getProductDisplayName } from "@/content/product-portfolio";
 
 const base = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
@@ -12,8 +12,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const fa = locale === "fa";
   const title = fa ? "امیر متفکر کیست؟ | کارآفرین و سازنده محصولات فناوری" : "Who is Amir Motefaker? | Entrepreneur & Technology Product Builder";
   const description = fa
-    ? "معرفی جامع امیر متفکر، کارآفرین و سازنده محصولات فناوری؛ بیش از ۳۰ سال فعالیت در فناوری، مسیر حرفه‌ای، حوزه‌های تخصصی و پرتفوی ۱۱ محصول مستقل."
-    : "A comprehensive profile of Amir Motefaker, an entrepreneur and technology product builder: 30+ years in technology, professional journey, areas of expertise and an 11-product portfolio.";
+    ? "معرفی جامع امیر متفکر، کارآفرین و سازنده محصولات فناوری؛ بیش از ۳۰ سال فعالیت در فناوری، مسیر حرفه‌ای، حوزه‌های تخصصی و پرتفوی ۱۵ محصول مستقل."
+    : "A comprehensive profile of Amir Motefaker, an entrepreneur and technology product builder: 30+ years in technology, professional journey, areas of expertise and a 15-product portfolio.";
   const canonical = `${base}/${locale}/about`;
 
   return {
