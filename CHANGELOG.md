@@ -1,8 +1,46 @@
-# CHANGELOG — AmirMotefaker.ir (November 27 – December 19, 2026)
+# CHANGELOG — AmirMotefaker.ir (November 27 – December 20, 2026)
 
 Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
+
+## 2026-12-20 ~08:00 Tehran — OPS: owner reported site unreachable (ERR_CONNECTION_RESET) — full diagnosis: NO outage, live = v21 (bb47594f)
+
+Owner message: «سایت بالا نمیاد چک ببین مشکل کجاست حلش کن» with a Chrome
+ERR_CONNECTION_RESET screenshot for amirmotefaker.ir. Systematic diagnosis
+found the site 100% healthy; the failure path is client/ISP-side.
+
+1) GLOBAL REACHABILITY (19 check-host.net nodes, full HTTPS with real
+   SNI): HTTP 200 from Vancouver, Zurich, Sao Paulo, Osasco, Nuremberg,
+   Madrid, Barcelona, Jakarta, **Shiraz (IR)**, **Tehran (IR)**, Viana,
+   Moscow, Stockholm×2, Maribor, Istanbul, Kyiv, London, Atlanta.
+   Only the Mumbai/India node failed (node-side issue — all others,
+   including both Iranian nodes, returned 200 in <0.5s). TCP:443 from
+   Tehran (0.26ms) and Shiraz (0.18ms) also successful.
+2) LIVE RENDER VERIFIED: headless Chrome 1280×900 → full homepage render
+   (header with logo/nav/lang/theme, hero with CTA buttons, stats row,
+   content sections), VLM-confirmed — v21 header (no mail icon) confirmed
+   visually on the live site.
+3) ROUTE SWEEP (all 200): /, /fa/, /en/, fa+en products index, news,
+   notes, about, contact, robots.txt, sitemap.xml (1.48MB), feed.xml,
+   all 15 product pages incl. the 4 new v20 products (hamafza, dbaexam,
+   vazhego, nsr — nsr slug confirmed, 145KB full page). DNS: apex + www
+   both on Cloudflare proxied IPs (104.21.79.78 / 172.67.169.90), HTTP/2
+   + h3 advertised.
+4) HOSTING: CF Pages deployment bb47594f (2026-12-19T15:41Z, production,
+   deploy success, aliased to amirmotefaker.ir + www) = latest repo
+   commit 4a80a41 (v21). No failed deployments.
+5) CONCLUSION: no server-side problem exists. ERR_CONNECTION_RESET with
+   the site globally reachable — including from Iranian IPs — indicates
+   a client-side path issue: VPN/proxy on a dead node, ISP-specific DPI
+   at that moment, browser cache, or transient Iranian international
+   routing. Owner given numbered client-side recovery steps (VPN toggle,
+   Ctrl+Shift+R, incognito, alternate ISP/hotspot, DNS flush).
+6) REPO HYGIENE: sandbox was 2 commits behind origin (v20, v21 from the
+   2026-12-19 session) — rebased to 4a80a41; status/history.json (repo
+   + public copies) refreshed with today's health check, lastDeploy
+   (bb47594f) and uptime 100%; no site content changed, no redeploy
+   needed. Commit pushed to GitHub.
 
 ## 2026-12-19 ~17:00 Tehran — V20: four new products added (15-product portfolio), dedicated pages, SEO/GEO refresh
 
