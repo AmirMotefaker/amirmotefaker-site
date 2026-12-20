@@ -6,6 +6,7 @@ import { finalPublicProductPortfolio as products } from "@/content/final-public-
 import { primaryExperience, historicalResumeExperience, salesRepresentations, historicalMilestones, selectedAchievements } from "@/content/founder";
 import { formatSiteDate, formatSiteNumber, localeDigits } from "@/lib/locale-format";
 import { getLatestNews, getNewsCount } from "@/lib/news";
+import { getDailyNotes } from "@/lib/daily-notes";
 import PageBackdrop from "@/components/founder/PageBackdrop";
 import styles from "./HomeV14.module.css";
 
@@ -72,6 +73,9 @@ export default function HomeV14({ locale }: { locale: Locale }) {
   const verified = Math.max(careerRecords, evidence.length);
   const latestNews = getLatestNews(6);
   const newsCount = getNewsCount();
+  // v23 (owner 2026-12-20): the hero metrics strip also shows the number of
+  // published daily notes, right beside the product / years / news items.
+  const notesCount = getDailyNotes().length;
 
   const t = {
     name: fa ? "امیر متفکر" : "Amir Motefaker",
@@ -92,6 +96,7 @@ export default function HomeV14({ locale }: { locale: Locale }) {
     statsProducts: fa ? "محصول مستقل" : "independent products",
     statsYears: fa ? "سال در فناوری" : "years in technology",
     statsNews: fa ? "خبر در آرشیو" : "stories in the archive",
+    statsNotes: fa ? "یادداشت منتشرشده" : "notes published",
     statsVerified: fa ? "سابقه ثبت‌شده" : "verified records",
     metricsEyebrow: fa ? "شاخص‌های تجربه کاری" : "TRACK RECORD",
     metricsTitle: fa ? "تجربه‌ای که با عدد ثابت می‌شود." : "Experience, proven by numbers.",
@@ -175,6 +180,10 @@ export default function HomeV14({ locale }: { locale: Locale }) {
           <div>
             <strong>{formatSiteNumber(newsCount, locale)}</strong>
             <span>{t.statsNews}</span>
+          </div>
+          <div>
+            <strong>{formatSiteNumber(notesCount, locale)}</strong>
+            <span>{t.statsNotes}</span>
           </div>
           <div>
             <strong>{formatSiteNumber(verified, locale)}+</strong>

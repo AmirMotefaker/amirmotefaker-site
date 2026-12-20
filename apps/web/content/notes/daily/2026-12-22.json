@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T07:30:00Z",
+  "source": "automation/daily-note/fetch-note.mjs",
+  "note": {
+    "id": "note-20261222-01",
+    "slug": "note-2026-12-22-data-as-capital-ownership-decides",
+    "titleFa": "داده، سرمایه چهارم است؛ اما مالکیت تعیین‌کننده است",
+    "titleEn": "Data is the fourth capital; ownership is what decides",
+    "excerptFa": "در کنار سرمایه مالی، انسانی و فیزیکی، داده به سرمایه چهارم کسب‌وکار تبدیل شده است. اما تفاوت با سرمایه‌های دیگر این است که داده‌ای که مالکیتش روشن نباشد، سرمایه نیست؛ بدهی است. این یادداشت سه اصول مالکیت داده برای محصولات فارسی‌زبان را مرور می‌کند.",
+    "excerptEn": "Alongside financial, human and physical capital, data has become the fourth asset of a business. The difference: data without clear ownership is not capital, it is liability. This note reviews three ownership principles for Persian-language products.",
+    "bodyHtmlFa": "<p>کسب‌وکارها سه سرمایه کلاسیک دارند: مالی، انسانی و فیزیکی. سرمایه چهارم، داده است؛ و مثل هر سرمایه‌ای، ارزشش به مالکیت و امکان به‌کارگیری بستگی دارد. اما داده یک تفاوت اساسی با سه سرمایه دیگر دارد: اگر مالکیت و اجازه استفاده‌اش روشن نباشد، فقط بدهی حقوقی و ریسک اعتباری است، نه دارایی. این روزها که مدل‌های هوش مصنوعی با داده تغذیه می‌شوند، این موضوع از بحث حقوقی به بحث راهبردی تبدیل شده است.</p><h2>اصل اول: داده کاربر، با اجازه صریح</h2><p>هر داده‌ای که از کاربر می‌گیریم، باید سه چیز داشته باشد: دلیل روشن جمع‌آوری، اجازه صریح و مسیر حذف. این سه، هم الزام حقوقی است و هم مزیّت رقابتی در بازاری که اعتماد کاربر به پلتفرم‌های فارسی شکننده است. محصولی که سیاست داده‌اش را شفاف نوشته، در قراردادهای سازمانی هم راحت‌تر فروش می‌رود؛ پرسش درباره داده، اولین پرسش مشتریان جدی است.</p><h2>اصل دوم: داده اول‌دست، دارایی واقعی</h2><p>داده‌ای که خودمان تولید می‌کنیم، رفتار واقعی کاربران محصول، لاگ عملیاتی، نتیجه آزمایش‌ها، تنها داده‌ای است که رقیب نمی‌تواند کپی کند و مدل‌ها نمی‌توانند بازتولید کنند. این همان چیزی است که در یادداشت‌های سئو به آن دارایی اول‌دست می‌گویم؛ در سطح کسب‌وکار هم همین‌طور است. برنامه داده باید ماهانه یک دارایی اول‌دست بسازد؛ از آمار استفاده واقعی تا مطالعه موردی مستند.</p><h2>اصل سوم: وابستگی داده، مثل وابستگی فروشنده</h2><p>اگر کل مدل داده‌ای شما روی یک سرویس بیرونی سوار باشد، عملاً سرمایه‌تان را در بانکی نگه داشته‌اید که صاحبش کسی دیگر است. قاعده من: داده خام را خودمان نگه داریم، پردازش قابل جابه‌جایی باشد و قرارداد سرویس بیرونی، مسیر خروج روشن داشته باشد. وابستگی داده را مثل وابستگی فروشنده هوش مصنوعی، فصل به فصل بازبینی کنید.</p><h2>پروتکل کوچک برای هفته پیش رو</h2><ul><li>فهرست داده‌های جمع‌آوری‌شده را بنویسید و برای هر یک، منبع، اجازه و مسیر حذف را مشخص کنید؛</li><li>یک دارایی داده اول‌دست برای ماه آینده تعریف کنید؛</li><li>قراردادهای داده بیرونی را از نظر مسیر خروج بازبینی کنید؛</li><li>سیاست داده را یک صفحه‌ای و به زبان ساده برای کاربر بنویسید.</li></ul><p>جمع‌بندی: در عصر هوش مصنوعی، پرسش «چه داده‌ای داریم» کمتر از پرسش «مال چه داده‌ای هستیم و با چه اجازه‌ای» اهمیت دارد. سرمایه‌ای که مالکیتش روشن نباشد، در ترازنامه نمی‌نشیند؛ در پرونده ریسک می‌نشیند.</p>",
+    "bodyHtmlEn": "<p>Businesses hold three classic capitals: financial, human and physical. The fourth is data, and like any capital its value depends on ownership and usability. But data differs fundamentally from the other three: without clear ownership and permission it is not an asset; it is legal liability and reputational risk. As AI models feed on data, this has shifted from a legal topic to a strategic one.</p><h2>Principle one: user data, with explicit permission</h2><p>Every piece of user data needs three things: a clear collection reason, explicit consent and a deletion path. These are both legal requirements and competitive advantages in a market where user trust in Persian platforms is fragile. Products with a written, plain-language data policy sell more easily to serious customers; the data question is the first serious buyers ask.</p><h2>Principle two: first-hand data is the real asset</h2><p>Data we generate ourselves, real user behavior, operational logs, experiment results, is the only data competitors cannot copy and models cannot regenerate. The monthly data plan should ship one first-hand asset, from usage statistics to a documented case study.</p><h2>Principle three: data dependency is vendor dependency</h2><p>If the entire data layer rides on one external service, your capital sits in someone else's vault. My rules: keep raw data ourselves, keep processing portable and require a written exit path in every external data contract. Review data dependencies quarterly, exactly like AI vendor dependencies.</p><h2>A small protocol for the coming week</h2><ul><li>List every collected data point with its source, permission and deletion path.</li><li>Define one first-hand data asset for next month.</li><li>Review external data contracts for exit paths.</li><li>Publish a one-page, plain-language data policy.</li></ul><p>Conclusion: in the AI era, the question is less what data we have and more whose data it is and under what permission. Capital without clear ownership never sits on the balance sheet; it sits in the risk file.</p>",
+    "categoryFa": "فناوری اطلاعات و هوش مصنوعی",
+    "categoryEn": "IT & AI",
+    "tags": [
+      "Data strategy",
+      "Data ownership",
+      "Privacy",
+      "AI",
+      "Persian market"
+    ],
+    "rating": 4.0,
+    "ratingNoteFa": "مالکیت داده را به سه اصل عملی تقسیم می‌کند که برای محصولات فارسی‌زبان، هم ریسک را کم می‌کند و هم دارایی می‌سازد.",
+    "sourcePublisher": "تحریریه امیرمتفکر",
+    "sourceTitle": "Data is the fourth capital; ownership is what decides",
+    "sourceUrl": "",
+    "publishedAt": "2026-12-22T07:30:00Z",
+    "model": "amirmotefaker/editorial",
+    "readingMinutesFa": 4,
+    "readingMinutesEn": 4,
+    "date": "2026-12-22"
+  }
+}

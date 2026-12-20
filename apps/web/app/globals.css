@@ -732,6 +732,18 @@ body,button,input,textarea,select{
   gap:8px;
   cursor:pointer;
 }
+/* v23: real stroke SVG sun/moon glyphs inside the theme toggle
+   (replaces the Unicode ☀/☾ characters that rendered as platform emoji). */
+.theme-toggle-icon svg{
+  width:1em;
+  height:1em;
+  display:block;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.7;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
 .theme-toggle:hover,
 .locale-switch:hover{
   color:var(--text);

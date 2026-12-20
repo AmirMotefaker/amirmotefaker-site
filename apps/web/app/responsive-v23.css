@@ -1,0 +1,88 @@
+/* ================================================================
+   responsive-v23.css — compact footer pass (owner request 2026-12-20)
+   ----------------------------------------------------------------
+   The owner asked for a footer roughly ONE THIRD of its v22 height,
+   tidy and justified. The v16 "44px tap-target" layer (40–44px link
+   rows, 44×44 social boxes, 44px legal CTA) was the real driver of
+   the remaining height, so v23 re-tunes those rules while staying
+   inside WCAG 2.2 AA target-size minimums (24px).
+   Layer order: keep this file LAST (after responsive-v19).
+   ================================================================ */
+
+/* --- desktop & tablet: compact rows -------------------------------- */
+
+/* quick links: 40px rows -> 26px rows (AA-compliant, still readable) */
+html body [class*="__footerNavLinks"] > a {
+  min-height: 26px !important;
+  font-size: 11.5px !important;
+}
+
+/* social logos: frame-less brand marks, 26px hit area */
+html body [class*="__footerSocial"]:not([class*="__footerSocials"]) {
+  width: 26px !important;
+  height: 26px !important;
+}
+
+/* legal row: slim, single line */
+html body [class*="__footerLegal"] > a {
+  padding: 4px 8px !important;
+  font-size: 10.5px !important;
+}
+
+/* contact CTA pill: compact */
+html body [class*="__footerContactCta"] {
+  font-size: 10.5px !important;
+  min-height: 30px !important;
+  padding: 7px 11px !important;
+  white-space: nowrap !important;
+}
+
+/* contact rows: no v16 min-height leakage */
+html body [class*="__footerContact"] > a:not([class*="__footerContactCta"]),
+html body [class*="__footerContact"] > span {
+  font-size: 11px !important;
+  min-height: 0 !important;
+  line-height: 1.6 !important;
+}
+
+/* --- phones: compact stack, de-poisoned ---------------------------------
+   v16's `html body [class*="__footer"]{margin-top:56px}` was meant for the
+   footer ELEMENT, but the substring selector also matches every footer
+   descendant (footerTop, footerSocials, every social anchor, ...), stacking
+   stray 56px margins INSIDE the footer on phones. Kill them all and keep a
+   single 40px breathing margin above the footer element itself. */
+@media (max-width: 640px) {
+  html body [class*="__footer"] { margin-top: 0 !important; }
+  html body footer[class*="__footer"] { margin-top: 40px !important; }
+  html body [class*="__footerTop"] { gap: 0 !important; padding-top: 14px !important; }
+  html body [class*="__footerContact"] { gap: 6px !important; }
+  html body [class*="__footerContact"] > a:not([class*="__footerContactCta"]),
+  html body [class*="__footerContact"] > span { min-height: 22px !important; font-size: 12px !important; }
+  html body [class*="__footerNavLinks"] { display: flex !important; flex-wrap: wrap !important; gap: 6px 6px !important; }
+  html body [class*="__footerNavLinks"] > a { min-height: 30px !important; font-size: 12px !important; border-bottom: 0 !important; }
+
+/* --- phones: row targets (below this block) ----------------------------- */
+/* (kept for specificity order; see rules below) */
+  html body [class*="__footerNavLinks"] > a {
+    min-height: 30px !important;
+    font-size: 12px !important;
+  }
+  html body [class*="__footerSocial"]:not([class*="__footerSocials"]) {
+    width: 26px !important;
+    height: 26px !important;
+  }
+  html body [class*="__footerContactCta"] {
+    min-height: 36px !important;
+    font-size: 12px !important;
+  }
+  html body [class*="__footerLegal"] > a {
+    padding: 4px 8px !important;
+    font-size: 11px !important;
+  }
+}
+
+/* --- keep the reduced-motion contract from v16 ---------------------- */
+@media (prefers-reduced-motion: reduce) {
+  html body [class*="__footerSocial"]:not([class*="__footerSocials"]):hover,
+  html body [class*="__footerContactCta"]:hover { transform: none !important; }
+}

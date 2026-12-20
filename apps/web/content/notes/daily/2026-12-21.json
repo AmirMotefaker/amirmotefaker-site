@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T07:30:00Z",
+  "source": "automation/daily-note/fetch-note.mjs",
+  "note": {
+    "id": "note-20261221-01",
+    "slug": "note-2026-12-21-unit-economics-of-ai-features",
+    "titleFa": "اقتصاد واحد هوش مصنوعی: هر توکن، هر مشتری، هر ریال حاشیه سود",
+    "titleEn": "Unit economics of AI features: every token, every customer, every point of margin",
+    "excerptFa": "افزودن قابلیت هوش مصنوعی به محصول، دیگر تصمیم فنی نیست؛ تصمیم مالی است. این یادداشت چهار عددی را معرفی می‌کند که پیش از هر انتشار باید روی میز مدیر باشد: هزینه هر درخواست، سهم هزینه مدل از قیمت، حاشیه سود هر مشتری و نقطه سربه‌سربد بودن مدل.",
+    "excerptEn": "Adding an AI feature is no longer a technical decision; it is a financial one. This note introduces the four numbers every founder should have on the table before shipping: cost per request, model cost as a share of price, margin per customer and the break-even point of the model.",
+    "bodyHtmlFa": "<p>وقتی قابلیت هوش مصنوعی به محصول اضافه می‌کنیم، یک هزینه متغیر پنهان وارد صورت مالی می‌شود که در نرم‌افزار سنتی وجود نداشت: هزینه استنتاج. هر بار که کاربر از مدل استفاده می‌کند، هزینه‌ای پرداخت می‌شود؛ هزینه‌ای که به طول پاسخ، تعداد درخواست و ابزار انتخابی بستگی دارد. تیم‌هایی که این هزینه را نمی‌بینند، محصولی می‌سازند که هرچه محبوب‌تر شود، ضررش بیشتر می‌شود. این یادداشت، چهار عددی را می‌نویسد که من پیش از هر انتشار قابلیت هوش مصنوعی حساب می‌کنم.</p><h2>عدد اول: هزینه هر درخواست</h2><p>ساده‌ترین محاسبه و مهم‌ترین: میانگین هزینه یک تعامل کامل کاربر با قابلیت مدل چقدر است؟ نه یک فراخوانی، بلکه زنجیره کامل؛ شامل زمینه گفت‌وگو، خروجی طولانی و فراخوانی‌های ابزار. اگر کاربر در هر نشست ده بار تعامل کند، هزینه نشست ده برابر هزینه تک درخواست است. این عدد را با قیمت اشتراک ماهانه مقایسه کنید و سهم هزینه مدل را از درآمد هر کاربر ببینید.</p><h2>عدد دوم: سهم هزینه مدل از قیمت</h2><p>قاعده عملی من: سهم هزینه استنتاج از درآمد کاربر نباید از ده تا پانزده درصد بیشتر شود؛ اگر بیشتر شد، یکی از سه کار لازم است: محدود کردن مصرف، بازطراحی جریان کار برای درخواست‌های سبک‌تر یا تغییر لایه مدل. قابلیتی که حاشیه سود محصول را می‌خورد، قابلیت نیست؛ بار است.</p><h2>عدد سوم: حاشیه سود هر مشتری</h2><p>کاربران یکسان نیستند؛ ده درصد کاربرهای سنگین، گاهی بخش بزرگ هزینه مدل را می‌سازند. رفتار مصرف را تفکیک کنید و برای لایه سنگین، سقف منصفانه تعریف کنید. شفاف‌سازی سقف، اعتمادسازتر از حذف خاموش قابلیت است.</p><h2>عدد چهارم: نقطه سربه‌سر</h2><p>و در نهایت: مدل در چه سطحی از استفاده، سربه‌سر می‌شود و کجا سودآور؟ اگر پاسخ روشن نیست، انتشار باید به‌تعویق بیفتد؛ نه لغو شود، بلکه به‌تعویق بیفتد تا عدد روشن شود. قابلیت هوش مصنوعی بدون مدل مالی، آزمایش گران‌قیمت است.</p><ul><li>هزینه هر درخواست را با زنجیره کامل حساب کنید، نه فراخوانی منفرد؛</li><li>سهم استنتاج را زیر پانزده درصد درآمد کاربر نگه دارید؛</li><li>مصرف را تفکیک کنید و برای کاربران سنگین سقف شفاف بگذارید؛</li><li>پیش از انتشار، نقطه سربه‌سر را روی کاغذ بیاورید.</li></ul><p>جمع‌بندی: هوش مصنوعی بخشی از محصول است و محصول، ماشین اقتصادی است. هر قابلیت جدید باید مثل هر سرمایه‌گذاری، عدد سربه‌سر و حاشیه سود روشن داشته باشد؛ همان‌قدر که فروش را حساب می‌کنیم، هزینه توکن را هم باید حساب کنیم.</p>",
+    "bodyHtmlEn": "<p>When we bolt an AI feature onto a product, a hidden variable cost enters the financial model that traditional software never had: inference cost. Every time a user touches the model, money leaves the account. Teams that ignore this build products whose popularity increases their losses. These are the four numbers I compute before shipping any AI capability.</p><h2>Number one: cost per request</h2><p>The simplest and most important: what does one complete user interaction cost, not one API call but the full chain, including context, long outputs and tool calls. If a user interacts ten times per session, the session costs ten times one call. Compare that with the monthly subscription and see the model's share of per-user revenue.</p><h2>Number two: model cost as a share of price</h2><p>My working rule: inference should stay under ten to fifteen percent of per-user revenue. Beyond that, one of three things must happen: cap consumption, redesign the flow toward lighter requests, or move model tiers. A feature that eats product margin is not a feature; it is a weight.</p><h2>Number three: margin per customer</h2><p>Users are not equal; ten percent of heavy users can generate most of the model spend. Segment usage behavior and set fair ceilings for the heavy tier. A transparent cap builds more trust than silently degrading the feature.</p><h2>Number four: the break-even point</h2><p>Finally, at what usage level does the feature break even, and where does it become profitable? If the answer is unclear, delay the launch, do not cancel it, until the number is clear. An AI feature without a financial model is an expensive experiment.</p><ul><li>Compute cost per request over the full chain, not a lone call.</li><li>Keep inference below fifteen percent of user revenue.</li><li>Segment usage and set transparent caps for heavy users.</li><li>Put the break-even point on paper before shipping.</li></ul><p>Conclusion: AI is part of the product, and the product is an economic machine. Every new capability deserves the same break-even and margin discipline we apply to any other investment.</p>",
+    "categoryFa": "فناوری اطلاعات و کارآفرینی",
+    "categoryEn": "IT & Entrepreneurship",
+    "tags": [
+      "Unit economics",
+      "AI costs",
+      "Pricing",
+      "SaaS",
+      "Product strategy"
+    ],
+    "rating": 4.5,
+    "ratingNoteFa": "چهار عدد ساده که تصمیم درباره افزودن قابلیت هوش مصنوعی را از حدس به محاسبه تبدیل می‌کند.",
+    "sourcePublisher": "تحریریه امیرمتفکر",
+    "sourceTitle": "Unit economics of AI features: every token, every customer, every point of margin",
+    "sourceUrl": "",
+    "publishedAt": "2026-12-21T07:30:00Z",
+    "model": "amirmotefaker/editorial",
+    "readingMinutesFa": 5,
+    "readingMinutesEn": 4,
+    "date": "2026-12-21"
+  }
+}

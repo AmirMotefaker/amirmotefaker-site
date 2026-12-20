@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T16:30:00Z",
+  "source": "automation/tech-news/Update-TopTechNews.ps1",
+  "items": [
+    {
+      "id": "daily-20261220-01",
+      "slug": "daily-2026-12-20-why-the-world-fights-over-ai-chips",
+      "title": "چرا دنیا بر سر تراشه‌های هوش مصنوعی جنگیده می‌شود؟",
+      "titleEn": "Why is the world fighting over AI chips?",
+      "excerpt": "الجزیره در تفسیر ۱۹ دسامبر نوشت توقف نزدیک سه‌گانه امپراطوری گوگل‌های تکنولوژی، تراشه هوش مصنوعی به کالای ژئوپلیتیکی بدل شده است: انویدیا ارسال چند مدل تراشه به چین را متوقف کرده، تی‌اس‌ام‌سی و ای‌اس‌ام‌ال حلقه تک‌ساخت باقی مانده‌اند و درآمد دیتاسنتری انویدیا در یک سال تقریباً دو برابر شده است. تراشه، ستون فقرات قدرت دیجیتال شده است و مرزهای آن با خط‌کش سیاست ترسیم می‌شود.",
+      "excerptEn": "Al Jazeera's Dec 19 explainer: Nvidia suspended several AI chip shipments to China, TSMC and ASML remain the single manufacturing chokepoints, and Nvidia's data-center revenue nearly doubled in a year. AI chips have become a geopolitical commodity.",
+      "bodyHtml": "<p>روزنامه‌نگاری اقتصادی این روزها پر از واژه «تراشه هوش مصنوعی» است و دلیل روشنی دارد: تفسیر الجزیره در ۱۹ دسامبر یادآوری می‌کند که وقتی متا مدل بزرگ لاما را آموزش داد، بیش از شانزده هزار تراشه انویدیا مصرف کرد؛ و امروز هر گفت‌وگوی کوچک با یک چت‌بات، در مقیاس میلیونی، به نیروی محاسباتی عظیم تبدیل می‌شود. تراشه، کالای ژئوپلیتیکی شده است.</p><h2>چه اتفاقی افتاده است</h2><p>در ۱۵ دسامبر اعلام شد انویدیا ارسال چند مدل از تراشه‌های هوش مصنوعی‌اش به مشتریان چینی را متوقف کرده است؛ حتی مدل‌هایی که واشنگتن همچنان اجازه فروشش را می‌داد. دلیل رسمی روشن نیست اما این توقف در میانه رسوایی قاچاق تراشه به چین و اتهاماتی درباره روابط شخصی مدیرعامل شرکت با یک مظنون جاسوسی چینی رخ داده است؛ اتهاماتی که شرکت تکذیب نکرده اما آن‌ها را شخصی قلمداد می‌کند. در همان روزها، آمریکا ده‌ها شرکت را به فهرست سیاه تجاری اضافه کرد و تایوان اعلام کرد شرکت‌های نام‌برده را بررسی خواهد کرد.</p><h2>چرا تراشه این‌قدر مهم شده</h2><p>دو عامل اقتصادی این نزاع را تفسیر می‌کند. اول، پول: درآمد بخش دیتاسنتر انویدیا در سه‌ماهه منتهی به اکتبر ۲۰۲۶ به بیش از صد میلیارد دلار رسید؛ تقریباً دو برابر همان دوره سال قبل و سه‌برابر ۲۰۲۴. دوم، تک‌نقطگی ساخت: هیچ شرکتی به‌تنهایی تراشه پیشرفته نمی‌سازد؛ طراحی انویدیایی، تولید تی‌اس‌ام‌سی تایوانی و ماشین‌آلات چاپ نوری ای‌اس‌ام‌ال هلندی، زنجیره‌ای جهانی است که هر حلقه‌اش یک نقطه گلوگاهی است. به همین دلیل هر تنش سیاسی، بلافاصله به قیمت و موجودی تراشه در همه بازارها سرریز می‌شود.</p><h2>پیام برای کسب‌وکارهای وابسته به هوش مصنوعی</h2><p>برای تیم‌های فارسی‌زبان این خبر یک معنای عملی دارد: هزینه و دسترسی زیرساخت هوش مصنوعی، دیگر فقط تابع عرضه و تقاضا نیست؛ تابع روابط قدرت‌ها هم هست. برنامه‌ریزی زیرساخت باید سناریوی گران‌تر شدن یا کم‌دسترس‌تر شدن تراشه را در خود داشته باشد؛ از رانت به مدل‌های سبک‌تر و محاسبه محلی تا متنوع کردن فروشنده ابری. گردش کار هوش مصنوعی خود را طوری ببندید که تغییر قیمت سخت‌افزار، محصول شما را فلج نکند.</p>",
+      "bodyHtmlEn": "<p>Al Jazeera's Dec 19 explainer begins with a number that frames the entire chip war: when Meta trained its largest Llama model, it consumed more than 16,000 Nvidia chips. Every chatbot conversation, multiplied by millions of users, becomes a mountain of computation. That is why an AI chip has become a geopolitical commodity.</p><h2>What happened</h2><p>On Dec 15 it emerged that Nvidia had suspended shipments of several AI chips to Chinese customers, including models Washington still allowed it to sell. The reason remains unclear, but the pause lands amid a chip-smuggling scandal and allegations about the CEO's personal relationship with a suspected Chinese spy, claims the company treats as personal matters. In the same days the US added dozens of entities to its trade blacklist and Taiwan said it would investigate companies named in it.</p><h2>Why chips matter this much</h2><p>Two economic factors explain the conflict. Money: Nvidia's data-center business generated more than $107 billion in the quarter ending October 2026, roughly double the prior year and triple 2024. And manufacturing singularity: no company builds advanced chips alone; Nvidia's design, TSMC's fabrication and ASML's EUV lithography form a global chain where every link is a chokepoint. Any political tension immediately spills into chip prices and availability everywhere.</p><h2>The message for AI-dependent businesses</h2><p>For Persian-language teams the practical meaning is simple: compute cost and access now follow power politics, not just supply and demand. Infrastructure planning should include scenarios of scarcer or pricier chips, from budgeting for lighter models and local compute to diversifying cloud vendors. Design your AI workflow so a hardware-price shock never paralyzes the product.</p>",
+      "rating": 4.5,
+      "ratingNote": "تفسیر دقیق و عددمحور از اقتصاد و ژئوپلیتیک تراشه‌های هوش مصنوعی؛ درس عملی برای هر کسب‌وکار وابسته به زیرساخت هوش مصنوعی.",
+      "publishedAt": "2026-12-20T07:20:00Z",
+      "sourceName": "الجزیره",
+      "sourceUrl": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips",
+      "categories": [
+        {
+          "name": "هوش مصنوعی",
+          "slug": "ai"
+        },
+        {
+          "name": "صنعت",
+          "slug": "industry"
+        }
+      ],
+      "tags": [
+        "AI chips",
+        "Nvidia",
+        "Geopolitics",
+        "TSMC",
+        "Export controls"
+      ]
+    },
+    {
+      "id": "daily-20261220-02",
+      "slug": "daily-2026-12-20-google-1-billion-ftc-ai-mode-settlement",
+      "title": "توافق میلیارددلاری گوگل با اف‌تی‌سی: مدارس می‌توانند حالت هوش مصنوعی جست‌وجو را خاموش کنند",
+      "titleEn": "Google's $1 billion FTC settlement lets schools opt out of AI mode in Search",
+      "excerpt": "رویترز ۱۶ دسامبر گزارش داد گوگل برای پایان دعوای نهاد مصرف‌کننده آمریکا با پرداخت یک میلیارد دلار و پذیرش محدودسازی‌های ویژه کودکان توافق کرده است؛ از این پس مدیران مدارس و والدین می‌توانند حالت هوش مصنوعی جست‌وجو را برای کودکان خاموش کنند و اطلاعات جمع‌آوری‌شده از طریق جمنای، بدون رضایت والدین، حذف خواهد شد. این بزرگ‌ترین جریمه این نهاد در قبال یک شرکت فناوری است.",
+      "excerptEn": "Reuters, Dec 16: Google agreed to a $1 billion FTC settlement; schools and parents can disable AI mode in Search for children, and children's data collected via Gemini without parental consent will be deleted.",
+      "bodyHtml": "<p>یکی از پرهمدایت‌ترین پرونده‌های تنظیم‌گری هوش مصنوعی در آمریکا به توافق رسیده است: رویترز ۱۶ دسامبر اعلام کرد گوگل برای حل دعوای کمیسیون تجارت فدرال، پرداخت یک میلیارد دلار را پذیرفته و در کنارش محدودسازی‌های جدی روی قابلیت‌های هوش مصنوعی برای کودکان را امضا کرده است.</p><h2>جزئیات توافق</h2><p>بر اساس توافق، مدیران مدارس (دبستان تا دبیرستان) و والدینی که از ابزار خانواده استفاده می‌کنند، می‌توانند نسخه‌ای از جست‌وجوی گوگل را فعال کنند که خلاصه‌های هوش مصنوعی و حالت AI در آن نیست. والدین می‌توانند چت‌بات جمنای را برای کودک خاموش کنند و گوگل باید اطلاعاتی که بدون رضایت والدین از کودکان از طریق جمنای جمع کرده، حذف کند. جریمه یک میلیارد دلاری، از رکوردهای قبلی تنظیم‌گری فناوری هم بالاتر رفته است.</p><h2>چرا این توافق مهم است</h2><p>دو پیام روشن دارد. اول، ناظران دیگر فقط محتوای پلتفرم‌ها را نمی‌بینند؛ رفتار محصولات هوش مصنوعی در قبال گروه‌های آسیب‌پذیر را هم می‌بینند و برایش قیمت واقعی می‌گذارند. دوم، «قابلیت خاموش‌کردن» به پارادایم جدید تبدیل می‌شود: کاربر حق دارد حالت هوش مصنوعی را انتخاب کند و آن را تحمیل‌شده نپذیرد. این همان منطقی است که گروه‌های مدافع دیجیتال سال‌ها برای آن همه‌جا لابی کرده‌اند.</p><h2>پیام برای سازندگان محصول</h2><p>اگر محصول شما کاربر خردسال یا نوجوان دارد، این پرونده توجیهی برای تعویق نیست؛ پیش‌نمایش است. سه حرکت امروز: تنظیمات پیش‌فرض محافظه‌کارانه برای کاربران خردسال، مسیر روشن خاموش‌کردن قابلیت‌های خودکار و سیاست روشن حذف داده کودک. هزینه این کارها ساعت‌ها برنامه‌ریزی است؛ هزینه نداشتنشان، در روز نظارت، رقم‌های بزرگ است.</p>",
+      "bodyHtmlEn": "<p>One of the most consequential US AI regulatory cases has closed: Reuters reported Dec 16 that Google agreed to pay $1 billion to settle the Federal Trade Commission's suit and accept real restrictions on AI features aimed at children.</p><h2>The terms</h2><p>K-12 administrators and parents using family tools can now enable a version of Google Search without AI summaries or AI mode. Parents can disable the Gemini chatbot for children, and Google must delete data collected from children through Gemini without parental consent. The penalty exceeds prior tech-industry records at the agency.</p><h2>Why it matters</h2><p>Two messages stand out. Regulators now examine not only platform content but how AI products behave toward vulnerable groups, with a real price attached. And an opt-out capability is becoming the new paradigm: users may choose AI rather than have it imposed, the logic digital-rights groups have pushed for years.</p><h2>For product builders</h2><p>If your product serves minors, this case is a preview, not an exception. Three moves today: conservative defaults for young users, a clear way to turn automated features off and an explicit child-data deletion policy. The cost is hours of planning; the cost of not having them, on regulation day, is far larger.</p>",
+      "rating": 4.5,
+      "ratingNote": "پرونده‌ای که مرز مسئولیت محصولات هوش مصنوعی در قبال کودکان و حق خاموش‌کردن را همزمان جابه‌جا کرد.",
+      "publishedAt": "2026-12-20T09:10:00Z",
+      "sourceName": "رویترز",
+      "sourceUrl": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+      "categories": [
+        {
+          "name": "هوش مصنوعی",
+          "slug": "ai"
+        }
+      ],
+      "tags": [
+        "Google",
+        "FTC",
+        "Regulation",
+        "Children safety",
+        "AI mode"
+      ]
+    },
+    {
+      "id": "daily-20261220-03",
+      "slug": "daily-2026-12-20-year-of-pushing-back-against-big-tech",
+      "title": "۲۰۲۶ سال عقب‌نشینی مردم در برابر فناوری‌های بزرگ و شتاب هوش مصنوعی",
+      "titleEn": "2026 was the year people pushed back against Big Tech and AI proliferation",
+      "excerpt": "آسوشیتدپرس در گزارش ۱۸ دسامبر نوشت ۲۰۲۶ سالی بود که نگرانی‌ها به کنش تبدیل شد: اعتراض علیه دیتاسنترها و نظارت انبوه، حکم هیئت‌منصفه علیه شبکه‌های اجتماعی، ممنوعیت تلفن همراه و استفاده دانش‌آموزان از هوش مصنوعی در مدارس. دیدگاه آمریکایی‌ها نسبت به هوش مصنوعی در ۲۰۲۶ منفی‌تر شده و استعفای علنی پژوهشگران ایمنی، فشار را دوچندان کرده است.",
+      "excerptEn": "AP's Dec 18 review: 2026 turned AI worry into action, data-center and surveillance protests, jury verdicts against social media companies, school bans on phones and student AI use, with US views of AI growing more negative.",
+      "bodyHtml": "<p>آسوشیتدپرس در گزارش مروری ۱۸ دسامبر تصویر سال ۲۰۲۶ را چنین خلاصه کرد: سالی که مردم از نگرانی به کنش رسیدند. اعتراض گسترده علیه دیتاسنترها و نظارت انبوه، حکم‌های هیئت‌منصفه علیه شرکت‌های شبکه‌های اجتماعی و ممنوعیت‌های مدارسی روی تلفن همراه و استفاده دانش‌آموزان از هوش مصنوعی، بخش‌های یک روند واحد بودند.</p><h2>روند پشت اخبار پراکنده</h2><p>به گفته خبرگزاری، در سان‌فرانسیسکو، خانه آنتروپیک و اُپن‌ای‌آی، این شرکت‌ها با اعتراض، شکایت و دعوت به تحریم روبه‌رو هستند. نظرسنجی‌ها نشان می‌دهد دیدگاه آمریکایی‌ها نسبت به هوش مصنوعی در ۲۰۲۶ منفی‌تر شده است و در همین هفته‌ها استعفای علنی پژوهشگران ایمنی از شرکت‌های بزرگ، به این فشار عمومی رنگ جدیت داده است. سیگنال روشن ماجرا این است: اجتماع مدنی دیگر «کاربر منفعل» نیست؛ بازیگر فعال میدان فناوری است.</p><h2>معنا برای سازندگان و کسب‌وکارها</h2><p>برای تیم‌های محصولی، این روند یعنی اعتماد عمومی به دارایی راهبردی تبدیل می‌شود و آن را می‌توان مثل هر دارایی، از دست داد یا ساختنش کرد. سه عمل امروسی: اول، درباره چگونگی استفاده از داده و هوش مصنوعی شفاف بنویسید؛ دوم، برای کاربران مسیر روشن انتخاب و انصراف بگذارید؛ سوم، در دیتاسنتر و ابزار، به شفافیت محیطی و انسانی هم فکر کنید چون این‌ها وارد معیارهای خرید سازمانی شده‌اند. کسب‌وکاری که این‌ها را امروز ببندد، فردا با هزینه خیلی کمتر از رقبا، از موج اعتماد عبور می‌کند.</p><p>سال ۲۰۲۶ به صنعت فناوری یادآوری کرد که سرعت بدون اعتماد، بدهی می‌سازد نه دارایی؛ و دارایی را فقط با رفتار، نه با بیانیه، می‌توان ساخت.</p>",
+      "bodyHtmlEn": "<p>AP's Dec 18 year-in-review describes 2026 as the year concern turned into action: widespread protests against data centers and mass surveillance, jury verdicts against social media companies, and school bans on cellphones and student AI use, all parts of one trend.</p><h2>The pattern behind scattered news</h2><p>In San Francisco, home to Anthropic and OpenAI, the companies face protests, lawsuits and boycott calls. Surveys show Americans' views of AI grew more negative in 2026, and recent public resignations of safety researchers have added weight to the pressure. The clear signal: civil society is no longer a passive user but an active player in the technology field.</p><h2>What it means for builders</h2><p>For product teams the trend means public trust has become a strategic asset, one that can be lost or built like any other. Three moves now: write plainly how data and AI are used; give users clear choice and opt-out paths; and treat data-center and tooling transparency as part of procurement criteria, because enterprise buyers now ask. A business that handles this today crosses the trust wave far cheaper than competitors tomorrow.</p><p>2026 reminded the industry that speed without trust builds liabilities, not assets; and that the asset itself is built by behavior, not statements.</p>",
+      "rating": 4.0,
+      "ratingNote": "جمع‌بندی سالانه‌ای که از اخبار پراکنده، یک روند واحد می‌سازد: تبدیل اعتماد عمومی به شاخص راهبردی.",
+      "publishedAt": "2026-12-20T10:40:00Z",
+      "sourceName": "واشینگتن‌پست (آسوشیتدپرس)",
+      "sourceUrl": "https://www.washingtonpost.com/business/2026/12/18/ai-resistance-flock-google-anthropic-openai-protests/291f5920-faa0-11f1-bec4-04625276562d_story.html",
+      "categories": [
+        {
+          "name": "هوش مصنوعی",
+          "slug": "ai"
+        },
+        {
+          "name": "صنعت",
+          "slug": "industry"
+        }
+      ],
+      "tags": [
+        "Big Tech",
+        "AI policy",
+        "Public trust",
+        "Data centers",
+        "Year in review"
+      ]
+    },
+    {
+      "id": "daily-20261220-04",
+      "slug": "daily-2026-12-20-taiwan-blacklist-investigation",
+      "title": "تایوان شرکت‌های افزوده‌شده به فهرست سیاه فناوری آمریکا را بررسی می‌کند",
+      "titleEn": "Taiwan to investigate companies named in new US tech blacklist",
+      "excerpt": "رویترز ۱۹ دسامبر گزارش داد وزارت اقتصاد تایوان اعلام کرد شرکت‌های افزوده‌شده به فهرست سیاه تجاری آمریکا را بررسی و بازدید میدانی خواهد کرد. فهرست جدید، ده‌ها نهامنه شامل شرکت‌های مرتبط با مگاسپید، مظنون به قاچاق تراشه‌های پیشرفته انویدیا به چین، را در بر می‌گیرد و حلقه تازه‌ای در زنجیره کنترل صادرات فناوری است.",
+      "excerptEn": "Reuters, Dec 19: Taiwan's economy ministry said it would investigate and visit companies added to the US trade blacklist, dozens of entities including a Megaspeed subsidiary suspected in Nvidia chip smuggling to China.",
+      "bodyHtml": "<p>وزارت اقتصاد تایوان شنبه ۱۹ دسامبر اعلام کرد شرکت‌های تایوانی افزوده‌شده به فهرست سیاه تجاری دولت ترامپ را بررسی و در محل بازدید خواهد کرد. این اعلام، تازه‌ترین حلقه زنجیره رویدادهایی است که این هفته با افزوده شدن ده‌ها شرکت به فهرست سیاه آمریکا آغاز شد.</p><h2>زمینه ماجرا</h2><p>فهرست جدید شامل شرکت تابعه مگاسپید است؛ شرتی که مقام‌های آمریکا و سنگاپور آن را مظنون به قاچاق تراشه‌های پیشرفته انویدیا به چین می‌دانند و اتهامات درباره روابط مدیرعامل انویدیا با یک مظنون جاسوسی چینی، پرونده را پیچیده‌تر کرده است. توقف ارسال چند مدل تراشه انویدیا به چین از ۱۵ دسامبر، از دیگر حلقه‌های همین زنجیره است. تایوان، خانه بزرگ‌ترین تولیدکننده تراشه جهان (تی‌اس‌ام‌سی)، عملاً نقطه‌ای است که هر اختلال در آن، کل زنجیره عرضه فناوری را می‌لرزاند.</p><h2>چرا برای بازار فناوری مهم است</h2><p>برای مدیران فناوری، این خبر یعنی ریسک زنجیره تأمین تراشه در حال گرم‌تر شدن است و احتمال گران‌تر شدن، کم‌دسترس‌تر شدن یا تأخیر در تجهیزات هوش مصنوعی بیشتر می‌شود. برنامه‌ریزی خرید سخت‌افزار برای سال آینده باید سناریوی ادامه‌دار شدن این تنش‌ها را در خود داشته باشد و قراردادهای زیرساخت ابری باید مسیر جابه‌جایی روشن داشته باشند. تیم‌هایی که امروز نقطه‌های گلوگاهی خود را می‌نویسند و برایشان جایگزین تعریف می‌کنند، در فصل بعد هزینه استهلاک ریسک را پرداخت نمی‌کنند.</p>",
+      "bodyHtmlEn": "<p>Taiwan's economy ministry said Saturday, Dec 19, that it would investigate and visit Taiwanese companies newly added to the Trump administration's trade blacklist, the latest link in a chain that began this week with dozens of entities listed.</p><h2>Context</h2><p>The new list includes a Megaspeed subsidiary, a company US and Singaporean authorities suspect of smuggling advanced Nvidia chips into China, with allegations around the Nvidia CEO's personal ties to a suspected Chinese spy complicating the affair. Nvidia's suspension of several China chip shipments from Dec 15 is another link. Taiwan, home of TSMC, the world's largest chipmaker, is effectively the point where any disturbance shakes the whole technology supply chain.</p><h2>Why it matters for the tech market</h2><p>For technology leaders the message is that chip supply-chain risk is heating up and the odds of pricier, scarcer or delayed AI equipment are rising. Next year's hardware procurement should embed the scenario of prolonged tensions, and cloud infrastructure contracts should carry clear migration paths. Teams that map their chokepoints and define alternatives today will not pay the risk premium next quarter.</p>",
+      "rating": 4.0,
+      "ratingNote": "اخبار زنجیره تأمین تراشه از منبع زمینی؛ ریسک زیرساختی که هر تیم فناوری باید در برنامه سال آینده ببیند.",
+      "publishedAt": "2026-12-20T12:30:00Z",
+      "sourceName": "رویترز",
+      "sourceUrl": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19",
+      "categories": [
+        {
+          "name": "صنعت",
+          "slug": "industry"
+        }
+      ],
+      "tags": [
+        "Taiwan",
+        "Trade blacklist",
+        "Nvidia",
+        "Chips",
+        "Supply chain"
+      ]
+    },
+    {
+      "id": "daily-20261220-05",
+      "slug": "daily-2026-12-20-nvidia-amazon-payment-terms-ai-chips",
+      "title": "انویدیا به آمازون تا یک سال مهلت پرداخت بدهی تراشه‌های هوش مصنوعی داده است",
+      "titleEn": "Nvidia gives Amazon up to a year to pay for tens of billions of AI chips",
+      "excerpt": "رویترز به نقل از فایننشال‌تایمز نوشت انویدیا برای خرید عظیم آمازون از تراشه‌های هوش مصنوعی، مهلت پرداخت تا یک سال تعیین کرده است؛ نشانه‌ای از جنگ زیرساختی که در آن فروشنده، خریداران بزرگ را با مالی انعطاف‌پذیر در مسیر نگه می‌دارد. برای صاحبان ابر و تیم‌های وابسته، پیام روشن است: هزینه هوش مصنوعی، مساله نقدینگی هم هست.",
+      "excerptEn": "Reuters, citing the Financial Times: Nvidia has given Amazon up to a year to pay for tens of billions of dollars of AI chips, a sign that the infrastructure war is now fought with financing terms as much as technology.",
+      "bodyHtml": "<p>رویترز ۱۵ دسامبر به نقل از گزارش فایننشال‌تایمز نوشت انویدیا به آمازون اجازه داده صورت خرید عظیمش از تراشه‌های هوش مصنوعی را تا یک سال بعد بپردازد؛ خریدی به ارزش ده‌ها میلیارد دلار که در فایننشال‌تایمز از آن به‌عنوان بزرگ‌ترین معامله شناخته‌شده این تراشه‌ساز با یک شرکت یاد شده است.</p><h2>زبان پول در جنگ تراشه</h2><p>این خبر یک لایه تازه به رقابت زیرساخت هوش مصنوعی اضافه می‌کند: جنگ حالا فقط با فناوری و ظرفیت تولید نمی‌شود؛ با شرایط مالی می‌شود. وقتی فروشنده تراشه به مشتری بزرگش مهلت یک‌ساله می‌دهد، عملاً سه کار می‌کند: سفارش را قفل می‌کند، رقیب را از میز خارج می‌کند و ریسک نقدینگی خریدار را به دوش خود می‌کشد تا چرخه ساخت دیتاسنتر نایستد. خریدار هم با پذیرش این بدهی، سهم بیشتر و مطمئن‌تری از ظرفیت تولید کمیاب رزرو می‌کند.</p><h2>چرا این خبر مهم است</h2><p>برای اکوسیستم فناوری، این الگو یعنی: دسترسی به تراشه به دو عامل بستگی دارد؛ جای در صف تولید و توان مالی ماندن در صف. برای تیم‌های کوچک، درس عملی این است که هزینه هوش مصنوعی فقط خط دخل و برداشت نیست؛ مساله نقدینگی و برنامه‌ریزی جریان نقدی هم هست. ابرهایی که این خریدهای بزرگ انجام می‌دهند، هزینه را در قیمت خدماتشان بازتاب می‌دهند؛ پس بودجه هوش مصنوعی سال آینده را با سناریوهای قیمتی منعطف بسازید و جایی که می‌توانید، مصرف را به مدل‌های سبک‌تر و محلی منتقل کنید تا در برابر جهش قیمت ابر، خطر جدی نداشته باشید.</p>",
+      "bodyHtmlEn": "<p>Reuters, citing the Financial Times, reported on Dec 15 that Nvidia has given Amazon up to a year to pay for tens of billions of dollars of AI chips, described as the chipmaker's largest known deal with a single company.</p><h2>The language of money in the chip war</h2><p>The news adds a new layer to the AI infrastructure race: the war is now fought with financing terms, not only technology and fab capacity. By granting a mega-buyer a year to pay, the seller locks the order in, keeps rivals off the table and carries the buyer's liquidity risk so the data-center buildout never stalls. The buyer, by accepting the debt, secures a larger and safer share of scarce production.</p><h2>Why it matters</h2><p>For the wider ecosystem the pattern is clear: chip access depends on two things, your place in the production queue and your financial ability to stay in it. For smaller teams the practical lesson is that AI cost is not only an expense line; it is a cash-flow planning issue. Cloud providers will reflect these mega-purchases in service prices, so build next year's AI budget with flexible price scenarios and shift what you can to lighter, local models to stay resilient against cloud price jumps.</p>",
+      "rating": 4.0,
+      "ratingNote": "پنجره‌ای به بعد مالی جنگ تراشه؛ درس نقدینگی و برنامه‌ریزی بودجه برای هر مصرف‌کننده جدی هوش مصنوعی.",
+      "publishedAt": "2026-12-20T15:15:00Z",
+      "sourceName": "رویترز",
+      "sourceUrl": "https://www.reuters.com/business/retail-consumer/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports-2026-12-15",
+      "categories": [
+        {
+          "name": "هوش مصنوعی",
+          "slug": "ai"
+        },
+        {
+          "name": "صنعت",
+          "slug": "industry"
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "Amazon",
+        "AI chips",
+        "Financing",
+        "Data centers"
+      ]
+    }
+  ]
+}

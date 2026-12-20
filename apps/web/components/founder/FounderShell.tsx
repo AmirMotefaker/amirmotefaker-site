@@ -38,7 +38,14 @@ const labels = {
   },
 };
 
-const GlobeIcon = () => <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3c2.2 2.4 3.3 5.4 3.3 9S14.2 18.6 12 21c-2.2-2.4-3.3-5.4-3.3-9S9.8 5.4 12 3Z"/></svg>;
+const GlobeIcon = () => (
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <circle cx="12" cy="12" r="8.7" />
+    <path d="M3.3 12h17.4" />
+    <path d="M12 3.3c2.8 2.4 4.2 5.3 4.2 8.7s-1.4 6.3-4.2 8.7c-2.8-2.4-4.2-5.3-4.2-8.7s1.4-6.3 4.2-8.7Z" />
+    <path d="M5.4 6.1c1.9-1.3 4.1-2 6.6-2s4.7.7 6.6 2M5.4 17.9c1.9 1.3 4.1 2 6.6 2s4.7-.7 6.6-2" />
+  </svg>
+);
 const MailIcon = () => <svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4 7l8 6 8-6"/></svg>;
 const PhoneIcon = () => <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>;
 const ArrowIcon = () => <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10M11 6l4 4-4 4"/></svg>;
@@ -181,9 +188,12 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
             </div>
             <p>{l.footerText}</p>
             <div className={styles.footerSocials} aria-label={l.followMe}>
+              {/* v23 (owner 2026-12-20): no boxes around social logos —
+                  every glyph renders as the real brand mark in its own official
+                  brand color, five per row over two rows. */}
               {getSocialBrands(locale).map(brand => (
-                <a key={brand.name} href={brand.href} target="_blank" rel="noopener noreferrer" className={styles.footerSocial} title={fa ? brand.labelFa : brand.labelEn} aria-label={fa ? brand.labelFa : brand.labelEn}>
-                  <SocialGlyph name={brand.name} size={17}/>
+                <a key={brand.name} href={brand.href} target="_blank" rel="noopener noreferrer" className={`${styles.footerSocial} ${styles[`social_${brand.name}`]}`} title={fa ? brand.labelFa : brand.labelEn} aria-label={fa ? brand.labelFa : brand.labelEn}>
+                  <SocialGlyph name={brand.name} size={20}/>
                 </a>
               ))}
             </div>

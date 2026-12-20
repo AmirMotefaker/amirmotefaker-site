@@ -9,6 +9,7 @@ import "./founder-v13-polish.css";
 import "./responsive-v16.css"; // mobile & tablet overhaul (2026-12)
 import "./responsive-v17.css"; // mobile pro: focus rings, tap feedback, drawer/pagination companion (2026-12)
 import "./responsive-v19.css"; // v19: Vazirmatn-only typography, justify, image alignment, mobile home redesign (2026-12) ، keep LAST
+import "./responsive-v23.css"; // v23: compact footer pass — owner wants footer height ~1/3 (2026-12-20) ، keep LAST
 import ThemeBoot from "@/components/founder/ThemeBoot";
 
 /*

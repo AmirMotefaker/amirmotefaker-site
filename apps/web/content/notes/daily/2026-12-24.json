@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T07:30:00Z",
+  "source": "automation/daily-note/fetch-note.mjs",
+  "note": {
+    "id": "note-20261224-01",
+    "slug": "note-2026-12-24-small-team-ai-safety-protocol",
+    "titleFa": "پروتکل پنج‌مرحله‌ای ایمنی هوش مصنوعی برای تیم‌های کوچک",
+    "titleEn": "A five-step AI safety protocol for small teams",
+    "excerptFa": "گفت‌وگوی ایمنی هوش مصنوعی دیگر فقط بحث شرکت‌های بزرگ نیست؛ هر تیمی که خروجی مدل را در محصول خود منتشر می‌کند، مسئول همان خروجی است. این یادداشت پروتکل عملی و کم‌هزینه‌ای را می‌نویسد که تیم کوچک می‌تواند همین هفته اجرا کند.",
+    "excerptEn": "The AI safety conversation is no longer only about large labs; any team shipping model output inside its product owns that output's risks. This note lays out a practical, low-cost protocol a small team can run this week.",
+    "bodyHtmlFa": "<p>این روزها بحث ایمنی هوش مصنوعی، از اتاق‌های بزرگ آزمایشگاه‌ها به میز تیم‌های کوچک رسیده است. دلیلش ساده است: وقتی خروجی مدل زیر نام برند شما به کاربر می‌رسد، کاربر اهمیتی نمی‌دهد که خطا از ماشین آمده یا از انسان؛ اعتبار ضربه می‌خورد. تیم کوچک بودن، معافیت نمی‌آورد؛ اما خوشبختانه پروتکل ایمنی معنوی هم لازم نیست؛ چند حرکت ساده و قابل تکرار، بیشتر ریسک را می‌پوشاند.</p><h2>مرحله یک: طبقه‌بندی خروجی‌ها</h2><p>هر خروجی مدل در یکی از سه طبقه می‌نشیند: عمومی، تصمیم‌ساز یا داخلی. خروجی عمومی، هر چیزی است که کاربر می‌بیند؛ تصمیم‌ساز، آن چیزی است که رفتار محصول یا قیمت را تغییر می‌دهد؛ داخلی، خروجی‌های کاری تیم. عمومی بازبینی کامل می‌خواهد، تصمیم‌ساز تأیید انسانی اجباری، و داخلی بازبینی نمونه‌ای.</p><h2>مرحله دو: بازبینی انسانی هدفمند</h2><p>بازبینی انسانی یعنی نفر درست در نقطه درست؛ نه همه‌جا و نه هیچ‌جا. برای خروجی عمومی، یک بازبین با چک‌لیست سه‌سؤالی: درست است؟ منصفانه است؟ به برند می‌خورد؟ همین سه سؤال، بیشتر خطاهای پرهزینه را پیش از انتشار می‌گیرد.</p><h2>مرحله سه: تفکیک فروشنده</h2><p>به یک مدل یا یک سرویس وابسته نباشید. برای هر کاربرد مهم، جایگزین آزموده‌شده داشته باشید؛ روزی که سرویس اصلی قطع شد یا سیاستش عوض شد، محصول شما می‌ایستد نه شما. این بیمه، ارزان‌ترین بیمه‌ی زیرساختی است که می‌خرید.</p><h2>مرحله چهار: مستندسازی تصمیم‌ها</h2><p>هر خطای معنادار مدل را مستند کنید: ورودی، خروجی، علت احتمالی، اصلاح. پس از چند ماه، این دفترچه، هم منبع آموزش تیم و هم شواهد حرفه‌ای بودن شما در مذاکرات سازمانی است.</p><h2>مرحله پنج: بازبینی فصلی</h2><p>هر فصل، یک ساعت وقت بگذارید: کدام کاربردها بی‌خطر مانده‌اند؟ کدام باید به طبقه سخت‌تر بروند؟ آیا فروشنده‌ها تغییری داده‌اند؟ همین مرور کوچک، پروتکل را زنده نگه می‌دارد.</p><ul><li>خروجی‌ها را عمومی، تصمیم‌ساز و داخلی طبقه‌بندی کنید؛</li><li>چک‌لیست سه‌سؤالی برای هر خروجی عمومی بنویسید؛</li><li>برای کاربردهای مهم، فروشنده جایگزین آماده کنید؛</li><li>دفترچه خطا و مرور فصلی را در تقویم ثبت کنید.</li></ul><p>جمع‌بندی: ایمنی هوش مصنوعی برای تیم کوچک، نه سند صدصفحه‌ای است نه جلسات بی‌پایان؛ پنج حرکت مکتوب و تکرارشونده است. تیمی که این پروتکل را اجرا کند، هم اعتبار برندش را محافظت کرده و هم در قراردادهای جدی، حرف قابل ارائه‌ای برای گفتن دارد.</p>",
+    "bodyHtmlEn": "<p>AI safety has moved from the big labs to small teams' desks. The reason is simple: when model output ships under your brand, users do not care whether the error came from a machine or a human; the brand takes the hit. Being small grants no exemption, but the answer is not a philosophy either; a few repeatable moves cover most of the risk.</p><h2>Step one: classify outputs</h2><p>Every model output falls into one of three classes: public, decision-making or internal. Public is anything users see; decision-making changes product behavior or pricing; internal supports team work. Public requires full review, decision-making requires mandatory human sign-off, internal gets sampled review.</p><h2>Step two: targeted human review</h2><p>Human review means the right person at the right point, not everywhere and not nowhere. For public outputs, one reviewer with a three-question checklist: is it accurate, is it fair, does it fit the brand? Those three questions catch most expensive errors before shipping.</p><h2>Step three: vendor separation</h2><p>Never depend on a single model or service. Keep a tested alternative for every important use case; the day the primary service fails or changes policy, your product keeps running. This is the cheapest infrastructure insurance you will ever buy.</p><h2>Step four: document decisions</h2><p>Log every meaningful model error: input, output, probable cause, fix. After a few months the log is both a training asset and evidence of professionalism in enterprise negotiations.</p><h2>Step five: quarterly review</h2><p>One hour each quarter: which uses have stayed low-risk, which should move to a stricter class, have vendors changed anything? This small review keeps the protocol alive.</p><ul><li>Classify outputs as public, decision-making or internal.</li><li>Write the three-question checklist for public outputs.</li><li>Prepare an alternative vendor for critical uses.</li><li>Keep an error log and a quarterly review on the calendar.</li></ul><p>Conclusion: AI safety for a small team is neither a hundred-page document nor endless meetings; it is five written, repeatable moves. A team running this protocol protects its brand and walks into serious negotiations with something concrete to show.</p>",
+    "categoryFa": "هوش مصنوعی و کارآفرینی",
+    "categoryEn": "AI & Entrepreneurship",
+    "tags": [
+      "AI safety",
+      "Small teams",
+      "Review loop",
+      "Governance",
+      "Practical protocol"
+    ],
+    "rating": 4.0,
+    "ratingNoteFa": "پنج حرکت کم‌هزینه که مسئولیت خروجی هوش مصنوعی را از حدس و امید به فرایند قابل تکرار تبدیل می‌کند.",
+    "sourcePublisher": "تحریریه امیرمتفکر",
+    "sourceTitle": "A five-step AI safety protocol for small teams",
+    "sourceUrl": "",
+    "publishedAt": "2026-12-24T07:30:00Z",
+    "model": "amirmotefaker/editorial",
+    "readingMinutesFa": 4,
+    "readingMinutesEn": 3,
+    "date": "2026-12-24"
+  }
+}

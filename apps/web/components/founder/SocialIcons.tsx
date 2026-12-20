@@ -96,7 +96,9 @@ export function SocialGlyph({ name, size = 20, className, style }: IconProps & {
     );
   }
 
-  // Letter-mark tile for Iranian messengers without a public brand SVG.
+  // Letter-mark for Iranian messengers without a public brand SVG.
+  // v23 (owner 2026-12-20): no tile/box around the mark — the letter renders
+  // directly in the brand color, matching the frame-less global glyphs.
   return (
     <svg
       role="img"
@@ -107,14 +109,13 @@ export function SocialGlyph({ name, size = 20, className, style }: IconProps & {
       className={className}
       style={style}
     >
-      <rect x="0" y="0" width="24" height="24" rx="7" fill={brand.color} />
       <text
         x="12"
-        y="16.6"
+        y="17.6"
         textAnchor="middle"
-        fontSize="12.5"
-        fontWeight="700"
-        fill="#ffffff"
+        fontSize="17"
+        fontWeight="800"
+        fill={brand.color}
         fontFamily="inherit"
       >
         {brand.letter}

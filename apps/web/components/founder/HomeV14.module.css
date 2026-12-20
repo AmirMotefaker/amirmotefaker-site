@@ -108,7 +108,7 @@
 .metrics {
   margin-top: clamp(30px, 5vw, 56px);
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   border-block: 1px solid var(--v14-line);
 }
 
@@ -626,6 +626,8 @@
   .board { grid-template-columns: repeat(2, 1fr); }
   .metrics { grid-template-columns: repeat(2, 1fr); }
   .metrics > div { border-inline-end: 1px solid var(--v14-line); }
+  /* 5 metric items on a 2-col grid: the odd last item spans the full row */
+  .metrics > div:nth-child(5) { grid-column: 1 / -1; }
   .newsGrid { grid-template-columns: repeat(2, 1fr); }
   .newsLead { grid-template-columns: 1fr; }
   .thesisGrid, .proofGrid { grid-template-columns: 1fr 1fr; }

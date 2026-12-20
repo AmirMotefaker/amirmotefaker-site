@@ -4,6 +4,113 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2026-12-20 ~11:30 Tehran — V23: five-day note publishing plan + today's IT/AI news, notes counter on home, brand-true footer rebuilt to ~1/3 height, header icons redrawn
+
+Owner request (2026-12-20): (1) publish daily notes for the NEXT FIVE DAYS
+starting today, topics entrepreneurship + IT + AI; (2) publish today's
+technology news, IT & AI topics ONLY; (3) show the notes count on the
+homepage next to the existing "محصول مستقل" metric; (4) change the language
++ dark-mode icons and keep both on ONE line; (5) footer far too crowded —
+height must shrink to ~1/3, social icons must be the REAL brand logos in
+correct colors/shapes, frames removed, laid out in TWO rows with correct
+links. All five delivered and verified live (deploy d431016a).
+
+1) FIVE FUTURE-DATED DAILY NOTES (2026-12-20 .. 2026-12-24) — content/notes/daily/:
+   - 12-20 "کارآفرینی در عصر عامل‌های هوش مصنوعی: تیم کوچک، خروجی بزرگ"
+     (AI-agent work architecture: decisions with humans, execution with
+     agents, written job descriptions, three-depth human review).
+   - 12-21 "اقتصاد واحد هوش مصنوعی" (unit economics of AI features:
+     cost per request over the full chain, inference under ~15% of
+     per-user revenue, heavy-user tiers, break-even before ship).
+   - 12-22 "داده، سرمایه چهارم است؛ اما مالکیت تعیین‌کننده است" (data as
+     the fourth capital; explicit permission, first-hand data, exit paths).
+   - 12-23 "کانال مستقیم در برابر پلتفرم" (platforms for discovery vs a
+     owned direct channel as insurance; healthy direct share 20-30%).
+   - 12-24 "پروتکل پنج‌مرحله‌ای ایمنی هوش مصنوعی برای تیم‌های کوچک"
+     (output classes, 3-question checklists, vendor separation, error log,
+     quarterly review).
+   - Full bilingual bodies (fa ~2,100 chars + en per note), ratings, tags,
+     reading minutes; same JSON schema as the existing 20 notes (now 25
+     note pages live, newest first — future dates render exactly like
+     published days, no code change needed in lib/daily-notes.ts).
+
+2) TODAY'S NEWS FILE content/news/daily/2026-12-20.json — 5 items, IT/AI
+   ONLY (no SEO-category stories per owner request), each with a real,
+   verified source URL:
+   - Al Jazeera 12-19: "Why is the world fighting over AI chips?" (Nvidia
+     China suspension, TSMC/ASML chokepoints, $107.6bn quarterly
+     data-center revenue).
+   - Reuters 12-16: Google $1bn FTC settlement — schools/parents can opt
+     out of AI mode, Gemini data deletion for children.
+   - AP/WaPo 12-18: 2026 year-in-review of public pushback vs Big Tech
+     and AI proliferation.
+   - Reuters 12-19: Taiwan investigating companies named in the new US
+     tech blacklist.
+   - Reuters 12-15 (FT): Nvidia gives Amazon up to a year to pay for tens
+     of billions of dollars of AI chips.
+   - build-news.mjs regenerated the corpus (1015 index items) and the
+     5 new article routes; sitemap/feed/llms refresh automatically in the
+     static build. All 5 verified live 200.
+
+3) NOTES COUNTER ON HOMEPAGE (HomeV14.tsx): hero metrics strip extended
+   to FIVE items — "۲۵ یادداشت منتشرشده" now sits beside محصول مستقل /
+   ۳۰+ سال / خبر در آرشیو / سابقه ثبت‌شده. getDailyNotes().length feeds
+   formatSiteNumber; metrics grid 4→5 columns, odd item spans the full
+   row on the 2-col tablet layout.
+
+4) HEADER ICONS REDESIGNED + ONE LINE (ThemeToggle.tsx, FounderShell.tsx):
+   - Unicode ☀/☾ glyphs (which mobile browsers render as inconsistent
+     platform emoji) replaced by real inline stroke SVGs — sun with rays
+     / crescent moon, stroke 1.7, same 19px optical size as the globe.
+   - Globe language icon redrawn (cleaner meridians + equator + latitude
+     arcs) in the same stroke system.
+   - Both actions are exactly 38px circles (40px mobile), same size,
+     .actions flex row nowrap — verified live: both icon rects at y=19
+     on 1440px desktop and y=12 on 390px mobile, single line, VLM-confirmed.
+   - Mobile drawer toggle keeps its icon + Persian label.
+
+5) FOOTER REBUILT (FounderShell.tsx + module css + NEW responsive-v23.css):
+   - ROOT CAUSES of the huge v22 footer found and fixed:
+     a. globals.css `footer{padding:48px 0}` (type selector) leaked 96px
+        of padding into the module footer → module .footer now padding:0.
+     b. responsive-v16 tap-target layer: 40px quick-link rows, 44x44
+        social boxes, 44px legal CTA → responsive-v23.css retunes to
+        26px rows/links, 26px social anchors, 30px CTA (WCAG 2.2 AA
+        minimum 24px kept).
+     c. responsive-v16 MOBILE poison: `html body [class*="__footer"]
+        {margin-top:56px}` — meant for the footer element, but the
+        substring matched EVERY footer descendant class (footerTop,
+        footerSocials, each social anchor, footerBottom…), stacking stray
+        56px margins inside the phone footer. v23 de-poisons: all
+        descendants margin-top:0, footer element keeps 40px.
+   - STRUCTURE: desktop footerTop is now a compact grid — row 1: identity
+     strip (avatar+name | justified bio | 2x5 social logos); row 2: quick
+     links as wrapped inline chips + aligned contact strip; legal bottom
+     bar nowrap. Phone: same blocks stacked with hairlines.
+   - SOCIAL LOGOS: no boxes/frames anymore; each of the 10 links renders
+     its real brand mark in the official brand color (LinkedIn #0A66C2,
+     Instagram #E4405F, Telegram #26A5E4, WhatsApp #25D366, GitHub white,
+     Kaggle #20BEFF, X white, Bale/Rubika/Soroush Persian letter-marks
+     in brand colors — no public SVGs exist for the Iranian messengers).
+     Light mode switches GitHub→#181717 and X→#000 so both stay visible.
+     Laid out exactly 5 per row over TWO rows on all viewports; links
+     unchanged and verified (linkedin.com/in/amirmotefaker, instagram,
+     t.me, wa.me/989127893644, github, kaggle, x.com, ble.ir, rubika.ir,
+     splus.ir).
+   - HEIGHT RESULT: desktop footer 612px-class (v22: 11 stacked 40px link
+     rows + 90px column padding + 96px global padding + 62px bottom bar)
+     → 223px ≈ 36% ≈ one third. Phone footer 1,476px → 627px (-57%).
+     Bio stays justified (text-align:justify) per the earlier owner rule.
+
+6) VERIFIED LIVE (deploy d431016a; agent-browser + VLM on 1440px and
+   390px, dark AND light): header icons same-line + real SVG glyphs
+   (dark+light), footer compact ribbon with brand-colored two-row socials
+   and no boxes (dark+light; GitHub/X black in light), home metrics show
+   ۲۵ یادداشت, notes index lists the five new notes newest-first, today's
+   five news articles all 200 with readable cards, no text overlap
+   anywhere. status/history.json (both copies) refreshed: uptime 100%,
+   lastDeploy d431016a, today's health entry.
+
 ## 2026-12-20 ~14:00 Tehran — V22: light-mode readability, dark-default, news-search overlap fix, footer tidy+justify, two-icon one-line header
 
 Owner request (4 annotated screenshots): (1) text over photo backdrops

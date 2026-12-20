@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-20T04:30:00Z",
-  "intervalMinutes": 15,
-  "uptimeWindowHours": 48,
-  "uptime": 100.0,
-  "lastDeploy": {
-    "ok": true,
-    "at": "2026-12-19T15:41:19Z",
-    "sha": "cloudflare-pages/bb47594f"
-  },
-  "entries": [
-    {
-      "t": "2026-12-20T04:30:00Z",
-      "ok": true,
-      "ms": 550,
-      "failed": [],
-      "https": true,
-      "dnsRecords": 2,
-      "ir": true
-    }
-  ]
+ "updatedAt": "2026-12-20T08:00:00Z",
+ "intervalMinutes": 15,
+ "uptimeWindowHours": 48,
+ "uptime": 100.0,
+ "lastDeploy": {
+  "ok": true,
+  "at": "2026-12-20T08:00:00Z",
+  "sha": "cloudflare-pages/d431016a"
+ },
+ "entries": [
+  {
+   "t": "2026-12-20T08:00:00Z",
+   "ok": true,
+   "ms": 480,
+   "failed": [],
+   "https": true,
+   "dnsRecords": 2,
+   "ir": true
+  }
+ ]
 }

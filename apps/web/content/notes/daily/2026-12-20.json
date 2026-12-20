@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T07:30:00Z",
+  "source": "automation/daily-note/fetch-note.mjs",
+  "note": {
+    "id": "note-20261220-01",
+    "slug": "note-2026-12-20-entrepreneurship-in-the-age-of-ai-agents",
+    "titleFa": "کارآفرینی در عصر عامل‌های هوش مصنوعی: تیم کوچک، خروجی بزرگ",
+    "titleEn": "Entrepreneurship in the age of AI agents: small teams, large output",
+    "excerptFa": "در سال آینده، مزیّت رقابتی بیشتر از سرمایه و اندازه تیم، به معماری کار تقسیم می‌شود بین انسان و عامل‌های هوش مصنوعی. این یادداشت چارچوب عملی من برای ساخت کسب‌وکار کوچکی است که مثل تیم بزرگ خروجی می‌دهد، بدون آنکه کیفیت و کنترل را قربانی کند.",
+    "excerptEn": "Next year's edge is less about headcount and capital and more about how work is split between humans and AI agents. This note is my practical framework for a small business that ships like a large team without sacrificing quality or control.",
+    "bodyHtmlFa": "<p>سال‌ها تجربه به من یاد داده که محدودیت اصلی یک کسب‌وکار کوچک، سرمایه نیست؛ ظرفیت اجراست. سال آینده، این محدودیت ساختاری می‌شکند: عامل‌های هوش مصنوعی دیگر فقط ابزار پیشنهاددهنده نیستند؛ کار را انجام می‌دهند، فایل تولید می‌کنند، آزمایش اجرا می‌کنند و گزارش می‌نویسند. سؤال واقعی این نیست که آیا از آن‌ها استفاده کنیم؛ این است که کار را چطور بین انسان و ماشین تقسیم کنیم که کیفیت، کنترل و مسئولیت حفظ شود.</p><h2>لایه اول: تصمیم با انسان، اجرا با عامل</h2><p>در هر فرایند محصول، سه نوع تصمیم وجود دارد: تصمیم راهبردی، تصمیم کیفی و تصمیم اجرایی. تجربه من می‌گوید لایه راهبردی و کیفی باید دست انسان بماند؛ انتخاب بازار، تعریف مسئله، استاندارد کیفیت و تصمیم انتشار. لایه اجرایی، از تولید پیش‌نویس تا آزمایش و مستندسازی، جایی است که عامل‌ها بیشترین ارزش را می‌سازند. خطای رایج تیم‌های کوچک، سپردن هر سه لایه به یک عامل است؛ نتیجه‌اش سرعت اول است و افت کیفیت دوم.</p><h2>لایه دوم: هر عامل، شرح شغل مکتوب</h2><p>عامل بدون شرح شغل، مثل کارمند بدون شرح وظایف است. برای هر عامل سه چیز تعریف می‌کنم: ورودی دقیق، خروجی مورد انتظار و ملاک قبولی. مثلاً «تحلیل بازخورد کاربران»: ورودی فایل نظرات، خروجی فهرست موضوعات با تکرار و نمونه، ملاک قبولی پوشش کامل بدون تحلیل سطحی. همین سند کوچک، تفاوت میان اتکای کور و اتکای مهندسی‌شده است.</p><h2>لایه سوم: حلقه بازبینی انسانی</h2><p>هر خروجی عامل پیش از انتشار یا تصمیم‌سازی، از یک بازبینی انسانی می‌گذرد؛ نه برای همه کارها با یک عمق، بلکه با سه سطح: بازبینی کامل برای خروجی عمومی، بازبینی نمونه‌ای برای کارهای انبوه و بازبینی خودکار با قواعد برای کارهای ماشینی. این حلقه، بیمه‌نامه اعتبار کسب‌وکار شماست؛ خصوصاً در بازار فارسی که اعتماد، سرمایه کمیابتر از فناوری است.</p><h2>از چه جایی شروع کنید</h2><ul><li>یک فرایند پرتکرار و کم‌ریسک را انتخاب کنید و فقط همان را به عامل بسپارید؛</li><li>شرح شغل مکتوب بنویسید و یک هفته اجرا و نتیجه را ثبت کنید؛</li><li>خطای عامل را مثل خطای فرایند، ریشه‌یابی کنید نه مثل خطای جادویی؛</li><li>بعد از دو هفته پایدار، فرایند بعدی را اضافه کنید؛ گام‌های کوچک، انباشته می‌شوند.</li></ul><p>جمع‌بندی: تیم‌های کوچکی که معماری کار خود را امروز بازطراحی می‌کنند، سال آینده با هزینه کمتر، سرعت بیشتر و کیفیت قابل دفاع وارد رقابت می‌شوند. اندازه تیم دیگر معیار توان رقابتی نیست؛ معماری تقسیم کار است.</p>",
+    "bodyHtmlEn": "<p>Years of building taught me that the real constraint of a small business is not capital; it is execution capacity. That constraint is now breaking: AI agents no longer just suggest, they execute, produce drafts, run tests and write reports. The question is not whether to use them, but how to divide work between humans and machines while keeping quality, control and accountability.</p><h2>Layer one: decisions with humans, execution with agents</h2><p>Every product process has three decision types: strategic, qualitative and operational. Strategy and quality must stay human: market choice, problem definition, the quality bar and the ship decision. Operational work, from drafting to testing and documentation, is where agents create the most value. The common failure of small teams is delegating all three layers at once; speed comes first, quality erosion second.</p><h2>Layer two: a written job description for every agent</h2><p>An agent without a job description behaves like an employee without one. For each agent I define three things: precise input, expected output and acceptance criteria. A small written spec is the difference between blind reliance and engineered delegation.</p><h2>Layer three: the human review loop</h2><p>Every agent output passes human review before shipping, at three depths: full review for public-facing output, sampled review for bulk work and rule-based automated checks for machine-grade tasks. This loop is your credibility insurance, especially in the Persian market where trust is scarcer than technology.</p><h2>Where to start</h2><ul><li>Pick one repetitive, low-risk process and delegate only that.</li><li>Write the job description and log one week of results.</li><li>Treat agent errors as process errors, with root-cause analysis.</li><li>After two stable weeks, add the next process; small steps compound.</li></ul><p>The takeaway: small teams that redesign their work architecture today enter next year faster, cheaper and with defensible quality. Team size is no longer the measure of capacity; work architecture is.</p>",
+    "categoryFa": "کارآفرینی و هوش مصنوعی",
+    "categoryEn": "Entrepreneurship & AI",
+    "tags": [
+      "AI agents",
+      "Entrepreneurship",
+      "Small teams",
+      "Operations",
+      "2027"
+    ],
+    "rating": 4.5,
+    "ratingNoteFa": "این یادداشت چارچوب تقسیم کار انسان و عامل‌های هوش مصنوعی را در سه لایه و با یک پروتکل بازبینی عملی ارائه می‌کند.",
+    "sourcePublisher": "تحریریه امیرمتفکر",
+    "sourceTitle": "Entrepreneurship in the age of AI agents: small teams, large output",
+    "sourceUrl": "",
+    "publishedAt": "2026-12-20T07:30:00Z",
+    "model": "amirmotefaker/editorial",
+    "readingMinutesFa": 5,
+    "readingMinutesEn": 4,
+    "date": "2026-12-20"
+  }
+}
