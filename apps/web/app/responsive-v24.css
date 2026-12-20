@@ -1,19 +1,23 @@
 /* ================================================================
-   responsive-v23.css — compact footer pass (owner request 2026-12-20)
+   responsive-v24.css — footer content reorganization pass (owner
+   request 2026-12-20: "height is fine now, but the CONTENT is messy
+   and irrelevant") ، footer rebuilt as four related columns
+   (brand+socials | flagship products | quick links | contact).
    ----------------------------------------------------------------
-   The owner asked for a footer roughly ONE THIRD of its v22 height,
-   tidy and justified. The v16 "44px tap-target" layer (40–44px link
-   rows, 44×44 social boxes, 44px legal CTA) was the real driver of
-   the remaining height, so v23 re-tunes those rules while staying
-   inside WCAG 2.2 AA target-size minimums (24px).
+   The v16 "44px tap-target" layer (40–44px link rows, 44×44 social
+   boxes, 44px legal CTA) stays re-tuned to WCAG 2.2 AA minimums (24px)
+   from v23; v24 repoints the link-row selectors from the removed
+   __footerNavLinks class to the new __footerBlockLinks lists and keeps
+   the confirmed ~one-third desktop height (23px rows).
    Layer order: keep this file LAST (after responsive-v19).
    ================================================================ */
 
 /* --- desktop & tablet: compact rows -------------------------------- */
 
-/* quick links: 40px rows -> 26px rows (AA-compliant, still readable) */
-html body [class*="__footerNavLinks"] > a {
-  min-height: 26px !important;
+/* footer link columns (products + quick links): 23px rows to keep the
+   confirmed compact footer height, AA-compliant target size */
+html body [class*="__footerBlockLinks"] > a {
+  min-height: 23px !important;
   font-size: 11.5px !important;
 }
 
@@ -58,12 +62,14 @@ html body [class*="__footerContact"] > span {
   html body [class*="__footerContact"] { gap: 6px !important; }
   html body [class*="__footerContact"] > a:not([class*="__footerContactCta"]),
   html body [class*="__footerContact"] > span { min-height: 22px !important; font-size: 12px !important; }
-  html body [class*="__footerNavLinks"] { display: flex !important; flex-wrap: wrap !important; gap: 6px 6px !important; }
-  html body [class*="__footerNavLinks"] > a { min-height: 30px !important; font-size: 12px !important; border-bottom: 0 !important; }
+  /* v24: product + quick-link lists stay in the module's clean 2-column
+     grid on phones; only the touch row metrics are enforced here */
+  html body [class*="__footerBlockLinks"] { gap: 0 !important; }
+  html body [class*="__footerBlockLinks"] > a { min-height: 30px !important; font-size: 12px !important; }
 
 /* --- phones: row targets (below this block) ----------------------------- */
 /* (kept for specificity order; see rules below) */
-  html body [class*="__footerNavLinks"] > a {
+  html body [class*="__footerBlockLinks"] > a {
     min-height: 30px !important;
     font-size: 12px !important;
   }

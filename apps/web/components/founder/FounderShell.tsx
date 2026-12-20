@@ -16,8 +16,9 @@ const labels = {
     home: "خانه", about: "درباره", products: "محصولات", thesis: "نگاه من", notes: "یادداشت‌ها",
     timeline: "مسیر حرفه‌ای", news: "اخبار فناوری", contact: "تماس با ما", login: "ورود", status: "وضعیت سایت",
     sitemap: "نقشه سایت", interest: "کارآفرین، علاقه‌مند به فناوری",
-    footerText: "ساخت و توسعه محصولات دیجیتال با تمرکز بر مسئله واقعی، تجربه کاربر و استفاده عملی از فناوری.",
+    footerText: "سازنده پرتفویی از ۱۵ محصول مستقل فارسی‌محور؛ با تمرکز بر مسئله واقعی، تجربه کاربر و هوش مصنوعی.",
     quickLinks: "دسترسی سریع", productLinks: "پرتفوی محصولات", contactBlock: "ارتباط", rights: "تمام حقوق محفوظ است.",
+    featuredAll: "همه ۱۵ محصول",
     languageSwitch: "تغییر زبان", menu: "منو", soon: "به‌زودی", portfolioCount: "محصول مستقل",
     productMenuHint: "مشاهده صفحه اختصاصی محصول", explorePortfolio: "مشاهده همه محصولات",
     followMe: "همراه من در شبکه‌ها",
@@ -28,8 +29,9 @@ const labels = {
     home: "Home", about: "About", products: "Products", thesis: "Thesis", notes: "Notes",
     timeline: "Journey", news: "Technology News", contact: "Contact", login: "Sign in", status: "Site Status",
     sitemap: "Sitemap", interest: "Entrepreneur & Tech Enthusiast",
-    footerText: "Building and developing digital products around real problems, user experience and practical technology.",
+    footerText: "Builder of an independent 15-product Persian-first portfolio, focused on real problems, user experience and AI.",
     quickLinks: "Quick Links", productLinks: "Product Portfolio", contactBlock: "Contact", rights: "All rights reserved.",
+    featuredAll: "All 15 products",
     languageSwitch: "Change language", menu: "Menu", soon: "Coming soon", portfolioCount: "independent products",
     productMenuHint: "Open dedicated product page", explorePortfolio: "Explore all products",
     followMe: "Follow me",
@@ -71,6 +73,19 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
   // secondary (English/Persian) name were removed per owner request.
   const productName = (p: (typeof brandRegistry)[number]) => fa ? p.nameFa : p.name;
   const productCount = fa ? localeDigits(String(brandRegistry.length), locale) : String(brandRegistry.length);
+  // v24: footer product column lists the five flagship products (registry
+  // order = established flagship order) plus a link to the full portfolio.
+  const featuredProducts = brandRegistry.slice(0, 5);
+  // v24: footer quick links = the six content destinations that are NOT the
+  // product mega-menu, in reading order.
+  const contentLinks = [
+    { href: `/${locale}/thesis`, label: l.thesis },
+    { href: `/${locale}/notes`, label: l.notes },
+    { href: `/${locale}/news`, label: l.news },
+    { href: `/${locale}/resume`, label: l.timeline },
+    { href: `/${locale}/about`, label: l.about },
+    { href: `/${locale}/status`, label: l.status },
+  ];
 
   return (
     <div className={`founder-site ${styles.shell} ${mobile.mobileFinal}`} lang={locale} dir={fa ? "rtl" : "ltr"}>
@@ -199,12 +214,23 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
             </div>
           </div>
 
-          <nav className={styles.footerNavBlock} aria-label={l.quickLinks}>
+          {/* v24 (owner 2026-12-20): footer content reorganized into four
+              related columns — brand+socials | flagship products | quick
+              links | contact ، replacing the two-row link soup. */}
+          <nav className={`${styles.footerBlock} ${styles.footerBlockProducts}`} aria-label={l.productLinks}>
+            <h3>{l.productLinks}</h3>
+            <div className={styles.footerBlockLinks}>
+              {featuredProducts.map(product => (
+                <Link key={product.slug} href={`/${locale}/products/${product.slug}`}>{productName(product)}</Link>
+              ))}
+              <Link href={`/${locale}/products`} className={styles.footerBlockAll}>{l.featuredAll}<ArrowIcon /></Link>
+            </div>
+          </nav>
+
+          <nav className={`${styles.footerBlock} ${styles.footerBlockNav}`} aria-label={l.quickLinks}>
             <h3>{l.quickLinks}</h3>
-            <div className={styles.footerNavLinks}>
-              {navigation.map(item => <Link key={item.href} href={item.href}>{item.label}<span>↗</span></Link>)}
-              <Link href={`/${locale}`}>{l.home}<span>↗</span></Link>
-              <Link href={`/${locale}/products`}>{l.products}<span>↗</span></Link>
+            <div className={styles.footerBlockLinks}>
+              {contentLinks.map(item => <Link key={item.href} href={item.href}>{item.label}</Link>)}
             </div>
           </nav>
 

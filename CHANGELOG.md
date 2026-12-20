@@ -4,6 +4,117 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2026-12-20 ~13:30 Tehran — V24: footer content reorganization (four tidy columns), professional «نگاه من» redesign with full SEO+GEO, site-wide SEO/GEO audit pass — BUILT & VERIFIED LOCALLY, deploy pending fresh Cloudflare token
+
+Owner request (2026-12-20): «فوتر ارتفاعش خوب شد ولی محتواش اصلا جالب نیست و
+به هم ریخته هست باید مرتبط باشه» / «صفحه اختصاصی "نگاه من" به صورت حرفه ای و
+با SEO و GEO درست دوباره بازطراحی کنیم» / «کل SEO و GEO سایت بررسی و تحلیل
+کن اگر نکته ای لازمه اضافه بشه». All three delivered as v24. Local build +
+dual-mode visual verification complete; LIVE DEPLOY NOT YET RUN because the
+sandbox recycle erased the Cloudflare API token (credentials are never
+stored in files), so amirmotefaker.ir is still serving v23 (23-route sweep
+ALL GREEN at 2026-12-20 ~13:25, including /fa/thesis 200). The owner's ONE
+step: paste a fresh Cloudflare API token (Pages: Edit permission) in the
+chat — the deploy command is ready; alternatively run it manually:
+`cd apps/web && npx wrangler pages deploy out --project-name=amirmotefaker
+--branch=main --commit-dirty=true` (static export already built in out/).
+
+1) FOOTER CONTENT REORGANIZATION (components/founder/FounderShell.tsx +
+   FounderShell.module.css) — height confirmed good by owner, content was
+   the complaint. The old two-row link soup (9 wrapped quick links + a
+   mixed contact strip) is replaced by FOUR RELATED COLUMNS:
+   - Brand column: avatar + name + «کارآفرین، علاقه‌مند به فناوری» + a
+     sharper mission sentence («سازنده پرتفویی از ۱۵ محصول مستقل
+     فارسی‌محور؛ با تمرکز بر مسئله واقعی، تجربه کاربر و هوش مصنوعی.») +
+     the 10 real brand-colored social logos, two rows, no boxes (v23
+     treatment kept exactly: brand colors, light-mode GitHub/X black).
+   - «پرتفوی محصولات»: the five flagship products (رستیار، پرایم‌سیستم،
+     لینک‌رسان، فارسیو، فهمیو — registry order) + accent «همه ۱۵ محصول →»
+     link to the board. Real product destinations instead of duplicated
+     header links.
+   - «دسترسی سریع»: the six content destinations in reading order (نگاه
+     من، یادداشت‌ها، اخبار فناوری، مسیر حرفه‌ای، درباره من، وضعیت سایت) —
+     each a single tidy row, no ↗ soup.
+   - «ارتباط»: email, phone (fa digits in fa locale), city, black CTA
+     pill «تماس با ما», pulsing green «وضعیت سایت» status link.
+   - Desktop grid `1.35fr .95fr .95fr auto` (single row, 23px link rows →
+     footer stays at the confirmed ~1/3 height ≈ 220px); ≤1180px becomes
+     2×2; ≤900px single column; ≤640px stacked hairline sections with
+     2-column link grids.
+   - responsive-v23.css RENAMED → responsive-v24.css (layout.tsx import
+     updated): link-row selectors repointed from the removed __footerNav
+     Links class to __footerBlockLinks (23px desktop rows keep the compact
+     height; 30px phone rows keep WCAG AA targets); v23's mobile flex-wrap
+     override removed in favor of the module's clean 2-column grid; v16's
+     36-40px contact-row leakage stays neutralized by the v23 rules.
+
+2) «نگاه من» PROFESSIONAL REDESIGN (components/founder/ThesisPageV2.tsx +
+   ThesisPage.module.css, replacing ThesisPageV1 which reused Knowledge
+   Page styles) — a GEO-first document structure:
+   - Hero: pill eyebrow «نگاه من» with blue dot, oversized H1 with
+     gradient accent on «مسئله واقعی», expanded lead naming the page as
+     the framework behind the 15-product portfolio, meta row (نویسنده
+     امیر متفکر | آخرین بروزرسانی آذر ۱۴۰۵ | زمان مطالعه حدود ۵ دقیقه),
+     dual CTAs.
+   - Pull-quote block (blue edge, gradient wash): «فناوری زمانی ارزش پیدا
+     می‌کند که مسئله‌ای واقعی را ساده‌تر، سریع‌تر یا کم‌هزینه‌تر حل کند؛
+     هر ادعای بزرگ‌تر از این، بازاریابی است، نه محصول.» — extractable
+     attribution line for generative engines.
+   - Question-form H2 sections (GEO pattern — direct answer first):
+     «اصول من برای ساختن محصول چیست؟» (3 numbered principle cards, bodies
+     enriched), «هوش مصنوعی در محصولات من چه نقشی دارد؟» (rule + two
+     reference product cards — فارسیو/فهمیو — with real descriptions from
+     the portfolio data), «چرا محصولات من اول فارسی ساخته می‌شوند؟»
+     (half-space/digits/RTL as core product decisions), «فرضیه‌های اصلی
+     نگاه من» (4 numbered belief rows — new 4th belief: «انتشار، شروع
+     ارزش‌گذاری است؛ نه پایان آن.»), 5-question FAQ («پرسش‌های پرتکرار
+     درباره نگاه من»), closing CTA panel.
+   - All facts sourced from content/final-public-product-portfolio.ts
+     (Farsio Persian-first AI toolkit, Fahmio intelligent tutor); no
+     invented claims. Full fa/en parity; tokens from globals.css so dark
+     and light modes both verified locally (desktop 1440 + mobile 390).
+
+3) THESIS PAGE SEO+GEO (app/[locale]/thesis/page.tsx rewritten):
+   - Metadata: title «نگاه من | امیر متفکر — چارچوب ساخت محصول و هوش
+     مصنوعی», GEO-rich description mentioning the three principles and
+     the FAQ, 10 keywords, authors/creator, canonical + fa-IR/en-US/
+     x-default hreflang, OG type=article with publishedTime/modifiedTime/
+     authors + profile image, Twitter summary_large_image, robots
+     googleBot max-image-preview=large / max-snippet=-1.
+   - JSON-LD @graph (single script, schema.org): Article (@id #thesis,
+     datePublished 2026-11-27 = first thesis commit 219106f, dateModified
+     2026-12-20, wordCount, articleSection, about, author/publisher @id
+     refs to the Person/WebSite graph), FAQPage (#faq — 5 Question/
+     Answer pairs sourced from the SAME thesisFaq constant the page
+     renders, so schema and visible text can never drift), BreadcrumbList
+     (#breadcrumb خانه → نگاه من).
+
+4) SITE-WIDE SEO/GEO AUDIT (verified green, gaps fixed):
+   - Already strong (no change needed): robots.ts AI-crawler allowlist
+     (GPTBot/ClaudeBot/PerplexityBot/Google-Extended/…), sitemap.xml
+     (core+products+news+notes with fa/en/x-default alternates), root
+     locale layout Person/WebSite @graph with sameAs of all 10 social
+     profiles, SoftwareApplication+WebPage+BreadcrumbList on all 15
+     product pages, NewsArticle+BreadcrumbList on news detail,
+     BlogPosting+BreadcrumbList on notes detail, feed.xml, manifest
+     icons (192/512/maskable all exist), geo.region meta.
+   - FIXED — llms.txt (app/llms.txt/route.ts) two new sections:
+     «## Product thesis (نگاه من)» with the core claim, all three
+     principles, AI stance, language stance and portfolio stance as
+     extractable bullets + thesis page URLs (fa/en); «## Daily notes
+     (یادداشت‌ها)» with archive URLs, corpus description and the latest
+     10 notes (date, fa category, fa title + fa URL | en title + en URL).
+     Generative engines now get a citable thesis summary AND the notes
+     corpus in one fetch.
+   - Local build verified: out/llms.txt contains both sections;
+     out/fa/thesis/index.html contains FAQPage + BreadcrumbList +
+     dateModified in the JSON-LD.
+
+5) STATUS & HANDOVER: 23-route live sweep ALL GREEN (site = v23, no
+   downtime risk); status/history.json + apps/web/public/status/history
+   .json refreshed in sync; commit pushed. Pending: one deploy once the
+   owner supplies a fresh Cloudflare API token (Pages: Edit).
+
 ## 2026-12-20 ~11:30 Tehran — V23: five-day note publishing plan + today's IT/AI news, notes counter on home, brand-true footer rebuilt to ~1/3 height, header icons redrawn
 
 Owner request (2026-12-20): (1) publish daily notes for the NEXT FIVE DAYS
