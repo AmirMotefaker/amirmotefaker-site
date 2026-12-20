@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 
 type SearchItem = {
   slug: string;
@@ -104,50 +105,62 @@ export default function NewsSearchTrigger({ locale }: { locale: "fa" | "en" }) {
         <kbd>/</kbd>
       </button>
 
-      {open ? (
-        <div className="news-search-overlay" role="dialog" aria-modal="true" aria-label={l.trigger} onClick={() => setOpen(false)}>
-          <div className="news-search-panel" onClick={(event) => event.stopPropagation()}>
-            <div className="news-search-bar">
-              <input
-                ref={inputRef}
-                type="search"
-                value={query}
-                placeholder={l.placeholder}
-                onChange={(event) => setQuery(event.target.value)}
-              />
-              <button type="button" onClick={() => setOpen(false)} aria-label={l.close}>
-                ✕
-              </button>
-            </div>
-            <div className="news-search-results">
-              {!items ? (
-                <p className="news-search-state">…</p>
-              ) : results.length === 0 ? (
-                <p className="news-search-state">{normalized.length < 2 ? "" : l.empty}</p>
-              ) : (
-                results.map((item) => (
-                  <Link key={item.slug} href={`/${locale}/news/${item.slug}`} className="news-search-item" onClick={() => setOpen(false)}>
-                    <span className="news-search-item-meta">
-                      {new Date(item.date).toLocaleDateString(locale === "fa" ? "fa-IR-u-ca-persian" : "en-US", {
-                        year: "numeric",
-                        month: "long",
-                        day: "numeric",
-                      })}
-                      <i>
-                        {new Intl.NumberFormat(locale === "fa" ? "fa-IR" : "en-US").format(item.minutes)} {l.minutes}
-                      </i>
-                      {item.daily ? <b className="news-search-daily">{l.daily}</b> : null}
-                    </span>
-                    <strong>{locale === "en" && item.titleEn ? item.titleEn : item.title}</strong>
-                    <small>{(locale === "en" && item.excerptEn) || item.excerpt}</small>
-                  </Link>
-                ))
-              )}
-            </div>
-            <p className="news-search-hint">{l.hint}</p>
-          </div>
-        </div>
-      ) : null}
+      {/* v22 (owner 2026-12-20): the dialog is PORTALED to <body>.
+          Root cause of the unreadable, overlapping search results: the
+          overlay (z-index 90) used to live inside the hero section, but
+          globals.css gives every section/.wrap position:relative + z-index:2,
+          so the news-list sections BELOW the hero painted OVER the dialog
+          (same z-index, later DOM order wins) — the dialog text and the
+          article cards collided on screen. A body-level portal puts the
+          overlay in the root stacking context where z-index:90 cleanly
+          covers the whole page. */}
+      {open && typeof document !== "undefined"
+        ? createPortal(
+            <div className="news-search-overlay" role="dialog" aria-modal="true" aria-label={l.trigger} onClick={() => setOpen(false)}>
+              <div className="news-search-panel" onClick={(event) => event.stopPropagation()}>
+                <div className="news-search-bar">
+                  <input
+                    ref={inputRef}
+                    type="search"
+                    value={query}
+                    placeholder={l.placeholder}
+                    onChange={(event) => setQuery(event.target.value)}
+                  />
+                  <button type="button" onClick={() => setOpen(false)} aria-label={l.close}>
+                    ✕
+                  </button>
+                </div>
+                <div className="news-search-results">
+                  {!items ? (
+                    <p className="news-search-state">…</p>
+                  ) : results.length === 0 ? (
+                    <p className="news-search-state">{normalized.length < 2 ? "" : l.empty}</p>
+                  ) : (
+                    results.map((item) => (
+                      <Link key={item.slug} href={`/${locale}/news/${item.slug}`} className="news-search-item" onClick={() => setOpen(false)}>
+                        <span className="news-search-item-meta">
+                          {new Date(item.date).toLocaleDateString(locale === "fa" ? "fa-IR-u-ca-persian" : "en-US", {
+                            year: "numeric",
+                            month: "long",
+                            day: "numeric",
+                          })}
+                          <i>
+                            {new Intl.NumberFormat(locale === "fa" ? "fa-IR" : "en-US").format(item.minutes)} {l.minutes}
+                          </i>
+                          {item.daily ? <b className="news-search-daily">{l.daily}</b> : null}
+                        </span>
+                        <strong>{locale === "en" && item.titleEn ? item.titleEn : item.title}</strong>
+                        <small>{(locale === "en" && item.excerptEn) || item.excerpt}</small>
+                      </Link>
+                    ))
+                  )}
+                </div>
+                <p className="news-search-hint">{l.hint}</p>
+              </div>
+            </div>,
+            document.body,
+          )
+        : null}
     </>
   );
 }

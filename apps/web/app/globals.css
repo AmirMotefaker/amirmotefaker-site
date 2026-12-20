@@ -1305,12 +1305,20 @@ body,button,input,textarea,select{
   opacity:.22;
   filter:grayscale(30%) contrast(96%);
 }
+/* v22 (owner 2026-12-20): in LIGHT mode the photo must recede much further
+   toward white — muted text over a bright photo was unreadable. Fainter
+   opacity + a whiter wash keeps every page's copy legible in light mode. */
+html[data-theme="light"] .page-backdrop{
+  opacity:.12;
+  filter:grayscale(55%) brightness(1.08) contrast(88%);
+}
 html[data-theme="dark"] .page-backdrop{
   opacity:.27;
   filter:grayscale(36%) brightness(.62) contrast(1);
 }
 @media(max-width:640px){
   .page-backdrop{opacity:.19}
+  html[data-theme="light"] .page-backdrop{opacity:.10}
   html[data-theme="dark"] .page-backdrop{opacity:.24}
 }
 @media(prefers-reduced-motion:reduce){

@@ -4,6 +4,81 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2026-12-20 ~14:00 Tehran — V22: light-mode readability, dark-default, news-search overlap fix, footer tidy+justify, two-icon one-line header
+
+Owner request (4 annotated screenshots): (1) text over photo backdrops
+unreadable in light mode — fix on ALL pages; (2) first-time visitors must
+open in DARK mode; (3) news search results render on top of each other,
+unreadable; (4) footer messy/cluttered — must be tidy and justified;
+(5) header language + theme icons must sit on ONE line. All five root
+causes were found, fixed, and verified live (deploy 4ed4f521).
+
+1) LIGHT-MODE READABILITY (all backdrop pages: home, 15 products, news
+   articles, notes):
+   - globals.css .page-backdrop: light theme now opacity .12 (was .22)
+     + grayscale(55%) brightness(1.08) contrast(88%) — the photo recedes
+     toward white so body copy keeps contrast; mobile .10 (was .19).
+   - responsive-v16.css legacy rule `html body
+     [class*="ProductDetailExperience-module"]{--muted:#b6b8c3}` was
+     hijacking --muted on EVERY module-classed element (hero, cards…) in
+     BOTH themes — the true root cause of the unreadable hero copy
+     (light-gray-on-photo ≈ 1.8:1). Scoped it to [data-theme="dark"] only.
+   - ProductDetailExperience.module.css +v22 light pass:
+     --muted #454f66 / --panel white glass / --border dark-alpha; accent
+     text color-mix(accent 50%, #23304d); capOrbit dark glass → white
+     glass; visual/solution/closing/journey/role/capCard/storyCard li/
+     secondary get light surfaces; VLM-verified PASS on fa+en NSR page.
+   - HomeV14 / NewsExperience / NoteArticle modules were already fully
+     theme-token based (verified: no hardcoded dark colors) — they only
+     needed the fainter backdrop.
+
+2) DARK MODE DEFAULT (ThemeBoot.tsx): no stored preference → "dark"
+   unconditionally (OS prefers-color-scheme query removed). Verified
+   live: stored=null → data-theme=dark. The toggle still stores the
+   user's explicit choice as before.
+
+3) NEWS SEARCH OVERLAP (NewsSearchTrigger.tsx) — root cause: the
+   overlay (z-index:90) lived inside the hero section, while
+   globals.css gives EVERY section/.wrap `position:relative;z-index:2`
+   — the news-list sections BELOW the hero (same z:2, later DOM order
+   wins) painted OVER the dialog's lower half, mashing result rows with
+   article cards. Reproduced via elementFromPoint hit-tests before the
+   fix (page .leadLink/.leadMeta returned as topmost INSIDE dialog
+   area). Fix: the dialog is now createPortal'ed to document.body (root
+   stacking context — z:90 covers the whole page; added
+   @types/react-dom@19.3 devDependency). foundation-v14.css: overlay
+   top padding floors at 92px (never slides under the fixed header),
+   light scrim .5 (was .72 black), roomier result line-heights.
+   Verified live: hit-test now returns <strong> inside the dialog, 0
+   bleed-through, VLM PASS.
+
+4) FOOTER TIDY + JUSTIFY (FounderShell.module.css):
+   - .footerSocials flex-wrap (orphan 8+2 icon rows — the "به هم
+     ریخته" look) → grid repeat(10,34px) single tidy row; ≤1180px →
+     repeat(5,34px) two balanced rows; mobile (≤640 v17) keeps its
+     5×44px grid. VLM-verified: one row of 10 on desktop, 2×5 on
+     mobile, PASS.
+   - Bio paragraph: text-align:justify + inter-word (owner's جاستیفای),
+     max-width widened to 440px.
+   - Column balance: 1.35/.75/1 → 1.15/.8/.95 fr, gap 44.
+   - .footerBottom flex-wrap:nowrap, legal links white-space:nowrap
+     (clean single bottom bar desktop; v17 column layout intact mobile).
+   - .actions (header) flex-wrap:nowrap + row-direction locked.
+
+5) HEADER — EXACTLY TWO ICONS ON ONE LINE: AuthAction (login
+   placeholder, rendered null) removed from the desktop header actions
+   per the v21 owner rule "فقط دارک مود و تغییر زبان"; themeAction +
+   iconAction both locked at 38×38, display:grid, nowrap, gap 6.
+   Verified live at 800/900/1000/1100/1400px + mobile 390px: sameLine
+   = true everywhere, 2 children, no stray icons, VLM PASS.
+
+Verification matrix (local build + live, agent-browser + VLM): light
+fa NSR / home / news article / note = PASS; dark NSR regression =
+PASS (muted exactly #b6b8c3 as before); search dialog = PASS; footer
+desktop+mobile = PASS; header fa+en = PASS; fresh visitor = dark.
+Deployed as 4ed4f521.amirmotefaker.pages.dev → aliased to
+amirmotefaker.ir + www.
+
 ## 2026-12-20 ~08:00 Tehran — OPS: owner reported site unreachable (ERR_CONNECTION_RESET) — full diagnosis: NO outage, live = v21 (bb47594f)
 
 Owner message: «سایت بالا نمیاد چک ببین مشکل کجاست حلش کن» with a Chrome

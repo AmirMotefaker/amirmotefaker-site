@@ -233,10 +233,18 @@ html[data-theme="light"] {
   display: flex;
   align-items: flex-start;
   justify-content: center;
-  padding: min(12vh, 110px) 18px 18px;
+  /* v22: never slide under the fixed site header (top padding floors at
+     the 76px header height + breathing room) */
+  padding: max(min(12vh, 110px), 92px) 18px 18px;
   background: rgba(3, 5, 10, 0.72);
   backdrop-filter: blur(10px);
   animation: v14-fade 0.25s var(--v14-ease);
+}
+
+/* v22: lighter scrim in light mode (a .72 black scrim over a white page
+   read as a hard flash; .5 keeps the page readable behind the dialog) */
+html[data-theme="light"] .news-search-overlay {
+  background: rgba(24, 29, 44, 0.5);
 }
 
 .news-search-panel {
@@ -319,15 +327,15 @@ html[data-theme="light"] {
   display: block;
   margin-top: 4px;
   font-size: 15.5px;
-  line-height: 1.5;
+  line-height: 1.55;
 }
 
 .news-search-item small {
   display: block;
-  margin-top: 3px;
+  margin-top: 5px;
   color: var(--v14-dim);
   font-size: 13px;
-  line-height: 1.6;
+  line-height: 1.75;
 }
 
 .news-search-hint {

@@ -3,7 +3,6 @@ import Link from "next/link";
 import { founder, type Locale } from "@/content/founder-site";
 import { brandRegistry } from "@/content/brand-registry";
 import ThemeToggle from "@/components/founder/ThemeToggle";
-import AuthAction from "@/components/founder/AuthAction";
 import LocaleSwitch from "@/components/founder/LocaleSwitch";
 import { SocialGlyph, getSocialBrands } from "@/components/founder/SocialIcons";
 import MobileMenuCloser from "@/components/founder/MobileMenuCloser";
@@ -106,10 +105,12 @@ export default function FounderShell({ locale, children }: { locale: Locale; chi
 
           <div className={styles.actions}>
             {/* v21: header actions kept to dark-mode toggle + language switch
-                only (email icon removed per owner request). */}
+                only (email icon removed per owner request).
+                v22 (owner 2026-12-20): AuthAction also dropped from the
+                desktop header (it rendered null) so the left side holds
+                EXACTLY two icons, strictly on one line, same size. */}
             <span className={styles.themeAction}><ThemeToggle locale={locale}/></span>
             <LocaleSwitch locale={locale} className={styles.iconAction} ariaLabel={l.languageSwitch}><GlobeIcon/></LocaleSwitch>
-            <AuthAction locale={locale} className={styles.iconAction} />
           </div>
 
           <details className={`${styles.mobile} mobile-menu-details`}>

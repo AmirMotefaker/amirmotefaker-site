@@ -44,8 +44,13 @@ html[data-theme="light"] {
   --text-dim: #3f4a63;
 }
 
-/* Product detail pages define their own muted tone on a dark canvas */
-html body [class*="ProductDetailExperience-module"] {
+/* Product detail pages define their own muted tone on a dark canvas.
+   v22 (owner 2026-12-20): scoped to DARK ONLY — this attribute-substring
+   rule matched every module-classed element (hero, cards, …) and hijacked
+   --muted to a light gray even in light mode, which made the hero copy
+   unreadable over the photo. In light mode the module's own light-pass
+   (ProductDetailExperience.module.css v22 block) now supplies --muted. */
+html[data-theme="dark"] body [class*="ProductDetailExperience-module"] {
   --muted: #b6b8c3;
 }
 
