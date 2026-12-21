@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T16:00:00Z",
+ "source": "automation/tech-news/Update-TopTechNews.ps1",
+ "items": [
+  {
+   "id": "daily-20261225-01",
+   "slug": "daily-2026-12-25-huawei-expands-ai-chip-role",
+   "title": "هوآوی در محاصره تحریم‌ها نقش تراشه‌ای خود را گسترش می‌دهد",
+   "titleEn": "Huawei expands its AI chip role amid US export controls",
+   "excerpt": "گزارش دسامبر می‌گوید هوآوی جایگاه خود در صنعت تراشه هوش مصنوعی چین را گسترش داده است؛ با محدودشدن دسترسی به نیمه‌هادی‌های پیشرفته آمریکایی، بازار داخلی چین به سمت جایگزین‌های داخلی چرخیده است. رقابت تراشه دیگر فقط دو شرکت نیست؛ دو زیرساخت فناوری موازی در حال ساخته‌شدن است و هر تصمیم صادراتی، ریسک دوقطبی‌شدن کامل را بیشتر می‌کند.",
+   "excerptEn": "Reports say Huawei is expanding its role in China's AI chip industry as US export controls bite — two parallel technology stacks are forming, and each export decision raises the bifurcation risk.",
+   "bodyHtml": "<p>گزارش‌های دسامبر نشان می‌دهد هوآوی در حال گسترش نقش خود در صنعت تراشه هوش مصنوعی چین است؛ درست در دوره‌ای که کنترل‌های صادراتی آمریکا دسترسی چین به نیمه‌هادی‌های پیشرفته را تنگ‌تر کرده است.</p><h2>منطق بازار داخلی</h2><p>با سخت‌شدن خرید تراشه آمریکایی، شرکت‌های چینی به سمت گزینه‌های داخلی چرخیده‌اند و هوآوی با سابقه طراحی تراشه و زیرساخت شبکه، جای خالی را پر می‌کند. این چرخش در کوتاه‌مدت یعنی کیفیت و ظرفیت محدودتر، ولی در بلندمدت یعنی ساخت زنجیره تأمین مستقل از طراحی تا ساخت و ابزار؛ دقیقاً همان چیزی که سیاست کنترل صادرات در نظر نداشت.</p><h2>پیامد برای بازار جهانی</h2><p>دوقطبی‌شدن زنجیره تراشه پیامدهای عملی برای همه دارد: قیمت‌گذاری دوگانه، دو استاندارد رابط و ناسازگاری اکوسیستم‌ها. برای شرکت‌های نرم‌افزاری که در هر دو بازار فعال‌اند، هزینه انطباق بالا می‌رود و برای بازارهای میانی، انتخاب بین دو زیرساخت به تصمیم راهبردی دهه تبدیل می‌شود. پایش توان واقعی تولید تراشه داخلی چین در ۲۰۲۷، یکی از شاخص‌های کلیدی سال خواهد بود.</p>",
+   "bodyHtmlEn": "<p>December reports show Huawei is expanding its role in China's AI chip industry, exactly as US export controls tighten China's access to advanced semiconductors.</p><h2>The domestic-market logic</h2><p>As American chips got harder to buy, Chinese companies turned to domestic options, and Huawei — with its chip design and network infrastructure track record — is filling the gap. Short term this means limited capacity and quality; long term it means building a supply chain independent from design to fabrication and tooling — precisely what export-control policy did not intend.</p><h2>Consequences for the global market</h2><p>A bifurcating chip supply chain affects everyone: dual pricing, two interface standards, ecosystem incompatibility. Software companies active in both markets face rising compliance costs, and intermediate markets must now treat stack choice as a decade-defining decision. Tracking China's real domestic chip output in 2027 will be one of the year's key indicators.</p>",
+   "rating": 4,
+   "ratingNote": "روند راهبردی مهم برای تراشه و هوش مصنوعی؛ ارقام دقیق ظرفیت هنوز غیررسمی است.",
+   "publishedAt": "2026-12-25T07:20:00Z",
+   "sourceName": "Emergent",
+   "sourceUrl": "https://emergent.sh/news/huawei-expands-ai-chip-role-amid-us",
+   "categories": [
+    {
+     "name": "تراشه",
+     "slug": "chips"
+    },
+    {
+     "name": "ژئوپلیتیک",
+     "slug": "geopolitics"
+    }
+   ],
+   "tags": [
+    "Huawei",
+    "China",
+    "AI chips",
+    "Export controls"
+   ]
+  },
+  {
+   "id": "daily-20261225-02",
+   "slug": "daily-2026-12-25-nemesiis-mass-exploitation-ai-aided",
+   "title": "بهره‌برداری انبوه آسیب‌پذیری NemesIIS در مایکروسافت با ابزارهای هوش مصنوعی شتاب گرفت",
+   "titleEn": "Mass exploitation of the NemesIIS Microsoft flaw was AI-aided",
+   "excerpt": "پژوهشگران امنیتی می‌گویند بهره‌برداری انبوه از آسیب‌پذیری NemesIIS در دسامبر دست‌کم در برخی موارد با ابزارهای عامل‌محور مثل ARTEX انجام شده و حتی حمله گزارش‌شده‌ای به وزارت دادگستری آمریکا را در بر می‌گیرد. این دومین داده‌خرد در دسامبر است که نشان می‌دهد ابزارهای تست نفوذ خودمختار هم‌زمان در دست مدافعان و مهاجمان سلاح شده‌اند.",
+   "excerptEn": "Security researchers say December's mass exploitation of the NemesIIS Microsoft vulnerability was aided in some cases by agentic tools such as ARTEX — including a reported attack on the US DOJ.",
+   "bodyHtml": "<p>پژوهشگران امنیتی گزارش داده‌اند بهره‌برداری انبوه از آسیب‌پذیری NemesIIS در محصولات مایکروسافت در دسامبر، دست‌کم در برخی موارد با ابزارهای عامل‌محور مثل ARTEX شتاب گرفته است؛ از جمله حمله گزارش‌شده‌ای که وزارت دادگستری آمریکا را هدف قرار داده بود.</p><h2>چرا این داده مهم است</h2><p>تا امروز پیوند بین ابزارهای هوش مصنوعی و حمله واقعی بیشتر شهادی بود تا سند؛ این پرونده دومین داده‌خرد در یک ماه است که ابزار عامل‌محور را مستقیماً در زنجیره حمله نشان می‌دهد. مهاجم با چنین ابزاری، چرخه کشف، تست و اجرای حمله را از ساعت‌ها به دقیقه‌ها می‌رساند و پنجره دفاع را تنگ‌تر می‌کند.</p><h2>اولویت‌های دفاعی</h2><p>برای تیم‌های امنیت سه اولویت مشخص از این گزارش در می‌آید: پایش آسیب‌پذیری را به چرخه ساعتی نزدیک کنید نه هفتگی؛ قواعد تشخیص را برای الگوهای رفتاری غیرانسانی به‌روزرسانی کنید؛ و برای سامانه‌های حیاتی، فرض را بر «در معرض اسکن مداوم بودن» بگذارید. مدافعانی که همان ابزارها را در سمت خود به کار بگیرند، این تنگی پنجره را جبران می‌کنند.</p>",
+   "bodyHtmlEn": "<p>Security researchers report that December's mass exploitation of the NemesIIS vulnerability in Microsoft products was accelerated in some cases by agentic tools such as ARTEX — including a reported attack on the US Department of Justice.</p><h2>Why this data point matters</h2><p>Until now, the link between AI tools and real attacks was more testimony than evidence; this is the second hard data point in a month placing an agentic tool directly inside the attack chain. With such tooling, an attacker compresses discovery, testing and execution from hours to minutes — and the defender's window shrinks accordingly.</p><h2>Defense priorities</h2><p>Three priorities follow: move vulnerability management toward hourly cycles rather than weekly; update detection rules for inhuman behavioral patterns; and assume internet-facing critical systems are under continuous scan. Defenders who deploy the same tools on their side can claw that window back.</p>",
+   "rating": 4.5,
+   "ratingNote": "پیوند مستند بین ابزار عامل‌محور و حمله واقعی؛ هشدار مشخص برای تیم‌های پایش آسیب‌پذیری.",
+   "publishedAt": "2026-12-25T08:40:00Z",
+   "sourceName": "CRN",
+   "sourceUrl": "https://www.crn.com/news/security/2026/10-biggest-ai-powered-cyberattacks-and-breaches-in-2026",
+   "categories": [
+    {
+     "name": "امنیت",
+     "slug": "security"
+    },
+    {
+     "name": "هوش مصنوعی",
+     "slug": "ai"
+    }
+   ],
+   "tags": [
+    "NemesIIS",
+    "Microsoft",
+    "ARTEX",
+    "Cyberattacks"
+   ]
+  },
+  {
+   "id": "daily-20261225-03",
+   "slug": "daily-2026-12-25-semiconductor-ma-snapshot-december",
+   "title": "اسنپ‌شات دسامبر نیمه‌هادی: ادغام‌ها در کانون ارزش ۳۰ تا ۵۰۰ میلیون دلاری",
+   "titleEn": "December semiconductor snapshot: M&A concentrates in the $30M–$500M band",
+   "excerpt": "اسنپ‌شات دسامبر وودساید کپیتال نشان می‌دهد بازار ادغام‌وتملیک نیمه‌هادی در بخش شرکت‌های با ارزش ۳۰ تا ۵۰۰ میلیون دلار فعال‌ترین است؛ همان لایه‌ای که ابزار، تست و زیرسیستم‌های تخصصی زنجیره تراشه را می‌سازند. برای سرمایه‌گذاران، پیام روشن است: ارزش امروز در لایه‌های تخصصی‌تر و پیوسته‌تر به هوش مصنوعی نهفته است.",
+   "excerptEn": "Woodside Capital's December snapshot: semiconductor M&A is most active in the $30M–$500M enterprise-value band — the tooling, test and subsystems layer closest to AI's supply chain.",
+   "bodyHtml": "<p>اسنپ‌شات دسامبر وودساید کپیتال پارتنرز، تصویری از بازار ادغام‌وتملیک و سرمایه‌گذاری نیمه‌هادی می‌دهد که در آن بخش میانی بازار — شرکت‌های با ارزش ۳۰ تا ۵۰۰ میلیون دلار — فعال‌ترین محدوده معاملات است.</p><h2>کجا پول می‌رود</h2><p>این لایه از بازار، دقیقاً جایی است که ابزار ساخت، تست و زیرسیستم‌های تخصصی زنجیره تراشه تولید می‌شوند؛ بخش‌هایی که شاید در تیترها نیستند ولی بدون آن‌ها گره‌های پیشرفته تولید نمی‌شوند. سرمایه‌گذاران در حال جابه‌جایی از داستان‌های عمومی «تراشه برای همه» به دارایی‌های تخصصی با قرارداد واقعی در زنجیره تأمین هوش مصنوعی هستند.</p><h2>پیام برای بنیان‌گذاران و سرمایه‌گذاران</h2><p>برای بنیان‌گذاران در این لایه، تمرکز بر یک گلوگاه مشخص زنجیره تأمین، ارزش خروج را بیشتر از رشد پراکنده می‌کند. برای سرمایه‌گذاران، سنجه‌های کلیدی از «رشد کاربر» به «قرارداد با تولیدکنندگان گره» تغییر کرده است؛ گزارش‌های ماهانه این نوع را می‌توان به‌عنوان پایش نرخ واقعی صنعت خواند، نه هیجان تیترها.</p>",
+   "bodyHtmlEn": "<p>Woodside Capital Partners' December snapshot maps the semiconductor M&A and investment landscape, with the mid-market — companies at $30M–$500M enterprise value — as the most active deal band.</p><h2>Where the money goes</h2><p>That band is precisely where fabrication tooling, test equipment and specialized supply-chain subsystems live; unglamorous segments without which advanced nodes cannot ship. Investors are moving from general 'chips for everything' narratives to specialized assets with real contracts inside the AI supply chain.</p><h2>What founders and investors should take away</h2><p>For founders in this layer, focusing on one concrete supply-chain bottleneck builds more exit value than scattered growth. For investors, key metrics have shifted from 'user growth' to 'contracts with node manufacturers'. Monthly snapshots like this one read better as the industry's real pulse than headline hype.</p>",
+   "rating": 3.5,
+   "ratingNote": "داده بازار از بانک سرمایه‌گذاری معتبر؛ محدود به آمریکا و نیمه دوم ۲۰۲۶.",
+   "publishedAt": "2026-12-25T10:20:00Z",
+   "sourceName": "Woodside Capital",
+   "sourceUrl": "https://woodsidecap.com/wcps-semiconductor-snapshot-for-december-2026",
+   "categories": [
+    {
+     "name": "تراشه",
+     "slug": "chips"
+    },
+    {
+     "name": "اقتصاد",
+     "slug": "economy"
+    }
+   ],
+   "tags": [
+    "Semiconductors",
+    "M&A",
+    "Venture",
+    "Valuation"
+   ]
+  },
+  {
+   "id": "daily-20261225-04",
+   "slug": "daily-2026-12-25-ai-hidden-workforce-warning",
+   "title": "نیروی کار پنهان هوش مصنوعی هشدار می‌دهد: ابزارهای ناقص روی همه تحمیل نشوند",
+   "titleEn": "AI's hidden workforce warns against over-relying on flawed tools",
+   "excerpt": "آی‌نیوز ۲۱ دسامبر در گزارشی از کارکنان «نامرئی» صنعت هوش مصنوعی می‌گوید جامعه در حال وابسته‌شدن سریع به ابزارهایی است که هنوز ایرادهای عمیق دارند؛ همان کارگرانی که داده آموزشی تولید و برچسب می‌زنند، از نزدیک می‌دانند خطاها کجا متمرکز شده است. پیام گزارش برای تیم‌های محصول: کیفیت داده و مسیر شکایت انسانی، بخشی از معماری محصول است، نه پیوست.",
+   "excerptEn": "The i, Dec 21: AI data workers warn society is becoming over-reliant on deeply flawed tools; for product teams, data quality and a human complaint path are architecture, not an appendix.",
+   "bodyHtml": "<p>آی‌نیوز ۲۱ دسامبر گزارشی از «نیروی کار پنهان» هوش مصنوعی منتشر کرد؛ کارگرانی که داده آموزشی تولید، تمیز و برچسب‌گذاری می‌کنند و معمولاً هرگز دیده نمی‌شوند. هشدارشان روشن است: جامعه با سرعتی وابسته می‌شود به ابزارهایی که از نگاه داخل، ایرادهای عمیق و الگوهای خطای تکرارشونده دارند.</p><h2>چرا صدای این گروه مهم است</h2><p>این گروه تنها بازیگری است که خطاها را در سطح داده دیده، نه در سطح خروجی؛ می‌داند کدام دسته از محتوا به‌طور سیستماتیک بد برچسب خورده و کدام زمینه‌ها در آموزش نادیده مانده‌اند. وقتی کاربر نهایی خروجی اشتباه می‌بیند، آن را «هوش مصنوعی دیوانه‌کننده» می‌نامد؛ این کارگران می‌دانند آن خطا الگوی داده‌ای مشخصی داشته است.</p><h2>پیام برای تیم‌های محصول</h2><p>سه توصیه عملی از این گزارش در می‌ماند: کیفیت داده را در معماری محصول اولویت‌بندی کنید، نه در پیوست تضمین کیفیت؛ مسیر شکایت انسانی برای خروجی‌های اشتباه بسازید و داده‌اش را به آموزش برگردانید؛ و وابستگی به مدل را در نقاط حساس با مسیر جایگزین انسانی محدود کنید. محصولی که مسیر تصحیح انسانی ندارد، عملاً خطاهای خود را در مقیاس تثبیت می‌کند.</p>",
+   "bodyHtmlEn": "<p>The i's Dec 21 report profiles AI's 'hidden workforce' — the workers who produce, clean and label training data and are rarely seen. Their warning is blunt: society is becoming dependent, fast, on tools whose deep flaws and repeating error patterns they see from the inside.</p><h2>Why this group's voice matters</h2><p>They are the only players who see errors at the data level, not the output level: they know which content categories get systematically mislabeled and which contexts were left out of training. When an end user sees a wrong output, they call it 'AI being dumb'; these workers know it had a specific data pattern.</p><h2>What product teams should do</h2><p>Three practical takeaways: prioritize data quality inside the product architecture, not in a QA appendix; build a human complaint path for wrong outputs and loop it back into training; and limit model dependence at sensitive points with a human fallback. A product without a human-correction path effectively cements its own errors at scale.</p>",
+   "rating": 4,
+   "ratingNote": "گزارش میدانی با صدای گروهی که معمولاً شنیده نمی‌شود؛ زاویه دید نادری برای بحث کیفیت مدل.",
+   "publishedAt": "2026-12-25T12:00:00Z",
+   "sourceName": "The i",
+   "sourceUrl": "https://inews.co.uk/news/ai-workforce-hidden-dangers-told-about-4962278",
+   "categories": [
+    {
+     "name": "هوش مصنوعی",
+     "slug": "ai"
+    },
+    {
+     "name": "اجتماعی",
+     "slug": "society"
+    }
+   ],
+   "tags": [
+    "Data workers",
+    "AI quality",
+    "Ethics",
+    "Labeling"
+   ]
+  },
+  {
+   "id": "daily-20261225-05",
+   "slug": "daily-2026-12-25-eu-ai-act-marking-obligations",
+   "title": "الزامات جدید قانون هوش مصنوعی اروپا از ۲ دسامبر فعال شد",
+   "titleEn": "EU AI Act's new marking obligations took effect on Dec 2",
+   "excerpt": "برایت‌دفنس در تحلیل دسامبر می‌گوید دو تغییر قانون هوش مصنوعی اروپا از ۲ دسامبر ۲۰۲۶ لازم‌الاجرا شده است: ارائه‌دهندگان سیستم‌های مولد قدیمی‌تر باید خروجی‌های تحت پوشش را به شکل ماشین‌خوان نشانه‌گذاری کنند و دوره گذار سامانه‌های بازارشده قبل از اوت ۲۰۲۶ تمام شده است. برای هر محصولی با کاربر اروپایی، نشانه‌گذاری خروجی دیگر پیشنهاد نیست؛ الزام قانونی است.",
+   "excerptEn": "Two EU AI Act changes took effect Dec 2, 2026: providers of older generative AI systems must mark covered outputs in machine-readable format, and the pre-Aug-2026 grace period has ended.",
+   "bodyHtml": "<p>برایت‌دفنس در تحلیل دسامبر خود یادآوری می‌کند دو تغییر در قانون هوش مصنوعی اروپا از ۲ دسامبر ۲۰۲۶ لازم‌الاجرا شده است؛ ضرب‌الاجلی که خیلی از تیم‌های محصول آن را در هیاهوی پایان سال از دست داده‌اند.</p><h2>دو الزام مشخص</h2><p>الزام اول، نشانه‌گذاری ماشین‌خوان است: ارائه‌دهندگان سیستم‌های مولد — حتی نسخه‌های قدیمی‌تر که قبل از چرخه تنظیم‌گری راه‌اندازی شده بودند — باید خروجی‌های تولیدی را به شکلی که ماشین بتواند تشخیص دهد نشانه‌گذاری کنند. الزام دوم، پایان دوره گذار برای سامانه‌های بازارشده قبل از ۲ اوت ۲۰۲۶ است؛ یعنی دیگر هیچ آرگومان «ما قدیمی هستیم» پذیرفته نیست.</p><h2>چه باید کرد</h2><p>برای هر محصولی با کاربر اروپایی سه گام فوری معنی دارد: ممیزی خروجی‌ها برای تعیین اینکه چه چیزهایی «تحت پوشش» است؛ پیاده‌سازی نشانه‌گذاری ماشین‌خوان در سطح تولید محتوا نه فقط در رابط کاربری؛ و مستندسازی انطباق برای روز بازرسی. جالب است بدانید فلسفه این الزام دقیقاً همان چیزی است که در بحث GEO هم مطرح است: خروجی ماشین باید برای ماشین قابل راستی‌آزمایی باشد.</p>",
+   "bodyHtmlEn": "<p>Bright Defense's December analysis reminds teams that two EU AI Act changes took effect on Dec 2, 2026 — a deadline many product teams lost in the end-of-year noise.</p><h2>Two concrete obligations</h2><p>First, machine-readable marking: providers of generative systems — including older versions launched before the regulatory cycle — must mark generated outputs so machines can detect them. Second, the grace period for systems placed on the market before Aug 2, 2026 has ended; the 'we are legacy' argument no longer works.</p><h2>What to do</h2><p>For any product with EU users, three immediate steps make sense: audit outputs to determine what falls 'in scope'; implement machine-readable marking at the content-generation layer, not just the UI; and document compliance for inspection day. Notably, the obligation's philosophy matches the GEO debate: machine output must be verifiable by machines.</p>",
+   "rating": 4,
+   "ratingNote": "الزام قانونی با تاریخ قطعی؛ پیاده‌سازی فنی نشانه‌گذاری ماشین‌خوان هنوز نیازمند راهنمای عملی است.",
+   "publishedAt": "2026-12-25T13:10:00Z",
+   "sourceName": "Bright Defense",
+   "sourceUrl": "https://www.brightdefense.com/news/eu-ai-act-delay-keeps-2026-compliance-pressure",
+   "categories": [
+    {
+     "name": "قانونگذاری",
+     "slug": "regulation"
+    },
+    {
+     "name": "هوش مصنوعی",
+     "slug": "ai"
+    }
+   ],
+   "tags": [
+    "EU AI Act",
+    "Compliance",
+    "Generative AI",
+    "Watermarking"
+   ]
+  }
+ ]
+}

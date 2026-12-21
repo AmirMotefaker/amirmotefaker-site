@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22T16:00:00Z",
+ "source": "automation/tech-news/Update-TopTechNews.ps1",
+ "items": [
+  {
+   "id": "daily-20261222-01",
+   "slug": "daily-2026-12-22-lutnick-chip-kill-switch-rule",
+   "title": "قانون «کلید قطع» تراشه‌های هوش مصنوعی در راه است",
+   "titleEn": "A 'kill-switch' rule for AI chips sold abroad is coming",
+   "excerpt": "وزیر تجارت آمریکا هاوارد لوتنیک گفته یک مقرره جدید تصویب می‌شود که تولیدکنندگان را موظف می‌کند روی تراشه‌های صادراتی، نرم‌افزار غیرفعال‌سازی یا مکانیزم راستی‌آزمایی موقعیت مکانی بگذارند تا تراشه‌هایی که به چین می‌رسند قابل ردیابی و قطع باشند. این گام عملی، پیام سنای آمریکا در ۲۰ دسامبر را به زیرساخت فنی تبدیل می‌کند.",
+   "excerptEn": "Commerce Secretary Lutnick says a new rule will require chipmakers to add shutdown/location-verification software to exported AI chips, making the Senate's Dec 20 message enforceable at the hardware level.",
+   "bodyHtml": "<p>وزیر تجارت آمریکا در شهادت خود در کمیسیون بانک سنا گفت وزارتخانه در حال نهایی‌کردن مقرره‌ای است که تولیدکنندگان تراشه را به افزودن قابلیت غیرفعال‌سازی نرم‌افزاری یا ردیابی موقعیت مکانی روی محصولات صادراتی ملزم می‌کند؛ گزارش‌های ۲۰ دسامبر جزئیات آن را منتشر کردند.</p><h2>چه چیزی تغییر می‌کند</h2><p>تا امروز کنترل صادرات عمدتاً در سطح «فروش» بود: مجوز، لیست سیاه و بازرسی. مقرره جدید کنترل را به سطح «محصول» منتقل می‌کند؛ تراشه‌ای که از مرز رد شود، همچنان قابل پایش خواهد بود. این یعنی هزینه انطباق برای هر GPU صادراتی بالا می‌رود و بازار تراشه‌های دست‌دوم و واسطه‌های توزیع هم وارد محدوده نظارت می‌شوند.</p><h2>ریسک‌ها و پیامد‌ها</h2><p>دو ریسک فنی قابل پیش‌بینی است: امکان سوءاستفاده از مکانیزم قطع از راه دور و نگرانی مشتریان قانونی از خرید سخت‌افزار «قابل خاموش‌شدن توسط سازنده». شرکت‌های خریدار احتمالاً تضمین‌های حقوقی تازه خواهند خواست و بازار موازی‌های بدون قابلیت ردیابی، جذاب‌تر ولی پرریسک‌تر می‌شود. برای تیم‌های زیرساخت، متن مقرره نهایی را از متن خبر جدا کنید؛ جزئیات پیاده‌سازی همان‌جا مشخص می‌شود.</p>",
+   "bodyHtmlEn": "<p>In testimony before the Senate Banking Committee, the US Commerce Secretary said the department is finalizing a rule that would require chipmakers to add software shutdown or location-verification capabilities to exported products; Dec 20 reports filled in the details.</p><h2>What changes</h2><p>Until now export control mostly lived at the 'sale' level: licenses, blacklists, inspections. The new rule moves control to the 'product' level — a chip that crosses the border remains monitorable. That raises compliance cost for every exported GPU and pulls the second-hand market and distribution intermediaries inside the oversight perimeter.</p><h2>Risks and consequences</h2><p>Two technical risks are predictable: abuse of the remote kill mechanism, and legitimate buyers worrying about hardware that can be switched off by its maker. Buyers will likely demand new legal guarantees, and an unmonitored parallel market will become more attractive and more risky. For infrastructure teams, read the final rule text separately from the headlines; the implementation details live there.</p>",
+   "rating": 4,
+   "ratingNote": "اظهار رسمی مقام اجرایی با جزئیات فنی کافی؛ اجرای واقعی هنوز به مقرره نهایی و اعتراض‌های صنعت وابسته است.",
+   "publishedAt": "2026-12-22T07:20:00Z",
+   "sourceName": "ای‌آی کانکت",
+   "sourceUrl": "https://aiconnect.enterprises/magazine/lutnick-chip-kill-switch-rule-china-location-verification-gpu-buyers",
+   "categories": [
+    {
+     "name": "سخت‌افزار",
+     "slug": "hardware"
+    },
+    {
+     "name": "قانونگذاری",
+     "slug": "regulation"
+    }
+   ],
+   "tags": [
+    "Nvidia",
+    "Export controls",
+    "Chip security",
+    "Geolocation"
+   ]
+  },
+  {
+   "id": "daily-20261222-02",
+   "slug": "daily-2026-12-22-tsmc-22b-texas-2nm-factory",
+   "title": "TSMC کارخانه ۲۲.۶ میلیارد دلاری تراشه ۲ نانومتری در تگزاس را قطعی کرد",
+   "titleEn": "TSMC confirms its $22.6B Texas factory for 2nm chips",
+   "excerpt": "آی‌تای‌پرایم‌نیوز ۱۹ دسامبر گزارش داد TSMC ساخت کارخانه‌ای با سرمایه‌گذاری ۲۲.۶ میلیارد دلاری در شهرستان برازوس تگزاس را نهایی کرده که در آن فناوری ۲ نانومتری به کار می‌رود. بزرگ‌ترین تولیدکننده تراشه قراردادی جهان، پرچم پیشرفته‌ترین گره تولیدش را در خاک آمریکا می‌کارد؛ تغییری که نقشه زنجیره تأمین نیمه‌هادی دهه پیش رو را بازمی‌کشد.",
+   "excerptEn": "IT Prime News, Dec 19: TSMC has confirmed a $22.6 billion fab in Brazos County, Texas running 2nm technology — a major redraw of the global semiconductor supply map.",
+   "bodyHtml": "<p>آی‌تای‌پرایم‌نیوز ۱۹ دسامبر گزارش داد TSMC برنامه ساخت کارخانه‌ای با سرمایه‌گذاری ۲۲.۶ میلیارد دلاری در شهرستان برازوس تگزاس را نهایی کرده است؛ کارخانه‌ای که پیشرفته‌ترین گره تولید این شرکت یعنی ۲ نانومتری را در آمریکای شمالی اجرا می‌کند.</p><h2>چرا گره ۲ نانومتری مهم است</h2><p>مسیر رشد تراشه‌های هوش مصنوعی به چگالی ترانزیستور و انرژی هر عملیات گره خورده است؛ گره ۲ نانومتری جایی است که هم انویدیا و هم رقبای طراحی تراشه سفارشی، نقشه راه نسل بعدی‌شان را بسته‌اند. تولید این گره خارج از تایوان، تمرکز جغرافیایی که سال‌ها ریسک اصلی زنجیره تأمین بود را کم می‌کند ولی معادله هزینه را پیچیده‌تر می‌کند.</p><h2>پیام برای صنعت</h2><p>سه پیامد روشن در راه است: اول، ظرفیت پیشرفته آمریکا در نیمه دوم دهه به عامل تعیین‌کننده قیمت‌گذاری تبدیل می‌شود؛ دوم، رقابت استعدادهای مهندسی فرایند بین تایوان، آریزونا و تگزاس تندتر می‌شود؛ سوم، شرکت‌های طراحی، برنامه تخصیص ظرفیت ۲۰۲۸ به بعدشان را باید از امروز ببندند. برای بازار ایران و منطقه، این خبر یادآور است که دسترسی به گره‌های پیشرفته هر سال سخت‌تر و سیاسی‌تر می‌شود.</p>",
+   "bodyHtmlEn": "<p>IT Prime News reported on Dec 19 that TSMC has finalized plans for a $22.6 billion fab in Brazos County, Texas — bringing its most advanced node, 2nm, to North America.</p><h2>Why the 2nm node matters</h2><p>The growth path for AI chips is tied to transistor density and energy per operation; the 2nm node is where both Nvidia and custom-silicon rivals have pinned their next-generation roadmaps. Manufacturing this node outside Taiwan reduces the geographic concentration that has been the supply chain's main risk for years — while complicating the cost equation.</p><h2>What it means for the industry</h2><p>Three clear consequences follow: advanced US capacity becomes a pricing factor in the second half of the decade; the talent race for process engineers between Taiwan, Arizona and Texas intensifies; and design companies need to lock in their post-2028 capacity allocation plans today. For the Iranian and regional market, the news is a reminder that access to advanced nodes gets harder and more political every year.</p>",
+   "rating": 4.5,
+   "ratingNote": "پروژه سرمایه‌گذاری بزرگ با عدد و زمان مشخص؛ اثر مستقیم روی تأمین تراشه‌های پیشرفته AI در نیمه دوم دهه.",
+   "publishedAt": "2026-12-22T08:40:00Z",
+   "sourceName": "آی‌تای‌پرایم‌نیوز",
+   "sourceUrl": "https://itprimenews.com/tsmc-confirms-22-6-billion-texas-factory-for-2nm-chips",
+   "categories": [
+    {
+     "name": "تراشه",
+     "slug": "chips"
+    },
+    {
+     "name": "صنعت",
+     "slug": "industry"
+    }
+   ],
+   "tags": [
+    "TSMC",
+    "2nm",
+    "Texas",
+    "Semiconductors"
+   ]
+  },
+  {
+   "id": "daily-20261222-03",
+   "slug": "daily-2026-12-22-crowdstrike-91x-ai-assisted-intrusions",
+   "title": "کراوداسترایک: جهش ۹۱ برابری نفوذهای کمک‌گرفته از هوش مصنوعی",
+   "titleEn": "CrowdStrike reports a 91x spike in AI-assisted intrusions",
+   "excerpt": "گزارش سالانه کراوداسترایک بین ژوئیه و نوامبر جهش ۹۱ برابری نفوذهایی را نشان می‌دهد که با ابزارهای هوش مصنوعی شتاب گرفته‌اند؛ هم مجرمان مالی و هم گروه‌های وابسته به دولت از ابزارهای عامل‌محور مثل ابزار تست نفوذ ARTEX استفاده می‌کنند. CRN در گزارش دسامبر خود می‌گوید «فعالیت تهدید خودمختار دیگر تئوری نیست» و سرعت حمله به سطحی رسیده که حاشیه خطای تیم‌های امنیت را حذف کرده است.",
+   "excerptEn": "CrowdStrike recorded a 91x spike in AI-assisted intrusions between July and November; criminal and state actors alike use agentic tools such as ARTEX — autonomous threat activity is now real.",
+   "bodyHtml": "<p>کراوداسترایک بین ژوئیه و نوامبر جهش ۹۱ برابری در نفوذهایی که با ابزارهای هوش مصنوعی کمک گرفته‌اند را ثبت کرده است؛ CRN در گزارش دسامبر خود این عدد را کنار پرونده‌های سال گذاشت و نتیجه گرفت «تهدید خودمختار واقعی شده است».</p><h2>از ابزار تا سلاح</h2><p>نکته تازه این گزارش جدا شدن مهاجم از پرامپت‌های دستی است: ابزارهای عامل‌محور مثل ARTEX که برای تست نفوذ ساخته شده‌اند، در دست مهاجمان به ماشین جست‌وجوی خودکار آسیب‌پذیری تبدیل شده‌اند؛ از حمله به ConnectWise که ۲۹۰۰ تلاش ورود در دقیقه تولید کرد تا بهره‌برداری انبوه NemesIIS در دسامبر. هم گروه‌های مالی و هم گروه‌های وابسته به دولت از همین ابزارها استفاده می‌کنند.</p><h2>چه باید کرد</h2><p>برای تیم‌های امنیت سه اولویت از این داده در می‌آید: اول، فرض کنید اسکن آسیب‌پذیری شما هم‌زمان و بی‌صدا در سمت مهاجم هم اجرا می‌شود؛ پس فاصله کشف تا وصله را به هفته‌ها نمی‌توان سپرد. دوم، لاگ‌ها باید برای سرعت غیرانسانی طراحی شوند؛ قواعد هشدار که بر پایه رفتار انسانی نوشته شده‌اند با ۲۹۰۰ تلاش در دقیقه غرق می‌شوند. سوم، سناریوی پاسخ به حمله را با فرض استفاده مهاجم از ابزارهای عامل‌محور بازنویسی کنید.</p>",
+   "bodyHtmlEn": "<p>CrowdStrike recorded a 91x jump in intrusions assisted by AI tools between July and November; CRN's December report placed the number next to the year's cases and concluded that 'autonomous threat activity is now real'.</p><h2>From tool to weapon</h2><p>The new element is that attackers have moved beyond hand-written prompts: agentic tools like ARTEX, built for penetration testing, have become automated vulnerability-hunting machines in attackers' hands — from the ConnectWise attack that generated 2,900 sign-in attempts per minute to December's mass exploitation of NemesIIS. Financial and state-backed groups use the same tooling.</p><h2>What to do</h2><p>Three priorities come out of this data. First, assume your attack surface is being scanned silently in real time — the discovery-to-patch gap can no longer be measured in weeks. Second, build logging for inhuman speeds; alert rules written for human behavior drown under 2,900 attempts per minute. Third, rewrite incident-response playbooks assuming the attacker runs agentic tooling.</p>",
+   "rating": 4.5,
+   "ratingNote": "داده کمی از یک منبع معتبر امنیتی؛ هشدار مشخص و قابل اقدام برای تیم‌های SOC و MSP.",
+   "publishedAt": "2026-12-22T10:10:00Z",
+   "sourceName": "CRN",
+   "sourceUrl": "https://www.crn.com/news/security/2026/10-biggest-ai-powered-cyberattacks-and-breaches-in-2026",
+   "categories": [
+    {
+     "name": "امنیت",
+     "slug": "security"
+    },
+    {
+     "name": "هوش مصنوعی",
+     "slug": "ai"
+    }
+   ],
+   "tags": [
+    "CrowdStrike",
+    "ARTEX",
+    "AI cyberattacks",
+    "SOC"
+   ]
+  },
+  {
+   "id": "daily-20261222-04",
+   "slug": "daily-2026-12-22-sap-netweaver-flack-exploited",
+   "title": "آسیب‌پذیری حداکثری SAP NetWeaver در حال بهره‌برداری فعال است",
+   "titleEn": "Maximum-severity SAP NetWeaver flaw is under active attack",
+   "excerpt": "گزارش دسامبر می‌گوید هکرها از حفره حداکثری SAP NetWeaver هفته‌ها بعد از انتشار وصله همچنان بهره‌برداری فعال می‌کنند و CISA مهلت وصله‌کردن سامانه‌های فدرال را ۱۹ دسامبر تعیین کرده بود. درس این پرونده برای هر سازمانی روشن است: فاصله بین «انتشار وصله» و «اعمال وصله» همان جایی است که حمله واقعی رخ می‌دهد.",
+   "excerptEn": "Attackers are still actively exploiting a maximum-severity SAP NetWeaver flaw weeks after a patch; CISA set a Dec 19 federal patch deadline. The patch-to-patch-applied gap is where real attacks live.",
+   "bodyHtml": "<p>گزارش دسامبر نشان می‌دهد آسیب‌پذیری با امتیاز حداکثری در SAP NetWeaver، هفته‌ها بعد از انتشار وصله همچنان در حال بهره‌برداری فعال است و CISA برای سامانه‌های فدرال مهلت وصله‌کردن را ۱۹ دسامبر تعیین کرده بود.</p><h2>الگوی آشنا</h2><p>این پرونده دقیقاً همان الگوی همیشگی است: وصله منتشر می‌شود، سازمان‌ها «بعداً» اعمال می‌کنند و مهاجمان همان پنجره بین دو نقطه را انتخاب می‌کنند. تفاوت امسال، ابزار مهاجم است؛ با اسکن و بهره‌برداری کمک‌گرفته از هوش مصنوعی، همان پنجره هفته‌ای چند روزی به ساعت‌ها رسیده است.</p><h2>چک‌لیست عملی</h2><p>برای هر سازمانی که SAP یا هر سیستم سازمانی حساس اجرا می‌کند: اول، موجودی واقعی از نسخه‌های در معرض نمایش عمومی داشته باشید؛ دوم، وصله‌های حداکثری را خارج از چرخه ماهانه اعمال کنید؛ سوم، ورودهای مدیریتی این سیستم‌ها را از اینترنت ببندید و لاگ تلاش‌های ناموفق را با هشدار خودکار بپوشانید. هزینه هر سه مورد چند ساعت است؛ هزینه نداشتن‌شان در پرونده بعدی، چند میلیون دلار خواهد بود.</p>",
+   "bodyHtmlEn": "<p>December reporting shows a maximum-severity SAP NetWeaver vulnerability is still under active exploitation weeks after a patch was available, with CISA having set a Dec 19 deadline for federal systems.</p><h2>A familiar pattern</h2><p>This is the classic pattern: a patch ships, organizations apply it 'later', and attackers pick the window between the two. What changed this year is the attacker's tooling — with AI-assisted scanning and exploitation, that multi-day window has compressed into hours.</p><h2>A practical checklist</h2><p>For any organization running SAP or any sensitive enterprise system: keep a real inventory of internet-exposed versions; apply maximum-severity patches outside the monthly cycle; and close management interfaces to the internet with automated alerting on failed logins. All three cost hours; not having them, in the next breach, will cost millions.</p>",
+   "rating": 4,
+   "ratingNote": "حفره ثبت‌شده با هشدار رسمی CISA؛ توصیه عملی روشن برای تیم‌های زیرساخت.",
+   "publishedAt": "2026-12-22T11:30:00Z",
+   "sourceName": "CEO Economy",
+   "sourceUrl": "https://ceoeconomy.com/article/hackers-actively-exploit-maximum-severity-sap-netweaver-flaw-weeks-aft",
+   "categories": [
+    {
+     "name": "امنیت",
+     "slug": "security"
+    },
+    {
+     "name": "نرم‌افزار",
+     "slug": "software"
+    }
+   ],
+   "tags": [
+    "SAP",
+    "NetWeaver",
+    "CISA",
+    "Patch management"
+   ]
+  },
+  {
+   "id": "daily-20261222-05",
+   "slug": "daily-2026-12-22-top-cloud-stories-2026",
+   "title": "سال ۲۰۲۶ سال ابرهای بزرگ بود؛ مرور ده داستان کلیدی",
+   "titleEn": "2026 was the hyperscalers' year: the ten cloud stories that mattered",
+   "excerpt": "کامپیوترویکلی در مرور ۲۱ دسامبر می‌گوید بازار ابر در ۲۰۲۶ حول سه ابرقاره‌وار AWS، Google Cloud و Microsoft شکل گرفت؛ از سرمایه‌گذاری سنگین در زیرساخت هوش مصنوعی تا بازتعریف قیمت‌گذاری بارهای کاری AI. مرور سالانه نشان می‌دهد مزیت رقابتی دیگر فقط «دیتاسنتر بیشتر» نیست؛ ترکیب مدل، داده و ابزار عامل‌محور است.",
+   "excerptEn": "Computer Weekly's Dec 21 review: cloud in 2026 revolved around AWS, Google Cloud and Microsoft — heavy AI infrastructure spend and new AI-workload pricing; advantage now comes from combining models, data and agentic tooling.",
+   "bodyHtml": "<p>کامپیوترویکلی در مرور ۲۱ دسامبر، ده داستان کلیدی ابر در ۲۰۲۶ را یک‌جا مرور کرد و نتیجه‌گیری روشنی دارد: بازار حول سه ابرقاره‌وار AWS، Google Cloud و Microsoft شکل گرفت و هوش مصنوعی موتور اصلی همه رقم‌های بزرگ بود.</p><h2>الگوی سال</h2><p>سه خط هم‌جهت در همه داستان‌ها دیده می‌شود: سرمایه‌گذاری بی‌سابقه در ظرفیت و برق دیتاسنتر، قیمت‌گذاری جدید برای بارهای کاری هوش مصنوعی و حرکت ابزارها به سمت عامل‌محوری. نتیجه بازار این است که «ابر» دیگر کالای یکنواخت نیست؛ هر ابرقاره‌وار پکیج متفاوتی از مدل، سخت‌افزار و ابزار می‌فروشد و قفل شدن به اکوسیستم، تصمیم اصلی خریدار است.</p><h2>پیام برای خریداران</h2><p>برای تیم‌های فنی که بودجه ۲۰۲۷ می‌بندند، مرور سال سه سؤال پیش می‌گذارد: هزینه واقعی هر بار کاری AI روی هر پلتفرم چقدر است؟ وابستگی به ابزارهای اختصاصی فروشنده چقدر ریسک خروج دارد؟ و کدام بخش از زیرساخت شما واقعاً به تخصص ابر بزرگ نیاز دارد و کدام روی زیرساخت مستقل ارزان‌تر و امن‌تر می‌ماند؟</p>",
+   "bodyHtmlEn": "<p>Computer Weekly's Dec 21 review rounds up the ten cloud stories that defined 2026, with a clear conclusion: the market revolved around AWS, Google Cloud and Microsoft, and AI was the engine behind every big number.</p><h2>The year's pattern</h2><p>Three lines run through all ten stories: unprecedented datacenter capacity and power investment, new pricing for AI workloads, and tooling moving toward agentic designs. 'Cloud' is no longer a uniform commodity — each hyperscaler sells a different bundle of models, hardware and tools, and ecosystem lock-in has become the buyer's main decision.</p><h2>What buyers should take away</h2><p>For teams budgeting 2027, the review leaves three questions: what is the real cost per AI workload on each platform? how risky is dependence on vendor-specific tooling? and which parts of your infrastructure genuinely need hyperscaler specialization versus staying on cheaper, safer independent infrastructure?</p>",
+   "rating": 3.5,
+   "ratingNote": "مرور سالانه با تحلیل سنجیده ولی بدون خبر جدید؛ نقطه شروع خوب برای برنامه‌ریزی ۲۰۲۷.",
+   "publishedAt": "2026-12-22T13:00:00Z",
+   "sourceName": "Computer Weekly",
+   "sourceUrl": "https://www.computerweekly.com/news/366655741/Top-10-cloud-stories-of-2026",
+   "categories": [
+    {
+     "name": "ابر",
+     "slug": "cloud"
+    },
+    {
+     "name": "صنعت",
+     "slug": "industry"
+    }
+   ],
+   "tags": [
+    "AWS",
+    "Google Cloud",
+    "Microsoft Azure",
+    "Hyperscalers"
+   ]
+  }
+ ]
+}

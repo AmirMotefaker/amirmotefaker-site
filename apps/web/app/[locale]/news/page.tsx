@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getNewsPage, getNewsCount, getNewsCategories } from "@/lib/news";
+import { categoryName, localizedTitle, localizedExcerpt } from "@/lib/news-locale";
 import { formatSiteDate, formatSiteNumber } from "@/lib/locale-format";
 import type { Locale } from "@/content/founder-site";
 import { finalPublicProductPortfolio as canonicalProductPortfolio } from "@/content/final-public-product-portfolio";
@@ -143,7 +144,7 @@ export default async function NewsPage({ params }: { params: Promise<{ locale: s
         "@type": "ListItem",
         position: index + 1,
         url: `${base}/${locale}/news/${post.slug}`,
-        name: post.title,
+        name: localizedTitle(post, locale),
       })),
     },
   };
@@ -193,11 +194,11 @@ export default async function NewsPage({ params }: { params: Promise<{ locale: s
                 {typeof lead.rating === "number" && lead.rating >= 1 ? <RatingStars value={lead.rating} locale={locale} /> : null}
                 {lead.categories.slice(0, 2).map((c) => (
                   <span key={c.slug} className={styles.catChip}>
-                    {c.name}
+                    {categoryName(c, locale)}
                   </span>
                 ))}
               </div>
-              <h2>{lead.title}</h2>
+              <h2>{localizedTitle(lead, locale)}</h2>
               <p>{lead.excerptEn && !fa ? lead.excerptEn : lead.excerpt}</p>
               <span className={styles.readCta}>
                 {l.view} <b aria-hidden>↗</b>
@@ -217,11 +218,11 @@ export default async function NewsPage({ params }: { params: Promise<{ locale: s
                   </span>
                   {typeof post.rating === "number" && post.rating >= 1 ? <RatingStars value={post.rating} locale={locale} /> : null}
                 </div>
-                <h3>{post.title}</h3>
-                <p>{post.excerptEn && !fa ? post.excerptEn : post.excerpt}</p>
+                <h3>{localizedTitle(post, locale)}</h3>
+                <p>{localizedExcerpt(post, locale)}</p>
                 <div className={styles.cardTags}>
                   {post.categories.slice(0, 2).map((c) => (
-                    <span key={c.slug}>{c.name}</span>
+                    <span key={c.slug}>{categoryName(c, locale)}</span>
                   ))}
                   {post.origin === "daily" ? <span className={styles.dailyChip}>{l.daily}</span> : null}
                 </div>

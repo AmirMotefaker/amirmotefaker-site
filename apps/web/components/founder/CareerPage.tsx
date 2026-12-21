@@ -141,7 +141,7 @@ export default function CareerPage({ locale }: { locale: Locale }) {
             <article className={styles.credentialCard} key={`${item.nameEn}-${item.issuer}`}>
               <span>{fa ? "گواهی حرفه‌ای" : item.group.toUpperCase()}</span>
               <h3>{fa ? item.nameFa : item.nameEn}</h3>
-              {!fa ? <p>{item.issuer}</p> : null}
+              {!fa ? <p>{"issuerEn" in item && item.issuerEn ? item.issuerEn : item.issuer}</p> : null}
             </article>
           ))}
         </div>
@@ -165,7 +165,7 @@ export default function CareerPage({ locale }: { locale: Locale }) {
         <div className={styles.twoColumn}>
           <div>
             <div className={styles.sectionHead}><span>{fa ? "نمایندگی‌ها" : "REPRESENTATIONS"}</span><h2>{fa ? "سابقه فروش و نمایندگی برندها" : "Historical brand representations"}</h2></div>
-            <div className={styles.representationList}>{salesRepresentations.map((item) => <div key={`${item.brand}-${item.periodEn}`}><strong>{item.brand}</strong><span>{fa ? item.periodFa : item.periodEn}</span></div>)}</div>
+            <div className={styles.representationList}>{salesRepresentations.map((item) => <div key={`${item.brand}-${item.periodEn}`}><strong>{fa ? item.brand : ("brandEn" in item && item.brandEn ? item.brandEn : item.brand)}</strong><span>{fa ? item.periodFa : item.periodEn}</span></div>)}</div>
           </div>
           <div>
             <div className={styles.sectionHead}><span>{fa ? "نقاط عطف" : "MILESTONES"}</span><h2>{fa ? "فعالیت‌های تاریخی تکمیلی" : "Additional historical milestones"}</h2></div>
@@ -175,7 +175,11 @@ export default function CareerPage({ locale }: { locale: Locale }) {
       </section>
 
       <section className={`wrap ${styles.legacySection}`}>
-        <details><summary>{fa ? "نمایش محتوای آرشیوی رزومه از سایت قبلی" : "Show legacy resume content from the previous site"}</summary><LegacyPageContent locale={locale} pageId={622} /></details>
+        {fa ? (
+          <details><summary>نمایش محتوای آرشیوی رزومه از سایت قبلی</summary><LegacyPageContent locale={locale} pageId={622} /></details>
+        ) : (
+          <p className={styles.legacyNote}>The full legacy résumé archive from the previous site is published in Persian and is available on the <Link href="/fa/resume">Persian version of this page</Link>.</p>
+        )}
       </section>
 
       <section className={`wrap ${styles.cta}`}>

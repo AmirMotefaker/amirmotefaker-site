@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getNewsPage, getNewsCount } from "@/lib/news";
+import { categoryName, localizedTitle, localizedExcerpt } from "@/lib/news-locale";
 import { formatSiteDate, formatSiteNumber } from "@/lib/locale-format";
 import type { Locale } from "@/content/founder-site";
 import NewsSearchTrigger from "@/components/news/NewsSearchTrigger";
@@ -170,11 +171,11 @@ export default async function NewsListPage({ params }: { params: Promise<{ local
                   </span>
                   {typeof post.rating === "number" && post.rating >= 1 ? <RatingStars value={post.rating} locale={locale} /> : null}
                 </div>
-                <h3>{fa ? post.title : post.titleEn || post.title}</h3>
-                <p>{fa ? post.excerpt : post.excerptEn || post.excerpt}</p>
+                <h3>{localizedTitle(post, locale)}</h3>
+                <p>{localizedExcerpt(post, locale)}</p>
                 <div className={styles.cardTags}>
                   {post.categories.slice(0, 2).map((c) => (
-                    <span key={c.slug}>{c.name}</span>
+                    <span key={c.slug}>{categoryName(c, locale)}</span>
                   ))}
                   {post.origin === "daily" ? <span className={styles.dailyChip}>{l.daily}</span> : null}
                 </div>

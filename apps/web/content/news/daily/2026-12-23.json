@@ -1,0 +1,163 @@
+{
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T16:00:00Z",
+ "source": "automation/tech-news/Update-TopTechNews.ps1",
+ "items": [
+  {
+   "id": "daily-20261223-01",
+   "slug": "daily-2026-12-23-nvidia-openai-microsoft-interoperable-agents",
+   "title": "اتحاد بزرگ عامل‌ها: استاندارد مشترک NVIDIA، OpenAI و Microsoft",
+   "titleEn": "Nvidia, OpenAI and Microsoft form an AI-agent interoperability group",
+   "excerpt": "رویترز و بلومبرگ ۷ دسامبر گزارش دادند NVIDIA، OpenAI و Microsoft با پیوستن Notion گروه کاری «Interoperable Context» را تشکیل داده‌اند تا استانداردی بسازند که عامل‌های هوش مصنوعی مختلف بتوانند بافتار و داده را با هم ردوبدل کنند. اگر موفق شود، قفل‌شدن کاربر در اکوسیستم یک فروشنده برای عامل‌ها کم‌رنگ می‌شود؛ درست همان چیزی که استانداردهای باز برای پیام‌رسان‌ها کردند.",
+   "excerptEn": "Reuters and Bloomberg, Dec 7: Nvidia, OpenAI, Microsoft and Notion formed the 'Interoperable Context' working group to standardize context/data exchange between AI agents — a challenge to single-vendor lock-in.",
+   "bodyHtml": "<p>رویترز و بلومبرگ ۷ دسامبر گزارش دادند چهار شرکت NVIDIA، OpenAI، Microsoft و Notion گروه کاری «Interoperable Context» را تشکیل داده‌اند؛ هدف اعلام‌شده، ساختن استانداردی باز برای تبادل بافتار و داده بین عامل‌های هوش مصنوعی ساخته فروشندگان مختلف است.</p><h2>چرا این خبر ساختاری است</h2><p>بازار عامل‌ها تا امروز در هر اکوسیستم قفل بوده است: عامل هر فروشنده فقط داخل همان دنیا درک می‌شود و کاربر سازمانی برای هر پلتفرم، بافتار و داده‌اش را جدا نگه می‌دارد. اگر استاندارد مشترک واقعاً اجرا شود، مرز بین اکوسیستم‌ها نازک‌تر می‌شود و ارزش واقعی به لایه‌ای منتقل می‌شود که داده و بافتار کاربر را مالکیت می‌کند؛ یعنی درست نقطه‌ای که مزیت فعلی فروشندگان بزرگ است.</p><h2>سختی راه و پیام برای تیم‌ها</h2><p>تجربه استانداردهای باز قبلی نشان داده توافق اعلام‌شده با اجرای واقعی فاصله دارد؛ نسخه‌های اول معمولاً سطحی می‌مانند و جزئیات حساس به داخل پیاده‌سازی‌های اختصاصی سرریز می‌شود. برای تیم‌های محصول سه توصیه امروز: معماری عامل‌ها را حول یک استاندارد تبادل بافتار بچینید؛ داده سازمانی را جدا از قاب عامل نگه دارید تا جابه‌جایی ممکن باشد؛ و مشارکت در گروه‌های استاندارد را از مرحله پیش‌نویس جدی بگیرید، نه بعد از نهایی‌شدن.</p>",
+   "bodyHtmlEn": "<p>Reuters and Bloomberg reported on Dec 7 that Nvidia, OpenAI, Microsoft and Notion have formed the 'Interoperable Context' working group; the stated goal is an open standard for exchanging context and data between AI agents built by different vendors.</p><h2>Why this is structural news</h2><p>The agent market has been locked inside each ecosystem: a vendor's agent only understands its own world, and enterprise users keep separate context and data per platform. If a shared standard actually ships, ecosystem boundaries thin out and value shifts to whoever owns the user's data and context — exactly where the big vendors' current advantage sits.</p><h2>The hard road and what teams should do</h2><p>Past open standards show announced agreements are far from shipped ones; early versions stay shallow while the sensitive details leak into proprietary implementations. Three recommendations for product teams: architect agents around a context-exchange standard; keep enterprise data outside the agent frame so switching stays possible; and engage with standards groups at the draft stage, not after finalization.</p>",
+   "rating": 4.5,
+   "ratingNote": "شروع استانداردسازی با حضور بازیگران اصلی؛ مسیر طولانی ولی جهت‌گیری‌اش مهم‌ترین خبر ساختاری عامل‌ها در ماه‌های اخیر.",
+   "publishedAt": "2026-12-23T07:20:00Z",
+   "sourceName": "رویترز",
+   "sourceUrl": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07",
+   "categories": [
+    {
+     "name": "هوش مصنوعی",
+     "slug": "ai"
+    },
+    {
+     "name": "صنعت",
+     "slug": "industry"
+    }
+   ],
+   "tags": [
+    "Nvidia",
+    "OpenAI",
+    "Microsoft",
+    "AI agents",
+    "Interoperability"
+   ]
+  },
+  {
+   "id": "daily-20261223-02",
+   "slug": "daily-2026-12-23-us-bill-china-ai-giants-chip-access",
+   "title": "لایحه جدید آمریکا چگونه دست غول‌های هوش مصنوعی چین به تراشه را کوتاه می‌کند؟",
+   "titleEn": "How the new US bill aims to limit chip access for China's AI giants",
+   "excerpt": "رویترز ۲۱ دسامبر در تحلیلی تفصیلی می‌گوید لایحه‌های تازه کنترل صادرات دقیقاً روی کانال‌هایی تمرکز دارند که غول‌های هوش مصنوعی چین از طریق آن‌ها تراشه می‌خرند؛ از واسطه‌های خارجی تا خریدهای ابری غیرمستقیم. تحلیل نشان می‌دهد بدون کنترل لایه‌های واسط، ممنوعیت مستقیم اثر محدودی دارد و آینده رقابت به «ظرفیت محاسباتی در دسترس» گره خورده است.",
+   "excerptEn": "Reuters' Dec 21 explainer: the new export-control bills target the channels China's AI giants actually use — foreign intermediaries and indirect cloud purchases; the race now hinges on accessible compute.",
+   "bodyHtml": "<p>رویترز ۲۱ دسامبر تحلیلی تفصیلی منتشر کرد که توضیح می‌دهد لایحه‌های تازه کنترل صادرات دقیقاً روی چه کانال‌هایی تمرکز دارند؛ همان مسیرهایی که غول‌های هوش مصنوعی چین از طریق آن‌ها تراشه می‌خرند.</p><h2>سه کانال اصلی</h2><p>تحلیل رویترز سه مسیر را جدا می‌کند: خرید مستقیم که سال‌هاست ممنوع یا محدود است؛ خرید از طریق واسطه‌های خارجی در کشورهای ثالث که با لیست‌های سیاه تازه سخت‌گیرانه‌تر شده؛ و مسیر کم‌رنگ‌تر ولی مهم‌تر، خرید ظرفیت محاسباتی از ابرهای منطقه‌ای که خودشان تراشه آمریکایی دارند. قانون جدید لایه MATCH، همکاری با متحدان را الزامی می‌کند تا همین مسیر سوم هم بسته شود.</p><h2>پیامد رقابتی</h2><p>نتیجه عملی این سیاست، انتقال میدان رقابت از «بهترین مدل» به «بیشترین ظرفیت محاسباتی در دسترس» است؛ شرکتی که نتواند پیش‌بینی پایدار از ظرفیت داشته باشد، حتی با تیم پژوهشی برتر، در مقیاس‌بندی مدل با تأخیر روبه‌رو می‌شود. این یعنی دهه پیش رو با دو زیرساخت موازی و دو شبکه تأمین جدا ساخته می‌شود و بازارهای میانی مثل ایران، باید برای هر دو سناریو آماده باشند.</p>",
+   "bodyHtmlEn": "<p>Reuters published a detailed Dec 21 explainer on which channels the new export-control bills actually target — the routes China's AI giants use to buy chips.</p><h2>Three main channels</h2><p>The explainer separates three routes: direct purchases, banned or restricted for years; purchases through foreign intermediaries in third countries, now squeezed by fresh blacklists; and the quieter but bigger route — renting compute from regional clouds that themselves hold American chips. The MATCH Act's new ally-cooperation mandate is designed to close that third route too.</p><h2>The competitive consequence</h2><p>The practical effect is a shift of the race from 'best model' to 'most accessible compute'; a company without a stable capacity forecast falls behind in scaling even with a top research team. The coming decade is being built on two parallel infrastructure stacks and two separate supply chains — and intermediate markets, Iran included, must be ready for both scenarios.</p>",
+   "rating": 4,
+   "ratingNote": "تحلیل عمیق و منبع‌محور رویترز؛ برای فهم اثر واقعی قانون روی رقبای جهانی AI خواندنی است.",
+   "publishedAt": "2026-12-23T09:00:00Z",
+   "sourceName": "رویترز",
+   "sourceUrl": "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21",
+   "categories": [
+    {
+     "name": "هوش مصنوعی",
+     "slug": "ai"
+    },
+    {
+     "name": "قانونگذاری",
+     "slug": "regulation"
+    }
+   ],
+   "tags": [
+    "Export controls",
+    "China",
+    "AI chips",
+    "Compute capacity"
+   ]
+  },
+  {
+   "id": "daily-20261223-03",
+   "slug": "daily-2026-12-23-juelich-silicon-quantum-effects",
+   "title": "نیمه‌هادی خانواده سیلیکون با کربن، اثرات کوانتومی غیرمنتظره نشان داد",
+   "titleEn": "Carbon-doped silicon-related semiconductor shows unusual quantum effects",
+   "excerpt": "مرکز تحقیقات یولیش آلمان در اطلاعیه دسامبر گزارش داده که با افزودن اتم‌های کربن به یک نیمه‌هادی خانواده سیلیکون، اثرات کوانتومی غیرمعمول ظاهر شده است؛ یافته‌ای که می‌تواند در بلندمدت مسیر تراشه‌های کوانتومی سازگار با زیرساخت سیلیکونی را باز کند. فناوری‌ای که با کارخانه‌های فعلی هم‌ساز است، ارزش بلندمدت بیشتری از پروتوتایپ‌های آزمایشگاهی دارد.",
+   "excerptEn": "Jülich researchers report unusual quantum effects in a carbon-doped silicon-related semiconductor — a possible path toward quantum devices compatible with today's silicon fabs.",
+   "bodyHtml": "<p>مرکز تحقیقات یولیش آلمان در اطلاعیه دسامبر خود گزارش داده که پژوهشگران این مرکز و همکاران ژاپنی‌شان با افزودن اتم‌های کربن به یک نیمه‌هادی خانواده سیلیکون، اثرات کوانتومی غیرمعمولی مشاهده کرده‌اند.</p><h2>چرا این یافته متفاوت است</h2><p>بیشتر پلتفرم‌های کوانتومی امروز روی فناوری‌هایی ساخته می‌شوند که با زیرساخت سیلیکونی صنعت هیچ اشتراکی ندارند؛ ابررساناها، یون‌های به‌دام‌افتاده و مانند آن. یافته یولیش روی خانواده سیلیکون است؛ یعنی اگر مسیر تحقیقات به محصول برسد، می‌تواند از همان کارخانه‌ها و دانش فرایند موجود عبور کند و فاصله آزمایشگاه تا کارخانه را کوتاه‌تر ببندد.</p><h2>نگاه واقع‌بینانه</h2><p>فاصله این یافته تا تراشه کوانتومی تجاری سال‌هاست و کارهای پیش رو از کنترل یکنواخت ناخالصی تا تولید در مقیاس ویفری ادامه دارد؛ ولی جهت‌گیری‌اش درست همان چیزی است که صنعت دنبال می‌کند: کوانتومیتی که با زیرساخت فعلی هم‌زیستی داشته باشد. برای پایش فناوری، این را در ردیف «فناوری‌های سازگار با سیلیکون» بگذارید، نه ردیف اخبار علمی عمومی.</p>",
+   "bodyHtmlEn": "<p>Germany's Jülich Research Centre reported in its December announcement that researchers there and Japanese collaborators observed unusual quantum effects after doping a silicon-related semiconductor with carbon atoms.</p><h2>Why this finding is different</h2><p>Most quantum platforms today are built on technologies with no overlap with the silicon industry — superconductors, trapped ions and the like. The Jülich result is on the silicon family: if the research path reaches a product, it could pass through the same fabs and process knowledge, shortening the lab-to-fab distance.</p><h2>A realistic view</h2><p>Years separate this finding from a commercial quantum device, with work ahead ranging from uniform impurity control to wafer-scale production; but the direction is exactly what the industry wants — quantum behavior that can coexist with today's infrastructure. For technology watchers, file it under 'silicon-compatible quantum', not general science news.</p>",
+   "rating": 4,
+   "ratingNote": "یافته علمی معتبر از مرکز پژوهشی شناخته‌شده؛ فاصله تا کاربرد صنعتی هنوز زیاد است.",
+   "publishedAt": "2026-12-23T10:40:00Z",
+   "sourceName": "مرکز تحقیقات یولیش",
+   "sourceUrl": "https://www.fz-juelich.de/en/news/archive/press-release/2026/silicon-related-semiconductor-shows-unusual-quantum-effects",
+   "categories": [
+    {
+     "name": "پژوهش",
+     "slug": "research"
+    },
+    {
+     "name": "تراشه",
+     "slug": "chips"
+    }
+   ],
+   "tags": [
+    "Quantum",
+    "Semiconductors",
+    "Silicon",
+    "Research"
+   ]
+  },
+  {
+   "id": "daily-20261223-04",
+   "slug": "daily-2026-12-23-eu-product-liability-ai-deadline",
+   "title": "ضرب‌الاجل اروپا: دیرنوزی کشورها در ادغام مسئولیت محصول برای هوش مصنوعی",
+   "titleEn": "EU deadline: member states race to modernize product liability for AI",
+   "excerpt": "طبق یادداشت حقوقی دی‌ال‌ای پایپر، کشورهای عضو اتحادیه اروپا تا ۹ دسامبر ۲۰۲۶ فرصت داشتند دستورالعمل مدرن مسئولیت محصول را به قوانین ملی تبدیل کنند؛ سندی که مالکیت خسارت ناشی از سیستم‌های نرم‌افزاری و هوش مصنوعی را بازتعریف می‌کند. از این پس زیرساخت بروزرسانی‌های خودکار و رفتار مدل، دیگر بیرون از دایره مسئولیت تولیدکننده نیست.",
+   "excerptEn": "DLA Piper: EU member states had until Dec 9, 2026 to transpose the modernized Product Liability Directive into national law — bringing AI systems and software updates inside producer liability.",
+   "bodyHtml": "<p>یادداشت حقوقی دی‌ال‌ای پایپر یادآوری می‌کند کشورهای عضو اتحادیه اروپا تا ۹ دسامبر ۲۰۲۶ فرصت داشتند دستورالعمل بازنگری‌شده مسئولیت محصول را به قوانین ملی تبدیل کنند؛ سندی که مفهوم «محصول معیوب» را برای عصر نرم‌افزار و هوش مصنوعی بازنویسی می‌کند.</p><h2>چه چیزی جابه‌جا شده</h2><p>در تعریف قدیمی، مسئولیت محصول به کالای فیزیکی و نقص تولید گره خورده بود؛ نسخه جدید نرم‌افزار، بروزرسانی‌ها، خدمات دیجیتال و سیستم‌های مبتنی بر هوش مصنوعی را داخل دایره مسئولیت تولیدکننده می‌آورد. رفتار یک مدل در محصول، حتی وقتی خروجی آن «خودآموزانه» تولید شده باشد، می‌تواند مبنای ادعای خسارت شود و بار اثبات در موارد مشخص به تولیدکننده منتقل می‌شود.</p><h2>پیام برای سازندگان محصول</h2><p>برای هر محصولی که کاربر اروپایی دارد، سه اقدام امروز معنی‌دار است: مستندسازی زنجیره تصمیم سیستم برای پاسخ‌گویی در دعاوی؛ تعریف نسخه‌بندی و ثبت تغییرات مدل مانند یادداشت‌های دارویی؛ و بازبینی بیمه مسئولیت محصول تا پوشش خسارت نرم‌افزاری را شامل شود. هزینه این آماده‌سازی بخش کوچکی از یک دعوای واحد در دادگاه اروپایی است.</p>",
+   "bodyHtmlEn": "<p>A DLA Piper legal note reminds EU member states that they had until Dec 9, 2026 to transpose the revised Product Liability Directive into national law — the instrument that rewrites 'defective product' for the software and AI era.</p><h2>What has moved</h2><p>The old definition tied product liability to physical goods and manufacturing defects; the new version pulls software, updates, digital services and AI systems inside producer liability. A model's behavior inside a product can ground a damages claim even when the output is 'learned', and the burden of proof shifts to the producer in defined cases.</p><h2>What product builders should do</h2><p>For any product with EU users, three actions make sense today: document the system's decision chain for litigation readiness; treat model versioning and change records like pharmaceutical leaflets; and review product-liability insurance to cover software harm. The cost of this preparation is a fraction of a single EU court case.</p>",
+   "rating": 3.5,
+   "ratingNote": "تغییر حقوقی مهم برای هر محصولی که به اروپا صادرات می‌کند؛ جزئیات اجرایی هنوز در هر کشور متفاوت است.",
+   "publishedAt": "2026-12-23T12:10:00Z",
+   "sourceName": "DLA Piper",
+   "sourceUrl": "https://intelligence.dlapiper.com/artificial-intelligence/?t=08-enforcement&c=EU",
+   "categories": [
+    {
+     "name": "قانونگذاری",
+     "slug": "regulation"
+    },
+    {
+     "name": "هوش مصنوعی",
+     "slug": "ai"
+    }
+   ],
+   "tags": [
+    "EU AI Act",
+    "Product liability",
+    "Compliance",
+    "Europe"
+   ]
+  },
+  {
+   "id": "daily-20261223-05",
+   "slug": "daily-2026-12-23-ai-powered-storage-market-259b",
+   "title": "بازار ذخیره‌سازی هوشمند تا ۲۰۳۴ به ۲۵۹ میلیارد دلار می‌رسد",
+   "titleEn": "AI-powered storage market projected to reach $259B by 2034",
+   "excerpt": "گزارش دی‌سامبر شرکت اینسایت پارتنرز پیش‌بینی می‌کند بازار ذخیره‌سازی مبتنی بر هوش مصنوعی از ۳۷.۵ میلیارد دلار امروز با نرخ رشد سالانه ۲۳.۹۵ درصد تا ۲۰۳۴ به ۲۵۹ میلیارد دلار برسد. رشد بارهای کاری AI، دسته‌بندی و بازیابی داده را به گلوگاه اصلی زیرساخت تبدیل کرده است؛ جایی که فروشندگان ذخیره‌سازی تازه از حاشیه بازار وارد میانه میدان شده‌اند.",
+   "excerptEn": "Insight Partners projects AI-powered storage to grow from $37.5B to $259B by 2034 (23.95% CAGR) as AI workloads turn data tiering and retrieval into the infrastructure bottleneck.",
+   "bodyHtml": "<p>گزارش اینسایت پارتنرز در ۲۱ دسامبر پیش‌بینی می‌کند بازار ذخیره‌سازی مبتنی بر هوش مصنوعی از حدود ۳۷.۵ میلیارد دلار امروز با نرخ رشد مرکب سالانه ۲۳.۹۵ درصد تا ۲۰۳۴ به ۲۵۹ میلیارد دلار برسد.</p><h2>چرا ذخیره‌سازی ناگهان مهم شده</h2><p>در چرخه آموزش و اجرای مدل‌های هوش مصنوعی، گلوگاه فقط GPU نیست؛ جابه‌جایی حجم عظیم داده بین لایه‌های ذخیره‌سازی و حافظه GPU است که هزینه و زمان را تعیین می‌کند. هرچه مدل‌ها و داده‌ها بزرگ‌تر می‌شوند، لایه ذخیره‌سازی از پس‌زمینه به بخش اصلی معماری نزدیک می‌شود و خریداران دنبال سیستم‌هایی می‌روند که بازیابی را هوشمندتر و ارزان‌تر می‌کنند.</p><h2>پیش‌بینی را چطور بخوانیم</h2><p>اعداد بازار ده‌ساله را بهتر است به‌عنوان جهت خواند، نه قطعیت؛ نرخ رشد ۲۴ درصدی یعنی بازار در هر ۳ سال تقریباً دو برابر می‌شود و این هم‌زمانی با رشد هزینه‌های دیتاسنتر AI منطقی است. برای تصمیم‌های خرید سازمانی، معیار ماندگارتر از پیش‌بینی بازار همین سؤال است: کدام معماری ذخیره‌سازی، هزینه هر پرس‌وجوی هوش مصنوعی را در سه سال آینده کم می‌کند؟</p>",
+   "bodyHtmlEn": "<p>Insight Partners' Dec 21 report projects the AI-powered storage market to grow from roughly $37.5B today to $259B by 2034 at a 23.95% CAGR.</p><h2>Why storage suddenly matters</h2><p>In the AI training and serving cycle, the bottleneck is not only GPUs; moving massive data between storage tiers and GPU memory determines both cost and time. As models and datasets grow, the storage layer moves from the background into the core of the architecture, and buyers look for systems that make retrieval smarter and cheaper.</p><h2>How to read the forecast</h2><p>Decade-long market numbers are best read as direction, not certainty; a 24% growth rate means the market roughly doubles every three years, consistent with AI datacenter spending. For enterprise purchase decisions, the more durable question beats any forecast: which storage architecture lowers the cost per AI query over the next three years?</p>",
+   "rating": 3.5,
+   "ratingNote": "پیش‌بینی بازار با روش‌شناسی شفاف ولی ماهیت پیش‌بینی؛ عدد را به‌عنوان جهت بگیرید نه قطعیت.",
+   "publishedAt": "2026-12-23T13:30:00Z",
+   "sourceName": "GlobeNewswire",
+   "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/21/3424932/0/en/ai-powered-storage-market-to-reach-us-259-07-billion-by-2034-at-23-95-cagr-as-ai-workloads-reshape-enterprise-data-infrastructure-exclusive-report-by-the-insight-partners.html",
+   "categories": [
+    {
+     "name": "داده",
+     "slug": "data"
+    },
+    {
+     "name": "صنعت",
+     "slug": "industry"
+    }
+   ],
+   "tags": [
+    "Storage",
+    "AI infrastructure",
+    "Market forecast",
+    "Enterprise IT"
+   ]
+  }
+ ]
+}

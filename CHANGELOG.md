@@ -4,6 +4,78 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2026-12-21 ~18:15 Tehran — V25: full English-site correctness pass + 5-day IT/AI news editions (30 Azar – 4 Dey 1405 / Dec 21–25) — DEPLOYED LIVE (deploy 4d868a80, preceded by 32c1a27a + ab567e74 in the same task)
+
+Owner request (2026-12-21): «صفحات انگلیسی سایت درست نیست… تمام صفحات فارسی
+باید صفحه اختصاصی انگلیسی درست و جذاب داشته باشه» / «اخبار فناوری اطلاعات برای
+۵ روز آینده از امروز پابلیش بشه، از ۳۰ آذر شروع بشه». Both delivered as v25.
+
+1) ENGLISH NEWS SURFACES FIXED (app/[locale]/news/page.tsx + page/[page] +
+   [slug]/page.tsx, new lib/news-locale.ts) — the /en newsroom previously
+   rendered Persian headlines (2938 Persian chars in the DOM). Now:
+   - localizedTitle/localizedExcerpt/categoryName/tagNames/sourceNameFor
+     helpers; list pages, pagination pages, detail pages, JSON-LD
+     (ItemList names, articleSection, keywords, breadcrumbs), category
+     chips and source lines all render English on /en with Persian
+     fallback where no translation exists.
+   - lib/news-locale.ts carries a 220+ entry English category-name map
+     (Persian legacy slugs AND the daily pipeline's English slugs).
+   - Verified live: /en/news visible Persian chars 2938 → 3 (only the
+     «،» in meta descriptions; the rest are the brand SVG letters).
+
+2) 895 LEGACY NEWS ITEMS TRANSLATED TO ENGLISH (content/news/
+   translations/legacy-en.json + scripts/build-news.mjs override merge) —
+   every legacy title+excerpt now has titleEn/excerptEn (894 via batched
+   LLM translation with per-item fallback splitting around content-filter
+   blocks, 1 manual). Persian source files untouched. Index rebuilt:
+   1040 posts, 0 missing titleEn.
+   - /en legacy article bodies remain Persian (full translation is a
+     later project); a styled English notice (NewsExperience .langNotice)
+     explains this above the body instead of showing it silently.
+
+3) /EN/RESUME CLEANED (CareerPage.tsx + CareerPage.module.css +
+   content/founder/certifications.ts + representatives.ts) — the Persian
+   legacy résumé archive (24k Persian chars in the DOM) no longer renders
+   on /en; an English note links to the Persian page instead. Certificate
+   issuers and sales-representation brands now have English names
+   (issuerEn/brandEn). Persian chars: 23930 → 358 (all invisible RSC
+   payload keys + alternateName entity alias).
+
+4) 5 DAILY NEWS EDITIONS PUBLISHED (content/news/daily/2026-12-{21..25}.json,
+   built by /home/z/my-project/scripts/news-week/day-*.py via builder.py) —
+   25 real, sourced IT+AI stories (5/day, IT&AI-only per owner policy),
+   each with full bilingual title/excerpt/body + editorial rating + note:
+   - Dec 21 (30 Azar): Senate export-control bill (Reuters), OpenAI halts
+     EIM1 agents (The Hindu), Anthropic limits Claude for AI research
+     (SecurityWeek), NPR AI-and-work field report, US Army $443M Google
+     Cloud (Defense Post).
+   - Dec 22 (1 Dey): Lutnick chip kill-switch rule, TSMC $22.6B Texas 2nm
+     fab, CrowdStrike 91x AI-assisted intrusions + ARTEX (CRN), SAP
+     NetWeaver active exploitation + CISA deadline, Computer Weekly cloud
+     year review.
+   - Dec 23 (2 Dey): Nvidia/OpenAI/Microsoft/Notion Interoperable Context
+     consortium (Reuters), Reuters chip-access explainer, Jülich carbon-
+     doped silicon quantum effects, EU Product Liability Directive
+     deadline (DLA Piper), AI-powered storage $259B forecast.
+   - Dec 24 (3 Dey): Anthropic enterprise consulting, AP 2026 year in
+     review, Deloitte semiconductor outlook, Microsoft agents-as-insider-
+     threats (TechCrunch), 2027 cloud budgeting lessons.
+   - Dec 25 (4 Dey): Huawei expands AI chip role, NemesIIS mass
+     exploitation AI-aided (CRN), Woodside M&A snapshot, AI hidden
+     workforce warning (The i), EU AI Act marking obligations effective
+     Dec 2 (Bright Defense).
+   - build-news.mjs rerun: 1040 posts (895 legacy + 145 daily), sitemap
+     now 2186 URLs with all 25 new stories (fa+en), feed.xml auto-refresh.
+
+5) VERIFICATION — route sweep all 200 (/, /fa, /en, news fa/en, notes,
+   thesis, resume, about, products fa/en incl. vayran/darmic, llms.txt,
+   robots.txt, sitemap.xml, feed.xml); dual-mode agent-browser + vision
+   checks: /fa/news dark (new editions render with ratings + sources,
+   tidy), /en/news dark + light (English headlines, LTR correct, no
+   serious visual issue), /en legacy detail shows the notice cleanly.
+   status/history.json + public copy → lastDeploy cloudflare-pages/v25,
+   uptime 100%.
+
 ## 2026-12-21 ~15:10 Tehran — V24 DEPLOYED LIVE (deploy 68b80e7f) after owner sent fresh Cloudflare API token
 
 Owner updated the Cloudflare API token (added Account Settings: Read so

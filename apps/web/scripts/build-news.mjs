@@ -164,6 +164,13 @@ function loadLegacy() {
     console.warn("[news] legacy index missing:", indexPath);
     return [];
   }
+  // v25: English translations for legacy titles/excerpts live in a separate
+  // override file (content/news/translations/legacy-en.json, id -> {titleEn,
+  // excerptEn}) so the Persian source files stay untouched.
+  const translationsPath = path.join(webRoot, "content", "news", "translations", "legacy-en.json");
+  const legacyEn = fs.existsSync(translationsPath)
+    ? JSON.parse(fs.readFileSync(translationsPath, "utf8"))
+    : {};
   const index = JSON.parse(fs.readFileSync(indexPath, "utf8"));
   const posts = [];
   for (const item of index) {
@@ -173,13 +180,14 @@ function loadLegacy() {
       const full = JSON.parse(fs.readFileSync(postFile, "utf8"));
       const contentHtml = cleanHtml(full.content_html || "");
       const excerpt = textOf(full.excerpt_html || full.excerpt_text || "").slice(0, 320);
+      const tr = legacyEn[String(item.id)] || null;
       posts.push({
         id: `legacy-${item.id}`,
         slug: normalizeLegacySlugSafe(item.slug),
         title: String(item.title || "").trim(),
-        titleEn: null,
+        titleEn: tr ? String(tr.titleEn || "").trim() || null : null,
         excerpt,
-        excerptEn: null,
+        excerptEn: tr ? String(tr.excerptEn || "").trim() || null : null,
         bodyHtml: contentHtml,
         bodyHtmlEn: null,
         date: new Date(item.date || "1970-01-01").toISOString(),

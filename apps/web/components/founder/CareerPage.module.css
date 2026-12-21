@@ -410,6 +410,21 @@
   font-weight: 800;
 }
 
+/* v25: English note replacing the Persian-only legacy résumé archive */
+.legacySection .legacyNote {
+  border-top: 1px solid color-mix(in srgb, currentColor 14%, transparent);
+  padding-top: 1.25rem;
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.9;
+  color: color-mix(in srgb, currentColor 72%, transparent);
+}
+
+.legacySection .legacyNote a {
+  color: inherit;
+  text-decoration: underline;
+}
+
 .cta {
   display: flex;
   align-items: center;

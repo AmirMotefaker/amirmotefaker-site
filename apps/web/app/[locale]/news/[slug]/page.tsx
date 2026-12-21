@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getNewsBySlug, getNewsIndex, getRelatedNews, normalizeLegacySlug } from "@/lib/news";
+import { categoryName, localizedTitle, localizedExcerpt, tagNames, sourceNameFor } from "@/lib/news-locale";
 import { formatSiteDate, formatSiteNumber } from "@/lib/locale-format";
 import type { Locale } from "@/content/founder-site";
 import { getProductDisplayName } from "@/content/product-portfolio";
@@ -34,6 +35,7 @@ const labels = {
     prev: "مطلب تازه‌تر",
     next: "مطلب پیشین",
     daily: "خبر روز",
+    legacyNote: "این مطلب بخشی از آرشیو سایت قبلی است و متن کامل آن در دسترس زبان فارسی منتشر شده است؛ خلاصه و عنوان انگلیسی آن در همین صفحه آمده و ترجمه متن کامل به‌تدریج اضافه می‌شود.",
   },
   en: {
     home: "Home",
@@ -49,6 +51,7 @@ const labels = {
     prev: "Newer story",
     next: "Older story",
     daily: "Daily pick",
+    legacyNote: "This article is part of the previous site's archive; its full text is published in Persian. The English title and summary appear on this page, and the full translation is being added gradually.",
   },
 } as const;
 
@@ -126,7 +129,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
   const newer = position > 0 ? index[position - 1] : null;
   const older = position >= 0 && position < index.length - 1 ? index[position + 1] : null;
   const related = getRelatedNews(post.slug, 3);
-  const relatedProducts = getRelatedNewsProducts({ title: post.title, excerpt: post.excerpt, categories: post.categories.map((c) => c.name) }, 2);
+  const relatedProducts = getRelatedNewsProducts({ title: localizedTitle(post, locale), excerpt: localizedExcerpt(post, locale), categories: post.categories.map((c) => categoryName(c, locale)) }, 2);
 
   const url = `${base}/${locale}/news/${post.slug}`;
   const headline = fa ? post.title : post.titleEn || post.title;
@@ -144,8 +147,8 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
         inLanguage: fa ? "fa-IR" : "en-US",
         datePublished: post.date,
         dateModified: post.modified || post.date,
-        articleSection: post.categories[0]?.name,
-        keywords: post.tags.map((t) => t.name).join(", "),
+        articleSection: post.categories[0] ? categoryName(post.categories[0], locale) : undefined,
+        keywords: tagNames(post.tags, locale).join(", "),
         wordCount: post.readingMinutes * 200,
         timeRequired: `PT${post.readingMinutes}M`,
         image: [`${base}/assets/profile/amir-motefaker.png`],
@@ -177,7 +180,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
         itemListElement: [
           { "@type": "ListItem", position: 1, name: l.home, item: `${base}/${locale}` },
           { "@type": "ListItem", position: 2, name: l.news, item: `${base}/${locale}/news` },
-          { "@type": "ListItem", position: 3, name: post.categories[0]?.name || headline, item: url },
+          { "@type": "ListItem", position: 3, name: post.categories[0] ? categoryName(post.categories[0], locale) : headline, item: url },
         ],
       },
     ],
@@ -197,7 +200,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
           {post.categories[0] ? (
             <>
               <span>/</span>
-              <b>{post.categories[0].name}</b>
+              <b>{categoryName(post.categories[0], locale)}</b>
             </>
           ) : null}
         </nav>
@@ -212,7 +215,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
             </span>
             {post.categories.slice(0, 3).map((c) => (
               <span key={c.slug} className={styles.catChip}>
-                {c.name}
+                {categoryName(c, locale)}
               </span>
             ))}
           </div>
@@ -246,10 +249,14 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
 
           {post.origin === "daily" && post.sourceUrl ? (
             <a className={styles.sourceLine} href={post.sourceUrl} target="_blank" rel="noopener noreferrer nofollow">
-              {l.source}: {post.sourceName || new URL(post.sourceUrl).hostname} ↗
+              {l.source}: {sourceNameFor(post.sourceName, locale) || new URL(post.sourceUrl).hostname} ↗
             </a>
           ) : null}
         </header>
+
+        {!fa && !post.bodyHtmlEn ? (
+          <p className={styles.langNotice}>{l.legacyNote}</p>
+        ) : null}
 
         <article
           className={styles.articleBody}
@@ -262,7 +269,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
           <div className={styles.tagRow}>
             {post.tags.slice(0, 8).map((t) => (
               <span key={t.slug}>
-                <bdi>#{t.name}</bdi>
+                <bdi>#{locale === "en" ? tagNames([t], "en")[0] : t.name}</bdi>
               </span>
             ))}
           </div>
@@ -288,8 +295,8 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
               {related.map((item) => (
                 <Link key={item.id} href={`/${locale}/news/${item.slug}`} className={styles.relatedCard}>
                   <time dateTime={item.date}>{formatSiteDate(item.date, locale)}</time>
-                  <h3>{fa ? item.title : item.titleEn || item.title}</h3>
-                  <p>{fa ? item.excerpt : item.excerptEn || item.excerpt}</p>
+                  <h3>{localizedTitle(item, locale)}</h3>
+                  <p>{localizedExcerpt(item, locale)}</p>
                 </Link>
               ))}
             </div>
