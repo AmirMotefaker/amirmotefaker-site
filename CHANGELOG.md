@@ -1,8 +1,38 @@
-# CHANGELOG — AmirMotefaker.ir (November 27 – December 20, 2026)
+# CHANGELOG — AmirMotefaker.ir (November 27 – December 21, 2026)
 
 Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
+
+## 2026-12-21 ~15:10 Tehran — V24 DEPLOYED LIVE (deploy 68b80e7f) after owner sent fresh Cloudflare API token
+
+Owner updated the Cloudflare API token (added Account Settings: Read so
+wrangler can auto-discover the account id 30d821e1…). Deploy executed:
+`wrangler pages deploy out --project-name=amirmotefaker --branch=main
+--commit-dirty=true` → deployment URL
+https://68b80e7f.amirmotefaker.pages.dev, 14038 files uploaded (1305
+reused), 46.85 s. Post-deploy verification (2026-12-21 ~14:45–15:05 UTC):
+
+- Route sweep: /, /fa, /en, /fa/notes, /fa/thesis, /en/thesis, /fa/news,
+  /fa/products, /llms.txt, /sitemap.xml, /robots.txt + all six live
+  product pages (/fa/products/{vayran,darmic,hamafza,dbaexam,vazhego,nsr})
+  ALL 200. (/fa/products/finote 404 is correct — finote is not in the
+  live six-product set; 308s are normal trailing-slash redirects.)
+- Visual verification via agent-browser + vision model (with -p):
+  footer dark mode → four tidy columns confirmed (brand+socials /
+  flagship products / quick links / contact), no clipping or overlap;
+  footer light mode OK; /fa/thesis full-page light + dark → hero,
+  pull-quote, narrative, AI section, beliefs, FAQ, CTA all professional,
+  contrast good in both modes, no unreadable or overlapping text. The
+  vision model's "beliefs numbered 4→1" note is a false positive — the
+  code renders ۱..۴ ascending in RTL order.
+- SEO/GEO live checks: llms.txt served (entity summary, canonical pages
+  incl. /fa/thesis, facts, contact), robots.txt with full AI-crawler
+  allowlist (GPTBot, OAI-SearchBot, ClaudeBot/‑SearchBot/‑User,
+  Perplexity*, Google-Extended, meta-externalagent, Applebot-Extended,
+  Amazonbot, MistralAI-User …), sitemap.xml 200.
+- status/history.json + apps/web/public/status/history.json refreshed in
+  both copies: lastDeploy cloudflare-pages/v24, uptime 100%, entry green.
 
 ## 2026-12-20 ~13:30 Tehran — V24: footer content reorganization (four tidy columns), professional «نگاه من» redesign with full SEO+GEO, site-wide SEO/GEO audit pass — BUILT & VERIFIED LOCALLY, deploy pending fresh Cloudflare token
 
