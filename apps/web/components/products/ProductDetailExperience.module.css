@@ -59,3 +59,16 @@
 :global(html[data-theme="light"]) .solutionCard{
   background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 9%,#fff),rgba(255,255,255,.8));
 }
+
+/* ===== v26 (2026-12-21): internal backlinks — newsroom & notes on product pages ===== */
+.relatedContentGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.relatedContentCard{min-height:150px;padding:20px;border:1px solid var(--border);border-radius:22px;background:rgba(255,255,255,.025);display:flex;flex-direction:column;justify-content:space-between;gap:10px;transition:.22s}
+.relatedContentCard:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--accent) 45%,var(--border));background:color-mix(in srgb,var(--accent) 6%,rgba(255,255,255,.025))}
+.relatedContentCard span{font-family:var(--font-en);color:var(--accent);font-size:11px;font-weight:800}
+.relatedContentCard strong{font-size:15px;line-height:1.7;font-weight:650}
+.relatedContentCard em{font-style:normal;color:var(--muted);font-size:12px}
+:global(html[data-theme="light"]) .relatedContentCard{background:rgba(255,255,255,.82)}
+:global(html[data-theme="light"]) .relatedContentCard:hover{background:#fff}
+:global(html[data-theme="light"]) .relatedContentCard span{color:color-mix(in srgb,var(--accent) 50%,#23304d)}
+:global(html[data-theme="light"]) .relatedContentCard em{color:#454f66}
+@media(max-width:620px){.relatedContentGrid{grid-template-columns:1fr}}

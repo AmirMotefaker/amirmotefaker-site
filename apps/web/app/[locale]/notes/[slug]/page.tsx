@@ -8,6 +8,8 @@ import {
   type DailyNote,
 } from "@/lib/daily-notes";
 import { founder, type Locale } from "@/content/founder-site";
+import { getRelatedNewsForNote, getRelatedProductsForNote, interlinkBodyHtml } from "@/lib/interlink";
+import { getProductDisplayName } from "@/content/product-portfolio";
 import { formatSiteDate, formatSiteNumber } from "@/lib/locale-format";
 import PageBackdrop from "@/components/founder/PageBackdrop";
 import styles from "./NoteArticle.module.css";
@@ -56,6 +58,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       tags: note.tags,
       locale: fa ? "fa_IR" : "en_US",
       alternateLocale: fa ? ["en_US"] : ["fa_IR"],
+      images: [{ url: "/assets/profile/amir-motefaker.png", width: 1024, height: 1024, alt: title }],
     },
     twitter: { card: "summary_large_image", title, description },
   };
@@ -73,6 +76,8 @@ function labels(locale: Locale): Labels {
     editorRating: "امتیاز تحریریه",
     outOf: "از ۵",
     related: "یادداشت‌های دیگر",
+    relatedNews: "در اخبار فناوری",
+    relatedProducts: "محصولات مرتبط",
     readSource: "مطالعه گزارش اصلی",
     daily: "یادداشت روزانه",
   };
@@ -85,6 +90,8 @@ function labels(locale: Locale): Labels {
     editorRating: "Editorial rating",
     outOf: "of 5",
     related: "More notes",
+    relatedNews: "In technology news",
+    relatedProducts: "Related products",
     readSource: "Read the original report",
     daily: "Daily note",
   };
@@ -101,11 +108,16 @@ export default async function NoteArticlePage({ params }: { params: Promise<{ lo
 
   const headline = fa ? note.titleFa : note.titleEn;
   const description = fa ? note.excerptFa : note.excerptEn;
-  const bodyHtml = fa ? note.bodyHtmlFa : note.bodyHtmlEn;
   const readingMinutes = fa ? note.readingMinutesFa : note.readingMinutesEn;
   const category = fa ? note.categoryFa : note.categoryEn;
   const url = `${base}/${locale}/notes/${note.slug}`;
   const related = getRelatedDailyNotes(note.slug, 2);
+  // v26: internal backlinks — related news stories + portfolio products, and
+  // in-body links on the first mention of a product / thesis / section.
+  const relatedNews = getRelatedNewsForNote(note, 2);
+  const relatedProducts = getRelatedProductsForNote(note, 2);
+  const rawBody = fa ? note.bodyHtmlFa : note.bodyHtmlEn;
+  const bodyHtml = interlinkBodyHtml(rawBody, locale, url);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -234,6 +246,35 @@ export default async function NoteArticlePage({ params }: { params: Promise<{ lo
               <a href={note.sourceUrl} target="_blank" rel="noopener noreferrer" className={styles.sourceLink}>
                 {l.readSource} ↗
               </a>
+            </aside>
+          ) : null}
+
+          {relatedNews.length ? (
+            <aside className={styles.relatedNewsBox}>
+              <span>{l.relatedNews}</span>
+              <ul>
+                {relatedNews.map((item) => (
+                  <li key={item.slug}>
+                    <Link href={`/${locale}/news/${item.slug}`}>
+                      <strong>{fa ? item.title : item.titleEn || item.title}</strong>
+                      <em>{formatSiteDate(item.date, locale)}</em>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </aside>
+          ) : null}
+
+          {relatedProducts.length ? (
+            <aside className={styles.relatedProductsBox}>
+              <span>{l.relatedProducts}</span>
+              <div>
+                {relatedProducts.map((product) => (
+                  <Link key={product.slug} href={`/${locale}/products/${product.slug}`}>
+                    {getProductDisplayName(product, locale)} ↗
+                  </Link>
+                ))}
+              </div>
             </aside>
           ) : null}
 

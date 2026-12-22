@@ -113,6 +113,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       siteName: fa ? "امیر متفکر، علاقه‌مند به فناوری" : "Amir Motefaker, Tech-savvy",
       locale: fa ? "fa_IR" : "en_US",
       alternateLocale: fa ? ["en_US"] : ["fa_IR"],
+      images: [{ url: "/assets/profile/amir-motefaker.png", width: 1024, height: 1024, alt: fa ? "اخبار فناوری امیر متفکر" : "Amir Motefaker technology news" }],
     },
     twitter: { card: "summary_large_image", title, description },
   };

@@ -101,5 +101,28 @@ export function getDailyNoteBySlug(slug: string): DailyNote | null {
 }
 
 export function getRelatedDailyNotes(slug: string, limit = 3): DailyNote[] {
-  return getDailyNotes().filter((n) => n.slug !== slug).slice(0, limit);
+  const current = getDailyNoteBySlug(slug);
+  const candidates = getDailyNotes().filter((n) => n.slug !== slug);
+  if (!current) return candidates.slice(0, limit);
+  // v26: rank related notes by shared tags + category/topic words instead of
+  // plain recency, so the sidebar links are topically relevant backlinks.
+  const currentWords = new Set(
+    `${current.titleFa} ${current.titleEn} ${current.categoryFa} ${current.categoryEn} ${current.tags.join(" ")}`
+      .toLowerCase()
+      .split(/[^\p{L}\p{N}]+/u)
+      .filter((w) => w.length >= 3),
+  );
+  const scored = candidates
+    .map((note) => {
+      const words = `${note.titleFa} ${note.titleEn} ${note.categoryFa} ${note.categoryEn} ${note.tags.join(" ")}`
+        .toLowerCase()
+        .split(/[^\p{L}\p{N}]+/u)
+        .filter((w) => w.length >= 3);
+      const score = words.reduce((sum, w) => sum + (currentWords.has(w) ? 1 : 0), 0);
+      return { note, score };
+    })
+    .sort((a, b) => b.score - a.score || b.note.publishedAt.localeCompare(a.note.publishedAt));
+  const top = scored.filter((entry) => entry.score >= 2).slice(0, limit);
+  if (top.length) return top.map((entry) => entry.note);
+  return candidates.slice(0, limit);
 }

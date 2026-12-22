@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       canonical,
       languages: { "fa-IR": `${base}/fa/products`, "en-US": `${base}/en/products`, "x-default": `${base}/en/products` },
     },
-    openGraph: { title, description, url: canonical, type: "website", locale: fa ? "fa_IR" : "en_US", alternateLocale: fa ? ["en_US"] : ["fa_IR"] },
+    openGraph: { title, description, url: canonical, type: "website", locale: fa ? "fa_IR" : "en_US", alternateLocale: fa ? ["en_US"] : ["fa_IR"], images: [{ url: "/assets/profile/amir-motefaker.png", width: 1024, height: 1024, alt: fa ? "محصولات امیر متفکر" : "Amir Motefaker products" }] },
     twitter: { card: "summary_large_image", title, description },
   };
 }

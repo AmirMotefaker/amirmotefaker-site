@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getNewsBySlug, getNewsIndex, getRelatedNews, normalizeLegacySlug } from "@/lib/news";
+import { getRelatedNotesForNews, interlinkBodyHtml } from "@/lib/interlink";
 import { categoryName, localizedTitle, localizedExcerpt, tagNames, sourceNameFor } from "@/lib/news-locale";
 import { formatSiteDate, formatSiteNumber } from "@/lib/locale-format";
 import type { Locale } from "@/content/founder-site";
@@ -27,6 +28,7 @@ const labels = {
     readingTime: "دقیقه مطالعه",
     source: "منبع خبر",
     related: "مطالب مرتبط",
+    relatedNotes: "یادداشت‌های مرتبط",
     portfolioLink: "پیوند با پرتفوی محصولات",
     back: "بازگشت به آرشیو",
     editorNote: "جمع‌بندی تحریریه",
@@ -43,6 +45,7 @@ const labels = {
     readingTime: "min read",
     source: "Source",
     related: "Related stories",
+    relatedNotes: "Related notes",
     portfolioLink: "Linked portfolio products",
     back: "Back to archive",
     editorNote: "Editorial summary",
@@ -134,7 +137,10 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
   const url = `${base}/${locale}/news/${post.slug}`;
   const headline = fa ? post.title : post.titleEn || post.title;
   const description = (fa ? post.excerpt : post.excerptEn) || post.excerpt;
-  const bodyHtml = fa ? post.bodyHtml : post.bodyHtmlEn || post.bodyHtml;
+  // v26: internal backlinks — first mentions of products/thesis/sections
+  // inside the body become real links to those pages.
+  const bodyHtml = interlinkBodyHtml(fa ? post.bodyHtml : post.bodyHtmlEn || post.bodyHtml, locale, url);
+  const relatedNotes = getRelatedNotesForNews(post, 2);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -297,6 +303,21 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
                   <time dateTime={item.date}>{formatSiteDate(item.date, locale)}</time>
                   <h3>{localizedTitle(item, locale)}</h3>
                   <p>{localizedExcerpt(item, locale)}</p>
+                </Link>
+              ))}
+            </div>
+          </section>
+        ) : null}
+
+        {relatedNotes.length ? (
+          <section className={styles.relatedNews}>
+            <h2>{l.relatedNotes}</h2>
+            <div>
+              {relatedNotes.map((item) => (
+                <Link key={item.slug} href={`/${locale}/notes/${item.slug}`} className={styles.relatedCard}>
+                  <time dateTime={item.publishedAt}>{formatSiteDate(item.publishedAt, locale)}</time>
+                  <h3>{fa ? item.titleFa : item.titleEn}</h3>
+                  <p>{fa ? item.excerptFa : item.excerptEn}</p>
                 </Link>
               ))}
             </div>

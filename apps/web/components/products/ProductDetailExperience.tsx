@@ -22,7 +22,18 @@ function lifecycle(status: Product["status"], locale: Locale) {
   return labels[locale][status];
 }
 
-export default function ProductDetailExperience({ locale, product }: { locale: Locale; product: Product }) {
+export type ProductRelatedLink = { href: string; title: string; meta: string; kind: "news" | "note" };
+
+export default function ProductDetailExperience({
+  locale,
+  product,
+  relatedContent = [],
+}: {
+  locale: Locale;
+  product: Product;
+  /** v26: internal backlinks into news + notes, computed at build time. */
+  relatedContent?: ProductRelatedLink[];
+}) {
   const fa = locale === "fa";
   const name = getProductDisplayName(product, locale);
   const description = clean(fa ? product.shortDescriptionFa : product.shortDescriptionEn);
@@ -154,6 +165,25 @@ export default function ProductDetailExperience({ locale, product }: { locale: L
             <h2>{fa ? "حوزه‌های مرتبط با این محصول" : "Topics around this product"}</h2>
           </div>
           <div className={styles.topics}>{topics.map((topic) => <span key={topic}>{topic}</span>)}</div>
+        </section>
+      ) : null}
+
+      {relatedContent.length ? (
+        <section className={`wrap ${styles.section}`}>
+          <div className={styles.heading}>
+            <span>{fa ? "در سایت" : "ELSEWHERE ON THIS SITE"}</span>
+            <h2>{fa ? "از اخبار فناوری و یادداشت‌ها" : "From the newsroom and notes"}</h2>
+            <p>{fa ? "مطالب مرتبط این محصول در آرشیو خبر و یادداشت‌های امیر متفکر." : "Related coverage of this product across Amir Motefaker's news archive and notes."}</p>
+          </div>
+          <div className={styles.relatedContentGrid}>
+            {relatedContent.map((item) => (
+              <Link key={item.href} href={item.href} className={styles.relatedContentCard}>
+                <span>{item.kind === "news" ? (fa ? "خبر" : "News") : fa ? "یادداشت" : "Note"}</span>
+                <strong>{item.title}</strong>
+                <em>{item.meta}</em>
+              </Link>
+            ))}
+          </div>
         </section>
       ) : null}
 

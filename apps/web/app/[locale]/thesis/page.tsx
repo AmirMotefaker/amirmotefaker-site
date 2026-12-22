@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
-import ThesisPageV2, { thesisFaq } from "@/components/founder/ThesisPageV2";
+import ThesisPageV2, { thesisFaq, type ThesisRelatedNote } from "@/components/founder/ThesisPageV2";
+import { getThesisNotes } from "@/lib/interlink";
+import { formatSiteDate } from "@/lib/locale-format";
 import type { Locale } from "@/content/founder-site";
 
 const base = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
@@ -70,6 +72,14 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
     : "Amir Motefaker's framework for building products and technology systems: problem before technology, product before presentation, systems before features.";
   const image = `${base}/assets/profile/amir-motefaker.png`;
 
+  // v26: internal backlinks — thesis principles grounded in real notes.
+  const relatedNotes: ThesisRelatedNote[] = getThesisNotes(3).map((note) => ({
+    href: `/${locale}/notes/${note.slug}`,
+    title: fa ? note.titleFa : note.titleEn,
+    excerpt: fa ? note.excerptFa : note.excerptEn,
+    date: formatSiteDate(note.publishedAt, locale),
+  }));
+
   const graph = {
     "@context": "https://schema.org",
     "@graph": [
@@ -116,5 +126,5 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
     ],
   };
 
-  return <><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(graph) }} /><ThesisPageV2 locale={locale} /></>;
+  return <><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(graph) }} /><ThesisPageV2 locale={locale} relatedNotes={relatedNotes} /></>;
 }

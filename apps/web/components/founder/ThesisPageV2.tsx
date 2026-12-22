@@ -60,7 +60,9 @@ const ArrowIcon = () => (
   <svg viewBox="0 0 20 20" className={styles.aiCardArrow} aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5"/></svg>
 );
 
-export default function ThesisPageV2({ locale }: { locale: Locale }) {
+export type ThesisRelatedNote = { href: string; title: string; excerpt: string; date: string };
+
+export default function ThesisPageV2({ locale, relatedNotes = [] }: { locale: Locale; relatedNotes?: ThesisRelatedNote[] }) {
   const fa = locale === "fa";
   const productsBase = `/${locale}/products`;
   return (
@@ -187,6 +189,26 @@ export default function ThesisPageV2({ locale }: { locale: Locale }) {
             ))}
           </div>
         </section>
+
+        {relatedNotes.length ? (
+          <section className={styles.section} aria-labelledby="thesis-notes">
+            <div className={styles.sectionHead}>
+              <h2 id="thesis-notes">{fa ? "برای مطالعه بیشتر کدام یادداشت‌ها؟" : "Which notes are worth reading next?"}</h2>
+              <p className={styles.answer}>{fa
+                ? "این یادداشت‌ها هر یک، یکی از اصول این صفحه را در یک موضوع واقعی می‌آزمایند: از اقتصاد واحد قابلیت‌های هوش مصنوعی تا ایمنی مدل در تیم‌های کوچک."
+                : "Each of these notes tests one of the principles on this page against a real topic: from the unit economics of AI features to model safety in small teams."}</p>
+            </div>
+            <div className={styles.noteGrid}>
+              {relatedNotes.map((note) => (
+                <Link key={note.href} href={note.href} className={styles.noteCard}>
+                  <span>{note.date}</span>
+                  <strong>{note.title}</strong>
+                  <p>{note.excerpt}</p>
+                </Link>
+              ))}
+            </div>
+          </section>
+        ) : null}
 
         <section className={styles.cta} aria-labelledby="thesis-cta">
           <h2 id="thesis-cta">{fa ? "محصولات، آزمون واقعی این نگاه هستند." : "Products are where this thesis gets tested."}</h2>

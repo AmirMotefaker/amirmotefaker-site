@@ -17,6 +17,14 @@ const productKeywords: Record<string, string[]> = {
   tasvia: ["fintech", "payment settlement", "merchant payment", "sub-merchant", "banking", "فین تک", "فین‌تک", "تسویه پرداخت", "پرداخت پذیرنده", "بانکداری"],
   restyar: ["restaurant technology", "restaurant management", "cafe management", "hospitality technology", "foodtech", "مدیریت رستوران", "مدیریت کافه", "فودتک"],
   primesys: ["enterprise technology", "computer vision", "face recognition", "license plate recognition", "aidc", "rfid", "فناوری سازمانی", "بینایی ماشین", "تشخیص چهره", "پلاک‌خوان", "آراف‌آیدی"],
+  // v26: the six newer live products — so every news article that touches
+  // their domain gets a real backlink into the portfolio.
+  vayran: ["tourism technology", "travel tech", "trip planning", "ai travel", "travel guide", "hotel booking", "گردشگری", "هوش مصنوعی گردشگری", "برنامه‌ریزی سفر", "راهنمای سفر", "سفر", "گردشگر", "هتل", "بلیط"],
+  darmic: ["digital health", "health tech", "medical ai", "clinical ai", "medical assistant", "telemedicine", "سلامت دیجیتال", "هوش مصنوعی پزشکی", "پزشکی", "پزشک", "درمان", "سلامت", "دارو"],
+  hamafza: ["b2b", "business networking", "referral", "business event", "professional network", "شبکه‌سازی", "ارجاع", "کسب‌وکار شبکه"],
+  dbaexam: ["dba", "doctorate", "mba", "phd", "exam prep", "question bank", "pmbok", "دکتری", "آزمون دکتری", "مدیریت کسب‌وکار", "آزمون آنلاین"],
+  vazhego: ["teleprompter", "script prompter", "content creator", "creator tool", "camera presentation", "تله‌پرامپتر", "واژه‌گو", "سازندگان محتوا", "اجرای متن"],
+  nsr: ["nasr", "it consulting", "computer guild", "consultant directory", "license verification", "نصر", "نظام صنفی", "مشاوران نصر", "استعلام پروانه"],
 };
 
 function normalize(value: string) {

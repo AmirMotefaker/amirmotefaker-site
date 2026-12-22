@@ -303,6 +303,90 @@
   border-color: var(--cyan);
 }
 
+/* ---------------- v26: internal backlink boxes ---------------- */
+
+.relatedNewsBox,
+.relatedProductsBox {
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 22px 26px;
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 36px;
+}
+
+.relatedNewsBox > span,
+.relatedProductsBox > span {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--cyan);
+}
+
+.relatedNewsBox ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.relatedNewsBox li a {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: var(--text);
+}
+
+.relatedNewsBox li strong {
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.7;
+  transition: color 0.25s var(--ease);
+}
+
+/* v26: visible link affordance — items read as clickable in both themes. */
+.relatedNewsBox li a::after {
+  content: "↗";
+  font-size: 12px;
+  color: var(--cyan);
+  width: fit-content;
+}
+
+.relatedNewsBox li a:hover strong {
+  color: var(--cyan);
+}
+
+.relatedNewsBox li em {
+  font-style: normal;
+  font-size: 12px;
+  color: var(--text-faint);
+}
+
+.relatedProductsBox > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.relatedProductsBox > div a {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  padding: 7px 14px;
+  transition: color 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+
+.relatedProductsBox > div a:hover {
+  color: var(--cyan);
+  border-color: var(--cyan);
+}
+
 /* ---------------- author box ---------------- */
 
 .authorBox {

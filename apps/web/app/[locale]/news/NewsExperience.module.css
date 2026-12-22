@@ -634,6 +634,11 @@
   color: var(--v14-accent);
 }
 
+/* v26: teal on white is low-contrast in light mode (vision-verified). */
+:global(html[data-theme="light"]) .relatedProducts > span {
+  color: color-mix(in srgb, var(--v14-accent) 45%, #23304d);
+}
+
 .relatedProducts > div {
   display: flex;
   flex-wrap: wrap;
@@ -663,6 +668,19 @@
   font-size: 20px;
   font-weight: 800;
   margin: 0 0 12px;
+  /* v26: explicit heading color — inherited muted gray washed out against
+     the light backdrop in both themes (vision-verified). */
+  color: var(--v14-text);
+}
+
+.relatedNews h2::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 2px;
+  margin-top: 8px;
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--v14-accent) 65%, transparent);
 }
 
 .relatedNews > div {

@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     description,
     keywords: fa ? ["یادداشت امیر متفکر", "هوش مصنوعی", "ساخت محصول", "استراتژی محصول", "کارآفرینی فناوری", "بازار فناوری"] : ["Amir Motefaker notes", "artificial intelligence", "product building", "product strategy", "technology entrepreneurship", "technology market"],
     alternates: { canonical, languages: { "fa-IR": `${base}/fa/notes`, "en-US": `${base}/en/notes`, "x-default": `${base}/en/notes` } },
-    openGraph: { title, description, url: canonical, type: "website", locale: fa ? "fa_IR" : "en_US", alternateLocale: fa ? ["en_US"] : ["fa_IR"] },
+    openGraph: { title, description, url: canonical, type: "website", locale: fa ? "fa_IR" : "en_US", alternateLocale: fa ? ["en_US"] : ["fa_IR"], images: [{ url: "/assets/profile/amir-motefaker.png", width: 1024, height: 1024, alt: fa ? "یادداشت‌های امیر متفکر" : "Amir Motefaker notes" }] },
     twitter: { card: "summary_large_image", title, description },
   };
 }

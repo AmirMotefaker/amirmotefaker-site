@@ -288,3 +288,20 @@
   .faqItem{padding:20px 20px}
   .listItem{padding:20px}
 }
+
+/* ---------------------------------------------------------------- v26 notes */
+/* Related-notes backlink grid: same card language as FAQ / principle cards. */
+.noteGrid{display:grid;gap:12px}
+.noteCard{
+  display:flex;flex-direction:column;gap:8px;
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:22px 24px;
+  background:var(--surface);
+  transition:border-color .25s var(--ease), transform .25s var(--ease);
+}
+.noteCard:hover{border-color:var(--cyan);transform:translateY(-3px)}
+.noteCard span{font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;color:var(--text-faint)}
+.noteCard strong{font-size:15.5px;font-weight:650;line-height:1.7}
+.noteCard p{margin:0;font-size:13.5px;line-height:1.9;color:var(--text-dim)}
+@media(min-width:900px){.noteGrid{grid-template-columns:repeat(3,minmax(0,1fr))}.noteCard{padding:24px 26px}}

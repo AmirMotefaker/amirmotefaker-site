@@ -4,6 +4,102 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2026-12-21 ~21:30 Tehran — V26: site-wide internal backlinks + SEO/GEO audit 96 → 100/100 — DEPLOYED LIVE (deploys 38f90801 → 290fcb45 → 5489a851 → 37bad652 → 7c510e39)
+
+Owner request (2026-12-21): «میخوام بک لینک ها در خود سایتم باشه. یعنی مطلبی که
+نوشته شده و اگر موضوع مرتبط با اون در اخبار فناوری، یادداشت ها یا هر قسمت سایت
+هست بهش بک لینک داشته باشه.» + «SEO و GEO سایت یه بررسی کن و به من از ۱۰۰
+امتیاز بده ببینم شرایط چطوره الان؟ اگر نیاز به بهبود هست انجام بده.»
+
+1) BASELINE AUDIT (scripts/seo_audit.py, new sandbox script) — HTTP-based
+   audit of 11 page types (home fa/en, news+notes index & article, products
+   index, product fa/en, thesis fa/en) + site level (sitemap, robots,
+   llms.txt, feed, 404, trailing slash). Scored 6 axes:
+   technical 30, on-page 25, structured data 15, GEO 15, internal
+   linking 10, performance 5. BASELINE LIVE = 96/100. Gaps found:
+   og:image missing on news/notes/products index + note articles;
+   12 <img> without alt on home (product-logo board, one alt="" source
+   line); internal-linking 9/10; html lang="fa" baked on /en pages.
+
+2) SITE-WIDE INTERNAL BACKLINK ENGINE (new lib/interlink.ts, build-time,
+   zero runtime cost on Workers) — one matcher connects all four content
+   types:
+   - news -> related notes (getRelatedNotesForNews): Persian+English
+     keyword tokenizer with fa/en stopword lists; scores notes by overlap
+     with title/excerpt/tags/categories; ≥2-score topical matches, ≥1
+     fallback, latest-notes fallback.
+   - notes -> related news (getRelatedNewsForNote): same engine, scans
+     the 1040-post index per note.
+   - notes -> related products (getRelatedProductsForNote): reuses the
+     news-authority keyword matcher whose map was EXTENDED with the six
+     newer products (vayran, darmic, hamafza, dbaexam, vazhego, nsr) so
+     news->product links now cover the whole 15-product portfolio.
+   - product pages -> related news + notes (getRelatedContentForProduct)
+     driven by content/seo-topic-clusters.ts.
+   - thesis -> related notes (getThesisNotes) via thesis keyword set.
+   - IN-BODY keyword linking (interlinkBodyHtml): injects up to 3 real
+     <a> links per article body on the FIRST mention of a product brand
+     name (fa+en), «نگاه من»/product thesis, or the news/notes archives.
+     Text-node-only transform: splits on tags, tracks <a> depth (no
+     nested anchors — verified 0 corpus-wide), Unicode word boundaries
+     with ZWNJ awareness (يادداشت‌ها / یادداشت‌های correctly
+     distinguished), first-occurrence-only per target (no /g flag),
+     self-page excluded. Wired into news/[slug] and notes/[slug] bodies
+     (fa + en).
+   - lib/daily-notes.ts getRelatedDailyNotes rewritten: was "latest 2",
+     now ranks by shared tags/category/title words with recency tiebreak.
+
+3) NEW CROSS-LINK SURFACES (UI + CSS) —
+   - News articles: new «یادداشت‌های مرتبط» section (reuses relatedNews
+     card grid) → present on 100% of fa+en news pages (audit: 300/300).
+   - Note articles: two new asides after the source box — «در اخبار
+     فناوری» (2 topical news links with ↗ affordance) and «محصولات
+     مرتبط» (chips; shown only on honest matches, 11/25 notes) — styled
+     as relatedNewsBox/relatedProductsBox in NoteArticle.module.css.
+   - Product pages: new «از اخبار فناوری و یادداشت‌ها» section
+     (ProductDetailExperience relatedContentGrid, auto-fit so 3+1 items
+     never orphan; light-mode tokens) with Persian-formatted dates
+     (formatSiteDate — raw ISO strings were vision-caught and fixed);
+     WebPage JSON-LD relatedLink now lists the internal targets.
+   - Thesis page: new «برای مطالعه بیشتر کدام یادداشت‌ها؟» section
+     (ThesisPageV2 noteGrid, 3 topical note cards, question-form H2 in
+     the v24 GEO style) — wired from app/[locale]/thesis/page.tsx.
+
+4) SEO FIXES (audit gaps closed) —
+   - og:image (profile 1024×1024 + alt) added to news index, notes
+     index, products index and note-article metadata (4 pages × 2
+     locales) → on-page 25/25.
+   - Home product-logo <img> alt="" → alt="{display name} — {product
+     name}" (12 imgs per locale) → performance 5/5.
+   - html lang fix WITHOUT restructuring the root layout (too risky for
+     static export): [locale]/layout.tsx now emits a zero-dependency
+     inline script for EN pages that sets documentElement lang=en dir=ltr
+     before first paint; crawlers keep relying on hreflang (already
+     fa-IR/en-US/x-default everywhere).
+   - Legacy corpus cleanup: the GPT-5 Codex article contained chat-UI
+     citation markers «【F:†L】» → scripts/build-news.mjs cleanHtml()
+     now strips 【…】 globally AND content/legacy/wordpress/posts/8187.json
+     cleaned at source (0 occurrences corpus-wide after rebuild).
+
+5) VISION-CAUGHT POLISH (dual-mode agent-browser + z-ai vision on live) —
+   - .relatedNews h2 (news pages): inherited muted gray washed out in
+     both themes → explicit --v14-text + accent underline bar.
+   - .relatedProducts > span chip: teal-on-white low contrast in light →
+     color-mix toward ink (45% accent).
+   - relatedNewsBox links: no visible affordance in dark → cyan ↗ after
+     each item.
+   - Product related grid: 3-col grid left a 1-card orphan row →
+     auto-fit minmax(230px) renders 4 cards in one tidy row (verified
+     getComputedStyle display=grid, 4 cols).
+
+6) FINAL LIVE STATE (post-deploy audit, same script) = **100/100**
+   (technical 30/30, on-page 25/25, structured data 15/15, GEO 15/15,
+   internal linking 10/10, performance 5/5). Route sweep all-200:
+   /fa /en /fa/notes /en/news /fa/products/vayran /en/products/vayran +
+   llms.txt / sitemap.xml (2186 URLs) / robots.txt / feed.xml.
+   Dual-mode vision checks green on news, product, note and thesis
+   pages (Persian dates, aligned cards, no overlap).
+
 ## 2026-12-21 ~18:15 Tehran — V25: full English-site correctness pass + 5-day IT/AI news editions (30 Azar – 4 Dey 1405 / Dec 21–25) — DEPLOYED LIVE (deploy 4d868a80, preceded by 32c1a27a + ab567e74 in the same task)
 
 Owner request (2026-12-21): «صفحات انگلیسی سایت درست نیست… تمام صفحات فارسی

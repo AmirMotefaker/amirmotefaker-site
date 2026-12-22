@@ -4,6 +4,9 @@ import ProductDetailExperience from "@/components/products/ProductDetailExperien
 import { getProductDisplayName } from "@/content/product-portfolio";
 import { finalPublicProductPortfolio, getFinalPublicProduct } from "@/content/final-public-product-portfolio";
 import { getProductTopicCluster } from "@/content/seo-topic-clusters";
+import { getRelatedContentForProduct } from "@/lib/interlink";
+import { formatSiteDate } from "@/lib/locale-format";
+import type { ProductRelatedLink } from "@/components/products/ProductDetailExperience";
 import type { Locale } from "@/content/founder-site";
 
 const base = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
@@ -70,6 +73,22 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
   const displayName = getProductDisplayName(product, locale);
   const cluster = getProductTopicCluster(product.slug, locale);
   const pageUrl = `${base}/${locale}/products/${product.slug}`;
+  // v26: internal backlinks — most relevant news stories and daily notes.
+  const related = getRelatedContentForProduct(product.slug, locale, 3);
+  const relatedContent: ProductRelatedLink[] = [
+    ...related.news.map((post) => ({
+      href: `/${locale}/news/${post.slug}`,
+      title: fa ? post.title : post.titleEn || post.title,
+      meta: formatSiteDate(post.date, locale),
+      kind: "news" as const,
+    })),
+    ...related.notes.map((note) => ({
+      href: `/${locale}/notes/${note.slug}`,
+      title: fa ? note.titleFa : note.titleEn,
+      meta: formatSiteDate(note.publishedAt, locale),
+      kind: "note" as const,
+    })),
+  ].slice(0, 4);
   const verifiedProductUrl = product.domain ? `https://${product.domain.toLowerCase()}` : undefined;
   const personId = `${base}/${locale}/#person`;
   const websiteId = `${base}/${locale}/#website`;
@@ -109,7 +128,10 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
     mainEntity: { "@id": `${pageUrl}#product` },
     author: { "@id": personId },
     citation: verifiedProductUrl ? [verifiedProductUrl] : undefined,
-    relatedLink: verifiedProductUrl ? [verifiedProductUrl] : undefined,
+    relatedLink: [
+      ...relatedContent.map((item) => `${base}${item.href}`),
+      ...(verifiedProductUrl ? [verifiedProductUrl] : []),
+    ],
     keywords: cluster,
   };
 
@@ -152,7 +174,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <ProductDetailExperience locale={locale} product={product} />
+      <ProductDetailExperience locale={locale} product={product} relatedContent={relatedContent} />
     </>
   );
 }

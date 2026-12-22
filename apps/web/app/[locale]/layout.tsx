@@ -156,6 +156,18 @@ export default async function LocaleLayout({ children, params }: { children: Rea
 
   return (
     <FounderShell locale={locale}>
+      {/* v26: the static export bakes lang="fa" dir="rtl" into every page from
+          the root layout; this zero-dependency inline script corrects lang/dir
+          for English pages before first paint (crawlers rely on hreflang,
+          which every page already declares fa-IR / en-US / x-default). */}
+      {fa ? null : (
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "(function(){var d=document.documentElement;if(d.getAttribute('lang')!=='en')d.setAttribute('lang','en');if(d.getAttribute('dir')!=='ltr')d.setAttribute('dir','ltr');})();",
+          }}
+        />
+      )}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(graph) }} />
       {children}
     </FounderShell>

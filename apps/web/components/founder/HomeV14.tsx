@@ -256,7 +256,7 @@ export default function HomeV14({ locale }: { locale: Locale }) {
                 <span className={styles.boardMonogram} data-hue={index % 6} data-has-logo={hasLogo ? "1" : undefined}>
                   {hasLogo ? (
                     /* eslint-disable-next-line @next/next/no-img-element */
-                    <img src={`/assets/logos/${product.slug}.png`} alt="" width={30} height={30} loading="lazy" decoding="async" />
+                    <img src={`/assets/logos/${product.slug}.png`} alt={`${name} — ${product.name}`} width={30} height={30} loading="lazy" decoding="async" />
                   ) : (
                     monogram
                   )}

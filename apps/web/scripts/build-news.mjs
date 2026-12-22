@@ -61,6 +61,10 @@ function stripClasses(html) {
 
 function cleanHtml(raw) {
   let html = stripClasses(raw || "");
+  // v26: strip chat-UI citation markers (【F:†L】-style) that leaked into a
+  // legacy article body — meaningless brackets for web readers and screen
+  // readers alike.
+  html = html.replace(/【[^】]*】/g, "");
   // Drop tags (with content) we never want.
   for (const tag of DROP_WITH_CONTENT) {
     const re = new RegExp(`<${tag}(\\s[^>]*)?>[\\s\\S]*?<\\/${tag}>`, "gi");
