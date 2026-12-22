@@ -23,16 +23,20 @@ function lifecycle(status: Product["status"], locale: Locale) {
 }
 
 export type ProductRelatedLink = { href: string; title: string; meta: string; kind: "news" | "note" };
+export type ProductTopicHubMap = Record<string, string>;
 
 export default function ProductDetailExperience({
   locale,
   product,
   relatedContent = [],
+  topicHubs = {},
 }: {
   locale: Locale;
   product: Product;
   /** v26: internal backlinks into news + notes, computed at build time. */
   relatedContent?: ProductRelatedLink[];
+  /** v27: map of cluster-topic label -> canonical news topic hub slug. */
+  topicHubs?: ProductTopicHubMap;
 }) {
   const fa = locale === "fa";
   const name = getProductDisplayName(product, locale);
@@ -164,7 +168,19 @@ export default function ProductDetailExperience({
             <span>{fa ? "موضوعات مرتبط" : "RELATED TOPICS"}</span>
             <h2>{fa ? "حوزه‌های مرتبط با این محصول" : "Topics around this product"}</h2>
           </div>
-          <div className={styles.topics}>{topics.map((topic) => <span key={topic}>{topic}</span>)}</div>
+          {/* v27: cluster topics link to their canonical news hubs when matched */}
+          <div className={styles.topics}>
+            {topics.map((topic) => {
+              const hub = topicHubs[topic];
+              return hub ? (
+                <Link key={topic} href={`/${locale}/news/topics/${hub}`} className={styles.topicLink}>
+                  {topic} <b aria-hidden>↗</b>
+                </Link>
+              ) : (
+                <span key={topic}>{topic}</span>
+              );
+            })}
+          </div>
         </section>
       ) : null}
 

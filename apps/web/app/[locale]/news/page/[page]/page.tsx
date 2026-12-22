@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getNewsPage, getNewsCount } from "@/lib/news";
-import { categoryName, localizedTitle, localizedExcerpt } from "@/lib/news-locale";
+import { topicsForPost, getTopicCounts } from "@/lib/news-topics";
+import TopicCloud from "@/components/news/TopicCloud";
+import { localizedTitle, localizedExcerpt } from "@/lib/news-locale";
 import { formatSiteDate, formatSiteNumber } from "@/lib/locale-format";
 import type { Locale } from "@/content/founder-site";
 import NewsSearchTrigger from "@/components/news/NewsSearchTrigger";
@@ -39,6 +41,7 @@ const labels = {
     next: "بعدی",
     daily: "خبر روز",
     newsroom: "تحریریه فناوری",
+    topicsCloud: "دسته‌بندی‌های خبری",
   },
   en: {
     title: "Technology & AI News",
@@ -49,6 +52,7 @@ const labels = {
     next: "Next",
     daily: "Daily pick",
     newsroom: "TECH NEWSROOM",
+    topicsCloud: "News topics",
   },
 } as const;
 
@@ -133,6 +137,7 @@ export default async function NewsListPage({ params }: { params: Promise<{ local
   if (page !== requested || requested < 2) notFound();
 
   const pageHref = (n: number) => (n === 1 ? `/${locale}/news` : `/${locale}/news/page/${n}`);
+  const topicCounts = new Map(getTopicCounts().map(({ topic, count }) => [topic.slug, count]));
   // desktop window: first, neighbours, last ، mobile window drops the leading
   // "1 …" pair on deep pages so the pill row always fits a 360px phone
   const desktopPages = [...new Set([1, page - 1, page, page + 1, totalPages])]
@@ -160,6 +165,9 @@ export default async function NewsListPage({ params }: { params: Promise<{ local
       </section>
 
       <section className={`wrap ${styles.body}`}>
+        {/* v27: canonical topic hubs reachable from every archive page */}
+        <TopicCloud locale={locale} title={l.topicsCloud} counts={topicCounts} />
+
         <div className={styles.grid}>
           {posts.map((post) => (
             <article key={post.id} className={styles.card}>
@@ -174,8 +182,8 @@ export default async function NewsListPage({ params }: { params: Promise<{ local
                 <h3>{localizedTitle(post, locale)}</h3>
                 <p>{localizedExcerpt(post, locale)}</p>
                 <div className={styles.cardTags}>
-                  {post.categories.slice(0, 2).map((c) => (
-                    <span key={c.slug}>{categoryName(c, locale)}</span>
+                  {topicsForPost(post).slice(0, 2).map((t) => (
+                    <span key={t.slug}>{fa ? t.nameFa : t.nameEn}</span>
                   ))}
                   {post.origin === "daily" ? <span className={styles.dailyChip}>{l.daily}</span> : null}
                 </div>

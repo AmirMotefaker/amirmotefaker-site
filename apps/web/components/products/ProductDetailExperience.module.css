@@ -72,3 +72,4 @@
 :global(html[data-theme="light"]) .relatedContentCard span{color:color-mix(in srgb,var(--accent) 50%,#23304d)}
 :global(html[data-theme="light"]) .relatedContentCard em{color:#454f66}
 @media(max-width:620px){.relatedContentGrid{grid-template-columns:1fr}}
+.topicLink{padding:9px 12px;border:1px solid color-mix(in srgb,var(--accent) 45%,var(--border));border-radius:999px;color:var(--accent);font-size:11px;text-decoration:none}.topicLink b{font-weight:400;opacity:.6}.topicLink:hover{background:color-mix(in srgb,var(--accent) 8%,transparent)}

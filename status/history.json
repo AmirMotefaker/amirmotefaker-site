@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-22T12:00:20+03:30",
+  "updatedAt": "2026-12-22T11:41:03Z",
   "intervalMinutes": 15,
   "uptimeWindowHours": 48,
   "uptime": 100.0,
   "lastDeploy": {
     "ok": true,
-    "at": "2026-12-22T12:00:20+03:30",
-    "sha": "cloudflare-pages/v26"
+    "at": "2026-12-22T11:41:03Z",
+    "sha": "cloudflare-pages/v27-c7292a92"
   },
   "entries": [
     {
@@ -49,6 +49,15 @@
       "t": "2026-12-22T12:00:20+03:30",
       "ok": true,
       "ms": 115,
+      "failed": [],
+      "https": true,
+      "dnsRecords": 2,
+      "ir": true
+    },
+    {
+      "t": "2026-12-22T11:41:03Z",
+      "ok": true,
+      "ms": 120,
       "failed": [],
       "https": true,
       "dnsRecords": 2,

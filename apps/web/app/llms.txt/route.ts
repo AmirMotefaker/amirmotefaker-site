@@ -1,6 +1,7 @@
 import { finalPublicProductPortfolio } from "@/content/final-public-product-portfolio";
 import { getProductCategory, getProductDisplayName } from "@/content/product-portfolio";
 import { getLatestNews, getNewsCount } from "@/lib/news";
+import { newsTopics, getTopicPostCount } from "@/lib/news-topics";
 import { getDailyNotes } from "@/lib/daily-notes";
 
 const base = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
@@ -46,6 +47,13 @@ export function GET() {
     return `- ${date} [${category}] ${note.titleFa}: ${base}/fa/notes/${note.slug} | ${note.titleEn}: ${base}/en/notes/${note.slug}`;
   });
 
+  // v27: the 13 canonical news topic hubs so generative engines can resolve
+  // topical clusters (GEO) — bilingual URLs and per-topic story counts.
+  const topicLines = newsTopics.map((topic) => {
+    const count = getTopicPostCount(topic.slug);
+    return `- ${topic.nameFa} / ${topic.nameEn} (${count} stories): ${base}/fa/news/topics/${topic.slug} | ${base}/en/news/topics/${topic.slug}`;
+  });
+
   const body = [
     "# Amir Motefaker ، کارآفرین، علاقه‌مند به فناوری (Entrepreneur & Tech Enthusiast)",
     "",
@@ -89,6 +97,10 @@ export function GET() {
     `- Update policy: top 5 technology/AI stories are added automatically every day with full bilingual analysis and an editorial rating (1–5) per story.`,
     "Latest headlines:",
     ...newsLines,
+    "",
+    "## News topic hubs (13 canonical categories)",
+    `- All topics: ${base}/fa/news (topic cloud on the newsroom index)`,
+    ...topicLines,
     "",
     "## Discovery feeds",
     `- Sitemap: ${base}/sitemap.xml`,

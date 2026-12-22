@@ -5,6 +5,7 @@ import { getProductDisplayName } from "@/content/product-portfolio";
 import { finalPublicProductPortfolio, getFinalPublicProduct } from "@/content/final-public-product-portfolio";
 import { getProductTopicCluster } from "@/content/seo-topic-clusters";
 import { getRelatedContentForProduct } from "@/lib/interlink";
+import { topicsForText } from "@/lib/news-topics";
 import { formatSiteDate } from "@/lib/locale-format";
 import type { ProductRelatedLink } from "@/components/products/ProductDetailExperience";
 import type { Locale } from "@/content/founder-site";
@@ -73,6 +74,13 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
   const displayName = getProductDisplayName(product, locale);
   const cluster = getProductTopicCluster(product.slug, locale);
   const pageUrl = `${base}/${locale}/products/${product.slug}`;
+  // v27: canonical news-topic hubs for this product (deep internal links):
+  // each cluster label is matched to a topic hub by the shared matcher.
+  const topicHubs: Record<string, string> = {};
+  for (const label of cluster) {
+    const match = topicsForText(label, 1)[0];
+    if (match) topicHubs[label] = match.slug;
+  }
   // v26: internal backlinks — most relevant news stories and daily notes.
   const related = getRelatedContentForProduct(product.slug, locale, 3);
   const relatedContent: ProductRelatedLink[] = [
@@ -174,7 +182,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <ProductDetailExperience locale={locale} product={product} relatedContent={relatedContent} />
+      <ProductDetailExperience locale={locale} product={product} relatedContent={relatedContent} topicHubs={topicHubs} />
     </>
   );
 }

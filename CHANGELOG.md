@@ -1,8 +1,109 @@
-# CHANGELOG — AmirMotefaker.ir (November 27 – December 21, 2026)
+# CHANGELOG — AmirMotefaker.ir (November 27 – December 22, 2026)
 
 Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
+
+## 2026-12-22 Tehran — V27: 13 canonical news topic hubs + deep internal linking — DEPLOYED LIVE (deploys cb925868 → c7292a92)
+
+Owner request (2026-12-22): «دسته بندی های خبری اینطوری باشه: (برای تمام این
+موضوعات صفحات اختصاصی داشته باشیم و لینک سازی های عمیق داخلی) فناوری اطلاعات،
+هوش مصنوعی، شبکه، امنیت اطلاعات، بازاریابی، فروش، کارآفرینی، توسعه
+کسب‌وکار، مشاوره، مدیریت، دیجیتال مارکتینگ، SEO، GEO. / تمام تغییرات با جزییات
+در گیت هاب ثبت بشه.»
+
+1) CANONICAL TOPIC TAXONOMY (new content/news-topics.ts) — the 13 owner-named
+   categories, each with fa/en chip name, page title, hero lead, SEO meta
+   description, direct category-slug map, "strong" keywords (one hit assigns,
+   +2) and "weak" keywords (+1, two hits needed). Slugs: it, ai, networking,
+   security, marketing, sales, entrepreneurship, business-development,
+   consulting, management, digital-marketing, seo, geo.
+
+2) TOPIC MATCHER (new lib/news-topics.ts, build-time only, static-export
+   safe like lib/news.ts) — maps all 1040 posts (895 legacy + 145 daily)
+   onto the 13 hubs by scoring category slugs + strong/weak keywords over a
+   ZWNJ-normalized haystack (title/titleEn/excerpt/excerptEn + category and
+   tag names/slugs, fa+en). Threshold score >= 2, up to 4 topics per post.
+   Verified distribution (1039/1040 posts get >= 1 topic): ai 987, it 664,
+   business-development 531, management 220, entrepreneurship 210, marketing
+   116, security 101, sales 97, seo 87, networking 72, digital-marketing 65,
+   consulting 63, geo 39. Single-word matches use Unicode word boundaries so
+   "ai" never matches inside "email"; multi-word terms match as phrases.
+   Public API: topicsForPost, getTopicPosts/Page/PostCount/Counts,
+   topicsForText (notes/products), topicUrl.
+
+3) DEDICATED TOPIC HUB PAGES (new routes, fa + en):
+   - /[locale]/news/topics/[slug] — 26 static pages (13 x 2 locales),
+     dynamicParams=false. Hero (topic title + lead + story count + live
+     badge), TopicCloud of all 13 topics with per-topic counts and active
+     state, lead story card + 11-card grid, pagination, related notes
+     (interlink engine), portfolio product chips, back-to-archive link.
+     Metadata: unique fa/en title + description, canonical,
+     hreflang fa-IR/en-US/x-default, OG + Twitter card. JSON-LD graph:
+     CollectionPage + ItemList (page items) + BreadcrumbList.
+   - /[locale]/news/topics/[slug]/page/[page] — paginated hubs (12/page),
+     ~500 extra static pages (ai: 82 pages per locale), noindex/follow like
+     the main archive, desktop+mobile pagination windows.
+
+4) DEEP INTERNAL LINKING (owner's core ask):
+   - Newsroom index + archive pagination pages: TopicCloud component (new
+     components/news/TopicCloud.tsx + .module.css) renders all 13 hubs as
+     real links with story counts; hero stat switched from ad-hoc legacy
+     category count to "13 موضوع اختصاصی".
+   - News cards + lead story (index + pagination): category chips replaced
+     by canonical topic chips (spans inside nested Link, per HTML rules).
+   - News article pages: breadcrumb links to the story's primary topic hub;
+     new "موضوعات مرتبط:" chip row links every canonical topic of the story
+     (styles topicChips/topicChipLink appended to NewsExperience.module.css).
+   - lib/interlink.ts inlineRules extended: the 13 topic terms now also get
+     first-mention in-body links (same safe text-node transform, still
+     capped at 3 in-body links per article, longest-href priority).
+   - Note articles: new "موضوعات خبری مرتبط:" row links the note's matched
+     topic hubs (topicsForText over title/excerpt/category/tags) — verified
+     live (شبکه/کارآفرینی/مدیریت + in-body هوش مصنوعی link).
+   - Product pages: "موضوعات مرتبط" cluster chips now link to their
+     canonical hubs (topicHubs map: cluster label -> topic slug; verified
+     hamafza -> B2B ایران + سازمان ارجاع links, nsr 4 links).
+   - Topic hub pages themselves cross-link: TopicCloud (13 siblings),
+     related notes, related portfolio products, parent newsroom.
+
+5) SEO/GEO REGISTRATION:
+   - app/sitemap.ts: 13 hubs x 2 locales with hreflang alternates, priority
+     0.88 (hubs with >= 100 stories) / 0.82, changeFrequency daily. Only
+     page 1 is canonical, matching the archive policy.
+   - app/llms.txt/route.ts: new "## News topic hubs (13 canonical
+     categories)" section — bilingual URLs + per-topic story counts so
+     generative engines can resolve topical clusters.
+
+6) BUILD + DEPLOY (Cloudflare Pages, static export):
+   - npm run build:static — 2964 static pages generated, 19016 files in out/
+     (was ~14038). First deploy cb925868; product topic-link matching fix
+     (cluster-label -> hub map instead of string containment) rebuilt and
+     redeployed as c7292a92.
+   - CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID both set for deploys
+     (the v24 lesson).
+   - Live route sweep (scripts/v27-route-sweep.sh): 42/42 routes 200 —
+     home, fa/en newsroom, all 13 hubs x 2 locales, topic pagination,
+     archive pagination, sitemap.xml (topic hreflang entries live),
+     llms.txt (topic-hubs section live), robots.txt, notes, products,
+     thesis, resume. Two 404s during the first sweep (seo/digital-marketing
+     fa) were CDN propagation delay and returned 200 on re-check.
+
+7) VERIFICATION:
+   - DOM checks (agent-browser): /fa/news has 13 cloud links with correct
+     labels at y=452 w=1116; article page has breadcrumb + topic chips;
+     note page 5 topic links; en hub h1 "Digital Marketing" + 17 links;
+     hamafza 2 hub links post-fix.
+   - Vision checks (z-ai vision, light + dark): newsroom topic cloud
+     (pills wrap cleanly in 2 rows, Persian counts ۶۳/۵۳۱/۲۲۰ render
+     right); AI hub light + dark (active pill highlighted, cards clean);
+     GEO hub (3-column grid neat); note dark page (clean layout, RTL
+     correct); article page (RTL body correct). h1-vs-header overlap
+     inspected via geometry — h1 top 135px, no overlap (earlier vision
+     remark was a mid-scroll artifact).
+
+8) GIT: detailed v27 entry (this file) + source committed and pushed to
+   origin/main — see commit list in the v27 commit message.
 
 ## 2026-12-21 ~21:30 Tehran — V26: site-wide internal backlinks + SEO/GEO audit 96 → 100/100 — DEPLOYED LIVE (deploys 38f90801 → 290fcb45 → 5489a851 → 37bad652 → 7c510e39)
 

@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getNewsPage, getNewsCount, getNewsCategories } from "@/lib/news";
-import { categoryName, localizedTitle, localizedExcerpt } from "@/lib/news-locale";
+import { getNewsPage, getNewsCount } from "@/lib/news";
+import { topicsForPost, getTopicCounts, newsTopics } from "@/lib/news-topics";
+import TopicCloud from "@/components/news/TopicCloud";
+import { localizedTitle, localizedExcerpt } from "@/lib/news-locale";
 import { formatSiteDate, formatSiteNumber } from "@/lib/locale-format";
 import type { Locale } from "@/content/founder-site";
 import { finalPublicProductPortfolio as canonicalProductPortfolio } from "@/content/final-public-product-portfolio";
@@ -39,13 +41,14 @@ const labels = {
     autoUpdateHint: "هر روز ۵ خبر تاپ فناوری و هوش مصنوعی",
     search: "جستجو در آرشیو…",
     total: "مطلب",
-    subjects: "موضوع",
+    subjects: "موضوع اختصاصی",
     searchButton: "جستجو",
     close: "بستن",
     searchPlaceholder: "عنوان یا کلیدواژه…",
     noResult: "نتیجه‌ای پیدا نشد.",
     readingTime: "دقیقه مطالعه",
     view: "خواندن خبر",
+    topicsCloud: "دسته‌بندی‌های خبری",
     latest: "تازه‌ترین مطالب",
     page: "صفحه",
     ofPages: "از",
@@ -66,13 +69,14 @@ const labels = {
     autoUpdateHint: "Top 5 technology and AI stories each morning",
     search: "Search the archive…",
     total: "stories",
-    subjects: "topics",
+    subjects: "dedicated topics",
     searchButton: "Search",
     close: "Close",
     searchPlaceholder: "Title or keyword…",
     noResult: "No results found.",
     readingTime: "min read",
     view: "Read story",
+    topicsCloud: "News topics",
     latest: "Latest stories",
     page: "Page",
     ofPages: "of",
@@ -126,7 +130,7 @@ export default async function NewsPage({ params }: { params: Promise<{ locale: s
   const l = labels[locale];
   const { posts, totalPages, total } = getNewsPage(1);
   const [lead, ...rest] = posts;
-  const categories = getNewsCategories().slice(0, 8);
+  const topicCounts = new Map(getTopicCounts().map(({ topic, count }) => [topic.slug, count]));
   const personId = `${base}/${locale}#person`;
 
   const collectionJsonLd = {
@@ -168,7 +172,7 @@ export default async function NewsPage({ params }: { params: Promise<{ locale: s
               <span>{l.total}</span>
             </div>
             <div>
-              <strong>{formatSiteNumber(categories.length, locale)}+</strong>
+              <strong>{formatSiteNumber(newsTopics.length, locale)}</strong>
               <span>{l.subjects}</span>
             </div>
             <div className={styles.liveBadge}>
@@ -183,6 +187,9 @@ export default async function NewsPage({ params }: { params: Promise<{ locale: s
       </section>
 
       <section className={`wrap ${styles.body}`}>
+        {/* v27: the 13 canonical topic hubs — primary internal-link surface */}
+        <TopicCloud locale={locale} title={l.topicsCloud} counts={topicCounts} />
+
         {lead ? (
           <article className={styles.lead}>
             <Link href={`/${locale}/news/${lead.slug}`} className={styles.leadLink}>
@@ -192,10 +199,10 @@ export default async function NewsPage({ params }: { params: Promise<{ locale: s
                 <span>
                   {formatSiteNumber(lead.readingMinutes, locale)} {l.readingTime}
                 </span>
-                {typeof lead.rating === "number" && lead.rating >= 1 ? <RatingStars value={lead.rating} locale={locale} /> : null}
-                {lead.categories.slice(0, 2).map((c) => (
-                  <span key={c.slug} className={styles.catChip}>
-                    {categoryName(c, locale)}
+                {lead.rating && typeof lead.rating === "number" && lead.rating >= 1 ? <RatingStars value={lead.rating} locale={locale} /> : null}
+                {topicsForPost(lead).slice(0, 2).map((t) => (
+                  <span key={t.slug} className={styles.catChip}>
+                    {fa ? t.nameFa : t.nameEn}
                   </span>
                 ))}
               </div>
@@ -222,8 +229,8 @@ export default async function NewsPage({ params }: { params: Promise<{ locale: s
                 <h3>{localizedTitle(post, locale)}</h3>
                 <p>{localizedExcerpt(post, locale)}</p>
                 <div className={styles.cardTags}>
-                  {post.categories.slice(0, 2).map((c) => (
-                    <span key={c.slug}>{categoryName(c, locale)}</span>
+                  {topicsForPost(post).slice(0, 2).map((t) => (
+                    <span key={t.slug}>{fa ? t.nameFa : t.nameEn}</span>
                   ))}
                   {post.origin === "daily" ? <span className={styles.dailyChip}>{l.daily}</span> : null}
                 </div>

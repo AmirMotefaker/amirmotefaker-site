@@ -9,6 +9,7 @@ import {
 } from "@/lib/daily-notes";
 import { founder, type Locale } from "@/content/founder-site";
 import { getRelatedNewsForNote, getRelatedProductsForNote, interlinkBodyHtml } from "@/lib/interlink";
+import { topicsForText } from "@/lib/news-topics";
 import { getProductDisplayName } from "@/content/product-portfolio";
 import { formatSiteDate, formatSiteNumber } from "@/lib/locale-format";
 import PageBackdrop from "@/components/founder/PageBackdrop";
@@ -77,6 +78,7 @@ function labels(locale: Locale): Labels {
     outOf: "از ۵",
     related: "یادداشت‌های دیگر",
     relatedNews: "در اخبار فناوری",
+    relatedTopics: "موضوعات خبری مرتبط:",
     relatedProducts: "محصولات مرتبط",
     readSource: "مطالعه گزارش اصلی",
     daily: "یادداشت روزانه",
@@ -91,6 +93,7 @@ function labels(locale: Locale): Labels {
     outOf: "of 5",
     related: "More notes",
     relatedNews: "In technology news",
+    relatedTopics: "Related news topics:",
     relatedProducts: "Related products",
     readSource: "Read the original report",
     daily: "Daily note",
@@ -118,6 +121,11 @@ export default async function NoteArticlePage({ params }: { params: Promise<{ lo
   const relatedProducts = getRelatedProductsForNote(note, 2);
   const rawBody = fa ? note.bodyHtmlFa : note.bodyHtmlEn;
   const bodyHtml = interlinkBodyHtml(rawBody, locale, url);
+  // v27: canonical news-topic hubs related to this note (deep internal links).
+  const relatedTopics = topicsForText(
+    [note.titleFa, note.titleEn, note.excerptFa, note.excerptEn, note.categoryFa, note.categoryEn, ...note.tags].join(" "),
+    4,
+  );
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -234,6 +242,18 @@ export default async function NoteArticlePage({ params }: { params: Promise<{ lo
             <div className={styles.tags}>
               {note.tags.map((tag) => (
                 <span key={tag}>{tag}</span>
+              ))}
+            </div>
+          ) : null}
+
+          {/* v27: linked canonical topic hubs */}
+          {relatedTopics.length ? (
+            <div className={styles.topicRow}>
+              <span className={styles.topicRowLabel}>{l.relatedTopics}</span>
+              {relatedTopics.map((topic) => (
+                <Link key={topic.slug} href={`/${locale}/news/topics/${topic.slug}`} className={styles.topicRowLink}>
+                  {fa ? topic.nameFa : topic.nameEn} <b aria-hidden>↗</b>
+                </Link>
               ))}
             </div>
           ) : null}

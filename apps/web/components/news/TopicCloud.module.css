@@ -1,0 +1,60 @@
+/* TopicCloud — v27: chip cloud of the 13 canonical news topic hubs. */
+
+.cloud {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid rgba(125, 125, 135, 0.22);
+  border-radius: 14px;
+  background: rgba(127, 127, 127, 0.05);
+  margin: 1.5rem 0;
+}
+
+.title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  color: var(--muted, #667085);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.chips a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.34rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid rgba(125, 125, 135, 0.28);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: inherit;
+  line-height: 1.7;
+  transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
+}
+
+.chips a small {
+  font-size: 0.68rem;
+  font-weight: 500;
+  opacity: 0.55;
+}
+
+.chips a:hover {
+  border-color: currentColor;
+  background: rgba(127, 127, 127, 0.1);
+  transform: translateY(-1px);
+}
+
+.chips a.active,
+.chips a[aria-current="page"] {
+  border-color: currentColor;
+  background: rgba(127, 127, 127, 0.14);
+  font-weight: 700;
+}

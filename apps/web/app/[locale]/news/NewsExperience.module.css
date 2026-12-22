@@ -1000,3 +1000,40 @@
     padding-inline: 1px;
   }
 }
+
+/* v27: linked topic chips on article pages (canonical topic hubs). */
+.topicChips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.9rem 0 0;
+}
+.topicChipsLabel {
+  font-size: 0.78rem;
+  font-weight: 700;
+  opacity: 0.65;
+}
+.topicChipLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.32rem 0.72rem;
+  border-radius: 999px;
+  border: 1px solid rgba(125, 125, 135, 0.3);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: inherit;
+  line-height: 1.7;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.topicChipLink b {
+  font-size: 0.7rem;
+  opacity: 0.55;
+  font-weight: 400;
+}
+.topicChipLink:hover {
+  border-color: currentColor;
+  background: rgba(127, 127, 127, 0.1);
+}

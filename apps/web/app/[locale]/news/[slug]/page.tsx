@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getNewsBySlug, getNewsIndex, getRelatedNews, normalizeLegacySlug } from "@/lib/news";
 import { getRelatedNotesForNews, interlinkBodyHtml } from "@/lib/interlink";
+import { topicsForPost } from "@/lib/news-topics";
 import { categoryName, localizedTitle, localizedExcerpt, tagNames, sourceNameFor } from "@/lib/news-locale";
 import { formatSiteDate, formatSiteNumber } from "@/lib/locale-format";
 import type { Locale } from "@/content/founder-site";
@@ -37,6 +38,7 @@ const labels = {
     prev: "مطلب تازه‌تر",
     next: "مطلب پیشین",
     daily: "خبر روز",
+    topics: "موضوعات مرتبط:",
     legacyNote: "این مطلب بخشی از آرشیو سایت قبلی است و متن کامل آن در دسترس زبان فارسی منتشر شده است؛ خلاصه و عنوان انگلیسی آن در همین صفحه آمده و ترجمه متن کامل به‌تدریج اضافه می‌شود.",
   },
   en: {
@@ -54,6 +56,7 @@ const labels = {
     prev: "Newer story",
     next: "Older story",
     daily: "Daily pick",
+    topics: "Related topics:",
     legacyNote: "This article is part of the previous site's archive; its full text is published in Persian. The English title and summary appear on this page, and the full translation is being added gradually.",
   },
 } as const;
@@ -141,6 +144,8 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
   // inside the body become real links to those pages.
   const bodyHtml = interlinkBodyHtml(fa ? post.bodyHtml : post.bodyHtmlEn || post.bodyHtml, locale, url);
   const relatedNotes = getRelatedNotesForNews(post, 2);
+  // v27: canonical topic hubs this story belongs to (linked chips + breadcrumb).
+  const topics = topicsForPost(post);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -203,7 +208,12 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
           <Link href={`/${locale}`}>{l.home}</Link>
           <span>/</span>
           <Link href={`/${locale}/news`}>{l.news}</Link>
-          {post.categories[0] ? (
+          {topics[0] ? (
+            <>
+              <span>/</span>
+              <Link href={`/${locale}/news/topics/${topics[0].slug}`}>{fa ? topics[0].nameFa : topics[0].nameEn}</Link>
+            </>
+          ) : post.categories[0] ? (
             <>
               <span>/</span>
               <b>{categoryName(post.categories[0], locale)}</b>
@@ -225,6 +235,18 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
               </span>
             ))}
           </div>
+
+          {/* v27: deep internal links to the 13 canonical topic hubs */}
+          {topics.length ? (
+            <div className={styles.topicChips}>
+              <span className={styles.topicChipsLabel}>{l.topics}</span>
+              {topics.map((t) => (
+                <Link key={t.slug} href={`/${locale}/news/topics/${t.slug}`} className={styles.topicChipLink}>
+                  {fa ? t.nameFa : t.nameEn} <b aria-hidden>↗</b>
+                </Link>
+              ))}
+            </div>
+          ) : null}
 
           <h1>{headline}</h1>
 

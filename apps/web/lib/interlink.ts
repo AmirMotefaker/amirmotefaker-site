@@ -19,6 +19,7 @@ import { getNewsIndex, type NewsIndexItem } from "@/lib/news";
 import { getDailyNotes, type DailyNote } from "@/lib/daily-notes";
 import { productTopicClusters } from "@/content/seo-topic-clusters";
 import { finalPublicProductPortfolio } from "@/content/final-public-product-portfolio";
+import { newsTopics } from "@/content/news-topics";
 import { getProductDisplayName } from "@/content/product-portfolio";
 import type { Locale } from "@/content/founder-site";
 
@@ -236,6 +237,13 @@ function inlineRules(locale: Locale): InlineRule[] {
   add(locale === "fa" ? "نگاه من" : "product thesis", `${base}/${locale}/thesis`);
   add(locale === "fa" ? "اخبار فناوری" : "technology news", `${base}/${locale}/news`);
   add(locale === "fa" ? "یادداشت‌ها" : "daily notes", `${base}/${locale}/notes`);
+
+  // v27: in-body deep links to the 13 canonical news topic hubs — the first
+  // mention of a topic term in an article body links to its dedicated page.
+  for (const topic of newsTopics) {
+    const href = `${base}/${locale}/news/topics/${topic.slug}`;
+    add(locale === "fa" ? topic.nameFa : topic.nameEn, href);
+  }
 
   return rules.sort((a, b) => b.href.length - a.href.length || b.re.source.length - a.re.source.length);
 }

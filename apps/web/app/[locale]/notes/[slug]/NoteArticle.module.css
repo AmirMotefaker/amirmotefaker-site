@@ -537,3 +537,40 @@
     font-size: 18px;
   }
 }
+
+/* v27: linked canonical topic hubs on notes. */
+.topicRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1.2rem 0 0;
+}
+.topicRowLabel {
+  font-size: 0.78rem;
+  font-weight: 700;
+  opacity: 0.65;
+}
+.topicRowLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.32rem 0.72rem;
+  border-radius: 999px;
+  border: 1px solid rgba(125, 125, 135, 0.3);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: inherit;
+  line-height: 1.7;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.topicRowLink b {
+  font-size: 0.7rem;
+  font-weight: 400;
+  opacity: 0.55;
+}
+.topicRowLink:hover {
+  border-color: currentColor;
+  background: rgba(127, 127, 127, 0.1);
+}

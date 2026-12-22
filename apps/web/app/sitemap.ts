@@ -3,6 +3,7 @@ export const dynamic = "force-static";
 
 import { finalPublicProductPortfolio } from "@/content/final-public-product-portfolio";
 import { getNewsIndex } from "@/lib/news";
+import { newsTopics, getTopicPostCount } from "@/lib/news-topics";
 import { getDailyNotes } from "@/lib/daily-notes";
 
 const base = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
@@ -71,6 +72,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // Only page 1 of the archive is canonical for crawlers; deep pages are
     // reachable via on-page pagination and blocked from indexing.
+
+    // v27: the 13 canonical news topic hubs (page 1 only, like the archive).
+    for (const topic of newsTopics) {
+      const path = `/news/topics/${topic.slug}`;
+      routes.push({
+        url: `${base}/${locale}${path}`,
+        changeFrequency: "daily",
+        priority: getTopicPostCount(topic.slug) >= 100 ? 0.88 : 0.82,
+        alternates: alternates(path),
+      });
+    }
   }
 
   for (const note of getDailyNotes()) {
