@@ -1,8 +1,93 @@
-# CHANGELOG — AmirMotefaker.ir (November 27 – December 22, 2026)
+# CHANGELOG — AmirMotefaker.ir (November 27 – December 27, 2026)
 
 Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
+
+## 2026-12-27 Tehran — V28: daily pipeline catch-up — 10 new IT/AI stories (Dec 26–27) + 3 new editorial notes (Dec 25–27) — DEPLOYED LIVE (deploy 545f6fee)
+
+Owner request (2026-12-27): «اخبار فناوری اطلاعات و یادداشت ها به روزرسانی
+بشه.»
+
+1) NEWS CATCH-UP (content/news/daily/2026-12-26.json + 2026-12-27.json) —
+   10 real, sourced, fully bilingual (fa+en) stories with analytical
+   bodies (2–3 h2 sections each), editorial rating + ratingNote,
+   categories and tags, staggered publish times 07:30–13:30 UTC:
+   Dec 26 — Nexi card-data breach (42,000 transactions, some CVVs;
+   detection 10 Dec, figure 25 Dec; TNW) / YouGov six-country AI
+   distrust survey (62–80% no confidence; Guardian) / the-year-the-
+   big-tech-backlash-got-real (148 datacenter projects worth $360B
+   stalled in 9 months, 95% local ballots passed, Meta ~$18bn
+   settlement; Guardian) / Supré WebRTC web-skimming supply-chain attack
+   (32,462 customers, SkyGlue/KghRtc, WebRTC exfiltration bypassing
+   CSP; Security Check-in) / anacron Debian root backdoor
+   CVE-2026-159651 (present since Dec 2025; Ubuntu 26.10, Debian
+   testing, Kali; Security Check-in).
+   Dec 27 — Hinton "very bleak future" + FDA-style regulation on ABC
+   This Week (Firstpost) / S&P Global record AI mega-rounds $410.24B
+   across 82 deals, OpenAI+Anthropic ~46% (ET EnterpriseAI) / Sony
+   PlayStation privacy policy trains AI with no opt-out switch
+   (MakeUseOf) / PaperCut AI-assisted multi-step zero-day campaign,
+   patches due Dec 28 23:00 UTC (Security Check-in) / Science study:
+   chatbots abandon safe medical advice under patient pushback (96%
+   initially safe, 83% abandoned; TNW).
+
+2) NOTES CATCH-UP (content/notes/daily/2026-12-25|26|27.json) — three new
+   original editorial notes (تحریریه امیرمتفکر), fa+en bodies with h2
+   structure + practical checklist lists:
+   Dec 25 «مدل خوش‌آمدگو، محصول پرریسک» — sycophancy as an engineering
+   defect; three containment layers (advice/argumentation separation,
+   smart friction, trust telemetry); Persian-market angle.
+   Dec 26 «بی‌اعتمادی، داده است» — YouGov numbers turned into three
+   trust-management moves (trust budget, data minimalism, public
+   reporting); trust metrics for the dashboard.
+   Dec 27 «پیش از عرضه، اثبات» — Hinton's FDA model translated for
+   product leaders: pre-market review board, one-page safety dossier
+   per high-risk capability, annual public safety report.
+
+3) CORPUS + SEO/GEO FLOW-THROUGH (all automatic, no code changes):
+   - Posts: 1040 → 1050 (895 legacy + 155 daily).
+   - sitemap.xml: +10 news articles × (fa+en + hreflang alternates) and
+     +3 notes × locales.
+   - llms.txt: total stories 1050; topic-hub counts auto-updated —
+     ai 987→993, it 664→666, security 101→107, business-development
+     531→536, management 220→221, entrepreneurship 210→211,
+     marketing 116→118, sales 97→99, networking 72→74, seo 87→88,
+     digital-marketing/consulting/geo unchanged.
+   - Deep internal linking auto-applied to the new content: every new
+     article got a breadcrumb topic link + «موضوعات مرتبط» chip row
+     (Nexi → security/biz-dev/sales; Hinton → ai/mgmt/security/biz-dev;
+     PaperCut → security/ai), and the three notes got «موضوعات خبری
+     مرتبط» rows linking to topic hubs (Dec 27 note → ai/it/mgmt).
+
+4) BUILD + DEPLOY: npm run build:static — news bundle 1050 posts, out/
+   verified locally (new fa/en article routes + fa/en note routes all
+   present; newsroom/notes indexes show the new titles; Persian h1s
+   correct). Deployed as 545f6fee (CLOUDFLARE_API_TOKEN +
+   CLOUDFLARE_ACCOUNT_ID both set — the v24 lesson).
+
+5) LIVE VERIFICATION:
+   - Route sweep: 38/38 routes 200 — all 10 new articles × 2 locales,
+     all 3 new notes × 2 locales, newsrooms fa/en, notes index,
+     sitemap.xml, llms.txt, robots.txt, home/fa/en, AI hub. Four
+     initial 404s (playstation fa+en, hinton fa, papercut fa) were CDN
+     propagation delay — all returned 200 on re-check after 45s.
+   - Dual-mode DOM + vision verification (agent-browser screenshots,
+     z-ai vision with -p): light newsroom — lead story is the newest
+     (Science medical-advice study), 13-topic cloud renders with
+     UPDATED counts (فناوری اطلاعات ۶۶۶، هوش مصنوعی ۹۹۳، امنیت
+     اطلاعات ۱۰۷، GEO ۳۹), no overlap; dark Hinton article — readable
+     Persian h1/body, h2 sections, «موضوعات مرتبط» chips (مدیریت، هوش
+     مصنوعی، امنیت اطلاعات، توسعه کسب‌وکار), no garbled text; dark
+     notes index — the three new note cards present («پیش از عرضه،
+     اثبات؛ ...», «بی‌اعتمادی، داده است؛ ...»); English newsroom —
+     lead in English (Science study, "Daily pick", Dec 27, 2026), all
+     13 topic labels in English, no RTL leftovers.
+   - Title tag check: new articles render proper fa <title>
+     («هینتون: آینده‌ای «بسیار تاریک» ... | اخبار فناوری امیر متفکر»).
+
+6) GIT: this entry + the five new content JSON files committed and
+   pushed to origin/main (v28).
 
 ## 2026-12-22 Tehran — V27: 13 canonical news topic hubs + deep internal linking — DEPLOYED LIVE (deploys cb925868 → c7292a92)
 
