@@ -394,6 +394,66 @@ const nsr = syntheticProduct({
   related: ["primesys", "hamafza"],
 });
 
+const anytool = syntheticProduct({
+  slug: "anytool",
+  name: "AnyTool",
+  domain: "anytoolir.github.io",
+  industryFa: "جعبه‌ابزار آنلاین فارسی",
+  industryEn: "Persian Online Toolbox / Utility Platform",
+  category: "All-in-One Persian Online Toolbox",
+  positioning: "All-in-one Persian-first online toolbox, fully offline",
+  shortDescriptionFa: "ابزار همه کاره (AnyTool) جعبه‌ابزار آنلاین فارسی است: تقویم شمسی/میلادی/قمری با مناسبت‌ها، اوقات شرعی و قبله‌نما، تبدیل تاریخ/ساعت/واحد، ماشین‌حساب مهندسی، کارمزد خدمات بانکی (تعرفهٔ ۱۴۰۵)، آب‌وهوا، یادداشت، ادبیات بزرگان شعر و بازی‌ها؛ همه در یک صفحه و کاملاً آفلاین.",
+  shortDescriptionEn: "AnyTool (ابزار همه کاره) is the Persian online toolbox: solar, Gregorian and lunar calendars with occasions, prayer times and Qibla, date, time and unit converters, an engineering calculator, banking fees with 1405 tariffs, weather, notes, classical Persian poetry and games — all on one page and fully offline.",
+  titleFa: "هر ابزارِ روزمرهٔ فارسی؛ یک‌جا و کاملاً آفلاین.",
+  titleEn: "Every everyday Persian tool, one place, fully offline.",
+  problemFa: [
+    "ابزارهای روزمرهٔ فارسی — تقویم و مناسبت‌ها، اوقات شرعی، تبدیل تاریخ و واحد، کارمزد بانکی — میان سایت‌ها و سرویس‌های جدا پراکنده‌اند.",
+    "بخشی از ابزارهای آنلاین بدون اینترنت کار نمی‌کنند و جزئیات فارسی مانند شمسی/قمری، مناسبت‌ها و اعداد فارسی را درست پوشش نمی‌دهند.",
+  ],
+  problemEn: [
+    "Everyday Persian tools — calendar and occasions, prayer times, date and unit conversion, banking fees — are scattered across separate sites and services.",
+    "Some online tools fail without internet and do not handle Persian details such as the solar and lunar calendars, occasions and Persian digits properly.",
+  ],
+  solutionFa: "ابزار همه کاره همهٔ این ابزارها را در یک صفحهٔ فارسی‌محور جمع می‌کند؛ کاملاً آفلاین کار می‌کند، داده‌ها روی همان دستگاه می‌ماند و هر ابزار حول جزئیات فارسی — شمسی/قمری، مناسبت‌ها، نیم‌فاصله و اعداد فارسی — طراحی شده است.",
+  solutionEn: "AnyTool brings all of these tools into one Persian-first page; it works completely offline, keeps data on the device, and every tool is designed around Persian details — solar and lunar calendars, occasions, half-spaces and Persian digits.",
+  capabilitiesFa: [
+    "تقویم سه‌گانهٔ شمسی، میلادی و قمری با مناسبت‌ها",
+    "اوقات شرعی و قبله‌نما",
+    "تبدیل تاریخ و فاصلهٔ دو تاریخ",
+    "تبدیل ساعت میان ۳۸ شهر جهان",
+    "ماشین‌حساب ساده و مهندسی",
+    "کارمزد بانکی؛ تعرفهٔ ۱۴۰۵ و مرجع ۷۶ خدمت بانک مرکزی",
+    "تبدیل واحد در بیش از ۲۰ دسته",
+    "آب‌وهوا، یادداشت، ادبیات بزرگان شعر و بازی‌ها",
+    "کارکرد کامل کاملاً آفلاین و رایگان",
+  ],
+  capabilitiesEn: [
+    "Triple solar, Gregorian and lunar calendar with occasions",
+    "Prayer times and Qibla finder",
+    "Date conversion and date-to-date distance",
+    "Time-zone conversion across 38 world cities",
+    "Simple and engineering calculator",
+    "Banking fees: 1405 tariffs and a 76-service Central Bank reference",
+    "Unit conversion across 20+ categories",
+    "Weather, notes, classical Persian poetry and games",
+    "Fully offline operation, free",
+  ],
+  audienceFa: "کاربران فارسی‌زبان که ابزارهای روزمرهٔ تقویم، اوقات شرعی، تبدیل‌ها و محاسبه را یک‌جا و بدون وابستگی به اینترنت می‌خواهند.",
+  audienceEn: "Persian-speaking users who want their everyday calendar, prayer-time, conversion and calculation tools in one place, without depending on internet access.",
+  currentProductFa: "محصول فعلی، یک صفحهٔ واحد است که همهٔ ابزارها را کاملاً آفلاین و رایگان در اختیار کاربر فارسی می‌گذارد.",
+  currentProductEn: "The current product is a single page that delivers every tool completely offline and free to Persian users.",
+  productPromiseFa: "هر ابزار روزمرهٔ فارسی، یک‌جا، سریع و همیشه در دسترس — حتی بدون اینترنت.",
+  productPromiseEn: "Every everyday Persian tool in one place, fast and always available — even without internet.",
+  roadmapFa: ["افزودن ابزارهای روزمرهٔ بیشتر", "تقویت تجربهٔ موبایل و اجرای شبیه اپ", "گسترش بخش ادبیات و بازی‌ها"],
+  roadmapEn: ["Add more everyday tools", "Strengthen the mobile, app-like experience", "Expand the literature and games sections"],
+  filterGroup: "Digital Platforms",
+  related: ["vazhego", "farsio"],
+});
+
+// anytool: distinct Persian category label so the detail-page stats row shows
+// a real industry/category pair instead of two identical values.
+const anytoolProduct = clone(anytool, { categoryFa: "جعبه‌ابزار همه‌کاره آنلاین" });
+
 const canonicalBySlug = new Map(canonicalProductPortfolio.map((product) => [product.slug, product]));
 
 const contentPatches: Record<string, Partial<Product>> = {
@@ -568,6 +628,7 @@ export const finalPublicProductPortfolio: Product[] = brandRegistry.map((brand) 
   if (brand.slug === "dbaexam") return dbaexam;
   if (brand.slug === "vazhego") return vazhego;
   if (brand.slug === "nsr") return nsr;
+  if (brand.slug === "anytool") return anytoolProduct;
 
   const product = canonicalBySlug.get(brand.slug) || baseProduct(brand.slug);
   if (!product) throw new Error(`Missing canonical product data for ${brand.slug}`);

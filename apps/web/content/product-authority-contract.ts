@@ -19,6 +19,8 @@ export const OFFICIAL_PRODUCT_AUTHORITY = [
   { slug: "dbaexam", name: "DBA Exam", domain: "dbaexam.github.io" },
   { slug: "vazhego", name: "Vazhego", domain: "vazhego.github.io" },
   { slug: "nsr", name: "Iran NSR", domain: "amirmotefaker.github.io/iranNSR" },
+  // 2026-12-30 ، anytool (ابزار همه کاره) — Persian all-in-one online toolbox.
+  { slug: "anytool", name: "AnyTool", domain: "anytoolir.github.io" },
 ] as const;
 
 const nonEmpty = (value?: string | null) => Boolean(value?.trim());

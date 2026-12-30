@@ -22,8 +22,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     ? "نگاه من | امیر متفکر — چارچوب ساخت محصول و هوش مصنوعی"
     : "Product Thesis | Amir Motefaker — How I Build AI-First Products";
   const description = fa
-    ? "چارچوب فکری امیر متفکر برای ساخت محصول: مسئله قبل از فناوری، محصول قبل از نمایش و سیستم قبل از ویژگی؛ نقش هوش مصنوعی در محصولات فارسی‌محور، پرسش‌های پرتکرار و آزمون واقعی این نگاه در پرتفوی ۱۵ محصولی."
-    : "Amir Motefaker's product thesis: problem before technology, product before presentation and systems before features; the role of AI in Persian-first products, FAQs and how a 15-product portfolio tests these principles.";
+    ? "چارچوب فکری امیر متفکر برای ساخت محصول: مسئله قبل از فناوری، محصول قبل از نمایش و سیستم قبل از ویژگی؛ نقش هوش مصنوعی در محصولات فارسی‌محور، پرسش‌های پرتکرار و آزمون واقعی این نگاه در پرتفوی ۱۶ محصولی."
+    : "Amir Motefaker's product thesis: problem before technology, product before presentation and systems before features; the role of AI in Persian-first products, FAQs and how a 16-product portfolio tests these principles.";
   const canonical = `${base}/${locale}/thesis`;
   const keywords = fa
     ? ["نگاه من", "نگاه امیر متفکر", "فلسفه ساخت محصول", "استراتژی محصول", "ساخت محصول دیجیتال", "هوش مصنوعی محصول‌محور", "محصولات فارسی", "کارآفرینی فناوری", "تجربه کاربری", "چارچوب تصمیم‌گیری محصول"]

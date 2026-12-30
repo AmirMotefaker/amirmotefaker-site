@@ -1,8 +1,145 @@
-# CHANGELOG — AmirMotefaker.ir (November 27 – December 27, 2026)
+# CHANGELOG — AmirMotefaker.ir (November 27 – December 30, 2026)
 
 Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
+
+## 2026-12-30 Tehran — V29: AnyTool (ابزار همه کاره) added as product #16 with dedicated page — DEPLOYED LIVE (deploys 9a456421 → af043021)
+
+Owner request (2026-12-30): «یک محصول دیگه به نام AnyTool به صفحه محصولات
+اضافه بشه: https://anytoolir.github.io/ سایتش رو بررسی بکن و محصول رو به نام
+«ابزار همه کاره» اضافه کن و صفحه اختصاصی براش بساز.»
+
+0) PRODUCT RESEARCH — the official site (anytoolir.github.io) was reviewed
+   before writing a single line: title tag «AnyTool | جعبه‌ابزار آنلاین فارسی،
+   تقویم، اوقات شرعی و ابزارهای روزمره», og:description «جعبه‌ابزارِ آنلاینِ
+   فارسی: تقویمِ شمسی/میلادی/قمری، اوقات شرعی، قبله‌نما، تبدیل تاریخ و واحد
+   و ساعت، ماشین‌حساب، کارمزد، آب‌وهوا، یادداشت، ادبیاتِ بزرگانِ شعر و
+   بازی‌ها — کاملاً آفلاین.», all tools live on ONE single page (تقویم
+   سه‌گانه + رخدادها و تعطیلات + جست‌وجوی مناسبت‌ها + تبدیل تاریخ و فاصلهٔ دو
+   تاریخ + تبدیل ساعت ۳۸ شهر + ماشین‌حساب ساده/مهندسی + کارمزد بانکی تعرفهٔ
+   ۱۴۰۵ با ۵ بخش و مرجع ۷۶ خدمت بانک مرکزی + اوقات شرعی و قبله‌نما + تبدیل
+   واحد + ادبیات (شاهنامه/گنجور) + بازی‌ها + آب‌وهوا + یادداشت), «کاملاً
+   آفلاین» is the site's own positioning, free, Persian-first with EN toggle,
+   favicon 404 → letter-monogram fallback on the home board (same pattern as
+   tasvia/vayran/darmic). Every product fact written below traces to the
+   site's own meta/sections.
+
+1) PRODUCT REGISTRATION (portfolio data core, 6 files):
+   - content/brand-registry.ts: new entry slug «anytool», name «AnyTool»,
+     nameFa «ابزار همه کاره» (owner-specified name), domain
+     «anytoolir.github.io», classification active, claimStatus
+     founder-confirmed, order 160 (16th product). Auto-flow: header mega
+     menu + footer column + product counts on every surface derive from
+     brandRegistry.
+   - content/final-public-product-portfolio.ts: new syntheticProduct
+     anytool — bilingual shortDescription/problem(2×)/solution/
+     capabilities (9 fa + 9 en: تقویم سه‌گانه شمسی/میلادی/قمری با مناسبت‌ها،
+     اوقات شرعی و قبله‌نما، تبدیل تاریخ و فاصلهٔ دو تاریخ، تبدیل ساعت میان
+     ۳۸ شهر، ماشین‌حساب ساده و مهندسی، کارمزد بانکی تعرفهٔ ۱۴۰۵ + مرجع ۷۶
+     خدمت بانک مرکزی، تبدیل واحد ۲۰+ دسته، آب‌وهوا/یادداشت/ادبیات/بازی‌ها،
+     کارکرد کامل کاملاً آفلاین و رایگان)/audience/currentProduct/product
+     Promise/roadmap (3×), filterGroup Digital Platforms, related
+     [vazhego, farsio]. Second clone pass sets categoryFa «جعبه‌ابزار
+     همه‌کاره آنلاین» distinct from industryFa «جعبه‌ابزار آنلاین فارسی» so
+     the stats row shows صنعت/حوزه as a real pair (vision-flagged duplicate
+     fixed); assembly map returns the patched product.
+   - content/seo-topic-clusters.ts: anytool cluster (fa: جعبه ابزار
+     آنلاین، ابزار همه کاره، تقویم شمسی آنلاین، اوقات شرعی، تبدیل تاریخ،
+     کارمزد کارت به کارت، تبدیل واحد / en: online toolbox, all-in-one
+     tools, Persian calendar, prayer times, date converter, unit
+     converter, bank fee calculator).
+   - content/news-authority.ts: anytool keyword row (conservative,
+     domain-specific: online toolbox, all-in-one tool, persian calendar,
+     prayer times, qibla, unit converter, date conversion, bank transfer
+     fee, جعبه ابزار، ابزار همه کاره، اوقات شرعی، قبله، تبدیل تاریخ شمسی،
+     تبدیل واحد، کارمزد کارت به کارت) → news→product related-links.
+   - content/product-authority-contract.ts: OFFICIAL_PRODUCT_AUTHORITY
+     += {slug anytool, name AnyTool, domain anytoolir.github.io} (16
+     entries) — auditOfficialPortfolio passes 16/16.
+   - scripts/verify-product-authority.mjs: product list extended to all
+     16 (the script previously only covered the first 11) → PASS 16/16.
+
+2) DEDICATED PAGES (automatic via generateStaticParams, 2 new routes):
+   - /fa/products/anytool/ + /en/products/anytool/ — ProductDetail
+     Experience (hero + eyebrow domain + official-site CTA + lifecycle
+     فعال/Live, capability grid, problem/solution, journey blockquote,
+     roadmap, closing) with full metadata (title «ابزار همه کاره چیست؟ |
+     محصول فناوری امیر متفکر» / «AnyTool | Technology Product by Amir
+     Motefaker», fa/en keywords incl. cluster terms, canonical + hreflang
+     fa-IR/en-US/x-default, OG/Twitter cards) and 4 JSON-LD blocks
+     (SoftwareApplication with sameAs https://anytoolir.github.io,
+     WebPage with citation+relatedLink, BreadcrumbList, FAQPage 3
+     questions incl. official-website answer).
+   - v26/v27 flow-through for free: related news/notes backlinks,
+     topic-hub chips for cluster labels, in-body first-mention interlinks
+     («ابزار همه کاره»/«AnyTool» → the product page from any article that
+     mentions them).
+
+3) ASSET — public/assets/backgrounds/products/anytool.jpg (1344×768 JPEG,
+   z-ai image: minimal top-down flat lay of everyday desk tools —
+   calculator, calendar, brass compass, notebook, ruler — matching the
+   other 15 product backdrops) wired through the existing PageBackdrop
+   layer; live 200.
+
+4) COUNT + LIST CONSISTENCY SWEEP (15→16 across every surface that
+   hard-codes the portfolio size — 12 files):
+   - app/llms.txt/route.ts: «a 16-product portfolio», «16 independent
+     products» (product-entity lines auto-generate → anytool row now in
+     llms.txt with both locales + official link).
+   - app/[locale]/products/page.tsx: title «۱۶ محصول فناوری» / «16
+     Technology Ventures», description + CollectionPage schema
+     «مرجع رسمی ۱۶ محصول» + toolbox domains added to description and
+     keywords (fa: ابزار همه کاره، جعبه‌ابزار آنلاین فارسی / en: AnyTool,
+     Persian online toolbox).
+   - app/[locale]/about/page.tsx + thesis/page.tsx metadata: ۱۵→۱۶
+     product portfolio wording (fa+en).
+   - HomeV14: FAQ JSON-LD Q1 (۱۶ محصول) + Q2 product list now includes
+     «ابزار همه کاره»/«AnyTool»; metricsLead, portfolioTitle «شانزده
+     محصول مستقل» / «Sixteen independent products», portfolioLead +
+     «ابزارهای روزمره»/«everyday tools», board CTA «۱۶ محصول مستقل ·
+     صفحه اختصاصی هر محصول».
+   - AboutPageV6: portfolio paragraph list (fa+en) + «۱۶ محصول مستقل در
+     بیش از ۱۰ حوزه فناوری».
+   - FounderShell: footerText «۱۶ محصول مستقل فارسی‌محور», featuredAll
+     «همه ۱۶ محصول» / «All 16 products».
+   - ThesisPageV2: FAQ + lead «پرتفوی ۱۶ محصولی» (fa+en).
+   - CareerInfographic: 2025 milestone «پرتفوی ۱۶ محصول مستقل دیجیتال».
+   - legal-pages (press kit): short-bio fa+en + key-facts li «۱۶ محصول
+     مستقل دیجیتال در پرتفوی».
+   - ProductsIndexView: heroLead «شانزده محصول مستقل» / «Sixteen
+     independent products» (strip counts and grid auto-derive → 16 cards).
+   - ProductDetailExperience + legacy ProductDetailView closing lines
+     «پرتفوی شانزده‌محصولی» / «sixteen-product».
+   - StatusDashboard: new live check {p-anytool, «محصول: ابزار همه کاره»,
+     /fa/products/anytool} → 16 per-product checks.
+
+5) BUILD + DEPLOY: npm run build:static — 32 product routes (16×2), out/
+   verified locally (fa/en anytool HTML: h1, canonical, schema, backdrop
+   ref, sitemap 8 anytool URLs, llms.txt row, «شانزده/Sixteen» counts,
+   products grid card) then two Cloudflare Pages deploys 9a456421 →
+   af043021 (CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID both set —
+   the v24 lesson; second deploy ships the categoryFa distinct-value fix).
+
+6) LIVE VERIFICATION:
+   - v27 route sweep 42/42 ALL 200 + 12 anytool-specific routes 200
+     (fa/en product page, fa/en products index, backdrop jpg, llms.txt,
+     sitemap, home fa/en, status, about, thesis).
+   - Live content: fa page h1 «ابزار همه کاره» + CTA https://
+     anytoolir.github.io, SoftwareApplication + FAQPage + BreadcrumbList
+     JSON-LD present; llms.txt «Facts: 16 independent products» + anytool
+     row; sitemap.xml 8 anytool URLs; home shows «شانزده محصول مستقل».
+   - Dual-mode DOM + vision verification (agent-browser 1440×900 + z-ai
+     vision -p): fa anytool dark+light — RTL hero renders, no tofu, no
+     overlap, capability cards readable, backdrop faded as designed; en
+     anytool dark+light — clean LTR, feature cards legible; fa products
+     index dark+light — 16-product stat, no breakage. Vision's one
+     substantive flag (صنعت/حوزه duplicate value in the stats row) was
+     confirmed via DOM and fixed in the af043021 redeploy (صنعت =>
+     جعبه‌ابزار آنلاین فارسی، حوزه => جعبه‌ابزار همه‌کاره آنلاین).
+
+7) GIT: this entry + all code/asset changes committed and pushed to
+   origin/main (v29).
 
 ## 2026-12-27 Tehran — V28: daily pipeline catch-up — 10 new IT/AI stories (Dec 26–27) + 3 new editorial notes (Dec 25–27) — DEPLOYED LIVE (deploy 545f6fee)
 

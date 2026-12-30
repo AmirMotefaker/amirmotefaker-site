@@ -182,7 +182,7 @@ export default function ProductDetailView({ locale, product }: { locale: Locale;
       ) : null}
 
       <section className={`wrap ${styles.productClosing}`}>
-        <div><span className="sec-tag">{fa ? "پرتفوی" : "PORTFOLIO"}</span><h2>{fa ? "این محصول بخشی از یک اکوسیستم پانزده‌محصولی است." : "This product is part of a fifteen-product ecosystem."}</h2></div>
+        <div><span className="sec-tag">{fa ? "پرتفوی" : "PORTFOLIO"}</span><h2>{fa ? "این محصول بخشی از یک اکوسیستم شانزده‌محصولی است." : "This product is part of a sixteen-product ecosystem."}</h2></div>
         <div className={styles.heroActions}><Link href={`/${locale}/products`} className="btn btn-ghost">{fa ? "همه محصولات" : "All products"}</Link>{product.domain ? <a href={`https://${product.domain.toLowerCase()}`} target="_blank" rel="noopener noreferrer" className="btn btn-primary">{fa ? "ورود به سایت محصول" : `Visit ${name}`} ↗</a> : <Link href={`/${locale}/contact`} className="btn btn-primary">{fa ? "تماس و همکاری" : "Contact & collaborate"}</Link>}</div>
       </section>
     </main>

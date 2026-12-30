@@ -25,6 +25,7 @@ const productKeywords: Record<string, string[]> = {
   dbaexam: ["dba", "doctorate", "mba", "phd", "exam prep", "question bank", "pmbok", "دکتری", "آزمون دکتری", "مدیریت کسب‌وکار", "آزمون آنلاین"],
   vazhego: ["teleprompter", "script prompter", "content creator", "creator tool", "camera presentation", "تله‌پرامپتر", "واژه‌گو", "سازندگان محتوا", "اجرای متن"],
   nsr: ["nasr", "it consulting", "computer guild", "consultant directory", "license verification", "نصر", "نظام صنفی", "مشاوران نصر", "استعلام پروانه"],
+  anytool: ["online toolbox", "all-in-one tool", "persian calendar", "prayer times", "qibla", "unit converter", "date conversion", "bank transfer fee", "جعبه ابزار", "ابزار همه کاره", "اوقات شرعی", "قبله", "تبدیل تاریخ شمسی", "تبدیل واحد", "کارمزد کارت به کارت"],
 };
 
 function normalize(value: string) {

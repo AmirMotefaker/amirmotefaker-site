@@ -69,6 +69,7 @@ const LIVE_CHECKS: LiveCheckDef[] = [
   { id: "p-dbaexam", fa: "محصول: بانک سوالات DBA", en: "Product: DBA Exam", url: "/fa/products/dbaexam" },
   { id: "p-vazhego", fa: "محصول: واژه‌گو", en: "Product: Vazhego", url: "/fa/products/vazhego" },
   { id: "p-nsr", fa: "محصول: مشاوران نصر", en: "Product: Iran NSR", url: "/fa/products/nsr" },
+  { id: "p-anytool", fa: "محصول: ابزار همه کاره", en: "Product: AnyTool", url: "/fa/products/anytool" },
 ];
 
 const CROSS_CHECKS: LiveCheckDef[] = [

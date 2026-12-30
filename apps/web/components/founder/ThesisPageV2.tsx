@@ -13,14 +13,14 @@ import styles from "./ThesisPage.module.css";
 
 export const thesisFaq: Record<Locale, Array<[string, string]>> = {
   fa: [
-    ["نگاه امیر متفکر به ساخت محصول چیست؟", "محصول خوب از یک مسئله واقعی شروع می‌شود، نه از فناوری. سه اصل «مسئله قبل از فناوری»، «محصول قبل از نمایش» و «سیستم قبل از ویژگی» ترتیب تصمیم‌گیری را در تمام ۱۵ محصول پرتفوی امیر متفکر مشخص می‌کند."],
+    ["نگاه امیر متفکر به ساخت محصول چیست؟", "محصول خوب از یک مسئله واقعی شروع می‌شود، نه از فناوری. سه اصل «مسئله قبل از فناوری»، «محصول قبل از نمایش» و «سیستم قبل از ویژگی» ترتیب تصمیم‌گیری را در تمام ۱۶ محصول پرتفوی امیر متفکر مشخص می‌کند."],
     ["هوش مصنوعی در محصولات امیر متفکر چه جایگاهی دارد؟", "هوش مصنوعی ابزار ساختن محصول بهتر است، نه برچسب بازاریابی. زمانی به محصول اضافه می‌شود که زمان، خطا، اصطکاک یا هزینه تصمیم‌گیری را واقعاً کاهش دهد؛ محصولاتی مانند فارسیو و فهمیو از همین نگاه ساخته شده‌اند."],
     ["چرا محصولات امیر متفکر اول فارسی ساخته می‌شوند؟", "زبان، فرهنگ و رفتار کاربر فارسی‌زبان یک لایه جدی طراحی محصول است، نه ترجمه‌ای که بعد از ساخت اضافه شود. ساختن اول فارسی یعنی نیم‌فاصله، اعداد فارسی و چیدمان راست‌به‌چپ از روز اول در هسته محصول هستند."],
     ["انتخاب مسئله برای محصولات جدید چگونه انجام می‌شود؟", "از اصطکاک واقعی شروع می‌شود: مشاهده رفتار کاربر، نیاز تکرارشونده و شکاف راهکارهای موجود. فناوری بعد از فهم مسئله انتخاب می‌شود، نه قبل از آن."],
     ["این نگاه چگونه سنجیده می‌شود؟", "هر محصول، آزمون واقعی این اصول است. محصولات، داده و بازخورد کاربر تعیین می‌کنند کدام فرضیه درست بوده و کدام باید اصلاح شود؛ این صفحه هم به‌تدریج با همین شواهد بروزرسانی می‌شود."],
   ],
   en: [
-    ["What is Amir Motefaker's approach to building products?", "Good products start from a real problem, not from technology. Three principles — problem before technology, product before presentation, systems before features — set the decision order across all 15 products in Amir Motefaker's portfolio."],
+    ["What is Amir Motefaker's approach to building products?", "Good products start from a real problem, not from technology. Three principles — problem before technology, product before presentation, systems before features — set the decision order across all 16 products in Amir Motefaker's portfolio."],
     ["What role does AI play in Amir Motefaker's products?", "AI is a tool for building better products, not a marketing label. It enters a product only when it genuinely reduces time, error, friction or the cost of a decision; products like Farsio and Fahmio are built on exactly that principle."],
     ["Why are Amir Motefaker's products Persian-first?", "Language, culture and the behavior of Persian-speaking users are a serious product-design layer, not a translation added afterwards. Building Persian-first means half-spaces, Persian digits and RTL layout live in the product's core from day one."],
     ["How are problems for new products chosen?", "From real friction: observed user behavior, recurring needs and gaps in existing solutions. Technology is chosen after the problem is understood, never before."],
@@ -77,8 +77,8 @@ export default function ThesisPageV2({ locale, relatedNotes = [] }: { locale: Lo
           </h1>
           <p className={styles.lead}>
             {fa
-              ? "این صفحه، چارچوب فکری‌ای است که پرتفوی ۱۵ محصولی امیر متفکر با آن ساخته می‌شود: از انتخاب مسئله و اولویت‌بندی تا نقش هوش مصنوعی، زبان فارسی و یادگیری مشترک بین محصولات. این چارچوب قانون نیست؛ با شواهد، رفتار کاربر و بازخورد واقعی دائماً سنجیده و اصلاح می‌شود."
-              : "This page is the thinking framework behind Amir Motefaker's 15-product portfolio: from problem selection and prioritization to the role of AI, the Persian language and shared learning across products. It is not a set of immutable rules; it is continuously tested and revised against evidence, user behavior and real feedback."}
+              ? "این صفحه، چارچوب فکری‌ای است که پرتفوی ۱۶ محصولی امیر متفکر با آن ساخته می‌شود: از انتخاب مسئله و اولویت‌بندی تا نقش هوش مصنوعی، زبان فارسی و یادگیری مشترک بین محصولات. این چارچوب قانون نیست؛ با شواهد، رفتار کاربر و بازخورد واقعی دائماً سنجیده و اصلاح می‌شود."
+              : "This page is the thinking framework behind Amir Motefaker's 16-product portfolio: from problem selection and prioritization to the role of AI, the Persian language and shared learning across products. It is not a set of immutable rules; it is continuously tested and revised against evidence, user behavior and real feedback."}
           </p>
           <div className={styles.metaRow}>
             <span className={styles.metaItem}><strong>{fa ? "نویسنده" : "Author"}</strong>{fa ? "امیر متفکر" : "Amir Motefaker"}</span>

@@ -19,6 +19,11 @@ const products = [
   ["tasvia", "Tasvin", "tasvin.ir"],
   ["darmic", "Darmic", "darmic.ir"],
   ["vayran", "Vairan", "vairan.ir"],
+  ["hamafza", "HamAfza", "businesslink.ir"],
+  ["dbaexam", "DBA Exam", "dbaexam.github.io"],
+  ["vazhego", "Vazhego", "vazhego.github.io"],
+  ["nsr", "Iran NSR", "amirmotefaker.github.io/iranNSR"],
+  ["anytool", "AnyTool", "anytoolir.github.io"],
 ];
 
 const failures = [];

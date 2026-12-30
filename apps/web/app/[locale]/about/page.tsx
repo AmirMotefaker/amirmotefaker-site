@@ -12,8 +12,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const fa = locale === "fa";
   const title = fa ? "امیر متفکر کیست؟ | کارآفرین و سازنده محصولات فناوری" : "Who is Amir Motefaker? | Entrepreneur & Technology Product Builder";
   const description = fa
-    ? "معرفی جامع امیر متفکر، کارآفرین و سازنده محصولات فناوری؛ بیش از ۳۰ سال فعالیت در فناوری، مسیر حرفه‌ای، حوزه‌های تخصصی و پرتفوی ۱۵ محصول مستقل."
-    : "A comprehensive profile of Amir Motefaker, an entrepreneur and technology product builder: 30+ years in technology, professional journey, areas of expertise and a 15-product portfolio.";
+    ? "معرفی جامع امیر متفکر، کارآفرین و سازنده محصولات فناوری؛ بیش از ۳۰ سال فعالیت در فناوری، مسیر حرفه‌ای، حوزه‌های تخصصی و پرتفوی ۱۶ محصول مستقل."
+    : "A comprehensive profile of Amir Motefaker, an entrepreneur and technology product builder: 30+ years in technology, professional journey, areas of expertise and a 16-product portfolio.";
   const canonical = `${base}/${locale}/about`;
 
   return {

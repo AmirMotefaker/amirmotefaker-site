@@ -13,7 +13,7 @@ export type BrandRegistryEntry = {
 
 /**
  * Founder-confirmed canonical portfolio, ordered for all public surfaces.
- * All fifteen products have official public destinations. Legacy internal slugs
+ * All sixteen products have official public destinations. Legacy internal slugs
  * are preserved where needed to avoid breaking established routes; public names
  * and domains remain the source of truth for labels, CTAs and structured data.
  */
@@ -152,6 +152,15 @@ export const brandRegistry = [
     classification: "active",
     claimStatus: "founder-confirmed",
     order: 150,
+  },
+  {
+    slug: "anytool",
+    name: "AnyTool",
+    nameFa: "ابزار همه کاره",
+    domain: "anytoolir.github.io",
+    classification: "active",
+    claimStatus: "founder-confirmed",
+    order: 160,
   },
 ] as const satisfies readonly BrandRegistryEntry[];
 

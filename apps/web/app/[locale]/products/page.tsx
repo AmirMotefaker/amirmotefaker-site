@@ -10,14 +10,14 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale: raw } = await params;
   const locale: Locale = raw === "en" ? "en" : "fa";
   const fa = locale === "fa";
-  const title = fa ? "محصولات امیر متفکر | ۱۵ محصول فناوری" : "Amir Motefaker Products | 15 Technology Ventures";
+  const title = fa ? "محصولات امیر متفکر | ۱۶ محصول فناوری" : "Amir Motefaker Products | 16 Technology Ventures";
   const description = fa
-    ? "پرتفوی رسمی ۱۵ محصول امیر متفکر در هوش مصنوعی، فناوری مالی، سلامت دیجیتال، گردشگری هوشمند، آموزش، زبان فارسی، مدیریت لینک، کتاب، شبکه‌سازی B2B و دایرکتوری مشاوران IT."
-    : "The official 15-product portfolio of Amir Motefaker across AI, FinTech, digital health, smart tourism, education, Persian language technology, link management, books, B2B networking and IT-consultant directories.";
+    ? "پرتفوی رسمی ۱۶ محصول امیر متفکر در هوش مصنوعی، فناوری مالی، سلامت دیجیتال، گردشگری هوشمند، آموزش، زبان فارسی، مدیریت لینک، کتاب، شبکه‌سازی B2B، دایرکتوری مشاوران IT و جعبه‌ابزار آنلاین فارسی."
+    : "The official 16-product portfolio of Amir Motefaker across AI, FinTech, digital health, smart tourism, education, Persian language technology, link management, books, B2B networking, IT-consultant directories and all-in-one online toolboxes.";
   const canonical = `${base}/${locale}/products`;
   const keywords = fa
-    ? ["محصولات امیر متفکر", "پرتفوی امیر متفکر", "محصولات فناوری ایران", "هوش مصنوعی فارسی", "فناوری مالی ایران", "فناوری سلامت", "گردشگری هوشمند", "فناوری آموزشی", "مدیریت لینک", "خلاصه کتاب با هوش مصنوعی", "شبکه‌سازی B2B", "آزمون DBA", "واژه‌گو فارسی", "مشاوران نصر"]
-    : ["Amir Motefaker products", "Amir Motefaker portfolio", "AI products Iran", "FinTech Iran", "digital health", "smart tourism", "education technology", "Persian AI", "link management", "AI book intelligence", "B2B networking", "DBA exam", "Persian teleprompter", "IT consultants directory"];
+    ? ["محصولات امیر متفکر", "پرتفوی امیر متفکر", "محصولات فناوری ایران", "هوش مصنوعی فارسی", "فناوری مالی ایران", "فناوری سلامت", "گردشگری هوشمند", "فناوری آموزشی", "مدیریت لینک", "خلاصه کتاب با هوش مصنوعی", "شبکه‌سازی B2B", "آزمون DBA", "واژه‌گو فارسی", "مشاوران نصر", "ابزار همه کاره", "جعبه‌ابزار آنلاین فارسی"]
+    : ["Amir Motefaker products", "Amir Motefaker portfolio", "AI products Iran", "FinTech Iran", "digital health", "smart tourism", "education technology", "Persian AI", "link management", "AI book intelligence", "B2B networking", "DBA exam", "Persian teleprompter", "IT consultants directory", "AnyTool", "Persian online toolbox"];
 
   return {
     title,
@@ -43,7 +43,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
     "@type": "CollectionPage",
     "@id": `${pageUrl}#portfolio`,
     name: fa ? "پرتفوی محصولات امیر متفکر" : "Amir Motefaker Product Portfolio",
-    description: fa ? "مرجع رسمی ۱۵ محصول فناوری ساخته یا هدایت‌شده توسط امیر متفکر." : "The official reference for the 15 technology products built or directed by Amir Motefaker.",
+    description: fa ? "مرجع رسمی ۱۶ محصول فناوری ساخته یا هدایت‌شده توسط امیر متفکر." : "The official reference for the 16 technology products built or directed by Amir Motefaker.",
     url: pageUrl,
     inLanguage: fa ? "fa-IR" : "en-US",
     about: { "@id": personId },

@@ -16,6 +16,7 @@ export const productTopicClusters: Record<string, { fa: string[]; en: string[] }
   dbaexam: { fa: ["آزمون DBA", "بانک سوالات دکتری مدیریت", "آزمون دکتری مدیریت کسب‌وکار", "سوالات PMBOK7", "آزمون آنلاین رایگان"], en: ["DBA exam", "doctorate of business administration questions", "DBA question bank", "PMBOK7 practice", "free online exam"] },
   vazhego: { fa: ["واژه‌گو", "تله‌پرامپتر فارسی", "اجرای متن جلوی دوربین", "واژه‌گوی رایگان", "ابزار سازندگان محتوا"], en: ["Persian teleprompter", "teleprompter app", "script prompter", "free teleprompter", "creator tools"] },
   nsr: { fa: ["مشاوران نصر", "سازمان نظام صنفی رایانه‌ای", "دایرکتوری مشاوران IT", "استعلام پروانه نصر", "مشاور فناوری اطلاعات"], en: ["Nasr consultants", "Iran computer guild", "IT consultant directory", "license verification", "IT consulting Iran"] },
+  anytool: { fa: ["جعبه ابزار آنلاین", "ابزار همه کاره", "تقویم شمسی آنلاین", "اوقات شرعی", "تبدیل تاریخ", "کارمزد کارت به کارت", "تبدیل واحد"], en: ["online toolbox", "all-in-one tools", "Persian calendar", "prayer times", "date converter", "unit converter", "bank fee calculator"] },
 };
 
 export function getProductTopicCluster(slug: string, locale: Locale) {
