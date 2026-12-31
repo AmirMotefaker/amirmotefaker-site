@@ -1,0 +1,171 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T06:30:00Z",
+  "source": "automation/tech-news/Update-TopTechNews.ps1",
+  "items": [
+    {
+      "id": "daily-20270102-01",
+      "slug": "daily-2027-01-02-ai-agents-get-the-keys-six-predictions",
+      "title": "«۲۰۲۷ سالِ سپردن کلیدها به مأمورها است»؛ شش پیش‌بینی قابل‌سنجش برای سال",
+      "titleEn": "2027 is the year AI agents get the keys — six checkable predictions",
+      "excerpt": "شش پیش‌بینی برای مأمورها در ۲۰۲۷: مصرف‌کننده‌ها کلید حساب‌ها را به مأمورها می‌سپارند، اشتباه‌ها قبل از حفاظ‌ها می‌رسند و وقتی مأمور اشتباه می‌کند، مسئولیت با خود مأمور است.",
+      "excerptEn": "Six agent predictions for 2027: consumers hand agents the keys, mistakes arrive before guardrails, and when an agent gets it wrong the agent owns it — a checkable list for the year ahead.",
+      "bodyHtml": "<p>به پیش‌بینی فصل، فهرست تازه‌ای اضافه شد: شش پیش‌بینی قابل‌سنجش برای مأمورهای هوش مصنوعی در ۲۰۲۷ که در آن، سال را «سالِ سپردن کلیدها» می‌نامد: مصرف‌کننده‌ها کلید حساب‌ها و پرداخت‌های خود را عملاً به مأمورها می‌سپارند.</p><h2>سه پیش‌بینی اول</h2><p>نخست — مصرف‌کننده‌ها کلیدها را می‌سپارند: از رزرو و خرید تا مدیریت اشتراک‌ها به مأمور سپرده می‌شود و «اعتماد عملیاتی» جایگزین آزمایش می‌شود. دوم — اشتباه‌ها قبل از حفاظ‌ها می‌رسند: همان الگوی همه فناوری‌های تازه؛ موج اول خطاها استانداردها را می‌سازد، نه برعکس. سوم — وقتی مأمور اشتباه می‌کند، خود مأمور پاسخ‌گو است: مسئولیت از کاربر و سازنده به‌سمت «زنجیره مأمور» حرکت می‌کند و بیمه و انطباق باید خود را با آن وفق دهند.</p><h2>چرا این فهرست تفاوت دارد</h2><p>برخلاف پیش‌بینی‌های کلی، این موارد قابل‌سنج‌اند: تا پایان سال می‌توانید ببینید چند بانک به مأمور اجازه پرداخت داده‌اند، چند پرونده حقوقی «خطای مأمور» ساخته و چند محصول بیمه مأمور عرضه شده است. جمع‌بندی تحریریه: پیش‌بینی‌هایی مثل <a href=\"/fa/news/daily-2027-01-01-ai-executives-2027-breakout-predictions\">سلیمان درباره اداره شرکت‌ها با مأمور</a> جهت را می‌گویند؛ فهرست‌های قابل‌سنج، سرعت را. برای برنامه‌ریز، دومی ارزشمندتر است — پنج شاخص بالا را در تقویم پاییز ۲۰۲۷ بگذارید و برگردید چک کنید.</p>",
+      "bodyHtmlEn": "<p>A new entry joins prediction season: six checkable predictions for AI agents in 2027, framing it as the year agents get the keys — consumers effectively handing over accounts and payments to agents.</p><h2>The first three calls</h2><p>One — consumers hand agents the keys: booking, shopping and subscription management move to agents, and operational trust replaces experimentation. Two — mistakes will come before guardrails: the pattern of every new technology; the first wave of errors builds the standards, not the other way around. Three — when an agent gets it wrong, the agent owns it: liability drifts from user and builder toward the agent chain, and insurance and compliance must adapt.</p><h2>Why this list is different</h2><p>Unlike sweeping forecasts, these are checkable: by year's end you can count how many banks let agents make payments, how many 'agent error' legal cases exist, and how many agent-insurance products have shipped. Editorial bottom line: predictions like <a href=\"/en/news/daily-2027-01-01-ai-executives-2027-breakout-predictions\">Suleyman's agents-run-companies call</a> give direction; checkable lists give speed. For a planner the second is worth more — put the indicators above on your autumn 2027 calendar and come back to check.</p>",
+      "rating": 4,
+      "ratingNote": "فهرست پیش‌بینی قابل‌سنج با سه مورد نخست مستند؛ روش خواندن فصل پیش‌بینی، جمع‌بندی تحریریه.",
+      "publishedAt": "2027-01-02T07:30:00Z",
+      "sourceName": "Bright Data",
+      "sourceUrl": "https://brightdata.com/blog/ai/ai-agent-predictions",
+      "categories": [
+        {
+          "name": "هوش مصنوعی",
+          "slug": "ai"
+        },
+        {
+          "name": "فین‌تک",
+          "slug": "fintech"
+        }
+      ],
+      "tags": [
+        "AI agents",
+        "2027 predictions",
+        "Agent payments",
+        "Liability",
+        "Trust"
+      ]
+    },
+    {
+      "id": "daily-20270102-02",
+      "slug": "daily-2027-01-02-securing-the-age-of-ai-agents-predictions",
+      "title": "امنیت در عصر مأمورها: پیش‌بینی رهبران کپگمینی، دیناتریس، رپید۷ و بلک‌بری برای ۲۰۲۷",
+      "titleEn": "Securing the age of AI agents: Capgemini, Dynatrace, Iron Mountain, Rapid7 and BlackBerry leaders on 2027 risk",
+      "excerpt": "رهبران امنیت در پنج شرکت بزرگ می‌گویند هوش مصنوعی مأموری در ۲۰۲۷ ریسک، هویت و کنترل را بازتعریف می‌کند؛ در سالی که مهاجم‌ها هم از همان ابزار استفاده می‌کنند.",
+      "excerptEn": "Security leaders at Capgemini, Dynatrace, Iron Mountain, Rapid7 and BlackBerry predict agentic AI will reshape risk, identity and control in 2027 — in a year when attackers wield the same tools.",
+      "bodyHtml": "<p>در فصل پیش‌بینی، مهم‌ترین فهرست برای مدیران امنیت از سمت رهبران پنج شرکت شناخته‌شده آمده است: به گزارش AI Magazine، رهبران کپگمینی، دیناتریس، آیرون‌ماونتین، رپید۷ و بلک‌بری درباره سال ۲۰۲۷ می‌گویند هوش مصنوعی مأموری، سه مفهوم بنیادین امنیت را بازتعریف می‌کند: ریسک، هویت و کنترل.</p><h2>سال شواهد، سال پیش‌بینی</h2><p>این پیش‌بینی‌ها در خلأ نیستند؛ ۲۰۲۶ شواهدش را تحویل داد: <a href=\"/fa/news/daily-2026-12-31-halopsa-numa-ai-assisted-campaign\">کمپین HaloPSA که مهاجم با عامل هوش مصنوعی API را خواند</a>، <a href=\"/fa/news/daily-2026-12-30-banks-cyber-defences-year-end-attacks\">موج حملات هوش مصنوعی‌محور به بانک‌ها</a> و <a href=\"/fa/news/daily-2026-12-22-crowdstrike-91x-ai-assisted-intrusions\">گزارش کراودسترایک درباره ۹۱ برابر شدن نفوذهای کمک‌گرفته از هوش مصنوعی</a>. وقتی مهاجم و مدافع به یک ابزار دسترسی دارند، برتری به «سرعت بازتعریف کنترل» منتقل می‌شود.</p><h2>محورهای محتمل ۲۰۲۷</h2><p>از منظر این رهبران، سه شیفت محتمل: هویت برای کنشگرهای غیرانسانی (مأمورها مانند کاربران شهروند سیستم می‌شوند و احراز هویتشان باید مانند کاربران باشد)، دید رزمانی نسبت به رفتار مأمورها (چون رفتارشان از الگوهای انسانی خارج است) و حکمرانی داده — چه چیزی به مأمور سپرده می‌شود و با چه چرخه عمر و خروجی. جمع‌بندی تحریریه: برای تیم‌های کوچک، نخستین گام ارزان و فوری، «پاسپورت مأمور» است: هر مأمور، یک هویت مستقل با سطح دسترسی مشخص و تاریخچه کامل؛ بدون آن، هیچ‌یک از ابزارهای سال ۲۰۲۷ جواب نمی‌دهد.</p>",
+      "bodyHtmlEn": "<p>The prediction season's most important list for security leaders comes from five well-known firms: per AI Magazine, leaders at Capgemini, Dynatrace, Iron Mountain, Rapid7 and BlackBerry say agentic AI will redefine security's three fundamentals in 2027 — risk, identity and control.</p><h2>A year of evidence, a year of prediction</h2><p>These calls are not made in a vacuum; 2026 delivered the evidence: the <a href=\"/en/news/daily-2026-12-31-halopsa-numa-ai-assisted-campaign\">HaloPSA campaign where an attacker read the API with an AI agent</a>, the <a href=\"/en/news/daily-2026-12-30-banks-cyber-defences-year-end-attacks\">AI-powered wave of attacks on banks</a>, and <a href=\"/en/news/daily-2026-12-22-crowdstrike-91x-ai-assisted-intrusions\">CrowdStrike's report of 91x growth in AI-assisted intrusions</a>. When attacker and defender hold the same tool, advantage moves to whoever redefines control faster.</p><h2>The likely 2027 axes</h2><p>From these leaders' vantage point, three likely shifts: identity for non-human actors (agents become system citizens and need authentication like users), runtime visibility into agent behavior (because it departs from human patterns), and data governance — what is delegated to which agent, with what lifecycle and logging. Editorial bottom line: for small teams the cheap, immediate first step is an 'agent passport': every agent gets an independent identity with a defined access level and a full history; without it, none of 2027's tooling will help.</p>",
+      "rating": 4,
+      "ratingNote": "گزارش AI Magazine از پیش‌بینی رهبران پنج شرکت؛ اتصال به شواهد سال؛ گام اول، جمع‌بندی تحریریه.",
+      "publishedAt": "2027-01-02T09:00:00Z",
+      "sourceName": "AI Magazine",
+      "sourceUrl": "https://aimagazine.com/ai-strategy/articles/predictions-2027-securing-the-age-of-ai-agents",
+      "categories": [
+        {
+          "name": "امنیت",
+          "slug": "security"
+        },
+        {
+          "name": "هوش مصنوعی",
+          "slug": "ai"
+        }
+      ],
+      "tags": [
+        "Agentic AI",
+        "Security predictions",
+        "Identity",
+        "Capgemini",
+        "Rapid7",
+        "BlackBerry"
+      ]
+    },
+    {
+      "id": "daily-20270102-03",
+      "slug": "daily-2027-01-02-cta-official-ces-2027-trend-list",
+      "title": "فهرست رسمی روندهای CES ۲۰۲۷ از CTA: هوش مصنوعی، تحرک پیشرفته و اتصال ماهواره‌ای",
+      "titleEn": "CTA's official CES 2027 trend list: AI, advanced mobility and satellite connectivity",
+      "excerpt": "انجمن فناوری مصرفی آمریکا فهرست رسمی «روندهای قابل‌مشاهده» CES ۲۰۲۷ را منتشر کرده است: هوش مصنوعی، پژوهش سازمانی، فناوری خودرو و تحرک پیشرفته — به‌همراه بازتعریف بی‌سیم با ماهواره و 5G.",
+      "excerptEn": "The Consumer Technology Association has published its official CES 2027 'Trends to Watch': artificial intelligence, enterprise research, vehicle tech and advanced mobility — alongside wireless reshaped by satellite connectivity and 5G.",
+      "bodyHtml": "<p>برنامه رسمی نمایشگاه منتشر شده و انجمن فناوری مصرفی آمریکا (CTA) فهرست «روندهای قابل‌مشاهده» خود را برای CES ۲۰۲۷ اعلام کرده است؛ نشست رسمی این فهرست پنجم ژانویه ساعت ۱۰ صبح برگزار می‌شود و سه محور اصلی دارد: هوش مصنوعی، پژوهش سازمانی و فناوری خودرو و تحرک پیشرفته.</p><h2>رشته پنهان فهرست: اتصال</h2><p>در متن رسمی CTA، رشته‌ای که هر سه محور را به هم می‌دوزد اتصال است: هوش مصنوعی، اتصال ماهواره‌ای و 5G در حال بازتعریف «بی‌سیم» هستند — گسترش پوشش، پیشبرد دستگاه‌ها و سرویس‌ها و ساخت مدل‌های کسب‌وکار تازه. برای بازارهایی با زیرساخت پراکنده — و بازار ایران یکی از آنهاست — این یعنی بخشی از «جای‌خالی زیرساخت» با مدار ماهواره‌ای پر می‌شود و محصولات آفلاین-اول دوباره ارزش می‌گیرند.</p><h2>از فهرست تا برنامه</h2><p>جمع‌بندی تحریریه: فهرست رسمی CTA با پیش‌نمایش‌های رسانه‌ای — مثل <a href=\"/fa/news/daily-2027-01-01-ces-2027-six-trends-preview\">شش روند پیش‌بینی‌شده</a> — تفاوت دارد: فهرست رسمی توزیع صنعت را هدایت می‌کند. سه سؤال برای تیم محصول: کدام محور فهرست به مسئله بومی ما نزدیک است؟ در آن محور، چه داده یا گردش‌کاری داریم که دیگران ندارند؟ و اتصال ماهواره‌ای، محصول ما را در چه بخشی از بازار باز می‌کند؟ پاسخ همین‌ها، نقشه راه نمایشگاهی سال شماست.</p>",
+      "bodyHtmlEn": "<p>The official show program is out, and the Consumer Technology Association (CTA) has announced its 'Trends to Watch' list for CES 2027; the official session runs January 5 at 10 a.m. with three headline axes: artificial intelligence, enterprise research, and vehicle tech & advanced mobility.</p><h2>The list's hidden thread: connectivity</h2><p>In CTA's own text, the thread stitching all three axes together is connectivity: AI, satellite connectivity and 5G are reshaping wireless — expanding coverage, advancing devices and services, and creating new business models. For markets with scattered infrastructure — Iran's among them — part of the 'infrastructure gap' will be filled from orbit, and offline-first products regain value.</p><h2>From list to plan</h2><p>Editorial bottom line: CTA's official list differs from media previews like <a href=\"/en/news/daily-2027-01-01-ces-2027-six-trends-preview\">Mashable's six trends</a> in one way: the official list steers industry distribution. Three questions for product teams: which axis is closest to our local problem? Within that axis, what data or workflow do we hold that others do not? And where does satellite connectivity open our market? Answer these and you have your year's trade-show roadmap.</p>",
+      "rating": 3.5,
+      "ratingNote": "متن رسمی CTA درباره روندها؛ خوانش اتصال برای بازار بومی، جمع‌بندی تحریریه.",
+      "publishedAt": "2027-01-02T10:30:00Z",
+      "sourceName": "Consumer Technology Association",
+      "sourceUrl": "https://www.ces.tech/schedule/ces-2027-trends-to-watch-presented-by-cta",
+      "categories": [
+        {
+          "name": "فناوری مصرفی",
+          "slug": "consumer-tech"
+        },
+        {
+          "name": "شبکه و ارتباطات",
+          "slug": "networking"
+        }
+      ],
+      "tags": [
+        "CTA",
+        "CES 2027",
+        "Trends to watch",
+        "Satellite connectivity",
+        "5G",
+        "Advanced mobility"
+      ]
+    },
+    {
+      "id": "daily-20270102-04",
+      "slug": "daily-2027-01-02-mit-ten-charts-what-changed-2026",
+      "title": "ده نمودار MIT درباره ۲۰۲۶: هزینه محاسباتی آنتروپیک چهار برابر در سال",
+      "titleEn": "MIT Technology Review's ten charts of 2026: Anthropic's compute spending is compounding 4x a year",
+      "excerpt": "جمع‌بندی نموداری سال MIT نشان می‌دهد هزینه محاسباتی آنتروپیک با نرخ حدود چهار برابر در سال — سریع‌تر از سه‌برابر اپن‌ای‌آی — رشد می‌کند؛ مسابقه تسلیحاتی زیرساخت، اقتصاد لایه کاربرد را بازتعریف می‌کند.",
+      "excerptEn": "MIT Technology Review's year-in-charts shows Anthropic's compute spending compounding at roughly 4x a year, outpacing OpenAI's 3x — an infrastructure arms race that is redefining application-layer economics.",
+      "bodyHtml": "<p>برای شروع سال، مرور داده‌ای سال گذشته خالی از لطف نیست: مجموعه نمودارهای سالانه MIT Technology Review نشان می‌دهد هزینه محاسباتی آنتروپیک با نرخ حدود چهار برابر در سال رشد می‌کند — سریع‌تر از نرخ سه‌برابری اپن‌ای‌آی. این عدد، پشت صحنه <a href=\"/fa/news/daily-2026-12-27-ai-megarounds-410b-record-2026\">تمرکز سرمایه مگاراندز</a> را توضیح می‌دهد: پول به همان‌جا می‌رود که محاسبات می‌خرد.</p><h2>عددی که برای بقیه معنا دارد</h2><p>ترکیب دو نرخ — رشد چندبرابری هزینه محاسبات و تمرکز سرمایه در دو آزمایشگاه — یعنی قیمت «هوش پایه» برای بقیه بازیگران مدام تغییر می‌کند؛ اما جهتش ثابت است: مدل‌های مرزی ارزان‌تر یا قوی‌تر در هر فصل. برای لایه کاربرد، این نوسان، «اجاره» است نه «خرید»: ساختن روی مدل‌های قابل‌تعویض، استراتژی صحیح است — همان درسی که در <a href=\"/fa/news/daily-2026-12-31-was-2026-the-year-of-ai\">جمع‌بندی سال</a> گفتیم: شکاف ارزش در کاربرد است، نه در مدل.</p><h2>برنامه ۲۰۲۷</h2><p>جمع‌بندی تحریریه: دو عدد را فصلی پایش کنید — قیمت هر یک میلیون توکن برای کاربرد شما، و نرخ بهبود مدل پایه‌ای که استفاده می‌کنید. اگر محصول شما هم‌گام با ارزان‌شدن هوش، قیمتش را دوباره تعریف نکند، رقیبش تعریف می‌کند؛ سال نو با یک جلسه قیمت‌گذاری شروع شود.</p>",
+      "bodyHtmlEn": "<p>For the year's start, a data review of the last one is worthwhile: MIT Technology Review's annual chart collection shows Anthropic's compute spending growing at roughly four times a year — outpacing OpenAI's threefold rate. The number explains the backstage of <a href=\"/en/news/daily-2026-12-27-ai-megarounds-410b-record-2026\">mega-round capital concentration</a>: money goes where compute is bought.</p><h2>The number that matters to everyone else</h2><p>Combining the two rates — multiplicative compute growth and capital concentration in two labs — means the price of 'base intelligence' keeps changing for everyone else; but its direction is steady: frontier models get cheaper or stronger each season. For the application layer this fluctuation is rent, not purchase: building on swappable models is the correct strategy — the lesson of <a href=\"/en/news/daily-2026-12-31-was-2026-the-year-of-ai\">the year recap</a>: the value gap lives in application, not the model.</p><h2>The 2027 plan</h2><p>Editorial bottom line: track two numbers quarterly — the price of a million tokens for your use case, and the improvement rate of your base model. If your product does not reprice as intelligence gets cheaper, a competitor will; start the new year with a pricing meeting.</p>",
+      "rating": 4,
+      "ratingNote": "داده نموداری MIT؛ اتصال به تحلیل‌های پیشین سایت؛ برنامه پایش، جمع‌بندی تحریریه.",
+      "publishedAt": "2027-01-02T12:00:00Z",
+      "sourceName": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
+      "categories": [
+        {
+          "name": "هوش مصنوعی",
+          "slug": "ai"
+        },
+        {
+          "name": "استراتژی و کسب‌وکار",
+          "slug": "business"
+        }
+      ],
+      "tags": [
+        "MIT Technology Review",
+        "Compute spending",
+        "Anthropic",
+        "OpenAI",
+        "Charts",
+        "AI economics"
+      ]
+    },
+    {
+      "id": "daily-20270102-05",
+      "slug": "daily-2027-01-02-first-week-2027-security-checklist",
+      "title": "چک‌لیست هفته اول ۲۰۲۷: پنج اقدام امنیتی که دی‌ماه آن‌ها را اجباری کرد",
+      "titleEn": "Your first week of 2027: five security moves the events of December made urgent",
+      "excerpt": "از موعد CISA تا شکار IOC های HaloPSA، از بهداشت اعتبارنامه (زوهو و گوگل) تا شروع فهرست رمزنگاری پساکوانتومی و «پاسپورت مأمور» — پنج کاری که رویدادهای دی‌ماه به ضرورت تبدیل کردند.",
+      "excerptEn": "From CISA deadlines to HaloPSA IOC hunting, credential hygiene (Zoho, Google) to starting your post-quantum inventory and issuing 'agent passports' — five moves December's events turned into requirements.",
+      "bodyHtml": "<p>هفته اول سال، بهترین زمان تبدیل اخبار دی‌ماه به اقدام است. اگر فقط یک متن از این هفته ذخیره می‌کنید، همین باشد: پنج اقدامی که رویدادهای دسامبر آن‌ها را از «توصیه» به «ضرورت» تبدیل کردند.</p><h2>پنج اقدام</h2><p>یک — بستن موعدهای CISA: هر هفت آسیب‌پذیری KEV — از <a href=\"/fa/news/daily-2026-12-31-cisa-kev-seven-vulnerabilities-deadlines\">Movable Type و SonicWall</a> تا GLPI و Carel — باید وصله و تریاژ شوند؛ فهرست دارایی‌ها، سند آغاز سال شماست. دو — شکار شواهد HaloPSA: در تکت‌ها از اول دسامبر دنبال «numa» و «authorized assessment» بگردید و IP مربوط را مسدود کنید؛ جزئیات کامل در <a href=\"/fa/news/daily-2026-12-31-halopsa-numa-ai-assisted-campaign\">بازسازی حمله</a> است. سه — بهداشت اعتبارنامه: درس <a href=\"/fa/news/daily-2026-12-30-zoho-customer-records-breach\">زوهو</a> و <a href=\"/fa/news/daily-2026-12-30-google-gemini-code-theft-hydrogen-carbon\">سرقت کد گوگل</a> یکی است: احراز دومرحله‌ای سخت‌گیرانه، چرخش کلیدها و بازبینی دسترسی‌های حساس. چهار — فهرست رمزنگاری: در پیِ <a href=\"/fa/news/daily-2026-12-30-us-warning-ai-encryption-post-quantum\">هشدار NSA و کاخ سفید</a>، فهرست دارایی‌های رمزنگاری و وابستگی‌های شخص ثالث را بسازید؛ مهاجرت پساکوانتومی که نیمه اول سال جاری سررسید دارد. پنج — پاسپورت مأمور: در سالی که <a href=\"/fa/news/daily-2027-01-02-securing-the-age-of-ai-agents-predictions\">پیش‌بینی‌کنندگان امنیت</a> هویت مأمورها را محور سال می‌دانند، به هر مأمور فعال، هویت مستقل، سقف دسترسی و تاریخچه بدهید.</p><h2>زمان‌بندی</h2><p>جمع‌بندی تحریریه: این پنج کار، مجموعاً برای یک تیم کوچک چند روز کار است — اما هر کدام، پاسخ مستقیم به یک حمله واقعی دسامبر است. سال نو امن، با چک‌لیست شروع می‌شود، نه با تبریک.</p>",
+      "bodyHtmlEn": "<p>The year's first week is the best time to turn December's news into action. If you save one text from this week, make it this: five moves that the events of December turned from 'advice' into 'requirements'.</p><h2>The five moves</h2><p>One — close the CISA deadlines: all seven KEV vulnerabilities — from <a href=\"/en/news/daily-2026-12-31-cisa-kev-seven-vulnerabilities-deadlines\">Movable Type and SonicWall</a> to GLPI and Carel — must be patched and triaged; the asset list is your opening document of the year. Two — hunt HaloPSA evidence: search tickets since December 1 for 'numa' and 'authorized assessment' and block the associated IP; full detail is in <a href=\"/en/news/daily-2026-12-31-halopsa-numa-ai-assisted-campaign\">the attack reconstruction</a>. Three — credential hygiene: the lesson of <a href=\"/en/news/daily-2026-12-30-zoho-customer-records-breach\">Zoho</a> and <a href=\"/en/news/daily-2026-12-30-google-gemini-code-theft-hydrogen-carbon\">Google's stolen code</a> is one: hard two-factor authentication, key rotation and review of sensitive access. Four — the cryptography inventory: following <a href=\"/en/news/daily-2026-12-30-us-warning-ai-encryption-post-quantum\">the NSA and White House warning</a>, build the list of cryptographic assets and third-party dependencies; the post-quantum migration is due in the first half of the year. Five — agent passports: in a year when <a href=\"/en/news/daily-2027-01-02-securing-the-age-of-ai-agents-predictions\">security forecasters</a> make agent identity the year's axis, give every active agent an independent identity, an access ceiling and a full history.</p><h2>Timing</h2><p>Editorial bottom line: for a small team these five take a few days total — and each one answers a real December attack. A secure new year starts with a checklist, not with greetings.</p>",
+      "rating": 4.5,
+      "ratingNote": "جمع‌بندی سرویس‌محور تحریریه از رویدادهای مستند دسامبر؛ هر اقدام به یک منبع ارجاع دارد.",
+      "publishedAt": "2027-01-02T13:30:00Z",
+      "sourceName": "تحریریه امیرمتفکر",
+      "sourceUrl": "",
+      "categories": [
+        {
+          "name": "امنیت",
+          "slug": "security"
+        },
+        {
+          "name": "هوش مصنوعی",
+          "slug": "ai"
+        }
+      ],
+      "tags": [
+        "Security checklist",
+        "2027 planning",
+        "CISA",
+        "HaloPSA",
+        "Post-quantum",
+        "Agent governance"
+      ]
+    }
+  ]
+}

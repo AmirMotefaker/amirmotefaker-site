@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T06:30:00Z",
+  "source": "automation/tech-news/Update-TopTechNews.ps1",
+  "items": [
+    {
+      "id": "daily-20261231-01",
+      "slug": "daily-2026-12-31-halopsa-numa-ai-assisted-campaign",
+      "title": "هکرهای کمک‌گرفته از هوش مصنوعی ۲۴ روز قبل از افشای Halo2Shell به HaloPSA حمله کردند",
+      "titleEn": "AI-assisted 'Numa' operators hit HaloPSA 24 days before the Halo2Shell disclosure — patch and hunt now",
+      "excerpt": "آزمایش‌های تازه نشان می‌دهد یک عامل هوش مصنوعی به نام Numa از ۳ دسامبر — ۲۴ روز پیش از افشای Halo2Shell — به قابلیت ساخت تکت ناشناس HaloPSA سوءاستفاده کرده و ۱۵۰۶ درخواست ارسال کرده است؛ دو CVE بحرانی منتشر شده.",
+      "excerptEn": "New findings show an AI agent called 'Numa' abused HaloPSA's anonymous ticketing from December 3 — 24 days before the Halo2Shell disclosure — sending 1,506 requests; two critical CVEs are now public.",
+      "bodyHtml": "<p>جزئیات تازه‌ای از کمپین کمک‌گرفته از هوش مصنوعی علیه HaloPSA منتشر شده است: به گزارش The Hacker News، مهاجم‌ها ۲۴ روز پیش از افشای عمومی آسیب‌پذیری Halo2Shell از سکوی ساخت تکت ناشناس این سرویس‌دسک سوءاستفاده کرده بودند. حمله در ۳ دسامبر بین ساعت ۱۸:۵۹ تا ۱۹:۳۱ UTC رخ داده و عامل هوش مصنوعی به نام «Numa» — که به ارزیابی پژوهشگران توسط یک اپراتور روس‌زبان به کار گرفته شده — با تکت‌هایی با عنوان‌هایی مانند «numa pentest probe»، «numa spoof probe» و «numa impersonation» و با عبارت توجیهی «authorized assessment» وارد شده است.</p><h2>روش کار و شماره‌ها</h2><p>بازسازی حمله نشان می‌دهد عامل هوش مصنوعی مستندات عمومی OpenAPI هلو را خوانده، سپس از طریق پروکسی‌های SOCKS در مجموع ۱۵۰۶ درخواست به نقاط پایانی مختلف فرستاده و ۴۸ پاسخ موفق (بدون خطای 401) را نگه داشته است؛ اسکریپتی به نام tickets_vector.py تکت‌های ناشناس می‌ساخته و مهاجم تلاش کرده توکن‌های ورود بسازد و رازها را بشکند — که در این مرحله مسدود شده است. دو شناسه منتشرشده: CVE-2026-160777 (Halo2Shell، امتیاز ۹.۳) و CVE-2026-160778 در نقطه پایانی /api/kbarticle/vote با امتیاز ۹.۲.</p><h2>چه باید انجام دهید</h2><p>توصیه‌های شفاف: به آخرین نسخه وصله کنید؛ از اول دسامبر در عنوان و متن تکت‌ها به دنبال «numa» و «authorized assessment» بگردید؛ نشانی آی‌پی 85.193.68[.]77 را مسدود کنید؛ تغییرات مشکوک در قالب‌های ایمیل و مراحل گردش‌کار را بازبینی کنید؛ و قابلیت‌های بدون احراز هویت را تا اطلاع بعدی خاموش نگه دارید. نمونه‌های آزمایشی هلو تا ۵ ژانویه آفلاین شده‌اند و توصیه هم‌زمان، نصب وصله‌های <a href=\"/fa/news/daily-2026-12-27-papercut-zero-day-patches-dec-28\">PaperCut NG/MF که موعدشان ۲۸ دسامبر رسید</a> و ActiveMQ Classic است. جمع‌بندی تحریریه: هر قابلیت «بدون احراز هویت»، در عصر مأمورهای هوشمند یعنی یک API عمومی برای مهاجم؛ مستندسازی API شما، نقشه عملیات مهاجم است.</p>",
+      "bodyHtmlEn": "<p>New details have emerged about the AI-assisted campaign against HaloPSA: per The Hacker News, attackers abused the platform's anonymous ticket creation 24 days before the public disclosure of the Halo2Shell vulnerability. The attack ran on December 3 between 18:59 and 19:31 UTC, and an AI agent named 'Numa' — assessed by researchers to have been operated by a Russian-speaking actor — entered with tickets titled 'numa pentest probe', 'numa spoof probe' and 'numa impersonation', each carrying the justification 'authorized assessment'.</p><h2>Method and numbers</h2><p>The reconstruction shows the AI agent read Halo's public OpenAPI documentation, then sent 1,506 requests to various endpoints through SOCKS proxies, keeping the 48 responses that did not return 401; a Python script named tickets_vector.py created the anonymous tickets, and the attacker attempted to mint login tokens and crack secrets — blocked at that stage. The published identifiers: CVE-2026-160777 (Halo2Shell, CVSS 9.3) and CVE-2026-160778 in the /api/kbarticle/vote endpoint, scored 9.2.</p><h2>What to do now</h2><p>The guidance is explicit: patch to the latest version; hunt ticket summaries and details since December 1 for 'numa' and 'authorized assessment'; block the IP 85.193.68[.]77; audit suspicious changes to email templates and workflow stages; and keep unauthenticated functionality disabled for now. Halo has taken trial instances offline until January 5, and the concurrent advice is to apply the <a href=\"/en/news/daily-2026-12-27-papercut-zero-day-patches-dec-28\">PaperCut NG/MF patches that landed December 28</a> and to patch ActiveMQ Classic. Editorial bottom line: in the age of AI agents, every 'unauthenticated' capability is effectively a public API for attackers — and your API documentation is their operations map.</p>",
+      "rating": 4.5,
+      "ratingNote": "بازسازی فنی مستند با زمان‌بندی، CVE و IOC؛ توصیه‌های عملی مستقیم از گزارش.",
+      "publishedAt": "2026-12-31T07:30:00Z",
+      "sourceName": "The Hacker News",
+      "sourceUrl": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "categories": [
+        {
+          "name": "امنیت",
+          "slug": "security"
+        },
+        {
+          "name": "هوش مصنوعی",
+          "slug": "ai"
+        }
+      ],
+      "tags": [
+        "HaloPSA",
+        "Halo2Shell",
+        "CVE-2026-160777",
+        "Numa",
+        "AI-assisted attacks",
+        "SOC",
+        "Threat hunting"
+      ]
+    },
+    {
+      "id": "daily-20261231-02",
+      "slug": "daily-2026-12-31-cisa-kev-seven-vulnerabilities-deadlines",
+      "title": "مهلت امروز و فردا: هفت آسیب‌پذیری در حال سوءاستفاده به کاتالوگ KEV سیسا اضافه شد",
+      "titleEn": "CISA adds seven actively exploited vulnerabilities — the patch deadlines land today and tomorrow",
+      "excerpt": "سیسا هفت آسیب‌پذیری در حال بهره‌برداری را به کاتالوگ KEV افزود: سه مورد با مهلت امروز (Movable Type، SonicWall و Rocket Terminal Emulator) و چهار مورد با مهلت فردا؛ الزام تریاژ قانونی BOD 26-04 هم برقرار است.",
+      "excerptEn": "CISA has added seven actively exploited vulnerabilities to its KEV catalog: three with a December 31 deadline (Movable Type, SonicWall SMA, Rocket Terminal Emulator) and four due January 1, with BOD 26-04 forensic triage in force.",
+      "bodyHtml": "<p>آژانس امنیت زیرساخت و امنیت سایبری آمریکا (CISA) هفت آسیب‌پذیری در حال سوءاستفاده را به کاتالوگ آسیب‌پذیری‌های شناخته‌شده (KEV) افزوده و مقامات فدرال را به وصله‌کردن فوری فراخوانده است: سه مورد با مهلت ۳۱ دسامبر و چهار مورد با مهلت اول ژانویه.</p><h2>فهرست دقیق</h2><p>نخستین گروه: CVE-2026-139968 در Movable Type سیکس‌آپارت با امتیاز ۹.۳ (تزریق کد و اجرای از راه دور کد پرل بدون احراز هویت)؛ CVE-2026-152654 در appliances سونیک‌وال SMA 1000 با امتیاز ۹.۸ (دورزدن احراز هویت و دسترسی به تنظیمات دستگاه)؛ و CVE-2026-155261 در Rocket Terminal Emulator Web با امتیاز ۶.۹ (فقدان احراز هویت و پروکسی‌کردن اتصال‌های WebSocket). گروه دوم: CVE-2020-15175 در GLPI (افشای فایل‌ها از مسیر pluginimage.send.php)، CVE-2026-52728 در افزونه GenericObject مربوط به GLPI در نسخه‌های 2.12.0 تا 2.14.14 (تزریق کد PHP)، CVE-2026-149358 در سرپرست‌های Carel boss (اعتبارنامه‌های قابل حدس) و CVE-2026-161211 در استقرارهای سرویس وب Nu HTML Checker (اجرای فرمان دلخواه با اسکیمای مخرب).</p><h2>چرا مهلت مهم است</h2><p>طبق گزارش SecurityWeek، همه این موارد مشمول الزام تریاژ قانونی BOD 26-04 هستند؛ یعنی نه فقط وصله، بلکه بررسی نشانه‌های سوءاستفاده هم اجباری است. این فراخوان در کنار <a href=\"/fa/news/daily-2026-12-27-papercut-zero-day-patches-dec-28\">موعد وصله‌های PaperCut</a> و <a href=\"/fa/news/daily-2026-12-31-halopsa-numa-ai-assisted-campaign\">کمپین HaloPSA</a>، پایان سال را به «هفته وصله» تبدیل کرده است. جمع‌بندی تحریریه: اگر فقط یک کار امروز انجام می‌دهید، فهرست دارایی‌های در معرض این هفت شناسه را بسازید؛ همان فهرست، برنامه فردا شماست.</p>",
+      "bodyHtmlEn": "<p>The US Cybersecurity and Infrastructure Security Agency (CISA) has added seven actively exploited vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog, ordering federal agencies to patch immediately: three due December 31 and four due January 1.</p><h2>The exact list</h2><p>First batch: CVE-2026-139968 in Six Apart Movable Type, CVSS 9.3 (remote unauthenticated Perl code injection); CVE-2026-152654 in SonicWall SMA 1000 appliances, CVSS 9.8 (authentication bypass exposing device configurations); and CVE-2026-155261 in Rocket Terminal Emulator Web, CVSS 6.9 (missing authentication letting attackers proxy WebSocket TCP connections). Second batch: CVE-2020-15175 in GLPI (file exposure via pluginimage.send.php); CVE-2026-52728 in the GLPI GenericObject plugin versions 2.12.0–2.14.14 (PHP code injection); CVE-2026-149358 in Carel boss supervisors (predictable credentials); and CVE-2026-161211 in Nu HTML Checker web-service deployments (arbitrary command execution via malicious schemas).</p><h2>Why the deadlines matter</h2><p>Per SecurityWeek, all of these fall under the BOD 26-04 forensic-triage requirement — meaning not just patching but checking for signs of exploitation is mandatory. Alongside the <a href=\"/en/news/daily-2026-12-27-papercut-zero-day-patches-dec-28\">PaperCut patch deadline</a> and the <a href=\"/en/news/daily-2026-12-31-halopsa-numa-ai-assisted-campaign\">HaloPSA campaign</a>, the year ends as 'patch week'. Editorial bottom line: if you do one thing today, build the list of assets exposed to these seven identifiers; that list is tomorrow's plan.</p>",
+      "rating": 4,
+      "ratingNote": "فهرست رسمی CISA با شناسه‌ها، نسخه‌ها و مهلت‌ها؛ جمع‌بندی عملیاتی، تحریریه.",
+      "publishedAt": "2026-12-31T09:00:00Z",
+      "sourceName": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities",
+      "categories": [
+        {
+          "name": "امنیت",
+          "slug": "security"
+        }
+      ],
+      "tags": [
+        "CISA",
+        "KEV",
+        "CVE",
+        "SonicWall",
+        "GLPI",
+        "Patching",
+        "BOD 26-04"
+      ]
+    },
+    {
+      "id": "daily-20261231-03",
+      "slug": "daily-2026-12-31-tech-giants-back-encryption-upgrade",
+      "title": "هشت غول فناوری پشت فراخوان دولت آمریکا برای ارتقای رمزنگاری صف بستند",
+      "titleEn": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle back the US call to upgrade encryption",
+      "excerpt": "در پی هشدار NSA و کاخ سفید درباره ریسک هوش مصنوعی برای رمزنگاری، آمازون، آنتروپیک، اپل، کلادفلر، گوگل، مایکروسافت، اپن‌ای‌آی و اورکل از فراخوان انتقال به استانداردهای امن‌تر حمایت کردند.",
+      "excerptEn": "After the NSA and White House warning on AI threatening encryption, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle endorsed the call to transition to stronger cryptographic standards.",
+      "bodyHtml": "<p>در ادامه <a href=\"/fa/news/daily-2026-12-30-us-warning-ai-encryption-post-quantum\">هشدار دیروز آژانس‌های دولت آمریکا درباره تهدید هوش مصنوعی علیه رمزنگاری اینترنت</a>، فهرست بلندی از غول‌های فناوری رسماً پشت فراخوان انتقال به استانداردهای امن‌تر صف بسته‌اند: آمازون، آنتروپیک، اپل، کلادفلر، گوگل، مایکروسافت، اپن‌ای‌آی و اورکل.</p><h2>چرا تأیید فروشندگان معیار است</h2><p>وقتی فروشندگان زیرساخت — از ابر تا مرورگر — هم‌زمان از یک مسیر مهاجرت حمایت کنند، ارتقای رمزنگاری از «پروژه انتخابی» به «پیش‌فرض محصول» تبدیل می‌شود: TLS پساکوانتومی به‌صورت پیش‌فرض در سرویس‌های ابری فعال می‌شود، کتابخانه‌ها به‌روز می‌شوند و بخش بزرگی از این مهاجرت بدون دخالت مستقیم شرکت‌ها اتفاق می‌افتد. استانداردهای پساکوانتومی NIST نیز بر پایه ریاضیات متفاوتی بنا شده‌اند و طبق اظهارات رسمی، در ضعف‌های کشف‌شده اخیر سهیم نیستند.</p><h2>برنامه مدیر فناوری</h2><p>جمع‌بندی تحریریه: سه سؤال را در جلسه برنامه‌ریزی بودجه ۲۰۲۷ بگذارید: کدام سرویس‌های ما هنوز روی رمزنگاری منحنی بیضوی نشسته‌اند؟ فروشندگان ما چه زمانی پیش‌فرض‌های پساکوانتومی را روشن می‌کنند؟ و کدام یک از وابستگی‌های شخص ثالث ما در این مهاجرت پشتیبانی نمی‌شوند؟ همان سؤال سوم است که معمولاً دیر کشف می‌شود و گران تمام می‌شود — <a href=\"/fa/notes/note-2026-12-30-pqc-migration-playbook\">نقشه راه مهاجرت که دیروز منتشر کردیم</a> از همین سؤال‌ها شروع می‌کند.</p>",
+      "bodyHtmlEn": "<p>Following <a href=\"/en/news/daily-2026-12-30-us-warning-ai-encryption-post-quantum\">yesterday's warning by US government agencies about AI threatening internet encryption</a>, a long list of technology giants has formally endorsed the call to move to stronger standards: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle.</p><h2>Why vendor endorsement is the metric</h2><p>When infrastructure vendors — from cloud to browsers — back one migration path, the encryption upgrade stops being a 'pet project' and becomes product default: post-quantum TLS switches on by default in cloud services, libraries update, and much of the migration happens without direct intervention. NIST's post-quantum standards are built on different mathematics and, per official statements, do not share the recently discovered weaknesses.</p><h2>The technology leader's agenda</h2><p>Editorial bottom line: put three questions in the 2027 budget meeting: which of our services still sit on elliptic-curve cryptography? When do our vendors turn on post-quantum defaults? And which third-party dependencies will not be supported in this migration? It is usually that third question that is discovered late and paid for dearly — <a href=\"/en/notes/note-2026-12-30-pqc-migration-playbook\">the migration playbook we published yesterday</a> starts exactly there.</p>",
+      "rating": 4,
+      "ratingNote": "پیگیری مستقیم گزارش CNN درباره حمایت هشت فروشنده؛ برنامه خرید، جمع‌بندی تحریریه.",
+      "publishedAt": "2026-12-31T10:30:00Z",
+      "sourceName": "WTOP News",
+      "sourceUrl": "https://wtop.com/national/2026/12/tech-companies-back-us-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount",
+      "categories": [
+        {
+          "name": "امنیت",
+          "slug": "security"
+        },
+        {
+          "name": "هوش مصنوعی",
+          "slug": "ai"
+        }
+      ],
+      "tags": [
+        "Post-quantum cryptography",
+        "Encryption",
+        "NIST",
+        "Cloud vendors",
+        "Cybersecurity policy"
+      ]
+    },
+    {
+      "id": "daily-20261231-04",
+      "slug": "daily-2026-12-31-was-2026-the-year-of-ai",
+      "title": "سال ۲۰۲۶ سالِ هوش مصنوعی بود یا نه؟ داده‌های سال چه می‌گویند",
+      "titleEn": "Was 2026 the year of AI? What the year's data says as 2027 begins",
+      "excerpt": "پاسخ کوتاه: در پذیرش بله، در ارزش‌آفرینی نه؛ TechTarget می‌گوید سرعت پذیرش بالا بوده اما اکثر شرکت‌ها هنوز در تبدیل آن به ارزش واقعی درگیرند — شکافی که فرصت اصلی ۲۰۲۷ است.",
+      "excerptEn": "The short answer: adoption yes, value not yet. TechTarget reports accelerated AI adoption in 2026 while most firms still struggle to realize real value — a gap that defines 2027's biggest opportunity.",
+      "bodyHtml": "<p>در آخرین روز سال، پرسش «آیا ۲۰۲۶ سال هوش مصنوعی بود؟» را با داده پاسخ می‌دهیم. جمع‌بندی TechTarget روشن است: پذیرش هوش مصنوعی در ۲۰۲۶ شتاب گرفت، اما «اکثر شرکت‌ها هنوز در رسیدن به ارزش واقعی» گیر کرده‌اند؛ همان شکاف میان نمایش‌دهنده و تولیدکننده ارزش که کل سال دیدیم.</p><h2>سال در چند عدد</h2><p>نمودارهای سالانه MIT Technology Review نشان می‌دهند هزینه محاسباتی آنتروپیک با نرخ حدود چهار برابر در سال رشد می‌کند — سریع‌تر از سه‌برابرِ اپن‌ای‌آی؛ <a href=\"/fa/news/daily-2026-12-27-ai-megarounds-410b-record-2026\">مگاراندز ۴۱۰ میلیارد دلاری سال</a> هم ۴۶ درصدش به دو آزمایشگاه رسید. در سمت تجربه کاربر، جمع‌بندی نیویورک‌تایمز گفت <a href=\"/fa/news/daily-2026-12-29-nyt-tech-fix-2026-fixed-and-broken\">مأمورها «بالاخره کار کردند»</a>، اما عینک‌ها و مچ‌بندهای ضبط‌کننده و <a href=\"/fa/news/daily-2026-12-26-yougov-ai-distrust-survey\">کف اعتماد عمومی</a> پرده از روی هزینه اعتمادی می‌رفتند. گزارش سالانه AP هم از <a href=\"/fa/news/daily-2026-12-24-ap-ai-2026-year-review\">تحول سازمانی خاموش سال</a> می‌گفت: هوش مصنوعی به نیروی سازمانی پیوست بدون اینکه عنوان شغلی تازه بگیرد.</p><h2>فرصت ۲۰۲۷</h2><p>جمع‌بندی تحریریه: شکاف «پذیرش بالا، ارزش پایین» دقیقاً همان‌جایی است که کسب‌وکارهای کوچک و بازارهای بومی می‌توانند ببرند: مسائل کوچک، گردش‌کار مشخص و داده اختصاصی، همان جایی است که غول‌ها نمی‌روند. سال نو را با یک پرسش شروع کنید: کدام یک فرایند ما، اگر هوشمند شود، فوراً در سود دیده می‌شود؟ اگر پاسخ دارید، ۲۰۲۷ سال شماست.</p>",
+      "bodyHtmlEn": "<p>On the year's last day, we answer 'was 2026 the year of AI?' with data. TechTarget's verdict is crisp: AI adoption accelerated in 2026, yet most firms still struggle to realize real value — the same gap between demonstrating and producing value we watched all year.</p><h2>The year in numbers</h2><p>MIT Technology Review's year-in-charts shows Anthropic's compute spending compounding at roughly four times a year — outpacing OpenAI's threefold growth — and <a href=\"/en/news/daily-2026-12-27-ai-megarounds-410b-record-2026\">the year's $410 billion in mega-rounds</a> sent 46% to just two labs. On the user-experience side, the NYT year recap said <a href=\"/en/news/daily-2026-12-29-nyt-tech-fix-2026-fixed-and-broken\">agents 'finally worked'</a>, while covert-recording wearables and <a href=\"/en/news/daily-2026-12-26-yougov-ai-distrust-survey\">rock-bottom public trust</a> exposed the trust cost. AP's year review also described <a href=\"/en/news/daily-2026-12-24-ap-ai-2026-year-review\">the quiet organizational shift</a>: AI joined the workforce without new job titles.</p><h2>2027's opportunity</h2><p>Editorial bottom line: the adoption-high, value-low gap is precisely where smaller businesses and local markets can win: small problems, defined workflows and proprietary data are places the giants do not go. Start the new year with one question: which of our processes, if made intelligent, would show up in profit immediately? If you have an answer, 2027 is yours.</p>",
+      "rating": 4,
+      "ratingNote": "ترکیب چهار جمع‌بندی معتبر سال با اتصال به داده‌های پیش‌تر منتشرشده سایت؛ جمع‌بندی، تحریریه.",
+      "publishedAt": "2026-12-31T12:00:00Z",
+      "sourceName": "TechTarget",
+      "sourceUrl": "https://www.techtarget.com/news/was-2026-the-year-of-ai-what-the-data-and-words-of-the-year-say/876923",
+      "categories": [
+        {
+          "name": "هوش مصنوعی",
+          "slug": "ai"
+        },
+        {
+          "name": "استراتژی و کسب‌وکار",
+          "slug": "business"
+        }
+      ],
+      "tags": [
+        "Year in review",
+        "AI adoption",
+        "MIT Technology Review",
+        "TechTarget",
+        "2027 outlook"
+      ]
+    },
+    {
+      "id": "daily-20261231-05",
+      "slug": "daily-2026-12-31-lausanne-confirms-data-theft",
+      "title": "لوزان تأیید کرد: حمله سایبری به شهر سوئیس، به سرقت داده‌های شخصی انجامید",
+      "titleEn": "Lausanne confirms attackers stole personal data in the Swiss city's cyberattack",
+      "excerpt": "شهر لوزان ۳۰ دسامبر اعلام کرد مهاجم‌ها در حمله سایبری اخیر، داده‌های شخصی را سرقت کرده‌اند؛ نوع داده‌های درگیر هنوز اعلام نشده است. موج حمله به نهادهای عمومی در پایان سال ادامه دارد.",
+      "excerptEn": "The Swiss city of Lausanne confirmed on December 30 that attackers stole personal data in its recent cyberattack; the types of information involved have not been disclosed. The year-end wave of attacks on public institutions continues.",
+      "bodyHtml": "<p>شهر لوزان در سوئیس روز گذشته تأیید کرد حمله سایبری اخیر به زیرساخت‌های شهری، به سرقت داده‌های شخصی انجامیده است. طبق گزارش منتشرشده، مقامات شهری هنوز نوع دقیق داده‌های درگیر را اعلام نکرده‌اند و تحقیقات ادامه دارد.</p><h2>در بافت سال</h2><p>این تأیید، در ادامه موجی از حمله به نهادهای عمومی و مالی در پایان سال است — از <a href=\"/fa/news/daily-2026-12-30-banks-cyber-defences-year-end-attacks\">موج حملات به بانک‌های اروپا و آسیا</a> تا <a href=\"/fa/news/daily-2026-12-30-italy-financial-firms-it-provider-attack\">حمله به تأمین‌کننده فناوری ده‌ها مؤسسه مالی ایتالیا</a>. نهادهای محلی معمولاً کمتر از بخش خصوصی در امنیت سرمایه‌گذاری می‌کنند، اما داده شهروندان را با همان حجم نگه می‌دارند.</p><h2>درس ارتباط بحران</h2><p>نکته مثبت پرونده لوزان، شفافیت نسبتاً سریع است: تأیید سرقت داده در چند روز، بدون پنهان‌کاری. جمع‌بندی تحریریه: در حمله‌های داده‌ای، ارزش برند پس از حمله با «چه‌قدر سریع و صادقانه اطلاع دادید» تعیین می‌شود؛ مؤسساتی که اول سرعت اطلاع‌رسانی را بگذارند، اعتماد را زودتر بازمی‌گردانند — همان درسی که <a href=\"/fa/news/daily-2026-12-30-zoho-customer-records-breach\">زوهو دیروز اعمال کرد</a>.</p>",
+      "bodyHtmlEn": "<p>The Swiss city of Lausanne confirmed yesterday that the recent cyberattack on its municipal infrastructure resulted in the theft of personal data. Per the published report, city officials have not yet disclosed the exact types of data involved and the investigation continues.</p><h2>In the year's context</h2><p>The confirmation extends the year-end wave of attacks on public and financial institutions — from the <a href=\"/en/news/daily-2026-12-30-banks-cyber-defences-year-end-attacks\">campaign against European and Asian banks</a> to the <a href=\"/en/news/daily-2026-12-30-italy-financial-firms-it-provider-attack\">attack on the IT provider serving dozens of Italian financial firms</a>. Local authorities usually invest less in security than the private sector while holding citizen data at the same scale.</p><h2>The crisis-communication lesson</h2><p>The positive note in Lausanne's case is the relatively fast transparency: confirming data theft within days, without concealment. Editorial bottom line: after a breach, brand value is decided by how fast and how honestly you inform; institutions that prioritize disclosure speed recover trust sooner — the same lesson <a href=\"/en/news/daily-2026-12-30-zoho-customer-records-breach\">Zoho applied yesterday</a>.</p>",
+      "rating": 3.5,
+      "ratingNote": "گزارش کوتاه اما مستقیم از تأیید رسمی شهر؛ خوانش ارتباط بحران، جمع‌بندی تحریریه.",
+      "publishedAt": "2026-12-31T13:30:00Z",
+      "sourceName": "Insight (TMCnet)",
+      "sourceUrl": "https://insight.tmcnet.com/insight/lausanne-confirms-personal-data-theft-in-city-cyberattack-8d7d03",
+      "categories": [
+        {
+          "name": "امنیت",
+          "slug": "security"
+        }
+      ],
+      "tags": [
+        "Lausanne",
+        "Switzerland",
+        "Municipal cyberattack",
+        "Data theft",
+        "Public sector"
+      ]
+    }
+  ]
+}

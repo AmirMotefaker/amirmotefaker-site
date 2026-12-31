@@ -1,0 +1,97 @@
+/* ReaderRating — v30: reader star-rating box for news + note article pages.
+ * Gold accent matches the editorial-rating stars; explicit rgba colors keep
+ * the box legible in both dark and light themes on both page families. */
+
+.box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin: 26px 0 30px;
+  padding: 16px 20px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 184, 0, 0.28);
+  background: linear-gradient(120deg, rgba(255, 184, 0, 0.08), rgba(255, 184, 0, 0.02));
+}
+
+.label {
+  font-family: var(--font-mono, monospace);
+  font-size: 12.5px;
+  letter-spacing: 0.04em;
+  color: inherit;
+  opacity: 0.82;
+}
+
+.stars {
+  display: inline-flex;
+  gap: 2px;
+}
+
+.stars button {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0 1px;
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+  transition: transform 120ms ease, opacity 120ms ease;
+}
+
+.stars button:hover,
+.stars button:focus-visible {
+  transform: scale(1.18);
+  outline: none;
+}
+
+.starOn {
+  color: #ffb400;
+  font-style: normal;
+}
+
+.starOff {
+  color: rgba(255, 184, 0, 0.28);
+  font-style: normal;
+}
+
+.saved {
+  font-size: 13px;
+  color: #ffb400;
+}
+
+.hint {
+  font-size: 12px;
+  color: inherit;
+  opacity: 0.6;
+}
+
+/* Light mode: pure gold on the cream background is low-contrast (vision
+ * check v30), so the saved message and empty stars switch to a deeper
+ * amber while staying on the same accent family as the site. */
+:global([data-theme="light"]) .box {
+  border-color: rgba(176, 122, 0, 0.38);
+  background: linear-gradient(120deg, rgba(255, 184, 0, 0.12), rgba(255, 184, 0, 0.04));
+}
+
+:global([data-theme="light"]) .saved {
+  color: #9a6600;
+}
+
+:global([data-theme="light"]) .starOff {
+  color: rgba(154, 102, 0, 0.4);
+}
+
+:global([data-theme="light"]) .label {
+  opacity: 0.9;
+}
+
+@media (max-width: 560px) {
+  .box {
+    gap: 10px;
+    padding: 14px 16px;
+  }
+
+  .stars button {
+    font-size: 23px;
+  }
+}

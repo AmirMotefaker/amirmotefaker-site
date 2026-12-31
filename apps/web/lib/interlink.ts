@@ -15,8 +15,8 @@
  * All scoring happens at build time on statically exported pages, so there
  * is no runtime cost on Cloudflare Workers.
  */
-import { getNewsIndex, type NewsIndexItem } from "@/lib/news";
-import { getDailyNotes, type DailyNote } from "@/lib/daily-notes";
+import { getNewsIndex, getRelatedNews, type NewsIndexItem } from "@/lib/news";
+import { getDailyNotes, getRelatedDailyNotes, type DailyNote } from "@/lib/daily-notes";
 import { productTopicClusters } from "@/content/seo-topic-clusters";
 import { finalPublicProductPortfolio } from "@/content/final-public-product-portfolio";
 import { newsTopics } from "@/content/news-topics";
@@ -250,21 +250,120 @@ function inlineRules(locale: Locale): InlineRule[] {
 
 const MAX_INLINE_LINKS = 3;
 
+/** v30: separate budget for article→article in-body links (restyar-style):
+ *  each article body may additionally link to up to 2 related same-type
+ *  articles (news→news, note→note) on top of the product/thesis/hub links. */
+const MAX_ARTICLE_LINKS = 2;
+
+/** Candidates for article→article in-body links. */
+export type ArticleLinkCandidate = { slug: string; title: string };
+
+/**
+ * Build anchor phrases from a candidate's title: consecutive windows of
+ * non-stopword words, longest first, so the most specific phrase wins.
+ */
+function anchorPhrases(title: string): string[] {
+  const words = String(title || "")
+    .replace(/[«»“”'"()\[\]]/g, " ")
+    .split(/\s+/)
+    .map((w) => w.trim())
+    .filter((w) => w.length >= 3 && !/^\d+$/.test(w) && !STOPWORDS.has(w.toLowerCase().replace(/[^\p{L}\p{N}\u200C]/gu, "")));
+  const phrases: string[] = [];
+  const max = Math.min(5, words.length);
+  for (let size = max; size >= 2; size -= 1) {
+    for (let i = 0; i + size <= words.length; i += 1) {
+      const phrase = words.slice(i, i + size).join(" ").trim();
+      if (phrase.length >= 8) phrases.push(phrase);
+    }
+  }
+  return phrases;
+}
+
+/**
+ * v30: restyar-style in-body links to related same-type articles.
+ * For each candidate (already ranked by the callers) find the first title
+ * phrase that actually occurs in this article's body text and link its first
+ * mention. Candidates already hand-linked in the body are skipped.
+ */
+export function relatedArticleInlineRules(
+  candidates: ArticleLinkCandidate[],
+  locale: Locale,
+  bodyHtml: string,
+  hrefPrefix: string,
+  selfSlug: string,
+  limit = MAX_ARTICLE_LINKS,
+): InlineRule[] {
+  if (!bodyHtml) return [];
+  const boundary = String.raw`(?<![\p{L}\p{N}\u200C])`;
+  const boundaryEnd = String.raw`(?![\p{L}\p{N}\u200C])`;
+  const plain = bodyHtml.replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ");
+  const lower = plain.toLowerCase();
+  const rules: InlineRule[] = [];
+  const usedHrefs = new Set<string>();
+
+  for (const candidate of candidates) {
+    if (rules.length >= limit) break;
+    if (!candidate.slug || candidate.slug === selfSlug) continue;
+    const href = `${hrefPrefix}/${candidate.slug}`;
+    if (usedHrefs.has(href)) continue;
+    // Skip articles the body already links to (hand-authored <a> tags).
+    if (bodyHtml.includes(href) || bodyHtml.includes(candidate.slug)) continue;
+    for (const phrase of anchorPhrases(candidate.title)) {
+      if (!lower.includes(phrase.toLowerCase())) continue;
+      const pos = lower.indexOf(phrase.toLowerCase());
+      const before = pos >= 0 ? plain.slice(0, pos) : plain;
+      const selfTitleish = phrase.length >= Math.min(24, candidate.title.length);
+      if (selfTitleish && before.length < 80) continue; // avoid the headline echo zone
+      rules.push({
+        key: href,
+        href,
+        re: new RegExp(`${boundary}(${escapeRe(phrase)})${boundaryEnd}`, "iu"),
+      });
+      usedHrefs.add(href);
+      break;
+    }
+  }
+  return rules;
+}
+
+/** v30: news article → related news article in-body links. */
+export function newsArticleInlineRules(post: Pick<NewsIndexItem, "slug">, locale: Locale, bodyHtml: string): InlineRule[] {
+  const candidates = getRelatedNews(post.slug, 8).map((item) => ({
+    slug: item.slug,
+    title: locale === "fa" ? item.title : item.titleEn || item.title,
+  }));
+  return relatedArticleInlineRules(candidates, locale, bodyHtml, `${base}/${locale}/news`, post.slug);
+}
+
+/** v30: note → related note in-body links. */
+export function noteArticleInlineRules(note: DailyNote, locale: Locale, bodyHtml: string): InlineRule[] {
+  const candidates = getRelatedDailyNotes(note.slug, 8).map((item) => ({
+    slug: item.slug,
+    title: locale === "fa" ? item.titleFa : item.titleEn,
+  }));
+  return relatedArticleInlineRules(candidates, locale, bodyHtml, `${base}/${locale}/notes`, note.slug);
+}
+
 /**
  * interlinkBodyHtml injects up to MAX_INLINE_LINKS internal <a> links into
  * the article body — the first occurrence of each target only, never inside
  * an existing <a>, and only in plain text nodes (never in tag attributes).
+ * v30: extraRules carry article→article links with their own budget
+ * (MAX_ARTICLE_LINKS) so related-article links never displace the
+ * product/thesis/hub links established in v26/v27.
  */
-export function interlinkBodyHtml(html: string, locale: Locale, selfPath?: string): string {
+export function interlinkBodyHtml(html: string, locale: Locale, selfPath?: string, extraRules: InlineRule[] = []): string {
   if (!html) return html;
-  const rules = inlineRules(locale).filter((rule) => !selfPath || rule.href !== selfPath);
-  if (!rules.length) return html;
+  const baseRules = inlineRules(locale).filter((rule) => !selfPath || rule.href !== selfPath);
+  const articleRules = extraRules.filter((rule) => !selfPath || rule.href !== selfPath);
+  if (!baseRules.length && !articleRules.length) return html;
 
   const parts = html.split(/(<[^>]+>)/);
   const used = new Set<string>();
+  const articleUsed = new Set<string>();
   let linkDepth = 0;
 
-  for (let i = 0; i < parts.length && used.size < MAX_INLINE_LINKS; i += 1) {
+  for (let i = 0; i < parts.length && (used.size < MAX_INLINE_LINKS || articleUsed.size < MAX_ARTICLE_LINKS); i += 1) {
     const part = parts[i];
     if (part.startsWith("<")) {
       const tag = part.toLowerCase();
@@ -274,12 +373,21 @@ export function interlinkBodyHtml(html: string, locale: Locale, selfPath?: strin
     }
     if (linkDepth > 0) continue;
     let text = part;
-    for (const rule of rules) {
+    for (const rule of baseRules) {
       if (used.size >= MAX_INLINE_LINKS) break;
       if (used.has(rule.key)) continue;
       const next = text.replace(rule.re, (_match, keyword) => `<a href="${rule.href}">${keyword}</a>`);
       if (next !== text) {
         used.add(rule.key);
+        text = next;
+      }
+    }
+    for (const rule of articleRules) {
+      if (articleUsed.size >= MAX_ARTICLE_LINKS) break;
+      if (articleUsed.has(rule.key) || used.has(rule.key)) continue;
+      const next = text.replace(rule.re, (_match, keyword) => `<a href="${rule.href}">${keyword}</a>`);
+      if (next !== text) {
+        articleUsed.add(rule.key);
         text = next;
       }
     }

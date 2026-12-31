@@ -8,11 +8,12 @@ import {
   type DailyNote,
 } from "@/lib/daily-notes";
 import { founder, type Locale } from "@/content/founder-site";
-import { getRelatedNewsForNote, getRelatedProductsForNote, interlinkBodyHtml } from "@/lib/interlink";
+import { getRelatedNewsForNote, getRelatedProductsForNote, interlinkBodyHtml, noteArticleInlineRules } from "@/lib/interlink";
 import { topicsForText } from "@/lib/news-topics";
 import { getProductDisplayName } from "@/content/product-portfolio";
 import { formatSiteDate, formatSiteNumber } from "@/lib/locale-format";
 import PageBackdrop from "@/components/founder/PageBackdrop";
+import ReaderRating from "@/components/founder/ReaderRating";
 import styles from "./NoteArticle.module.css";
 
 const base = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
@@ -114,13 +115,15 @@ export default async function NoteArticlePage({ params }: { params: Promise<{ lo
   const readingMinutes = fa ? note.readingMinutesFa : note.readingMinutesEn;
   const category = fa ? note.categoryFa : note.categoryEn;
   const url = `${base}/${locale}/notes/${note.slug}`;
-  const related = getRelatedDailyNotes(note.slug, 2);
+  const related = getRelatedDailyNotes(note.slug, 4);
   // v26: internal backlinks — related news stories + portfolio products, and
   // in-body links on the first mention of a product / thesis / section.
+  // v30: restyar-style — up to 2 in-body links to related NOTES as well.
   const relatedNews = getRelatedNewsForNote(note, 2);
   const relatedProducts = getRelatedProductsForNote(note, 2);
   const rawBody = fa ? note.bodyHtmlFa : note.bodyHtmlEn;
-  const bodyHtml = interlinkBodyHtml(rawBody, locale, url);
+  const articleRules = noteArticleInlineRules(note, locale, rawBody);
+  const bodyHtml = interlinkBodyHtml(rawBody, locale, url, articleRules);
   // v27: canonical news-topic hubs related to this note (deep internal links).
   const relatedTopics = topicsForText(
     [note.titleFa, note.titleEn, note.excerptFa, note.excerptEn, note.categoryFa, note.categoryEn, ...note.tags].join(" "),
@@ -245,6 +248,9 @@ export default async function NoteArticlePage({ params }: { params: Promise<{ lo
               ))}
             </div>
           ) : null}
+
+          {/* v30: reader star rating (owner request) — stored per-browser */}
+          <ReaderRating kind="note" slug={note.slug} locale={locale} />
 
           {/* v27: linked canonical topic hubs */}
           {relatedTopics.length ? (

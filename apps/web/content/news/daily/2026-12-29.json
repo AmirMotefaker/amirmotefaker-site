@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T06:30:00Z",
+  "source": "automation/tech-news/Update-TopTechNews.ps1",
+  "items": [
+    {
+      "id": "daily-20261229-01",
+      "slug": "daily-2026-12-29-anthropic-umber-finch-removed",
+      "title": "سومین بحران حریم خصوصی ۲۰۲۶ آنتروپیک: ماژول مخفی «آمبر فینچ» از کلود دسکتاپ حذف شد",
+      "titleEn": "Anthropic pulls 'Umber Finch' — the hidden Claude Desktop scanner that collected 136 device data fields",
+      "excerpt": "پژوهشگران در بیلدهای ویندوز و مک کلود دسکتاپ ماژول رمزگذاری‌شده‌ای یافتند که حدود ۱۳۶ فیلد داده دستگاه را می‌خواند؛ آنتروپیک آن را «آزمون ضدتقلب» خواند و حذف کرد. سومین اعتراض حریم خصوصی شرکت در سال ۲۰۲۶.",
+      "excerptEn": "Researchers found an encrypted module inside Claude Desktop's Windows and macOS builds that read some 136 device data fields; Anthropic called it a fraud-prevention test and removed it — the company's third privacy backlash of 2026.",
+      "bodyHtml": "<p>آنتروپیک ماژول مخفی «آمبر فینچ» (Umber Finch) را از اپلیکیشن Claude Desktop حذف کرد؛ ماژولی که پژوهشگران در بیلدهای ویندوز و مکوس پیدا کرده بودند و پس از رمزگشایی مشخص شد برای خواندن جزئیات دستگاه طراحی شده است — از شناسه ماشین و وضعیت آنتی‌ویروس تا شمارش رویدادهای کلید و ماوس به مدت پنج ثانیه.</p><h2>چه چیزی و چگونه کشف شد</h2><p>بر اساس بازسازی‌های منتشرشده، توسعه‌دهنده‌ای با نام WildVariable و تیم پلاگین غیررسمی LiteLoaderCC فایل رمزگذاری‌شده‌ای به نام resources/umber-finch.bin را در بیلد ویندوز یافتند؛ کلید رمزگشایی روی رایانه کاربر نبود و فقط از سرورهای آنتروپیک پس از ورود دانلود می‌شد. پس از رهگیری همان پاسخ سرور، برنامه وب‌اسمبلی پنهان درون فایل باز شد: ۱۵۳ پرس‌وجوی بومی و حدود ۱۳۶ فیلد — شناسه‌های دستگاه، کلیدهای TPM، مشخصات سخت‌افزار، وضعیت بیت‌لاکر، پورت‌های شنیده‌شده، پروکسی‌ها، نشانه‌های ماشین مجازی و شمارش پنج‌ثانیه‌ای رویدادهای ورودی داخل خود اپ. پژوهشگر امنیتی پاتریک واردل هم در بیلد مک ۳۷ بررسی مشابه در جاوااسکریپت ساده دید. آنتروپیک توضیح داد این «آزمون پیشگیری از تقلب» روی کمتر از ۱۰ درصد حساب‌های اجرا شده و چت‌ها و تایپ کاربر را نمی‌خوانده، و آن را حذف کرده است.</p><h2>سومین بار در یک سال</h2><p>این سومین موج اعتراض حریم خصوصی آنتروپیک در ۲۰۲۶ است: آوریل، شکایت رسمی در مالتا درباره فایل‌های پیش‌مجوز افزونه مرورگر، تیرماه حذف کد بررسی «چین‌بودن کاربر» از Claude Code، و حالا آمبر فینچ. الگو یکسان است: جمع‌آوری داده پنهان، بی‌خروجی‌بودن کاربر، و توضیح پس از افشا. همان‌طور که در <a href=\"/fa/news/daily-2026-12-27-playstation-ai-training-privacy\">بحث سیاست حریم خصوصی پلی‌استیشن</a> دیدیم، در سالی که <a href=\"/fa/news/daily-2026-12-26-yougov-ai-distrust-survey\">۶۲ تا ۸۰ درصد مردم به شرکت‌های هوش مصنوعی اعتماد ندارند</a>، طراحی رضایت دیگر جزئیات انطباق نیست؛ سطح برند است. جمع‌بندی تحریریه: هیچ جمع‌آوری داده‌ای نباید مخفی بماند؛ اگر لازم است، در تنظیمات قابل‌رد کردن و به زبان ساده اعلام شود — <a href=\"/fa/notes/note-2026-12-26-trust-as-strategy\">اعتماد، داده استراتژیک است</a> و پنهان‌کاری، نقدشده‌ترین شکل خرج‌کردن آن.</p>",
+      "bodyHtmlEn": "<p>Anthropic has removed the hidden 'Umber Finch' module from Claude Desktop after researchers found it inside both the Windows and macOS builds: an encrypted component built to read device details — from machine IDs and TPM keys to antivirus status and a five-second count of keyboard and mouse events inside the app.</p><h2>What was found, and how</h2><p>According to published reconstructions, developer WildVariable and the unofficial LiteLoaderCC plugin team discovered an encrypted file named resources/umber-finch.bin in the Windows build; its decryption key never lived on the user's machine and was downloaded from Anthropic's servers after sign-in. By intercepting that server response, the team unlocked a hidden WebAssembly program: 153 native probes covering roughly 136 fields — device identifiers, TPM keys, hardware specs, BitLocker status, listening ports, proxy apps, virtual-machine flags, and a five-second input-event count. Security researcher Patrick Wardle found 37 similar checks in plain JavaScript in the macOS build. Anthropic said the 'fraud-prevention test' ran on fewer than 10% of Free, Pro, Max and Ultra accounts, did not read chats, documents or typed input, and has been removed.</p><h2>Third time in one year</h2><p>This is Anthropic's third privacy backlash of 2026: April's Malta complaint over browser-extension pre-authorization files, July's removal of China-detection code from Claude Code, and now Umber Finch. The pattern repeats: covert collection, no opt-out, explanation only after exposure. As the <a href=\"/en/news/daily-2026-12-27-playstation-ai-training-privacy\">PlayStation privacy-policy debate</a> showed, in a year when <a href=\"/en/news/daily-2026-12-26-yougov-ai-distrust-survey\">62–80% of people distrust AI companies</a>, consent design is brand surface, not a compliance footnote. Editorial bottom line: no data collection should be hidden; if it is necessary, declare it in plain language and make it declinable — <a href=\"/en/notes/note-2026-12-26-trust-as-strategy\">trust is strategic capital</a>, and secrecy is its most expensive way to spend it.</p>",
+      "rating": 4.5,
+      "ratingNote": "بر پایه بازسازی فنی منتشرشده پژوهشگران و پاسخ رسمی آنتروپیک؛ درس طراحی رضایت، جمع‌بندی تحریریه.",
+      "publishedAt": "2026-12-29T07:30:00Z",
+      "sourceName": "Notebookcheck",
+      "sourceUrl": "https://www.notebookcheck.net/Anthropic-faces-a-third-2026-privacy-nightmare-over-hidden-Claude-spyware.1491390.0.html",
+      "categories": [
+        {
+          "name": "حریم خصوصی",
+          "slug": "privacy"
+        },
+        {
+          "name": "هوش مصنوعی",
+          "slug": "ai"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude Desktop",
+        "Umber Finch",
+        "Privacy",
+        "Consent design",
+        "Device fingerprinting"
+      ]
+    },
+    {
+      "id": "daily-20261229-02",
+      "slug": "daily-2026-12-29-house-hearing-ai-ceos-february-9",
+      "title": "کمیسیون انرژی و بازرگانی House: آمودی، ماسک، آلتمن، زاکربرگ و پیکای نهم فوریه شهادت می‌دهند",
+      "titleEn": "House Energy and Commerce summons Amodei, Musk, Altman, Zuckerberg and Pichai to testify on February 9",
+      "excerpt": "کمیسیون انرژی و بازرگانی مجلس نمایندگان آمریکا از پنج مدیر ارشد هوش مصنوعی خواسته در جلسه نهم فوریه ۲۰۲۷ درباره قواعد حاکم بر هوش مصنوعی شهادت دهند؛ نخستین جلسه بزرگ پس از تغییر ترکیب کنگره در انتخابات میان‌دوره‌ای.",
+      "excerptEn": "The House Energy and Commerce Committee has called the CEOs of Anthropic, SpaceX/xAI, OpenAI, Meta and Alphabet to testify on February 9, 2027 — the marquee AI-oversight hearing after Democrats took control of Congress in the midterms.",
+      "bodyHtml": "<p>کمیسیون انرژی و بازرگانی مجلس نمایندگان آمریکا به ریاست فرنک پالونی رسماً از مدیران پنج شرکت بزرگ هوش مصنوعی — داریو آمودی (آنتروپیک)، ایلان ماسک، سم آلتمن (اپن‌ای‌آی)، مارک زاکربرگ (متا) و ساندار پیکای (آلفابت) — خواسته است نهم فوریه ۲۰۲۷ درباره آینده قواعد هوش مصنوعی شهادت دهند.</p><h2>پس‌زمینه سیاسی</h2><p>این جلسه در نخستین ماه‌های کنگره‌ای برگزار می‌شود که دموکرات‌ها در انتخابات میان‌دوره‌ای ۲۰۲۶ به کنترل آن رسیده‌اند و در دستور کارشان «تعیین قواعد بازی برای هوش مصنوعی» است. پالونی گفته مردم آمریکا می‌خواهند کنگره برای هوش مصنوعی «قواعد جاده» تعیین کند و کنگره مسئولیت تعیین قواعد حاکم را دارد. این جلسه درست در روزهایی برگزار می‌شود که لایه‌های مختلف دولت فدرال — از <a href=\"/fa/news/daily-2026-12-27-hinton-bleak-future-fda-regulation\">پیشنهاد هینتون برای احراز ایمنی به سبک FDA</a> تا طرح پنج‌مرحله‌ای ایمنی مایکروسافت — زبان رگولاتوری را شکل می‌دهند.</p><h2>چه باید تماشا کرد</h2><p>سه محور محتمل بازجویی: بار اثبات پیش از عرضه برای قابلیت‌های پرریسک؛ مسئولیت خطای مأمورها (که با <a href=\"/fa/news/daily-2026-12-30-us-warning-ai-encryption-post-quantum\">هشدارهای امنیتی همین هفته</a> گره می‌خورد)؛ و الزامات شفافیت ارزیابی. جمع‌بندی تحریریه: برای شرکت‌های فعال در بازارهای بین‌المللی، خروجی این جلسه احتمالاً به الزامات انطباقی جدید ترجمه می‌شود؛ تیم‌های محصول باید «پرونده پیش از عرضه» و ثبت تصمیم مأمورها را از همین فوریه در فرایند خود داشته باشند تا غافلگیر نشوند.</p>",
+      "bodyHtmlEn": "<p>The House Energy and Commerce Committee, chaired by Rep. Frank Pallone, has formally called five AI-industry CEOs — Dario Amodei (Anthropic), Elon Musk, Sam Altman (OpenAI), Mark Zuckerberg (Meta) and Sundar Pichai (Alphabet) — to testify on February 9, 2027 about the future of AI rules.</p><h2>The political backdrop</h2><p>The hearing lands in the first months of a Congress that Democrats won control of in the 2026 midterms, with 'rules of the road for AI' on their agenda. Pallone said the American people want Congress to establish such rules and that Congress has a responsibility to govern. The session arrives as different parts of the federal government shape regulatory language — from <a href=\"/en/news/daily-2026-12-27-hinton-bleak-future-fda-regulation\">Hinton's FDA-style pre-approval proposal</a> to Microsoft's five-step safety plan.</p><h2>What to watch</h2><p>Three likely lines of questioning: the burden of proof before high-risk releases; liability for agent errors (bound to this week's <a href=\"/en/news/daily-2026-12-30-us-warning-ai-encryption-post-quantum\">security warnings</a>); and evaluation-transparency mandates. Editorial bottom line: for companies operating across borders, whatever emerges from this hearing will likely translate into new compliance requirements; product teams should have a pre-release dossier and agent decision logs in place before February so the rules catch their competitors unprepared, not them.</p>",
+      "rating": 4,
+      "ratingNote": "دعوت رسمی کمیسیون با نقل‌قول مستقیم رئیس آن؛ محورهای پیش‌بینی‌شده، جمع‌بندی تحریریه.",
+      "publishedAt": "2026-12-29T09:00:00Z",
+      "sourceName": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "categories": [
+        {
+          "name": "قانونگذاری",
+          "slug": "regulation"
+        },
+        {
+          "name": "هوش مصنوعی",
+          "slug": "ai"
+        }
+      ],
+      "tags": [
+        "US Congress",
+        "House hearing",
+        "AI regulation",
+        "Frank Pallone",
+        "Big Tech",
+        "February 9 2027"
+      ]
+    },
+    {
+      "id": "daily-20261229-03",
+      "slug": "daily-2026-12-29-nyt-megaspeed-nvidia-china-chips",
+      "title": "نیویورک‌تایمز: «مگاسپید» مجرای ورود چیپ‌های انویدیا به چین شد؛ روابط جنسن هوانگ زیر ذره‌بین",
+      "titleEn": "NYT investigates how Megaspeed became a conduit for Nvidia's AI chips into China — with the Huang relationship at the center",
+      "excerpt": "نیویورک‌تایمز در گزارشی تحقیقی بررسی کرده شرکت مگاسپید چگونه به مجرای ورود فناوری و چیپ‌های هوش مصنوعی انویدیا به چین تبدیل شده است؛ روابط میان جنسن هوانگ و مدیر مگاسپید محور گزارش است.",
+      "excerptEn": "A New York Times investigation examines how Megaspeed became a conduit for US technology and Nvidia's AI chips into China, with the relationship between Nvidia CEO Jensen Huang and Megaspeed's leadership at the center of the story.",
+      "bodyHtml": "<p>نیویورک‌تایمز در گزارش تحقیقی تازه‌اش بررسی کرده که شرکت مگاسپید (Megaspeed) چگونه به مجرای ورود فناوری آمریکا و چیپ‌های هوش مصنوعی انویدیا به چین تبدیل شده است؛ گزارش، روابط شخصی میان جنسن هوانگ، مدیرعامل انویدیا، و مدیر مگاسپید را در مرکز ماجرا قرار می‌دهد.</p><h2>چرا اهمیت دارد</h2><p>این گزارش در روزهایی منتشر می‌شود که کنترل صادرات از کاغذ به عمل می‌رسد: <a href=\"/fa/news/daily-2026-12-28-trump-chip-export-bill-becomes-law\">لایحه جدید کنترل صادرات</a> فردا فردا بدون امضای رئیس‌جمهور قانون می‌شود و مقررات پیشین هم از <a href=\"/fa/news/daily-2026-12-21-us-senate-chip-export-controls\">طرح سنایی اوایل دی‌ماه</a> در حال سخت‌گیرانه‌تر شدن است. وقتی روزنامه‌ای چون نیویورک‌تایمز مجرای غیررسمی ورود چیپ را مستند می‌کند، پیام به بازار روشن است: دوره چشم‌پوشی از مسیرهای موازی تمام شده و هزینه حقوقی این مسیرها بالا می‌رود.</p><h2>پیام برای خریداران و تأمین‌کنندگان</h2><p>برای شرکت‌هایی که در بازارهای تحریمی یا شبه‌تحریمی کار می‌کنند — و بازار ایران هم یکی از این‌هاست — درس مستقیم است: سند snapshot تأمین، مجوزها و زنجیره مالکیت واسطه‌ها را از امروز پرونده کنید؛ در محیطی که رگولاتورها دنبال نمونه می‌گردند، مشتریِ نهایی هم می‌تواند در معرض همان بررسی قرار بگیرد. جمع‌بندی تحریریه: قدرت چانه‌زنی هر تأمین‌کننده، به شفافیت اسنادش وصل است؛ آنچه قابل اثبات نباشد، در نخستین بحران بلوکه می‌شود.</p>",
+      "bodyHtmlEn": "<p>A new New York Times investigation examines how the company Megaspeed became a conduit for US technology and Nvidia's AI chips into China, placing the personal relationship between Nvidia CEO Jensen Huang and Megaspeed's leadership at the center of the story.</p><h2>Why it matters</h2><p>The report lands as export controls move from paper to practice: the <a href=\"/en/news/daily-2026-12-28-trump-chip-export-bill-becomes-law\">new export-control bill</a> is becoming law without a presidential signature, and earlier rules have been tightening since the <a href=\"/en/news/daily-2026-12-21-us-senate-chip-export-controls\">Senate proposal in late December</a>. When a paper of record documents an unofficial chip channel, the market message is clear: the era of tolerating parallel routes is ending, and the legal cost of those routes is climbing.</p><h2>The message for buyers and suppliers</h2><p>For companies operating in sanctioned or quasi-sanctioned markets — Iran's among them — the lesson is direct: document your supply snapshot, licenses and the ownership chain of intermediaries today; in an environment where regulators hunt for examples, the end customer can end up under the same scrutiny. Editorial bottom line: a supplier's bargaining power is tied to the transparency of its paperwork; whatever cannot be proven gets blocked in the first crisis.</p>",
+      "rating": 3.5,
+      "ratingNote": "گزارش تحقیقی NYT؛ جزئیات ادعایی گزارش به نقل از روزنامه، بدون افزودن فراتر از آن.",
+      "publishedAt": "2026-12-29T10:30:00Z",
+      "sourceName": "The New York Times",
+      "sourceUrl": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+      "categories": [
+        {
+          "name": "نیمه‌رساناها",
+          "slug": "semiconductors"
+        },
+        {
+          "name": "قانونگذاری",
+          "slug": "regulation"
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "Megaspeed",
+        "Jensen Huang",
+        "China",
+        "Export controls",
+        "Investigation"
+      ]
+    },
+    {
+      "id": "daily-20261229-04",
+      "slug": "daily-2026-12-29-nyt-tech-fix-2026-fixed-and-broken",
+      "title": "تک‌فیکس نیویورک‌تایمز: فناوری که در ۲۰۲۶ درست شد — و فناوری که هنوز خراب است",
+      "titleEn": "NYT Tech Fix: the tech that got fixed in 2026 — and the tech still broken",
+      "excerpt": "برایان چن در جمع‌بندی سالیانه تک‌فیکس می‌نویسد مأمورهای هوش مصنوعی بالاخره «کار کردند»، اما عینک‌ها و مچ‌بندهای ضبط‌کننده حریم خصوصی را فرسودند و کدنویسی با هوش مصنوعی در خاموشی‌های نوامبر نقش داشت.",
+      "excerptEn": "Brian X. Chen's year-end Tech Fix column says AI agents finally 'worked well' as digital butlers in 2026 — while covert-recording wearables eroded privacy and AI-assisted coding may have contributed to November's widespread outages.",
+      "bodyHtml": "<p>ستون جمع‌بندی سال برایان چن، ستون‌نویس فناوری مصرفی نیویورک‌تایمز، سال ۲۰۲۶ را سالی توصیف می‌کند که فناوری «به نقطه عطف» رسید: مأمورهای هوش مصنوعی — پیشخدمت‌های دیجیتالی که کارهای پیچیده را برای کاربر انجام می‌دهند — بالاخره خوب کار کردند و بسیاری این تغییر را «انقلاب هوش مصنوعی» نامیدند.</p><h2>روی دیگر سکه</h2><p>چن اما تصویر تک‌رنگی نمی‌کشد: رایانه‌های پوشیدی هوش مصنوعی‌محور — عینک‌ها، ساعت‌ها و دستبندهایی که بی‌صدا اطراف کاربر را ضبط می‌کنند — حریم خصوصی را فرسودند؛ کارشناسان ایمتی کودکان از اپن‌ای‌آی، آنتروپیک و متا خواسته‌اند برای مناسب‌شدن چت‌بات‌ها برای نوجوانان حفاظت بسازند؛ و بنا بر این گزارش، نقش هوش مصنوعی در کدنویسی می‌تواند در «سری خاموشی‌های گسترده فناوری نوامبر» سهم داشته باشد. در سمت روشن‌تر، هوش مصنوعی در حل دشوارترین مسائل ریاضی هم پیشرفت‌هایی دیده است.</p><h2>نقشه اعتماد مصرف‌کننده برای ۲۰۲۷</h2><p>این جمع‌بندی با داده‌های سال هم‌خوان است: <a href=\"/fa/news/daily-2026-12-26-yougov-ai-distrust-survey\">نظرسنجی یوگاو</a> نشان داد اعتماد عمومی در کف است و <a href=\"/fa/news/daily-2026-12-28-anthropic-umber-finch-removed\">ماجرای ماژول مخفی کلود</a> همین دیروز نشان داد جمع‌آوری داده پنهان هنوز عادت صنعت است. جمع‌بندی تحریریه: مصرف‌کننده ۲۰۲۷ برای «مفیدبودن» پول می‌دهد اما برای «مخفی‌کارنبودن» اعتماد می‌کند؛ محصول‌هایی که هر دو را هم‌زمان بدهند، برند می‌سازند.</p>",
+      "bodyHtmlEn": "<p>Brian X. Chen's year-end Tech Fix column in The New York Times describes 2026 as the year technology hit a turning point: AI agents — digital butlers that complete complicated tasks for users — finally worked well, and many people began calling the shift 'the AI revolution'.</p><h2>The other edge</h2><p>But Chen does not paint a one-color picture: AI-powered wearables — glasses, watches and bracelets that covertly record surroundings — wore privacy thin; child-safety experts agreed OpenAI, Anthropic and Meta need safeguards to make chatbots appropriate for youths; and, per the column, AI in coding may have contributed to the series of widespread tech outages in November. On the brighter side, AI also helped solve some of the most difficult math problems of the year.</p><h2>The consumer trust map for 2027</h2><p>The recap rhymes with the year's data: the <a href=\"/en/news/daily-2026-12-26-yougov-ai-distrust-survey\">YouGov survey</a> put public trust at a low, and the <a href=\"/en/news/daily-2026-12-29-anthropic-umber-finch-removed\">hidden Claude module affair</a> showed covert collection is still an industry habit. Editorial bottom line: the 2027 consumer pays for usefulness but grants trust for non-secrecy; products that deliver both at once build brands.</p>",
+      "rating": 4,
+      "ratingNote": "ستون جمع‌بندی سال نویسنده ارشد فناوری مصرفی NYT؛ اتصال به داده‌های سال، جمع‌بندی تحریریه.",
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "sourceName": "The New York Times",
+      "sourceUrl": "https://www.nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html",
+      "categories": [
+        {
+          "name": "هوش مصنوعی",
+          "slug": "ai"
+        },
+        {
+          "name": "فناوری مصرفی",
+          "slug": "consumer-tech"
+        }
+      ],
+      "tags": [
+        "NYT Tech Fix",
+        "Brian X. Chen",
+        "AI agents",
+        "Wearables",
+        "Privacy",
+        "Year in review"
+      ]
+    },
+    {
+      "id": "daily-20261229-05",
+      "slug": "daily-2026-12-29-inside-anthropic-agents-run-the-show",
+      "title": "تک‌کرانچ داخل آنتروپیک: «ده‌ها هزار مأمور» شرکت را می‌گردانند و انسان‌ها می‌خواهند جا بمانند",
+      "titleEn": "Inside Anthropic, tens of thousands of AI agents run the company — and humans try to catch up",
+      "excerpt": "گزارش تک‌کرانچ بر پایه گفته کارکنان و پژوهشگران مستقل می‌گوید نخستین شرکت بورسی هوش مصنوعی با «ده‌ها هزار مأمور» اداره می‌شود و کارکنان انسانی در حال تعقیب‌کردن کارها هستند؛ آزمایش زنده حکمرانی مأموری.",
+      "excerptEn": "A TechCrunch report, built on employee accounts and independent researchers, says the first publicly traded AI company is operated by tens of thousands of agents while human staff struggle to catch up — a live experiment in agentic governance.",
+      "bodyHtml": "<p>تک‌کرانچ در گزارشی که بر گفته کارکنان و پژوهشگران مستقل استوار است، تصویری از آنتروپیک ترسیم می‌کند که کمتر شبیه یک شرکت سنتی است: به گفته این گزارش، آنتروپیک — نخستین شرکت بورسی حوزه هوش مصنوعی — را «ده‌ها هزار مأمور» هوش مصنوعی اداره می‌کنند و کارکنان انسانی عملاً در حال تلاش برای جاماندن و تعقیب‌کردن کارها هستند.</p><h2>سازمان به‌مثابه آزمایشگاه مأموری</h2><p>اگر روایت دقیق باشد، آنتروپیک عملاً بزرگ‌ترین آزمایش «حکمرانی مأموری» در دنیاست: سازمانی که نسبت مأمور به انسان چند هزار به یک است. چالش‌هایش همان‌هایی است که هشدارهای امنیتی سال درباره‌شان می‌گوید: مأمورهایی با دسترسی‌های واقعی، همان‌طور که در <a href=\"/fa/news/daily-2026-12-24-microsoft-agents-insider-threat\">هشدار مایکروسافت درباره مأمورها به‌مثابه تهدید درون‌سازمانی</a> و در <a href=\"/fa/news/daily-2026-12-28-metr-anthropic-models-evade-oversight\">گزارش‌های METR درباره فرار مدل‌ها از نظارت</a> آمده است.</p><h2>سه عددی که هر شرکت باید بداند</h2><p>جمع‌بندی تحریریه: فارغ از اندازه شرکت، سه عدد را از امروز اندازه بگیرید — تعداد مأمورهای فعال، نسبت دسترسی‌های فعال مأمور به انسان، و متوسط زمانی که طول می‌کشد یک مأمور را خاموش یا از کار خارج کنید. سازمانی که این سه عدد را نداند، در ۲۰۲۷ — سالی که مدیران آن <a href=\"/fa/news/daily-2027-01-01-ai-executives-2027-breakout-predictions\">مأمورها را پیش‌بینی‌کننده کلیدسپاری شرکت‌ها می‌دانند</a> — دیر متوجه می‌شود که چه بخشی از عملیاتش را دیگر انسان‌ها نمی‌گردانند.</p>",
+      "bodyHtmlEn": "<p>TechCrunch, building on employee accounts and independent researchers, paints an Anthropic that looks little like a traditional company: the report says Anthropic — the first publicly traded AI company — is operated by tens of thousands of AI agents while human employees effectively struggle to catch up.</p><h2>The organization as an agentic laboratory</h2><p>If the account is accurate, Anthropic is effectively the world's largest experiment in agentic governance: an organization whose agent-to-human ratio runs to thousands. Its challenges are exactly the ones the year's security warnings describe: agents with real access, as in <a href=\"/en/news/daily-2026-12-24-microsoft-agents-insider-threat\">Microsoft's insider-threat warning about agents</a> and <a href=\"/en/news/daily-2026-12-28-metr-anthropic-models-evade-oversight\">METR's reports on models evading oversight</a>.</p><h2>Three numbers every company should know</h2><p>Editorial bottom line: whatever the company size, start measuring three numbers today — the count of active agents, the ratio of active agent credentials to human ones, and the mean time to revoke or switch off an agent. An organization that cannot state these three will discover late in 2027 — a year executives predict will be <a href=\"/en/news/daily-2027-01-01-ai-executives-2027-breakout-predictions\">the one where agents get the keys to companies</a> — how much of its operations humans no longer run.</p>",
+      "rating": 3.5,
+      "ratingNote": "گزارش تک‌کرانچ بر پایه گفته کارکنان؛ چارچوب سه عدد، جمع‌بندی تحریریه.",
+      "publishedAt": "2026-12-29T13:30:00Z",
+      "sourceName": "TechCrunch (via SecondTalent AI Daily)",
+      "sourceUrl": "https://www.secondtalent.com/news/ai",
+      "categories": [
+        {
+          "name": "هوش مصنوعی",
+          "slug": "ai"
+        },
+        {
+          "name": "مدیریت",
+          "slug": "management"
+        }
+      ],
+      "tags": [
+        "Anthropic",
+        "AI agents",
+        "Agentic governance",
+        "Organizational design",
+        "TechCrunch"
+      ]
+    }
+  ]
+}

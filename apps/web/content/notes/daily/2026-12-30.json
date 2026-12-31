@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T07:30:00Z",
+  "source": "automation/daily-note/fetch-note.mjs",
+  "note": {
+    "id": "note-20261230-01",
+    "slug": "note-2026-12-30-pqc-migration-playbook",
+    "titleFa": "نقشه راه رمزنگاری پساکوانتومی برای مدیران فناوری؛ از فهرست‌کردن تا مهاجرت",
+    "titleEn": "A PQC migration playbook for technology leaders: inventory, prioritize, migrate",
+    "excerptFa": "هشدار NSA و کاخ سفید و حمایت هشت غول فناوری، مهاجرت به رمزنگاری پساکوانتومی را از پروژه پژوهشی به برنامه عملیاتی تبدیل کرد؛ این یادداشت نقشه سه‌فازی آن را برای تیم‌های کوچک باز می‌کند.",
+    "excerptEn": "The NSA-White House warning and eight vendors' endorsement turned post-quantum migration from a research project into an operations program; this note lays out a three-phase map for small teams.",
+    "bodyHtmlFa": "<p><a href=\"/fa/news/daily-2026-12-30-us-warning-ai-encryption-post-quantum\">هشدار امروز دولت آمریکا</a> برای مدیران فناوری یک معنا دارد: مهاجرت به رمزنگاری پساکوانتومی (PQC) دیگر «برنامه رزرو» نیست؛ برنامه‌ای با ضرب‌الاجل نیمه اول ۲۰۲۷ است — و هشت فروشنده بزرگ هم پشتش صف بسته‌اند، یعنی بخش بزرگی از این مسیر با به‌روزرسانی سرویس‌ها طی می‌شود.</p><h2>فاز یک — فهرست‌کردن (هفته‌ای دو روز)</h2><p>بدون فهرست، مهاجرت معنا ندارد. سه ستون بنویسید: کجا رمزنگاری می‌سازیم (TLS، VPN، پایگاه داده، پیام‌رسان)، کجا «مصرف‌کننده» رمزنگاری هستیم (APIهای بانکی، درگاه پرداخت، SSO) و کدام وابستگی شخص ثالث رمزنگاری خودش را می‌آورد. بیشتر تیم‌ها از ستون سوم غافل‌اند — و <a href=\"/fa/news/daily-2026-12-30-italy-financial-firms-it-provider-attack\">درس تأمین‌کننده‌های ایتالیا</a> می‌گوید همان‌جا ریسک جمع می‌شود.</p><h2>فاز دو — اولویت‌بندی (یک بعدازظهر)</h2><p>معیار، «شعاع انفجار» است: داده‌ای که اگر افشا شود بیشترین آسیب را می‌زند (مشتری، پرداخت، سلامت) و کلیدی که بیشترین عمر را دارد (کلید امضای طولانی‌مدت، بایگانی رمزشده). این دو، صف اول مهاجرت‌اند؛ کلیدهای کوتاه‌عمر و داده کم‌حساسیت، صف آخر.</p><h2>فاز سه — مهاجرت (فصل بهار ۲۰۲۷)</h2><p>ترتیب درست: اول سیستم‌های نو — هر پروژه تازه از روز اول روی PQC باشد؛ دوم مسیرهای حیاتی با پشتیبانی فروشنده — ابر و CDN شما به‌زودی پیش‌فرض‌ها را روشن می‌کنند؛ سوم باقیمانده‌ها با زمان‌بندی صریح. سه پرسال را در قراردادهای تازه بگنجانید: پشتیبانی PQC چه زمانی؟ پشتیبانی تا چه نسخه‌ای؟ و نقشه شما در صورت تأخیر فروشنده چیست.</p><h2>جمع‌بندی</h2><p>خبر خوب این است که برخلاف موج‌های انطباق قبلی، این بار استانداردها (NIST) و ابزارها از قبل آماده‌اند و فروشندگان هم متعهد شده‌اند؛ <a href=\"/fa/news/daily-2026-12-31-tech-giants-back-encryption-upgrade\">فهرست حامیان را فردا می‌بینید</a>. چیزی که مانده، اراده مدیریتی و فهرست دقیق است — تیمی که فهرستش را در ژانویه بسازد، در ژوئن آرام می‌خوابد.</p>",
+    "bodyHtmlEn": "<p><a href=\"/en/news/daily-2026-12-30-us-warning-ai-encryption-post-quantum\">Today's US government warning</a> means one thing for technology leaders: post-quantum cryptography (PQC) migration is no longer a 'someday' program; it has a first-half-of-2027 clock — and eight major vendors have lined up behind it, meaning much of the path completes itself through service updates.</p><h2>Phase one — inventory (two days a week)</h2><p>Without an inventory there is no migration. Write three columns: where we produce cryptography (TLS, VPN, databases, messaging), where we consume it (banking APIs, payment gateways, SSO), and which third-party dependencies bring their own. Most teams forget the third column — and <a href=\"/en/news/daily-2026-12-30-italy-financial-firms-it-provider-attack\">the Italian suppliers' lesson</a> says that is exactly where the risk pools.</p><h2>Phase two — prioritization (one afternoon)</h2><p>The criterion is blast radius: data whose disclosure hurts most (customer, payment, health) and keys with the longest lives (long-lived signing keys, encrypted archives). Those form the first migration row; short-lived keys and low-sensitivity data go last.</p><h2>Phase three — migration (spring 2027)</h2><p>The right order: new systems first — every new project speaks PQC from day one; critical vendor-backed paths second — your cloud and CDN will soon flip defaults on; the remainder third, on an explicit schedule. Put three clauses in new contracts: when is PQC supported? Until which version? And what is your plan if the vendor slips?</p><h2>Bottom line</h2><p>The good news: unlike previous compliance waves, the standards (NIST) and tooling already exist, and vendors have committed — <a href=\"/en/news/daily-2026-12-31-tech-giants-back-encryption-upgrade\">the backers' list lands tomorrow</a>. What remains is managerial will and a precise inventory — the team that builds its list in January sleeps soundly in June.</p>",
+    "categoryFa": "فناوری اطلاعات و هوش مصنوعی",
+    "categoryEn": "IT & AI",
+    "tags": [
+      "Post-quantum cryptography",
+      "PQC",
+      "Security",
+      "CTO playbook",
+      "NIST",
+      "Vendor risk"
+    ],
+    "rating": 4.5,
+    "ratingNoteFa": "نقشه سه‌فازی اجرایی در پی هشدار رسمی امروز؛ با زمان‌بندی واقع‌بینانه برای تیم کوچک.",
+    "sourcePublisher": "تحریریه امیرمتفکر",
+    "sourceTitle": "A PQC migration playbook for technology leaders: inventory, prioritize, migrate",
+    "sourceUrl": "",
+    "publishedAt": "2026-12-30T07:30:00Z",
+    "model": "amirmotefaker/editorial",
+    "readingMinutesFa": 5,
+    "readingMinutesEn": 5,
+    "date": "2026-12-30"
+  }
+}

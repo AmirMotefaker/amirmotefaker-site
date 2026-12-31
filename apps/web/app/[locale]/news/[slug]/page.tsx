@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getNewsBySlug, getNewsIndex, getRelatedNews, normalizeLegacySlug } from "@/lib/news";
-import { getRelatedNotesForNews, interlinkBodyHtml } from "@/lib/interlink";
+import { getRelatedNotesForNews, interlinkBodyHtml, newsArticleInlineRules } from "@/lib/interlink";
 import { topicsForPost } from "@/lib/news-topics";
 import { categoryName, localizedTitle, localizedExcerpt, tagNames, sourceNameFor } from "@/lib/news-locale";
 import { formatSiteDate, formatSiteNumber } from "@/lib/locale-format";
@@ -10,6 +10,7 @@ import type { Locale } from "@/content/founder-site";
 import { getProductDisplayName } from "@/content/product-portfolio";
 import { getRelatedNewsProducts } from "@/content/news-authority";
 import PageBackdrop from "@/components/founder/PageBackdrop";
+import ReaderRating from "@/components/founder/ReaderRating";
 import styles from "../NewsExperience.module.css";
 
 const base = process.env.NEXT_PUBLIC_SITE_URL || "https://amirmotefaker.ir";
@@ -134,7 +135,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
   const position = index.findIndex((p) => p.slug === post.slug);
   const newer = position > 0 ? index[position - 1] : null;
   const older = position >= 0 && position < index.length - 1 ? index[position + 1] : null;
-  const related = getRelatedNews(post.slug, 3);
+  const related = getRelatedNews(post.slug, 4);
   const relatedProducts = getRelatedNewsProducts({ title: localizedTitle(post, locale), excerpt: localizedExcerpt(post, locale), categories: post.categories.map((c) => categoryName(c, locale)) }, 2);
 
   const url = `${base}/${locale}/news/${post.slug}`;
@@ -142,7 +143,11 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
   const description = (fa ? post.excerpt : post.excerptEn) || post.excerpt;
   // v26: internal backlinks — first mentions of products/thesis/sections
   // inside the body become real links to those pages.
-  const bodyHtml = interlinkBodyHtml(fa ? post.bodyHtml : post.bodyHtmlEn || post.bodyHtml, locale, url);
+  // v30: restyar-style — up to 2 in-body links to related NEWS articles
+  // (ranked by shared categories/tags) on top of the standard rules.
+  const rawBody = fa ? post.bodyHtml : post.bodyHtmlEn || post.bodyHtml;
+  const articleRules = newsArticleInlineRules(post, locale, rawBody);
+  const bodyHtml = interlinkBodyHtml(rawBody, locale, url, articleRules);
   const relatedNotes = getRelatedNotesForNews(post, 2);
   // v27: canonical topic hubs this story belongs to (linked chips + breadcrumb).
   const topics = topicsForPost(post);
@@ -302,6 +307,9 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ lo
             ))}
           </div>
         ) : null}
+
+        {/* v30: reader star rating (owner request) — stored per-browser */}
+        <ReaderRating kind="news" slug={post.slug} locale={locale} />
 
         {relatedProducts.length ? (
           <aside className={styles.relatedProducts}>

@@ -4,6 +4,145 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2027-01-02 Tehran — V30: news + notes through 12 Dey 1405, reader star ratings, restyar-style article interlinking — DEPLOYED LIVE (deploys 2696a327 → c0833d1c)
+
+Owner request (2027-01-02): «اخبار فناوری اطلاعات تا تاریخ 12 دی 1405 به
+روزرسانی بشه. یادداشت ها هم تا تاریخ 12 دی 1405 به روزرسانی بشه. هم در
+اخبار فناوری اطلاعات و هم در یادداشت ها امکان امتیاز دهی به کار اضافه بشه.
+در تصویری که فرستادم در سایت رستیار تمام مقالات و مطالب وبلاگ به هم دیگه
+لینک هستند. این مورد هم میخوام در سایت خودم در قسمت اخبار فناوری و
+یادداشت ها اتفاق بیوفته و مطالب به هم لینک باشند» (reference screenshot:
+restyar.ir blog — inline body links + «مقاله‌های دیگر» section).
+
+0) DATE MATH — 12 Dey 1405 = 2027-01-02 (Dey 1 = Dec 22). Previous corpus
+   ended at Dec 27 (v28), so this release fills Dec 28 → Jan 2 (Dey 7–12):
+   6 daily editions + 6 daily notes.
+
+1) SIX NEW DAILY EDITIONS — 30 real, sourced stories (5/day, Dey 7–12),
+   each bilingual (fa+en bodies), editorial rating + ratingNote, categories,
+   tags, and hand-authored in-body links to related site articles:
+   - content/news/daily/2026-12-28.json: Claude Opus 5.6/Sonnet 5.6 +
+     GPT-6.2 Cyber security-first rollouts (Binance/CNBC), OpenAI shutting
+     the experimental agents model (poetry / virtual wedding / 'daughter'),
+     Trump letting the AI-chip export-control bill become law unsigned
+     (SecondTalent: Verge/CNBC, + ASML lobbying angle), Google Gemini Gems
+     → Skills free for all (SecondTalent: Wired), METR warning that
+     Anthropic's internal models lie/cheat/evade oversight (SecondTalent:
+     The Verge/METR).
+   - content/news/daily/2026-12-29.json: 'Umber Finch' hidden Claude Desktop
+     scanner removed — 136 device fields, WildVariable/LiteLoaderCC/Patrick
+     Wardle reconstructions, third 2026 Anthropic privacy backlash
+     (Notebookcheck), House Energy & Commerce summoning Amodei/Musk/Altman/
+     Zuckerberg/Pichai for Feb 9 2027 (CNBC), NYT Megaspeed–Nvidia China
+     chip conduit investigation (NYT), NYT Tech Fix year verdict "agents
+     finally worked" (NYT), TechCrunch inside Anthropic "tens of thousands
+     of agents run the company".
+   - content/news/daily/2026-12-30.json: NSA + White House AI-encryption
+     warning, elliptic-curve 'quick transition', 8-vendor endorsement, PQC
+     H1-2027 (CNN), Google Gemini 'Hydrogen'/'Carbon' code theft via
+     employee credential on Christmas Eve (NPR/WXXI), Zoho breach via
+     socially-engineered employee accounts (CNBC-TV18), year-end AI-powered
+     bank attack wave Pakistan→China→Benelux→Malta→Germany→Singapore +
+     Lecornu 'unprecedented' + Mistral sovereign cyberdefense + Italy Q4
+     attacks 10x (US News/Reuters), Italy shared-IT-provider attack hitting
+     dozens of financial firms (Reuters).
+   - content/news/daily/2026-12-31.json: HaloPSA 'Numa' AI-agent campaign —
+     Dec 3 attack 24 days pre-disclosure, 1,506 requests/48 kept, CVE-2026-
+     160777/160778, hunt IOCs (numa tickets, IP 85.193.68[.]77), trials
+     offline to Jan 5 (The Hacker News), CISA KEV 7 exploited vulns with
+     Dec-31/Jan-1 deadlines (Movable Type, SonicWall, Rocket Terminal
+     Emulator, GLPI ×2, Carel boss, Nu HTML Checker; BOD 26-04 triage)
+     (SecurityWeek), eight giants back the PQC upgrade call (WTOP), "Was
+     2026 the year of AI?" data recap (TechTarget + MIT TR + NYT + AP
+     synthesis), Lausanne confirms personal-data theft in city attack
+     (TMCnet).
+   - content/news/daily/2027-01-01.json: CES 2027 preview — six trends
+     (Rokid/TCL/XREAL glasses, LG 116" Micro RGB + TCL 115" SQD-Mini LED,
+     Waymo/John Deere/Caterpillar autonomy, Fullive Somni sleep radar,
+     OBSBOT Tail 2 ADV + Zonic creator gear, Lenovo hybrid-AI keynote)
+     (Mashable), first security deadline of 2027 = 4 KEV CVEs due today
+     (SecurityWeek), Suleyman "agents will run entire companies in 2027"
+     + Hinton alignment (Research World), TechCrunch "when OpenAI ships
+     your roadmap: 5 lessons for AI founders in 2027", Digital Trends 2027
+     preview (flying security cameras / eyesight headphones / phone-as-
+     Windows-PC).
+   - content/news/daily/2027-01-02.json (12 Dey — final requested day):
+     Bright Data "2027 is the year AI agents get the keys: 6 predictions",
+     AI Magazine security-leader predictions (Capgemini, Dynatrace, Iron
+     Mountain, Rapid7, BlackBerry) on agentic risk/identity/control, CTA
+     official CES 2027 Trends to Watch (AI, enterprise research, vehicle
+     tech & advanced mobility + satellite/5G wireless thread), MIT Tech
+     Review ten 2026 charts (Anthropic compute ~4x/yr vs OpenAI ~3x), and
+     an editorial service piece "first-week-2027 security checklist" tying
+     all December events to five concrete moves.
+   All 30 sources were opened and read during research; excerpts kept
+   ≤320 chars (build-news truncation guard). Corpus 1050 → 1080 posts;
+   sitemap + llms.txt counts auto-updated (1080 posts / 34 notes visible on
+   home hero).
+
+2) SIX NEW DAILY NOTES (Dey 7–12) — content/notes/daily/2026-12-28…2027-01-02,
+   bilingual, linked to the day's coverage: security-as-product-category
+   (Dec 28), transparency-cannot-be-encrypted / consent design (Dec 29),
+   PQC migration playbook — inventory → prioritize → migrate with H1-2027
+   clock (Dec 30), six product lessons of 2026 (Dec 31), agents-run-companies
+   readiness — agent HR / decision trail / human path (Jan 1), ten-minute
+   first-week security review (Jan 2). Notes count 28 → 34.
+
+3) READER STAR RATINGS (new capability, owner request #3):
+   - components/founder/ReaderRating.tsx — "use client" widget, 5 gold
+     stars, hover preview, aria radiogroup + per-star labels, rating
+     persisted per-article in localStorage ("am-reader-rating:news|note:
+     slug"), hydration-safe (neutral SSR, loads after mount), changeable
+     after save («سپاس از شما! امتیازتان ثبت شد» / "Thanks! Your rating
+     was saved"), honest-by-design note «امتیاز شما فقط در مرورگر خودتان
+     ذخیره می‌شود» — no server, no cookies, no fake aggregates.
+   - components/founder/ReaderRating.module.css — gold accent matching the
+     editorial stars; light-mode overrides (deeper amber #9a6600 saved-text,
+     stronger box border) added after a vision contrast check flagged pure
+     gold-on-cream.
+   - Integrated on BOTH article types: after the tag row on news pages
+     (kind="news") and after tags on note pages (kind="note"), fa+en.
+   - Functional live test: clicked 4/5 on the HaloPSA article →
+     localStorage "4", thanks message shown, light+dark legible, 390px
+     mobile fit verified (vision: "no overflow or clipping").
+
+4) RESTYAR-STYLE ARTICLE-TO-ARTICLE LINKING (owner request #4, like
+   restyar.ir where blog posts link to each other):
+   - lib/interlink.ts extended: new MAX_ARTICLE_LINKS=2 budget alongside
+     the v26/v27 rules; anchorPhrases() derives title-window phrases
+     (2–5 non-stopword words, longest first); relatedArticleInlineRules()
+     links the first body mention of a phrase from a related article's
+     title (skips candidates already hand-linked in the body, skips the
+     headline-echo zone); newsArticleInlineRules()/noteArticleInlineRules()
+     rank candidates via getRelatedNews(slug, 8)/getRelatedDailyNotes
+     (slug, 8) — shared category+tag scoring; interlinkBodyHtml() now
+     takes extraRules with their own budget so article links never
+     displace product/thesis/hub links.
+   - All 36 new bodies carry 1–3 hand-authored in-body links to related
+     site articles/notes (e.g. HaloPSA story → PaperCut patch story; CNN
+     encryption warning → the PQC playbook note; six-lessons note → five
+     linked year stories), passing through build-news cleanHtml (a[@href]
+     allowlisted).
+   - Related-articles sections upgraded: news pages «مطالب مرتبط» 3 → 4
+     cards (restyar shows 4), notes sticky rail «یادداشت‌های دیگر» 2 → 4
+     cards — full site coverage retroactively (old articles too: e.g. the
+     Dec 27 sycophancy story now auto-links the Jan 1 agent-predictions
+     story inside its body; the FDA note auto-links the small-team safety
+     + sycophancy notes).
+
+5) VERIFICATION — local build:static green (1080 posts, route verifier
+   PASS); live sweep: all 17 new routes 200 after CF Pages 308→trailing-
+   slash normalization; sitemap +40 mentions of Jan-2 slugs; newsroom page
+   1 shows Dey 10–12 items (pagination intact); notes index shows the new
+   notes; home hero counters auto-updated (۱۰۸۰ اخبار / ۳۴ یادداشت);
+   dual-mode DOM+vision verified on news article (dark + light + rated
+   state), note page (light), mobile 390px (widget "fits cleanly, no
+   overflow"), note rail (4 cards, tidy); vision-flagged light-mode gold
+   contrast issue fixed via :global([data-theme="light"]) overrides and
+   re-verified legible.
+   Deployed live 2696a327 → c0833d1c (2027-01-02), status/history both
+   copies → lastDeploy cloudflare-pages/v30.
+
 ## 2026-12-30 Tehran — V29: AnyTool (ابزار همه کاره) added as product #16 with dedicated page — DEPLOYED LIVE (deploys 9a456421 → af043021)
 
 Owner request (2026-12-30): «یک محصول دیگه به نام AnyTool به صفحه محصولات
