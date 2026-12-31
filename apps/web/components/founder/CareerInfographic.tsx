@@ -6,10 +6,10 @@ import styles from "./CareerInfographic.module.css";
 
 /*
  * Career journey infographic ، pure CSS/SVG, no client JS (static export safe).
- * Five eras distilled from the documented record (content/founder/*):
+ * Six eras distilled from the documented record (content/founder/*):
  *   1990/1370 start (DOS & hardware) → global brand representations (LG,
  *   Samsung, HP, ASUS…) → enterprise IT & sales → AI & data (2024) →
- *   PrimeSYS founder + 11-product portfolio (2025).
+ *   PrimeSYS founder + 16-product portfolio (2025) → RestYar founder-CEO (2026).
  * Desktop: horizontal metro-style timeline. Mobile: vertical timeline.
  * RTL/LTR via CSS logical properties.
  */
@@ -29,7 +29,7 @@ const ERAS: Era[] = [
     year: "۱۳۷۰", yearEn: "1990",
     titleFa: "آغاز مسیر", titleEn: "The Beginning",
     textFa: "ورود به دنیای فناوری با DOS، سخت‌افزار و شبکه؛ همان‌جا که ۳۰ سال عشق به تکنولوژی شروع شد.",
-    textEn: "Entering technology through DOS, hardware and networking ، the start of a 30-year passion.",
+    textEn: "Entering technology through DOS, hardware and networking, the start of a 30-year passion.",
     icon: "start",
   },
   {
@@ -43,14 +43,14 @@ const ERAS: Era[] = [
     year: "۱۳۹۰s", yearEn: "2010s",
     titleFa: "زیرساخت و فروش سازمانی", titleEn: "Enterprise IT & Sales",
     textFa: "راه‌اندازی زیرساخت، امنیت و فروش سازمانی؛ از گیم‌سرور تا اتوماسیون و بهینه‌سازی بودجه IT.",
-    textEn: "Building infrastructure, security and enterprise sales ، from game servers to IT budget optimization.",
+    textEn: "Building infrastructure, security and enterprise sales, from game servers to IT budget optimization.",
     icon: "enterprise",
   },
   {
     year: "۱۴۰۳", yearEn: "2024",
     titleFa: "داده و هوش مصنوعی", titleEn: "Data & AI",
     textFa: "مدیریت فروش و بازاریابی در شرکت دانش‌بنیان هوش مصنوعی دیتامون؛ تشخیص پلاک، چهره و کد کانتینر.",
-    textEn: "Sales & marketing leadership at AI company DataMoon ، plate, face and container-code recognition.",
+    textEn: "Sales & marketing leadership at AI company DataMoon, plate, face and container-code recognition.",
     icon: "ai",
   },
   {
@@ -58,6 +58,13 @@ const ERAS: Era[] = [
     titleFa: "بنیان‌گذاری PrimeSYS", titleEn: "Founding PrimeSYS",
     textFa: "بنیان‌گذاری PrimeSYS با مدل شریک فناوری و ساخت پرتفوی ۱۶ محصول مستقل دیجیتال.",
     textEn: "Founding PrimeSYS as a technology partner and building a 16-product digital portfolio.",
+    icon: "founder",
+  },
+  {
+    year: "۱۴۰۵", yearEn: "2026",
+    titleFa: "بنیان‌گذاری رستیار", titleEn: "Founding RestYar",
+    textFa: "بنیان‌گذاری و مدیریت‌عاملی رستیار؛ نرم‌افزار هوشمند مدیریت کافه و رستوران با تمرکز بر حسابداری، موجودی و داده.",
+    textEn: "Founding and leading RestYar, the intelligent cafe and restaurant management platform focused on accounting, inventory and data.",
     icon: "founder",
   },
 ];
@@ -121,7 +128,7 @@ export default function CareerInfographic({ locale }: { locale: Locale }) {
       <div className={styles.head}>
         <span>{fa ? "اینفوگرافی" : "INFOGRAPHIC"}</span>
         <h2>{fa ? "۳۰ سال مسیر حرفه‌ای در یک نگاه" : "A 30-year professional journey at a glance"}</h2>
-        <p>{fa ? "از ترمینال DOS تا هوش مصنوعی و بنیان‌گذاری؛ پنج فصل از یک مسیر پیوسته." : "From the DOS terminal to AI and founding ، five chapters of one continuous journey."}</p>
+        <p>{fa ? "از ترمینال DOS تا هوش مصنوعی و بنیان‌گذاری؛ شش فصل از یک مسیر پیوسته." : "From the DOS terminal to AI and founding, six chapters of one continuous journey."}</p>
       </div>
 
       <div className={styles.timeline}>

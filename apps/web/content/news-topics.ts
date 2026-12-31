@@ -45,9 +45,9 @@ export const newsTopics: NewsTopic[] = [
     leadEn:
       "Information-technology news and analysis: software, cloud services, chips, infrastructure and the enterprise systems that hold up the digital economy.",
     descFa:
-      "آرشیو اخبار و تحلیل فناوری اطلاعات؛ نرم‌افزار، رایانش ابری، نیمه‌هادی‌ها، زیرساخت و سیستم‌های سازمانی — مرور تحریریه با امتیاز ۱ تا ۵.",
+      "آرشیو اخبار و تحلیل فناوری اطلاعات؛ نرم‌افزار، رایانش ابری، نیمه‌هادی‌ها، زیرساخت و سیستم‌های سازمانی، مرور تحریریه با امتیاز ۱ تا ۵.",
     descEn:
-      "IT news and analysis archive: software, cloud, semiconductors, infrastructure and enterprise systems — with editorial ratings from 1 to 5.",
+      "IT news and analysis archive: software, cloud, semiconductors, infrastructure and enterprise systems, with editorial ratings from 1 to 5.",
     categorySlugs: [
       "فناوری", "تکنولوژی", "نرمافزار", "سختافزار", "تراشه", "دیتاسنتر",
       "مراکز-داده", "اپلیکیشن", "برنامه-نویسی", "زیرساخت", "tools", "industry", "صنعت", "نوآوری",
@@ -76,9 +76,9 @@ export const newsTopics: NewsTopic[] = [
     leadEn:
       "Dedicated artificial-intelligence coverage: large language models, agents, generative models, frontier research and the AI-first economy.",
     descFa:
-      "اخبار و تحلیل هوش مصنوعی؛ مدل‌های زبانی، عامل‌های هوشمند، مدل‌های مولد، تحقیقات و اقتصاد هوش مصنوعی — به‌روزرسانی روزانه با امتیاز تحریریه.",
+      "اخبار و تحلیل هوش مصنوعی؛ مدل‌های زبانی، عامل‌های هوشمند، مدل‌های مولد، تحقیقات و اقتصاد هوش مصنوعی، به‌روزرسانی روزانه با امتیاز تحریریه.",
     descEn:
-      "AI news and analysis: language models, agents, generative models, research and the AI economy — updated daily with editorial ratings.",
+      "AI news and analysis: language models, agents, generative models, research and the AI economy, updated daily with editorial ratings.",
     categorySlugs: [
       "هوش-مصنوعی", "ai", "هوش-مصنوعی-مولد", "عاملهای-هوشمند", "عاملهای-مستقل-هوش-مصنوعی", "چت-بات",
     ],
@@ -133,9 +133,9 @@ export const newsTopics: NewsTopic[] = [
     leadEn:
       "Information security and cyber defense: vulnerabilities, ransomware, privacy, encryption and how the industry answers ever-growing threats.",
     descFa:
-      "اخبار امنیت اطلاعات و سایبری؛ آسیب‌پذیری‌ها، هک، باج‌افزار، حریم خصوصی و رمزنگاری — پوشش مستمر با امتیاز تحریریه.",
+      "اخبار امنیت اطلاعات و سایبری؛ آسیب‌پذیری‌ها، هک، باج‌افزار، حریم خصوصی و رمزنگاری، پوشش مستمر با امتیاز تحریریه.",
     descEn:
-      "Information-security news: vulnerabilities, hacking, ransomware, privacy and encryption — continuously covered with editorial ratings.",
+      "Information-security news: vulnerabilities, hacking, ransomware, privacy and encryption, continuously covered with editorial ratings.",
     categorySlugs: ["امنیت-و-هک", "سایبری", "امنیت"],
     strong: [
       "امنیت", "security", "cybersecurity", "cyber", "سایبری", "هک", "هکر", "hack",
@@ -159,7 +159,7 @@ export const newsTopics: NewsTopic[] = [
     leadFa:
       "بازاریابی و برند؛ استراتژی‌های رساندن پیام به بازار، کمپین‌ها، برندسازی و تحلیل رفتار مشتری در دنیایی که فناوری قواعد بازی را تغییر داده است.",
     leadEn:
-      "Marketing and brand: how messaging reaches the market — campaigns, positioning, brand building and customer-behavior analysis in a tech-driven world.",
+      "Marketing and brand: how messaging reaches the market, campaigns, positioning, brand building and customer-behavior analysis in a tech-driven world.",
     descFa:
       "اخبار و تحلیل بازاریابی و برندینگ؛ کمپین‌ها، پوزیشنینگ، رفتار مشتری و استراتژی بازار با نگاه تحریریه امیر متفکر.",
     descEn:
@@ -185,7 +185,7 @@ export const newsTopics: NewsTopic[] = [
     leadFa:
       "فروش و شاخص‌های بازار؛ قراردادهای بزرگ، درآمد شرکت‌ها، رشد فروش نیمه‌هادی و خدمات ابری و درس‌هایی که از اعداد بازار می‌توان گرفت.",
     leadEn:
-      "Sales and market indicators: big contracts, company revenues, semiconductor and cloud sales growth — and the lessons hidden in the numbers.",
+      "Sales and market indicators: big contracts, company revenues, semiconductor and cloud sales growth, and the lessons hidden in the numbers.",
     descFa:
       "اخبار فروش و اعداد بازار؛ قراردادها، درآمد و رشد فروش شرکت‌های فناوری با جمع‌بندی تحریریه.",
     descEn:
@@ -239,7 +239,7 @@ export const newsTopics: NewsTopic[] = [
     leadFa:
       "توسعه کسب‌وکار؛ استراتژی رشد، مدل‌های درآمدزایی، اتحادها و همکاری‌های استراتژیک و اقتصاد واحدی که پشت هر تصمیم کسب‌وکاری می‌نشیند.",
     leadEn:
-      "Business development: growth strategy, monetization models, alliances and strategic partnerships — plus the unit economics behind every decision.",
+      "Business development: growth strategy, monetization models, alliances and strategic partnerships, plus the unit economics behind every decision.",
     descFa:
       "اخبار و تحلیل توسعه کسب‌وکار؛ استراتژی رشد، مدل کسب‌وکار، همکاری‌ها، سرمایه‌گذاری و اقتصاد واحد.",
     descEn:
@@ -381,9 +381,9 @@ export const newsTopics: NewsTopic[] = [
     titleFa: "جیئو (GEO)",
     titleEn: "GEO",
     leadFa:
-      "جیئو (GEO) یا بهینه‌سازی برای موتورهای مولد؛ استناد در پاسخ‌های هوش مصنوعی، llms.txt، Perplexity و جستجوی ChatGPT — آینده دیده شدن در عصر پاسخ‌های تولیدشده.",
+      "جیئو (GEO) یا بهینه‌سازی برای موتورهای مولد؛ استناد در پاسخ‌های هوش مصنوعی، llms.txt، Perplexity و جستجوی ChatGPT، آینده دیده شدن در عصر پاسخ‌های تولیدشده.",
     leadEn:
-      "GEO (Generative Engine Optimization): getting cited inside AI answers — llms.txt, Perplexity, ChatGPT Search and the future of visibility in the answer era.",
+      "GEO (Generative Engine Optimization): getting cited inside AI answers, llms.txt, Perplexity, ChatGPT Search and the future of visibility in the answer era.",
     descFa:
       "اخبار و راهنمای جیئو (GEO)؛ بهینه‌سازی برای موتورهای مولد، استناد در پاسخ‌های هوش مصنوعی، llms.txt و جستجوی هوشمند.",
     descEn:

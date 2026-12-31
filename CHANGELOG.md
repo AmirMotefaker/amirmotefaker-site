@@ -4,6 +4,108 @@ Full log of the v14 redesign completion, news pipeline recovery, the
 v15 experience upgrade, the ArvanCloud migration and its reversal to a
 100% free architecture, executed end-to-end by the site's AI agent.
 
+## 2026-12-31 Tehran — V31: site-wide em-dash purge, about-page memberships + stats redesign, smaller about hero, RestYar founder-CEO record — DEPLOYED LIVE (deploys c0833d1c → cc5d8d63)
+
+Owner request (2026-12-31): «در هر صفحه یا هر جای سایت علامت "—" هست به
+این تبدیل بشه "،"» + two about-page screenshots (stats/KPI section layout
+must be fixed; hero font too large, shrink it if SEO-safe) + 8 membership
+and license items to add to /fa/about + career-page addition «از ژانویه
+2026 تا الان: بنیانگذار و مدیرعامل رستیار هستم» with a complete,
+professional responsibilities list.
+
+0) EM-DASH PURGE POLICY — Persian context gets "،" (attached to the
+   previous word, no space before); English context gets ",". Result:
+   ZERO "—" in the entire built site (all 3,000+ HTML files, feed.xml,
+   llms.txt, sitemap.xml) and zero on live spot-checks.
+
+1) CONTENT JSON SWEEP — scripts/emdash_sweep.py (kept in the agent
+   scripts dir, not the repo): JSON-aware walk over
+   apps/web/content/**/*.json, 343 files / 629 strings — news daily
+   2026-11-27 → 2027-01-02, notes daily, translations/legacy-en.json,
+   and the legacy WordPress corpus (posts/*.json, pages/122.json,
+   post-index.json). Language is decided PER OCCURRENCE from a ±40-char
+   window (a mixed fa/en string is handled correctly, e.g. titleEn vs
+   title of the same item). Format-preserving: per-file indent detection
+   including top-level arrays, and CRLF line endings kept for the legacy
+   WordPress files (post-index.json would otherwise have been minified
+   from 65k lines to 1). Also repairs earlier bad conversions found in
+   the corpus: Persian commas sitting inside ENGLISH strings ("floor
+   vote ، not") and stray " ، " spacing — now proper ", " (en) / "، "
+   (fa). Verified: rg over apps/web/content finds 0 "—" in JSON.
+
+2) CODE-STRING EDITS (visible strings only; code comments untouched) —
+   content/news-topics.ts (11 fa/en hub descriptions), content/
+   final-public-product-portfolio.ts (anytool problem/solution/promise),
+   app/[locale]/thesis/page.tsx (fa+en title, og alt), news topic
+   pagination titles (fa+en), components/founder/ThesisPageV2.tsx (en
+   FAQ answer + blockquote cite), HomeV14 product-logo alt (locale-aware
+   comma), CareerInfographic + HomeV14 English " ، " leftovers → ", ".
+   Quote-attribution cite: the leading "—" removed (name only), since a
+   leading comma is invalid typography in both languages.
+   ThemeBoot inline-script comment: its "—" was embedded in EVERY page's
+   HTML — reworded; this alone cleared 3,073 built HTML files.
+
+3) ABOUT PAGE (/fa/about + /en/about) —
+   a) Hero H1 downsized clamp(3.3rem,7vw,7rem) → clamp(2.2rem,4.6vw,
+      4.3rem) with letter-spacing 0 (negative tracking is wrong for
+      Persian script); fa second line wrapped in a span → gradient
+      subtitle at .48em like the EN version. Still an <h1> with the same
+      text, so SEO/GEO is unaffected.
+   b) Stats/outcomes section (owner screenshot): grid was 5 columns (4
+      after the v6-final override) for only 3 cards → a hole at the end
+      of the row, and each card put the huge number BESIDE the text in a
+      cramped column. Redesign: 3 equal columns; card internals stacked
+      (number on top, title, detail below — text gets full card width);
+      tablet keeps 3 columns, ≤760px stacks to 1; achievements.ts
+      "AB EVAN" joined with a non-breaking space so the brand never
+      splits across lines.
+   c) NEW section «عضویت‌ها و مجوزها» / CREDENTIALS & MEMBERSHIPS with
+      the owner's 8 items, bilingual: کارآفرین و مشاور توسعه کسب و
+      کار; عضو هیئت مدیره سازمان نظام صنفی رایانه‌ای; مشاور سازمان
+      نظام صنفی رایانه‌ای (نصر); پروانه مشاوره نظام ملی مدیریت امنیت
+      اطلاعات; عضو اتاق بازرگانی، صنایع، معادن و کشاورزی ایران; عضو
+      اتحادیه صنف خدمات رایانه‌ای (اتاق اصناف); عضو اتحادیه کشوری
+      کسب و کارهای فضای مجازی; دارای پروانه فعالیت شورای عالی
+      انفورماتیک (owner's «انفروماتیک» normalized to the site-wide
+      spelling انفورماتیک). 2-column grid of check-badged cards
+      (1 column ≤760px).
+   d) Person JSON-LD in app/[locale]/layout.tsx: +memberOf (Computer
+      Guild Organization, Iran Chamber of Commerce/Industries/Mines/
+      Agriculture, Computer Services Guild Union, National Union of
+      Virtual-Business Enterprises) and +hasCredential (National ISMS
+      consultant license, Supreme Council of Informatics activity
+      license), fa/en.
+
+4) CAREER PAGE (/fa/resume + /en/resume) —
+   a) content/founder/experience.ts: new FIRST primaryExperience record
+      restyar-founder-ceo — رستیار | RestYar, بنیان‌گذار و مدیرعامل /
+      Founder & CEO, ژانویه ۲۰۲۶ – اکنون / January 2026 – Present,
+      Qazvin — with 5 professional responsibilities (vision/product
+      strategy/roadmap; product & dev team leadership with feedback/data
+      prioritization; restaurant- and fast-food-specific accounting &
+      inventory core, menu pricing → ingredient-cost control → daily
+      financial reports; go-to-market engine with subscription pricing,
+      sales channels, industry partnerships; product quality,
+      customer-data security and support-standards oversight). Source
+      union extended with "owner-2026". The hero "recorded roles"
+      metric auto-increments.
+   b) CareerInfographic: five eras → six; new ۱۴۰۵ / 2026 card
+      «بنیان‌گذاری رستیار» (inherits the :last-child blue "current
+      chapter" highlight), .eras grid 5 → 6 columns, vertical-timeline
+      breakpoint moved 960px → 1200px so 6 cards never cramp, head copy
+      «پنج فصل» → «شش فصل».
+
+5) VERIFICATION — local build: rg "—" over out/ = 0 files (HTML, feed,
+   llms.txt, sitemap). DOM+vision dual-mode (dark + light) on /fa/about
+   (hero now ~55px single-line + gradient subtitle; 8 credential cards
+   neat 2-col; 3 KPI cards equal width, numbers on top), /fa/resume
+   (6-era row fits, RestYar card with 5 responsibilities first), EN
+   mirrors, and mobile 390px (1-column stacking, no overflow). Deployed
+   c0833d1c → cc5d8d63; 42/42 route sweep 200; live spot-checks: /,
+   fa/news, fa/notes, fa+en about & resume, thesis, pages, products/
+   anytool, a fa news article («Numa»، که...) and its EN twin
+   ("disclosure, patch and hunt now") — all 0 "—", new content served.
+
 ## 2027-01-02 Tehran — V30: news + notes through 12 Dey 1405, reader star ratings, restyar-style article interlinking — DEPLOYED LIVE (deploys 2696a327 → c0833d1c)
 
 Owner request (2027-01-02): «اخبار فناوری اطلاعات تا تاریخ 12 دی 1405 به

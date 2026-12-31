@@ -16,7 +16,7 @@
 [dir="rtl"] .track{background:linear-gradient(-90deg,rgba(201,255,74,.15),rgba(201,255,74,.75),rgba(80,200,255,.75),rgba(201,255,74,.15))}
 [dir="rtl"] .trackGlow{background:linear-gradient(-90deg,transparent,rgba(201,255,74,.35),rgba(80,200,255,.3),transparent)}
 
-.eras{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.eras{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
 .era{position:relative;display:flex;flex-direction:column;align-items:center}
 
 .node{position:relative;z-index:1;display:flex;align-items:center;justify-content:center}
@@ -54,8 +54,8 @@
   background:linear-gradient(120deg,#c9ff4a,#8adcff);-webkit-background-clip:text;background-clip:text;color:transparent}
 .stat span{font-size:11.5px;color:#9b9ba4;line-height:1.8}
 
-/* ---- responsive: vertical timeline on mobile ---- */
-@media(max-width:960px){
+/* ---- responsive: vertical timeline below wide desktop ---- */
+@media(max-width:1200px){
   .eras{grid-template-columns:1fr;gap:0}
   .track{top:30px;inset-inline-start:24px;inset-inline-end:auto;bottom:30px;width:2px;height:auto;
     background:linear-gradient(180deg,rgba(201,255,74,.7),rgba(80,200,255,.7))}

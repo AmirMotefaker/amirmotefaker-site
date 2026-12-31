@@ -20,7 +20,7 @@ export const thesisFaq: Record<Locale, Array<[string, string]>> = {
     ["این نگاه چگونه سنجیده می‌شود؟", "هر محصول، آزمون واقعی این اصول است. محصولات، داده و بازخورد کاربر تعیین می‌کنند کدام فرضیه درست بوده و کدام باید اصلاح شود؛ این صفحه هم به‌تدریج با همین شواهد بروزرسانی می‌شود."],
   ],
   en: [
-    ["What is Amir Motefaker's approach to building products?", "Good products start from a real problem, not from technology. Three principles — problem before technology, product before presentation, systems before features — set the decision order across all 16 products in Amir Motefaker's portfolio."],
+    ["What is Amir Motefaker's approach to building products?", "Good products start from a real problem, not from technology. Three principles, problem before technology, product before presentation and systems before features, set the decision order across all 16 products in Amir Motefaker's portfolio."],
     ["What role does AI play in Amir Motefaker's products?", "AI is a tool for building better products, not a marketing label. It enters a product only when it genuinely reduces time, error, friction or the cost of a decision; products like Farsio and Fahmio are built on exactly that principle."],
     ["Why are Amir Motefaker's products Persian-first?", "Language, culture and the behavior of Persian-speaking users are a serious product-design layer, not a translation added afterwards. Building Persian-first means half-spaces, Persian digits and RTL layout live in the product's core from day one."],
     ["How are problems for new products chosen?", "From real friction: observed user behavior, recurring needs and gaps in existing solutions. Technology is chosen after the problem is understood, never before."],
@@ -97,7 +97,7 @@ export default function ThesisPageV2({ locale, relatedNotes = [] }: { locale: Lo
           <p>{fa
             ? "«فناوری زمانی ارزش پیدا می‌کند که مسئله‌ای واقعی را ساده‌تر، سریع‌تر یا کم‌هزینه‌تر حل کند؛ هر ادعای بزرگ‌تر از این، بازاریابی است، نه محصول.»"
             : "\u201CTechnology earns its value when it solves a real problem simpler, faster or cheaper; any claim bigger than that is marketing, not a product.\u201D"}</p>
-          <cite>{fa ? "— امیر متفکر" : "— Amir Motefaker"}</cite>
+          <cite>{fa ? "امیر متفکر" : "Amir Motefaker"}</cite>
         </blockquote>
 
         <section className={styles.section} aria-labelledby="thesis-principles">

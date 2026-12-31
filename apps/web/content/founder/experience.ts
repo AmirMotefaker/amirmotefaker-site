@@ -12,10 +12,29 @@ export type CareerExperience = {
   summary: LocalizedEntry;
   responsibilities?: LocalizedEntry[];
   achievements?: LocalizedEntry[];
-  source: "linkedin-2026" | "resume-1402";
+  source: "linkedin-2026" | "resume-1402" | "owner-2026";
 };
 
 export const primaryExperience: CareerExperience[] = [
+  {
+    id: "restyar-founder-ceo",
+    company: { fa: "رستیار | RestYar", en: "RestYar" },
+    role: { fa: "بنیان‌گذار و مدیرعامل", en: "Founder & CEO" },
+    period: { fa: "ژانویه ۲۰۲۶ – اکنون", en: "January 2026 – Present" },
+    location: { fa: "استان قزوین، ایران", en: "Qazvin Province, Iran" },
+    summary: {
+      fa: "بنیان‌گذاری و رهبری رستیار؛ نرم‌افزار هوشمند مدیریت کافه و رستوران که فروش، موجودی، مشتری، شعب و عملیات روزانه را در یک تجربه یکپارچه مدیریت می‌کند.",
+      en: "Founding and leading RestYar, the intelligent cafe and restaurant management platform that brings sales, inventory, customers, branches and daily operations together.",
+    },
+    responsibilities: [
+      { fa: "تعیین چشم‌انداز، راهبرد محصول و نقشه راه رستیار بر پایه نیاز واقعی کسب‌وکارهای غذایی.", en: "Set RestYar's vision, product strategy and roadmap around the real needs of food businesses." },
+      { fa: "رهبری تیم محصول و توسعه و اولویت‌بندی قابلیت‌ها بر اساس بازخورد مشتریان و داده‌های استفاده.", en: "Lead the product and development team, prioritizing capabilities from customer feedback and usage data." },
+      { fa: "طراحی هسته حسابداری و مدیریت موجودی مخصوص رستوران و فست‌فود؛ از قیمت‌گذاری منو و کنترل هزینه مواد اولیه تا گزارش‌های مالی روزانه.", en: "Design the restaurant- and fast-food-specific accounting and inventory core, from menu pricing and ingredient-cost control to daily financial reports." },
+      { fa: "ساخت و توسعه بازار با مدل قیمت‌گذاری اشتراکی، کانال‌های فروش و همکاری‌های صنفی.", en: "Build the go-to-market engine with subscription pricing, sales channels and industry partnerships." },
+      { fa: "نظارت بر کیفیت محصول، امنیت داده‌های مشتریان و استانداردهای پشتیبانی.", en: "Oversee product quality, customer-data security and support standards." },
+    ],
+    source: "owner-2026",
+  },
   {
     id: "primesys-founder-ceo",
     company: { fa: "پرایم سیستم | PrimeSYS", en: "PrimeSYS" },

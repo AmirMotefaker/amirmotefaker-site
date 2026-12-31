@@ -8,6 +8,29 @@ import { getProductDisplayName } from "@/content/product-portfolio";
 import { localeDigits } from "@/lib/locale-format";
 import styles from "./FounderV6.module.css";
 
+const credentials = {
+  fa: [
+    "کارآفرین و مشاور توسعه کسب و کار",
+    "عضو هیئت مدیره سازمان نظام صنفی رایانه‌ای",
+    "مشاور سازمان نظام صنفی رایانه‌ای (نصر)",
+    "پروانه مشاوره نظام ملی مدیریت امنیت اطلاعات",
+    "عضو اتاق بازرگانی، صنایع، معادن و کشاورزی ایران",
+    "عضو اتحادیه صنف خدمات رایانه‌ای (اتاق اصناف)",
+    "عضو اتحادیه کشوری کسب و کارهای فضای مجازی",
+    "دارای پروانه فعالیت شورای عالی انفورماتیک",
+  ],
+  en: [
+    "Entrepreneur and business-development consultant",
+    "Board member of the Computer Guild Organization",
+    "Consultant to the Computer Guild Organization (NSR)",
+    "Licensed consultant of the National Information Security Management System",
+    "Member of the Iran Chamber of Commerce, Industries, Mines and Agriculture",
+    "Member of the Computer Services Guild Union",
+    "Member of the National Union of Virtual-Business Enterprises",
+    "Holder of a Supreme Council of Informatics activity license",
+  ],
+};
+
 const principles = {
   fa: [
     ["سیستم", "سیستم قبل از هیاهو", "محصول خوب باید قابل استفاده، قابل نگهداری و قابل توسعه باشد."],
@@ -33,7 +56,7 @@ export default function AboutPageV6({ locale }: { locale: Locale }) {
         <div className={`wrap ${styles.aboutHeroGrid}`}>
           <div className={styles.aboutCopy}>
             <span>{fa ? "درباره من / داستان مسیر" : "ABOUT / FOUNDER STORY"}</span>
-            <h1>{fa ? <>امیر متفکر کیست؟<br />کارآفرین و سازنده محصولات فناوری.</> : <>Who is Amir Motefaker?<br /><span>Entrepreneur and technology product builder.</span></>}</h1>
+            <h1>{fa ? <>امیر متفکر کیست؟<br /><span>کارآفرین و سازنده محصولات فناوری.</span></> : <>Who is Amir Motefaker?<br /><span>Entrepreneur and technology product builder.</span></>}</h1>
             <p>{fa ? founderCareerProfile.technologySinceFa : founderCareerProfile.technologySinceEn}</p>
             <div className={styles.aboutActions}>
               <Link href={`/${locale}/resume`} className="btn btn-primary">{fa ? "مسیر حرفه‌ای کامل" : "Full professional journey"}</Link>
@@ -99,6 +122,18 @@ export default function AboutPageV6({ locale }: { locale: Locale }) {
             <article key={tag}><strong>{tag}</strong><h3>{title}</h3><p>{description}</p></article>
           ))}
         </div>
+      </section>
+
+      <section className={`wrap ${styles.principles}`}>
+        <div className={styles.principlesHead}>
+          <span className={styles.sectionEyebrow}>{fa ? "عضویت‌ها و مجوزها" : "CREDENTIALS & MEMBERSHIPS"}</span>
+          <h2>{fa ? "عضویت‌های صنفی و مجوزهای حرفه‌ای" : "Guild memberships and professional licenses"}</h2>
+        </div>
+        <ul className={styles.credentialsGrid}>
+          {credentials[locale].map((item) => (
+            <li key={item}><span aria-hidden="true">✓</span>{item}</li>
+          ))}
+        </ul>
       </section>
 
       <section className={`wrap ${styles.outcomes}`}>

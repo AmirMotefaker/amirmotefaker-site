@@ -119,6 +119,28 @@ export default async function LocaleLayout({ children, params }: { children: Rea
           founder.soroush,
         ].filter(Boolean),
         knowsAbout,
+        memberOf: fa
+          ? [
+            "سازمان نظام صنفی رایانه‌ای",
+            "اتاق بازرگانی، صنایع، معادن و کشاورزی ایران",
+            "اتحادیه صنف خدمات رایانه‌ای",
+            "اتحادیه کشوری کسب و کارهای فضای مجازی",
+          ]
+          : [
+            "Computer Guild Organization",
+            "Iran Chamber of Commerce, Industries, Mines and Agriculture",
+            "Computer Services Guild Union",
+            "National Union of Virtual-Business Enterprises",
+          ],
+        hasCredential: fa
+          ? [
+            "پروانه مشاوره نظام ملی مدیریت امنیت اطلاعات",
+            "پروانه فعالیت شورای عالی انفروماتیک",
+          ]
+          : [
+            "National Information Security Management System consultant license",
+            "Supreme Council of Informatics activity license",
+          ],
         owns: productRefs,
         subjectOf: productRefs,
       },

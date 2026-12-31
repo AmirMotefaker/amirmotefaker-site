@@ -6,7 +6,7 @@ export default function ThemeBoot() {
         var stored = localStorage.getItem(key);
         /* v22 (owner 2026-12-20): first-time visitors always open in DARK
            mode. Only an explicit stored choice (the theme toggle) overrides
-           it — the OS color-scheme preference is intentionally ignored. */
+           it; the OS color-scheme preference is intentionally ignored. */
         var theme = stored === "light" || stored === "dark"
           ? stored
           : "dark";

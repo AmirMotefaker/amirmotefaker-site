@@ -59,7 +59,7 @@ const faqJsonLd = {
   ],
   en: [
     ["Who is Amir Motefaker?", "Amir Motefaker is an entrepreneur and technology enthusiast with 30+ years in technology, building a 16-product portfolio across AI, FinTech, education, health, tourism, B2B networking and Persian-language tools."],
-    ["What products has Amir Motefaker built?", "His portfolio includes RestYar, PrimeSYS, LinkResan, Farsio, Fahmio, Zobdino, IdehJo, Tasvia, Vayran, Darmic, FilmTrack, HamAfza, DBA Exam, Vazhego, AnyTool and the Iran NSR consultants platform ، each with its own dedicated page on this site."],
+    ["What products has Amir Motefaker built?", "His portfolio includes RestYar, PrimeSYS, LinkResan, Farsio, Fahmio, Zobdino, IdehJo, Tasvia, Vayran, Darmic, FilmTrack, HamAfza, DBA Exam, Vazhego, AnyTool and the Iran NSR consultants platform, each with its own dedicated page on this site."],
     ["How is the technology news updated?", "The newsroom automatically gathers, summarizes and publishes the top 5 technology and AI stories every day in both Persian and English, while the full historical archive remains available."],
     ["How can I contact Amir Motefaker?", "Use the Contact page on this site for collaboration, consulting or new product conversations."],
   ],
@@ -256,7 +256,7 @@ export default function HomeV14({ locale }: { locale: Locale }) {
                 <span className={styles.boardMonogram} data-hue={index % 6} data-has-logo={hasLogo ? "1" : undefined}>
                   {hasLogo ? (
                     /* eslint-disable-next-line @next/next/no-img-element */
-                    <img src={`/assets/logos/${product.slug}.png`} alt={`${name} — ${product.name}`} width={30} height={30} loading="lazy" decoding="async" />
+                    <img src={`/assets/logos/${product.slug}.png`} alt={`${name}${fa ? "، " : ", "}${product.name}`} width={30} height={30} loading="lazy" decoding="async" />
                   ) : (
                     monogram
                   )}

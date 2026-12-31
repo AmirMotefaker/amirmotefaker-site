@@ -64,8 +64,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const page = Math.max(2, Number(rawPage) || 2);
   const url = `${base}/${locale}/news/topics/${topic.slug}/page/${page}`;
   const title = fa
-    ? `اخبار ${topic.titleFa} — صفحه ${formatSiteNumber(page, locale)} | امیر متفکر`
-    : `${topic.titleEn} News — Page ${page} | Amir Motefaker`;
+    ? `اخبار ${topic.titleFa}، صفحه ${formatSiteNumber(page, locale)} | امیر متفکر`
+    : `${topic.titleEn} News, Page ${page} | Amir Motefaker`;
   return {
     title,
     alternates: {
